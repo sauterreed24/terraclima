@@ -1,0 +1,336 @@
+{
+ "results": [
+  {
+   "place": "flagstaff-az",
+   "field": "place.risks.extremeHeat.note",
+   "claim": "Record high 36 °C in July 1973; extremes since 1898",
+   "verdict": "correct",
+   "evidence": "Wikipedia Flagstaff climate table (extremes 1898–present): record high 97 °F (36.1 °C), set July 1973. Matches '36 °C, in July 1973' since 1898.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+   "fix": ""
+  },
+  {
+   "place": "flagstaff-az",
+   "field": "place.risks.landslide.note",
+   "claim": "Debris flows about 0.6 m deep in many locations",
+   "verdict": "correct",
+   "evidence": "NWS Flagstaff 2010 Doney Park flooding page: in Timberline, Hutchison Acres and Wupatki Trails, 'Debris flows estimated to be 2 feet deep in many locations and deeper in washes by a spotter' (2 ft = 0.61 m), evening of 20 July 2010.",
+   "sourceUrl": "https://www.weather.gov/fgz/2010DoneyParkFlooding",
+   "fix": ""
+  },
+  {
+   "place": "flagstaff-az",
+   "field": "place.risks.smoke.note",
+   "claim": "Particulate monitor set up in Doney Park",
+   "verdict": "correct",
+   "evidence": "NWS Museum Fire 2019 page: 'Smoke impacts were noticed in Doney Park and a portable particulate monitor was setup to monitor air quality.' Wikipedia Schultz Fire: backfires 'created a great deal of smoke in Flagstaff'.",
+   "sourceUrl": "https://www.weather.gov/fgz/MuseumFire2019",
+   "fix": ""
+  },
+  {
+   "place": "flagstaff-az",
+   "field": "place.summaryImmersive",
+   "claim": "Snowstorms scattered; snow rarely lasts into spring",
+   "verdict": "correct",
+   "evidence": "Wikipedia Flagstaff: 'due to the infrequent and scattered nature of the snowstorms, persistent snowpack into spring is rare.' (The 229 cm airport snowfall is a climate figure and was not judged.)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+   "fix": ""
+  },
+  {
+   "place": "flagstaff-az",
+   "field": "place.settlementsWithinZone[0].note",
+   "claim": "Home of NAU, Lowell Observatory and USGS",
+   "verdict": "correct",
+   "evidence": "Wikipedia Flagstaff names Northern Arizona University, Lowell Observatory and the U.S. Geological Survey (Astrogeology Science Center) among the city's institutions; Flagstaff is the Coconino County seat.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+   "fix": ""
+  },
+  {
+   "place": "flagstaff-az",
+   "field": "place.whyDistinct",
+   "claim": "Precipitation 460–660 mm in ponderosa zone, 890–1,020 mm in tundra",
+   "verdict": "correct",
+   "evidence": "Wikipedia San Francisco Peaks: ponderosa pine zone 18–26 in (460–660 mm) a year; alpine tundra 35–40 in (890–1,020 mm).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/San_Francisco_Peaks",
+   "fix": ""
+  },
+  {
+   "place": "silver-city-nm",
+   "field": "place.thingsToDo[4]",
+   "claim": "Catwalk 7.6 m above Whitewater Canyon near Glenwood, following 1893 pipe routes",
+   "verdict": "wrong",
+   "evidence": "Gila National Forest Catwalk brochure (fs.usda.gov/media/90824): the metal walkway 'is suspended about 10 feet (depending on water levels) above Whitewater Creek' (about 3 m, not 7.6 m = 25 ft). Wikipedia Glenwood gives the old pipeline as 'often a dozen feet or more above Whitewater Creek'. The 20–25 ft figures in some travel sources refer to the brace holes of the original 1890s pipeline, not the walkway. The 1893 pipeline served the Graham mill that processed ore from the Mogollon mines, and the modern Catwalk follows its route.",
+   "sourceUrl": "https://www.fs.usda.gov/media/90824",
+   "fix": "A metal walkway suspended about 3 m above Whitewater Creek near Glenwood on US 180, following the route of water pipelines built from 1893 for a mill that processed ore from the Mogollon mines."
+  },
+  {
+   "place": "silver-city-nm",
+   "field": "place.nearbyContrasts[1]",
+   "claim": "Pinos Altos 2,129 m, gold 1860, tall pines, summer homes, 225 (2020), about 13 km NNE",
+   "verdict": "correct",
+   "evidence": "Wikipedia Pinos Altos: elevation 6,985 ft (2,129 m); formed 1860 after gold discovery; name means 'tall pines'; 'now a place for summer homes and caters to tourists'; 2020 population 225. Computed from 32.7701,-108.2803 to 32.8708,-108.2186: 12.6 km at 27° (NNE). Elevation difference 325 m.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Pinos_Altos,_New_Mexico",
+   "fix": ""
+  },
+  {
+   "place": "silver-city-nm",
+   "field": "profile.deepSections[2]",
+   "claim": "Grazing and deforestation raised runoff; Bullard Street back doors became front entrances",
+   "verdict": "correct",
+   "evidence": "Wikipedia Silver City: 'uncontrolled grazing and deforestation ... contributed to higher levels of runoff'; ditch '55 feet (17 m) lower than the original street level'; 'Businesses on Main Street began using their back doors on Bullard Street as main entrances.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico",
+   "fix": ""
+  },
+  {
+   "place": "silver-city-nm",
+   "field": "place.biome",
+   "claim": "Piñon–juniper below about 1,980 m; ponderosa to about 2,730 m; spruce–fir and aspen above",
+   "verdict": "correct",
+   "evidence": "Wikipedia Gila Wilderness: piñon-juniper below 6,500 ft (1,981 m); ponderosa pine between 6,500 ft and 9,000 ft (2,732 m); spruce-fir and quaking aspen above 9,000 ft.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Gila_Wilderness",
+   "fix": ""
+  },
+  {
+   "place": "silver-city-nm",
+   "field": "history.deep[0]",
+   "claim": "Wear marks show bowls were used, not only burial items",
+   "verdict": "correct",
+   "evidence": "Wikipedia Mimbres culture: 'Wear marks on the insides of bowls show they were actually used, not just produced as burial items.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mimbres_culture",
+   "fix": ""
+  },
+  {
+   "place": "silver-city-nm",
+   "field": "history.history[1]",
+   "claim": "Founded summer 1870 at La Ciénega de San Vicente after silver at Chloride Flat",
+   "verdict": "correct",
+   "evidence": "Wikipedia Silver City: 'founded in the summer of 1870'; the place was known as 'La Ciénega de San Vicente'; founded after 'the discovery of silver ore deposits at Chloride Flat, on the hill just west of the farm of Captain John M. Bullard and his brother James.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico",
+   "fix": ""
+  },
+  {
+   "place": "hood-river-or",
+   "field": "history.history[1]",
+   "claim": "Post office named Hood River by Mary Coe, who founded the city with Nathaniel Coe, 1868; county seat 1908",
+   "verdict": "correct",
+   "evidence": "Wikipedia Hood River: post office established 30 September 1868, 'named by Mary Coe, who founded the city with her husband' (Nathaniel Coe); incorporated 1895; seat of Hood River County when it was created in 1908.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+   "fix": ""
+  },
+  {
+   "place": "hood-river-or",
+   "field": "history.history[2]",
+   "claim": "Timber long the primary export; aerospace firms since the late 1990s",
+   "verdict": "correct",
+   "evidence": "Wikipedia Hood River: 'lumber was the primary export for Hood River throughout most of its history'; high-tech industries such as aerospace engineering have been major employers 'since the late 1990s'; tourism boomed with windsurfing and later kiteboarding. The text ('Timber long led the economy ... joined later by kiteboarding and aerospace firms') agrees.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+   "fix": ""
+  },
+  {
+   "place": "hood-river-or",
+   "field": "place.risks.extremeCold",
+   "claim": "Record low −24 °C in January 1957",
+   "verdict": "correct",
+   "evidence": "Wikipedia Hood River: 'The lowest temperature recorded in Hood River was −12 °F (−24.4 °C) on January 28 and 29, 1957.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+   "fix": ""
+  },
+  {
+   "place": "hood-river-or",
+   "field": "history.deep[2]",
+   "claim": "Minoru Yasui born in Hood River; lawyer",
+   "verdict": "correct",
+   "evidence": "Wikipedia Minoru Yasui: 'Born in Hood River, Oregon, on October 19, 1916'; 'an American lawyer'; civil-rights test case 1942; posthumous Presidential Medal of Freedom 2015.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Minoru_Yasui",
+   "fix": ""
+  },
+  {
+   "place": "hood-river-or",
+   "field": "history.deep[2]",
+   "claim": "Hachiya: Silver Star, Leyte; left off roll due to Portland enlistment address; reinterred Idlewilde 1948",
+   "verdict": "correct",
+   "evidence": "Oregon Encyclopedia (via search excerpt; host not reachable to fetch): Hachiya's name 'was not on the Roll of Honor because he enlisted in the army from an address in Portland'; 1945 press (Time, Seattle Times, the Oregonian) described him as one of the sixteen names struck, so 'disputed' is fair. Silver Star for actions on Leyte, 30 Dec 1944; died 3 Jan 1945, about five weeks after the names were removed on 29 Nov 1944; body returned to Hood River in September 1948 and reinterred at Idlewilde Cemetery.",
+   "sourceUrl": "https://www.oregonencyclopedia.org/articles/hachiya_frank_1920_1945_/",
+   "fix": ""
+  },
+  {
+   "place": "hood-river-or",
+   "field": "place.risks.wildfire",
+   "claim": "Grasshopper Fire reported 23 July 2026 on east side of Mt. Hood National Forest; Level 3",
+   "verdict": "correct",
+   "evidence": "Mt. Hood NF 'Grasshopper Fire: Overview' (Oct 2026): first reported the evening of 23 July 2026 (8:00 pm) north of Forest Road 4812 on the Barlow Ranger District (the forest's east side); lightning; final size ~93,971 acres (about 38,030 ha, so 'past 36,000 ha' holds); Level 2 evacuations raised to Level 3 on 25 July. KATU/KPTV coverage (via search): Level 3 orders across Hood River and Wasco counties; ODOT closed Highway 35.",
+   "sourceUrl": "https://www.fs.usda.gov/media/274838",
+   "fix": ""
+  },
+  {
+   "place": "ashland-or",
+   "field": "place.growability.homeGarden",
+   "claim": "Medford moved from 8a to 8b on the 2023 map",
+   "verdict": "correct",
+   "evidence": "Jefferson Public Radio (via search excerpt; host not reachable to fetch): after the USDA 2023 update, 'Medford, for example, switched from zone 8a to 8b.' The text states Medford area 8b and Ashland 8a; I could not independently confirm Ashland's own 8a, but the text hedges that the town sits near the line and points to the ZIP lookup.",
+   "sourceUrl": "https://www.ijpr.org/show/the-jefferson-exchange/2024-06-03/tue-9-am-what-hardiness-zone-changes-mean-for-plants-and-their-growers",
+   "fix": ""
+  },
+  {
+   "place": "ashland-or",
+   "field": "place.thingsToDo[Mt. Ashland Ski Area]",
+   "claim": "44 trails, The Bowl cirque, early December to mid-April",
+   "verdict": "correct",
+   "evidence": "Wikipedia Mount Ashland Ski Area: '44 trails on 200 acres' (the infobox says 23 trails); expert terrain 'in a glacial cirque called The Bowl'; season 'from early December until mid-April'; run by the nonprofit Mt. Ashland Association; climate section average snowfall 223 in (about 566 cm).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Ashland_Ski_Area",
+   "fix": ""
+  },
+  {
+   "place": "ashland-or",
+   "field": "place.whyDistinct",
+   "claim": "Peaks up to about 3,050 mm, valleys about 510 mm or less, in the rain shadow",
+   "verdict": "correct",
+   "evidence": "Wikipedia Ashland: 'mountain peaks in this zone receive up to 120 inches or 3,050 millimetres of precipitation a year', valleys 'generally get 20 inches (510 mm) or less'; lower sites are in a rain shadow of ranges to the west.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+   "fix": ""
+  },
+  {
+   "place": "ashland-or",
+   "field": "place.settlementsWithinZone[Medford]",
+   "claim": "85,824 (2020); county seat",
+   "verdict": "correct",
+   "evidence": "Wikipedia Medford: 2020 population 85,824; county seat of Jackson County. Computed distance from Ashland: 22.7 km at 322° (NW), consistent with 'about 20 km northwest'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Medford,_Oregon",
+   "fix": ""
+  },
+  {
+   "place": "ashland-or",
+   "field": "history.deep[0]",
+   "claim": "Takelma foragers; acorns and camas; tobacco only crop; sugar pine plank houses; Sapir; Agnes Baker Pilgrim; 1994 Salmon Ceremony",
+   "verdict": "correct",
+   "evidence": "Wikipedia Takelma: foragers; the Rogue River supplied salmon; acorns and camas were the focal plant foods; 'cultivated only one crop, a native tobacco'; semi-subterranean winter homes topped with sugar pine planks; Edward Sapir worked with descendants; Agnes Baker Pilgrim, granddaughter of chief George Harney, became the leading spokesperson in the late 1980s; in 1994 a Sacred Salmon Ceremony was held on the Applegate River 'for the first time in a century and a half'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Takelma",
+   "fix": ""
+  },
+  {
+   "place": "ashland-or",
+   "field": "place.nearbyContrasts[klamath-falls]",
+   "claim": "Route 66 leads 101 km by road to Klamath Falls",
+   "verdict": "framing",
+   "evidence": "Wikipedia Oregon Route 66: the 'Green Springs Highway No. 21', 59.68 mi (96.05 km) long, from OR 99 in Ashland to US 97 in Klamath Falls. The road is correct, but a bare 'Route 66' reads as the historic US Route 66, which never reached Oregon, and the route itself is 96 km, so '101 km' is an unsourced downtown-to-downtown figure. Computed straight-line distance 76.5 km, bearing 87° (E): 'about 77 km east' is correct.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Oregon_Route_66",
+   "fix": "About 77 km east, on the plateau beyond the Cascades and about 100 km by road on Oregon Route 66, the Green Springs Highway. The atlas record gives January lows averaging about −5°C and about 284 mm of precipitation a year, less than half of Ashland’s."
+  },
+  {
+   "place": "santa-fe-nm",
+   "field": "place.biome / profile.deepSections[2]",
+   "claim": "Piñon–juniper up to about 7,300 ft (2,225 m); ponderosa grading to mixed conifer and spruce–fir higher",
+   "verdict": "correct",
+   "evidence": "City of Santa Fe natural-setting document (via search excerpt; santafenm.gov not reachable): from 5,700 to 7,300 ft piñon and juniper woodlands generally predominate. City watershed documents: the lower watershed is ponderosa pine and piñon-juniper, and the upper 10,000 acres are mixed conifer and spruce-fir. 7,300 ft = 2,225 m.",
+   "sourceUrl": "https://santafenm.gov/document_center/document/6884",
+   "fix": ""
+  },
+  {
+   "place": "santa-fe-nm",
+   "field": "history.history[0]",
+   "claim": "Tewa village Ogá Pʼoegeh after 900 AD around the Plaza; site abandoned at least 200 years before the Spanish",
+   "verdict": "correct",
+   "evidence": "Wikipedia Santa Fe: settlement 'sometime after 900 AD'; 'the village was called Ogá Pʼoegeh in Tewa', with homes centred on today's Plaza; Pueblo peoples 'had abandoned the site for at least 200 years by the time Spanish arrived in the early 17th century.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+   "fix": ""
+  },
+  {
+   "place": "santa-fe-nm",
+   "field": "history.history[2]",
+   "claim": "Artists, writers and retirees drawn by landscapes and dry climate after the railroad bypass",
+   "verdict": "correct",
+   "evidence": "Wikipedia Santa Fe: after the main line bypassed the city it lost population; 'artists and writers, as well as retirees, were attracted to the cultural richness of the area, the beauty of the landscapes, and its dry climate.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+   "fix": ""
+  },
+  {
+   "place": "santa-fe-nm",
+   "field": "history.history[1]",
+   "claim": "1912 city plan considered the scarcity of water",
+   "verdict": "correct",
+   "evidence": "Wikipedia Santa Fe: the 1912 city plan 'anticipated limited future growth, considered the scarcity of water'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+   "fix": ""
+  },
+  {
+   "place": "santa-fe-nm",
+   "field": "history.history[2] / thingsToDo[7]",
+   "claim": "Hewett, first director of the Museum of New Mexico, started the Southwest Indian Fair in 1922",
+   "verdict": "correct",
+   "evidence": "Wikipedia Santa Fe: Edgar L. Hewett was 'founder and first director of the School of American Research and the Museum of New Mexico' and started the Southwest Indian Fair in 1922, 'now known as the Indian Market'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+   "fix": ""
+  },
+  {
+   "place": "santa-fe-nm",
+   "field": "place.reliefContext",
+   "claim": "Highest state capital in the United States",
+   "verdict": "correct",
+   "evidence": "Wikipedia Santa Fe: 'Located at 7,199 feet (2,194 m) above sea level, Santa Fe is the highest state capital in the United States.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+   "fix": ""
+  },
+  {
+   "place": "santa-barbara-ca",
+   "field": "place.whyDistinct",
+   "claim": "Sundowner air heats and dries as it descends",
+   "verdict": "correct",
+   "evidence": "Wikipedia Sundowner (wind): the air 'heats and dries as it descends from the mountains to the sea'; the descending flow warms adiabatically with a marked fall in humidity; strongest when the pressure gradient lies across the Santa Ynez range.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sundowner_(wind)",
+   "fix": ""
+  },
+  {
+   "place": "santa-barbara-ca",
+   "field": "place.risks.coastal",
+   "claim": "1812 earthquake and tsunami destroyed mission and town; water reached Anapamu Street",
+   "verdict": "framing",
+   "evidence": "Wikipedia Santa Barbara repeats the story that the 1812 tsunami's 'water reached as high as present-day Anapamu Street', but Wikipedia's 1812 Ventura earthquake article estimates a wave amplitude of about 3 ft (0.9 m) at Santa Barbara and calls reports of 30–35 ft waves 'likely exaggerated'. NGDC-based catalogues (via CGS) list about 2 m run-up at Santa Barbara. The Grauzinis/Joy/Putz study (UCSB ERI) found no contemporary record of ocean effects beyond agitation at San Buenaventura, and the best-known account was written 52 years later. The note states a disputed, late account as fact. (The adopted 2021 plan and the other figures in the note are correct.)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/1812_Ventura_earthquake",
+   "fix": "The city’s sea-level rise plan, adopted in 2021, maps areas exposed to seas up to about 2 m higher; a 2026 city staff report says high-wave events already cause erosion and flooding at the waterfront and are narrowing East Beach. Accounts of the 1812 earthquake’s tsunami vary; tsunami catalogues list a run-up of about 2 m at Santa Barbara, and EPA expects seas about 0.3–1.2 m higher within a century."
+  },
+  {
+   "place": "santa-barbara-ca",
+   "field": "place.risks.coastal",
+   "claim": "City plan maps areas vulnerable to up to 6.6 ft (about 2 m) of rise",
+   "verdict": "correct",
+   "evidence": "City of Santa Barbara: the Sea-Level Rise Adaptation Plan, adopted by the City Council on 2 February 2021, 'identifies areas of the City that are vulnerable to up to 6.6 feet of sea-level rise' (2.0 m); scenarios 0.8 ft (2030), 2.5 ft (2060) and 6.6 ft (2100).",
+   "sourceUrl": "https://www.santabarbaraca.gov/slr",
+   "fix": ""
+  },
+  {
+   "place": "santa-barbara-ca",
+   "field": "profile.deepSections",
+   "claim": "Jesusita: evening/night spread first three days; 80 km/h winds expected; 8,733 acres; contractors",
+   "verdict": "correct",
+   "evidence": "Wikipedia Jesusita Fire: burned 8,733 acres (3,534 ha; text 'about 3,530 ha'); started by contractors clearing the Jesusita Trail who left hot equipment in dry brush; sundowner winds drove rapid growth in the evening and night hours of the first three days, with winds of about 50 mph (80 km/h) expected; the perimeter ran from west of Highway 154 into the hills above Montecito; it reached ground burned in 1990 (Painted Cave) and 2008 (Gap, Tea).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Jesusita_Fire",
+   "fix": ""
+  },
+  {
+   "place": "santa-barbara-ca",
+   "field": "place.thingsToDo / history.history",
+   "claim": "Mission founded 4 December 1786, tenth mission; rebuilt by 1820; Franciscan church; Archive-Library",
+   "verdict": "correct",
+   "evidence": "Wikipedia Mission Santa Barbara: founded 4 December 1786 as the tenth mission; the chapel was destroyed by the 1812 earthquake and the present church 'was mostly completed by 1820'; the mission is owned by the Franciscan Province of Santa Barbara and serves as a parish church; the Santa Barbara Mission Archive-Library occupies part of the complex.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mission_Santa_Barbara",
+   "fix": ""
+  },
+  {
+   "place": "santa-barbara-ca",
+   "field": "place.risks.extremeHeat",
+   "claim": "Record high 46 °C in June (1893–present)",
+   "verdict": "correct",
+   "evidence": "Wikipedia Santa Barbara climate table (1991–2020 normals, extremes 1893–present): June record high 115 °F (46 °C). (A separate 1859–present table lists the dubious 133 °F simoom of 1859, which the text does not use.)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+   "fix": ""
+  }
+ ],
+ "counts": {
+  "correct": 33,
+  "wrong": 1,
+  "framing": 2,
+  "unverifiable": 0,
+  "total": 36
+ },
+ "notes": "Upgrade batch 2 (Flagstaff, Silver City, Hood River, Ashland, Santa Fe, Santa Barbara): 36 claims drawn at random (6 per place, seed 20261214, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block. 33 correct, 1 wrong, 2 framing, 0 unverifiable. Wrong: Silver City's Catwalk is about 3 m above Whitewater Creek, not 7.6 m (the 25 ft figure is the old pipeline's brace holes), and the 1893 pipeline served a mill, not miners. Framing: Ashland's 'Route 66' is Oregon Route 66, the Green Springs Highway (now named, about 100 km); Santa Barbara's 1812 tsunami 'reached Anapamu Street' rests on a late account (now: catalogues list about 2 m). While fixing that, the owner found the history line overstated the same event: the earthquake cracked every mission and presidio building and destroyed a chapel (Wikipedia, 1812 Ventura earthquake), rather than destroying the mission and town; corrected. All fixed. 1 wrong of 36 (2.8%) is above the 2% line; the error was a single figure taken from a travel page, not a repeated kind, so no mechanical check applies."
+}

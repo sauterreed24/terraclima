@@ -11,22 +11,22 @@
   "lat": 34.4208,
   "lon": -119.6982,
   "elevationM": 15,
-  "reliefContext": "South-facing coast sheltered by the Santa Ynez Mountains; a rare south-facing aspect on the California coast.",
-  "biome": "Coastal sage scrub / oak savanna",
+  "reliefContext": "Coastal plain and marine terraces at the foot of the east–west Santa Ynez Mountains, on the longest south-facing stretch of the US West Coast outside Alaska.",
+  "biome": "California chaparral and woodlands",
   "koppen": "Csb",
   "archetypes": [
    "mediterranean-pocket",
-   "mild-winter-foothills",
    "cool-summer-maritime"
   ],
   "drivers": [
+   "sea-breeze",
    "marine-layer",
-   "aspect-slope",
-   "rain-shadow"
+   "orographic-lift",
+   "chinook-foehn"
   ],
-  "summaryShort": "One of North America's truest Mediterranean pockets — south-facing coast with mountain shelter behind.",
-  "summaryImmersive": "Santa Barbara's orientation is a geographic accident of rare value. The coastline turns east-west for a stretch here, leaving the city facing due south, backed by the Santa Ynez Mountains rising to 1200 m within 10 km. The range sheds cold winter storms; the sea moderates summer heat. The result is genuine Mediterranean climate — mild dry summers, soft wet winters, and some of the most generous light in North America. Citrus and avocados thrive within the city; vineyards thrive in the nearby valleys. When 'June gloom' clamps the rest of coastal California, Santa Barbara often sits in sun.",
-  "whyDistinct": "South-facing coast + 1200 m range behind + moderate ocean produce a climate unlike anywhere nearby. Marine layer presence is shorter-lived than farther north; winter freezes are essentially absent.",
+  "summaryShort": "Santa Barbara faces south across its channel beneath the east–west Santa Ynez Mountains: nearly frost-free winters, summer afternoons near 24 °C, and a sundowner wind that drives wildfire.",
+  "summaryImmersive": "When downtown sits near 19 °C on a clear winter afternoon, the chaparral-covered ridge of the Santa Ynez Mountains stands so close behind the rooftops that it seems to close off the north. That ridge is the point. Santa Barbara lies on the longest south-facing stretch of the West Coast outside Alaska, so the prevailing westerlies run along the shore and the sea tempers both seasons: summer afternoons average about 24 °C, winter nights about 8 °C, and the 1 km grid finds no frost in an average year. Rain is a winter affair, about 510 mm a year, and summer is almost dry. The same mountains also turn against the city. On some evenings northerly sundowner winds pour down the slopes, hot and dry, and drive fires into the foothill neighbourhoods; in January 2018 heavy rain on freshly burned slopes sent debris flows through Montecito, killing 23 people.",
+  "whyDistinct": "The coast here runs east–west, so the prevailing westerlies blow along the shore rather than onto it, and sideshore and light onshore breezes keep summer afternoons mild and winter nights soft. Directly behind the city the east–west Santa Ynez Mountains, with several peaks above an elevation of 1,200 m, do two more things: southerly storm winds are lifted over them, which can raise rainfall above that of other coastal towns, and when the pressure gradient runs from north to south the air spills down the south face, warming and drying as it descends — the sundowner. In the same grid, Ojai, about 42 km east and inland, averages summer afternoons near 30 °C and about five frost nights a year; Santa Barbara averages 24 °C and none.",
   "climate": {
    "tempHighC": [
     18,
@@ -107,91 +107,104 @@
    "diurnalWinterC": 11
   },
   "soil": {
-   "texture": "Sandy loam to clay loam on marine terraces",
+   "texture": "Well-drained brown fine sandy loams (Milpitas series) over alluvial, colluvial and marine-terrace deposits",
    "drainage": "good",
    "phRange": [
-    6.2,
-    7.4
+    5.6,
+    7.8
    ],
    "organicMatterPct": [
     2,
     5
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The city sits on a coastal plain of Holocene and Pleistocene alluvial and colluvial deposits, marine terraces, debris flows and estuarine deposits between the Santa Ynez Mountains and the sea; its soils are mostly well-drained brown fine sandy loam of the Milpitas series, whose NRCS description has medium acid topsoil over slightly acid to mildly alkaline, clayey subsoil. The pH range is an editor’s estimate from those reaction classes; organic matter and water holding are also editor’s estimates."
   },
   "growability": {
    "score": 82,
    "hardinessZone": "10b",
    "growsWell": [
-    "Citrus",
-    "Avocado",
-    "Olives",
-    "Figs",
-    "Wine grapes",
-    "Nearly all Mediterranean herbs",
-    "Subtropicals"
+    "Avocados",
+    "Lemons",
+    "Strawberries",
+    "California native plants",
+    "Cool-season vegetables through winter"
    ],
    "tricky": [
-    "Chill-hour-demanding apples",
-    "Humidity-loving crops"
+    "Apples and stone fruit that need long winter chilling",
+    "Thirsty lawns and water-hungry plants in drought years",
+    "Anything planted in the path of post-fire debris flows or on unstable slopes"
    ],
-   "orchard": "Citrus and avocado heartland."
+   "orchard": "Lemons and avocados have long anchored south-coast orchards: the Goleta Valley was a prominent lemon-growing region in the late 19th and early 20th centuries, and Carpinteria holds an annual California Avocado Festival. The county agricultural commissioner tied lower fruit values in 2023, avocados included, mainly to the January storms.",
+   "homeGarden": "The 1 km grid finds no frost in an average year and the downtown station averages 0.4 freezing nights a year (1991–2020), so frost-tender plants usually come through winter. Water is the real limit: summer is almost rainless, and the longest dry spell of an average year runs to about 160 days."
   },
   "risks": {
    "wildfire": {
     "level": "high",
     "trend": "worsening",
-    "note": "Thomas, Jesusita, Painted Cave, Tea fires all in recent memory."
+    "note": "Sundowner-driven fires have repeatedly reached the city: the 1990 Painted Cave Fire burned more than 500 homes in a few hours, the 2008 Tea Fire 210, and the 2017 Thomas Fire burned about 1,140 km² across Santa Barbara and Ventura counties."
    },
    "flood": {
-    "level": "moderate",
+    "level": "elevated",
     "trend": "worsening",
-    "note": "Post-fire debris flow risk (cf. Montecito 2018)."
+    "note": "The wettest five days of an average year bring about 147 mm in the grid; in January 2023 storms forced evacuations in Santa Barbara County, including Montecito, and closed US 101 among other highways."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Summer is nearly rainless and yearly totals swing widely; in the 2011–17 drought Cachuma Lake, a main local reservoir, fell to about 7% of capacity in October 2016, and EPA expects longer dry spells."
    },
    "extremeHeat": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The grid averages under one day a year above 35 °C, but autumn sundowners can push temperatures into the high 30s °C; the downtown station’s record is 46 °C, set in June."
    },
    "extremeCold": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "The downtown station averages 0.4 nights a year at or below 0 °C (1991–2020) and its record low is −7 °C; the last accumulating snow in the city fell in January 1949."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "During the December 2017 Thomas Fire air-quality warnings were issued and UC Santa Barbara cancelled classes over power outages and air-quality concerns; EPA expects more severe and frequent wildfires in California."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Winter Pacific storms bring the year’s rain in bursts, and on 21 March 2023 a waterspout came ashore at Carpinteria as an EF0 tornado, damaging about 25 homes in a mobile-home park."
    },
    "landslide": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "On 9 January 2018 about 13 mm of rain in five minutes on Thomas Fire burn scars sent debris flows up to 5 m high through Montecito, killing 23 people and destroying more than 100 homes."
    },
    "coastal": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The city’s sea-level rise plan, adopted in 2021, maps areas exposed to seas up to about 2 m higher; a 2026 city staff report says high-wave events already cause erosion and flooding at the waterfront and are narrowing East Beach. Accounts of the 1812 earthquake’s tsunami vary; tsunami catalogues list the water reaching about 2 m above sea level at Santa Barbara, and EPA expects seas about 0.3–1.2 m higher within a century."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 100,
-    "summerHighDeltaC": -8,
-    "note": "vs Bakersfield / Central Valley."
+    "radiusKm": 42,
+    "summerHighDeltaC": -5.4,
+    "note": "Against Ojai, about 42 km east and inland, in the same 1996–2025 grid: summer afternoons 24.2 °C here against 29.6 °C there."
    }
   ],
   "nearbyContrasts": [
    {
-    "label": "Santa Ynez Valley (upslope)",
-    "note": "Warmer, drier; vineyard country."
+    "placeId": "ojai-ca",
+    "label": "Ojai, California",
+    "note": "An inland valley about 42 km east: in the same grid its summer afternoons average near 30 °C, winter nights near 5 °C, and it sees about five frost nights and 13 days above 35 °C a year; Santa Barbara sees none and under one."
    },
    {
-    "label": "Oxnard / Ventura",
-    "note": "Flatter, more fog-exposed."
+    "label": "Solvang and the Santa Ynez Valley",
+    "note": "About 45 km west-northwest, on the far side of the Santa Ynez Mountains; the valley holds Cachuma Lake and the Santa Ynez Valley wine region, and the warmer southern part of the Foxen Canyon Wine Trail grows many Rhône-style wines."
+   },
+   {
+    "label": "Goleta and the western south coast",
+    "note": "About 11 km west-northwest, around the Goleta Slough and Santa Barbara Airport. Sundowners differ along the range: the western type, from the north-northwest, strikes the Gaviota and Refugio coast farther west, while the eastern type, from the north-northeast, strikes Santa Barbara and Montecito."
    }
   ],
   "scores": {
@@ -205,15 +218,15 @@
   "liveSignals": {
    "costPressure": 88,
    "accessFriction": 18,
-   "note": "The climate is spectacularly easy, but housing cost, debris-flow history, fire insurance, drought rules, and coastal access pressure dominate the live-here filter.",
+   "note": "Housing is the binding constraint: in 2006 only about six percent of residents could afford a median-value house, and many people who work in Santa Barbara commute from Santa Maria, Lompoc and Ventura. At the 2010 census about 61% of the city’s occupied homes were rented. Water depends partly on Cachuma Lake, whose level swings from spilling to under a tenth of capacity.",
    "sources": [
     {
-     "label": "City of Santa Barbara - local services",
-     "url": "https://santabarbaraca.gov/"
+     "label": "Wikipedia — Santa Barbara, California (housing and census)",
+     "url": "https://en.wikipedia.org/wiki/Santa_Barbara,_California"
     },
     {
-     "label": "Santa Barbara County - emergency management context",
-     "url": "https://www.countyofsb.org/520/Office-of-Emergency-Management"
+     "label": "Wikipedia — Lake Cachuma (reservoir levels)",
+     "url": "https://en.wikipedia.org/wiki/Lake_Cachuma"
     }
    ]
   },
@@ -221,152 +234,986 @@
    {
     "name": "Santa Barbara",
     "role": "hub",
-    "population": "~88,000",
-    "note": "The service, waterfront, hospital, and south-coast climate anchor."
+    "population": "88,665 (2020)",
+    "note": "County seat on the south-facing coast between the Santa Ynez Mountains and the Pacific, with the mission, the 1929 courthouse and the harbour."
    },
    {
     "name": "Montecito",
     "role": "town",
-    "note": "Foothill luxury and debris-flow reference point at the mountain-front edge."
+    "population": "8,638 (2020)",
+    "note": "Unincorporated community about 6 km east-northeast, between the mountains and the sea; hit by the debris flows of January 2018."
    },
    {
     "name": "Goleta",
     "role": "town",
-    "note": "Flatter west-side contrast with airport, university, marine layer, and mesa exposure."
+    "population": "32,690 (2020)",
+    "note": "City about 11 km west-northwest, incorporated in 2002; the Chumash village of S’axpilil stood north of the Goleta Slough, near today’s Santa Barbara Airport."
+   },
+   {
+    "name": "Carpinteria",
+    "role": "town",
+    "population": "13,264 (2020)",
+    "note": "Seaside city about 17 km east, whose beach bluffs still show the asphalt seeps the Chumash used to seal their tomols."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Mesa-to-waterfront transect",
-    "kind": "urban",
-    "season": "summer",
-    "note": "Shows marine-layer breakup, breeze, fog exposure, and coastal access pressure."
+    "label": "Mission Santa Barbara",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Founded on 4 December 1786 as the tenth California mission and rebuilt by 1820 after the 1812 earthquake; it still serves as a Franciscan church and holds the Mission Archive-Library."
    },
    {
-    "label": "Botanic Garden canyon walk",
+    "label": "Santa Barbara Botanic Garden in Mission Canyon",
     "kind": "nature",
     "season": "spring",
-    "note": "A compact read on chaparral, shade, water stress, and foothill fire context."
+    "note": "A 32 ha garden of California native plants about 4 km north-northwest of downtown, with about 9.2 km of trails and a stone dam on Mission Creek built by Chumash labour in 1806; part of it burned in the 2009 Jesusita Fire."
    },
    {
-    "label": "Montecito debris-flow route",
+    "label": "Santa Barbara County Courthouse",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Dedicated on 14 August 1929 as part of the Spanish Colonial rebuilding after the 1925 earthquake; its Mural Room walls depict the history of Santa Barbara."
+   },
+   {
+    "label": "Stearns Wharf",
+    "kind": "urban",
+    "season": "year-round",
+    "note": "Built in 1872, so that goods and visitors arriving by steamboat no longer had to be transferred to smaller boats and rowed ashore."
+   },
+   {
+    "label": "Channel Islands National Park",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "The park has a mainland visitor centre in Santa Barbara; the islands are reached only by boat, with the concessionaire Island Packers sailing from Ventura Harbor and Channel Islands Harbor year-round."
+   },
+   {
+    "label": "Tar seeps at Carpinteria State Beach",
     "kind": "historic",
-    "season": "wet season",
-    "note": "Makes the fire-to-rain hazard chain visible instead of abstract."
-   },
-   {
-    "label": "Goleta morning fog check",
-    "kind": "seasonal",
-    "season": "May to July",
-    "note": "Tests how much cooler and grayer the west side can feel than the south-facing core."
+    "season": "year-round",
+    "note": "Natural petroleum seeps are still visible along the beach bluffs at Tar Pits Park; the Chumash used this asphalt to seal their plank canoes."
    }
   ],
   "relocationFit": [
    "retirees",
-   "climate refugees",
-   "heat-averse"
+   "heat-averse",
+   "remote workers",
+   "gardeners"
   ],
   "travelFit": [
    "winter escape",
-   "wineries",
-   "gardens"
+   "mission history",
+   "island trips",
+   "wine country nearby"
   ],
-  "whoWouldLove": "Mediterranean-climate obsessives; garden people; cold-avoiders.",
-  "whoMightNot": "Those priced out; fire-sensitive; snow-season lovers.",
+  "whoWouldLove": "Gardeners who want avocados and lemons rather than snow, people who prefer 24 °C summer afternoons to interior heat, and anyone drawn to mission-era and 1920s Spanish Colonial Revival streets.",
+  "whoMightNot": "Buyers without deep savings, households that cannot live with wildfire evacuations and debris-flow warnings, and anyone who wants snow, autumn colour or summer rain.",
   "confidence": "high"
  },
  "experience": {
-  "feel": "Santa Barbara feels like the Mediterranean filed a change-of-address to California. The coast bends due south here and the Santa Ynez Mountains rise close behind, so the city banks generous light, soft wet winters, and dry summers that rarely overheat — citrus and avocados ripen inside the city limits.",
+  "feel": "Soft channel air, a mountain wall close behind the rooftops, and white walls under red tile: Santa Barbara’s ease comes from its geography, and so do its hazards.",
   "seasons": {
-   "winter": "Soft and green — afternoons near 18°C, nights around 7°C, and the year's rain arriving in mild Pacific pulses between long sunny spells. Frost is essentially unheard of.",
-   "spring": "The hills green and bloom before the summer dry-down: afternoons in the low 20s, brightening skies, and the marine 'May gray' lighter here than up the coast.",
-   "summer": "Warm, dry, and bright rather than hot — afternoons near 24°C tempered by the sea, the sky reliably clear once any morning marine layer burns off.",
-   "autumn": "Often the warmest, clearest stretch — calm, golden afternoons in the mid-20s, the ocean at its friendliest, and the sundowner fire-weather season to keep an eye on."
+   "winter": "The rainy season: afternoons near 19 °C, nights near 8 °C, and nearly two-thirds of the year’s roughly 510 mm of rain falling from December to February, sometimes in heavy bursts.",
+   "spring": "Afternoons climb from about 20 °C in March to 22 °C in May and nights from about 10 °C to 13 °C as the rain tapers off; spring is also the main season for sundowner winds.",
+   "summer": "Afternoons near 24 °C and nights near 15 °C, with under 3 mm of rain across June, July and August in the grid and only about two nights a year that stay above 20 °C.",
+   "autumn": "September afternoons, near 25 °C, are as warm as August’s; the rains return in October and November, and autumn sundowners, which can push temperatures into the high 30s °C, keep fire weather in play."
   },
-  "travelerFit": "Visitors come for the beaches and the Riviera light, wine country in the Santa Ynez Valley, and Mission-era Spanish architecture.",
-  "residentFit": "It rewards those who want true Mediterranean ease — gardeners, retirees, and remote workers — provided the price of admission fits.",
-  "texture": "Climate-wise about as easy as North America gets; the real things to weigh are some of the country's steepest housing costs, sundowner-driven wildfire, and a long-run drought trend."
+  "travelerFit": "Mission Santa Barbara, the 1929 county courthouse, Stearns Wharf and the beaches are all in the city; the Channel Islands lie across the water by boat from Ventura Harbor or Channel Islands Harbor, and the Santa Ynez Valley wine country lies over the mountains.",
+  "residentFit": "It rewards people who want to garden year-round and live through summers without interior heat, provided they can carry the cost of housing and accept fire-season evacuations and drought years.",
+  "texture": "The weather is the easy part. Housing is scarce and costly, wildfire and post-fire debris flows have killed and displaced residents within the last decade, the waterfront already erodes and floods in high-wave events, and the 1812 and 1925 earthquakes both damaged the town."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Santa Barbara Muni AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Temperature corrected to GHCN-Daily USC00047902 (Santa Barbara, 1.3 km, 30 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "CAL FIRE historical fires",
-    "kind": "oss-data"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Santa Barbara (USC00047902)",
+    "kind": "noaa",
+    "note": "0.4 nights a year at or below 0 °C; 0.4 days at or above 38 °C; annual precipitation about 482 mm; snowfall normal 0.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00047902&format=csv"
    },
    {
-    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
+    "kind": "usda",
+    "note": "Read from the map image: the coast at Santa Barbara is shaded 10b (average extreme minimum 1.7–4.4 °C), with 10a and colder on the slopes behind.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+   },
+   {
+    "label": "Wikipedia — Santa Barbara, California (geography, climate, history, census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Barbara,_California"
+   },
+   {
+    "label": "Wikipedia — Sundowner (wind)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sundowner_(wind)"
+   },
+   {
+    "label": "Wikipedia — 2018 Southern California mudflows",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2018_Southern_California_mudflows"
+   },
+   {
+    "label": "Wikipedia — Thomas Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thomas_Fire"
+   },
+   {
+    "label": "Wikipedia — Jesusita Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jesusita_Fire"
+   },
+   {
+    "label": "Wikipedia — Lake Cachuma",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Cachuma"
+   },
+   {
+    "label": "Wikipedia — Santa Ynez Mountains",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Ynez_Mountains"
+   },
+   {
+    "label": "EPA — What Climate Change Means for California (2016)",
+    "kind": "epa",
+    "note": "Seas likely about 0.3–1.2 m higher in the next century; longer dry spells and more severe, frequent and extensive wildfires expected.",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+   },
+   {
+    "label": "NPS — Channel Islands National Park, directions and transportation",
+    "kind": "other",
+    "url": "https://www.nps.gov/chis/planyourvisit/directions.htm"
+   },
+   {
+    "label": "Wikipedia — 1969 Santa Barbara oil spill",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1969_Santa_Barbara_oil_spill"
+   },
+   {
+    "label": "Wikipedia — Chumash revolt of 1824",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chumash_revolt_of_1824"
+   },
+   {
+    "label": "Wikipedia — Montecito, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Montecito,_California"
+   },
+   {
+    "label": "Wikipedia — Goleta, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Goleta,_California"
+   },
+   {
+    "label": "Wikipedia — Carpinteria, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Carpinteria,_California"
+   },
+   {
+    "label": "Wikipedia — Solvang, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Solvang,_California"
+   },
+   {
+    "label": "Wikipedia — Santa Barbara Botanic Garden",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Barbara_Botanic_Garden"
+   },
+   {
+    "label": "Wikipedia — Santa Barbara County, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Barbara_County,_California"
+   },
+   {
+    "label": "Wikipedia — 2022–2023 California floods",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2022%E2%80%932023_California_floods"
+   },
+   {
+    "label": "Wikipedia — Tomol",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tomol"
+   },
+   {
+    "label": "Wikipedia — Bombardment of Ellwood",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bombardment_of_Ellwood"
+   },
+   {
+    "label": "KEYT — Santa Barbara County 2023 crop and livestock report (2024)",
+    "kind": "other",
+    "url": "https://keyt.com/news/santa-barbara-s-county/2024/06/18/santa-barbara-county-released-2023-agriculture-crop-and-livestock-report-tuesday/"
+   },
+   {
+    "label": "NRCS — Official Series Description, Milpitas series (read via search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MILPITAS.html"
+   },
+   {
+    "label": "City of Santa Barbara — Sea-Level Rise Adaptation Plan program page (read via search result)",
+    "kind": "other",
+    "url": "https://sustainability.santabarbaraca.gov/projects/adaptation-resilience-program/sea-level-rise-adaptation-vulnerability-assessment"
+   },
+   {
+    "label": "City of Santa Barbara — Waterfront Adaptation Plan staff report, June 2026 (read via search result)",
+    "kind": "other",
+    "url": "https://sustainability.santabarbaraca.gov/sites/default/files/2026-06/2026-06-04%20Sustainability%20Council%20Committee%20Waterfront%20Adaptation%20Plan%20Staff%20REport.pdf"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025 with temperature corrected to the downtown Santa Barbara station (GHCN-Daily USC00047902, 1.3 km away, 30 overlapping years), which runs sea-cooled in the afternoon and milder at night than the raw grid; freezing-night and record figures are that station’s own. Sunshine and marine-layer frequency are not measured here. The mechanism (shore orientation, orographic lift, sundowners) is from published descriptions; the Ojai contrast is grid against grid. Hazard levels, scores, soil pH, organic matter and water holding are editorial estimates.",
   "climateChange": {
-   "outlook2050": "Hotter summers, more extreme fire behavior on Santa Ynez flanks, episodic heat domes.",
-   "outlook2100": "Mediterranean character persists but stresses intensify.",
+   "outlook2050": "EPA expects California to keep warming, with longer dry spells that make droughts more severe and higher temperatures that raise the severity, frequency and extent of wildfires. Locally the change so far is small: the grid’s 1996–2025 summer afternoons are about 0.2 °C warmer than its 1991–2020 means. No downscaled projection for the city is used here.",
+   "outlook2100": "EPA expects California seas about 0.3–1.2 m higher within a century; the city’s 2021 sea-level rise plan maps the areas exposed to seas up to about 2 m higher. How the marine layer and sundowner winds will change is not known from the sources consulted.",
    "keyShifts": [
     {
-     "variable": "Fire intensity",
-     "direction": "up"
+     "variable": "Wildfire severity and extent",
+     "direction": "up",
+     "note": "EPA: higher temperatures and drought are likely to increase the severity, frequency and extent of wildfires."
     },
     {
-     "variable": "Heat domes",
-     "direction": "up"
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA: periods without rain are likely to grow longer; Cachuma Lake fell to about 7% of capacity in 2016."
     },
     {
-     "variable": "Precipitation variability",
-     "direction": "up"
+     "variable": "Sea level",
+     "direction": "up",
+     "note": "EPA: seas likely about 0.3–1.2 m higher along California in the next century."
+    },
+    {
+     "variable": "Annual precipitation",
+     "direction": "mixed",
+     "note": "About 5.5% lower in the grid’s 1996–2025 means than in 1991–2020, within a record that swings from under 150 mm to over 1,000 mm a year."
     }
    ],
-   "resilienceNote": "Climate is mild but wildfire on the backing mountains is the key vulnerability."
+   "resilienceNote": "The sea should keep buffering heat better than inland valleys, so the main pressures are fire, the debris flows that follow it, water supply and the shoreline. These hazards are already in the record; the sources consulted do not say how much faster they will grow."
   },
   "deepSections": [
    {
-    "id": "santa-barbara-south-coast",
-    "title": "South-facing coast geometry and the shortest June-gloom season on the central coast",
+    "id": "south-facing-shore",
+    "title": "A south-facing shore under an east–west wall",
     "paragraphs": [
-     "Where the coastline bends east–west, solar geometry favors the urban strip with more direct insolation than north-facing Central Coast neighbors. The Santa Ynez Mountains block interior continental air and wring winter storms, leaving a regime of mild wet winters and dry warm summers.",
-     "Marine layer still intrudes — but retreats faster here than in Santa Monica or San Francisco on many June days, a subtle but decisive tourism and viticulture advantage."
+     "Santa Barbara sits on the longest south-facing section of coastline on the West Coast of the United States outside Alaska. Because the shore runs parallel to the prevailing westerlies, the wind tends to slide along the coast rather than blow straight onto it, and sideshore and light onshore breezes moderate the temperature, giving warmer winters and cooler summers than places farther inland.",
+     "The grid shows how much that matters over a short distance. Downtown, summer afternoons average 24.2 °C and winter nights 8.3 °C, with no frost in an average year and fewer than one day a year above 35 °C. Ojai, an inland valley about 42 km east, averages summer afternoons of 29.6 °C, winter nights of 4.5 °C, about five frost nights and 13 days above 35 °C. The downtown station itself averages 0.4 freezing nights a year over 1991–2020.",
+     "The mountains behind the city are part of the same mechanism. The Santa Ynez Mountains are one of the few entirely east–west ranges in the United States, a fault block uplifted over the last five million years, with La Cumbre Peak, at an elevation of 1,215 m, standing above the city. When winter storms arrive with southerly flow, moist air is pushed up their face and rainfall can exceed that of other coastal towns."
     ]
    },
    {
-    "id": "santa-barbara-montecito-debris",
-    "title": "Santa Ynez fire, chaparral, and post-fire debris-flow hazard",
+    "id": "sundowners",
+    "title": "Sundowners: the evening wind off the mountains",
     "paragraphs": [
-     "Steep chaparral slopes behind the city burned repeatedly in the modern record; intense rain on hydrophobic post-fire soils generates debris flows that reach the urban interface — the Montecito 2018 tragedy is the reference event for coupling wildfire to alluvial-fan hazard.",
-     "Planning and insurance markets here treat burn–rain sequences as predictable, not exceptional."
+     "A sundowner is a gusty northerly offshore wind on the south slopes of the Santa Ynez Mountains, felt from the Gaviota Coast through Goleta, Santa Barbara and Montecito. It blows hardest when the pressure gradient lies across the range, and it typically starts around sunset, as the sea breeze dies and the air over the ridge stabilises. The air heats and dries as it descends to the sea.",
+     "The National Weather Service office in Oxnard recognises three types: a western one, from the north-northwest, that strikes the Gaviota and Refugio coast; an eastern one, from the north-northeast, that strikes Santa Barbara and Montecito; and a hybrid in which both blow on the same evening. Eastern sundowners peak in spring, with a second peak in autumn, when they can precede Santa Ana events by a day or two; unlike multi-day Santa Anas, they usually end after sunrise.",
+     "The fire record follows the wind. A sundowner carried the June 1990 Painted Cave Fire from the mountains across Highway 101 into Hope Ranch; the Jesusita Fire of May 2009 spread fastest in the evenings and nights of its first three days, with 80 km/h winds forecast; and the Tea Fire of November 2008 and the Sherpa Fire of June 2016 were also sundowner fires."
     ]
    },
    {
-    "id": "santa-barbara-channel-upwelling",
-    "title": "Santa Barbara Channel eddies and coastal stratus variability",
+    "id": "fire-then-flood",
+    "title": "Fire, then flood: the Montecito debris flows",
     "paragraphs": [
-     "The Channel’s island archipelago and cyclonic eddies modulate sea-surface temperature and low cloud — enough to shift fog frequency block by block along the mesa versus beach. Avocado and citrus plantings track these micro-scale warm pockets."
+     "The Thomas Fire began on 4 December 2017 in Ventura County and, driven by Santa Ana winds, burned about 114,000 ha across Ventura and Santa Barbara counties before it was contained on 12 January 2018. It stripped the vegetation whose roots held the topsoil on the steep slopes above Montecito, and the area saw its first measurable rain of the season only on 8 January.",
+     "Early on 9 January about 13 mm of rain fell in five minutes. Mud, boulders and trees poured down the creeks into Montecito in flows up to 5 m high and moving at up to 30 km/h; 23 people died, more than 100 homes were destroyed, and a 50 km stretch of US 101 was closed under mud. Warnings arrived too late for many residents, and many in the evacuation zones had stayed home.",
+     "The danger did not end with 2018. When storms hit in January 2023, evacuations were again ordered in Santa Barbara County, Montecito included. Fire strips the vegetation whose roots hold the topsoil on steep slopes, so a large fire in the mountains above the foothills leaves the neighbourhoods below exposed to debris flows when heavy rain follows."
+    ]
+   },
+   {
+    "id": "water-from-a-variable-sky",
+    "title": "Water from a variable sky",
+    "paragraphs": [
+     "Rain in Santa Barbara is a winter event and an unreliable one. The grid averages about 510 mm a year, with almost two-thirds falling from December to February and under 3 mm across the summer, but the city has had years above 1,000 mm, such as 1940–41 and 1997–98, and dry years with less than 150 mm. The longest dry spell of an average year runs to about 160 days.",
+     "Cachuma Lake, behind Bradbury Dam on the Santa Ynez River, began supplying the city through a tunnel cut through the mountains in the 1950s. Its level swings hard: in October 2016, during the 2011–17 drought, it held about 7% of capacity, and the storms of late December 2022 and early January 2023 filled it to 100% for the first time in 12 years. In 1991 voters approved a connection to State water supplies."
     ]
    }
   ]
  },
  "history": {
-  "why": "A south-facing coastal bench under the Santa Ynez Mountains keeps Santa Barbara in a narrow marine band: cool summers by California-interior standards, brief winters, and a sundowner wind when desert air spills over the ridge. The coastline turns east–west here, so the city faces due south with a 1,200 m wall within about 10 km. The Channel is a moat. The mountains are a wall and a fire chimney. Marine-layer presence is shorter-lived than farther north; winter freezes are essentially absent. The thermometer is gentle. The hills are not.",
+  "why": "Santa Barbara’s weather comes from two facts of geography. The shore here runs east–west, so the city faces south across the Santa Barbara Channel and the prevailing westerlies slide along the coast, leaving sideshore and light onshore breezes to temper the heat. Behind the city the Santa Ynez Mountains rise straight from the coastal plain, with several peaks above an elevation of 1,200 m. The sea keeps summer afternoons near 24 °C and winter nights near 8 °C. The mountains lift winter storms and wring extra rain from them, and on some evenings they send the sundowner down their south face, hot and dry, toward the foothill neighbourhoods. The weather is gentle; the ground is steep and flammable.",
   "history": [
-   "On 23 February 1942, as President Roosevelt delivered a fireside chat, a Japanese submarine surfaced off the Ellwood oil field just west of Santa Barbara and fired some sixteen shells at the storage tanks. The damage was trivial, but it was the first enemy attack on the American mainland in the Second World War, and it set off a coast-wide panic. The oil it targeted was nothing new: natural tar seeps had been bubbling onto these beaches for millennia, and the Chumash used that tar to seal the planked canoes — tomols — they paddled across the channel to trade with island villages.",
-   "The Chumash town of Syuxtun stood on this shore when Spanish ships arrived. Sebastián Vizcaíno named the channel for Saint Barbara in December 1602, and in the 1780s Spain built a presidio and the mission later known as the Queen of the Missions. In 1824 Chumash neophytes at Santa Barbara, Santa Inés and La Purísima rose in revolt against mission abuses, holding La Purísima for a month before soldiers retook it. Under Mexico the town became a sleepy hide-trading port, described by Richard Henry Dana in Two Years Before the Mast, and under the United States a health resort and, from 1912 to 1921, the home of the Flying A film studio, one of the biggest silent-movie studios in the world.",
-   "On 29 June 1925 an earthquake flattened much of downtown. Civic leaders led by Pearl Chase seized the chance to rebuild the whole centre in a single Spanish Colonial Revival style — white walls, red tile — and the result, crowned by the 1929 county courthouse, is the look the city now sells. In January 1969 a blowout on Union Oil's Platform A spilled millions of litres of crude into the channel and coated beaches in black, galvanising the environmental movement that led to the first Earth Day. Fire has written the most recent chapters: the Thomas Fire of December 2017 burned the mountains above town, and a month later a downpour on the burn scar sent debris flows through Montecito that killed 23 people."
+   "People have lived on this coast for at least 13,000 years, and at least 25,000 Chumash lived in the region before Spanish contact. Five Chumash villages stood where the city now is, among them Mispu, on the site of Santa Barbara City College; Syukhtun, the large village of the chief Yanonalit, between today’s Bath and Chapala streets; and Amolomol, at the mouth of Mission Creek. Juan Rodríguez Cabrillo sailed through the channel in 1542, and Sebastián Vizcaíno named it for Saint Barbara in 1602. Spanish soldiers built the presidio in 1782, and on 4 December 1786 the Franciscans founded the mission, the tenth in California; Chumash labourers built its dam and aqueduct, and many died of introduced diseases such as smallpox.",
+   "The earthquake of 1812 cracked every building of the mission and the presidio and destroyed a chapel, and the mission church was rebuilt in grander form by 1820. After the missions were secularised in the 1830s, Mexican governors granted the land as ranchos for cattle, the world Richard Henry Dana described in Two Years Before the Mast (1840); the drought of 1863 killed most of the cattle and ended that era. Stearns Wharf was built in 1872, the writer Charles Nordhoff promoted the town as a health resort, and the railroad reached Los Angeles in 1887. Oil came next: in 1896 piers at nearby Summerland carried the world’s first offshore wells, and from 1910 to 1922 the Flying A studio, the world’s largest of the silent era, filmed here.",
+   "At 6:44 a.m. on 29 June 1925 a magnitude 6.3 earthquake damaged much of downtown and killed 13 people. A movement to unify the town in Spanish Colonial style was already under way, and the rebuilding gave Santa Barbara its white walls and red tile, crowned by the county courthouse dedicated in 1929. After the Second World War the population grew fast, and from the 1950s Cachuma Lake water arrived through a tunnel in the mountains. On 28 January 1969 a blowout on Union Oil’s Platform A, about 10 km offshore, fouled the coast from Goleta to Ventura with an estimated 80,000 to 100,000 barrels of crude, the largest spill in US waters at the time. In 1975 the city cut zoning density to cap its population near 85,000."
   ],
-  "deepTitle": "Tar, tile, and fire",
+  "deepTitle": "Canoes, revolt, fire",
   "deep": [
-   "Chumash tomols were among the most sophisticated watercraft in pre-contact North America — planks of driftwood redwood sewn together with plant fibre and caulked with a mix of tar and pine pitch. Crews paddled them across 30 km of open water to Santa Cruz Island, carrying shell bead money, acorns and fish. The craft nearly vanished after the mission era; in 1976 Chumash descendants built a new tomol, and since 2001 an annual crossing to Santa Cruz Island has revived the voyage.",
-   "The Chumash Revolt of 1824 started at Santa Inés after a soldier flogged a young man, spread to La Purísima, where rebels held the mission until March, and reached Santa Barbara, whose residents fled into the hills and across the mountains to the San Joaquin Valley. Some never returned to the missions. The revolt is often skipped in mission-tourism brochures; it was the largest organised resistance to the California mission system.",
-   "The Ellwood shelling was carried out by the submarine I-17 under Commander Kozo Nishino, who reportedly had visited the oil field before the war as a tanker captain. Its military effect was nil — a damaged pump and a pier — but the following night, jittery anti-aircraft gunners in Los Angeles fired some 1,400 shells at nothing in the so-called Battle of Los Angeles.",
-   "Santa Barbara's mild climate comes with a sharp edge. On a few evenings each year, downslope sundowner winds rush off the Santa Ynez Mountains and push fires toward the sea, as they did in the Painted Cave Fire of 1990 and the Jesusita Fire of 2009. After a big burn, the steep, bare slopes can turn a heavy winter storm into a river of mud and boulders. The 2018 Montecito debris flows changed building rules, evacuation planning and insurance across the south coast."
+   "The Chumash plank canoe, the tomol, was built from redwood that had drifted down the coast, or local pine when redwood ran short. Planks split with whalebone or antler wedges were sanded with sharkskin, lashed together through drilled holes and caulked with yop, a boiled mixture of hard tar and pine pitch; a skilled builder could take up to 500 days over one boat. Tomols carried trade between Point Conception, Santa Monica Bay and the Channel Islands. Today Chumash paddlers cross each year from Channel Islands Harbor to Limuw, Santa Cruz Island, a journey of about 28 km.",
+   "In February 1824 the Chumash rose at three missions, Santa Inés, La Purísima and Santa Barbara, in the largest organised resistance of the Spanish and Mexican periods in California. An incident with a soldier at Santa Inés on 21 February set it off early. At Santa Barbara the Chumash took the mission from within without bloodshed, repelled a military attack and withdrew to the hills, where Yokuts allies helped supply them; La Purísima was held until 16 March. A second expedition in June negotiated a return, and by 28 June about 816 of roughly 1,000 people had come back.",
+   "On the evening of 23 February 1942, the day of a Roosevelt radio address, the Japanese submarine I-17 stopped off the Ellwood oil field on the Gaviota Coast west of Santa Barbara and fired its deck gun for about 20 minutes. The shells destroyed a derrick and a pump house and slightly damaged the pier and a catwalk. A popular story holds that its commander, Kozo Nishino, had once loaded oil there as a merchant captain, but he spent his whole career in submarines. The attack, the first shelling of the North American mainland in the war, fed the West Coast invasion scare.",
+   "Fires have shaped the foothills for as long as there are records. The 1964 Coyote Fire burned about 27,000 ha of backcountry and 106 homes; the 1977 Sycamore Fire, smaller but fast, burned 200 homes. The 2009 Jesusita Fire, started by contractors who left hot equipment in dry brush on the Jesusita Trail, burned about 3,530 ha across the front country from Highway 154 to the hills above Montecito, over ground that had burned in 1990 and 2008."
   ]
  },
  "hero": {
   "file": "Mission Santa Barbara - Flickr - brewbooks (cropped).jpg",
-  "alt": "Mission Santa Barbara and its gardens below the Santa Ynez Mountains, California"
+  "alt": "Mission Santa Barbara, California, photographed in August 2011"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Elevation 15 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "Elevation 49 ft (15 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Longest south-facing stretch of the West Coast outside Alaska",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "Situated on a southward-facing section of coastline, the longest such section on the West Coast of the United States excepting Alaska",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Köppen Csb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "Santa Barbara experiences a warm summer Mediterranean climate (Köppen: Csb, Trewartha: Csbl)",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Sheet supports Csb: warmest month mean (25.3 + 15.9)/2 ≈ 20.6 °C, below 22 °C; dry summer",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "warmestMonthHighC 25.3; lowC Aug 15.9; summer precipMm 2.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.biome",
+    "claim": "California chaparral and woodlands ecoregion",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Ynez_Mountains",
+    "quote": "Most of the range lies in the California chaparral and woodlands ecoregion.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Shore parallel to westerlies; sideshore and light onshore breezes moderate temperatures",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "parallel to the predominant westerly winds, sideshore and light onshore breezes moderate temperatures resulting in warmer winters and cooler summers",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Several peaks above 1,200 m; orographic lift with southerly flow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "Local rainfall totals can be enhanced by orographic lift when storms are accompanied by southerly flow pushing moist air over the Santa Ynez mountains",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Peaks exceed 1,200 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "rise dramatically behind the city, with several peaks exceeding 4,000 feet (1,200 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Sundowner air heats and dries as it descends",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sundowner_(wind)",
+    "quote": "the air heats and dries as it descends from the mountains to the sea",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort / experience.seasons.summer",
+    "claim": "Summer afternoons near 24 °C, nights near 15 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 24.2, meanLowC 15.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 19 °C, nights near 8 °C; about 510 mm a year, nearly two-thirds Dec–Feb",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 18.6, meanLowC 8.3, precipMm 327.1; annual precipMm 513",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March about 20 °C to May 22 °C; nights 10 to 13 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 19.8, May 21.7; lowC Mar 9.6, May 12.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September afternoons near 25 °C, as warm as August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Aug 25.3, Sep 25.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "No frost in an average year; under one day above 35 °C; about two nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 0; daysAbove35C 0.6; nightsAbove20C 2.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Wettest five days about 147 mm; longest dry spell about 160 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wettest5DayMm 147.1; longestDrySpellDays 162.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.localContrast",
+    "claim": "Ojai summer afternoons 29.6 °C, winter nights 4.5 °C, 5.3 frost nights, 13 days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Ojai: summer meanHighC 29.6; winter meanLowC 4.5; frostDays 5.3; daysAbove35C 13",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Summer highs +0.2 °C and precipitation −5.5 % versus 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2; annualPrecipDeltaPct -5.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Downtown station 0.4 freezing nights a year (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00047902&format=csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 (days minimum below 32 °F) = 0.4; ANN-TMAX-AVGNDS-GRTH100 = 0.4; ANN-PRCP-NORMAL = 18.98; ANN-SNOW-NORMAL = 0.0",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Sundowners push temperatures into the high 30s °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "downslope winds, locally called “Sundowners”, can raise temperatures into the high 90s °F (high 30s °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record low −7 °C; last accumulating snow January 1949",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "The most recent accumulating snow to fall near sea level was in January 1949",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "USDA 2023 zone 10b on the coast at Santa Barbara",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Southern California; 10b 35 to 40 °F, 1.7 to 4.4 °C (coast shaded 10b)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Second source: Santa Barbara in 2023 zone 10b",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/california/santa-barbara/climate-data",
+    "quote": "Zone 10b : 1.7°C to 4.4°C",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Coastal plain deposits; well-drained brown fine sandy loam of the Milpitas series",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "Soils are mostly well drained brown fine sandy loam of the Milpitas series.",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Milpitas reaction classes",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MILPITAS.html",
+    "quote": "A horizons are medium acid, the B2t horizons run from slightly acid to mildly alkaline, and the C horizons are neutral",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Painted Cave over 500 homes; Tea Fire 210 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "1990 Painted Cave Fire, which incinerated over 500 homes in only several hours, during an intense Sundowner wind event; the November 2008 Tea Fire, which destroyed 210 homes",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Thomas Fire about 1,140 km² in Santa Barbara and Ventura counties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "consumed 281,893 acres (1,140.78 km2) in Santa Barbara and Ventura counties",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Coyote Fire 1964 about 27,000 ha and 106 homes; Sycamore Fire 1977 200 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "the 1964 Coyote Fire, which burned 67,000 acres (270 km2) of backcountry along with 106 homes; the smaller, but quickly moving, Sycamore Fire in 1977, which burned 200 homes",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "January 2023 evacuations incl. Montecito; US 101 closed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2022%E2%80%932023_California_floods",
+    "quote": "Evacuations were issued in January for Ventura County and Santa Barbara counties, including Montecito",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "EF0 tornado at Carpinteria 21 March 2023, about 25 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2022%E2%80%932023_California_floods",
+    "quote": "A waterspout moved ashore as an EF0 tornado in Carpinteria on March 21, inflicting minor damage to trees as well as about 25 homes",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Cachuma about 7.3 % of capacity on 14 October 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Cachuma",
+    "quote": "At this time, the storage volume was only 14,057 acre-feet (17,339,000 m3), approximately 7.3% of capacity.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Cachuma filled to 100 % for the first time in 12 years in the 2022–23 storms",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Cachuma",
+    "quote": "from an average of 33% full to 100% full for the first time in 12 years",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Cachuma swings from spilling to under a tenth of capacity",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Cachuma",
+    "quote": "spilling in some years and receding to less than 10% of capacity in dry years",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought / climateChange",
+    "claim": "EPA: longer dry spells; more severe, frequent and extensive wildfires",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "periods without rain are likely to become longer, making droughts more severe",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "EPA: sea level 1–4 ft (about 0.3–1.2 m) in the next century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Sea level is likely to rise between one and four feet in the next century.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "City plan maps areas vulnerable to up to 6.6 ft (about 2 m) of rise",
+    "verdict": "supported",
+    "sourceUrl": "https://sustainability.santabarbaraca.gov/projects/adaptation-resilience-program/sea-level-rise-adaptation-vulnerability-assessment",
+    "quote": "identifies areas of the City that are vulnerable to up to 6.6 feet of sea-level rise",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "High-wave events already cause erosion and flooding, narrowing East Beach",
+    "verdict": "supported",
+    "sourceUrl": "https://sustainability.santabarbaraca.gov/sites/default/files/2026-06/2026-06-04%20Sustainability%20Council%20Committee%20Waterfront%20Adaptation%20Plan%20Staff%20REport.pdf",
+    "quote": "high-wave events already cause erosion and flooding that regularly affect infrastructure and are steadily narrowing East Beach",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "1812 earthquake cracked every mission and presidio building and destroyed a chapel; tsunami run-up about 2 m at Santa Barbara, larger reports likely exaggerated",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1812_Ventura_earthquake",
+    "quote": "Every building of Mission Santa Barbara and the fort were cracked, and a chapel was destroyed. … compared to 6.7 ft (2.0 m) at Santa Barbara and Ventura. … Wave height reports of 50 ft (15 m) at Gaviota, 30–35 ft (9.1–10.7 m) at Santa Barbara, and over 10 ft (3.0 m) at Ventura are likely exaggerated.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "UCSB cancelled classes over power outages and air quality; air-quality warnings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Fire",
+    "quote": "On December 10, University of California, Santa Barbara cancelled classes, due to power outages and air quality concerns.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "13 mm in five minutes; flows up to 5 m high at up to 30 km/h",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2018_Southern_California_mudflows",
+    "quote": "An estimated 0.5 inches (13 mm) of rain fell within a five-minute period ... debris flows were up to 15 feet (5 m) in height",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "23 deaths; over 100 homes destroyed; 50 km of US 101 closed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2018_Southern_California_mudflows",
+    "quote": "The mudflows destroyed over 100 homes and damaged an additional 300.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Warnings arrived too late; many stayed home",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2018_Southern_California_mudflows",
+    "quote": "Warning messages sent by the National Weather Service and the county government arrived too late to prompt Montecito residents to seek safe areas.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Thomas Fire 4 Dec 2017 – 12 Jan 2018; first measurable rain 8 January",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Fire",
+    "quote": "the first measurable rain for the area fell on January 8, 2018, more than a month into the fire",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Santa Ynez Mountains entirely east–west; uplift since about 5 million years; La Cumbre Peak 1,215 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Ynez_Mountains",
+    "quote": "La Cumbre Peak, 3,985 ft (1,215 m) (above Santa Barbara)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Sundowner onset near sunset; three NWS types; spring peak and autumn secondary peak",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sundowner_(wind)",
+    "quote": "Although Eastern Sundowners are more frequent during spring, a secondary peak is observed during fall, when they may precede Santa Ana events by a day or two",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Painted Cave Fire crossed Highway 101 into Hope Ranch",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sundowner_(wind)",
+    "quote": "A sundowner quickly burned a swath from the mountains through populated areas and across Highway 101 into Hope Ranch during the 1990 Painted Cave Fire.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Jesusita: evening/night spread first three days; 80 km/h winds expected; 8,733 acres; contractors",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jesusita_Fire",
+    "quote": "Intense sundowner winds caused the fire to spread rapidly during evening and nighttime hours during its first three days.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Rain above 1,000 mm in 1940–41 and 1997–98; under 150 mm in dry years; Cachuma tunnel 1950–56; State water 1991",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "in exceptional years (like 1940–1941 and 1997–1998) over 40 inches (1,000 mm) of rain have fallen in a year",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "13,000 years; at least 25,000 Chumash; villages Mispu, Syukhtun, Amolomol",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "At least 25,000 Chumash natives lived in the region prior to Spanish contact. Five Chumash villages flourished in the area.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Cabrillo 1542; Vizcaíno named channel 1602; presidio 1782",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "In 1602, Spanish maritime explorer Sebastián Vizcaíno gave the name “Santa Barbara” to the channel",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo / history.history",
+    "claim": "Mission founded 4 December 1786, tenth mission; rebuilt by 1820; Franciscan church; Archive-Library",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "The Santa Barbara Mission was established on the Feast of Saint Barbara, December 4, 1786. It was the tenth of the California Missions",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Ranchos after 1830s secularisation; Dana 1840; drought of 1863 ended Rancho period",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "the disastrous drought of 1863 ended the Rancho Period, as most of the cattle died",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Stearns Wharf 1872; previously goods rowed ashore",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "The building of Stearns Wharf in 1872 enhanced Santa Barbara’s commercial and tourist accessibility; previously goods and visitors had to transfer from steamboats",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Flying A Studios 1910–1922, world’s largest silent-era studio",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "Santa Barbara housed the world’s largest movie studio during the era of silent film. Flying A Studios",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Summerland 1896 first offshore drilling",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1969_Santa_Barbara_oil_spill",
+    "quote": "the world’s first offshore oil drilling, which took place from piers at the Summerland Oil Field in 1896",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "1925 M6.3 earthquake 29 June, 6:44 a.m., 13 killed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "The magnitude 6.3 earthquake of June 29, 1925 ... damaged much of downtown Santa Barbara and killed 13 people.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Courthouse dedicated 14 August 1929; Mural Room",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "The new Santa Barbara County Courthouse was dedicated on August 14, 1929.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Platform A blowout 28 Jan 1969, 10 km offshore, an estimated 80,000 to 100,000 barrels, largest US spill then",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1969_Santa_Barbara_oil_spill",
+    "quote": "Within a ten-day period, an estimated 80,000 to 100,000 barrels (13,000 to 16,000 m3) … It was the largest oil spill in United States waters at the time.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "1975 density cut for about 85,000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "In 1975, the city reduced density in multiple zones to provide for a built-out population of approximately 85,000",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "2006 six percent could afford median house; commuters; 61.1 % renters in 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "in 2006, only six percent of residents could afford a median-value house",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Santa Barbara 88,665 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "As of the 2020 census, Santa Barbara had a population of 88,665.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Montecito 8,638 (2020), unincorporated, between mountains and sea",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Montecito,_California",
+    "quote": "Population (April 1, 2020) Total 8,638",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Goleta 32,690 (2020), incorporated 2002, S’axpilil north of Goleta Slough",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Goleta,_California",
+    "quote": "One of the largest villages, S’axpilil, was north of the Goleta Slough, not far from the present-day Santa Barbara Airport.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone / thingsToDo",
+    "claim": "Carpinteria 13,264 (2020); tar seeps at Tar Pits Park; Chumash sealed tomols",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Carpinteria,_California",
+    "quote": "Petroleum seeps are still visible along the beach bluffs at Tar Pits Park on the campground beach of Carpinteria State Beach.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Botanic Garden 32 ha, 9.2 km trails, 1806 dam, burned in Jesusita Fire",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara_Botanic_Garden",
+    "quote": "There are approximately 9.2 km (5.7 mi) of hiking trails within the garden.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Island Packers from Ventura Harbor and Channel Islands Harbor year-round; visitor centre in Santa Barbara",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/chis/planyourvisit/directions.htm",
+    "quote": "Public boat transportation is available year-round by the park concessionaire Island Packers. Boats depart from Ventura Harbor and Channel Islands Harbor.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Southern Foxen Canyon trail has many Rhône-style wines",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara_County,_California",
+    "quote": "the southern part also has many Rhone style wines due to the warmer climate",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Strawberries the county’s top crop",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara_County,_California",
+    "quote": "Strawberries are the county’s top crop",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Goleta Valley lemon-growing region",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Goleta,_California",
+    "quote": "The Goleta Valley was a prominent lemon-growing region during the late 19th and early 20th centuries",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "2023 fruit values down, avocados included, mainly January storms",
+    "verdict": "supported",
+    "sourceUrl": "https://keyt.com/news/santa-barbara-s-county/2024/06/18/santa-barbara-county-released-2023-agriculture-crop-and-livestock-report-tuesday/",
+    "quote": "attributed the fruit value decline, from berries to avocados, mainly to the January 2023 storms",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Tomol construction, yop, up to 500 days; 27.7 km crossing to Limuw",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tomol",
+    "quote": "the seams were caulked with ‘yop’, a mixture of hard tar and pine pitch melted and then boiled",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Chumash revolt 1824: largest resistance; Santa Barbara taken without bloodshed; 816 of 1,000 returned by 28 June",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chumash_revolt_of_1824",
+    "quote": "By June 28, approximately 816 out of the original population of 1,000 had returned.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Ellwood shelling 23 Feb 1942; derrick and pump house; Nishino story unlikely; first shelling of North American mainland",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bombardment_of_Ellwood",
+    "quote": "The Japanese shells destroyed a derrick and a pump house, while the Ellwood Pier and a catwalk suffered minor damage.",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file: Mission Santa Barbara, 7 August 2011, CC BY-SA 2.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mission_Santa_Barbara_-_Flickr_-_brewbooks_(cropped).jpg",
+    "quote": "Mission Santa Barbara - Flickr - brewbooks (cropped).jpg ... Date 7 August 2011 ... Creative Commons Attribution-Share Alike 2.0 Generic",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone / nearbyContrasts",
+    "claim": "Distances and bearings (Goleta 10.8 km at 282°, Montecito 6.1 km at 77°, Carpinteria 16.9 km at 98°, Solvang 44.8 km at 296°, Ojai 41.9 km at 86°, Botanic Garden 3.8 km at 344°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "Coordinates 34.417°N 119.700°W; Goleta 34.44056°N 119.81361°W; Montecito 34.433°N 119.633°W (infobox coordinates)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Record high 46 °C in June (1893–present)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "quote": "Normals, extremes 1893-present ... Record high °F (°C) ... 115 (46) [June]",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.soil (texture, phRange, notes)",
+    "was": "Goleta and Concepcion series on south-coast valleys and terraces; pH 6.2–7.4",
+    "now": "Milpitas series fine sandy loam on the coastal plain; pH 5.6–7.8 stated as an editor’s estimate from the series’ reaction classes",
+    "why": "The Santa Barbara page names the Milpitas series for the city; the Goleta/Concepcion descriptions could not be opened, and 6.2–7.4 excluded the medium acid topsoil."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "UC Cooperative Extension 2009 table: about 3,040 ha avocados and 590 ha lemons countywide",
+    "now": "Goleta Valley lemon history and Carpinteria avocado festival, plus 2023 storm losses",
+    "why": "No source for the 2009 acreage figures could be found."
+   },
+   {
+    "field": "place.risks.coastal / climateChange.outlook2100 / experience.texture",
+    "was": "The city’s 2021 plan finds the waterfront, beaches and bluffs already exposed",
+    "now": "The 2021 plan maps areas exposed to seas up to about 2 m higher; a 2026 staff report says high-wave events already erode and flood the waterfront",
+    "why": "The 2021 plan text could not be opened; reworded to what the city’s pages state."
+   },
+   {
+    "field": "profile.deepSections[sundowners]",
+    "was": "NWS Oxnard recognises western and eastern types",
+    "now": "three types, including a hybrid",
+    "why": "Sundowner page: the NWS recognizes three types of Sundowner Winds."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "I-17 surfaced off Ellwood; first shelling of the mainland",
+    "now": "I-17 stopped off Ellwood; first shelling of the North American mainland",
+    "why": "Source says the submarine came to a stop opposite the field and names the North American mainland."
+   },
+   {
+    "field": "profile.deepSections[fire-then-flood][2]",
+    "was": "The sequence is now part of every wet season; raises debris-flow danger for the wet seasons that follow",
+    "now": "The danger did not end with 2018; burned slopes leave neighbourhoods exposed to debris flows when heavy rain follows",
+    "why": "Overstated beyond the sources."
+   },
+   {
+    "field": "profile.citations (NOAA, EPA notes) and keyShifts",
+    "was": "18.98 in; 1–4 ft; no snowfall normal",
+    "now": "about 482 mm; about 0.3–1.2 m; snowfall normal 0",
+    "why": "House rule: metric only; the CSV gives a snowfall normal of 0.0."
+   },
+   {
+    "field": "place.whyDistinct / history.why",
+    "was": "peaks rising above 1,200 m",
+    "now": "peaks above an elevation of 1,200 m",
+    "why": "Unit phrasing with an elevation cue."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.orchard",
+    "claim": "2009 countywide harvested area of avocados (about 3,040 ha) and lemons (about 590 ha)",
+    "why": "Not found in any reachable source or search result."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Goleta and Concepcion series descriptions (terraces within 1.5–3 km of the ocean)",
+    "why": "NRCS series pages not reachable; replaced by the Milpitas series named on the city page."
+   }
+  ]
  }
 }

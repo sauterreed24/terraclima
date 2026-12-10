@@ -636,24 +636,189 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Medford Regional AP",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Ashland station (generated climate record)",
+        "kind": "daymet",
+        "note": "Corrected to GHCN-Daily USC00350304 (ASHLAND, 2.1 km, 34 overlapping years); valley nights colder than the grid.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
-      },
-      {
-        "label": "City of Ashland - municipal services",
+        "label": "Wikipedia — Ashland, Oregon (elevation 594 m from GNIS, 2020 census, climate and history)",
         "kind": "other",
-        "url": "https://www.ashland.or.us/"
+        "note": "Station records: 44.4°C on 29 June 2021, −20°C in December 1972; snowfall about 36 mm a year.",
+        "url": "https://en.wikipedia.org/wiki/Ashland,_Oregon"
       },
       {
-        "label": "City of Ashland - wildfire risk reduction",
+        "label": "EPA — What Climate Change Means for Oregon (EPA 430-F-16-039, August 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon",
+        "kind": "usda",
+        "note": "Ashland shaded 8a; the Medford area on the valley floor 8b.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png"
+      },
+      {
+        "label": "Wikipedia — 2020 Oregon wildfires (Almeda Drive Fire)",
         "kind": "other",
-        "url": "https://ashlandoregon.gov/487/Wildfire-and-Community-Risk-Reduction-Di"
+        "url": "https://en.wikipedia.org/wiki/2020_Oregon_wildfires"
+      },
+      {
+        "label": "Wikipedia — Ashland Creek (watershed, floods, Reeder Reservoir)",
+        "kind": "other",
+        "note": "1974 flood deposited about 99,000 m³ of sediment in Reeder Reservoir.",
+        "url": "https://en.wikipedia.org/wiki/Ashland_Creek"
+      },
+      {
+        "label": "Wikipedia — Oregon Shakespeare Festival",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Oregon_Shakespeare_Festival"
+      },
+      {
+        "label": "Wikipedia — Takelma",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Takelma"
+      },
+      {
+        "label": "Wikipedia — Lithia Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lithia_Park"
+      },
+      {
+        "label": "NPS — Ashland’s Golden Spike",
+        "kind": "other",
+        "url": "https://www.nps.gov/articles/000/ashland-s-golden-spike.htm"
+      },
+      {
+        "label": "Wikipedia — Emigrant Lake (Oregon)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Emigrant_Lake_(Oregon)"
+      },
+      {
+        "label": "Wikipedia — Mount Ashland Ski Area",
+        "kind": "other",
+        "note": "Lodge weather station snowfall 223 in (about 570 cm) a year; the page’s other snowfall figures disagree.",
+        "url": "https://en.wikipedia.org/wiki/Mount_Ashland_Ski_Area"
+      },
+      {
+        "label": "Wikipedia — Rogue Valley AVA",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Rogue_Valley_AVA"
+      },
+      {
+        "label": "Wikipedia — Cascade–Siskiyou National Monument",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cascade%E2%80%93Siskiyou_National_Monument"
+      },
+      {
+        "label": "OSU Extension — Rogue Valley pears (fire blight 1913; pears the largest commodity; search result)",
+        "kind": "academic",
+        "url": "https://extension.oregonstate.edu/node/101061"
+      },
+      {
+        "label": "Associated Press via Washington Times — Oregon Shakespeare Festival may change theater due to smoke (23 July 2019; search result)",
+        "kind": "other",
+        "url": "https://www.washingtontimes.com/news/2019/jul/23/oregon-shakespeare-festival-may-change-theater-due/"
+      },
+      {
+        "label": "Ashland.news — A look back at Ashland’s New Year’s Day flood (search result)",
+        "kind": "other",
+        "url": "https://ashland.news/a-look-back-at-ashlands-new-years-day-flood"
+      },
+      {
+        "label": "City of Ashland — Stiles et al., slope stability analysis poster (search result)",
+        "kind": "other",
+        "url": "https://ashlandoregon.gov/DocumentCenter/View/370/Stiles-et-al-Slope-Stability-Analysis-Poster-PDF"
+      },
+      {
+        "label": "Wikimedia Commons — Lithia Park Ashland November 2019 008.jpg (CC BY-SA 4.0, King of Hearts)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Lithia_Park_Ashland_November_2019_008.jpg"
+      },
+      {
+        "label": "OSU Extension — How the Rogue Valley became famous for pears (search result)",
+        "kind": "academic",
+        "url": "https://extension.oregonstate.edu/crop-production/fruit-trees/how-rogue-valley-became-famous-pears"
+      },
+      {
+        "label": "Wikipedia — Talent, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Talent,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Phoenix, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Phoenix,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Medford, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Rogue Regional Medical Center",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Rogue_Regional_Medical_Center"
+      },
+      {
+        "label": "Wikipedia — Rogue River Wars",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Rogue_River_Wars"
+      },
+      {
+        "label": "Wikipedia — Bear Creek Greenway",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bear_Creek_Greenway"
+      },
+      {
+        "label": "Wikipedia — Mount Ashland (summit coordinates)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Ashland"
+      },
+      {
+        "label": "Oregon Encyclopedia — Angus Bowmer (search result)",
+        "kind": "other",
+        "url": "https://www.oregonencyclopedia.org/articles/bowmer_angus"
+      },
+      {
+        "label": "BroadwayWorld — OSF cancels Green Show for remainder of 2018 (search result)",
+        "kind": "other",
+        "url": "https://www.broadwayworld.com/portland/article/OSF-Cancels-Green-Show-For-Remainder-Of-2018-20180823"
+      },
+      {
+        "label": "City of Ashland — Richter 2011, Sedimentation in the Ashland Watershed (search result)",
+        "kind": "other",
+        "url": "https://www.ashlandoregon.gov/DocumentCenter/View/371/Richter-2011-Sedimentation-in-the-Ashland-Watershed-PDF"
+      },
+      {
+        "label": "USDA NRCS — Tallowbox official soil series description (search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TALLOWBOX.html"
+      },
+      {
+        "label": "Jefferson Public Radio — Ashland heads for water restrictions (5 May 2014; search result)",
+        "kind": "other",
+        "url": "https://www.ijpr.org/environment-energy-and-transportation/2014-05-05/ashland-heads-for-water-restrictions"
+      },
+      {
+        "label": "City of Ashland — water supply document on the TAP intertie (search result)",
+        "kind": "other",
+        "url": "https://www.ashlandoregon.gov/DocumentCenter/View/2569"
+      },
+      {
+        "label": "Plantmaps — Ashland, Oregon climate data (hardiness zone 8a; search result)",
+        "kind": "other",
+        "url": "https://plantmaps.com/en/clim/f/us/oregon/ashland/climate-data"
+      },
+      {
+        "label": "Jefferson Public Radio — What hardiness zone changes mean (3 June 2024; search result)",
+        "kind": "other",
+        "url": "https://www.ijpr.org/show/the-jefferson-exchange/2024-06-03/tue-9-am-what-hardiness-zone-changes-mean-for-plants-and-their-growers"
+      },
+      {
+        "label": "Jefferson Public Radio — Why your March garden should already be growing (6 March 2026; search result)",
+        "kind": "other",
+        "url": "https://www.ijpr.org/podcast/garden-for-life/2026-03-06/why-your-march-garden-should-already-be-growing"
       }
     ],
     "astoria-or": [
@@ -6035,29 +6200,204 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA Climate Normals — Flagstaff Pulliam AP",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Flagstaff Pulliam AP (USW00003103), annual normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Station at an elevation of 2,135 m, about 6 km south-southwest of downtown; annual precipitation 20.52 in (about 521 mm), snowfall 90.1 in (about 229 cm).",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00003103&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
       },
       {
-        "label": "USDA Hardiness Map 2023",
+        "label": "Wikipedia — Flagstaff, Arizona (history, geography, climate table and records, 2020 census, transport)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
+      },
+      {
+        "label": "Wikipedia — San Francisco Peaks (names, life zones, sacred significance, Snowbowl litigation)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/San_Francisco_Peaks"
+      },
+      {
+        "label": "NWS Flagstaff — Schultz Fire burn-scar flooding, 20 July 2010",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/fgz/2010DoneyParkFlooding"
+      },
+      {
+        "label": "NWS Flagstaff — Museum Fire, July 2019",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/fgz/MuseumFire2019"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Arizona (EPA 430-F-16-005, August 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Arizona",
         "kind": "usda",
-        "url": "https://planthardiness.ars.usda.gov/"
+        "note": "Flagstaff shaded mostly 6a, with a 5b patch on the city’s west side.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png"
       },
       {
-        "label": "City of Flagstaff — municipal services",
+        "label": "NPS — Sunset Crater Volcano National Monument, history and culture",
         "kind": "other",
-        "url": "https://www.flagstaff.az.gov/"
+        "url": "https://www.nps.gov/sucr/learn/historyculture/index.htm"
       },
       {
-        "label": "Coconino County — emergency management",
+        "label": "NPS — Walnut Canyon National Monument",
         "kind": "other",
-        "url": "https://www.coconino.az.gov/187/Emergency-Management"
+        "url": "https://www.nps.gov/waca/index.htm"
       },
       {
-        "label": "Arizona Commerce Authority — Coconino County profile",
+        "label": "NPS — Wupatki National Monument, history and culture",
         "kind": "other",
-        "url": "https://www.azcommerce.com/"
+        "url": "https://www.nps.gov/wupa/learn/historyculture/index.htm"
+      },
+      {
+        "label": "USGS — Walk in the footsteps of the Apollo astronauts: a field guide to northern Arizona astronaut training sites",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/publications/walk-footsteps-apollo-astronauts-a-field-guide-northern-arizona-astronaut-training"
+      },
+      {
+        "label": "Wikipedia — Lowell Observatory",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lowell_Observatory"
+      },
+      {
+        "label": "Wikipedia — Andrew Ellicott Douglass",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Andrew_Ellicott_Douglass"
+      },
+      {
+        "label": "Wikipedia — Tunnel Fire (2022)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tunnel_Fire_(2022)"
+      },
+      {
+        "label": "Wikipedia — 2022 Arizona wildfires (Pipeline Fire)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2022_Arizona_wildfires"
+      },
+      {
+        "label": "Wikipedia — Schultz Fire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Schultz_Fire"
+      },
+      {
+        "label": "Wikipedia — Arizona Snowbowl",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Arizona_Snowbowl"
+      },
+      {
+        "label": "Wikipedia — Phoenix, Arizona (Sky Harbor 1991–2020 climate normals, elevation)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Phoenix,_Arizona"
+      },
+      {
+        "label": "Arizona Geological Survey — Post-fire flooding and debris flow impacts, Museum Fire burn scar",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://azgs.arizona.edu/news/post-fire-flooding-and-debris-flow-impacts-museum-fire-burn-scar"
+      },
+      {
+        "label": "University of Arizona Extension, Yavapai County — Freeze damage in fruit crops (2016)",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://cales.arizona.edu/yavapai/anr/hort/byg/archive/freezedamageinfruitcrops2016.html"
+      },
+      {
+        "label": "Wikipedia — Humphreys Peak (elevation, coordinates)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Humphreys_Peak"
+      },
+      {
+        "label": "Wikipedia — Mount Elden",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Elden"
+      },
+      {
+        "label": "NWS Flagstaff — Flagstaff flooding, 17 August 2021",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/fgz/FlagstaffAugust2021"
+      },
+      {
+        "label": "Wikipedia — Doney Park, Arizona",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Doney_Park,_Arizona"
+      },
+      {
+        "label": "Wikipedia — Williams, Arizona",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Williams,_Arizona"
+      },
+      {
+        "label": "Wikipedia — Kachina Village, Arizona",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Kachina_Village,_Arizona"
+      },
+      {
+        "label": "Wikipedia — Fort Valley, Arizona",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fort_Valley,_Arizona"
+      },
+      {
+        "label": "Wikipedia — Munds Park, Arizona",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Munds_Park,_Arizona"
+      },
+      {
+        "label": "Wikipedia — Sedona, Arizona (coordinates)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sedona,_Arizona"
+      },
+      {
+        "label": "Wikipedia — Phantom Ranch (coordinates)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Phantom_Ranch"
+      },
+      {
+        "label": "Duke Nicholas Institute — Flagstaff Watershed Protection Project case study (PDF)",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://nicholasinstitute.duke.edu/sites/default/files/projects/nbs-roadmap/case-studies/CAR13246.pdf"
+      },
+      {
+        "label": "University of Arizona Extension — Fruit tree chilling requirements",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://www.extension.arizona.edu/sites/default/files/2024-10/FruitTreeChillingRequirements.pdf"
+      },
+      {
+        "label": "The Arboretum at Flagstaff — Tips for growing warm season crops",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://thearb.org/tips-for-growing-warm-season-crops/"
+      },
+      {
+        "label": "Flagstaff Business News — Protecting your garden from spring frosts",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.flagstaffbusinessnews.com/protecting-your-garden-from-spring-frosts/"
+      },
+      {
+        "label": "Coconino Master Gardener Association — Gardening column, June 2011",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://coconinomgassociation.blogspot.com/2011/06/gardening-excetera-column-62511.html"
+      },
+      {
+        "label": "High Country Gardener (Coconino Master Gardener) — Manufacturing soil, February 2009",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://highcountrygardener.blogspot.com/2009/02/gardening-101-manufacturing-soil-rev.html"
+      },
+      {
+        "label": "Wikimedia Commons — Flagstaff with San Fransisco Peaks.jpg (CC0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Flagstaff_with_San_Fransisco_Peaks.jpg"
       }
     ],
     "flint-hills-ks": [
@@ -7632,24 +7972,206 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Hood River Experiment Station",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Hood River Experiment Station, OR (USC00354003), annual normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Station at an elevation of 152 m, about 2 km south of town; annual precipitation 30.42 in (about 773 mm), snowfall 17.2 in (about 44 cm).",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00354003&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
       },
       {
-        "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon",
+        "kind": "usda",
+        "note": "Editor’s reading: the Columbia riverfront at Hood River is shaded zone 8a, the valley slopes behind it 7b.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png"
+      },
+      {
+        "label": "US EPA — What Climate Change Means for Oregon (EPA 430-F-16-039, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
+      },
+      {
+        "label": "USGS — Lahars and debris avalanches at Mount Hood, Oregon",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/volcanoes/mount-hood/science/lahars-and-debris-avalanches-mount-hood-oregon"
+      },
+      {
+        "label": "USGS Landslide Hazards Program — Columbia River Gorge landslides (2021 and 2022 debris flows)",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/programs/landslide-hazards/science/columbia-river-gorge-landslides"
+      },
+      {
+        "label": "USDA Forest Service, Mt. Hood National Forest — Grasshopper Fire update, July 2026",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r06/mthood/newsroom/releases/wind-and-heat-create-very-active-fire-day-forest-using-all-available"
+      },
+      {
+        "label": "NWS Western Region Technical Attachment 06-01 (WFO Portland, fog and stratus of 20–21 October 2005) — Troutdale east wind and the Portland–The Dalles pressure gradient",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+        "url": "https://www.weather.gov/media/wrh/online_publications/talite/talite0601.pdf"
       },
       {
-        "label": "City of Hood River - local services",
+        "label": "National Park Service, Minidoka National Historic Site — Hood River Valley",
         "kind": "other",
-        "url": "https://cityofhoodriver.gov/"
+        "url": "https://www.nps.gov/miin/learn/historyculture/hood-river-valley.htm"
       },
       {
-        "label": "Hood River County - emergency management context",
+        "label": "Wikipedia — Hood River, Oregon (climate table, history, transport)",
         "kind": "other",
-        "url": "https://www.hoodriversheriff.com/what-we-do/emergency-management/"
+        "url": "https://en.wikipedia.org/wiki/Hood_River,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Columbia River Gorge (precipitation gradient, gorge wind, vegetation)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Columbia_River_Gorge"
+      },
+      {
+        "label": "Wikipedia — Hood River County, Oregon (settlement, east wind, land ownership)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hood_River_County,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Celilo Falls",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Celilo_Falls"
+      },
+      {
+        "label": "Wikipedia — Cascade Locks, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cascade_Locks,_Oregon"
+      },
+      {
+        "label": "Wikipedia — The Dalles, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/The_Dalles,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Odell, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Odell,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Parkdale, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Parkdale,_Oregon"
+      },
+      {
+        "label": "Wikipedia — White Salmon, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/White_Salmon,_Washington"
+      },
+      {
+        "label": "Wikipedia — Mount Hood",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Hood"
+      },
+      {
+        "label": "Wikipedia — Hood River (Oregon)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hood_River_(Oregon)"
+      },
+      {
+        "label": "Wikipedia — Watlala",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Watlala"
+      },
+      {
+        "label": "Wikipedia — Eagle Creek Fire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Eagle_Creek_Fire"
+      },
+      {
+        "label": "Wikipedia — Columbia Gorge AVA",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Columbia_Gorge_AVA"
+      },
+      {
+        "label": "Wikipedia — Minoru Yasui",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Minoru_Yasui"
+      },
+      {
+        "label": "Wikimedia Commons — Hood River OR - aerial.jpg (Sam Beebe, CC BY 2.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Hood_River_OR_-_aerial.jpg"
+      },
+      {
+        "label": "Oregon State Fire Marshal — Grasshopper Fire update, 17 August 2026",
+        "kind": "other",
+        "url": "https://apps.oregon.gov/oregon-newsroom/OR/OSFM/Posts/Post/grasshopper-817"
+      },
+      {
+        "label": "OPB — Crews make progress on the Rowena Fire, June 2025",
+        "kind": "other",
+        "url": "https://www.opb.org/article/2025/06/16/firefighter-crews-progress-oregon-rowena-ferry-wildfires/"
+      },
+      {
+        "label": "KPTV — Mt. Hood resorts close because of Grasshopper Fire smoke, August 2026",
+        "kind": "other",
+        "url": "https://www.kptv.com/2026/08/04/oregon-wildfires-mt-hood-meadows-under-go-now-evacuations/"
+      },
+      {
+        "label": "ODOT — Interstate 84 open in the Gorge, January 2024",
+        "kind": "other",
+        "url": "https://content.govdelivery.com/accounts/ORDOT/bulletins/3859305"
+      },
+      {
+        "label": "GSA 2008 abstract — November 2006 Eliot Branch lahar, Mount Hood",
+        "kind": "academic",
+        "url": "https://gsa.confex.com/gsa/2008AM/webprogram/Paper151829.html"
+      },
+      {
+        "label": "Travel Oregon — Hood River Fruit Loop",
+        "kind": "other",
+        "url": "https://traveloregon.com/things-to-do/hood-river-fruit-loop"
+      },
+      {
+        "label": "Oregon State Parks — Historic Columbia River Highway State Trail",
+        "kind": "other",
+        "url": "https://stateparks.oregon.gov/park_155.php"
+      },
+      {
+        "label": "Oregon State Archives — Columbia River Highway restoration",
+        "kind": "other",
+        "url": "https://sos.oregon.gov/archives/exhibits/columbia-river-highway/Pages/history-restoration.aspx"
+      },
+      {
+        "label": "OSU Extension, Hood River County — Tree fruit production",
+        "kind": "usda",
+        "url": "https://extension.oregonstate.edu/hoodriver/tree-fruit-production-pest-control"
+      },
+      {
+        "label": "OSU — Mid-Columbia Agricultural Research and Extension Center",
+        "kind": "usda",
+        "url": "https://agsci.oregonstate.edu/mcarec/mid-columbia-agricultural-research-and-extension-center"
+      },
+      {
+        "label": "Columbia Gorge News — Earliest bloom in decades",
+        "kind": "other",
+        "url": "https://www.columbiagorgenews.com/news/earliest-bloom-in-decades/article_ea3ba9a8-5f02-56d2-a413-7f43121ac4ba.html"
+      },
+      {
+        "label": "Oregon Encyclopedia — Frank Hachiya (1920–1945)",
+        "kind": "other",
+        "url": "https://www.oregonencyclopedia.org/articles/hachiya_frank_1920_1945_/"
+      },
+      {
+        "label": "Portland State University, Perspective (summer 1986) — windsurfing in the gorge",
+        "kind": "academic",
+        "url": "https://content.library.pdx.edu/files/PDXScholar/Perspective_Summer_1986/6/"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Hood series",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HOOD.html"
+      },
+      {
+        "label": "PlantMaps — Hood River, Oregon hardiness zone (secondary source)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/oregon/hood-river/climate-data"
       }
     ],
     "houghton-mi": [
@@ -15935,24 +16457,143 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Santa Barbara Muni AP",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Temperature corrected to GHCN-Daily USC00047902 (Santa Barbara, 1.3 km, 30 overlapping years).",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Santa Barbara (USC00047902)",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "0.4 nights a year at or below 0 °C; 0.4 days at or above 38 °C; annual precipitation about 482 mm; snowfall normal 0.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00047902&format=csv"
       },
       {
-        "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
+        "kind": "usda",
+        "note": "Read from the map image: the coast at Santa Barbara is shaded 10b (average extreme minimum 1.7–4.4 °C), with 10a and colder on the slopes behind.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
       },
       {
-        "label": "City of Santa Barbara - local services",
+        "label": "Wikipedia — Santa Barbara, California (geography, climate, history, census)",
         "kind": "other",
-        "url": "https://santabarbaraca.gov/"
+        "url": "https://en.wikipedia.org/wiki/Santa_Barbara,_California"
       },
       {
-        "label": "Santa Barbara County - emergency management context",
+        "label": "Wikipedia — Sundowner (wind)",
         "kind": "other",
-        "url": "https://www.countyofsb.org/520/Office-of-Emergency-Management"
+        "url": "https://en.wikipedia.org/wiki/Sundowner_(wind)"
+      },
+      {
+        "label": "Wikipedia — 2018 Southern California mudflows",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2018_Southern_California_mudflows"
+      },
+      {
+        "label": "Wikipedia — Thomas Fire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Fire"
+      },
+      {
+        "label": "Wikipedia — Jesusita Fire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Jesusita_Fire"
+      },
+      {
+        "label": "Wikipedia — Lake Cachuma",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake_Cachuma"
+      },
+      {
+        "label": "Wikipedia — Santa Ynez Mountains",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Santa_Ynez_Mountains"
+      },
+      {
+        "label": "EPA — What Climate Change Means for California (2016)",
+        "kind": "epa",
+        "note": "Seas likely about 0.3–1.2 m higher in the next century; longer dry spells and more severe, frequent and extensive wildfires expected.",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+      },
+      {
+        "label": "NPS — Channel Islands National Park, directions and transportation",
+        "kind": "other",
+        "url": "https://www.nps.gov/chis/planyourvisit/directions.htm"
+      },
+      {
+        "label": "Wikipedia — 1969 Santa Barbara oil spill",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/1969_Santa_Barbara_oil_spill"
+      },
+      {
+        "label": "Wikipedia — Chumash revolt of 1824",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Chumash_revolt_of_1824"
+      },
+      {
+        "label": "Wikipedia — Montecito, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Montecito,_California"
+      },
+      {
+        "label": "Wikipedia — Goleta, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Goleta,_California"
+      },
+      {
+        "label": "Wikipedia — Carpinteria, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Carpinteria,_California"
+      },
+      {
+        "label": "Wikipedia — Solvang, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Solvang,_California"
+      },
+      {
+        "label": "Wikipedia — Santa Barbara Botanic Garden",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Santa_Barbara_Botanic_Garden"
+      },
+      {
+        "label": "Wikipedia — Santa Barbara County, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Santa_Barbara_County,_California"
+      },
+      {
+        "label": "Wikipedia — 2022–2023 California floods",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2022%E2%80%932023_California_floods"
+      },
+      {
+        "label": "Wikipedia — Tomol",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tomol"
+      },
+      {
+        "label": "Wikipedia — Bombardment of Ellwood",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bombardment_of_Ellwood"
+      },
+      {
+        "label": "KEYT — Santa Barbara County 2023 crop and livestock report (2024)",
+        "kind": "other",
+        "url": "https://keyt.com/news/santa-barbara-s-county/2024/06/18/santa-barbara-county-released-2023-agriculture-crop-and-livestock-report-tuesday/"
+      },
+      {
+        "label": "NRCS — Official Series Description, Milpitas series (read via search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MILPITAS.html"
+      },
+      {
+        "label": "City of Santa Barbara — Sea-Level Rise Adaptation Plan program page (read via search result)",
+        "kind": "other",
+        "url": "https://sustainability.santabarbaraca.gov/projects/adaptation-resilience-program/sea-level-rise-adaptation-vulnerability-assessment"
+      },
+      {
+        "label": "City of Santa Barbara — Waterfront Adaptation Plan staff report, June 2026 (read via search result)",
+        "kind": "other",
+        "url": "https://sustainability.santabarbaraca.gov/sites/default/files/2026-06/2026-06-04%20Sustainability%20Council%20Committee%20Waterfront%20Adaptation%20Plan%20Staff%20REport.pdf"
       }
     ],
     "santa-cruz-felton-ca": [
@@ -16027,24 +16668,193 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Santa Fe County Muni AP",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid cell at an elevation of 2,143 m; station mapping still awaiting review.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
-      },
-      {
-        "label": "City of Santa Fe - municipal services",
+        "label": "Wikipedia — Santa Fe, New Mexico (history, geography, 1991–2020 station normals and extremes)",
         "kind": "other",
-        "url": "https://santafenm.gov/"
+        "note": "Station table: annual precipitation about 325 mm, snowfall about 51 cm, record high 37 °C, record low −31 °C (February).",
+        "url": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico"
       },
       {
-        "label": "City of Santa Fe - water conservation context",
+        "label": "NWS Albuquerque — North American Monsoon highlights",
+        "kind": "noaa",
+        "note": "Average onset around 9 July for the central Rio Grande valley; bursts and breaks; inverse link to winter snowpack.",
+        "url": "https://www.weather.gov/abq/northamericanmonsoon-intro"
+      },
+      {
+        "label": "NWS Albuquerque — North American Monsoon flash floods",
+        "kind": "noaa",
+        "note": "Burn scars as water-repellent as pavement; debris flows; arroyo crossings.",
+        "url": "https://www.weather.gov/abq/northamericanmonsoon-flashfloods"
+      },
+      {
+        "label": "EPA — What Climate Change Means for New Mexico (EPA 430-F-16-033, August 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New Mexico",
+        "kind": "usda",
+        "note": "Santa Fe’s star sits in a small zone 6b patch, with zone 7a to the west and south.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/NM300_HS.png"
+      },
+      {
+        "label": "Wikipedia — Calf Canyon/Hermits Peak Fire (2022)",
         "kind": "other",
-        "url": "https://santafenm.gov/public-utilities/water/water-demand-and-conservation"
+        "url": "https://en.wikipedia.org/wiki/Calf_Canyon/Hermits_Peak_Fire"
+      },
+      {
+        "label": "Wikipedia — Pueblo Revolt",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pueblo_Revolt"
+      },
+      {
+        "label": "Wikipedia — Palace of the Governors",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Palace_of_the_Governors"
+      },
+      {
+        "label": "Wikipedia — Fiestas de Santa Fe",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fiestas_de_Santa_Fe"
+      },
+      {
+        "label": "Wikipedia — Zozobra",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Zozobra"
+      },
+      {
+        "label": "Wikipedia — Dorothy McKibbin",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Dorothy_McKibbin"
+      },
+      {
+        "label": "Wikipedia — Acequia Madre (Santa Fe)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Acequia_Madre_(Santa_Fe)"
+      },
+      {
+        "label": "Wikipedia — Santa Fe Opera",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Santa_Fe_Opera"
+      },
+      {
+        "label": "Wikipedia — Ski Santa Fe",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ski_Santa_Fe"
+      },
+      {
+        "label": "Wikipedia — Tesuque, New Mexico",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tesuque,_New_Mexico"
+      },
+      {
+        "label": "Wikipedia — Eldorado at Santa Fe, New Mexico",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Eldorado_at_Santa_Fe,_New_Mexico"
+      },
+      {
+        "label": "Wikipedia — Agua Fria, New Mexico",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Agua_Fria,_New_Mexico"
+      },
+      {
+        "label": "Wikipedia — Lamy, New Mexico",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lamy,_New_Mexico"
+      },
+      {
+        "label": "NPS — Bandelier National Monument directions",
+        "kind": "other",
+        "url": "https://www.nps.gov/band/planyourvisit/directions.htm"
+      },
+      {
+        "label": "NPS — Pecos National Historical Park directions",
+        "kind": "other",
+        "note": "“25 miles east of Santa Fe” (about 40 km), off Interstate 25.",
+        "url": "https://www.nps.gov/peco/planyourvisit/directions.htm"
+      },
+      {
+        "label": "City of Santa Fe — Buckman Direct Diversion",
+        "kind": "other",
+        "note": "Online since 2011; nearly half the city’s supply; San Juan–Chama allocation 5,230 acre-feet (about 6.5 million m³) a year. Read via search result.",
+        "url": "https://santafenm.gov/public-utilities/water/water-resources-1/buckman-direct-diversion"
+      },
+      {
+        "label": "City of Santa Fe — 2024 Water Annual Report",
+        "kind": "other",
+        "note": "Aquifer levels up about 18 m (City Wellfield) and 155 m (Buckman Wellfield) since 2010. Read via search result.",
+        "url": "https://santafenm.gov/media/files/public_works/SantaFe2024AnnualReport.pdf"
+      },
+      {
+        "label": "USGS — Pre-fire assessment of post-fire debris flow hazards in the Santa Fe Municipal Watershed",
+        "kind": "usgs",
+        "note": "Debris-flow likelihoods above 90% in all but the lowest scenarios; fuel treatments reduce likelihood and volume.",
+        "url": "https://www.usgs.gov/publications/pre-fire-assessment-post-fire-debris-flow-hazards-santa-fe-municipal-watershed"
+      },
+      {
+        "label": "Pre-fire debris-flow assessment, International Journal of Wildland Fire (CSIRO)",
+        "kind": "academic",
+        "note": "McClure reservoir capacity 4.02 million m³; Nichols below it. Read via search result.",
+        "url": "https://publish.csiro.au/wf/wf23065"
+      },
+      {
+        "label": "City of Santa Fe — municipal watershed vegetation document",
+        "kind": "other",
+        "note": "Piñon–juniper dominant up to about 2,225 m. Read via search result.",
+        "url": "https://santafenm.gov/document_center/document/780"
+      },
+      {
+        "label": "Santa Fe Watershed fire-history report (Laboratory of Tree-Ring Research, 2007)",
+        "kind": "academic",
+        "note": "Surface fire in pine and dry mixed conifer for at least 700 years. Read via search result.",
+        "url": "https://www.ltrr.arizona.edu/~ellisqm/outgoing/reports%26publications/SFW_final_rpt12_31_07.pdf"
+      },
+      {
+        "label": "Santa Fe Watershed vegetation recommendations (2008)",
+        "kind": "academic",
+        "note": "Initial thinning in the 7,270-acre (about 2,940 ha) project area temporarily reduced crown-fire risk. Read via search result.",
+        "url": "https://www.ltrr.arizona.edu/~ellisqm/outgoing/sfw/Vegetation%20Recommendations%20Santa%20Fe%20Watershed_EQM_5_12_08.doc"
+      },
+      {
+        "label": "NMSU Circular 701 — Fruit Tree Freeze and Frost Damage and Its Management",
+        "kind": "academic",
+        "note": "Late frost the top challenge; bloom timing; mid-May. Read via search result.",
+        "url": "https://pubs.nmsu.edu/_circulars/CR701/index.html"
+      },
+      {
+        "label": "NMSU Guide H-310 — Fruits and Nuts for New Mexico Orchards",
+        "kind": "academic",
+        "note": "Apricots fruit only occasionally in northern New Mexico. Read via search result.",
+        "url": "https://pubs.nmsu.edu/_h/H310/"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description: Pojoaque",
+        "kind": "usda",
+        "note": "Deep, well-drained calcareous soils; type location Santa Fe County. Read via search result.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/POJOAQUE.html"
+      },
+      {
+        "label": "City of Santa Fe — Trees, Shrubs and Vines for Santa Fe",
+        "kind": "other",
+        "note": "Desert willow, low-to-moderate water use. Read via search result.",
+        "url": "https://santafenm.gov/media/files/public_works/Trees_Shrubs_and_Vines_for_Santa_Fe.pdf"
+      },
+      {
+        "label": "Xerces Society — Santa Fe pollinator kit guidance (2025)",
+        "kind": "other",
+        "note": "Apache plume as a low-water shrub. Read via search result.",
+        "url": "https://xerces.org/sites/default/files/Santa-Fe-Kit-Guidance-2025.pdf"
+      },
+      {
+        "label": "Wikimedia Commons — File:Palace of the Governors.jpg",
+        "kind": "other",
+        "note": "Hero photo; CC BY 2.0; taken 21 September 2014.",
+        "url": "https://commons.wikimedia.org/wiki/File:Palace_of_the_Governors.jpg"
       }
     ],
     "savannah-ga": [
@@ -16630,24 +17440,148 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA Climate Normals — Silver City",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USC00293265 (Fort Bayard 4W) (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
-      },
-      {
-        "label": "Town of Silver City - municipal services",
+        "label": "Wikipedia — Silver City, New Mexico",
         "kind": "other",
-        "url": "https://www.townofsilvercity.org/"
+        "note": "Elevation 1,804 m (GNIS); 2020 population 9,704; 1895 flood and Big Ditch; town-centre temperature records 1901–1964.",
+        "url": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico"
       },
       {
-        "label": "Grant County - emergency management context",
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New Mexico",
+        "kind": "usda",
+        "note": "Silver City shaded zone 7b; the Deming area 8a.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/NM300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for New Mexico (EPA 430-F-16-033, August 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf"
+      },
+      {
+        "label": "NPS — Gila Cliff Dwellings National Monument, directions",
         "kind": "other",
-        "url": "https://grantcountynm.gov/175/Emergency-Management"
+        "note": "44 miles (about 71 km) on NM 15; plan about two hours each way; no cell service beyond Silver City or Mimbres.",
+        "url": "https://www.nps.gov/gicl/planyourvisit/directions.htm"
+      },
+      {
+        "label": "NPS — Gila Cliff Dwellings National Monument, park home page",
+        "kind": "other",
+        "url": "https://www.nps.gov/gicl/index.htm"
+      },
+      {
+        "label": "Wikipedia — Gila Wilderness",
+        "kind": "other",
+        "note": "Designated 3 June 1924; vegetation zones by elevation; Whitewater Baldy 3,321 m.",
+        "url": "https://en.wikipedia.org/wiki/Gila_Wilderness"
+      },
+      {
+        "label": "Wikipedia — North American monsoon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/North_American_monsoon"
+      },
+      {
+        "label": "Wikipedia — Whitewater–Baldy Complex Fire (2012)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Whitewater-Baldy_Complex_Fire"
+      },
+      {
+        "label": "Wikipedia — Black Fire (2022)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Black_Fire_(2022)"
+      },
+      {
+        "label": "USGS — Emergency assessment of post-fire debris-flow hazards",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/programs/landslide-hazards/science/emergency-assessment-post-fire-debris-flow-hazards"
+      },
+      {
+        "label": "Wikipedia — Mimbres culture",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mimbres_culture"
+      },
+      {
+        "label": "Wikipedia — Mangas Coloradas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mangas_Coloradas"
+      },
+      {
+        "label": "Wikipedia — Santa Rita, New Mexico",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Santa_Rita,_New_Mexico"
+      },
+      {
+        "label": "Wikipedia — Chino Mine",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Chino_Mine"
+      },
+      {
+        "label": "Wikipedia — Salt of the Earth (1954 film)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Salt_of_the_Earth_(1954_film)"
+      },
+      {
+        "label": "Wikipedia — Billy the Kid",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Billy_the_Kid"
+      },
+      {
+        "label": "Wikipedia — Pinos Altos, New Mexico",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pinos_Altos,_New_Mexico"
+      },
+      {
+        "label": "Wikipedia — Deming, New Mexico",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Deming,_New_Mexico"
+      },
+      {
+        "label": "Wikipedia — Mimbres Valley AVA",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mimbres_Valley_AVA"
+      },
+      {
+        "label": "Wikipedia — Bayard, New Mexico",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bayard,_New_Mexico"
+      },
+      {
+        "label": "Wikipedia — Hurley, New Mexico",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hurley,_New_Mexico"
+      },
+      {
+        "label": "Wikipedia — Portal, Arizona",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Portal,_Arizona"
+      },
+      {
+        "label": "NMSU Guide H-308 — Why Fruit Trees Fail To Bear",
+        "kind": "other",
+        "url": "https://pubs.nmsu.edu/_h/H308/"
+      },
+      {
+        "label": "NMSU Guide H-310 — Fruits and Nuts for New Mexico Orchards",
+        "kind": "other",
+        "url": "https://pubs.nmsu.edu/_h/H310/"
+      },
+      {
+        "label": "NMSU Newsroom — successful jujube harvest for local growers",
+        "kind": "other",
+        "url": "https://newsroom.nmsu.edu/news/nmsu-researchers-share-how-to-have-successful-jujube-harvest-for-local-growers/s/ef0ec6f1-607d-42f0-a686-b58174f07ae3"
+      },
+      {
+        "label": "Grant County Beat — Town to celebrate 20th anniversary of acquiring Boston Hill",
+        "kind": "other",
+        "url": "https://www.grantcountybeat.com/events-calendars/local-events/53413-town-to-celebrate-20th-anniversary-of-acquiring-boston-hill-on-oct-5-2019"
+      },
+      {
+        "label": "Wikimedia Commons — Overlooking downtown Silver City from Boston Hill (CC BY-SA 4.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Overlooking_downtown_Silver_City_from_Boston_Hill.jpg"
       }
     ],
     "sitka-ak": [

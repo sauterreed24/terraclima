@@ -180,10 +180,10 @@ if (largestEntry && largestEntry.gz > BUDGETS.largestEntryJsGzip) {
 
 // Every chunk an initial script imports statically is first load too: the browser finds it only after
 // parsing the importer (a hidden round trip) unless it is preloaded, and the preload total above would
-// not count it. Count it, and fail on any new one (round 19 review). Two are known and older: the
-// bundler places React's JSX runtime inside atlas-relief and a shared helper inside site-history-index,
-// so both load at start without a preload (IMPROVE.md backlog 0d).
-const KNOWN_HIDDEN_INITIAL = ["atlas-relief", "site-history-index"];
+// not count it. Count it, and fail on any (round 19 review). Round 20 removed the last two (React's
+// JSX runtime had landed in atlas-relief and Vite's preload helper in site-history-index; see the
+// codeSplitting groups in vite.config.ts), so the allowlist is empty.
+const KNOWN_HIDDEN_INITIAL: string[] = [];
 const hiddenInitial: Array<{ href: string; gz: number }> = [];
 {
   const initial = new Set(initialJsHrefs.map(href => resolveAssetPath(href)));

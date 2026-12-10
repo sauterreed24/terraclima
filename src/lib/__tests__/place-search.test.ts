@@ -210,7 +210,11 @@ describe("searchPlaces — concept words stay characteristic", () => {
     const snow = searchPlaces(PLACES, "snow");
     for (const rank of snow.rankByPlace.values()) expect(searchTierOfRank(rank)).toBeLessThanOrEqual(SEARCH_TIER.headline);
     // A term found in one place's deep prose is distinctive and still searchable.
-    expect(rankedIds("bandelier")).toEqual(["los-alamos-pajarito-plateau-nm"]);
+    // (Neighbours may name it too — Santa Fe's directions to Bandelier — so the place whose
+    // own ground it is must lead, and the term must stay rare, not pin an exact list.)
+    const bandelier = rankedIds("bandelier");
+    expect(bandelier[0]).toBe("los-alamos-pajarito-plateau-nm");
+    expect(bandelier.length).toBeLessThanOrEqual(3);
     expect(tierOf(PLACES_BY_ID["los-alamos-pajarito-plateau-nm"]!, "bandelier")).toBe(SEARCH_TIER.prose);
   });
 

@@ -10,23 +10,22 @@
   "name": "Silver City",
   "lat": 32.7701,
   "lon": -108.2803,
-  "elevationM": 1813,
-  "reliefContext": "Mogollon–Gila complex, the northern extension of the Madrean sky-island archipelago.",
-  "biome": "Madrean pine-oak and piñon-juniper woodland",
-  "koppen": "BSk / Csb transition",
+  "elevationM": 1804,
+  "reliefContext": "Silver City sits at an elevation of 1,804 m at the southern foot of the Pinos Altos Range of the Mogollon Mountains, about 5 km east of the Continental Divide, in the valley of San Vicente Arroyo, which drains south to the Mimbres River. The Gila Wilderness lies to the north, where the Mogollons rise to 3,321 m at Whitewater Baldy.",
+  "biome": "Piñon–juniper woodland and grassland in the foothills, with ponderosa pine forest from about 1,980 m and spruce–fir with aspen high in the Gila",
+  "koppen": "BSk",
   "archetypes": [
-   "sky-island-refuge",
-   "monsoon-edge",
-   "high-desert-escape"
+   "high-desert-escape",
+   "monsoon-edge"
   ],
   "drivers": [
    "elevation-lapse-rate",
    "monsoon-lift",
    "orographic-lift"
   ],
-  "summaryShort": "A 'Goldilocks' desert highland: sunny, mild, dry, with reliable monsoon afternoons all summer.",
-  "summaryImmersive": "Silver City is one of the most underappreciated sky-country climates in the American West. At 1800 m on the edge of the Gila Wilderness, it enjoys four genuine seasons in compressed form: cool sunny winters with occasional snow, bright dry springs, monsoonal summers with big afternoon thunderstorms, and golden autumns lasting weeks. Summer highs routinely top out in the high 20s, nights cool to the mid-teens, and the air is dry enough that 30°C feels pleasant rather than oppressive. Walk through town on an August afternoon and you can watch a thunderstorm build over the Pinos Altos Range just north of town while you stay dry in the sun.",
-  "whyDistinct": "Elevation provides ~10°C of cooling relative to the Chihuahuan basin. The Gila–Mogollon uplift intercepts both winter Pacific storms and summer monsoon, producing 440 mm/year — enough for piñon-juniper savanna and, with care, real gardens.",
+  "summaryShort": "An old mining town at an elevation of 1,804 m below the Gila high country, where dry springs give way to July–August monsoon storms that bring two-fifths of its rain.",
+  "summaryImmersive": "In late spring the air in Silver City is thin, bright and very dry, with relative humidity near a fifth in May, and the piñon-and-juniper hills around town look parched because they are: April and May together bring about 17 mm of precipitation. Then, usually in early July, moisture from the North American monsoon reaches southern New Mexico, and July and August deliver about 166 mm, two-fifths of the year’s 417 mm. The town lies at an elevation of 1,804 m at the southern foot of the Pinos Altos Range, and summer afternoons average about 31°C with nights near 16°C. Winters are short on snow, with afternoons near 13°C, nights near −1°C and frost on about 76 nights a year. The Chino copper pit lies about 20 km east; the Gila Wilderness, the first in the world to be designated, begins to the north.",
+  "whyDistinct": "Two things set Silver City apart from the desert basins to its south. The first is height: it sits about 485 m above Deming, and air cools as it rises, so the town should run a few degrees cooler, though no paired measurement was found and that margin is inferred. The second is timing: monsoon moisture from Mexico reaches New Mexico in early July, and the station-corrected record puts two-fifths of the year’s precipitation in July and August, against about 40 mm across April to June. The Mogollon Mountains just north probably help lift that moist air into afternoon storms, but no local study of the effect was found.",
   "climate": {
    "tempHighC": [
     10.9,
@@ -121,7 +120,7 @@
    "diurnalWinterC": 16
   },
   "soil": {
-   "texture": "Gravelly loam on mixed volcanic/sedimentary parent material",
+   "texture": "Gravelly and rocky soils over granite, schist, gneiss and alluvial valley gravels; detailed texture not confirmed from a soil survey",
    "drainage": "good",
    "phRange": [
     6.8,
@@ -131,79 +130,90 @@
     1,
     3
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "The town’s ground mixes granite outcrops downtown with schist, gneiss and the alluvial Mangas Valley gravels. NMSU notes that New Mexico soils are generally alkaline (high pH). No county soil survey was opened for this check, so the pH range of 6.8–7.8, the organic matter and the low water holding are an editor’s estimate; test before planting."
   },
   "growability": {
    "score": 64,
    "hardinessZone": "7b",
    "growsWell": [
-    "Apples",
-    "Peaches",
-    "Grapes",
-    "Piñon",
-    "Lavender",
-    "Native xeriscape",
-    "Chiles"
+    "Jujubes, which bloom weeks after most temperate fruit and avoid late frosts in most years (NMSU)",
+    "Plums of frost-tolerant varieties such as ‘Methley’, ‘Santa Rosa’ and ‘Satsuma’ (NMSU)",
+    "Wine grapes, grown in the Mimbres Valley appellation that runs from Grant County south past Deming",
+    "Native piñon, juniper and drought-tolerant shrubs suited to the dry hills around town"
    ],
    "tricky": [
-    "Humidity-lovers",
-    "Non-irrigated rows"
+    "Apricots and other early bloomers, since NMSU warns that late spring frosts often damage flowers and young fruit and advises a protected spot for apricots",
+    "Blueberries and other acid-loving plants, since NMSU notes that New Mexico soils are generally alkaline",
+    "Anything left unwatered from April to June, when the record gives only about 40 mm of precipitation"
    ],
-   "orchard": "Small-scale orchards succeed with drip irrigation and thermal-belt siting on slopes."
+   "orchard": "NMSU’s fruit guides warn that late spring frosts often damage the flowers and young fruit of New Mexico orchards, that the state’s soils are generally alkaline, and that apricots do better in a protected spot. In the editor’s reading, a Silver City orchard does best with late-blooming varieties, drip irrigation through the dry spring, and trees set on slopes rather than in hollows where cold air may settle.",
+   "homeGarden": "The 2023 USDA map puts Silver City in zone 7b, close to the 8a edge; the coldest night of an average year in the grid record, about −10 °C, falls in the 8a range, so 7b is the safer guide for choosing plants. About 207 frost-free days give a long season, but April to June is very dry, so vegetables need regular watering until the July rains arrive. A soil test is worth doing, since NMSU notes that the state’s soils are generally alkaline."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Two of New Mexico’s largest fires burned in the Gila National Forest: Whitewater–Baldy in 2012, centred about 75 km north-northwest of town, and the Black Fire in 2022, centred about 60 km north-northeast. EPA expects hotter, drier conditions to make wildfires more frequent and severe."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Built without planning for storm runoff, downtown was torn by a flood on the night of 21 July 1895 that cut a channel about 17 m below the old Main Street, now Big Ditch Park. The record’s wettest five days of an average year bring about 59 mm."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The longest dry spell of an average year runs about 62 days, and April–June brings only about 40 mm. EPA expects annual rainfall in New Mexico to be more likely to fall than rise, with longer dry periods and more severe droughts."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The station-corrected record averages about six days a year above 35°C and almost no nights above 20°C; the town-centre record from 1901–1964 peaked at 40.6°C. EPA notes heat waves are becoming more common across the Southwest."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −9.7°C, with frost on about 76 nights; the town-centre station recorded −25°C on 11 January 1962, so cold snaps can still burst pipes."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Large fires in the Gila National Forest in 2012 and 2022 were centred about 60–75 km from town, and EPA notes that wildfire smoke reduces air quality and increases medical visits for breathing and heart problems."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Monsoon thunderstorms bring two-fifths of the year’s rain in July and August, with lightning (both 2012 Whitewater–Baldy fires began from lightning strikes) and flash floods that can roar down dry washes from storms many kilometres away."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No landslide history was found for the town itself, but USGS warns that steep burned slopes can shed debris flows in the first storms after a fire, and in 1957 heavy rain washed boulders and mud into the relocated mining town of Santa Rita."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland on the Continental Divide country of southwest New Mexico; no coastal exposure."
    }
   },
-  "localContrast": [
-   {
-    "radiusKm": 100,
-    "summerHighDeltaC": -7,
-    "note": "vs Deming / Mimbres basin (1300 m)."
-   }
-  ],
   "nearbyContrasts": [
    {
-    "label": "Deming, NM (basin)",
-    "note": "Hotter, drier, less monsoonal reliability."
+    "label": "Deming, NM (Mimbres basin)",
+    "note": "About 76 km southeast of Silver City and at an elevation of 1,320 m, some 485 m lower, out on the broad plain where the Mimbres River sinks from sight. The 2023 USDA map shades it a warmer zone, 8a, than Silver City’s 7b."
+   },
+   {
+    "label": "Pinos Altos, NM",
+    "note": "About 13 km north-northeast, at an elevation of 2,129 m in the Pinos Altos Range, some 325 m higher than Silver City. A gold camp of 1860 named for its tall pines, it is now a small community of summer homes that caters to tourists."
    },
    {
     "label": "Gila Wilderness high country",
-    "note": "Cooler, wetter, true ponderosa forest."
+    "note": "North of town the Mogollons rise to 3,321 m at Whitewater Baldy, with ponderosa pine from about 1,980 m and spruce, fir and aspen above about 2,730 m; heavy winter snow is uncommon only below about 2,100 m."
+   },
+   {
+    "placeId": "portal-az",
+    "label": "Portal, AZ (Chiricahua sky island)",
+    "note": "About 125 km southwest, at an elevation of 1,451 m where Cave Creek leaves the Chiricahua Mountains, a sky-island range, and it shares Silver City’s July–August monsoon peak."
    }
   ],
   "scores": {
@@ -217,170 +227,1107 @@
   "liveSignals": {
    "costPressure": 38,
    "accessFriction": 48,
-   "note": "Silver City has real small-town services and a strong arts base, but specialist care, airport access, smoke season, and water diligence keep it from being frictionless.",
+   "note": "Silver City has a university, a county seat’s services and a commercial airline at Grant County Airport, about 16 km southeast, but NPS warns there is no cell service on the road to the Gila Cliff Dwellings once past Silver City or Mimbres, and the dwellings, about 71 km by road, take about two hours each way. No source comparing local housing costs was opened.",
    "sources": [
     {
-     "label": "Town of Silver City - municipal services",
-     "url": "https://www.townofsilvercity.org/"
+     "label": "Wikipedia — Silver City, New Mexico (transportation, education)",
+     "url": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico"
     },
     {
-     "label": "Grant County - emergency management context",
-     "url": "https://grantcountynm.gov/175/Emergency-Management"
+     "label": "NPS — Gila Cliff Dwellings, directions and travel times",
+     "url": "https://www.nps.gov/gicl/planyourvisit/directions.htm"
     }
    ]
   },
   "settlementsWithinZone": [
    {
     "name": "Silver City",
+    "role": "hub",
+    "population": "9,704 (2020)",
+    "note": "Grant County seat and home of Western New Mexico University, founded in 1870 after silver ore was found at Chloride Flat, on the hill just west of the Bullard brothers’ farm."
+   },
+   {
+    "name": "Bayard",
     "role": "town",
-    "population": "~9,500",
-    "note": "The arts, hospital, college, grocery, and civic-service base for the Gila edge."
+    "population": "2,116 (2020)",
+    "note": "About 14 km east in the Whitewater Creek valley, at an elevation of 1,770 m, on US 180 toward Deming; a mural there recalls the Empire Zinc strike."
+   },
+   {
+    "name": "Hurley",
+    "role": "town",
+    "population": "1,256 (2020)",
+    "note": "About 16 km east-southeast, at an elevation of 1,742 m; the Chino open-pit copper mine and its facilities lie just to the east."
    },
    {
     "name": "Pinos Altos",
     "role": "village",
-    "note": "Cooler upland and forest-edge contrast where fire, snow, and access become more visible."
-   },
-   {
-    "name": "Mimbres",
-    "role": "village",
-    "note": "Agricultural valley reference point for water, monsoon gradients, and hotter basin exposure."
+    "population": "225 (2020)",
+    "note": "About 13 km north-northeast in the Pinos Altos Range, at an elevation of 2,129 m; a gold camp of 1860 that once held thousands and now holds summer homes."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Boston Hill open-space walk",
+    "label": "Boston Hill Open Space trails",
     "kind": "trail",
-    "season": "spring and fall",
-    "note": "A quick read on town-edge sun, wind, mining legacy, and dryland vegetation."
+    "season": "spring and autumn",
+    "note": "Trails over a series of three old mining hills at the southwest edge of town, with overlooks of Silver City; the town bought the land in 1999 and began building the trail system in 2001."
    },
    {
-    "label": "Pinos Altos upland loop",
-    "kind": "vista",
-    "season": "summer",
-    "note": "Shows how quickly elevation changes temperature, forest fuel, and road exposure."
-   },
-   {
-    "label": "Gila Cliff Dwellings day trip",
+    "label": "Big Ditch Park",
     "kind": "historic",
-    "season": "shoulder seasons",
-    "note": "The drive is the climate lesson: canyon heat, forest shade, monsoon roads, and remoteness."
+    "season": "year-round",
+    "note": "A walk along the channel the 1895 flood cut where Main Street used to run; the odd–even numbering on the east side of Bullard Street still follows the old Main Street addresses."
    },
    {
-    "label": "Monsoon drainage check",
-    "kind": "seasonal",
-    "season": "July to September",
-    "note": "Afternoon storms reveal street drainage, arroyos, and neighborhood exposure better than averages."
+    "label": "Gila Cliff Dwellings National Monument",
+    "kind": "historic",
+    "season": "spring and autumn",
+    "note": "Rooms built in caves above Cliff Dweller Creek by Mogollon people in the late 1200s; about 71 km by road on narrow, winding NM 15, so the park advises planning two hours each way. There is no cell service beyond Silver City or Mimbres."
+   },
+   {
+    "label": "Night-sky programs at the Gila Cliff Dwellings",
+    "kind": "stargazing",
+    "season": "summer and autumn",
+    "note": "Park rangers lead evening stargazing beneath the dark skies of the Gila; check the park’s schedule, and expect monsoon clouds on some July and August evenings."
+   },
+   {
+    "label": "The Catwalk",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "A metal walkway clinging to the canyon wall about 3 m above Whitewater Creek near Glenwood on US 180, along the route of water pipelines built from 1893 for a mill that processed ore from the Mogollon mines."
+   },
+   {
+    "label": "Fort Bayard Historic District",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "An army post of 1866 east of town off US 180, later a tuberculosis hospital; a museum run by a preservation society offers tours of the buildings and grounds."
+   },
+   {
+    "label": "Silver City Blues Festival",
+    "kind": "culture",
+    "season": "May",
+    "note": "Presented each May by the Mimbres Region Arts Council, which also runs Pickamania, an acoustic festival, each September."
+   },
+   {
+    "label": "Lake Roberts",
+    "kind": "water",
+    "season": "summer",
+    "note": "A 29 ha lake about 43 km by road north of Silver City on NM 15, near the NM 35 junction; anglers in the area’s lakes and streams fish for trout, catfish and bass."
    }
   ],
   "relocationFit": [
-   "artists",
+   "artists and musicians",
    "retirees",
-   "remote workers",
-   "dry-climate health seekers"
+   "wilderness hikers and riders",
+   "university staff"
   ],
   "travelFit": [
-   "Gila cliff dwellings",
-   "Silver City arts",
-   "hot springs"
+   "Gila Cliff Dwellings",
+   "Gila Wilderness hiking",
+   "historic downtown and arts festivals",
+   "dark skies",
+   "mining history"
   ],
-  "whoWouldLove": "Dry-climate romantics, small-town arts lovers, monsoon enthusiasts.",
-  "whoMightNot": "Those needing humidity; urbanites; humid-summer-garden fans.",
+  "whoWouldLove": "People who want four distinct but mild seasons, a dry spring and a stormy late summer, a walkable historic downtown with an active arts scene, and the Gila Wilderness close by.",
+  "whoMightNot": "Anyone who needs a big airport or specialist medical care close at hand, a reliably green landscape, or a place where smoke from distant wildfires and water limits rarely come up.",
   "confidence": "high"
  },
  "experience": {
-  "feel": "Silver City feels like the desert's most underrated 'just right.' At 1,800 m on the edge of the Gila, elevation files down the heat, the monsoon delivers reliable afternoon storms, and the air stays dry enough that even a 30°C afternoon feels easy.",
+  "feel": "Thin, bright and dry for most of the year. Summer afternoons near 31°C cool to about 16°C at night, winter afternoons near 13°C give way to nights just below freezing, and in July and August afternoon thunderstorms bring two-fifths of the year’s rain.",
   "seasons": {
-   "winter": "Cool, sunny, and four-season-real — afternoons near 11°C, frosty nights a few degrees below freezing, and occasional snow that melts fast under intense high-desert sun.",
-   "spring": "Bright, dry, and windy — afternoons climbing through the teens into the 20s, the fore-monsoon fire-watch season on, and the Gila greening along its creeks.",
-   "summer": "Warm rather than brutal — afternoons near 30°C with low humidity, then the monsoon's big afternoon thunderstorms building against the Mogollons through July and August.",
-   "autumn": "Golden and long — warm days, crisp nights, and weeks of clear, calm weather as the monsoon fades and the cottonwoods turn."
+   "winter": "Afternoons near 13°C and nights near −1°C, with frost on about 76 nights a year and snow on the ground on only about 8 days. December to February brings about 84 mm of precipitation.",
+   "spring": "Afternoons rise from about 18°C in March to 26°C in May and nights from about 2°C to 9°C, while relative humidity drops near a fifth in May. April and May together bring only about 17 mm, so this is the parched season in which the big Gila fires of 2012 and 2022 began.",
+   "summer": "Afternoons near 31°C and nights near 16°C, with about six days a year above 35°C. Monsoon moisture usually arrives in early July, and July and August bring about 166 mm between them, mostly in thunderstorms that can flood dry washes.",
+   "autumn": "Afternoons ease from about 28°C in September to 17°C in November, and nights from about 13°C to 2°C. September still brings about 57 mm as the monsoon fades; October and November are drier."
   },
-  "travelerFit": "Visitors come for the Gila Wilderness and cliff dwellings, a walkable arts-and-mining historic downtown, and dark-sky high country.",
-  "residentFit": "It rewards artists, retirees, and high-desert people who want a mild, sunny, four-season climate well off the beaten path.",
-  "texture": "A gentle sky-country life with real edges: the main things to weigh are wildfire and smoke in the Gila, a long-run drought trend, and a small, remote service base."
+  "travelerFit": "Visitors come for the Gila Cliff Dwellings and Gila Wilderness trails, the Catwalk, a historic downtown with galleries and festivals, Boston Hill’s mining-era trails, and dark night skies.",
+  "residentFit": "It suits artists and musicians, retirees, hikers and riders who want wilderness close by, and people tied to the university or the copper mines, provided they accept a small town far from big-city services.",
+  "texture": "The mountains above town also burn: the dry spring is fire season in the Gila, smoke can drift in, monsoon storms can flash-flood the arroyos, and the copper economy has had layoffs before. Water and wildfire risk deserve a careful look before buying."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA Climate Normals — Silver City",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USC00293265 (Fort Bayard 4W) (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "NM State Climate Office",
-    "kind": "academic"
+    "label": "Wikipedia — Silver City, New Mexico",
+    "kind": "other",
+    "note": "Elevation 1,804 m (GNIS); 2020 population 9,704; 1895 flood and Big Ditch; town-centre temperature records 1901–1964.",
+    "url": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico"
    },
    {
-    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New Mexico",
+    "kind": "usda",
+    "note": "Silver City shaded zone 7b; the Deming area 8a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NM300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for New Mexico (EPA 430-F-16-033, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf"
+   },
+   {
+    "label": "NPS — Gila Cliff Dwellings National Monument, directions",
+    "kind": "other",
+    "note": "44 miles (about 71 km) on NM 15; plan about two hours each way; no cell service beyond Silver City or Mimbres.",
+    "url": "https://www.nps.gov/gicl/planyourvisit/directions.htm"
+   },
+   {
+    "label": "NPS — Gila Cliff Dwellings National Monument, park home page",
+    "kind": "other",
+    "url": "https://www.nps.gov/gicl/index.htm"
+   },
+   {
+    "label": "Wikipedia — Gila Wilderness",
+    "kind": "other",
+    "note": "Designated 3 June 1924; vegetation zones by elevation; Whitewater Baldy 3,321 m.",
+    "url": "https://en.wikipedia.org/wiki/Gila_Wilderness"
+   },
+   {
+    "label": "Wikipedia — North American monsoon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_American_monsoon"
+   },
+   {
+    "label": "Wikipedia — Whitewater–Baldy Complex Fire (2012)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Whitewater-Baldy_Complex_Fire"
+   },
+   {
+    "label": "Wikipedia — Black Fire (2022)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Black_Fire_(2022)"
+   },
+   {
+    "label": "USGS — Emergency assessment of post-fire debris-flow hazards",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/programs/landslide-hazards/science/emergency-assessment-post-fire-debris-flow-hazards"
+   },
+   {
+    "label": "Wikipedia — Mimbres culture",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mimbres_culture"
+   },
+   {
+    "label": "Wikipedia — Mangas Coloradas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mangas_Coloradas"
+   },
+   {
+    "label": "Wikipedia — Santa Rita, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Rita,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Chino Mine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chino_Mine"
+   },
+   {
+    "label": "Wikipedia — Salt of the Earth (1954 film)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Salt_of_the_Earth_(1954_film)"
+   },
+   {
+    "label": "Wikipedia — Billy the Kid",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Billy_the_Kid"
+   },
+   {
+    "label": "Wikipedia — Pinos Altos, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pinos_Altos,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Deming, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Deming,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Mimbres Valley AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mimbres_Valley_AVA"
+   },
+   {
+    "label": "Wikipedia — Bayard, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bayard,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Hurley, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurley,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Portal, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Portal,_Arizona"
+   },
+   {
+    "label": "NMSU Guide H-308 — Why Fruit Trees Fail To Bear",
+    "kind": "other",
+    "url": "https://pubs.nmsu.edu/_h/H308/"
+   },
+   {
+    "label": "NMSU Guide H-310 — Fruits and Nuts for New Mexico Orchards",
+    "kind": "other",
+    "url": "https://pubs.nmsu.edu/_h/H310/"
+   },
+   {
+    "label": "NMSU Newsroom — successful jujube harvest for local growers",
+    "kind": "other",
+    "url": "https://newsroom.nmsu.edu/news/nmsu-researchers-share-how-to-have-successful-jujube-harvest-for-local-growers/s/ef0ec6f1-607d-42f0-a686-b58174f07ae3"
+   },
+   {
+    "label": "Grant County Beat — Town to celebrate 20th anniversary of acquiring Boston Hill",
+    "kind": "other",
+    "url": "https://www.grantcountybeat.com/events-calendars/local-events/53413-town-to-celebrate-20th-anniversary-of-acquiring-boston-hill-on-oct-5-2019"
+   },
+   {
+    "label": "Wikimedia Commons — Overlooking downtown Silver City from Boston Hill (CC BY-SA 4.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Overlooking_downtown_Silver_City_from_Boston_Hill.jpg"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025 with temperature corrected to the Fort Bayard 4W station (GHCN-Daily USC00293265, 5.5 km away, 21 overlapping years), because the raw grid’s nights ran cold; record extremes are from the town-centre station, 1901–1964. That the town runs cooler than Deming and that the Mogollons lift monsoon storms are inferences from terrain, not local measurements. Hazard levels, scores, soil texture, pH and water holding are editorial estimates, and garden advice draws on statewide NMSU guidance rather than a local trial.",
   "climateChange": {
-   "outlook2050": "Warming summers, more erratic monsoon, increased fire risk in the Gila.",
-   "outlook2100": "Major fire regime reset ongoing; monsoon character remains uncertain.",
+   "outlook2050": "EPA reports that most of New Mexico has warmed by at least about 0.5°C over the last century, and that heat waves are becoming more common across the Southwest. It expects more frequent, more severe wildfires and drier soils, because precipitation is unlikely to rise enough to offset faster evaporation. Silver City’s own record shows little change yet against 1991–2020: summer afternoons about 0.2°C warmer and precipitation about 3% lower.",
+   "outlook2100": "Later in the century EPA expects a warmer, drier climate to push the Chihuahuan Desert to higher elevations, with some grassland turning to desert and some forest to grassland, and pests such as bark beetles gaining ground in drought-stressed trees. For a town at the edge of piñon woodland and grassland, that points to a landscape that could look and burn differently.",
    "keyShifts": [
     {
-     "variable": "Fire risk",
-     "direction": "up"
+     "variable": "Wildfire frequency and severity",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of wildfires in New Mexico."
     },
     {
-     "variable": "Drought",
-     "direction": "up"
+     "variable": "Drought and soil moisture",
+     "direction": "up",
+     "note": "EPA: annual rainfall is more likely to decrease than increase, so soils are likely to be drier and dry spells longer."
     },
     {
-     "variable": "Monsoon timing",
-     "direction": "mixed"
+     "variable": "Heat waves",
+     "direction": "up",
+     "note": "EPA notes heat waves are becoming more common across the Southwest; the record still averages only about six days above 35°C."
+    },
+    {
+     "variable": "Desert edge moving upslope",
+     "direction": "up",
+     "note": "EPA expects the Chihuahuan Desert to extend to higher elevations as the climate warms and dries."
     }
    ],
-   "resilienceNote": "Elevation buffers heat but fire is the long-tail risk."
+   "resilienceNote": "In the editor’s reading, elevation will keep Silver City cooler than the basins below, but it does nothing for water or fire: the risks most likely to grow are a longer dry spring, more smoke and burned slopes above the arroyos."
   },
   "deepSections": [
    {
-    "id": "silver-city-mogollon-monsoon",
-    "title": "Mogollon uplift and the North American Monsoon at the Gila’s edge",
+    "id": "silver-city-monsoon-rhythm",
+    "title": "A dry spring and a summer of storms",
     "paragraphs": [
-     "Silver City sits where the Mogollon–Gila highlands intercept moisture surging north from Mexico in July and August. Orographic lifting organizes afternoon storms that can drench one canyon while leaving the Mimbres basin sunlit — the same spatial lottery that defines Sky Island country.",
-     "Spring pre-monsoon is the stress window: hot, dry, and windy — fire weather on the piñon–juniper ecotone before convection returns."
+     "Silver City’s year has two moisture seasons and a long gap between them. Winter storms bring about 84 mm from December to February, though snow lies on the ground on only about 8 days a year. Then the tap shuts: April and May together bring about 17 mm, relative humidity drops near a fifth in May, and the longest dry spell of an average year runs about two months.",
+     "The break comes with the North American monsoon. Rain builds over southern Mexico in late May and early June, spreads north along the western slopes of the Sierra Madre Occidental and usually reaches southern New Mexico and Arizona in early July. In the station-corrected record July and August bring about 166 mm, two-fifths of the year’s 417 mm, and September adds about 57 mm more as the pattern fades.",
+     "Monsoon rain arrives mostly in afternoon thunderstorms, and that matters for anyone living near an arroyo. Dry washes can turn into torrents in minutes, even when no storm is visible overhead, because the rain may have fallen many kilometres upstream. Silver City learned this early: its downtown was laid out without planning for runoff and was gutted by the flood of 1895."
     ]
    },
    {
-    "id": "silver-city-gila-wilderness",
-    "title": "Gila Wilderness vertical climate and backcountry exposure",
+    "id": "silver-city-gila-vertical-zones",
+    "title": "From piñon hills to fir forest in the Gila",
     "paragraphs": [
-     "Within a short drive, elevation climbs into ponderosa and mixed conifer where mean temperatures fall sharply and lightning-ignited fires shape the landscape. Backpackers experience a full Madrean vertical stack in a day — desert scrub at the trailhead to fir forest near the crest.",
-     "That relief is why the town’s climate summary is only a partial guide: gardeners at 1800 m face different frost calendars than campers at 2800 m only kilometres away."
+     "North of town the land climbs into the Gila Wilderness, and the vegetation tracks the climb. Below about 1,980 m, on dry southern slopes and around Silver City itself, piñon and juniper woodland mixes with grassland and desert plants. From there to about 2,730 m stands ponderosa pine forest, and above that spruce, fir and quaking aspen, up to Whitewater Baldy at 3,321 m.",
+     "The Forest Service describes the wilderness climate as “four gentle seasons”, but the details shift with height. Below about 2,100 m the country is open all year and heavy snow is uncommon, while May and June are the hottest and driest months and water is often scarce. The town’s own figures are a guide only to the foothills; the high country is cooler, wetter and snowier.",
+     "That gradient also explains the fire record. Lightning striking forests dried out by spring started both fires that formed the Whitewater–Baldy complex in May 2012, which burned more than 120,000 ha. Ten years later the Black Fire in the Black Range northeast of town grew past it to become the second largest in modern New Mexico history."
     ]
    },
    {
-    "id": "silver-city-mining-water",
-    "title": "Mining legacy, water rights, and community-scale hydrology",
+    "id": "silver-city-water-ground-mining",
+    "title": "Runoff, burned slopes and mining ground",
     "paragraphs": [
-     "Historic copper and silver mining left a scattered footprint of tailings and altered drainages; modern water management balances domestic demand against intermittent streamflow. Elevation buffers heat but does not manufacture water — summer monsoon is welcome, but total annual moisture remains semi-arid.",
-     "For growers, that means drip and timing discipline: the monsoon is a bonus, not a substitute for a deep soil-moisture bank."
+     "The Big Ditch is the clearest lesson in how land use changes floods here. Uncontrolled grazing and deforestation in the hills around the young town increased runoff, and on the night of 21 July 1895 a wall of water tore through the business district, cutting a channel about 17 m below the old level of Main Street. Shops turned their back doors on Bullard Street into front entrances, and the channel is now Big Ditch Park.",
+     "Fire raises the same risk today. USGS research shows that burned ground absorbs less rain, so even modest storms on steep, freshly burned slopes can start flash floods and debris flows, often in the first storm after a fire. In the editor’s reading, homes along arroyos that drain burned forest are the ones to check most carefully when a monsoon season follows a big fire.",
+     "Mining reshaped the ground as well. The Santa Rita copper pit, east of town, grew until the town beside it had to move several times, and soon after a relocation in 1957 heavy rain washed boulders and mud into the new townsite. Copper mining still anchors the local economy and has had its busts: at Chino about 600 of 830 workers were to be laid off from February 2009, and the mine reopened in 2011."
     ]
    }
   ]
  },
  "history": {
-  "why": "Silver City sits where Madrean woodland meets Chihuahuan desert on a bench high enough that nights ease and monsoon storms stack on the Pinos Altos and Mogollon ranges. Elevation near 1,813 m supplies on the order of 10 °C of cooling relative to the basin, and the Gila–Mogollon uplift intercepts both winter Pacific storms and summer monsoon, producing enough rain for piñon-juniper and, with care, real gardens. The elevation is doing the air-conditioning; the mountains are doing the rain. Nearby mines and the Gila headwaters make that geography economic as well as scenic.",
+  "why": "Silver City lies where the piñon-and-juniper foothills of the Mogollon Mountains meet the open grassland running south toward Deming. At an elevation of 1,804 m it gets two seasons of moisture: winter storms that bring about 84 mm from December to February, and the summer monsoon, which brings about 166 mm in July and August alone. Between them lies a dry spring, the season in which the 2012 Whitewater–Baldy fire began. The same mountains held copper, silver and gold, and the rivers draining them made the Gila headwaters worth protecting, so the town grew first from mines and later from the wilderness at its back.",
   "history": [
-   "Somewhere around the year 1000, potters in the Mimbres valley east of today's Silver City began painting bowls unlike anything else in the ancient Americas: black-on-white fish, cranes, bats, rabbits and people, drawn with a geometry and wit that collectors now pay fortunes for. Many were buried with the dead, upside down over the face, with a small hole punched through the bottom. The Mimbres villages faded by the 1100s, and the mountains passed to the Chihenne Apache, whose leader Mangas Coloradas fought the miners who swarmed into Pinos Altos after gold was found in 1860. He was seized under a flag of truce in 1863 and killed in custody.",
-   "Copper came first. In the early 1800s Spanish miners opened the Santa Rita del Cobre workings, reportedly after an Apache showed them the ore, and mule trains carried copper south toward the mint in Mexico City. Silver followed in 1870, and a boomtown spread across the hills. One of its residents was a skinny teenager named Henry McCarty, whose mother died of tuberculosis in town in 1874. The next year he was jailed for a petty theft and escaped up the chimney — his first jailbreak, years before the world knew him as Billy the Kid. The town also learned a harder lesson: after the hillsides were stripped of trees, floods in 1895 and the early 1900s tore Main Street into a gully more than 10 m deep, now a park known as the Big Ditch.",
-   "Grant County became one of the great copper districts of the West. The Chino open pit near Santa Rita grew so large that it eventually swallowed the town of Santa Rita itself, birthplace of Apollo 17 astronaut Harrison Schmitt. In 1950 Mexican-American zinc miners at nearby Hanover struck for equal pay and conditions, and when an injunction barred them from the picket line, their wives took their places; the story became Salt of the Earth, a 1954 film made by blacklisted Hollywood artists and itself blacklisted for years. Meanwhile, in 1924, the forester Aldo Leopold persuaded the Forest Service to set aside the Gila as the world's first designated wilderness area, and Silver City slowly became a gateway for hikers, artists and retirees as well as a mine town."
+   "People of the Mimbres branch of the Mogollon culture farmed the valleys here for centuries; in the Classic Mimbres phase, roughly 1000 to 1130, they painted black-on-white bowls with people, animals and fish, some of them species from the Gulf of California, and often buried a bowl over the face of the dead with a hole punched through its centre. Later the Tchihende (Mimbreño) Apache held the country. Their leader Mangas Coloradas fought the miners who poured into Pinos Altos after gold was found there in 1860, and in January 1863 he came under a flag of truce to meet American soldiers and was killed in custody that night.",
+   "Copper drew the first outsiders. In 1800 an Apache showed a Spanish officer the deposit at Santa Rita del Cobre, about 20 km east of today’s town; a mining settlement followed in 1803, and mule trains carried the copper south to Chihuahua. Silver City itself was founded in the summer of 1870, at a place then called La Ciénega de San Vicente, after silver ore was found at Chloride Flat, on the hill just west of the Bullard brothers’ farm. A teenage Henry McCarty, later known as Billy the Kid, lived here; his mother died of tuberculosis in 1874, and the next year he was jailed for theft and escaped two days later.",
+   "The twentieth century made Grant County a copper district. The Santa Rita mine became the Chino open pit, which grew until the town of Santa Rita, birthplace of the Apollo 17 astronaut Harrison Schmitt, had to move several times. The 1951 strike against the Empire Zinc Company became Salt of the Earth (1954), made by blacklisted filmmakers and produced in New Mexico in 1953; when an injunction barred the strikers from picketing, the film’s women took their husbands’ places. Meanwhile Aldo Leopold’s campaign led to the Gila Wilderness, designated on 3 June 1924 as the world’s first, and New Mexico Normal School, founded in 1893, became Western New Mexico University in 1963."
   ],
   "deepTitle": "Ore and wilderness",
   "deep": [
-   "Mimbres bowls ended up shaping a twentieth-century art market and an ethical argument. Early collectors dug burials for them, and many of the finest pieces were taken from graves without any record. Today archaeologists read the designs as a window into Mimbres life — fish species from the Gulf of California, astronomical events, ceremonial dress — while descendant Pueblo communities ask that the dead and their offerings be left alone.",
-   "Billy the Kid's Silver City years were short but formative. His mother, Catherine Antrim, ran a boarding house before her death and is buried in the town cemetery. After the chimney escape the boy fled to Arizona, killed his first man in a saloon fight near Fort Grant in 1877, and drifted into the Lincoln County War. Silver City still has the site of his family's cabin, the cemetery, and a steady trade in Kid lore that he would hardly recognise.",
-   "The Empire Zinc strike lasted fifteen months and ended with real gains for the miners, but its larger fame came from the film. Director Herbert Biberman and screenwriter Michael Wilson, both blacklisted, shot Salt of the Earth with the actual strikers playing themselves; the production was harassed, its Mexican lead actress Rosaura Revueltas was deported mid-shoot, and projectionists' unions refused to screen it. Rediscovered decades later, it is now preserved in the Library of Congress National Film Registry.",
-   "Leopold's wilderness idea was radical for its time: a piece of land kept roadless so people could travel it for weeks on foot or horseback. The Gila still feels that way, and the Gila Cliff Dwellings, built in the 1280s in shallow caves above a creek, are reached by a winding mountain road that takes far longer than the map suggests. Fire is now as much a part of the Gila as the cliff dwellings; the 2012 Whitewater-Baldy fire was then the largest in New Mexico's history, and smoke seasons are part of life in town."
+   "The Mimbres bowls drew collectors long before archaeologists. Collecting of Mimbres pottery around Silver City is documented as far back as the late 1870s, and in the late nineteenth and early twentieth centuries it was a Sunday picnic pastime; some private collections ended up in the Smithsonian and other museums. Wear marks inside many bowls show they were used in daily life, not made only for burials.",
+   "Fort Bayard, east of town, began in 1866 as an army post to guard the mining camps. It later became an army hospital specialising in tuberculosis, a Veterans Administration hospital in the early 1920s, and from 1965 a state hospital, until a new hospital was built in 2010. A preservation society now runs a museum there and leads tours of the buildings and grounds.",
+   "The Gila Cliff Dwellings were home for only a short time. Mogollon farmers built rooms in caves above Cliff Dweller Creek in the late 1200s, raised children there for one or two generations, and had moved on by about 1300. Most of the walls are original, and some still carry builders’ fingerprints more than 700 years old.",
+   "Downtown, the town’s arts life runs on festivals and old buildings. The Silco Theater, built in 1923, reopened in 2016 as a 156-seat community cinema, and the Mimbres Region Arts Council’s youth mural program has worked with schoolchildren and artists on more than 40 public murals across the region."
   ]
  },
  "hero": {
   "file": "Overlooking downtown Silver City from Boston Hill.jpg",
-  "alt": "Silver City rooftops and hills from Boston Hill in southwest New Mexico"
+  "alt": "Downtown Silver City, New Mexico, seen from Boston Hill"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons about 31 °C, nights near 16 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal summer meanHighC 30.7, meanLowC 15.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 13 °C, nights near −1 °C, about 84 mm Dec–Feb",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal winter meanHighC 13.1, meanLowC −1.1, precipMm 84.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Frost on about 76 nights; snow on the ground on about 8 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 75.8; snowpackDays 7.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July and August about 166 mm, two-fifths of the year’s 417 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Jul 86.9, Aug 79.4; annual 417.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "April and May about 17 mm; relative humidity near a fifth in May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Apr 8, May 8.7; humidityPct May 20.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "About 40 mm from April to June",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Apr 8, May 8.7, Jun 23.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Afternoons about 18 °C in March to 26 °C in May; nights about 2 °C to 9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 17.9, May 26.3; lowC Mar 1.9, May 9.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Afternoons 28 °C in September to 17 °C in November; nights 13 °C to 2 °C; September about 57 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 27.6, Nov 16.8; lowC Sep 13.4, Nov 2.2; precip Sep 56.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About six days a year above 35 °C; almost no nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 6.1; nightsAbove20C 0.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −9.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC: −9.7 °C (1996–2025 mean)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Wettest five days of an average year about 59 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual wettest5DayMm: 59.4 mm (1996–2025 mean)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Longest dry spell of an average year about 62 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longestDrySpellDays: 61.5 days (1996–2025 mean)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 207 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frostFreeDays: 207 days (1996–2025 mean)",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer afternoons about 0.2 °C warmer and precipitation about 3 % lower than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2; annualPrecipDeltaPct −3.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BSk: 417 mm is below the dry threshold (about 430 mm for a 14.5 °C mean with 63 % of rain in Apr–Sep) and above half of it",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 417.4; monthly highs and lows give a mean near 14.5 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Temperature corrected to Fort Bayard 4W, 5.5 km, 21 overlapping years",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Daymet temperature corrected to GHCN-Daily USC00293265 (FT BAYARD 4W, 5.5 km, 21 overlapping years)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Elevation 1,804 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico",
+    "quote": "Elevation 5,919 ft (1,804 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 9,704 (2020); county seat; home of WNMU",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico",
+    "quote": "It is the county seat and the home of Western New Mexico University … As of the 2020 census, the population was 9,704.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Southern foot of the Pinos Altos Range, 5 km east of the Continental Divide, San Vicente Arroyo draining to the Mimbres",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico",
+    "quote": "at the southern foot of the Pinos Altos Range … 3 miles (5 km) east of the Continental Divide, in the valley of San Vicente Arroyo",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Founded summer 1870 at La Ciénega de San Vicente after silver at Chloride Flat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico",
+    "quote": "Silver City was founded in the summer of 1870 … shortly after the discovery of silver ore deposits at Chloride Flat, on the hill just west of the farm",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Flood of 21 July 1895 cut a ditch about 17 m below Main Street; now Big Ditch Park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico",
+    "quote": "During the night of July 21, 1895 … A ditch 55 feet (17 m) lower than the original street level",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Grazing and deforestation raised runoff; Bullard Street back doors became front entrances",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico",
+    "quote": "uncontrolled grazing and deforestation over time in the surrounding area contributed to higher levels of runoff",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Mangas Valley gravels, schist and gneiss; downtown mostly granite outcrops",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico",
+    "quote": "alluvial Mangas Valley gravels. Metamorphic schist and gneiss are also found. The downtown area is mostly made of granite outcrops.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Town-centre record low −25 °C on 11 January 1962; record high 40.6 °C (1901–1964)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico",
+    "quote": "the coldest temperature recorded was −13 °F (−25 °C) on January 11, 1962, and the hottest 105 °F (40.6 °C)",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "New Mexico Normal School 1893, renamed Western New Mexico University 1963",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico",
+    "quote": "In 1893, New Mexico Normal School was established … In 1963, it was renamed Western New Mexico University.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Grant County Airport about 16 km southeast, one commercial airline",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico",
+    "quote": "Grant County Airport … also served by one commercial airline, located 10 miles (16 km) southeast of Silver City.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Catwalk about 3 m above Whitewater Creek near Glenwood, on the route of pipelines built from 1893 for a mill processing Mogollon ore",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Glenwood,_New_Mexico",
+    "quote": "the one-mile Catwalk National Recreation Trail … follows the route of the old pipeline, clinging dramatically to the side of Whitewater Canyon often a dozen feet or more above Whitewater Creek",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7]",
+    "claim": "Lake Roberts, 72 acres, about 43 km north on NM 15 near NM 35",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico",
+    "quote": "Lake Roberts covers 72-acre … about 27 miles (43 km) north of Silver City on NM 15 near the NM 35 junction.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Fort Bayard 1866; TB hospital; VA early 1920s; state 1965; vacated 2010; museum tours",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico",
+    "quote": "established in 1866 … specializing in the treatment of tuberculosis … sold to the State of New Mexico in 1965 … newer hospital in 2010",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Blues Festival each May and Pickamania each September by MRAC",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico",
+    "quote": "MRAC presents the Silver City Blues Festival each May and Pickamania … each September",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Silco Theater 1923, reopened 2016 with 156 seats; over 40 youth murals",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico",
+    "quote": "The Silco Theater, built in 1923, was renovated and re-opened on February 26, 2016, as a 156-seat community movie house.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Mimbres pottery collecting since the late 1870s; Sunday picnics; Smithsonian",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico",
+    "quote": "Collecting of Mimbres pottery by landowners and others is documented as far back as the late 1870s.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Henry McCarty arrested for theft in Silver City in 1875",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_City,_New_Mexico",
+    "quote": "In 1875, Whitehill became the first lawman to arrest Billy the Kid … both times for theft in Silver City",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Gila Wilderness designated the world’s first on 3 June 1924",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gila_Wilderness",
+    "quote": "Gila Wilderness was designated the world’s first wilderness area on June 3, 1924.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Whitewater Baldy 3,321 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gila_Wilderness",
+    "quote": "Whitewater Baldy at 10,895 ft (3,321 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Piñon–juniper below about 1,980 m; ponderosa to about 2,730 m; spruce–fir and aspen above",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gila_Wilderness",
+    "quote": "spruce-fir and quaking aspen forest above 9,000 feet (2,732 m), ponderosa pine forest between 6,500 feet (1,981) and 9,000",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Forest Service: “four gentle seasons”; below about 2,100 m heavy snow uncommon; May–June hottest and driest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gila_Wilderness",
+    "quote": "The U.S. Forest Service describes the climate … as “four gentle seasons”. The lower elevations below 7,000 feet (2,100 m) are accessible all year",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Aldo Leopold’s campaign led to the 1924 designation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gila_Wilderness",
+    "quote": "In 1922, Aldo Leopold … proposed that the headwaters area of the Gila River should be preserved",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Monsoon usually reaches southern New Mexico in early July",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_American_monsoon",
+    "quote": "spreads along the western slopes of the Sierra Madre Occidental, reaching New Mexico and southeast Arizona in early July.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Dry washes can flood from storms far away",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_American_monsoon",
+    "quote": "Dry washes can become raging rivers in an instant, even when no storms are visible",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Whitewater–Baldy 2012, lightning, about 120,500 ha, centred about 75 km NNW",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Whitewater-Baldy_Complex_Fire",
+    "quote": "both from lightning strikes … burned more than 297,845 acres (… 120,534 ha); coordinates 33.345°N 108.71°W",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Black Fire 2022 in the northern Black Range northeast of Silver City, centred about 62 km NNE; second largest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Fire_(2022)",
+    "quote": "burned in the northern Black Range … Northeast of Silver City … second largest fire in modern New Mexico history",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Both fires began in May (9 May 2012; 13 May 2022)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Fire_(2022)",
+    "quote": "The Black fire started on May 13",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Most of NM warmed at least 1 °F; heat waves more common; rainfall more likely to decrease",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+    "quote": "Most of the state has warmed at least one degree (F) in the last century … heat waves are becoming more common",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Wildfire smoke reduces air quality and increases medical visits",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+    "quote": "Wildfire smoke can reduce air quality and increase medical visits for chest pains, respiratory problems, and heart problems.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Chihuahuan Desert to higher elevations; some forests to desert or grassland; bark beetles",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+    "quote": "would generally extend the Chihuahuan desert to higher elevations … some forests may change to desert or grassland.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "44 miles (about 71 km) on NM 15; plan two hours each way; no cell service past Silver City or Mimbres",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/gicl/planyourvisit/directions.htm",
+    "quote": "only 44 miles north of Silver City on New Mexico Highway 15 … no cell service or internet once you leave Silver City or Mimbres",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Built late 1200s; one or two generations; moved on by about 1300; fingerprints over 700 years old",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/gicl/index.htm",
+    "quote": "raised children in the cliff dwellings for one or two generations. By approximately 1300, the Mogollon had moved on",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Ranger stargazing programs under the dark skies of the Gila",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/gicl/index.htm",
+    "quote": "Join park rangers beneath the dark skies of the Gila for an evening of stargazing",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Burned slopes shed debris flows, often in the first storm after a fire",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/programs/landslide-hazards/science/emergency-assessment-post-fire-debris-flow-hazards",
+    "quote": "even modest rainstorms can trigger dangerous flash floods and debris flows in steep burned areas",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Classic Mimbres phase about 1000–1130; Gulf of California fish; kill-hole bowls over the face",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mimbres_culture",
+    "quote": "Bowls with kill holes have been commonly found covering the face of the interred person.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Wear marks show bowls were used, not only burial items",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mimbres_culture",
+    "quote": "Wear marks on the insides of bowls show they were actually used, not just produced as burial items.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Mangas Coloradas came under a flag of truce in January 1863 and was killed that night",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mangas_Coloradas",
+    "quote": "Mangas arrived under a flag of truce … That night, Mangas was tortured, shot, and killed",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "An Apache showed a Spanish officer the Santa Rita deposit in 1800; mule trains to Chihuahua",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chino_Mine",
+    "quote": "An Apache Indian showed Spanish officer Lt. Colonel Jose Manuel Carrasco the site of the Chino mine in 1800.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Chino layoffs from February 2009; reopened 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chino_Mine",
+    "quote": "About 600 people from the work force of 830 would be laid off beginning about Feb. 13, 2009. The mine reopened in 2011.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "After Santa Rita relocated in 1957, heavy rain washed boulders and mud into the townsite",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Rita,_New_Mexico",
+    "quote": "Shortly after the town relocated in 1957, heavy rains washed boulders and mud into the new townsite.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Santa Rita founded 1803, about 20 km east (straight line from coordinates); Harrison Schmitt",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Rita,_New_Mexico",
+    "quote": "it was not until 1803 that Franscisco Manuel Elguea … founded the town of Santa Rita",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Salt of the Earth: 1951 Empire Zinc strike, blacklisted makers, wives picket after injunction, produced 1953",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salt_of_the_Earth_(1954_film)",
+    "quote": "based on the 1951 strike against the Empire Zinc Company in Grant County … production in New Mexico in 1953",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "McCarty’s mother died of tuberculosis in 1874; jailed 1875 and escaped two days later",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Billy_the_Kid",
+    "quote": "McCarty was charged with theft and was jailed. He escaped two days later and became a fugitive",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Pinos Altos 2,129 m, gold 1860, tall pines, summer homes, 225 (2020), about 13 km NNE",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pinos_Altos,_New_Mexico",
+    "quote": "formed in 1860 following the discovery of gold … took the Spanish name Pinos Altos, meaning tall pines",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Deming 1,320 m, about 76 km southeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Deming,_New_Mexico",
+    "quote": "Elevation 4,331 ft (1,320 m); coordinates 32.25139°N 107.75°W",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Mimbres River sinks from sight northeast of Deming; AVA runs from Grant County past Deming",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mimbres_Valley_AVA",
+    "quote": "The course of the river winds around scattered foothill areas until it sinks from sight northeast of Deming",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Bayard 2,116 (2020), 1,770 m, Whitewater Creek valley, US 180 to Deming, Empire Zinc mural",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bayard,_New_Mexico",
+    "quote": "The city is in the valley of Whitewater Creek, a seasonal south-flowing tributary of the Mimbres River.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Hurley 1,256 (2020), 1,742 m; Chino Mine just to the east",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurley,_New_Mexico",
+    "quote": "The large, open pit Chino Mine and its related facilities lie just to the east of Hurley.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[3]",
+    "claim": "Portal 1,451 m at the mouth of Cave Creek Canyon, Chiricahuas; July–August precipitation peak",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Portal,_Arizona",
+    "quote": "at the mouth of Cave Creek Canyon on the east side of the Chiricahua Mountains; precipitation Jul 98 mm, Aug 110 mm",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "2023 USDA zone 7b for Silver City; Deming 8a",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NM300_HS.png",
+    "quote": "Silver City dot sits in the 7b (5 to 10 °F) colour; Deming in 8a (10 to 15 °F)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Late spring frosts often damage flowers and young fruit; NM soils generally alkaline",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.nmsu.edu/_h/H308/",
+    "quote": "Flowers and young fruit are often damaged by late spring frosts … soils in New Mexico are generally alkaline",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Jujubes bloom weeks after temperate fruit and avoid late frosts in most years",
+    "verdict": "supported",
+    "sourceUrl": "https://newsroom.nmsu.edu/news/nmsu-researchers-share-how-to-have-successful-jujube-harvest-for-local-growers/s/ef0ec6f1-607d-42f0-a686-b58174f07ae3",
+    "quote": "bloom four to six weeks after most temperate fruits. They can avoid late frosts in most years",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Methley, Santa Rosa and Satsuma plums more frost-tolerant",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.nmsu.edu/_h/H310/",
+    "quote": "‘Methley’ is self-fruiting and more frost-tolerant than most varieties … ‘Santa Rosa’ and ‘Satsuma’",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Boston Hill: three mining hills; town bought the land in 1999",
+    "verdict": "supported",
+    "sourceUrl": "https://www.grantcountybeat.com/events-calendars/local-events/53413-town-to-celebrate-20th-anniversary-of-acquiring-boston-hill-on-oct-5-2019",
+    "quote": "Silver City purchased Boston Hill in 1999 and, in 2001, began construction of the Boston Hill Open Space Trail System",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file: downtown Silver City, New Mexico from Boston Hill; CC BY-SA 4.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Overlooking_downtown_Silver_City_from_Boston_Hill.jpg",
+    "quote": "English: Overlooking downtown Silver City, New Mexico from Boston Hill … CC BY-SA 4.0",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "Copper pits lie to the east;",
+    "now": "The Chino copper pit lies about 20 km east;",
+    "why": "Only the Chino pit lies east (Tyrone is not east); straight-line distance from coordinates is about 20 km at 83°."
+   },
+   {
+    "field": "experience.feel",
+    "was": "in July and August afternoon thunderstorms bring most of the year’s rain",
+    "now": "in July and August afternoon thunderstorms bring two-fifths of the year’s rain",
+    "why": "Datasheet: July–August 166 mm of 417 mm is 40 %, not most."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "so this is the parched season when the big Gila fires of 2012 and 2022 burned",
+    "now": "so this is the parched season in which the big Gila fires of 2012 and 2022 began",
+    "why": "Whitewater–Baldy began 9 May 2012 and the Black Fire 13 May 2022, but both burned on into June–July."
+   },
+   {
+    "field": "experience.texture",
+    "was": "The same mountains that bring the summer rain also burn",
+    "now": "The mountains above town also burn",
+    "why": "That the mountains bring the summer rain is an inference, not a measured fact."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Jujubes, whose late leafing lets them miss late spring frosts in most years (NMSU) | Alkaline-tolerant fruit and nut trees such as pistachios, given irrigation (NMSU) | Wine grapes, grown in the Mimbres Valley appellation that runs south from Grant County toward Deming | Native piñon, juniper and drought-tolerant shrubs suited to the dry hills around town",
+    "now": "Jujubes, which bloom weeks after most temperate fruit and avoid late frosts in most years (NMSU) | Plums of frost-tolerant varieties such as ‘Methley’, ‘Santa Rosa’ and ‘Satsuma’ (NMSU) | Wine grapes, grown in the Mimbres Valley appellation that runs from Grant County south past Deming | Native piñon, juniper and drought-tolerant shrubs suited to the dry hills around town",
+    "why": "Pistachio alkaline-tolerance claim not found in any NMSU text reached; jujube wording matched to NMSU; AVA extends past Deming to the border."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "Apricots, cherries and early-blooming plums, whose flowers late spring frosts often kill in New Mexico (NMSU) | Blueberries and other acid-soil plants, which turn chlorotic and die in unamended alkaline soil (NMSU)",
+    "now": "Apricots and other early bloomers, since NMSU warns that late spring frosts often damage flowers and young fruit and advises a protected spot for apricots | Blueberries and other acid-loving plants, since NMSU notes that New Mexico soils are generally alkaline",
+    "why": "Cherries and the blueberry chlorosis claim were not found in NMSU text reached; reworded to what NMSU guides H-308/H-310 state."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "NMSU’s statewide orchard guide warns that late spring frosts often injure the blossoms and young fruit of apricots, cherries and early plums, and that alkaline soil suits some trees better than others. In the editor’s reading, a Silver City orchard does best with late-blooming varieties, drip irrigation through the dry spring, and trees set on slopes rather than in hollows where cold air may settle.",
+    "now": "NMSU’s fruit guides warn that late spring frosts often damage the flowers and young fruit of New Mexico orchards, that the state’s soils are generally alkaline, and that apricots do better in a protected spot. In the editor’s reading, a Silver City orchard does best with late-blooming varieties, drip irrigation through the dry spring, and trees set on slopes rather than in hollows where cold air may settle.",
+    "why": "Cherry and early-plum specifics and the alkaline-suitability wording were not found in NMSU text reached."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "NMSU recommends a soil test, since alkaline soil can starve plants of iron and zinc.",
+    "now": "A soil test is worth doing, since NMSU notes that the state’s soils are generally alkaline.",
+    "why": "Iron and zinc lock-up claim from circular CR457 could not be opened; kept only what NMSU H-308 states."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "NMSU notes that most New Mexico soils tend to be alkaline, which can lock up phosphorus, iron and zinc.",
+    "now": "NMSU notes that New Mexico soils are generally alkaline (high pH).",
+    "why": "Nutrient lock-up wording came from an unopened circular; softened to the NMSU statement found."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "it is now a small community of summer homes in forest country.",
+    "now": "it is now a small community of summer homes that caters to tourists.",
+    "why": "Wikipedia says the tall trees were cut down as the town grew; “forest country” unsupported."
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "was": "an isolated range above desert grassland that shares",
+    "now": "a sky-island range, and it shares",
+    "why": "“Above desert grassland” not confirmed on a page read; Portal page confirms Cave Creek Canyon, the Chiricahuas and a July–August precipitation peak."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "but the Gila beyond town has no cell service, and the Gila Cliff Dwellings, about 71 km by road, take about two hours each way.",
+    "now": "but NPS warns there is no cell service on the road to the Gila Cliff Dwellings once past Silver City or Mimbres, and the dwellings, about 71 km by road, take about two hours each way.",
+    "why": "NPS statement is about the route beyond Silver City or Mimbres, not the whole Gila."
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "was": "after silver was found at Chloride Flat on the hill just west of town.",
+    "now": "after silver ore was found at Chloride Flat, on the hill just west of the Bullard brothers’ farm.",
+    "why": "Wikipedia places Chloride Flat west of the Bullard farm, not of the present town."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "Rocky trails over three reclaimed mining hills overlooking town, past collapsed mines and ravines left by prospectors; the town began buying the land in 1999.",
+    "now": "Trails over a series of three old mining hills at the southwest edge of town, with overlooks of Silver City; the town bought the land in 1999 and began building the trail system in 2001.",
+    "why": "“Reclaimed”, “collapsed mines and ravines left by prospectors” not supported; town documents describe three hills, purchase 1999, trail building from 2001."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "the buildings on Bullard Street still carry addresses from when their fronts faced Main.",
+    "now": "the odd–even numbering on the east side of Bullard Street still follows the old Main Street addresses.",
+    "why": "Matched to Wikipedia, which says only the east side of Bullard keeps the reversed addressing."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "Rooms built in five caves by Mogollon people",
+    "now": "Rooms built in caves above Cliff Dweller Creek by Mogollon people",
+    "why": "Number of caves not stated on the NPS pages read."
+   },
+   {
+    "field": "place.thingsToDo[7].note",
+    "was": "A small lake about 43 km by road north of Silver City on NM 15, near the NM 35 junction, with trout and bass fishing.",
+    "now": "A 29 ha lake about 43 km by road north of Silver City on NM 15, near the NM 35 junction; anglers in the area’s lakes and streams fish for trout, catfish and bass.",
+    "why": "Wikipedia gives 72 acres (about 29 ha) and lists the fish for the area’s lakes generally, not Lake Roberts alone; straight-line distance is about 31 km, so 43 km is kept as a road figure."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "Rain spreads north along the western slopes of the Sierra Madre Occidental in late May and June",
+    "now": "Rain builds over southern Mexico in late May and early June, spreads north along the western slopes of the Sierra Madre Occidental",
+    "why": "Matched to the Wikipedia monsoon timeline."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "Uncontrolled grazing and logging",
+    "now": "Uncontrolled grazing and deforestation",
+    "why": "Wikipedia says deforestation; logging as the cause is not stated."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "Copper from the Chino and Tyrone mines still anchors the local economy, which has seen layoffs when prices fall, as in 2009.",
+    "now": "Copper mining still anchors the local economy and has had its busts: at Chino about 600 of 830 workers were to be laid off from February 2009, and the mine reopened in 2011.",
+    "why": "Tyrone and the price link were not in any page read; Chino Mine page gives the 2009 layoffs and 2011 reopening."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "Tchihende (Chihenne)",
+    "now": "Tchihende (Mimbreño)",
+    "why": "Name as given on the Mangas Coloradas page."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Chloride Flat just west of town",
+    "now": "Chloride Flat, on the hill just west of the Bullard brothers’ farm",
+    "why": "Wikipedia wording."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "A strike against the Empire Zinc Company … the college founded in 1893",
+    "now": "The 1951 strike against the Empire Zinc Company … New Mexico Normal School, founded in 1893",
+    "why": "Give the strike its date and the institution the name it had in 1893."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "Digging for pottery on land around Silver City is recorded",
+    "now": "Collecting of Mimbres pottery around Silver City is documented",
+    "why": "Wikipedia says collecting, not digging, for the 1870s record."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "shallow caves",
+    "now": "caves",
+    "why": "Cave depth not stated on the NPS page."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Alkaline-tolerant fruit and nut trees such as pistachios, given irrigation (NMSU)",
+    "why": "No NMSU text reached states it; replaced with frost-tolerant plums NMSU names."
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Cherries among trees whose flowers late frosts often kill; blueberries turn chlorotic and die",
+    "why": "Neither found in NMSU text reached."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Alkalinity locks up phosphorus, iron and zinc",
+    "why": "Source circular could not be opened; only “generally alkaline” confirmed."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "Reclaimed hills with collapsed mines and ravines left by prospectors",
+    "why": "Not stated in any source found."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "Rooms built in five caves",
+    "why": "Number of caves not on NPS pages read."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "Tyrone mine anchors the economy; layoffs when prices fall",
+    "why": "Not on any page read."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Pinos Altos “in forest country”",
+    "why": "Wikipedia says the tall trees were cut down as the town grew."
+   }
+  ]
  }
 }

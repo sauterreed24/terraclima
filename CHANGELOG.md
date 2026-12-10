@@ -4,6 +4,14 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### The older places, upgraded: next six (Flagstaff, Silver City, Hood River, Ashland, Santa Fe, Santa Barbara)
+
+- **Six more places brought up to the flagship standard:** **Flagstaff**, **Silver City**, **Hood River**, **Ashland**, **Santa Fe** and **Santa Barbara**. Each was rewritten from opened sources and checked claim by claim by a second, independent pass (519 statements; 105 corrected, 20 removed), with every stated distance and direction recomputed from coordinates (35 checked, none off). 67 of the 275 places are now at this depth.
+- **Errors in the old text, now fixed,** include Flagstaff’s elevation (now the published 2,079 m), its climate class (Dsb, by the same rule the app uses), a Phoenix comparison that put the city within 100 km (Sky Harbor is about 198 km away), and claims that did not hold up: “the largest ponderosa forest on Earth” (it is the largest contiguous one in the continental United States), the “first outdoor-lighting ordinance” (it banned searchlights), and the town’s naming year.
+- **Garden zones say when a town sits on a line.** Santa Fe (6b, at the 7a edge), Silver City (7b, at the 8a edge) and Ashland (8a, near 8b) now say so and point to the USDA’s ZIP-code lookup for a particular address; Hood River’s up-valley 7b is labelled as a reading of the map’s colours.
+- **Checked a third time:** a separate pass re-verified 36 randomly chosen statements and found 1 wrong and 2 worded too loosely. Silver City’s Catwalk is about 3 m above the creek, not 7.6 m. Ashland’s road to Klamath Falls is Oregon’s Route 66, the Green Springs Highway. Santa Barbara’s 1812 tsunami is now given as the catalogues record it, about 2 m. Fixing that also exposed an overstatement nearby: the 1812 earthquake cracked the mission’s buildings, it did not destroy the mission. All are corrected.
+- **Faster start:** two pieces of code that only the map’s shaded relief and the site histories need had been bundled so that they loaded at every start. They now load when needed, which cuts about 22 KB and two round trips from the first visit. The build check now fails if anything like this returns.
+
 ### The older places, upgraded: first six (Sequim, Portal, Huachuca, Monterey, Black Mountain, Bishop)
 
 - **The 220 places that predate the flagship standard are being brought up to it, six at a time.** Each is rewritten from opened sources, then checked claim by claim by a second, independent pass, with every distance and direction recomputed from coordinates. The first six: **Sequim**, **Portal**, the **Huachuca Mountains**, **Monterey**, **Black Mountain** and **Bishop** (515 statements checked; 134 corrected, 18 removed).

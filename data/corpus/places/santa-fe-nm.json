@@ -10,22 +10,22 @@
   "name": "Santa Fe",
   "lat": 35.687,
   "lon": -105.9378,
-  "elevationM": 2194,
-  "reliefContext": "Base of the Sangre de Cristo Mountains at ~2200 m; the highest state capital in the US.",
-  "biome": "Piñon-juniper woodland transitioning to ponderosa pine upslope",
-  "koppen": "BSk / Dsb transition",
+  "elevationM": 2133,
+  "reliefContext": "Santa Fe lies at an elevation of 2,133 m (USGS GNIS) at the foot of the Sangre de Cristo Mountains, on the Santa Fe River, which drains to the Rio Grande; it is the highest state capital in the United States. Ski Santa Fe’s base, about 17 km northeast, rises about 1,000 m above the city.",
+  "biome": "Piñon–juniper woodland on the foothills, grading upslope into ponderosa pine, mixed conifer and spruce–fir in the Santa Fe watershed",
+  "koppen": "Dfb",
   "archetypes": [
    "high-desert-escape",
-   "mild-winter-foothills",
+   "monsoon-edge",
    "piedmont-transition"
   ],
   "drivers": [
    "elevation-lapse-rate",
    "monsoon-lift"
   ],
-  "summaryShort": "Clear high-altitude light, dry air, and four sharp seasons on the edge of the Sangres.",
-  "summaryImmersive": "Santa Fe sits on a sloping bench at the foot of the Sangre de Cristos, elevation alone transforming what could be desert into something closer to mountain plateau. Summers are warm but dry — highs in the high 20s, afternoon monsoon thunder rolling in from the mountains, nights cooling into the mid-teens. Winters are sunny and cold, with reliable snow on the Sangre peaks above and intermittent snow in town. The famous New Mexico 'painter's light' owes as much to altitude and humidity as to any artistic romance — the air here is genuinely clearer, with harder-edged shadows than almost any city at sea level.",
-  "whyDistinct": "At 2200 m, Santa Fe is high enough to sit comfortably cool in July and cold in January. The monsoon arrives reliably; the Sangre de Cristos amplify both winter precipitation and orographic shower activity.",
+  "summaryShort": "New Mexico’s capital sits at the foot of the Sangre de Cristo Mountains, with frosty winter nights, a dry spring and monsoon thunderstorms in July and August.",
+  "summaryImmersive": "On a July afternoon, clouds build over the Sangre de Cristo Mountains east of the Plaza, and a short, hard storm can send water racing down the city’s arroyos. The National Weather Service puts the average start of monsoon moisture in the central Rio Grande valley around 9 July, and in the grid record July and August together bring about a third of Santa Fe’s roughly 375 mm a year. The months before are the dry ones: May and June average only about 20–30 mm each. At an elevation of 2,133 m, the city sheds heat quickly after dark; summer afternoons near 29 °C fall to nights near 12 °C, and winter nights average about −7 °C, with snow on the ground on about 66 days a year. Around the adobe core, piñon and juniper climb toward ponderosa pine and mixed conifer in the mountains that hold both the city’s water and its wildfire risk.",
+  "whyDistinct": "Height does most of the work. At an elevation of 2,133 m, Santa Fe almost never reaches 35 °C in the grid record, and in the dry air summer afternoons and nights differ by about 17 °C. Precipitation comes in two seasons: winter storms, and the North American Monsoon, which turns the winds southerly and carries moisture from the Pacific and the gulfs north over Mexico, reaching New Mexico in early July. Averaged over 1996–2025, the grid puts the city just on the humid side of the Köppen semi-arid line (Dfb), while the 1991–2020 station normals, at about 325 mm a year, fall into cold semi-arid BSk. That the Sangre de Cristos add rain or snow over the town is an inference from terrain; no local measurement of that effect was found.",
   "climate": {
    "tempHighC": [
     6.7,
@@ -120,87 +120,99 @@
    "diurnalWinterC": 16
   },
   "soil": {
-   "texture": "Sandy loam; rocky in places",
+   "texture": "Deep, well-drained calcareous loams, often gravelly, on the dissected Santa Fe Formation; rockier on the foothills",
    "drainage": "good",
    "phRange": [
     7,
-    8
+    8.5
    ],
    "organicMatterPct": [
     1,
     3
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "The USDA official series description for Pojoaque soils, whose type location is in Santa Fe County, describes deep, well-drained, calcareous soils formed in colluvium and alluvium on the highly dissected Santa Fe Formation. No published pH range for the city was found: the texture summary, the 7–8.5 pH range and the organic-matter range are an editor’s estimate for calcareous soils."
   },
   "growability": {
    "score": 56,
    "hardinessZone": "6b",
    "growsWell": [
-    "Lavender",
-    "Apples",
-    "Chile",
-    "Grapes (hardy)",
+    "Apache plume and other native shrubs",
+    "Penstemons",
+    "Desert willow",
+    "Apples, which bloom weeks after apricots",
     "Cool-season vegetables"
    ],
    "tricky": [
-    "Humid-climate plants",
-    "Long-season heat crops"
+    "Apricots and other early bloomers",
+    "Thirsty lawns and turf",
+    "Long-season heat crops",
+    "Acid-loving plants in calcareous soil"
    ],
-   "orchard": "Apples and hardy stone fruit succeed; marginal elsewhere."
+   "orchard": "NMSU calls late frost the top challenge to fruit growing in central and northern New Mexico: apricots bloom in March and crop only occasionally in the north, apples bloom in early to mid-April, and northern growers often wait until mid-May to learn whether they have a crop.",
+   "homeGarden": "The 2023 USDA map puts the city in a small zone 6b patch at the edge of 7a, and the coldest night of an average year in the grid record, about −18 °C, sits right on the 6b/7a line, so some neighbourhoods may rate 7a; the USDA’s ZIP-code lookup gives the zone for a particular address. The grid gives about 154 frost-free days and roughly 1,335 growing degree days (base 10 °C), enough for cool-season crops and short-season vegetables; dry springs and calcareous soils call for drip irrigation, and local native-plant guides favour Apache plume, penstemons and desert willow."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Ponderosa and piñon forest in the Santa Fe Municipal Watershed above the city’s reservoirs has needed repeated thinning and prescribed fire; in 2022 the Hermits Peak–Calf Canyon Fire, New Mexico’s largest, burned about 138,000 ha in the southern Sangre de Cristos."
    },
    "flood": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "NWS Albuquerque warns that flash floods often give just minutes to react, especially in steep, narrow drainages and on burn scars; the grid’s wettest five days of an average year bring about 53 mm."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid’s longest dry spell in an average year lasts about 42 days, and EPA expects drier soils, longer rainless periods and less water in the Rio Grande as New Mexico warms."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid averages fewer than one day a year above 35 °C and the station’s record high is 37 °C, though EPA notes heat waves are becoming more common across the Southwest."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −17.9 °C in the grid estimate; the station’s record low is −31 °C, set in February."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In spring 2022 smoke from the Hermits Peak–Calf Canyon, Cerro Pelado and other fires brought poor air quality across northern New Mexico; EPA links wildfire smoke to more medical visits for breathing and heart problems."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Monsoon bursts bring active spells of thunderstorms in July and August, and NWS Albuquerque describes flash floods strong enough to sweep vehicles off flooded arroyo crossings in New Mexico."
    },
    "landslide": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "After severe fire, NWS says burn scars can shed debris flows for at least two years; a USGS-led assessment of the Santa Fe Municipal Watershed found debris flows more than 90 percent likely after all but the mildest fire and rain scenarios, a threat to the city’s water supply."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Santa Fe lies far inland at an elevation of 2,133 m, so sea-level rise and storm surge cannot reach it."
    }
   },
-  "localContrast": [
-   {
-    "radiusKm": 50,
-    "summerHighDeltaC": -4,
-    "note": "vs Albuquerque at 1500 m."
-   }
-  ],
   "nearbyContrasts": [
    {
-    "label": "Albuquerque (1500 m)",
-    "note": "Warmer, drier, less monsoonal."
+    "placeId": "los-alamos-pajarito-plateau-nm",
+    "label": "Los Alamos, NM",
+    "note": "About 40 km northwest on the Pajarito Plateau, at an elevation of about 2,230 m: the atlas grid gives cooler winter afternoons (about 5 °C against 7 °C), slightly milder winter nights, about 412 mm of precipitation and snow on the ground on about 85 days a year, against about 375 mm and 66 days in Santa Fe."
    },
    {
-    "label": "Los Alamos (2230 m)",
-    "note": "Similar climate on a mesa; colder winter nights."
+    "placeId": "taos-nm",
+    "label": "Taos, NM",
+    "note": "About 87 km north-northeast at an elevation of about 2,124 m: the atlas grid gives winter nights near −9 °C, summer nights near 9 °C and about 139 frost-free days, against about −7 °C, 12 °C and 154 days in Santa Fe."
+   },
+   {
+    "label": "Ski Santa Fe",
+    "note": "About 17 km northeast in the Sangre de Cristos, with its base at an elevation of 3,155 m and its summit at 3,680 m, more than 1,000 m above the city; EPA notes that snowpack, on which Sangre de Cristo ski areas depend, has declined at all long-term monitoring sites in the range."
    }
   ],
   "scores": {
@@ -214,15 +226,15 @@
   "liveSignals": {
    "costPressure": 70,
    "accessFriction": 24,
-   "note": "Santa Fe is service-rich for a high-desert city, but housing pressure, water limits, winter cold, smoke, and hillside fire exposure keep the climate appeal grounded.",
+   "note": "In 2020 the city’s median age was 45.4 and about 24% of residents were 65 or older (Census, via Wikipedia). Water is the binding constraint: the Buckman Direct Diversion on the Rio Grande has supplied nearly half the city’s water since 2011, alongside the Santa Fe River reservoirs and wells.",
    "sources": [
     {
-     "label": "City of Santa Fe - municipal services",
-     "url": "https://santafenm.gov/"
+     "label": "Wikipedia — Santa Fe, New Mexico (2020 census demographics)",
+     "url": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico"
     },
     {
-     "label": "City of Santa Fe - water conservation context",
-     "url": "https://santafenm.gov/public-utilities/water/water-demand-and-conservation"
+     "label": "City of Santa Fe — Buckman Direct Diversion",
+     "url": "https://santafenm.gov/public-utilities/water/water-resources-1/buckman-direct-diversion"
     }
    ]
   },
@@ -230,156 +242,1066 @@
    {
     "name": "Santa Fe",
     "role": "hub",
-    "population": "~89,000",
-    "note": "The full-service cultural and government anchor on the high-desert bench."
+    "population": "87,505 (2020)",
+    "note": "On the Santa Fe River; provincial capital from 1610 and state capital since 1912; the Plaza, the Palace of the Governors, Canyon Road’s galleries and Museum Hill form its cultural core."
    },
    {
     "name": "Tesuque",
     "role": "village",
-    "note": "Foothill contrast for shade, acequia history, and wildland-interface exposure."
+    "population": "1,094 (2020)",
+    "note": "About 8 km north at an elevation of about 2,112 m; a census-designated place separate from, but near, Tesuque Pueblo, one of the Eight Northern Pueblos."
+   },
+   {
+    "name": "Agua Fria",
+    "role": "village",
+    "population": "2,913 (2020)",
+    "note": "About 7 km west-southwest at an elevation of about 2,016 m; “cold water” in Spanish, first recorded as settled around 1640 and designated a Traditional Historic Community."
    },
    {
     "name": "Eldorado at Santa Fe",
     "role": "town",
-    "note": "Open high-desert edge where wind, water, commuting, and solar gain are clearer."
+    "population": "6,005 (2020)",
+    "note": "About 18 km south at an elevation of about 2,037 m; a census-designated place, locally called Eldorado, spread over about 54 km²."
+   },
+   {
+    "name": "Lamy",
+    "role": "hamlet",
+    "population": "210 (2020)",
+    "note": "About 22 km south-southeast at an elevation of about 2,002 m; named for Archbishop Jean-Baptiste Lamy, it is where the railway’s main line ran when it bypassed the capital."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Plaza-to-acequia walk",
+    "label": "Walk the Acequia Madre and Canyon Road",
     "kind": "culture",
-    "season": "spring and fall",
-    "note": "Reads thermal mass, shade, water history, and daily walkability in one loop."
+    "season": "year-round",
+    "note": "The Mother Ditch, dating from before 1610, flows along the south side of Acequia Madre Road through the Camino del Monte Sol Historic District; Canyon Road, east of the Plaza, has the city’s densest cluster of galleries."
    },
    {
-    "label": "Sangre foothill snowline check",
-    "kind": "vista",
-    "season": "winter",
-    "note": "Shows why the city can be dry while the mountains hold snow above it."
-   },
-   {
-    "label": "Eldorado high-desert service loop",
-    "kind": "urban",
-    "season": "summer",
-    "note": "A practical test of wind, car dependence, water-conscious landscaping, and exposure."
-   },
-   {
-    "label": "Monsoon arroyo watch",
+    "label": "Burning of Zozobra",
     "kind": "seasonal",
-    "season": "July to September",
-    "note": "Afternoon storms reveal runoff paths, cooling, and flash-flood behavior."
+    "season": "Friday of Labor Day weekend (early September)",
+    "note": "A marionette of gloom about 15 m tall, stuffed with written worries, is burned at Fort Marcy Park before the Fiestas de Santa Fe; more than 60,000 people attend."
+   },
+   {
+    "label": "Santa Fe Opera",
+    "kind": "culture",
+    "season": "late June or early July to the third week of August",
+    "note": "Founded by John Crosby in 1956 on a former guest ranch north of the city; performances began on 3 July 1957, and the season runs through the monsoon months."
+   },
+   {
+    "label": "Ski Santa Fe",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "About 17 km northeast, with seven lifts and about 526 m of vertical from a base at an elevation of 3,155 m; the season depends on snowfall."
+   },
+   {
+    "label": "Hike the Dale Ball Trails",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "A network of about 39 km of trails that starts within about 3 km of the Plaza, one of several multi-use trails around the city."
+   },
+   {
+    "label": "Bandelier National Monument",
+    "kind": "historic",
+    "season": "spring to autumn",
+    "note": "NPS directions from Santa Fe run north on US 84/285 past Pojoaque, then up NM 502 toward Los Alamos and along NM 4 through White Rock for about 19 km by road."
+   },
+   {
+    "label": "Pecos National Historical Park",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "NPS places the park about 40 km by road east of Santa Fe, off Interstate 25 near Pecos village; there is no public transport to it."
+   },
+   {
+    "label": "Santa Fe Indian Market",
+    "kind": "culture",
+    "season": "August",
+    "note": "Started by Edgar Lee Hewett in 1922 as the Southwest Indian Fair; the August market now includes the SWAIA Indigenous Fashion Show."
    }
   ],
   "relocationFit": [
-   "artists",
    "retirees",
-   "remote workers wanting culture + altitude"
+   "artists and writers",
+   "remote workers",
+   "dry-climate seekers"
   ],
   "travelFit": [
-   "art markets",
-   "Rio Grande rafting",
-   "ski country",
-   "food tourism"
+   "art galleries and markets",
+   "summer opera",
+   "skiing",
+   "Pueblo and Spanish colonial history",
+   "mountain hiking"
   ],
-  "whoWouldLove": "Those craving altitude light, strong culture, and four true seasons without brutal humidity.",
-  "whoMightNot": "Sea-level romantics, humidity-lovers, water-intensive gardeners.",
-  "confidence": "high"
+  "whoWouldLove": "People who like frosty nights, warm dry summer days, afternoon monsoon storms, and a small capital steeped in Pueblo and Hispano history, galleries, museums and opera.",
+  "whoMightNot": "Anyone who wants green lawns and thirsty gardens, finds high altitude hard, needs mild winters, or would worry about wildfire smoke and a water supply tied to mountain snow.",
+  "confidence": "moderate"
  },
  "experience": {
-  "feel": "Santa Fe feels like altitude transformed into culture — clear high-desert light at 2200 m, adobe walls holding warmth through cold nights, and afternoon monsoon thunder rolling off the Sangre de Cristos while the plaza stays dry enough to walk in open sandals.",
+  "feel": "Dry air at altitude: summer afternoons reach about 29 °C and nights fall to about 12 °C, while winter afternoons near 7 °C give way to nights near −7 °C.",
   "seasons": {
-   "winter": "Sunny and sharp — afternoons near 7°C, nights near −9°C, intermittent snow in town and reliable powder on the Sangre peaks above. The famous painter's light is hardest-edged in winter.",
-   "spring": "Dry and windy until the monsoon — afternoons climbing through the teens, lilacs and fruit trees breaking bud, and water anxiety building until July storms arrive.",
-   "summer": "Warm but never swampy — highs near 29°C, afternoon monsoon cells building against the mountains, nights cooling into the low teens. This is open-window, no-AC weather at altitude.",
-   "autumn": "Golden and crisp — cottonwoods along the acequias, the first hard frosts in October, and chile-roasting smoke drifting through the plaza."
+   "winter": "Afternoons near 7 °C and nights near −7 °C, with January the coldest month. Snow lies on the ground on about 66 days a year in the grid estimate, and Ski Santa Fe, about 17 km northeast, has its base at an elevation of 3,155 m.",
+   "spring": "The driest stretch of the year: April afternoons average about 18 °C with nights near freezing, and May and June bring only about 20–30 mm of rain each. NMSU calls late frost the main hazard for fruit in northern New Mexico.",
+   "summer": "June afternoons near 28 °C are dry; the monsoon usually arrives in July, when afternoons average about 29 °C and nights about 13 °C, and July and August bring about 126 mm between them.",
+   "autumn": "September afternoons still average about 25 °C, but October nights drop to about 2 °C, and the grid’s average year has about 154 frost-free days. The burning of Zozobra in early September opens the Fiestas de Santa Fe."
   },
-  "travelerFit": "Visitors come for art markets, adobe architecture, high-desert light, Rio Grande rafting, and ski country an hour from the plaza.",
-  "residentFit": "It rewards artists, retirees, and remote workers who want four true seasons, strong culture, and altitude without brutal humidity — if they accept water limits.",
-  "texture": "One of North America's most culturally rich high-desert cities — the main things to weigh are water scarcity, wildfire and smoke on surrounding slopes, and housing pressure."
+  "travelerFit": "Visitors come for the Plaza and the Palace of the Governors, Canyon Road’s galleries, the Santa Fe Opera’s summer season, Indian Market in August, and skiing or hiking in the Sangre de Cristos.",
+  "residentFit": "It suits retirees, artists and remote workers who want a small capital with museums and distinct seasons, and who accept cold nights, water limits and the wildfire risk in the forests above town.",
+  "texture": "The mountains that give Santa Fe its snow, water and scenery also hold its main hazard. The city draws on Santa Fe River reservoirs, the Rio Grande and wells, and the forests that feed those reservoirs are thinned and burned to keep a crown fire away from them."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Santa Fe County Muni AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid cell at an elevation of 2,143 m; station mapping still awaiting review.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "NM State Climatologist",
-    "kind": "academic"
+    "label": "Wikipedia — Santa Fe, New Mexico (history, geography, 1991–2020 station normals and extremes)",
+    "kind": "other",
+    "note": "Station table: annual precipitation about 325 mm, snowfall about 51 cm, record high 37 °C, record low −31 °C (February).",
+    "url": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico"
    },
    {
-    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "label": "NWS Albuquerque — North American Monsoon highlights",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "note": "Average onset around 9 July for the central Rio Grande valley; bursts and breaks; inverse link to winter snowpack.",
+    "url": "https://www.weather.gov/abq/northamericanmonsoon-intro"
+   },
+   {
+    "label": "NWS Albuquerque — North American Monsoon flash floods",
+    "kind": "noaa",
+    "note": "Burn scars as water-repellent as pavement; debris flows; arroyo crossings.",
+    "url": "https://www.weather.gov/abq/northamericanmonsoon-flashfloods"
+   },
+   {
+    "label": "EPA — What Climate Change Means for New Mexico (EPA 430-F-16-033, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New Mexico",
+    "kind": "usda",
+    "note": "Santa Fe’s star sits in a small zone 6b patch, with zone 7a to the west and south.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NM300_HS.png"
+   },
+   {
+    "label": "Wikipedia — Calf Canyon/Hermits Peak Fire (2022)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Calf_Canyon/Hermits_Peak_Fire"
+   },
+   {
+    "label": "Wikipedia — Pueblo Revolt",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pueblo_Revolt"
+   },
+   {
+    "label": "Wikipedia — Palace of the Governors",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Palace_of_the_Governors"
+   },
+   {
+    "label": "Wikipedia — Fiestas de Santa Fe",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fiestas_de_Santa_Fe"
+   },
+   {
+    "label": "Wikipedia — Zozobra",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Zozobra"
+   },
+   {
+    "label": "Wikipedia — Dorothy McKibbin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dorothy_McKibbin"
+   },
+   {
+    "label": "Wikipedia — Acequia Madre (Santa Fe)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Acequia_Madre_(Santa_Fe)"
+   },
+   {
+    "label": "Wikipedia — Santa Fe Opera",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Fe_Opera"
+   },
+   {
+    "label": "Wikipedia — Ski Santa Fe",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ski_Santa_Fe"
+   },
+   {
+    "label": "Wikipedia — Tesuque, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tesuque,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Eldorado at Santa Fe, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eldorado_at_Santa_Fe,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Agua Fria, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Agua_Fria,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Lamy, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lamy,_New_Mexico"
+   },
+   {
+    "label": "NPS — Bandelier National Monument directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/band/planyourvisit/directions.htm"
+   },
+   {
+    "label": "NPS — Pecos National Historical Park directions",
+    "kind": "other",
+    "note": "“25 miles east of Santa Fe” (about 40 km), off Interstate 25.",
+    "url": "https://www.nps.gov/peco/planyourvisit/directions.htm"
+   },
+   {
+    "label": "City of Santa Fe — Buckman Direct Diversion",
+    "kind": "other",
+    "note": "Online since 2011; nearly half the city’s supply; San Juan–Chama allocation 5,230 acre-feet (about 6.5 million m³) a year. Read via search result.",
+    "url": "https://santafenm.gov/public-utilities/water/water-resources-1/buckman-direct-diversion"
+   },
+   {
+    "label": "City of Santa Fe — 2024 Water Annual Report",
+    "kind": "other",
+    "note": "Aquifer levels up about 18 m (City Wellfield) and 155 m (Buckman Wellfield) since 2010. Read via search result.",
+    "url": "https://santafenm.gov/media/files/public_works/SantaFe2024AnnualReport.pdf"
+   },
+   {
+    "label": "USGS — Pre-fire assessment of post-fire debris flow hazards in the Santa Fe Municipal Watershed",
+    "kind": "usgs",
+    "note": "Debris-flow likelihoods above 90% in all but the lowest scenarios; fuel treatments reduce likelihood and volume.",
+    "url": "https://www.usgs.gov/publications/pre-fire-assessment-post-fire-debris-flow-hazards-santa-fe-municipal-watershed"
+   },
+   {
+    "label": "Pre-fire debris-flow assessment, International Journal of Wildland Fire (CSIRO)",
+    "kind": "academic",
+    "note": "McClure reservoir capacity 4.02 million m³; Nichols below it. Read via search result.",
+    "url": "https://publish.csiro.au/wf/wf23065"
+   },
+   {
+    "label": "City of Santa Fe — municipal watershed vegetation document",
+    "kind": "other",
+    "note": "Piñon–juniper dominant up to about 2,225 m. Read via search result.",
+    "url": "https://santafenm.gov/document_center/document/780"
+   },
+   {
+    "label": "Santa Fe Watershed fire-history report (Laboratory of Tree-Ring Research, 2007)",
+    "kind": "academic",
+    "note": "Surface fire in pine and dry mixed conifer for at least 700 years. Read via search result.",
+    "url": "https://www.ltrr.arizona.edu/~ellisqm/outgoing/reports%26publications/SFW_final_rpt12_31_07.pdf"
+   },
+   {
+    "label": "Santa Fe Watershed vegetation recommendations (2008)",
+    "kind": "academic",
+    "note": "Initial thinning in the 7,270-acre (about 2,940 ha) project area temporarily reduced crown-fire risk. Read via search result.",
+    "url": "https://www.ltrr.arizona.edu/~ellisqm/outgoing/sfw/Vegetation%20Recommendations%20Santa%20Fe%20Watershed_EQM_5_12_08.doc"
+   },
+   {
+    "label": "NMSU Circular 701 — Fruit Tree Freeze and Frost Damage and Its Management",
+    "kind": "academic",
+    "note": "Late frost the top challenge; bloom timing; mid-May. Read via search result.",
+    "url": "https://pubs.nmsu.edu/_circulars/CR701/index.html"
+   },
+   {
+    "label": "NMSU Guide H-310 — Fruits and Nuts for New Mexico Orchards",
+    "kind": "academic",
+    "note": "Apricots fruit only occasionally in northern New Mexico. Read via search result.",
+    "url": "https://pubs.nmsu.edu/_h/H310/"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description: Pojoaque",
+    "kind": "usda",
+    "note": "Deep, well-drained calcareous soils; type location Santa Fe County. Read via search result.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/POJOAQUE.html"
+   },
+   {
+    "label": "City of Santa Fe — Trees, Shrubs and Vines for Santa Fe",
+    "kind": "other",
+    "note": "Desert willow, low-to-moderate water use. Read via search result.",
+    "url": "https://santafenm.gov/media/files/public_works/Trees_Shrubs_and_Vines_for_Santa_Fe.pdf"
+   },
+   {
+    "label": "Xerces Society — Santa Fe pollinator kit guidance (2025)",
+    "kind": "other",
+    "note": "Apache plume as a low-water shrub. Read via search result.",
+    "url": "https://xerces.org/sites/default/files/Santa-Fe-Kit-Guidance-2025.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — File:Palace of the Governors.jpg",
+    "kind": "other",
+    "note": "Hero photo; CC BY 2.0; taken 21 September 2014.",
+    "url": "https://commons.wikimedia.org/wiki/File:Palace_of_the_Governors.jpg"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025 from a cell about 10 m above the published town elevation; the station mapping for this place is still awaiting review, so they carry moderate confidence. Station figures (record high and low, snowfall, the 325 mm annual normal) are 1991–2020 normals and extremes as quoted on Wikipedia, and differ from the grid partly because the periods differ. The hardiness zone is read from the USDA map, risk levels are editorial, and any mountain boost to local rain or snow is inferred from terrain, not measured.",
   "climateChange": {
-   "outlook2050": "Warmer, drier, increasing wildfire risk.",
-   "outlook2100": "Water stress is the key variable — Sangre snowpack decline matters.",
+   "outlook2050": "EPA reports that most of New Mexico has warmed by at least about 0.6 °C in the past century and expects snow melting earlier in spring, less water flowing in the Rio Grande, and more frequent and intense wildfires. In the grid record Santa Fe’s 1996–2025 summer highs run about 0.2 °C above 1991–2020 and annual precipitation about 5% lower; these periods overlap, so the changes are small.",
+   "outlook2100": "EPA expects annual rainfall to be more likely to fall than rise while evaporation increases, so soils dry and droughts grow more severe, and some forests may give way to grassland or desert. For a city that depends on mountain snow and river water, the editor’s reading is that water and fire will matter more than heat.",
    "keyShifts": [
     {
-     "variable": "Fire risk",
-     "direction": "up"
+     "variable": "Sangre de Cristo snowpack",
+     "direction": "down",
+     "note": "EPA: snowpack has declined at all long-term monitoring sites in the Sangre de Cristo range."
     },
     {
-     "variable": "Monsoon variability",
-     "direction": "up"
+     "variable": "Wildfire severity and extent",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of wildfires."
     },
     {
-     "variable": "Snowpack",
-     "direction": "down"
+     "variable": "Drought and soil dryness",
+     "direction": "up",
+     "note": "EPA: rainfall is more likely to decrease than increase, so dry periods lengthen and droughts become more severe."
+    },
+    {
+     "variable": "Heat waves",
+     "direction": "up",
+     "note": "EPA notes heat waves are becoming more common in the Southwest; Santa Fe still averages under one day a year above 35 °C."
     }
    ],
-   "resilienceNote": "Elevation helps but water is tight."
+   "resilienceNote": "Altitude keeps summer heat moderate, but the city’s water depends on snow in the Sangre de Cristos and on imported San Juan–Chama water drawn from the Rio Grande, both exposed to a warmer, drier future."
   },
   "deepSections": [
    {
-    "id": "santa-fe-sangre-orography",
-    "title": "Sangre de Cristo lifting and bimodal precipitation",
+    "id": "santa-fe-dry-spring-monsoon",
+    "title": "A dry spring, then the monsoon",
     "paragraphs": [
-     "Santa Fe’s bench lies where moisture approaches from both Gulf return flow in summer and southwesterly mid-latitude systems in winter. The Sangre de Cristos provide sharp orographic enhancement — enough for skiable snow above town while the plaza stays comparatively dry.",
-     "Monsoon storms in July and August are the horticultural lifeline for native landscapes; May and June remain desiccating until convection organizes."
+     "Santa Fe’s year has two wet seasons and a long dry gap between them. Winter storms bring modest snow and rain; then from April through June the grid record shows only about 18–30 mm a month, and its average year includes a dry spell of about 42 days. The National Weather Service describes the North American Monsoon developing over Mexico in May and June before its moisture reaches New Mexico, with average onset around 9 July in the central Rio Grande valley.",
+     "Once it arrives, the monsoon comes in bursts and breaks rather than steadily. July and August average about 67 mm and 59 mm in the grid record, together about a third of the year’s total. NWS notes that statewide July–August rainfall swings widely from year to year, and that dry winters have often been followed by wet monsoons: the record wet summer of 2006 followed an exceptionally dry winter."
     ]
    },
    {
-    "id": "santa-fe-rio-grande-water",
-    "title": "Rio Grande compact, acequia culture, and high-desert supply",
+    "id": "santa-fe-water-supply",
+    "title": "Water from the mountains and the Rio Grande",
     "paragraphs": [
-     "Surface water in the Middle Rio Grande is fully spoken for across municipalities, pueblos, and agriculture — a legal and hydrologic context that frames every discussion of trees, turf, and development. Traditional acequia irrigation embedded water-sharing norms long before climate stress intensified.",
-     "Snowpack in the Sangres is the natural reservoir; earlier melt tightens late-summer stress even when annual totals look adequate."
+     "The Santa Fe River comes out of the mountains through the city’s municipal watershed, where the McClure and Nichols reservoirs store its flow; McClure, the upper and larger of the two, holds about 4 million m³. Since 2011 the Buckman Direct Diversion has drawn Rio Grande water, including the city’s San Juan–Chama allotment of about 6.5 million m³ a year, and the city says it now supplies nearly half its water.",
+     "Wells make up the rest. The city reports that since the diversion began, water levels have risen about 18 m in the City Wellfield and about 155 m in the Buckman Wellfield. The oldest part of the system still works: the Acequia Madre, a ditch dating from before 1610, is kept by three commissioners and a mayordomo, and some residents along it still water pasture and fruit trees from it."
     ]
    },
    {
-    "id": "santa-fe-adobe-thermal",
-    "title": "Adobe massing, solar gain, and high-desert building physics",
+    "id": "santa-fe-fire-watershed",
+    "title": "Fire and debris flows above the capital",
     "paragraphs": [
-     "Santa Fe’s architectural vernacular — thick earthen walls, small east-west exposures, courtyards — is climate technology. Daily temperature swings are large; thermal mass smooths interior comfort without mechanical cooling for much of the summer."
+     "Up to an elevation of about 2,225 m the hills around Santa Fe carry piñon and juniper, giving way to ponderosa pine, mixed conifer and spruce–fir higher in the watershed. Tree-ring work found that low-intensity surface fires burned through the watershed’s pine and dry mixed-conifer forests for at least 700 years; under a 2001 Forest Service decision covering about 2,940 ha of the lower watershed, the city and the Forest Service have thinned dense stands and returned prescribed fire to reduce the chance of a crown fire.",
+     "A severe fire would be only the first blow. NWS warns that high-intensity burns can leave soil as water-repellent as pavement, so burn scars can send debris flows downhill for two years or more; after the 2022 Hermits Peak–Calf Canyon Fire, floods off its scar dumped rock and mud into Gallinas Creek. A USGS-led assessment of the municipal watershed found debris flows more than 90 percent likely after all but the mildest modelled fires and storms; it warns they will keep threatening the water supply, though thinning lowered both their likelihood and volume."
     ]
    }
   ]
  },
  "history": {
-  "why": "Santa Fe's high-desert bench at 2,194 m cuts heat that Albuquerque's lower Rio Grande corridor still feels, while the Sangre de Cristo range wrings extra moisture and throws cold air toward the piñon foothills. Nights drop fast. July stays warm rather than brutal; January is honestly cold. The monsoon arrives with some reliability, and the mountains amplify both winter snow and afternoon showers. The light is high-elevation light, not a marketing slogan. Drought, fire in the Sangres, and a shrinking snowpack are the capital-city constraints on that amenity.",
-  "seasons": {
-   "summer": "June is the dry, windy, brilliant month — afternoons near 29°C and the mountains on fire watch. Then in early July the monsoon arrives: clouds pile over the Sangre de Cristos by early afternoon, a short hard storm rattles the rain spouts on adobe roofs, and the town smells of wet piñon and damp earth. Evenings fall back to around 12°C — sweater weather for the open-air opera."
-  },
+  "why": "Santa Fe feels different because it is high and dry yet tied to mountains. At an elevation of 2,133 m, the city sees summer afternoons near 29 °C turn into nights near 12 °C, and winter nights average about −7 °C. Most of its roughly 375 mm of yearly precipitation comes from winter storms and from monsoon thunderstorms in July and August; spring is the dry, fire-prone gap between them. The Sangre de Cristo Mountains east of town hold the snow that feeds the Santa Fe River and carry the forests that are both the city’s watershed and its wildfire threat.",
   "history": [
-   "On 10 August 1680, runners carrying knotted cords reached every pueblo along the Rio Grande. Each knot counted down a day, and when the last one was untied, the Pueblo peoples rose together against Spanish rule. The revolt, organised by a Tewa leader named Po'pay of Ohkay Owingeh, besieged Santa Fe for days, drove the colonists all the way back to El Paso and kept them out for twelve years. It is the most successful Indigenous uprising in North American history, and it happened on the plaza where tourists now buy turquoise from Pueblo artists under the portal of the Palace of the Governors.",
-   "That palace was already seventy years old by then. Santa Fe was founded as the capital of the Spanish province of New Mexico around 1610, which makes it the oldest capital city in the United States, and the adobe building on the north side of the plaza is the oldest public building in continuous use in the country. Diego de Vargas led the Spanish back in 1692, and the city still celebrates its fiesta every September, complete since 1924 with the burning of Zozobra, a towering puppet stuffed with residents' written worries. After Mexican independence the Santa Fe Trail opened in 1821, and wagons from Missouri rolled into the plaza loaded with calico and hardware; in 1846 General Stephen Kearny marched in and claimed the city for the United States without firing a shot.",
-   "The railroad snubbed Santa Fe in 1880 — the main line went through Lamy, about 30 km away — and for a while the capital looked like a backwater. It reinvented itself after statehood in 1912 by deliberately rebuilding in an adobe Pueblo-Spanish style and writing that style into law, drawing painters, writers and eventually opera lovers. During the Second World War the city kept one of the century's great secrets: every scientist bound for the Manhattan Project checked in at an unmarked office at 109 East Palace Avenue before being driven up to Los Alamos. Today the city's water still depends on snow in the Sangre de Cristos, and recent megafires have shown how close the forest is to the capital."
+   "The ground around the Plaza was a Tewa place long before it was a Spanish capital. Some time after 900 AD a Tewa village, Ogá Pʼoegeh, grew around the site of today’s Plaza, and Tanoan Pueblo people lived along the Santa Fe River into the 12th century. The site had stood empty for at least two centuries when Governor Pedro de Peralta founded a town at the foot of the Sangre de Cristos in 1607 and made it the provincial capital in 1610. In August 1680 the Pueblo Revolt, planned by Popé from his base at Taos Pueblo, drove the Spanish to El Paso; Pueblo people governed from the Palace of the Governors until Diego de Vargas returned in 1692.",
+   "Water shaped the town. The Acequia Madre, a ditch dating from before 1610, watered the town’s fields, and some residents still irrigate pasture and fruit trees from it; the 1912 city plan already weighed the scarcity of water. From the 1820s the Santa Fe Trail tied the town to traders from Missouri, and in 1846 Brigadier General Stephen W. Kearny’s Army of the West took it for the United States. The Atchison, Topeka and Santa Fe Railway then bypassed the capital, running its main line through Lamy, about 22 km south-southeast, with a branch to Santa Fe completed in 1880. A 1957 ordinance required Pueblo or Territorial styles for new and rebuilt buildings, especially in the historic districts.",
+   "Losing the main line cost Santa Fe people, but artists, writers and retirees came for its landscapes and dry climate. The archaeologist Edgar Lee Hewett, first director of the Museum of New Mexico, recast the Fiesta as a pageant of the region’s history and in 1922 started the Southwest Indian Fair, now the Santa Fe Indian Market. Tewa-speaking pueblos call the place Pʼoegeh, “water place”, and the Navajo name is Yootó. The 2020 census counted 87,505 residents with a median age of 45.4, and the 2022 American Community Survey found about half the population Hispanic or Latino."
   ],
-  "deepTitle": "Revolt and adobe",
+  "deepTitle": "Palace and Fiesta",
   "deep": [
-   "The Pueblo Revolt was a war of ideas as well as arms. Po'pay called for a return to traditional ways — churches were burned, Christian names abandoned, and Spanish crops and livestock rejected in some places — but the alliance of dozens of pueblos speaking several languages proved hard to hold together once the Spanish were gone. When de Vargas returned, some pueblos made terms and others fought; the colony that followed was more cautious, and the Franciscans never again wielded quite the same power.",
-   "Fiesta de Santa Fe began in 1712 as a commemoration of the reconquest, and its meaning has been contested ever since. The Entrada pageant re-enacting de Vargas's return was quietly dropped in 2018 after years of protests from Native residents. Zozobra, invented by the artist Will Shuster in 1924 as a lighthearted send-up, has grown into a crowd of tens of thousands cheering as Old Man Gloom burns.",
-   "The Manhattan Project's front door was run by Dorothy McKibbin, a Santa Fe widow who greeted physicists, handed out passes and fielded questions she could not answer from 1943 until the end of the war. Klaus Fuchs, the physicist who passed atomic secrets to the Soviet Union, met his courier on a Santa Fe bridge. Few residents knew what was going on up on the mesa until the news of Hiroshima.",
-   "Santa Fe's look is a deliberate twentieth-century creation. After 1912 museum director Edgar Lee Hewett and his allies promoted the Pueblo-Spanish Revival style, and a 1957 ordinance made it compulsory in the historic district — flat roofs, earth tones, projecting vigas. Underneath the style the older system still runs: acequias, communal irrigation ditches managed by elected mayordomos, still water gardens and small farms along the river in a tradition that goes back to the first Spanish settlers and the Pueblo irrigation they adapted."
+   "The revolt’s timing travelled from pueblo to pueblo on knotted cords, one knot untied each day. When the Spanish captured two Tesuque Pueblo youths carrying the message on 9 August, Popé moved the rising forward a day, and on 10 August the pueblos rose together, took the colonists’ horses and sealed the roads to Santa Fe. During the twelve years of Pueblo rule that followed, people built a village, Thanugeh Ówîngeh Kayyee, on the ruins.",
+   "The Palace of the Governors was begun under Peralta, in 1610 by the usual account, though research by a state historian suggests about 1618. Between 1909 and 1913 the archaeologist Jesse Nusbaum restored it for Hewett, and it housed the state history museum from 1909 until 2009, when the New Mexico History Museum opened adjacent to it.",
+   "The Fiesta itself dates from a proclamation of 16 September 1712 marking de Vargas’s return. It drew a boycott by the All Indian Pueblo Council and the Eight Northern Pueblos in 1977, and silent protests at its Entrada pageant from 2015 to 2017; the Entrada was dropped in 2018. Zozobra, the marionette of gloom that the artist Will Shuster first burned in his backyard in 1924, has been built by the Kiwanis Club of Santa Fe since 1964.",
+   "On 27 March 1943 a five-room office opened at 109 East Palace Avenue, and Dorothy McKibbin became its first permanent employee. Staff bound for the secret laboratory at Los Alamos were told only to report there; McKibbin handed out their security credentials and directions, and in Santa Fe the laboratory was never named — it was simply “the Hill”."
   ]
  },
  "hero": {
   "file": "Palace of the Governors.jpg",
-  "alt": "Adobe Palace of the Governors and plaza light in Santa Fe"
+  "alt": "The adobe Palace of the Governors on the Plaza in Santa Fe, New Mexico, photographed in September 2014"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 375 mm a year; July and August about a third; May and June about 20–30 mm each",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 374.5; Jul 66.8, Aug 59.4; May 20.6, Jun 30.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive / history.why / experience.feel",
+    "claim": "Summer afternoons near 29 °C, nights near 12 °C; winter nights about −7 °C; winter afternoons near 7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 28.6, meanLowC 11.6; winter meanHighC 7.4, meanLowC −6.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive / experience.seasons.winter",
+    "claim": "Snow on the ground on about 66 days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual snowpackDays 66 (snow on the ground, not snowfall)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Almost never reaches 35 °C; summer day–night difference about 17 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 0.3; summerDayNightSwingC 17",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb from the grid: MAP 374.5 mm above the 340 mm aridity threshold; coldest month −0.45 °C; warmest 21.05 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "classifyKoppen on sheet: code Dfb, mapMm 374.5, aridityThresholdMm 340.25, tcoldC −0.45, thotC 21.05",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "April afternoons about 18 °C, nights near freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "April highC 17.5, lowC 0.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "June afternoons near 28 °C; July afternoons about 29 °C, nights about 13 °C; July and August about 126 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "June highC 28.4; July highC 29.3, lowC 12.8; precip 66.8 + 59.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn / growability.homeGarden",
+    "claim": "September afternoons about 25 °C; October nights about 2 °C; 154 frost-free days; about 1,335 GDD",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep highC 24.9; Oct lowC 2.4; frostFreeDays 154; growingDegreeDaysBase10C 1335",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks / profile.deepSections[0]",
+    "claim": "Wettest five days about 53 mm; longest dry spell about 42 days; coldest night about −17.9 °C; April–June 18–30 mm a month",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wettest5DayMm 53.4; longestDrySpellDays 41.7; coldestNightOfAnAverageYearC −17.9; Apr 18.5, May 20.6, Jun 30.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer highs about 0.2 °C above 1991–2020; precipitation about 5% lower",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2; annualPrecipDeltaPct −5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Los Alamos: winter afternoons about 5 °C, nights milder, about 412 mm, snow on the ground about 85 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "los-alamos sheet: winter meanHighC 5.3, meanLowC −6.0; precipMm 412.2; snowpackDays 84.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Taos: winter nights near −9 °C, summer nights near 9 °C, about 139 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "taos sheet: winter meanLowC −9.0; summer meanLowC 9.0; frostFreeDays 139",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.elevationM / reliefContext",
+    "claim": "Elevation 6,998 ft (2,133 m)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "Climate data for Santa Fe, New Mexico (1991–2020 normals, extremes 1874–present), elevation 6,998 ft (2,133 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Highest state capital in the United States",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "Santa Fe is the highest state capital in the United States.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Santa Fe River and arroyos drain to the Rio Grande",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "the Santa Fe River and the arroyos of Santa Fe, which drain the region to the Rio Grande at Cochiti Dam",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Peralta founded the town at the foot of the Sangre de Cristos in 1607 and made it capital in 1610",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "founded a new city at the foot of the Sangre de Cristo Mountains in 1607 ... In 1610, he designated it as the capital of the province",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Tewa village Ogá Pʼoegeh after 900 AD around the Plaza; site abandoned at least 200 years before the Spanish",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "sometime after 900 AD. A group of native Tewa built a cluster of homes that centered around the site of today's Plaza",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Pueblo people ran New Mexico from the Palace until 1692 and built Thanugeh Ówîngeh Kayyee; Spanish driven to El Paso",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "The Pueblo people continued running New Mexico from the Palace of the Governors in Santa Fe from 1680 to 1692",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1912 city plan considered the scarcity of water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "The plan anticipated limited future growth, considered the scarcity of water",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Santa Fe Trail from the 1820s; Kearny’s Army of the West took the city in 1846",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "Brigadier General Stephen W. Kearny led the main body of his Army of the West of some 1,700 soldiers that invaded Santa Fe",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Railway main line through Lamy; branch to Santa Fe completed 1880",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "more practical to go through Lamy ... A branch line was completed from Lamy to Santa Fe in 1880.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1957 ordinance requires Pueblo or Territorial styles",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "By an ordinance passed in 1957, new and rebuilt buildings ... must exhibit a Spanish Territorial or Pueblo style",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Artists, writers and retirees drawn by landscapes and dry climate after the railroad bypass",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "artists and writers, as well as retirees, were attracted to the cultural richness of the area, the beauty of the landscapes, and its dry climate",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2] / thingsToDo[7]",
+    "claim": "Hewett, first director of the Museum of New Mexico, started the Southwest Indian Fair in 1922",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "founder and first director of the School of American Research and the Museum of New Mexico ... the Southwest Indian Fair in 1922 (now known as the Indian Market)",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Pʼoegeh, “water place”; Navajo name Yootó",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "commonly known to the Tewa people as Pʼoegeh ... 'water place' ... The Navajo people refer to the area as Yootó",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2] / settlementsWithinZone[0]",
+    "claim": "87,505 residents in 2020; median age 45.4; 24.3% aged 65 or older",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "In 2020, the median age was 45.4 years. ... 24.3% of residents were 65 years of age or older.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "About half Hispanic or Latino in the 2022 ACS",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "Hispanics or Latinos of any race were 50.6% of the population.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct / profile.citations[1]",
+    "claim": "Station 1991–2020 normals about 325 mm a year, Köppen BSk; snowfall 51 cm; record high 37 °C; record low −31 °C in February",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "the city has a cold semi-arid climate (BSk) ... Average precipitation 12.79 (325) ... Record low −24 (−31) [Feb]",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Canyon Road, east of the Plaza, has the densest cluster of galleries",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "Canyon Road, east of the Plaza, has the highest concentration of art galleries in the city",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Dale Ball Trails about 39 km, starting within about 3 km of the Plaza",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "the Dale Ball Trails, a 24.4-mile (39.3 km) network starting within two miles (3.2 km) of the Santa Fe Plaza",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7]",
+    "claim": "SWAIA Indigenous Fashion Show during Indian Market in August",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "quote": "In August, during the Santa Fe Indian Market, the SWAIA Indigenous Fashion Show draws national attention",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext / thingsToDo[3] / nearbyContrasts[2]",
+    "claim": "Ski Santa Fe base 3,155 m, summit 3,680 m, seven lifts, 526 m vertical",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ski_Santa_Fe",
+    "quote": "at an elevation of 10,350–12,075 feet (3,155–3,680 m) ... Vertical 1,725 feet (526 m) ... 7 lifts",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0] / history.deep[0]",
+    "claim": "Popé based at Taos Pueblo; knotted cords; two Tesuque youths captured 9 August; rising moved a day early; 10 August horses taken and roads sealed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pueblo_Revolt",
+    "quote": "On August 10, the Puebloans rose up, stole the Spaniards' horses to prevent them from fleeing, sealed off roads leading to Santa Fe",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Palace begun 1610 under Peralta, research suggests 1618; Nusbaum restoration 1909–1913; history museum until 2009; New Mexico History Museum opened adjacent",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palace_of_the_Governors",
+    "quote": "In 2009, the New Mexico History Museum was opened adjacent to the Palace",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Fiesta proclaimed 16 September 1712; 1977 boycott; silent protests 2015–2017; Entrada dropped 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fiestas_de_Santa_Fe",
+    "quote": "In 2018 the Entrada was dropped from Santa Fe's Fiesta celebration.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Hewett recast the Fiesta as a celebration of New Mexico history",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fiestas_de_Santa_Fe",
+    "quote": "Hewett re-envisioned the Fiesta as a celebration of the history of New Mexico",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2] / thingsToDo[1]",
+    "claim": "Zozobra about 15 m tall, burned Friday of Labor Day weekend at Fort Marcy Park; over 60,000 attend; Kiwanis since 1964; first burned 1924 by Will Shuster in his backyard",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zozobra",
+    "quote": "Each year in Santa Fe, New Mexico, over 60,000 people attend the event",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Office at 109 East Palace Avenue opened 27 March 1943; McKibbin first permanent employee; laboratory called “the Hill”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dorothy_McKibbin",
+    "quote": "McKibbin became the first permanent employee of the Manhattan Project's Santa Fe office, which opened at 109 East Palace Avenue on March 27, 1943",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0] / profile.deepSections[1]",
+    "claim": "Acequia Madre dates before 1610; flows along the south side of Acequia Madre Road through the Camino del Monte Sol Historic District; three commissioners and a mayordomo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Acequia_Madre_(Santa_Fe)",
+    "quote": "The ditch has a board of three commissioners charged with ensuring it is kept in good-working order and a mayordomo de la acequia",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Opera founded 1956 by John Crosby on a former guest ranch north of the city; opened 3 July 1957",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Fe_Opera",
+    "quote": "It runs annually from late June or the beginning of July to the third week of August",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Tesuque CDP 1,094 (2020), 2,112 m, near Tesuque Pueblo of the Eight Northern Pueblos",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tesuque,_New_Mexico",
+    "quote": "The area is separate from but located near Tesuque Pueblo, a member of the Eight Northern Pueblos.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Agua Fria 2,913 (2020), 2,016 m, “cold water”, settled c. 1640, Traditional Historic Community",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Agua_Fria,_New_Mexico",
+    "quote": "Agua Fria Village is a “Traditional Historic Community” (THC) as designated by the Santa Fe Board of County Commissioners",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Eldorado at Santa Fe 6,005 (2020), 2,037 m, about 54 km², locally Eldorado",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eldorado_at_Santa_Fe,_New_Mexico",
+    "quote": "Eldorado at Santa Fe, locally known as Eldorado, is a census-designated place",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Lamy 210 (2020), 2,002 m, named for Archbishop Jean-Baptiste Lamy",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lamy,_New_Mexico",
+    "quote": "The community was named for Archbishop Jean-Baptiste Lamy",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire / smoke",
+    "claim": "Hermits Peak–Calf Canyon Fire 2022, largest in NM, 138,188 ha in the southern Sangre de Cristos; smoke with Cerro Pelado and other fires",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Calf_Canyon/Hermits_Peak_Fire",
+    "quote": "contributed to poor air quality throughout northern New Mexico",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive / whyDistinct",
+    "claim": "Average monsoon onset around 9 July in the central Rio Grande valley; winds turn south or southeasterly",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/abq/northamericanmonsoon-intro",
+    "quote": "average onset occurs around July 3 for the southwest corner of the state and around July 9 for the central Rio Grande valley",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Bursts and breaks; July–August rainfall varies widely; 2006 record wet monsoon followed an exceptionally dry winter",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/abq/northamericanmonsoon-intro",
+    "quote": "our recent record wettest monsoon (summer of 2006) followed an exceptionally dry winter",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood / storm",
+    "claim": "Flash floods give minutes to react; a vehicle swept away crossing a flooded arroyo in San Juan County",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/abq/northamericanmonsoon-flashfloods",
+    "quote": "A vehicle trying to cross a flooded arroyo is swept away in San Juan county, New Mexico.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide / profile.deepSections[2]",
+    "claim": "Burns can make ground as water repellent as pavement; debris flows for at least 2 years; Gallinas Creek debris flow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/abq/northamericanmonsoon-flashfloods",
+    "quote": "Most burn areas are prone to debris flows for at least 2 years, and sometimes as many as 4 or 5 years.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange / risks.drought",
+    "claim": "Rainfall more likely to decrease; drier soils; longer rainless periods; less Rio Grande flow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+    "quote": "Annual rainfall is more likely to decrease than increase. So soils are likely to be drier, and periods without rain are likely to become longer",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0]",
+    "claim": "Snowpack declined at all long-term monitoring sites in the Sangre de Cristo range",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+    "quote": "seasonal snowpack, which has declined at all long-term monitoring sites in the Sangre de Cristo range",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange / risks.smoke / extremeHeat",
+    "claim": "Wildfires more severe and frequent; smoke raises medical visits; heat waves more common in the Southwest; some forests may change to desert or grassland",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+    "quote": "Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Most of New Mexico has warmed at least 1 °F in the last century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+    "quote": "Most of the state has warmed at least one degree (F) in the last century.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide / profile.deepSections[2]",
+    "claim": "Post-fire debris flows more than 90% likely in all but the lowest scenarios; threaten water supplies; fuel treatments reduce them",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/pre-fire-assessment-post-fire-debris-flow-hazards-santa-fe-municipal-watershed",
+    "quote": "Post-fire debris-flow likelihoods were >90% in all but the lowest fire and rain scenarios.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Bandelier directions via US 84/285, NM 502 and NM 4 through White Rock for 12 miles (about 19 km)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/band/planyourvisit/directions.htm",
+    "quote": "Bear right and exit onto New Mexico 4 towards White Rock. Continue for 12 miles, passing White Rock.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Pecos NHP 25 miles (about 40 km) east of Santa Fe off I-25; no public transport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/peco/planyourvisit/directions.htm",
+    "quote": "Pecos National Historical Park is located 25 miles east of Santa Fe, New Mexico off of Interstate 25. There is no public transportation",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "2023 USDA map: Santa Fe star in a zone 6b patch at the 6b/7a edge",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NM300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map New Mexico; star at SANTA FE on 6b (−20.6 to −17.8 °C) colour",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "CC BY 2.0; Palace of the Governors on the Plaza of Santa Fe; 21 September 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palace_of_the_Governors.jpg",
+    "quote": "The Palace of the Governors is an adobe structure located on Palace Avenue on the Plaza of Santa Fe.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note / profile.deepSections[1]",
+    "claim": "Buckman Direct Diversion online since 2011, nearly half the city’s water; San Juan–Chama allocation 5,230 acre-feet (about 6.5 million m³)",
+    "verdict": "supported",
+    "sourceUrl": "https://santafenm.gov/public-utilities/water/water-resources-1/buckman-direct-diversion",
+    "quote": "came online in 2011 and provides nearly half of our water supply",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Aquifer levels up about 60 ft (18 m) in the City Wellfield and 510 ft (155 m) in the Buckman Wellfield",
+    "verdict": "supported",
+    "sourceUrl": "https://santafenm.gov/media/files/public_works/SantaFe2024AnnualReport.pdf",
+    "quote": "aquifer water levels have risen by approximately 60 feet on average in the City Wellfield and 510 feet on average in the Buckman Wellfield",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "McClure reservoir upstream, about 4 million m³; Nichols below it",
+    "verdict": "supported",
+    "sourceUrl": "https://publish.csiro.au/wf/wf23065",
+    "quote": "McClure is the furthest upstream in the watershed and has a capacity of 4.02 million m3",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.biome / profile.deepSections[2]",
+    "claim": "Piñon–juniper up to about 7,300 ft (2,225 m); ponderosa grading to mixed conifer and spruce–fir higher",
+    "verdict": "supported",
+    "sourceUrl": "https://santafenm.gov/document_center/document/780",
+    "quote": "piñon and juniper woodlands generally dominate that elevation range ... from about 6500 to 7300 feet",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Low-intensity surface fire in watershed pine and dry mixed conifer for at least 700 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ltrr.arizona.edu/~ellisqm/outgoing/reports%26publications/SFW_final_rpt12_31_07.pdf",
+    "quote": "low intensity surface fire was an important process in these pine and xeric mixed conifer forests of the watershed for at least 700 years",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2] / experience.texture",
+    "claim": "2001 decision covering 7,270 acres (about 2,940 ha); thinning and burning to reduce crown-fire risk",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ltrr.arizona.edu/~ellisqm/outgoing/sfw/Vegetation%20Recommendations%20Santa%20Fe%20Watershed_EQM_5_12_08.doc",
+    "quote": "the initial mechanical treatments temporarily reduced the risk of crown fire",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard / experience.seasons.spring",
+    "claim": "Late frost the top challenge to fruit in central and northern NM; apricots bloom March, apples early to mid-April; northern growers wait until mid-May",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.nmsu.edu/_circulars/CR701/index.html",
+    "quote": "Growers and home gardeners in northern New Mexico have to wait until mid-May each year to learn whether they have a crop",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Apricots crop only occasionally in northern New Mexico",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.nmsu.edu/_h/H310/",
+    "quote": "consider apricots as shade trees that produce fruit only occasionally",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Pojoaque soils deep, well drained, calcareous, type location in Santa Fe County, on the dissected Santa Fe Formation",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/POJOAQUE.html",
+    "quote": "deep, well drained moderately permeable soils formed from colluvium and alluvium ... within the highly dissected Santa Fe Formation",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Desert willow, Apache plume and penstemons recommended for Santa Fe landscapes",
+    "verdict": "supported",
+    "sourceUrl": "https://santafenm.gov/media/files/public_works/Trees_Shrubs_and_Vines_for_Santa_Fe.pdf",
+    "quote": "desert willow rated low-to-moderate water use; survived most in-town plantings after the 2011 freeze",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Apache plume listed as a low-water shrub for Santa Fe pollinator gardens",
+    "verdict": "supported",
+    "sourceUrl": "https://xerces.org/sites/default/files/Santa-Fe-Kit-Guidance-2025.pdf",
+    "quote": "Apache plume listed as a low-water shrub, about 6 by 6 feet",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "carries moisture north from Mexico from early July",
+    "now": "carries moisture from the Pacific and the gulfs north over Mexico, reaching New Mexico in early July",
+    "why": "NWS says the moisture comes from the Pacific Ocean and the Gulfs of California and Mexico, transported into Mexico and the Southwest, not from Mexico itself."
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "was": "State capital since 1610 on the Santa Fe River;",
+    "now": "On the Santa Fe River; provincial capital from 1610 and state capital since 1912;",
+    "why": "Santa Fe became the capital of the Spanish province in 1610; New Mexico became a state, with Santa Fe as its capital, in 1912."
+   },
+   {
+    "field": "place.thingsToDo[2].season",
+    "was": "late June to late August",
+    "now": "late June or early July to the third week of August",
+    "why": "Wikipedia (Santa Fe Opera): the season runs from late June or the beginning of July to the third week of August."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "A network of about 39 km of trails that starts within about 3 km of the Plaza in the foothills of the Sangre de Cristos.",
+    "now": "A network of about 39 km of trails that starts within about 3 km of the Plaza, one of several multi-use trails around the city.",
+    "why": "The source gives the length and distance from the Plaza but does not place the trails in the Sangre de Cristo foothills."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Monsoon storms can fill arroyos within minutes, and NWS Albuquerque warns of flash flooding in urban arroyo systems and burn scars;",
+    "now": "NWS Albuquerque warns that flash floods often give just minutes to react, especially in steep, narrow drainages and on burn scars;",
+    "why": "The NWS page says flash floods can give “just minutes to react” and singles out steep drainages and burn scars; it does not mention urban arroyo systems."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Monsoon bursts bring afternoon thunderstorms in July and August,",
+    "now": "Monsoon bursts bring active spells of thunderstorms in July and August,",
+    "why": "The NWS page describes bursts and breaks but does not say the storms come in the afternoon."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "city-commissioned studies warn such flows could fill the nearly 100-year-old McClure and Nichols reservoirs with sediment.",
+    "now": "a USGS-led assessment of the Santa Fe Municipal Watershed found debris flows more than 90 percent likely after all but the mildest fire and rain scenarios, a threat to the city’s water supply.",
+    "why": "The age of the dams could not be confirmed (Nichols is much younger than McClure by most accounts) and the cited news page could not be opened; replaced with the USGS publication’s findings."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "skiing depends on years of adequate snowfall.",
+    "now": "EPA notes that snowpack, on which Sangre de Cristo ski areas depend, has declined at all long-term monitoring sites in the range.",
+    "why": "Replaced an unsourced generality with EPA’s statement about Sangre de Cristo snowpack."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Late-blooming apples such as Golden Delicious",
+    "now": "Apples, which bloom weeks after apricots",
+    "why": "No NMSU text found calling Golden Delicious more frost-tolerant; an NMSU snippet says its flowers are slightly more susceptible. NMSU gives apricot bloom in March and apple bloom in early to mid-April."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Apples are the surest tree fruit because they bloom late, and NMSU notes Golden Delicious is a little more frost-tolerant than Red Delicious; apricots crop only occasionally in northern New Mexico, and growers often wait until mid-May to learn whether late frost spared the bloom.",
+    "now": "NMSU calls late frost the top challenge to fruit growing in central and northern New Mexico: apricots bloom in March and crop only occasionally in the north, apples bloom in early to mid-April, and northern growers often wait until mid-May to learn whether they have a crop.",
+    "why": "The Golden Delicious frost-tolerance claim could not be confirmed and NMSU text found points the other way; replaced with NMSU bloom timing."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The Santa Fe County soil survey maps a Panky–Pojoaque–Harvey association; Pojoaque soils, with their type location in the county, are deep, well drained and calcareous, and Harvey soils have a lime-rich calcic layer within about 1 m. No published pH range for the city was found: the 7–8.5 range and the organic-matter range are an editor’s estimate for calcareous soils.",
+    "now": "The USDA official series description for Pojoaque soils, whose type location is in Santa Fe County, describes deep, well-drained, calcareous soils formed in colluvium and alluvium on the highly dissected Santa Fe Formation. No published pH range for the city was found: the texture summary, the 7–8.5 pH range and the organic-matter range are an editor’s estimate for calcareous soils.",
+    "why": "No source found for a Panky–Pojoaque–Harvey association or for the Harvey calcic-layer depth; kept only what the Pojoaque series description states and marked texture as an estimate."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Gravelly loams to sandy clay loams on the dissected Santa Fe Formation, rocky on the foothills",
+    "now": "Deep, well-drained calcareous loams, often gravelly, on the dissected Santa Fe Formation; rockier on the foothills",
+    "why": "Texture classes were not in any opened source; aligned with the Pojoaque description and flagged as an estimate in the notes."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "where the McClure and Nichols reservoirs store its flow; both dams are nearly 100 years old.",
+    "now": "where the McClure and Nichols reservoirs store its flow; McClure, the upper and larger of the two, holds about 4 million m³.",
+    "why": "The dams’ age could not be confirmed. Capacity from the USGS-led watershed debris-flow study (McClure 4.02 million m³)."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "since the early 2000s the city and the Forest Service have thinned about 2,900 ha of lower forest and returned prescribed fire to reduce the chance of a crown fire.",
+    "now": "under a 2001 Forest Service decision covering about 2,940 ha of the lower watershed, the city and the Forest Service have thinned dense stands and returned prescribed fire to reduce the chance of a crown fire.",
+    "why": "The 7,270 acres (about 2,940 ha) is the project area in the 2001 decision, not the area already thinned; by 2006 about 4,650 acres had been treated."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "Studies for the city warn that such flows could fill the McClure and Nichols reservoirs with sediment.",
+    "now": "A USGS-led assessment of the municipal watershed found debris flows more than 90 percent likely after all but the mildest modelled fires and storms; it warns they will keep threatening the water supply, though thinning lowered both their likelihood and volume.",
+    "why": "The news page behind the reservoir-sediment claim could not be opened; replaced with the USGS publication’s stated results."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "EPA expects New Mexico to keep warming, with snow melting",
+    "now": "EPA reports that most of New Mexico has warmed by at least about 0.6 °C in the past century and expects snow melting",
+    "why": "The EPA fact sheet reports past warming (at least 1 °F) rather than stating a forecast of further warming in those words."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "planned by Popé from Taos Pueblo,",
+    "now": "planned by Popé from his base at Taos Pueblo,",
+    "why": "Popé took up residence at Taos Pueblo to plan the revolt (Wikipedia, Pueblo Revolt); he was not originally from Taos."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "The Acequia Madre, a ditch older than 1610, carried Santa Fe River water to fields and orchards,",
+    "now": "The Acequia Madre, a ditch dating from before 1610, watered the town’s fields, and some residents still irrigate pasture and fruit trees from it;",
+    "why": "The Acequia Madre page does not say it carried Santa Fe River water to orchards; it says some residents still use it to irrigate grazing land and fruit trees."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.orchard",
+    "claim": "NMSU notes Golden Delicious is a little more frost-tolerant than Red Delicious",
+    "why": "No NMSU text found saying so; an NMSU snippet says Golden Delicious flowers are slightly more susceptible."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "The Santa Fe County soil survey maps a Panky–Pojoaque–Harvey association; Harvey soils have a calcic layer within about 1 m",
+    "why": "No source found naming this association or the Harvey layer depth."
+   },
+   {
+    "field": "place.risks.landslide.note / profile.deepSections[1]",
+    "claim": "The McClure and Nichols dams are nearly 100 years old",
+    "why": "Not confirmed by any opened source; the cited news page could not be reached."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "NWS Albuquerque warns of flash flooding in urban arroyo systems",
+    "why": "The NWS page does not mention urban arroyo systems."
+   }
+  ]
  }
 }

@@ -11,21 +11,21 @@
   "lat": 42.1946,
   "lon": -122.7095,
   "elevationM": 595,
-  "reliefContext": "Southern Oregon between the Siskiyous and the Cascades, a transitional basin with Mediterranean influence.",
-  "biome": "Interior oak savanna / Mediterranean scrub-woodland",
-  "koppen": "Csa (valley) / Csb (upslope)",
+  "reliefContext": "Ashland sits at an elevation of about 595 m near the south end of the Rogue Valley, in the foothills of the Siskiyou and Cascade ranges. Ashland Creek comes down from Mount Ashland, whose summit stands at an elevation of 2,296 m about 13 km south, to join Bear Creek, which runs northwest down the valley toward the Rogue River.",
+  "biome": "Dry oak and chaparral country on the valley floor and foothills, with conifer forest in the Ashland Creek watershed above town",
+  "koppen": "Csb",
   "archetypes": [
    "mediterranean-pocket",
    "rain-shadow-sanctuary",
-   "mild-winter-foothills"
+   "orchard-valley"
   ],
   "drivers": [
    "rain-shadow",
-   "aspect-slope"
+   "elevation-lapse-rate"
   ],
-  "summaryShort": "Oregon's sunniest valley — a Mediterranean pocket between the Siskiyous and the Cascades.",
-  "summaryImmersive": "The Rogue Valley tilts south and catches light the way few other Oregon places do. Summer afternoons are warm and long, winters are mild with occasional snow, and the rain shadow off the Siskiyous keeps annual precipitation under 800 mm. Ashland itself sits at 600 m in a south-facing alcove — just high enough for breezes, just low enough for a real growing season. Pears, wine grapes, and heritage apple orchards define the agricultural landscape. The microclimate is one reason the Oregon Shakespeare Festival could thrive here for decades: outdoor summer evenings are comfortable in a way they are almost nowhere else in western Oregon.",
-  "whyDistinct": "The Siskiyous shelter the Rogue Valley from winter Pacific systems; summer high pressure settles for weeks. The valley floor develops a notable diurnal swing — hot afternoons, cool nights — rewarding both tree fruit and vineyard work.",
+  "summaryShort": "A theatre and university town at the upper end of Oregon’s dry Rogue Valley, where summers bring weeks without rain and wildfire smoke has become a recurring summer hazard.",
+  "summaryImmersive": "Ashland Creek comes down out of the Siskiyou Mountains through Lithia Park, past duck ponds and a Japanese garden, and on toward the Plaza, where fountains pour a strong-tasting, slightly fizzy mineral water that visitors are dared to try. The town sits at an elevation of about 595 m near the south end of the Rogue Valley, with the summit of Mount Ashland about 13 km south. Mountains between the valley and the Pacific catch most of the moisture from winter storms: about 586 mm of rain falls in an average year, more than half of it from November to February, and July gets about 6 mm. July afternoons average about 32°C, yet nights fall to about 11°C. The Oregon Shakespeare Festival fills the town from spring into autumn. The same dry season has brought fire to the edge of town, and smoke that has cancelled outdoor plays.",
+  "whyDistinct": "Ashland lies in the rain shadow of the mountains between the Rogue Valley and the Pacific. Peaks in Oregon’s southwest interior can receive up to about 3,050 mm of precipitation a year, while the valleys generally get about 510 mm or less; the atlas record gives Ashland about 586 mm, nearly all of it outside summer, with an average longest dry spell of about 65 days. The town sits about 165 m higher than Medford and runs cooler by day, and in the station-corrected record its winter nights are colder too: about 103 frost days a year against Medford’s 53. Why its nights are colder has not been measured here.",
   "climate": {
    "tempHighC": [
     8.9,
@@ -120,92 +120,99 @@
    "diurnalWinterC": 9
   },
   "soil": {
-   "texture": "Sandy loam over alluvium",
-   "drainage": "good",
+   "texture": "Granitic, easily eroded soils on the slopes above town; heavy clay soils are common on the valley floor",
+   "drainage": "moderate",
    "phRange": [
     5.8,
-    6.8
+    7.0
    ],
-   "organicMatterPct": [
-    2,
-    5
-   ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Studies of the Ashland Creek watershed describe its granitic soils as eroding easily, and USDA describes the Tallowbox series, a southwestern Oregon mountain soil, as somewhat excessively drained and formed from weathered granitic rock on slopes of 20–70%. OSU Extension credits the Rogue Valley’s heavy clay soils, with its warm days and cool nights, for favouring pears over apples. No published pH range for Ashland was found; the range given is an editor’s estimate."
   },
   "growability": {
-   "score": 82,
+   "score": 80,
    "hardinessZone": "8a",
    "growsWell": [
     "Pears",
-    "Wine grapes",
+    "Wine grapes (Pinot Noir, Syrah, Tempranillo and others)",
     "Peaches",
-    "Figs",
-    "Lavender",
-    "Mediterranean herbs",
-    "Stone fruit"
+    "Cool-season vegetables sown from March"
    ],
    "tricky": [
-    "Citrus (marginal)",
-    "Humid-climate vegetables"
+    "Frost-tender plants: frost comes on about 103 nights a year",
+    "Tomatoes and peppers set out before mid-May",
+    "Apples, which valley growers largely gave up for pears by 1930",
+    "Pears in fire blight years; an epidemic destroyed large acreages in 1913"
    ],
-   "orchard": "World-class pear belt; wine production rising fast."
+   "orchard": "OSU Extension records that by 1930 Rogue Valley growers had removed over 94% of their apple acreage because the climate and clay soils suited pears better, and pears remain the region’s largest farm commodity. The Rogue Valley AVA, established in 1991, grows grapes from Pinot Noir to Syrah and Tempranillo, mostly in the Bear Creek, Applegate and Illinois valleys.",
+   "homeGarden": "The 2023 USDA map puts Ashland in zone 8a, with the Medford area on the valley floor in 8b; at the map’s scale the town sits near that line, and the USDA’s ZIP-code lookup gives the zone for a particular address. Jackson County Master Gardeners say cold-hardy vegetables do well from March, while tomatoes and peppers, which cannot take frost, traditionally go in around Mother’s Day in May. With about 159 frost-free days a year in the atlas record, the season for heat-loving crops is real but not long."
   },
   "risks": {
    "wildfire": {
     "level": "high",
     "trend": "worsening",
-    "note": "2020 Almeda Fire burned into Ashland."
+    "note": "On 8 September 2020, in unusually high winds, the Almeda Drive Fire started in Ashland and burned through Talent and Phoenix; more than 2,800 structures were destroyed between the three towns."
    },
    "flood": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Ashland Creek floods when rain falls on snow and debris jams break; five significant floods damaged property in the late 20th century, the last on New Year’s Day 1997, when it flooded Lithia Park and the Plaza."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The average year’s longest dry spell lasts about 65 days; Emigrant Lake fell to 3% of capacity in the 2020–21 drought, and the city curtails water use when inflow to Reeder Reservoir drops below demand."
    },
    "extremeHeat": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The station-corrected record averages about 15 days a year above 35°C, and the Ashland station reached 44.4°C on 29 June 2021; nights, though, rarely stay above 20°C."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −9°C in the station-corrected record, with frost on about 103 nights; the station’s record low is −20°C, in December 1972."
    },
    "smoke": {
     "level": "high",
     "trend": "worsening",
-    "note": "Among the worst wildfire-smoke burdens in the western US."
+    "note": "Smoke from regional fires forced the Oregon Shakespeare Festival to cancel nine performances and move 17 indoors in 2018, and it attributed about $2 million of that year’s loss to smoke."
    },
    "storm": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Snowfall at the Ashland station averages only about 36 mm a year; unusually high winds in September 2020 drove the Almeda Drive Fire through Talent and Phoenix."
    },
    "landslide": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The Ashland Creek watershed’s granitic soils erode easily, and landslides there followed heavy rain on saturated soils in 1974 and 1997."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland behind the mountains of southwestern Oregon, with no coastal exposure."
    }
   },
-  "localContrast": [
-   {
-    "radiusKm": 50,
-    "precipDeltaPct": -40,
-    "summerHighDeltaC": 4,
-    "note": "vs Eugene / Willamette."
-   }
-  ],
   "nearbyContrasts": [
    {
-    "label": "Eugene (Willamette Valley)",
-    "note": "Cloudier, wetter, cooler summers."
+    "placeId": "medford-or",
+    "label": "Medford, OR",
+    "note": "About 20 km northwest and about 165 m lower, on the valley floor. The atlas record gives Medford July highs averaging about 34°C and about 31 days a year above 35°C, against about 32°C and 15 days in Ashland, but milder January lows, about 0°C against Ashland’s −1°C."
    },
    {
-    "label": "Klamath Falls",
-    "note": "Higher plateau east; colder winters, drier summers."
+    "label": "Mount Ashland",
+    "note": "About 13 km south, its summit at an elevation of 2,296 m. The weather station at the ski lodge averages about 570 cm of snowfall a year, and the ski season runs from early December to mid-April, while Ashland has snow on the ground on only about 2 days a year."
+   },
+   {
+    "placeId": "klamath-falls-upper-klamath-basin-or",
+    "label": "Klamath Falls, OR",
+    "note": "About 77 km east, on the plateau beyond the Cascades and about 100 km by road on Oregon Route 66, the Green Springs Highway. The atlas record gives January lows averaging about −5°C and about 284 mm of precipitation a year, less than half of Ashland’s."
+   },
+   {
+    "placeId": "mount-shasta-ca",
+    "label": "Mount Shasta, CA",
+    "note": "About 103 km south-southeast in California. The atlas record gives about 1,179 mm of precipitation a year, about twice Ashland’s, with July afternoons near 32°C, much like Ashland’s."
    }
   ],
   "scores": {
@@ -213,21 +220,21 @@
    "microclimateUniqueness": 70,
    "comfort": 76,
    "resilience": 54,
-   "growability": 82,
+   "growability": 80,
    "tradeoff": 45
   },
   "liveSignals": {
    "costPressure": 66,
-   "accessFriction": 32,
-   "note": "Ashland has unusually strong culture and Medford backup, but housing cost, smoke cancellations, water constraints, and evacuation realities shape the lived climate.",
+   "accessFriction": 36,
+   "note": "Ashland’s hospital was restructured in 2026 into a satellite campus of Rogue Regional Medical Center in Medford and now functions essentially as a free-standing emergency room with some outpatient services. Rogue Valley Transportation District buses run to Talent, Phoenix and Medford; Medford has the nearest commercial airport, and the nearest Amtrak station is in Klamath Falls. In 2020, 45% of occupied homes were rented and 10% of housing units stood vacant.",
    "sources": [
     {
-     "label": "City of Ashland - municipal services",
-     "url": "https://www.ashland.or.us/"
+     "label": "Wikipedia — Ashland, Oregon (hospital, transport, 2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Ashland,_Oregon"
     },
     {
-     "label": "City of Ashland - wildfire risk reduction",
-     "url": "https://ashlandoregon.gov/487/Wildfire-and-Community-Risk-Reduction-Di"
+     "label": "Wikipedia — Medford, Oregon (2020 population, county seat)",
+     "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
     }
    ]
   },
@@ -235,153 +242,1102 @@
    {
     "name": "Ashland",
     "role": "town",
-    "population": "~21,000",
-    "note": "The culture, university, grocery, and foothill-neighborhood anchor."
+    "population": "21,360 (2020)",
+    "note": "Home of Southern Oregon University, the largest employer, and the Oregon Shakespeare Festival; Lithia Park follows Ashland Creek upstream from the downtown Plaza."
    },
    {
     "name": "Talent",
     "role": "town",
-    "note": "Lower Rogue Valley contrast where the Almeda Fire made evacuation and smoke exposure tangible."
+    "population": "6,282 (2020)",
+    "note": "About 8 km northwest along Interstate 5 and Route 99; roughly a third of the town was destroyed by the Almeda Drive Fire on 8 September 2020."
+   },
+   {
+    "name": "Phoenix",
+    "role": "town",
+    "population": "4,475 (2020)",
+    "note": "About 13 km northwest; much of the town burned in the same fire. Its record high, 46.1°C, was set on 27 June 2021."
    },
    {
     "name": "Medford",
     "role": "hub",
-    "population": "~87,000",
-    "note": "Regional hospital, airport, shopping, and heat-island contrast just down-valley."
+    "population": "85,824 (2020)",
+    "note": "About 20 km northwest; the Jackson County seat, with the region’s commercial airport and Rogue Regional Medical Center, of which Ashland’s hospital is now a satellite campus."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Lithia Park creek walk",
+    "label": "Lithia Park",
     "kind": "trail",
-    "season": "spring and fall",
-    "note": "Shade, canyon airflow, and downtown access show why Ashland feels cooler than the valley floor."
+    "season": "year-round",
+    "note": "About 38 ha of canyon parkland along Ashland Creek upstream from the Plaza, with two duck ponds, a Japanese garden, a bandshell, trails and, in winter, an ice rink; listed on the National Register of Historic Places in 1982."
    },
    {
-    "label": "Siskiyou Boulevard slope check",
-    "kind": "urban",
-    "season": "summer",
-    "note": "Good for reading sun exposure, evacuation routes, and hillside fire defensibility."
-   },
-   {
-    "label": "Talent-to-Medford valley transect",
-    "kind": "urban",
-    "season": "smoke season",
-    "note": "Shows the difference between Ashland's foothill identity and broader Rogue Valley heat/smoke."
-   },
-   {
-    "label": "Outdoor theatre evening",
+    "label": "Oregon Shakespeare Festival",
     "kind": "culture",
+    "season": "spring to autumn; outdoor stage in summer",
+    "note": "Founded in 1935; plays run in daily rotation in the indoor Angus Bowmer and Thomas theatres and the outdoor Allen Elizabethan Theatre, where smoke has cancelled or moved performances in late summer."
+   },
+   {
+    "label": "Bear Creek Greenway",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "A path of about 32 km for bikes and walkers from Ashland to Central Point, through Talent, Phoenix and Medford, closed to motor vehicles."
+   },
+   {
+    "label": "Mt. Ashland Ski Area",
+    "kind": "winter-sport",
+    "season": "early December to mid-April",
+    "note": "A nonprofit-run ski area about 12 km south, with 44 trails, including expert runs in a glacial cirque called The Bowl, and about 570 cm of snowfall a year at its lodge weather station."
+   },
+   {
+    "label": "Emigrant Lake",
+    "kind": "water",
     "season": "summer",
-    "note": "The classic Ashland comfort signal, with smoke risk as the real interruption."
+    "note": "An irrigation reservoir about 9 km east-southeast of town, first dammed in 1924 and enlarged in 1960; in the 2020–21 drought it fell to 3% of capacity."
+   },
+   {
+    "label": "Soda Mountain lookout, Cascade–Siskiyou National Monument",
+    "kind": "vista",
+    "season": "summer and autumn",
+    "note": "The monument protects about 46,000 ha where the Cascades meet the Siskiyous, and the Pacific Crest Trail crosses it; the 1962 lookout on Soda Mountain looks out to Mount Shasta, Mount McLoughlin and, on clear days, the rim of Crater Lake."
+   },
+   {
+    "label": "Lithia water fountains on the Plaza",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Mineral water piped from a spring on Emigrant Creek, east of town, after a 1914 bond issue; it has a strong mineral taste and a slight fizz."
+   },
+   {
+    "label": "Rogue Valley wineries",
+    "kind": "food-drink",
+    "season": "late summer and autumn",
+    "note": "The Rogue Valley AVA, established in 1991, covers the Bear Creek, Applegate and Illinois valleys, where most of its wineries sit; grapes range from Pinot Noir to Syrah and Tempranillo."
    }
   ],
   "relocationFit": [
-   "cultural families",
-   "orchardists",
-   "retirees wanting mild winters"
+   "theatre lovers",
+   "retirees",
+   "university staff and students",
+   "orchard and vineyard growers"
   ],
   "travelFit": [
-   "Shakespeare Festival",
-   "wine country",
-   "summer theater",
-   "autumn color"
+   "Oregon Shakespeare Festival",
+   "Lithia Park",
+   "Rogue Valley wine",
+   "Bear Creek Greenway cycling",
+   "winter skiing on Mount Ashland"
   ],
-  "whoWouldLove": "Those chasing Mediterranean character in the Pacific NW with arts/culture included.",
-  "whoMightNot": "Smoke-sensitive people; those seeking humidity or heavy snow.",
+  "whoWouldLove": "People who want a walkable small town with theatre most of the year, a large creekside park, dry warm summers with cool nights, and skiing within reach in winter.",
+  "whoMightNot": "Anyone with smoke-sensitive lungs, anyone who needs a full hospital in town, or anyone wanting frost-free winters or green, rainy summers.",
   "confidence": "high"
  },
  "experience": {
-  "feel": "Ashland feels like California's Mediterranean climate slipped north into Oregon. The Rogue Valley tilts south behind the Siskiyous, banking sun and warmth where the rest of western Oregon stays gray — warm dry summers and mild winters that let outdoor Shakespeare thrive for decades.",
+  "feel": "Dry, bright and wide-swinging. July afternoons average about 32°C, yet summer nights drop about 20°C below the day’s high, and frost comes on about 103 nights a year while snow lies on the ground on only about 2 days.",
   "seasons": {
-   "winter": "Mild and damp — afternoons near 9°C, light valley snow now and then, and the year's rain arriving in soft Pacific spells between sunbreaks.",
-   "spring": "Green and brightening — afternoons climbing through the teens into the 20s, orchards and vineyards blossoming, and the rain easing toward the long dry summer.",
-   "summer": "Warm, dry, and brilliantly sunny — afternoons near 32°C with cool nights from the big diurnal swing, ideal for tree fruit, wine, and open-air evenings. Wildfire smoke is the season's recurring intruder.",
-   "autumn": "Long and golden — warm days easing into crisp nights, the vineyards harvesting, and the rains holding off well into October."
+   "winter": "Afternoons near 10°C and nights near −1°C, with frequent frost but snow on the ground on only about 2 days a year. December is the wettest month, with about 110 mm of rain.",
+   "spring": "Afternoons climb from about 14°C in March to 22°C in May and nights from about 0°C to 5°C, so frost lingers; rain eases from about 62 mm in March to 41 mm in May.",
+   "summer": "Afternoons near 30°C, with July averaging about 32°C and about 15 days a year above 35°C, but nights near 10°C. July and August bring only about 6–7 mm of rain each, and smoke from regional fires is the main interruption.",
+   "autumn": "Afternoons ease from about 27°C in September to 13°C in November, and nights from about 7°C to 1°C. Rain returns in October, about 44 mm, and November brings about 81 mm."
   },
-  "travelerFit": "Visitors come for the Oregon Shakespeare Festival, Rogue Valley wine and pears, and Siskiyou and Cascade outdoor access.",
-  "residentFit": "It rewards arts-minded retirees, gardeners, and remote workers who want Mediterranean sun and a walkable town on Oregon's sunniest side.",
-  "texture": "An easy, sunny valley life with one big caveat: wildfire and smoke have become the defining summer risk, alongside a long-run drought trend and tight housing."
+  "travelerFit": "Visitors come for the Oregon Shakespeare Festival’s three theatres, Lithia Park, Rogue Valley wineries, the Bear Creek Greenway and, in winter, skiing on Mount Ashland.",
+  "residentFit": "It suits theatre people, university staff and students, retirees and gardeners who can live with smoke seasons, wildfire planning, and a hospital that now functions mainly as an emergency room.",
+  "texture": "The long dry season that makes outdoor theatre possible also dries the forests around it. In 2020 the Almeda Drive Fire started in Ashland and burned through Talent and Phoenix, and smoke has cancelled or moved outdoor plays."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Medford Regional AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Ashland station (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected to GHCN-Daily USC00350304 (ASHLAND, 2.1 km, 34 overlapping years); valley nights colder than the grid.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "OSU Southern Oregon Research & Extension",
-    "kind": "academic"
+    "label": "Wikipedia — Ashland, Oregon (elevation 594 m from GNIS, 2020 census, climate and history)",
+    "kind": "other",
+    "note": "Station records: 44.4°C on 29 June 2021, −20°C in December 1972; snowfall about 36 mm a year.",
+    "url": "https://en.wikipedia.org/wiki/Ashland,_Oregon"
    },
    {
-    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "label": "EPA — What Climate Change Means for Oregon (EPA 430-F-16-039, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon",
+    "kind": "usda",
+    "note": "Ashland shaded 8a; the Medford area on the valley floor 8b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png"
+   },
+   {
+    "label": "Wikipedia — 2020 Oregon wildfires (Almeda Drive Fire)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2020_Oregon_wildfires"
+   },
+   {
+    "label": "Wikipedia — Ashland Creek (watershed, floods, Reeder Reservoir)",
+    "kind": "other",
+    "note": "1974 flood deposited about 99,000 m³ of sediment in Reeder Reservoir.",
+    "url": "https://en.wikipedia.org/wiki/Ashland_Creek"
+   },
+   {
+    "label": "Wikipedia — Oregon Shakespeare Festival",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oregon_Shakespeare_Festival"
+   },
+   {
+    "label": "Wikipedia — Takelma",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Takelma"
+   },
+   {
+    "label": "Wikipedia — Lithia Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lithia_Park"
+   },
+   {
+    "label": "NPS — Ashland’s Golden Spike",
+    "kind": "other",
+    "url": "https://www.nps.gov/articles/000/ashland-s-golden-spike.htm"
+   },
+   {
+    "label": "Wikipedia — Emigrant Lake (Oregon)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Emigrant_Lake_(Oregon)"
+   },
+   {
+    "label": "Wikipedia — Mount Ashland Ski Area",
+    "kind": "other",
+    "note": "Lodge weather station snowfall 223 in (about 570 cm) a year; the page’s other snowfall figures disagree.",
+    "url": "https://en.wikipedia.org/wiki/Mount_Ashland_Ski_Area"
+   },
+   {
+    "label": "Wikipedia — Rogue Valley AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rogue_Valley_AVA"
+   },
+   {
+    "label": "Wikipedia — Cascade–Siskiyou National Monument",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cascade%E2%80%93Siskiyou_National_Monument"
+   },
+   {
+    "label": "OSU Extension — Rogue Valley pears (fire blight 1913; pears the largest commodity; search result)",
+    "kind": "academic",
+    "url": "https://extension.oregonstate.edu/node/101061"
+   },
+   {
+    "label": "Associated Press via Washington Times — Oregon Shakespeare Festival may change theater due to smoke (23 July 2019; search result)",
+    "kind": "other",
+    "url": "https://www.washingtontimes.com/news/2019/jul/23/oregon-shakespeare-festival-may-change-theater-due/"
+   },
+   {
+    "label": "Ashland.news — A look back at Ashland’s New Year’s Day flood (search result)",
+    "kind": "other",
+    "url": "https://ashland.news/a-look-back-at-ashlands-new-years-day-flood"
+   },
+   {
+    "label": "City of Ashland — Stiles et al., slope stability analysis poster (search result)",
+    "kind": "other",
+    "url": "https://ashlandoregon.gov/DocumentCenter/View/370/Stiles-et-al-Slope-Stability-Analysis-Poster-PDF"
+   },
+   {
+    "label": "Wikimedia Commons — Lithia Park Ashland November 2019 008.jpg (CC BY-SA 4.0, King of Hearts)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Lithia_Park_Ashland_November_2019_008.jpg"
+   },
+   {
+    "label": "OSU Extension — How the Rogue Valley became famous for pears (search result)",
+    "kind": "academic",
+    "url": "https://extension.oregonstate.edu/crop-production/fruit-trees/how-rogue-valley-became-famous-pears"
+   },
+   {
+    "label": "Wikipedia — Talent, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Talent,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Phoenix, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Phoenix,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Medford, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Rogue Regional Medical Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rogue_Regional_Medical_Center"
+   },
+   {
+    "label": "Wikipedia — Rogue River Wars",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rogue_River_Wars"
+   },
+   {
+    "label": "Wikipedia — Bear Creek Greenway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bear_Creek_Greenway"
+   },
+   {
+    "label": "Wikipedia — Mount Ashland (summit coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Ashland"
+   },
+   {
+    "label": "Oregon Encyclopedia — Angus Bowmer (search result)",
+    "kind": "other",
+    "url": "https://www.oregonencyclopedia.org/articles/bowmer_angus"
+   },
+   {
+    "label": "BroadwayWorld — OSF cancels Green Show for remainder of 2018 (search result)",
+    "kind": "other",
+    "url": "https://www.broadwayworld.com/portland/article/OSF-Cancels-Green-Show-For-Remainder-Of-2018-20180823"
+   },
+   {
+    "label": "City of Ashland — Richter 2011, Sedimentation in the Ashland Watershed (search result)",
+    "kind": "other",
+    "url": "https://www.ashlandoregon.gov/DocumentCenter/View/371/Richter-2011-Sedimentation-in-the-Ashland-Watershed-PDF"
+   },
+   {
+    "label": "USDA NRCS — Tallowbox official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TALLOWBOX.html"
+   },
+   {
+    "label": "Jefferson Public Radio — Ashland heads for water restrictions (5 May 2014; search result)",
+    "kind": "other",
+    "url": "https://www.ijpr.org/environment-energy-and-transportation/2014-05-05/ashland-heads-for-water-restrictions"
+   },
+   {
+    "label": "City of Ashland — water supply document on the TAP intertie (search result)",
+    "kind": "other",
+    "url": "https://www.ashlandoregon.gov/DocumentCenter/View/2569"
+   },
+   {
+    "label": "Plantmaps — Ashland, Oregon climate data (hardiness zone 8a; search result)",
+    "kind": "other",
+    "url": "https://plantmaps.com/en/clim/f/us/oregon/ashland/climate-data"
+   },
+   {
+    "label": "Jefferson Public Radio — What hardiness zone changes mean (3 June 2024; search result)",
+    "kind": "other",
+    "url": "https://www.ijpr.org/show/the-jefferson-exchange/2024-06-03/tue-9-am-what-hardiness-zone-changes-mean-for-plants-and-their-growers"
+   },
+   {
+    "label": "Jefferson Public Radio — Why your March garden should already be growing (6 March 2026; search result)",
+    "kind": "other",
+    "url": "https://www.ijpr.org/podcast/garden-for-life/2026-03-06/why-your-march-garden-should-already-be-growing"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, temperature corrected to the Ashland cooperative station about 2 km away, which runs colder at night than the grid; they are measured-derived. Station records quoted come from the Ashland station via Wikipedia. The hardiness zone was read from the 2023 USDA map, the soil pH is an editor’s estimate, and why Ashland’s nights are colder than Medford’s is unmeasured. Risk levels are editorial.",
   "climateChange": {
-   "outlook2050": "Hotter summers, more fire, chill-hour decline.",
-   "outlook2100": "Rogue Valley increasingly Californianizes — more heat, more fire, less snow in nearby mountains.",
+   "outlook2050": "EPA expects snowpack in the Cascades, which already melts a few weeks earlier than in the 20th century, to melt three to four weeks earlier by 2050, leaving less water in streams in summer, and warns that declining summer streamflow could reduce water for irrigation. No downscaled projection for Ashland is used here.",
+   "outlook2100": "EPA expects the changing climate is likely to more than double the area burned by forest fires in the Northwest in an average year by the end of the century, and notes that increasing wildfires pollute the air. In the editor’s reading, that points to more smoke seasons in the Rogue Valley.",
    "keyShifts": [
     {
-     "variable": "Fire season",
-     "direction": "up"
+     "variable": "Cascade snowpack",
+     "direction": "down",
+     "note": "Warmer winters have reduced average Cascade snowpack by about 20% since 1950 (EPA)."
     },
     {
-     "variable": "Chill hours",
-     "direction": "down"
+     "variable": "Area burned by forest fires",
+     "direction": "up",
+     "note": "Likely to more than double across the Northwest in an average year by late century (EPA)."
     },
     {
-     "variable": "Smoke",
-     "direction": "up"
+     "variable": "Summer streamflow",
+     "direction": "down",
+     "note": "Flows are rising in late winter and early spring but falling in summer (EPA)."
+    },
+    {
+     "variable": "Summer afternoons",
+     "direction": "up",
+     "note": "In the station-corrected record, June–August highs for 1996–2025 run about 0.5 °C above the 1991–2020 mean."
     }
    ],
-   "resilienceNote": "Climate is drifting hotter but remains among the most livable in the Pacific NW."
+   "resilienceNote": "Ashland’s water comes mainly from Ashland Creek and Reeder Reservoir, and since 2014 the Talent–Ashland–Phoenix intertie has linked it to Medford’s supply for drought or emergency use. In the editor’s reading that backup softens, but does not remove, the risk of dry years."
   },
   "deepSections": [
    {
-    "id": "ashland-siskiyou-shadow",
-    "title": "Siskiyou rain shadow and the Rogue Valley dry slot",
+    "id": "ashland-rain-shadow",
+    "title": "Behind the mountains: a dry, bright summer",
     "paragraphs": [
-     "Southwest Oregon’s geography places the Rogue in a partial lee of the Siskiyou–Klamath knot: enough moisture for dryland oak savanna and irrigated orchards, not enough for Willamette-style gray winters. Summer subtropical high pressure caps the region with subsidence — long sunny runs broken by occasional north Pacific troughs.",
-     "The combination yields classic warm-day/cool-night diurnals that wine grapes and pears exploit for acid retention and sugar balance."
+     "Ashland belongs to Oregon’s southwest interior climate zone, where all but the higher ground lies in the rain shadow of the mountains to the west. Peaks in this zone can receive up to about 3,050 mm of precipitation a year, while the valleys and the towns in them generally get about 510 mm or less. The atlas record for Ashland gives about 586 mm a year, with December the wettest month at about 110 mm.",
+     "The rain is lopsided. June to August together bring about 31 mm, and the longest dry spell of an average year lasts about 65 days. Cloud cover at nearby Medford averages about 21% in July against 86% in December, and relative humidity in the atlas record averages about 41% in August. Summer is the season of open skies, and of dry fuel on the hills around town."
     ]
    },
    {
-    "id": "ashland-theatre-climate",
-    "title": "Outdoor theatre season and the shoulder-season comfort window",
+    "id": "ashland-cold-nights",
+    "title": "Cold nights at the upper end of the valley",
     "paragraphs": [
-     "The Oregon Shakespeare Festival’s outdoor stages depend on summer evenings that cool reliably — a thermal pattern rare in humid eastern North America at the same temperatures. When smoke intrudes from regional fires, the festival’s economics and air-quality safety protocols intersect directly with climate variability."
+     "Ashland sits about 165 m higher than Medford and on average runs about 1–2 °C cooler. The atlas record shows that by day, with July afternoons near 32°C against Medford’s 34°C, and it shows colder nights as well: about 103 frost days a year in Ashland against about 53 in Medford, and January nights near −1°C against 0°C.",
+     "The record behind these figures is the Daymet grid corrected to the Ashland cooperative station, about 2 km from the town point, which runs colder at night than the uncorrected grid. Why Ashland’s nights are colder has not been measured here; cold air settling from the slopes is one possibility, but that is an inference. Summer nights stay cool: the station’s warmest summer night averaged about 17°C in 1991–2020."
     ]
    },
    {
-    "id": "ashland-fire-smoke",
-    "title": "Klamath–Siskiyou fire regime and smoke climatology",
+    "id": "ashland-fire-smoke-water",
+    "title": "Fire, smoke and water in the dry season",
     "paragraphs": [
-     "Southern Oregon sits in one of the West’s most lightning-prone, fuel-rich interfaces between interior dryness and coastal moisture penetration. Megafire smoke seasons are now a recurring constraint on tourism, viticulture, and respiratory health — as much a part of the lived climate as January frost."
+     "On 8 September 2020, during a spell of unusually high winds and dry weather, the Almeda Drive Fire started in Ashland and burned northwest through Talent and Phoenix. More than 2,800 structures were destroyed between the three towns; roughly a third of Talent and much of Phoenix burned. Officials said the fire was human-caused, and a separate fire that merged with it led to an arrest for arson.",
+     "Smoke is the more frequent cost. In 2018, by the festival’s annual report, smoke led it to cancel nine performances and move 17 from the outdoor Allen Elizabethan Theatre to Ashland High School. It attributed about $2 million of that year’s loss to smoke, and its free Green Show ended early that August.",
+     "Water is the quieter constraint. Ashland draws mainly on Ashland Creek and Reeder Reservoir in the watershed above town, and in dry years the city curtails use once inflow to Reeder falls below demand. Since 2014 the Talent–Ashland–Phoenix intertie has brought in water from Medford’s system as a backup. Emigrant Lake, the irrigation reservoir east of town, fell to 3% of capacity in the 2020–21 drought."
+    ]
+   },
+   {
+    "id": "ashland-creek-floods",
+    "title": "Ashland Creek floods and an eroding watershed",
+    "paragraphs": [
+     "Ashland Creek drains about 80 km² of mountain slopes above town, falling from an elevation of about 2,300 m to about 520 m where it meets Bear Creek. Erosion on the upper tributaries and rain falling on snow send sediment and woody debris downstream, and debris jams can break and release surges. Five significant floods damaged property in Ashland in the second half of the 20th century.",
+     "In 1974 a flood dropped about 99,000 m³ of sediment into Reeder Reservoir at once and forced the city to shut down its water supply for a time. On New Year’s Day 1997 the creek jumped its banks when debris blocked the culverts under Winburn Way, flooding Lithia Park and sending water and boulders into the Plaza. The watershed’s granitic soils erode easily, and landslides followed heavy rain in both years."
     ]
    }
   ]
  },
  "history": {
-  "why": "Ashland sits at the southeastern end of the Rogue Valley, a pocket between the Siskiyous and the Cascades where a little marine air still leaks in along the Rogue River corridor but the Klamath Mountains block the worst coastal gray. Summers run warmer and drier than the Oregon coast; winters stay milder than the high Cascades. The valley floor develops a notable diurnal swing — hot afternoons, cool nights — that rewards tree fruit and vineyard work. Lithia water and theatre made the climate famous; the rain shadow and valley inversion made it true. Smoke can still cancel outdoor Shakespeare, which is the honest review of a drying Bear Creek corridor.",
+  "why": "Ashland lies near the south end of the Rogue Valley, in the foothills where the Siskiyou and Cascade ranges meet. Mountains between the valley and the Pacific catch most of the winter rain, so the town gets about 586 mm a year and almost none in July and August. Summer afternoons average about 30°C and nights about 10°C, and frost comes on about 103 nights a year. Warm days and cool nights helped make the valley pear country and let plays run outdoors all summer; the same dry season now feeds fires and smoke. Ashland Creek, falling from Mount Ashland, has supplied the town’s mills, its water and its park.",
   "history": [
-   "In July 1935 a young English teacher named Angus Bowmer wanted to stage Shakespeare in the roofless shell of Ashland's old Chautauqua hall. The city fathers agreed on one condition: that boxing matches be held on the same stage in the afternoons, to cover the losses the plays were sure to make. The plays sold out and paid for the boxing. From that bargain grew the Oregon Shakespeare Festival, which now runs most of the year, employs hundreds of people and is the reason a town of about twenty thousand fills its hotels for most of the year.",
-   "The valley's first story is older and harsher. The Takelma and Shasta peoples lived along Bear Creek and the Rogue River, harvesting salmon and acorns from the oak savanna, until gold was found at nearby Jacksonville in 1851 and miners poured in. The Rogue River Wars of 1855–56 ended with survivors marched and shipped north to the Siletz and Grand Ronde reservations. A flour mill on Ashland Creek gave the new town its first name, Ashland Mills, after a settler's home county in Ohio. In December 1887 a golden spike was driven at Ashland to join the Oregon and California railroads, linking Portland to San Francisco by rail for the first time.",
-   "Boosters then tried to turn the town into a spa. In the 1910s voters approved bonds to pipe sulphurous, faintly fizzy lithia water from springs outside town into fountains on the plaza, and hired John McLaren, the designer of San Francisco's Golden Gate Park, to lay out a park of nearly a hundred acres along the creek. The spa never quite took off — the water is an acquired taste, and the fountains still let visitors find that out for themselves — but Lithia Park became the town's living room, and the festival gave visitors a better reason to come. In September 2020 the Almeda Fire raced down the Bear Creek valley through Talent and Phoenix, destroying some 2,500 homes just a few kilometres from the plaza."
+   "Before White settlement, Shasta people lived along Ashland Creek about where the town stands, and Takelma people lived across the Rogue Valley, most of their villages along the Rogue River itself. Hudson’s Bay Company trappers following the Siskiyou Trail passed through in the 1820s. After gold was found at Rich Gulch in 1851, the camp that became Jacksonville grew up, and in January 1852 settlers including Abel Helman and Eber Emery arrived; Helman filed one of the first land claims, and he and Emery built a sawmill on the creek, then a flour mill in 1854. The town was Ashland Mills, named for Helman’s home county in Ohio, until the post office dropped “Mills” in 1871. The Rogue River Wars of 1855–56 ended with surviving Takelma forcibly moved to the Siletz and Grand Ronde reservations; their descendants are citizens of the Confederated Tribes of Siletz Indians and the Confederated Tribes of the Grand Ronde Community of Oregon.",
+   "Mills drove the early town, and in the 1860s and 1870s the Ashland Woolen Mills made clothing and blankets from local wool. The railroad reached Ashland from Portland in 1884, and on 17 December 1887 a golden spike driven in Ashland joined the line from the north to the line from California, completing a rail circle around the United States. Ashland shipped pears, peaches and apples until most rail traffic shifted to a route through Klamath Falls in the late 1920s. Valley growers, finding the climate and clay soils better suited to pears, had removed over 94% of their apple acreage by 1930. In 1914 voters approved bonds to pipe lithia water from a spring on Emigrant Creek into a park designed by John McLaren of San Francisco’s Golden Gate Park; the spa never took off, but Lithia Park did.",
+   "In 1935 Angus Bowmer, an English teacher at Southern Oregon Normal School, saw an Elizabethan playhouse in the roofless walls of the town’s old Chautauqua building. City leaders lent money for plays at the Fourth of July celebration but asked him to add boxing matches to cover the expected losses; in the end the profit from the plays covered the boxing’s losses. Twelfth Night opened on 2 July 1935, and the Oregon Shakespeare Festival grew into a company offering 800 to 850 performances a year. Ashland was a sundown town at least until the Second World War. Southern Oregon University is now the largest employer, and the city counted 21,360 people in 2020."
   ],
   "deepTitle": "Bard and lithia",
   "deep": [
-   "The gold rush that opened the Rogue Valley was violent even by the standards of its time. Miners and volunteer militias attacked Takelma villages, Takelma warriors struck back, and federal troops ended the war in 1856 by removing nearly every Native family from the valley. Descendants of those families are now part of the Confederated Tribes of Siletz Indians and the Grand Ronde community, and some of the valley's place names have begun to change as their histories are told.",
-   "The Chautauqua movement brought lecture circuits, music and summer education to small towns across America, and Ashland built a domed hall for it in 1893. When the dome was replaced, the circular wall that remained reminded Bowmer of an Elizabethan playhouse. The festival won a special Tony Award for regional theatre in 1983, and its outdoor Allen Elizabethan Theatre still stands roughly where the Chautauqua tents once rose.",
-   "The lithia water scheme was the dream of a few promoters who imagined Ashland as a western Saratoga Springs. The mineral water comes from springs a few kilometres east of town and is piped to the plaza fountains, where it tastes strongly of salt and sulphur. The grand hotel and bathhouses never got built; what remains is the park, with its duck ponds, Japanese garden and creekside trails, and a fountain that has embarrassed generations of first-time drinkers.",
-   "Ashland sits in one of Oregon's sunniest corners, and that same dry summer climate is what feeds the fires that now define the late season. The Almeda Fire started on the north edge of Ashland on a windy September morning and ran north for kilometres through mobile-home parks and neighbourhoods. Smoke from fires across southern Oregon and northern California has also forced the festival to cancel or move outdoor shows in several recent summers."
+   "The Takelma were foragers who organised the year around stored food. Salmon from the Rogue gave fat and protein; acorns from the valley’s oaks and the bulbs of camas gave carbohydrates, and a native tobacco was their only cultivated crop. In winter families lived in semi-subterranean houses built up with sugar pine planks. Much of what is known was recorded later, by linguists such as Edward Sapir who worked with descendants. In the late 1980s Agnes Baker Pilgrim, granddaughter of the Takelma chief George Harney, became the people’s best-known voice, and in 1994 a Sacred Salmon Ceremony was held on the Applegate River for the first time in about a century and a half.",
+   "The festival’s stage grew out of an earlier summer culture. Ashland built a Chautauqua hall in 1893 for annual ten-day seasons of lectures and music; at its height it held audiences of 1,500 for William Jennings Bryan and John Philip Sousa. A domed building replaced it in 1917 and fell into disrepair after the movement faded in the 1920s; its surviving outer walls still surround the outdoor Elizabethan Theatre. The festival won a Tony Award for outstanding achievement in regional theatre in 1983, and since 1952 its outdoor season has closed with company members carrying candles into the darkened theatre while Prospero’s “Our revels now are ended” is spoken.",
+   "The lithia scheme rested on chemistry. A spring found on Emigrant Creek in 1907 tested with what was reported as the second-highest lithium concentration of any natural spring, after Saratoga’s in New York, and the newspaper publisher Bert Greer campaigned for a mineral-water resort. What followed was a long dispute over spending and control of the park, and a free auto camp opened along its margins in 1915. The spa idea revived briefly in the 1920s, when a vision of Ashland as a resort on the model of Baden-Baden lay behind the Mark Antony Motor Hotel downtown. From 1937 the park superintendent Chet Corry brought native plants into Lithia Park.",
+   "Skiing on Mount Ashland began with backcountry skiers in the 1950s, some of whom built the first lodge and lift; the area opened to the public on 11 January 1964. It changed hands several times, and when its Seattle owner announced in 1991 that it would move the chairlifts to Stevens Pass and close the mountain, a “Save Mt. Ashland” campaign raised money for the city to buy it. Since 1992 the nonprofit Mt. Ashland Association has run it."
   ]
  },
  "hero": {
   "file": "Lithia Park Ashland November 2019 008.jpg",
-  "alt": "Lithia Park trees and creek in Ashland's Rogue Valley"
+  "alt": "The Japanese Garden in Lithia Park, Ashland, Oregon, in November 2019"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 586 mm of precipitation a year; more than half November–February; July about 6 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 585.9; Nov 81.1, Dec 109.8, Jan 78.2, Feb 67.6 (57%); Jul 5.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons about 32°C, nights about 11°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC Jul 32.1; lowC Jul 11.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Longest dry spell about 65 days; about 103 frost days against Medford’s 53",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 65.3; frostDays 103 (Medford sheet 52.8)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csb: warmest month mean below 22°C, dry summer, mild winter",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul mean (32.1+11.1)/2 = 21.6°C; Jul 5.8 mm vs Dec 109.8 mm; Dec mean 3.8°C",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 10°C, nights near −1°C; snow on the ground about 2 days; December about 110 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 10.1, meanLowC −1.2; snowpackDays 2.2; Dec precip 109.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Highs 14°C in March to 22°C in May; lows 0°C to 5°C; rain 62 mm to 41 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 14.4, May 22.1; lowC Mar 0.1, May 5.2; precip Mar 61.9, May 41.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 30°C, nights near 10°C, about 15 days above 35°C, July–August 6–7 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 30, meanLowC 9.9; daysAbove35C 15.4; precip Jul 5.8, Aug 7.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Highs 27°C to 13°C, lows 7°C to 1°C, October 44 mm, November 81 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 27.3, Nov 12.6; lowC Sep 6.9, Nov 0.6; precip Oct 44.3, Nov 81.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "Summer nights about 20°C below the day’s high",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual summerDayNightSwingC 20.1 in the sheet",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −9°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC −9.3 in the sheet",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 159 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frostFreeDays 159 in the sheet",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[ashland-rain-shadow]",
+    "claim": "June–August about 31 mm; August humidity about 41%",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer precipMm 31.2; humidityPct Aug 41",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "June–August highs about 0.5°C above 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020 jjaHighDeltaC 0.5 in the sheet",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[medford-or]",
+    "claim": "Medford July highs about 34°C, about 31 days above 35°C, January lows about 0°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "medford-or sheet: Jul high 34.0, daysAbove35C 31.1, Jan low 0.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[klamath-falls]",
+    "claim": "January lows about −5°C, about 284 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "klamath-falls sheet: Jan low −4.7, precip 283.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[mount-shasta-ca]",
+    "claim": "About 1,179 mm a year, July afternoons near 32°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "mount-shasta-ca sheet: precip 1179, Jul high 32.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Ashland is at 594 m (GNIS); atlas 595 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+    "quote": "Ashland is at 1,949 feet (594 m) above sea level in the foothills of the Siskiyou and Cascade ranges",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Ashland Creek rises on Mount Ashland (2,296 m) and joins Bear Creek, which flows northwest to the Rogue",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+    "quote": "Ashland Creek and its tributaries begin on the flanks of Mount Ashland, at 7,533 feet (2,296 m) above sea level",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Peaks up to about 3,050 mm, valleys about 510 mm or less, in the rain shadow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+    "quote": "mountain peaks in this zone receive up to 120 inches or 3,050 millimetres of precipitation a year, the urban areas and the valleys ... 20 inches (510 mm) or less",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[ashland-cold-nights]",
+    "claim": "Ashland about 1–2°C (2–3°F) cooler than Medford; warmest summer night 17°C mean 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+    "quote": "Ashland tends to be 2–3 °F cooler than Medford due to being 600 feet higher in elevation",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Record 44.4°C on 29 June 2021; record low −20°C in December 1972",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+    "quote": "112 °F (44.4 °C), observed on June 29, 2021, and the record low of −4 °F (−20 °C) occurred in December 1972",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Snowfall averages about 36 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+    "quote": "The average annual snowfall is only 1.4 inches or 0.04 metres",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[ashland-rain-shadow]",
+    "claim": "Medford cloud cover 21% in July, 86% in December",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+    "quote": "Cloud cover in nearby Medford varies from an average of 21 percent in July to 86 percent in December",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Lithia fountains: strong mineral taste, slight fizz, tried by visitors",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+    "quote": "It has a strong mineral taste and slight effervescence, and the lithia water fountains found on the town plaza are frequently tasted by unsuspecting tourists",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Ashland]",
+    "claim": "21,360 (2020); SOU largest employer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+    "quote": "The town's largest employer is Southern Oregon University (SOU), which has a faculty and staff of more than 750",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Hospital restructured in 2026 as satellite of Rogue Regional, essentially a free-standing ER",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+    "quote": "After restructuring in 2026, it functions as a satellite campus of Rogue Regional Medical Center and essentially a free-standing emergency room",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "2020: 10.3% of units vacant, 45.4% renter-occupied",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+    "quote": "10,966 housing units, of which 10.3% were vacant ... 54.6% were owner-occupied and 45.4% were renter-occupied",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[klamath-falls]",
+    "claim": "About 100 km by road to Klamath Falls on Oregon Route 66 (Green Springs Highway)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+    "quote": "Route 66 leads east 63 miles (101 km) to Klamath Falls (Ashland article); the Green Springs Highway article gives the route as 96 km long",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Shasta along Ashland Creek; HBC trappers 1820s; settlers January 1852; Helman and Emery sawmill; flour mill 1854",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+    "quote": "Settlers arrived in the Ashland area in January 1852, including Robert B. Hargadine, Sylvester Pease, Abel D. Helman, Eber Emery",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Ashland Mills named for Ashland County, Ohio; Mills dropped 1871",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+    "quote": "originally called “Ashland Mills”, was named after Ashland County, Ohio, the original home of founder Abel Helman",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Rail trade in pears, peaches and apples until traffic moved via Klamath Falls (1926)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+    "quote": "Until 1926, when most rail service began taking a different route (east through Klamath Falls ...), Ashland thrived on rail trade",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Sundown town at least until the Second World War",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+    "quote": "Ashland was a sundown town at least until World War II",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[ashland-creek-floods]",
+    "claim": "Watershed about 80 km², from about 520 m to 2,300 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland_Creek",
+    "quote": "Elevations within the Ashland Creek watershed vary from about 1,700 feet (520 m) at the mouth to about 7,500 feet (2,300 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Rain-on-snow, debris-jam surges; five significant floods, the last in 1997",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland_Creek",
+    "quote": "Five significant floods, the last in 1997, damaged property in Ashland during the second half of the 20th century",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[ashland-creek-floods]",
+    "claim": "1974 flood deposited about 99,000 m³ in Reeder Reservoir and shut the water supply",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland_Creek",
+    "quote": "a flood in 1974 deposited 130,000 cubic yards (99,000 m3) quickly, forcing the city to temporarily shut down the municipal water supply",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Watershed mostly forest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland_Creek",
+    "quote": "In 2001, this included (rounded to the nearest hundred) 17,100 acres (6,900 ha) of forests",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Lithia Park]",
+    "claim": "38 ha, two duck ponds, bandshell, winter ice rink, Japanese garden, NRHP 1982",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lithia_Park",
+    "quote": "two duck ponds, a large playground, tennis courts, community buildings and, in winter, an ice skating rink",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "1907 spring second-highest lithium after Saratoga; Bert Greer; 1914 bonds; McLaren; 1915 auto camp; Corry 1937",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lithia_Park",
+    "quote": "the water was shown to have the second-highest concentration of (presumably beneficial) lithium in any natural spring (the highest being in the famous springs of Saratoga",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Boxing to cover deficit; plays’ profit covered boxing losses; Twelfth Night 2 July 1935; 800–850 performances",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oregon_Shakespeare_Festival",
+    "quote": "Ironically, the profit from the plays covered the losses the boxing matches incurred",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Chautauqua 1893, audiences of 1,500, Sousa and Bryan; 1917 dome; Tony 1983; candle closing since 1952",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oregon_Shakespeare_Festival",
+    "quote": "In its heyday, it accommodated audiences of 1,500 for appearances by the likes of John Philip Sousa and William Jennings Bryan",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Oregon Shakespeare Festival]",
+    "claim": "Three theatres: outdoor Allen Elizabethan, indoor Thomas and Angus Bowmer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oregon_Shakespeare_Festival",
+    "quote": "two or three plays are staged in the outdoor Allen Elizabethan Theatre, two or three in the intimate Thomas Theatre, and four or five in the traditional Angus Bowmer Theatre",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Bowmer taught English at Southern Oregon Normal School",
+    "verdict": "supported",
+    "sourceUrl": "https://www.oregonencyclopedia.org/articles/bowmer_angus",
+    "quote": "invited to teach English at Southern Oregon Normal School in Ashland (now Southern Oregon University) in 1931",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Takelma foragers; acorns and camas; tobacco only crop; sugar pine plank houses; Sapir; Agnes Baker Pilgrim; 1994 Salmon Ceremony",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Takelma",
+    "quote": "In 1994, on the banks of the Applegate, the Takelma people performed a Sacred Salmon Ceremony for the first time in a century and a half",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Takelma removed to Siletz and Grand Ronde; descendants enrolled in both",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Takelma",
+    "quote": "Takelma descendants are enrolled citizens of the Confederated Tribes of Siletz Indians of Oregon and Confederated Tribes of the Grand Ronde Community",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Dry oak and chaparral country",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Takelma",
+    "quote": "an environment much different from the dry oak and chaparral country that they knew",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Rogue River Wars 1855–56",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rogue_River_Wars",
+    "quote": "Date October 8, 1855 to June, 1856",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Almeda Drive Fire: more than 2,800 structures between Ashland, Talent and Phoenix; human-caused",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2020_Oregon_wildfires",
+    "quote": "In the Almeda Drive Fire area — between Ashland, Talent, and Phoenix — more than 2,800 structures were destroyed",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Talent]",
+    "claim": "6,282 (2020); roughly a third destroyed; along I-5 and Route 99",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Talent,_Oregon",
+    "quote": "On September 8, 2020, roughly a third of Talent, along with neighboring Phoenix and parts of Medford and Ashland, were destroyed",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Phoenix]",
+    "claim": "4,475 (2020); record 46.1°C on 27 June 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phoenix,_Oregon",
+    "quote": "Phoenix's record-high temperature is 115 °F (46.1 °C) on June 27, 2021",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Medford]",
+    "claim": "85,824 (2020); county seat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Medford,_Oregon",
+    "quote": "As of the 2020 United States census the city had a total population of 85,824",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Medford]",
+    "claim": "Rogue Regional Medical Center is in Medford",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rogue_Regional_Medical_Center",
+    "quote": "is a regional medical center run by Asante in Medford, Oregon, United States",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Emigrant Lake]",
+    "claim": "Dam 1924, enlarged 1960; 3% in 2020–21 drought",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Emigrant_Lake_(Oregon)",
+    "quote": "During the 2020–21 North American drought, the lake reached 3% capacity",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Mt. Ashland Ski Area]",
+    "claim": "44 trails, The Bowl cirque, early December to mid-April",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Ashland_Ski_Area",
+    "quote": "features 44 trails on 200 acres ... including expert terrain in a glacial cirque called The Bowl",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Mount Ashland]",
+    "claim": "Lodge station snowfall about 570 cm (223 in)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Ashland_Ski_Area",
+    "quote": "Yearly rainfall averages over 60 inches (1,524 mm), while snowfall averages 223 inches (566 cm)",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Opened 11 January 1964; 1991 plan to move lifts to Stevens Pass; Save Mt. Ashland; 1992 lease to MAA",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Ashland_Ski_Area",
+    "quote": "In 1991, Harbor Properties announced its intention to move the chairlifts to its primary operation, Stevens Pass in Washington and close Mt. Ashland",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Rogue Valley AVA established 1991; Pinot Noir, Syrah, Tempranillo; most wineries in tributary valleys",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rogue_Valley_AVA",
+    "quote": "Most wineries in the region are found in the three tributaries' valleys than along the Rogue River itself",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Soda Mountain]",
+    "claim": "46,134 ha; PCT; 1962 lookout; views to Shasta, McLoughlin, Crater Lake rim",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cascade%E2%80%93Siskiyou_National_Monument",
+    "quote": "From the lookout, one can see Mount Shasta, Mount Ashland, Mount McLoughlin, as well as on clear days, the rim of Crater Lake",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Bear Creek Greenway]",
+    "claim": "About 32 km from Ashland to Central Point, no motor vehicles",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bear_Creek_Greenway",
+    "quote": "The Bear Creek Greenway is a 20-mile (32 km) biking and hiking path extending from Ashland to Central Point",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Rail from Portland 1884; golden spike 17 December 1887 completed the rail circle",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/000/ashland-s-golden-spike.htm",
+    "quote": "the driving of the Golden Spike on December 17, 1887, in Ashland ... completed the railroad circle around the United States",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Baden-Baden spa vision behind the Mark Antony Motor Hotel",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/000/ashland-s-golden-spike.htm",
+    "quote": "the vision of turning Ashland into a “spa” resort on the model of Baden Baden ... behind the development of a modern luxury hotel downtown",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Cascade snowpack down 20% since 1950; melt 3–4 weeks earlier by 2050",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf",
+    "quote": "Warmer winters have reduced average snowpack in the Cascades by 20 percent since 1950",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Area burned likely to more than double by end of century; fires pollute air",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf",
+    "quote": "likely to more than double the area in the Northwest burned by forest fires during an average year by the end of the 21st century",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "By 1930 over 94% of apple acreage removed; warm days, cool nights, heavy clay suit pears",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/crop-production/fruit-trees/how-rogue-valley-became-famous-pears",
+    "quote": "by 1930, over 94% of the apple acreage had been removed and pears became the number-one orchard crop",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "1913 fire blight epidemic destroyed large pear acreages",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/node/101061",
+    "quote": "In 1913 a severe fire blight epidemic destroyed large acreages of pears in the Rogue Valley",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Pears remain the region’s largest agricultural commodity",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/node/101061",
+    "quote": "allowing pears to remain the largest agricultural commodity in the region",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "2018: nine performances cancelled, 17 moved to Ashland High School; about $2 million of $2.6 million loss",
+    "verdict": "supported",
+    "sourceUrl": "https://www.washingtontimes.com/news/2019/jul/23/oregon-shakespeare-festival-may-change-theater-due/",
+    "quote": "cancel nine performances and move 17 performances from its outdoor Elizabethan Theatre indoors to Ashland High School",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[ashland-fire-smoke-water]",
+    "claim": "Green Show ended early, on 26 August 2018, because of smoke",
+    "verdict": "supported",
+    "sourceUrl": "https://www.broadwayworld.com/portland/article/OSF-Cancels-Green-Show-For-Remainder-Of-2018-20180823",
+    "quote": "The free series of performances usually run into mid-October. However this year, they'll end on Sunday, August 26",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "1 January 1997: debris blocked culverts under Winburn Way; park and Plaza flooded",
+    "verdict": "supported",
+    "sourceUrl": "https://ashland.news/a-look-back-at-ashlands-new-years-day-flood",
+    "quote": "logs, mud, and debris clogged the culverts under Winburn Way at the entrance to Lithia Park",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Landslides in 1974 and 1997 after heavy rain on saturated soils",
+    "verdict": "supported",
+    "sourceUrl": "https://ashlandoregon.gov/DocumentCenter/View/370/Stiles-et-al-Slope-Stability-Analysis-Poster-PDF",
+    "quote": "in 1974 and 1997, dozens of landslide events were triggered by large amounts of precipitation on already saturated soils",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Watershed soils granitic and erodible",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ashlandoregon.gov/DocumentCenter/View/371/Richter-2011-Sedimentation-in-the-Ashland-Watershed-PDF",
+    "quote": "the soil is granitic, thus tending to exhibit erosive qualities (Badura and Jahn, 1977)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Tallowbox: somewhat excessively drained, granitic colluvium, slopes 20–70%",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TALLOWBOX.html",
+    "quote": "somewhat excessively drained soils that formed in colluvium derived from granitic rocks; slopes are 20 to 70 percent",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Curtailment when inflow to Reeder falls below use",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ijpr.org/environment-energy-and-transportation/2014-05-05/ashland-heads-for-water-restrictions",
+    "quote": "once the water flowing into Reeder Reservoir drops below the overall water usage, curtailment will start",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "TAP intertie linked Ashland to Medford Water Commission sources in 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ashlandoregon.gov/DocumentCenter/View/2569",
+    "quote": "Ashland connected to the Medford Water Commission water sources in 2014 with the construction of the Talent, Ashland, Phoenix Intertie (TAP) Project",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Ashland zone 8a (2023 map)",
+    "verdict": "supported",
+    "sourceUrl": "https://plantmaps.com/en/clim/f/us/oregon/ashland/climate-data",
+    "quote": "Ashland is located in USDA Plant Hardiness Zone 8a",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Medford moved from 8a to 8b on the 2023 map",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ijpr.org/show/the-jefferson-exchange/2024-06-03/tue-9-am-what-hardiness-zone-changes-mean-for-plants-and-their-growers",
+    "quote": "Medford, for example, switched from zone 8a to 8b",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Mother’s Day for tomatoes and peppers; March for cold-hardy vegetables",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ijpr.org/podcast/garden-for-life/2026-03-06/why-your-march-garden-should-already-be-growing",
+    "quote": "the Mother's Day guideline applies mainly to warm-season crops such as tomatoes and peppers, which cannot tolerate frost",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Japanese Garden, Lithia Park, Ashland, Oregon; 1 November 2019; CC BY-SA 4.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lithia_Park_Ashland_November_2019_008.jpg",
+    "quote": "English: Japanese Garden, Lithia Park, Ashland, Oregon. ... 1 November 2019",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Bearings and distances: Talent 7.8 km NW, Phoenix 12.5 km NW, Medford 20.0 km NW, Emigrant Lake 9.4 km ESE, Klamath Falls 76.5 km E, Mount Shasta 103.3 km SSE",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+    "quote": "Ashland is about 12 miles (19 km) southeast of Medford and 285 miles (459 km) south of Portland",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "whose summit stands at an elevation of 2,296 m about 12 km south",
+    "now": "whose summit stands at an elevation of 2,296 m about 13 km south",
+    "why": "Straight-line distance from the town point to Mount Ashland’s summit coordinates (Wikipedia, 42.0807°N 122.7169°W) is 12.7 km, bearing 183°."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "with Mount Ashland about 12 km south",
+    "now": "with the summit of Mount Ashland about 13 km south",
+    "why": "Straight-line distance from the town point to Mount Ashland’s summit coordinates (Wikipedia, 42.0807°N 122.7169°W) is 12.7 km, bearing 183°."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "at the dry upper end of Oregon’s Rogue Valley, where summers bring weeks without rain and wildfire smoke has become the season’s main hazard.",
+    "now": "at the upper end of Oregon’s dry Rogue Valley, where summers bring weeks without rain and wildfire smoke has become a recurring summer hazard.",
+    "why": "Ashland (about 586 mm) is slightly wetter than Medford (about 553 mm) in the atlas record, so “dry upper end” wrongly implied the upper valley is drier; “main hazard” was an unsourced ranking."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "The town sits about 180 m higher than Medford",
+    "now": "The town sits about 165 m higher than Medford",
+    "why": "Atlas elevations are 595 m for Ashland and 430 m for Medford, a difference of about 165 m; Wikipedia’s “600 feet higher” (about 180 m) does not match the elevations the app shows."
+   },
+   {
+    "field": "place.nearbyContrasts[medford-or]",
+    "was": "About 20 km northwest and about 180 m lower",
+    "now": "About 20 km northwest and about 165 m lower",
+    "why": "Atlas elevations are 595 m for Ashland and 430 m for Medford, a difference of about 165 m; Wikipedia’s “600 feet higher” (about 180 m) does not match the elevations the app shows."
+   },
+   {
+    "field": "place.nearbyContrasts[Mount Ashland]",
+    "was": "About 12 km south, its summit at an elevation of 2,296 m. The ski area there averages about 600 cm of snow a year and runs from early December to mid-April",
+    "now": "About 13 km south, its summit at an elevation of 2,296 m. The weather station at the ski lodge averages about 570 cm of snowfall a year, and the ski season runs from early December to mid-April",
+    "why": "Straight-line distance from the town point to Mount Ashland’s summit coordinates (Wikipedia, 42.0807°N 122.7169°W) is 12.7 km, bearing 183°. Wikipedia’s ski-area page gives three inconsistent snowfall figures (235 in in the text, 368 in in the infobox, 223 in in the lodge climate table); the named lodge station figure, 223 in (about 570 cm), is used."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "the most damaging wind of recent memory was the dry, unusually strong wind that drove the September 2020 fires.",
+    "now": "unusually high winds in September 2020 drove the Almeda Drive Fire through Talent and Phoenix.",
+    "why": "“Most damaging wind of recent memory” is an unsourced ranking; the source says only that unusually high winds spread the September 2020 fires."
+   },
+   {
+    "field": "place.thingsToDo[Mt. Ashland Ski Area]",
+    "was": "and an average of about 600 cm of snow a year.",
+    "now": "and about 570 cm of snowfall a year at its lodge weather station.",
+    "why": "Wikipedia’s three snowfall figures disagree; the named lodge-station figure, 223 in (about 570 cm), is used."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "EPA expects Oregon’s mountain snowpack to melt three to four weeks earlier by 2050 than in the 20th century",
+    "now": "EPA expects snowpack in the Cascades, which already melts a few weeks earlier than in the 20th century, to melt three to four weeks earlier by 2050",
+    "why": "EPA’s statement is about the Cascades snowpack, and the three-to-four-week figure is for 2050 against the 20th century only implicitly; wording now follows EPA."
+   },
+   {
+    "field": "profile.deepSections[ashland-cold-nights]",
+    "was": "Ashland sits about 180 m higher than Medford and, by the town station’s long record, runs about 1–2 °C cooler.",
+    "now": "Ashland sits about 165 m higher than Medford and on average runs about 1–2 °C cooler.",
+    "why": "Atlas elevations are 595 m for Ashland and 430 m for Medford, a difference of about 165 m; Wikipedia’s “600 feet higher” (about 180 m) does not match the elevations the app shows. The 1–2 °C figure is Wikipedia’s unattributed “2–3 °F cooler”, not a stated station record."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "and in January 1852 settlers including Abel Helman and Eber Emery took claims on Ashland Creek and built a sawmill, then a flour mill in 1854.",
+    "now": "and in January 1852 settlers including Abel Helman and Eber Emery arrived; Helman filed one of the first land claims, and he and Emery built a sawmill on the creek, then a flour mill in 1854.",
+    "why": "Wikipedia says Helman and Hargadine filed the first donation land claims; it does not say Emery took a claim."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "In winter families lived in semi-subterranean houses roofed with sugar pine planks.",
+    "now": "In winter families lived in semi-subterranean houses built up with sugar pine planks.",
+    "why": "Wikipedia describes superstructures of vertically placed sugar pine planks, not a plank roof."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "Boosters pictured a western Baden-Baden; what followed was a long dispute over spending and control of the park, a free auto camp opened beside it in 1915, and the Mark Antony Hotel downtown.",
+    "now": "What followed was a long dispute over spending and control of the park, and a free auto camp opened along its margins in 1915. The spa idea revived briefly in the 1920s, when a vision of Ashland as a resort on the model of Baden-Baden lay behind the Mark Antony Motor Hotel downtown.",
+    "why": "NPS ties the Baden-Baden vision to the late-1920s Mark Antony Motor Hotel, not to the 1914 bond campaign; the hotel’s name is the Mark Antony Motor Hotel."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.thingsToDo[Bear Creek Greenway]",
+    "claim": "A paved path of about 32 km",
+    "why": "“paved” not stated by the source (Wikipedia describes a two-lane path closed to motor vehicles)."
+   },
+   {
+    "field": "profile.deepSections[ashland-fire-smoke-water]",
+    "claim": "Outdoor plays at the Oregon Shakespeare Festival go on only when the air is judged safe",
+    "why": "No source found stating the festival’s air-quality policy."
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Water power drove the early town",
+    "why": "No source states the mills were water-powered; sentence now says only that mills drove the early town."
+   }
+  ]
  }
 }

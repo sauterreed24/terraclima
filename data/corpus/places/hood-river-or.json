@@ -10,25 +10,23 @@
   "name": "Hood River & the Columbia Gorge Orchard Belt",
   "lat": 45.7054,
   "lon": -121.5215,
-  "elevationM": 49,
-  "reliefContext": "South bank of the Columbia Gorge; Mt. Hood (3429 m) rises south, Cascade crest divides marine and continental climates.",
-  "biome": "Transitional coniferous-oak woodland",
-  "koppen": "Csb / Dsb transition",
+  "elevationM": 85,
+  "reliefContext": "On the south bank of the Columbia River, at the mouth of the Hood River, at an elevation of 85 m. The orchard valley climbs south toward Mount Hood, whose summit stands at an elevation of 3,429 m about 39 km south-southwest.",
+  "biome": "Transitional dry woodland of Oregon white oak, ponderosa pine and cottonwood, between Cascade rainforest and Columbia Plateau grassland",
+  "koppen": "Csb",
   "archetypes": [
+   "gap-wind-corridor",
    "orchard-valley",
-   "river-valley-moderation",
-   "thermal-belt",
    "rain-shadow-sanctuary"
   ],
   "drivers": [
-   "rain-shadow",
-   "river-moderation",
    "gap-winds",
-   "aspect-slope"
+   "rain-shadow",
+   "cold-air-drainage"
   ],
-  "summaryShort": "One of North America's finest fruit belts, on the east-of-crest edge of the Cascades.",
-  "summaryImmersive": "The Columbia River carves the only sea-level gap through the Cascades, and climate tags along. On the west side of the crest, Portland sits in drizzly Pacific maritime. Sixty miles east, Hood River sees more sun, warmer summers, and reliable cold winter nights — perfect for pears, apples, and cherries. Orchards climb the south-facing Hood River Valley slope for miles, each bench a different thermal belt. Mt. Hood stands cloud-capped south; summer winds roar through the Gorge at 30 knots; winters are crisp, dry, and bright.",
-  "whyDistinct": "The Cascade rain shadow begins right at Hood River — rainfall drops from ~1,900 mm at Cascade Locks to ~800 mm at Hood River to ~350 mm at The Dalles, 30 km east. Meanwhile, river-valley moderation, gap winds, and mid-slope thermal belts all converge on a small, famous orchard landscape.",
+  "summaryShort": "A Columbia Gorge river town where the Cascade rain shadow begins: about 830 mm a year against 1,940 mm at Cascade Locks, with windy summer afternoons near 28 °C.",
+  "summaryImmersive": "Hood River sits where the Hood River meets the Columbia, in the deep trench the Columbia cuts through the Cascades almost to sea level. West of town the gorge walls carry temperate rainforest; east of it the oaks and ponderosa pines thin toward grassland. The town takes about 830 mm of precipitation a year in the 1996–2025 record, most of it from November to January, while July averages about 3 mm. Summer afternoons run near 28 °C, and the pressure difference between the cool Pacific side and the hot interior drives a west wind up the river that made the waterfront a windsurfing and kiteboarding centre. South of town the Hood River Valley rises toward Mount Hood in orchards of pears, apples and cherries, watered by streams that start on its glaciers. The tradeoffs are real: winter ice and east wind can shut Interstate 84, and fire seasons now bring smoke and evacuations to the valley.",
+  "whyDistinct": "The Columbia cuts through the Cascades in a gorge that drops nearly to sea level, so Pacific air enters the range through a narrow trench rather than over it. Storms unload on the western gorge, where Cascade Locks, about 28 km west, averages about 1,940 mm a year; Hood River’s grid record gives about 830 mm, and the Columbia Gorge Regional Airport near The Dalles about 350 mm. When the interior is hotter than the coast, as on most summer afternoons, air rushes east through the gap, the wind the waterfront is known for; in winter the gradient can reverse and push cold interior air west. Hood River sits at the hinge of that gradient, with a glacier-fed valley behind it.",
   "climate": {
    "tempHighC": [
     6.4,
@@ -123,91 +121,93 @@
    "diurnalWinterC": 7
   },
   "soil": {
-   "texture": "Deep volcanic loess on basalt",
+   "texture": "Hood loam and related soils: very deep silty or loamy lake deposits on dissected terraces",
    "drainage": "good",
    "phRange": [
     5.6,
     6.6
    ],
-   "organicMatterPct": [
-    3,
-    6
-   ],
    "waterHolding": "moderate",
-   "notes": "Among the best orchard soils in the Pacific Northwest — deep, well-drained, moderately fertile."
+   "notes": "The official description of the Hood series, whose typical profile is a cultivated Hood loam in Hood River County, describes very deep, well-drained soils formed in silty or loamy lacustrine deposits on terraces at elevations of about 30–300 m. The description’s pH figures could not be opened for this check, so the range of 5.6–6.6 and the moderate water holding are an editor’s estimate; test before planting."
   },
   "growability": {
    "score": 86,
    "hardinessZone": "8a",
    "growsWell": [
-    "Pears (world-class)",
-    "Apples",
-    "Cherries",
-    "Peaches",
-    "Grapes (Pinot Gris, Chardonnay)",
-    "Hops"
+    "Anjou pears, the valley’s main commercial crop since growers replaced apples after the 1919 freeze; the county leads the world in Anjou pear production",
+    "Sweet cherries and apples, the other two fruits of the Hood River Valley orchards",
+    "Wine grapes such as Pinot noir, Syrah, Chardonnay and Gewürztraminer, grown in the Columbia Gorge wine region",
+    "Lavender, grown at farms along the Fruit Loop"
    ],
    "tricky": [
-    "Citrus",
-    "Subtropical perennials"
+    "Anything that needs summer rain: July and August average only about 3–8 mm, so gardens and orchards depend on irrigation",
+    "Plants rated only for zone 8b or warmer, especially up-valley toward Odell and Parkdale, which the editor reads as zone 7b on the 2023 USDA map",
+    "Citrus and other subtropical plants: the coldest night of an average year falls to about −11 °C",
+    "Tall or brittle plants on exposed riverfront lots in the summer west wind"
    ],
-   "orchard": "Among the most productive pear-growing regions globally. Thermal-belt siting on the slopes of the Hood River Valley is textbook."
+   "orchard": "Oregon State University’s Mid-Columbia Agricultural Research and Extension Center, at Hood River, serves an industry of more than 8,900 ha of orchards in Hood River and Wasco counties producing pears, cherries and apples. After a disastrous 1919 freeze killed many apple trees, growers planted pears, and Hood River County is now known for Anjou pears; orchardists still switch on wind machines to protect blossoms on frosty spring nights.",
+   "homeGarden": "The editor’s reading of the 2023 USDA map shades the riverfront zone 8a and the valley slopes behind it 7b, so plants hardy to 7b give a margin. The grid record has about 203 frost-free days and frost on about 65 nights a year, and almost no rain falls in July and August, so plan on watering. The OSU Extension office for Hood River County is at the research centre and is the place to ask about local varieties."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Eagle Creek Fire, started by fireworks on 2 September 2017, burned about 20,000 ha of the western gorge; the 2025 Rowena Fire between Mosier and The Dalles burned about 1,470 ha and destroyed dozens of homes, and in 2026 the Grasshopper Fire east of Mount Hood grew past 36,000 ha and brought Level 3 evacuations in Hood River and Wasco counties and closures of Highway 35."
    },
    "flood": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Intense rain and sudden glacier releases on Mount Hood send debris flows down the Hood River’s forks: a 1980 flow on the East Fork destroyed about 10 km of Highway 35 and killed one person, and in November 2006 a lahar from the Eliot Glacier moraines travelled about 48 km to the Columbia."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "July averages about 3 mm of rain and the longest dry spell of an average year runs about 62 days; EPA reports Cascade snowpack down about 20% since 1950 and expects earlier melt and lower summer streamflow for irrigation."
    },
    "extremeHeat": {
-    "level": "moderate",
+    "level": "elevated",
     "trend": "worsening",
-    "note": "2021 dome hit 45°C here."
+    "note": "About nine days a year pass 35 °C in the 1996–2025 grid record, and Hood River’s station reached 43.9 °C on 29 June 2021, its highest on record."
    },
    "extremeCold": {
-    "level": "low",
-    "trend": "improving"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Strong easterly flow can drive interior cold west through the gorge; the station record low is −24 °C, set in January 1957, and the coldest night of an average year is about −11 °C."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Fires on Mount Hood and in the gorge send smoke through the valley; in August 2026 Grasshopper Fire smoke closed Mt. Hood Skibowl and Timberline’s outdoor operations, and EPA expects the area burned in the Northwest to more than double by century’s end."
    },
    "storm": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Winter winds can blow from either the east or the west with enough force to cause widespread damage, and a January 2024 ice storm closed Interstate 84 between Troutdale and Hood River for nearly 31 hours."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "worsening",
+    "note": "USGS reports that atmospheric rivers in January 2021 and January 2022 set off debris flows in the Eagle Creek burn area west of town, causing multiple highway closures and one death."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "An inland river town in the Columbia Gorge, with no exposure to ocean surge or coastal erosion."
    }
   },
-  "localContrast": [
-   {
-    "radiusKm": 50,
-    "precipDeltaPct": -50,
-    "summerHighDeltaC": 3,
-    "note": "vs Cascade Locks / Portland side."
-   }
-  ],
   "nearbyContrasts": [
    {
-    "label": "Portland (90 km W)",
-    "note": "Cloudier, wetter, cooler summers."
+    "placeId": "hood-river-gorge",
+    "label": "Columbia Gorge Gap Corridor",
+    "note": "The atlas’s eastern-gorge point, about 22 km east: its record gives summer afternoons near 30 °C and about 695 mm a year, against about 28 °C and 830 mm at Hood River."
    },
    {
-    "label": "The Dalles (30 km E)",
-    "note": "Already dry sagebrush country; orchard belt ends."
+    "label": "Cascade Locks, OR",
+    "note": "About 28 km west, inside the wet western gorge: the town averages about 1,940 mm of precipitation a year, more than twice Hood River’s total."
+   },
+   {
+    "label": "The Dalles, OR",
+    "note": "About 29 km east-southeast, on the semiarid side: the 1991–2020 normal at Columbia Gorge Regional Airport is about 350 mm a year, and the climate is classed as cold semi-arid (BSk)."
    }
   ],
   "scores": {
@@ -221,171 +221,1133 @@
   "liveSignals": {
    "costPressure": 60,
    "accessFriction": 26,
-   "note": "Hood River tracks Portland metro housing pressure; PDX is about an hour on I-84, but Gorge wind, fire/smoke, winter road closures, and orchard-water issues are part of daily life.",
+   "note": "Interstate 84 and Oregon Route 35 pass through town, Portland International Airport is about an hour’s drive west, and Columbia Area Transit runs buses to Portland and The Dalles. Providence Hood River Memorial Hospital is the town’s one hospital; winter ice can close the interstate through the gorge.",
    "sources": [
     {
-     "label": "City of Hood River - local services",
-     "url": "https://cityofhoodriver.gov/"
+     "label": "Wikipedia — Hood River, Oregon (transportation and healthcare)",
+     "url": "https://en.wikipedia.org/wiki/Hood_River,_Oregon"
     },
     {
-     "label": "Hood River County - emergency management context",
-     "url": "https://www.hoodriversheriff.com/what-we-do/emergency-management/"
+     "label": "ODOT — Interstate 84 reopened in the Gorge after the January 2024 ice storm",
+     "url": "https://content.govdelivery.com/accounts/ORDOT/bulletins/3859305"
     }
    ]
   },
   "settlementsWithinZone": [
    {
     "name": "Hood River",
-    "role": "town",
-    "population": "~8,300",
-    "note": "The riverfront service, school, hospital, and wind-sport anchor."
+    "role": "hub",
+    "population": "8,313 (2020)",
+    "note": "County seat at the confluence of the Hood River and the Columbia; incorporated in 1895, with the town’s one hospital, waterfront park and port."
    },
    {
     "name": "Odell",
     "role": "village",
-    "note": "Orchard-valley settlement where frost pockets, labor housing, and irrigation are easier to see."
+    "population": "2,328 (2020)",
+    "note": "An orchard community in the valley of Odell Creek, about 9 km south-southwest; in 2000 about 40% of residents were Hispanic or Latino."
    },
    {
     "name": "Parkdale",
     "role": "village",
-    "note": "Higher Hood River Valley reference point near Mt. Hood, with cooler nights and sharper snow/smoke gradients."
+    "population": "299 (2020)",
+    "note": "Founded in 1910 as the terminus of the Mount Hood Railroad, about 22 km south-southwest in the Upper Hood River Valley, near a 6,000-year-old lava flow."
+   },
+   {
+    "name": "White Salmon, WA",
+    "role": "town",
+    "population": "2,485 (2020)",
+    "note": "About 4 km northeast across the Columbia, linked by the Hood River–White Salmon Interstate Bridge."
+   },
+   {
+    "name": "Cascade Locks",
+    "role": "town",
+    "population": "1,379 (2020)",
+    "note": "About 28 km west just upstream of the Bridge of the Gods, in the much wetter western gorge, and a stop for Pacific Crest Trail hikers."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Fruit Loop orchard circuit",
+    "label": "Drive the Hood River Fruit Loop",
     "kind": "food-drink",
-    "season": "spring bloom and harvest",
-    "note": "Tracks bloom timing, slope benches, irrigation, and the practical orchard economy."
+    "season": "spring to autumn",
+    "note": "A loop of about 56 km through the Odell and Parkdale area with some 30 farms, orchards, wineries and fruit stands; lavender at the farms peaks in early summer."
    },
    {
-    "label": "Waterfront wind check",
+    "label": "Learn to windsurf at The Hook",
     "kind": "water",
     "season": "summer",
-    "note": "The Gorge pressure gradient becomes physical here; great for wind sports, tiring for some daily routines."
+    "note": "The port commission built this protected harbour for learning windsurfing; the town also has the family- and wind-sport-friendly Waterfront Park."
    },
    {
-    "label": "Parkdale elevation run",
-    "kind": "vista",
-    "season": "summer",
-    "note": "A fast test of temperature, smoke pooling, snow edge, and Mt. Hood cloud exposure."
+    "label": "Walk or cycle to the Mosier Twin Tunnels",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "A car-free segment of about 7 km of the Historic Columbia River Highway State Trail runs from Hood River to Mosier through highway tunnels built in 1921, filled with rock when Interstate 84 opened, and reopened to walkers and cyclists in 2000."
    },
    {
-    "label": "I-84 winter corridor check",
-    "kind": "urban",
-    "season": "winter",
-    "note": "A relocation scout should know how east wind, ice, and closures affect Portland access."
+    "label": "Ride the Mount Hood Railroad",
+    "kind": "historic",
+    "season": "seasonal excursions",
+    "note": "A heritage railway whose northern terminus is Hood River station; it runs passenger excursions up the valley and still carries a little freight."
+   },
+   {
+    "label": "Blossom Time and Harvest Fest",
+    "kind": "seasonal",
+    "season": "April and October",
+    "note": "Hood River Valley Blossom Time and the Hard-Pressed Cider Fest fall in April; the Hood River Valley Harvest Fest and Hops Fest in October."
+   },
+   {
+    "label": "History Museum of Hood River County",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The county’s history museum, in a town with more than two dozen sites on the National Register of Historic Places, including the 1920 Columbia Gorge Hotel."
    }
   ],
   "relocationFit": [
-   "orchardists",
-   "active outdoor families",
-   "wind/kite sports lovers"
+   "orchard and vineyard growers",
+   "wind and water sports",
+   "outdoor families",
+   "small-town life an hour from Portland"
   ],
   "travelFit": [
-   "fruit loop",
-   "windsurfing",
-   "Mt. Hood access",
-   "wildflowers"
+   "Fruit Loop",
+   "windsurfing and kiteboarding",
+   "Mount Hood",
+   "gorge trails and cycling",
+   "harvest festivals"
   ],
-  "whoWouldLove": "Fruit-growing obsessives; active families; those who want sun and mountains from a river-town base.",
-  "whoMightNot": "People who hate wind (the Gorge is relentless in summer).",
-  "confidence": "high"
+  "whoWouldLove": "Windsurfers, kiteboarders and cyclists; fruit and wine growers; and people who want a small river town with dry summers, orchards and Mount Hood within reach, about an hour from Portland’s airport.",
+  "whoMightNot": "People who dislike steady wind, or who cannot tolerate wildfire smoke; anyone needing a large city’s services daily; and drivers unwilling to face winter ice and closures on Interstate 84.",
+  "confidence": "moderate"
  },
  "experience": {
-  "feel": "Hood River feels like the exact seam where wet Oregon becomes dry Oregon. The Columbia cuts the only sea-level gap through the Cascades, so the town banks more sun and warmer summers than Portland downriver — a world-class pear-and-cherry belt under a cloud-capped Mt. Hood, with gorge winds that built a windsurfing culture.",
+  "feel": "Drier and windier than Oregon west of the mountains: summer afternoons near 28 °C with almost no rain in July and August, a west wind funnelled up the river through the warm season, and raw, wet winters with frost on about 65 nights a year.",
   "seasons": {
-   "winter": "Crisp and dry by Northwest standards — afternoons near 6°C, frosty nights, modest valley snow, and an often-clear sky over dormant orchards while the coast drowns.",
-   "spring": "Blossom season in the orchard benches — afternoons climbing through the teens, the gorge greening, and the famous winds picking back up as the pressure gradient builds.",
-   "summer": "Warm, dry, and breezy — afternoons near 29°C, low humidity, and relentless gorge wind that draws windsurfers from everywhere. Wildfire smoke is the season's wildcard.",
-   "autumn": "Harvest and gold — warm days easing through the 20s into the teens, cool nights setting the fruit, and the rains returning in earnest by November."
+   "winter": "Afternoons near 6–7 °C and nights just below freezing, and the wettest season, with about 406 mm of rain and snow. Snow lies on the ground on about 16 days a year; the Hood River Experiment Station’s 1991–2020 normal snowfall is about 44 cm. East winds from the interior can bring hard cold and ice, as in January 2024.",
+   "spring": "Afternoons climb from about 13 °C in March to 21 °C in May, nights from about 2 °C to 8 °C, and rain falls off from about 90 mm in March to 34 mm in May. Blossom Time comes in April, when orchardists switch on wind machines when frost threatens the blossoms.",
+   "summer": "Afternoons near 28 °C, about 30 °C in July and August, nights near 13 °C, and only about 3 mm of rain in July. About nine days a year pass 35 °C, and the station reached 43.9 °C on 29 June 2021. In bad fire years smoke fills the gorge.",
+   "autumn": "Afternoons fall from about 26 °C in September to 10 °C in November as the rain returns, about 70 mm in October and 130 mm in November. Pears and apples come in, and the Hood River Valley Harvest Fest is held in October."
   },
-  "travelerFit": "Visitors come for windsurfing and kiteboarding, the Fruit Loop orchards and cideries, and Mt. Hood and Gorge waterfalls.",
-  "residentFit": "It rewards orchardists, kinetic outdoor people, and remote workers who want sun, wind, and Pacific access on the dry edge of the Cascades.",
-  "texture": "A sunny, active gorge life with caveats: the main things to weigh are relentless summer wind, wildfire smoke, and tight, tourism-driven housing."
+  "travelerFit": "Visitors come for windsurfing and kiteboarding off the waterfront, the Fruit Loop’s farm stands, cideries and wineries, cycling the old Columbia River Highway, and Mount Hood’s ski areas and trails up the valley.",
+  "residentFit": "It suits orchard and vineyard people, wind and water athletes, and families who want a small town with a hospital, schools and Portland about an hour away, provided they accept smoke seasons and winter road closures.",
+  "texture": "The same pressure gradient that fills the river with sails also drives winter ice storms and east-wind cold, and the dry summers that ripen pears also feed fires; Eagle Creek in 2017 and the 2026 Grasshopper Fire both closed highways in and around Hood River County."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Hood River Experiment Station",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "OSU Hood River Extension research",
-    "kind": "academic"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Hood River Experiment Station, OR (USC00354003), annual normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of 152 m, about 2 km south of town; annual precipitation 30.42 in (about 773 mm), snowfall 17.2 in (about 44 cm).",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00354003&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
    },
    {
-    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon",
+    "kind": "usda",
+    "note": "Editor’s reading: the Columbia riverfront at Hood River is shaded zone 8a, the valley slopes behind it 7b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png"
+   },
+   {
+    "label": "US EPA — What Climate Change Means for Oregon (EPA 430-F-16-039, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
+   },
+   {
+    "label": "USGS — Lahars and debris avalanches at Mount Hood, Oregon",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/volcanoes/mount-hood/science/lahars-and-debris-avalanches-mount-hood-oregon"
+   },
+   {
+    "label": "USGS Landslide Hazards Program — Columbia River Gorge landslides (2021 and 2022 debris flows)",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/programs/landslide-hazards/science/columbia-river-gorge-landslides"
+   },
+   {
+    "label": "USDA Forest Service, Mt. Hood National Forest — Grasshopper Fire update, July 2026",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r06/mthood/newsroom/releases/wind-and-heat-create-very-active-fire-day-forest-using-all-available"
+   },
+   {
+    "label": "NWS Western Region Technical Attachment 06-01 (WFO Portland, fog and stratus of 20–21 October 2005) — Troutdale east wind and the Portland–The Dalles pressure gradient",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "url": "https://www.weather.gov/media/wrh/online_publications/talite/talite0601.pdf"
+   },
+   {
+    "label": "National Park Service, Minidoka National Historic Site — Hood River Valley",
+    "kind": "other",
+    "url": "https://www.nps.gov/miin/learn/historyculture/hood-river-valley.htm"
+   },
+   {
+    "label": "Wikipedia — Hood River, Oregon (climate table, history, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hood_River,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Columbia River Gorge (precipitation gradient, gorge wind, vegetation)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Columbia_River_Gorge"
+   },
+   {
+    "label": "Wikipedia — Hood River County, Oregon (settlement, east wind, land ownership)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hood_River_County,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Celilo Falls",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Celilo_Falls"
+   },
+   {
+    "label": "Wikipedia — Cascade Locks, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cascade_Locks,_Oregon"
+   },
+   {
+    "label": "Wikipedia — The Dalles, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Dalles,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Odell, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Odell,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Parkdale, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Parkdale,_Oregon"
+   },
+   {
+    "label": "Wikipedia — White Salmon, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/White_Salmon,_Washington"
+   },
+   {
+    "label": "Wikipedia — Mount Hood",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Hood"
+   },
+   {
+    "label": "Wikipedia — Hood River (Oregon)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hood_River_(Oregon)"
+   },
+   {
+    "label": "Wikipedia — Watlala",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Watlala"
+   },
+   {
+    "label": "Wikipedia — Eagle Creek Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eagle_Creek_Fire"
+   },
+   {
+    "label": "Wikipedia — Columbia Gorge AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Columbia_Gorge_AVA"
+   },
+   {
+    "label": "Wikipedia — Minoru Yasui",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Minoru_Yasui"
+   },
+   {
+    "label": "Wikimedia Commons — Hood River OR - aerial.jpg (Sam Beebe, CC BY 2.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Hood_River_OR_-_aerial.jpg"
+   },
+   {
+    "label": "Oregon State Fire Marshal — Grasshopper Fire update, 17 August 2026",
+    "kind": "other",
+    "url": "https://apps.oregon.gov/oregon-newsroom/OR/OSFM/Posts/Post/grasshopper-817"
+   },
+   {
+    "label": "OPB — Crews make progress on the Rowena Fire, June 2025",
+    "kind": "other",
+    "url": "https://www.opb.org/article/2025/06/16/firefighter-crews-progress-oregon-rowena-ferry-wildfires/"
+   },
+   {
+    "label": "KPTV — Mt. Hood resorts close because of Grasshopper Fire smoke, August 2026",
+    "kind": "other",
+    "url": "https://www.kptv.com/2026/08/04/oregon-wildfires-mt-hood-meadows-under-go-now-evacuations/"
+   },
+   {
+    "label": "ODOT — Interstate 84 open in the Gorge, January 2024",
+    "kind": "other",
+    "url": "https://content.govdelivery.com/accounts/ORDOT/bulletins/3859305"
+   },
+   {
+    "label": "GSA 2008 abstract — November 2006 Eliot Branch lahar, Mount Hood",
+    "kind": "academic",
+    "url": "https://gsa.confex.com/gsa/2008AM/webprogram/Paper151829.html"
+   },
+   {
+    "label": "Travel Oregon — Hood River Fruit Loop",
+    "kind": "other",
+    "url": "https://traveloregon.com/things-to-do/hood-river-fruit-loop"
+   },
+   {
+    "label": "Oregon State Parks — Historic Columbia River Highway State Trail",
+    "kind": "other",
+    "url": "https://stateparks.oregon.gov/park_155.php"
+   },
+   {
+    "label": "Oregon State Archives — Columbia River Highway restoration",
+    "kind": "other",
+    "url": "https://sos.oregon.gov/archives/exhibits/columbia-river-highway/Pages/history-restoration.aspx"
+   },
+   {
+    "label": "OSU Extension, Hood River County — Tree fruit production",
+    "kind": "usda",
+    "url": "https://extension.oregonstate.edu/hoodriver/tree-fruit-production-pest-control"
+   },
+   {
+    "label": "OSU — Mid-Columbia Agricultural Research and Extension Center",
+    "kind": "usda",
+    "url": "https://agsci.oregonstate.edu/mcarec/mid-columbia-agricultural-research-and-extension-center"
+   },
+   {
+    "label": "Columbia Gorge News — Earliest bloom in decades",
+    "kind": "other",
+    "url": "https://www.columbiagorgenews.com/news/earliest-bloom-in-decades/article_ea3ba9a8-5f02-56d2-a413-7f43121ac4ba.html"
+   },
+   {
+    "label": "Oregon Encyclopedia — Frank Hachiya (1920–1945)",
+    "kind": "other",
+    "url": "https://www.oregonencyclopedia.org/articles/hachiya_frank_1920_1945_/"
+   },
+   {
+    "label": "Portland State University, Perspective (summer 1986) — windsurfing in the gorge",
+    "kind": "academic",
+    "url": "https://content.library.pdx.edu/files/PDXScholar/Perspective_Summer_1986/6/"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Hood series",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HOOD.html"
+   },
+   {
+    "label": "PlantMaps — Hood River, Oregon hardiness zone (secondary source)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/oregon/hood-river/climate-data"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the grid cell’s elevation is about 86 m, close to the town’s published 85 m. The datasheet marks the record a reviewed exception of moderate confidence because the valley and orchard benches are not represented by one pixel and no GHCN station has yet been mapped to it, so up-valley conditions at Odell and Parkdale are not measured here. Snowfall, the record high and the record low come from the Hood River Experiment Station, about 2 km south and higher. The role of cold-air drainage is inferred from terrain and from a station summary; hazard levels, scores, the soil pH range and water holding are editorial estimates.",
   "climateChange": {
-   "outlook2050": "Hotter, drier summers; wildfire smoke increasingly affects fruit quality. Winter chill hours decline.",
-   "outlook2100": "Continued chill hour erosion may stress some apple cultivars; crop shift toward later-bloom and heat-tolerant varieties.",
+   "outlook2050": "EPA reports that most of Oregon has warmed by about 1.1 °C over the past century, that Cascade snowpack has fallen about 20% since 1950, and that by 2050 it is likely to melt three to four weeks earlier, leaving less water in streams through the summer. Hood River’s own 1996–2025 summer highs run about 0.4 °C above its 1991–2020 means.",
+   "outlook2100": "EPA expects the area burned by forest fires in the Northwest in an average year to more than double by the end of the century, and notes that East Cascades forests may be more vulnerable than those on the west side. More hot days could cut crop yields, while a longer season may help some farms.",
    "keyShifts": [
     {
-     "variable": "Chill hours",
-     "direction": "down"
+     "variable": "Summer streamflow for irrigation",
+     "direction": "down",
+     "note": "EPA: earlier snowmelt and lower summer flows may reduce water available for irrigation."
     },
     {
-     "variable": "Smoke days",
-     "direction": "up"
+     "variable": "Area burned and smoke",
+     "direction": "up",
+     "note": "EPA: Northwest forest area burned in an average year likely to more than double by 2100."
     },
     {
-     "variable": "Irrigation demand",
-     "direction": "up"
+     "variable": "Hot days",
+     "direction": "up",
+     "note": "EPA warns that more hot days could reduce crop yields."
+    },
+    {
+     "variable": "Cascade snowpack",
+     "direction": "down",
+     "note": "Down about 20% since 1950, melting a few weeks earlier, per EPA."
     }
    ],
-   "resilienceNote": "Orchard economy is adapting but chill-hour decline is a structural concern."
+   "resilienceNote": "In the editor’s reading, the orchard economy’s exposure runs through water and fire more than through average temperature: the valley depends on glacier- and snow-fed streams from Mount Hood, and the dry east side of the Cascades is where EPA sees forests as more vulnerable."
   },
   "deepSections": [
    {
     "id": "hood-river-cascade-gap",
-    "title": "The Cascade sea-level gap and the Columbia as climate conveyor",
+    "title": "A sea-level gap through the Cascades",
     "paragraphs": [
-     "The Columbia River is the only continuous low-elevation breach of the Cascades for hundreds of kilometres. Marine air spills through the gap, while interior continental air spills west — producing the Gorge’s famous pressure-driven winds and a precipitation gradient that drops from rainforest to orchard steppe within tens of kilometres.",
-     "Hood River sits just east of the crest’s rain-shadow onset: wet enough for dryland orchards with supplemental irrigation, sunny enough for sugar development in pears and cherries."
+     "The Columbia River Gorge is up to about 1,200 m deep and runs for more than 130 km through the Cascade Range, one of only four rivers that cross the range. Across that distance precipitation falls from about 2,500 mm a year in the western rainforest to about 250 mm in the eastern grasslands. Hood River sits in the transition: Cascade Locks, about 28 km west, averages about 1,940 mm, while the 1996–2025 grid record here gives about 830 mm.",
+     "The vegetation follows the rain. Bigleaf maple, Douglas fir and western hemlock hung with epiphytes cover the western gorge; between Hood River and The Dalles they give way to Oregon white oak, ponderosa pine and cottonwood, and further east to open grassland. Its isolated micro-habitats support at least 13 endemic wildflowers found nowhere else."
     ]
    },
    {
-    "id": "hood-river-thermal-belts",
-    "title": "South-facing orchard benches and the Hood River Valley stack",
+    "id": "hood-river-gorge-wind",
+    "title": "The pressure gradient that fills the river with sails",
     "paragraphs": [
-     "Orchards climb the north side of the valley in terrace bands — each elevation a different bloom date and frost exposure. Thermal belts here are economically legible: early sites risk bloom frost; mid-slopes trade a week of spring safety for slightly cooler nights at harvest.",
-     "Cold-air drainage still pools in low pockets during radiative freezes — the same geometry Black Mountain illustrates, transplanted to Pacific fruit country."
+     "Pressure differences between the two sides of the Cascades turn the gorge into a wind tunnel. In summer, when the interior heats, air pours east from the cooler Pacific side, and the gorge generates winds of about 56 km/h that made Hood River, nicknamed the windsurfing capital of the world, a centre for windsurfing and kiteboarding. The Port of Hood River built a protected harbour, The Hook, for learners.",
+     "In winter the gradient can reverse. National Weather Service forecasters in Portland track the pressure difference between Portland and The Dalles, and an offshore gradient brings east wind out of the gorge. Those easterly flows can drive interior cold west through Hood River County and set up snow and ice storms, like the January 2024 storm that closed Interstate 84 between Troutdale and Hood River for nearly 31 hours."
     ]
    },
    {
-    "id": "hood-river-east-wind",
-    "title": "Outflow winds, smoke, and heat domes from the interior",
+    "id": "hood-river-glacier-water",
+    "title": "Glacier water, debris flows and the orchard valley",
     "paragraphs": [
-     "When interior high pressure builds, the Gorge becomes a nozzle for hot easterly winds — a pattern that brought record 2021 heat east of the crest. Wildfire smoke from Cascade and interior fires follows the same channel, occasionally trapping under stable layers.",
-     "Fruit growers watch these episodes closely: sun scald, tainted wine grapes, and worker heat protocols all spike together."
+     "The Hood River, about 40 km long to its farthest headwaters, rises in three forks on the north side of Mount Hood, fed by the Ladd, Coe, Eliot and Newton-Clark glaciers, and flows north through the agricultural Hood River Valley to the Columbia. Its watershed covers nearly two-thirds of the county, and in a place with about 3 mm of July rain, that water is what keeps the orchards green.",
+     "The same steep, glaciated slopes send debris down the valley. On Christmas Day 1980 a landslide at the head of Polallie Creek became a debris flow that dammed the East Fork; when the dam broke it destroyed about 10 km of Highway 35 and killed one person. In November 2006 a storm dropped at least 340 mm in six days, and a lahar from the Eliot Glacier moraines travelled about 48 km to the Columbia."
     ]
    }
   ]
  },
  "history": {
-  "why": "The Cascade rain shadow begins right at Hood River. Rainfall drops from about 1,900 mm at Cascade Locks to about 800 mm here to about 350 mm at The Dalles, only 30 km east. The Columbia's only sea-level gap through the range funnels a venturi wind that cools the waterfront and sells the kite scene, while river-valley moderation and mid-slope thermal belts keep orchard country from behaving like the dry plateau. Mount Hood's glacial stream supplies irrigation the rain shadow withholds. It is a hinge climate: marine air still leaks from the west, and continental dryness is already visible down-gorge.",
+  "why": "Hood River sits where the Cascades’ wet side turns dry. The Columbia crosses the range in a trench near sea level, and Pacific storms spend most of their moisture before they reach the town: Cascade Locks, about 28 km west, gets about 1,940 mm a year, Hood River about 830 mm, and the plateau beyond The Dalles far less. The same gap carries air between the cool coast and the hot interior, so summer brings a steady west wind and winter can bring hard east-wind cold. Behind the town, streams from Mount Hood’s glaciers irrigate an orchard valley that rain alone could not sustain through dry summers.",
   "history": [
-   "For thousands of years the Columbia Gorge was one of the great fishing grounds of North America. Wasco, Wishram, Yakama, Umatilla and Warm Springs fishermen stood on wooden scaffolds over the falls at Celilo, east of Hood River, dipping nets into the spring salmon run, and traders came from across the West to meet them. Lewis and Clark floated through in 1805 and described the noise and the crowds. In 1792 a British lieutenant, William Broughton, had already sighted the great volcano to the south and named it for Admiral Samuel Hood; the river that drains it into the gorge eventually took the same name — though local tradition says early pioneers called it Dog River, after a hungry winter when they ate their own dogs.",
-   "The first settler family, the Coes, arrived in 1854, and in the following decades homesteaders discovered that the valley's volcanic soil, sunny summers and cold winter nights grew superb fruit. Irrigation ditches drew on glacial water from Mount Hood, and Hood River apples won prizes across the country until a savage freeze in 1919 killed thousands of trees; many growers replanted in pears, which is why the valley is now one of the largest winter-pear districts in the world. Japanese immigrants cleared land and built some of the most productive orchards in the valley — and then, in 1942, were sent to incarceration camps. In 1944 the local American Legion post struck the names of sixteen Japanese American servicemen from the county's honour roll, a gesture so shameful that it drew national condemnation and was reversed the following year.",
-   "The gorge changed again in the twentieth century. The Columbia River Highway, opened in stages from 1916, made the waterfalls a tourist route; Bonneville Dam in 1938 and The Dalles Dam in 1957 tamed the river and drowned Celilo Falls in a single afternoon. In the early 1980s windsurfers discovered that the summer wind howling through the gorge — the same pressure-driven gale that makes the waterfront feel cool — was among the best sailing wind on the continent, and Hood River became a world capital of the sport, later of kiteboarding. In 2017 a teenager's fireworks started the Eagle Creek Fire, which burned across the gorge for months."
+   "Chinookan-speaking peoples lived along this part of the Columbia, among them the Watlala, or Cascade Indians, at the Cascades of the Columbia to the west; the river nations traded at Celilo Falls, about 43 km east, a fishing place used for thousands of years. Lewis and Clark passed through in 1805. Lt. William Broughton named Mount Hood in 1792, and the river below it was long called Dog River, after starving travellers ate dog meat. An epidemic in 1829 killed about four-fifths of the region’s people, and in 1855 the Watlala joined the Wasco treaty as the “Ki-gal-twal-la” and “Dog River” bands of the Wasco and were removed to the Warm Springs Reservation.",
+   "The first permanent settlers filed a land claim in 1854. Mary Coe, who founded the town with her husband Nathaniel, named its post office Hood River in 1868; the city was incorporated in 1895 and became seat of the new Hood River County in 1908. Landowners hired Japanese immigrants to clear forested land, and the Issei eventually grew about three-quarters of its strawberries. Apples made the valley famous until a 1919 freeze killed many trees; growers replanted in pears, now its main crop.",
+   "In 1942 the valley’s Japanese American families were removed to incarceration camps, and on 29 November 1944 American Legion Post 22 struck the names of sixteen Nisei servicemen from the county honour roll; under national pressure it restored them in April 1945. Timber long led the economy, and the Columbia River Highway reached The Dalles in 1922. From the 1980s windsurfers turned the gorge wind into a new economy, joined later by kiteboarding and aerospace firms. In 2017 the Eagle Creek Fire burned through the western gorge."
   ],
-  "deepTitle": "Pears and gorge wind",
+  "deepTitle": "Wind, fruit, fire",
   "deep": [
-   "Celilo Falls fell silent on 10 March 1957, when the gates of The Dalles Dam closed and the reservoir rose over the fishing platforms in a matter of hours. Thousands of people gathered on the banks to watch. For the river nations, it was the loss of a place that had been a fishery, a market and a meeting ground for at least ten thousand years; treaty fishing rights survived on paper and in the courts, and tribal fishers still work platforms and set nets along the Columbia today.",
-   "The 1919 freeze was the kind of event that reshapes a valley. Temperatures in the orchards plunged far below anything the apple trees could survive, and growers who replanted chose pears — Anjou, Bosc, Bartlett — that suited the cold nights and long sunny days. The valley's packing houses and fruit-stand Fruit Loop still follow that pivot a century later.",
-   "The honour-roll scandal of 1944 involved soldiers who were, at that very moment, fighting in Europe and the Pacific. One of them, Frank Hachiya, an army interpreter, was killed in the Philippines only weeks after his name was erased. After the war many Japanese American families came home to find their land sold or neglected and their neighbours hostile; some stayed and rebuilt orchards that their grandchildren still farm.",
-   "The windsurfing boom of the 1980s brought gear shops, board builders and a new kind of resident, and the money that followed has priced many farmworkers out of the town their labour sustains. The gorge's geography sets the pattern: marine air from the west, dry continental air from the east, and a funnel between them that blows hardest on the warmest summer days. In recent summers it has also funnelled smoke from fires burning across the Cascades."
+   "Celilo Falls fell silent on 10 March 1957. The Army Corps of Engineers had begun The Dalles Dam in 1952, and hundreds of observers watched as the rising reservoir drowned the falls, the fishing platforms and the village. Treaties signed in 1855 with the Yakama, the tribes now confederated at Warm Springs, and the Walla Walla, Umatilla and Cayuse guaranteed the right to fish at all usual and accustomed stations; the government later paid the tribes $26.8 million for the loss. In 2019 Yakama and Lummi leaders called for the falls to be restored.",
+   "Oregon’s first alien land bill, passed in 1923, was introduced by a state senator in response to the success of Japanese farmers, and local residents formed an Anti-Alien Association pledging not to sell or lease land to Asians. After the war, a Legionnaire named Kent Shoemaker published newspaper notices listing Japanese owners’ land and urging white residents to buy it, and many who came home faced harassment.",
+   "Five weeks after the honour roll was stripped, Frank Hachiya, a Nisei soldier from Hood River, died after a mission on Leyte in the Philippines and was awarded the Silver Star; whether his own name had been on the roll is disputed, since he enlisted from a Portland address. His body came home in 1948 for burial at Idlewilde Cemetery. Minoru Yasui, born in Hood River, became a civil-rights lawyer and a Presidential Medal of Freedom recipient.",
+   "The windsurfing era began modestly: a shop called Gorge Windsurfing opened in The Dalles in 1981, and the sport soon spread to Hood River, then a timber town in decline. The U.S. Windsurfing National Championships came to Hood River in 2001, 2009 and 2012. The Roy Webster Cross-Channel Swim, held on Labor Day since 1942, was cancelled for the first time in 2017 because of the Eagle Creek Fire."
   ]
  },
  "hero": {
   "file": "Hood River OR - aerial.jpg",
-  "alt": "Hood River, the Columbia, and snow-capped Mount Hood above orchard country",
+  "alt": "Aerial view of Hood River, Oregon, photographed by Sam Beebe in October 2009",
   "focusY": 12
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryShort",
+    "claim": "About 830 mm a year; summer afternoons near 28 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 830.2; summer meanHighC 28.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 6–7 °C, nights just below freezing, about 406 mm; snow on the ground about 16 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 6.7, meanLowC −0.4, precipMm 405.6; snowpackDays 15.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March 13 °C to May 21 °C highs, lows 2 to 8 °C, rain 90 mm March to 34 mm May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 12.9, May 21.4; lowC Mar 1.8, May 7.9; precip Mar 89.7, May 34.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 28 °C, about 30 °C in July and August, nights near 13 °C, July about 3 mm, about nine days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 28.1, meanLowC 12.7; Jul/Aug high 29.7; Jul precip 3.2; daysAbove35C 9.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September 26 °C to November 10 °C; October 70 mm, November 130 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 25.5, Nov 10; precip Oct 70, Nov 130.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "Frost on about 65 nights a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frostDays 65.3 nights below 0 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 203 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frostFreeDays 203 days in the grid record",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "July–August 3–8 mm; coldest night of an average year about −11 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precip Jul 3.2, Aug 7.5; coldestNightOfAnAverageYearC −10.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Longest dry spell of an average year about 62 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longestDrySpellDays 61.8 days in the grid record",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "1996–2025 summer highs about 0.4 °C above 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020 jjaHighDeltaC 0.4 °C summer highs",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csb: coldest month mean about 2.6 °C, July 3.2 mm against December 169.6 mm, warmest month mean about 21.7 °C (<22)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high 5.8 low −0.6; Jul high 29.7 low 13.6; Jul precip 3.2; Dec 169.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[hood-river-gorge]",
+    "claim": "Atlas eastern-gorge point: summer afternoons near 30 °C, about 695 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "hood-river-gorge summer meanHighC 30.3; annual precipMm 695.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Hood River elevation 85 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+    "quote": "Elevation [4] 279 ft (85 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Wikipedia classes Hood River Csb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+    "quote": "Hood River has a moderate climate with rainy winters and warm summers ( Köppen : Csb )",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Hood River]",
+    "claim": "Population 8,313 (2020); incorporated 1895",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+    "quote": "As of the 2020 census, the city population was 8,313. … the city itself was incorporated in 1895.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Post office named Hood River by Mary Coe, who founded the city with Nathaniel Coe, 1868; county seat 1908",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+    "quote": "post office was established (named by Mary Coe, who founded the city with her husband Nathaniel Coe) … on September 30, 1868",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Post 22 removed 16 Nisei names on 29 November 1944; restored April 1945",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+    "quote": "removal of 16 Nisei servicemen's names … by the local American Legion Post 22 … on November 29, 1944 … restored … on April 29, 1945",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "A local Nisei serviceman died five weeks later after a mission in the Philippines",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+    "quote": "National outrage … heightened five weeks later when a local Japanese American serviceman died after completing a heroic mission in the Philippines",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Station record 43.9 °C on 29 June 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+    "quote": "whilst the hottest has been 111 °F (43.9 °C) on June 29, 2021",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record low −24 °C in January 1957",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+    "quote": "The lowest temperature recorded in Hood River was −12 °F (−24.4 °C) on January 28 and 29, 1957",
+    "via": "page"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Cold-air drainage cools nights (inference supported by station summary)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+    "quote": "slightly cooler than in most other low-elevation towns … especially at night because of air drainage off the surrounding mountains",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Windsurfing and kiteboarding centre; nickname",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+    "quote": "Nickname: Windsurfing Capital of the World … discovered as a site for windsurfing, and more recently kiteboarding",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[The Hook]",
+    "claim": "Port commission built The Hook; Waterfront Park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+    "quote": "The Port Commission has built a protected harbor for learning windsurfing called “The Hook”. … family- and wind-sport–friendly Waterfront Park",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Blossom Time]",
+    "claim": "Blossom Time and Cider Fest in April; Hops Fest and Harvest Fest in October",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+    "quote": "Blossom Time and the Hood River Hard-Pressed Cider Fest, which take place in April, as well as the Hood River Hops Fest and … Harvest Fest, both in October",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Museum]",
+    "claim": "History Museum; over two dozen NRHP sites incl. Columbia Gorge Hotel built 1920",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+    "quote": "over two dozen sites listed on the National Register of Historic Places … including the Columbia Gorge Hotel, built in 1920",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Mount Hood Railroad]",
+    "claim": "Heritage railway, northern terminus Hood River, excursions and a little freight",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+    "quote": "northern terminus of the Mount Hood Railroad, a heritage railway that offers passenger excursions from Hood River station and ships a small amount of freight",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "I-84 and OR 35; PDX an hour west; Columbia Area Transit; one hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+    "quote": "Portland International Airport is a one-hour drive west … Interstate 84 and Oregon Route 35 pass through Hood River. … one hospital, Providence Hood River Memorial Hospital",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Timber long the primary export; aerospace firms since the late 1990s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+    "quote": "since the late 1990s, high-tech industries, such as aerospace engineering … lumber was the primary export for Hood River throughout most of its history",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "US Windsurfing Nationals 2001, 2009, 2012; Roy Webster swim since 1942, first cancelled 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+    "quote": "held nearly continuously since 1942, with the first cancellation occurring in 2017 due to the Eagle Creek Fire. The U.S. Windsurfing National Championships were held … 2001, 2009, and 2012",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[White Salmon]",
+    "claim": "Across the river; port manages the Hood River–White Salmon Interstate Bridge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River,_Oregon",
+    "quote": "The port commission also manages the airport and the Hood River-White Salmon Interstate Bridge.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Gorge up to 1,200 m deep, over 130 km; precipitation 2,500 mm to 250 mm; 13 endemic wildflowers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_River_Gorge",
+    "quote": "Ranging from 4,000 feet (1,200 m) to sea level, and transitioning from 100 inches (2,500 mm) of precipitation to only 10 inches (250 mm)",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Transition zone between Hood River and The Dalles: Oregon white oak, ponderosa pine, cottonwood",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_River_Gorge",
+    "quote": "In the transition zone (between Hood River and The Dalles), vegetation turns to Oregon white oak, ponderosa pine, and cottonwood.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Pressure differentials make a wind tunnel, 56 km/h winds; winter snow and ice storms and cold east winds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_River_Gorge",
+    "quote": "Atmospheric pressure differentials east and west of the Cascades create a wind tunnel effect … generating 35-mile-per-hour (56 km/h) winds",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Columbia is one of four rivers crossing the Cascades; gorge reaches nearly sea level",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_River_Gorge",
+    "quote": "the only four rivers connecting the watersheds on the east side of the Cascade Range to the Pacific Ocean",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Natives traded at Celilo Falls; Lewis and Clark 1805",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_River_Gorge",
+    "quote": "Native Americans would travel through the gorge to trade at Celilo Falls … In 1805, the route was used by the Lewis and Clark Expedition",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Summer west wind as desert heats; winter easterly flows bring extreme cold",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River_County,_Oregon",
+    "quote": "Major easterly flows, however, can occasionally cause extreme cold conditions as cold air moves west through the Gorge. Winds are generally from the west in the summer",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Winter winds from east or west can cause widespread damage",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River_County,_Oregon",
+    "quote": "Winter winds can blow from either the east or the west and can be of sufficient force to result in widespread damage.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Hood River watershed covers nearly two-thirds of the county",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River_County,_Oregon",
+    "quote": "Hood River watershed, which covers nearly two-thirds of the county",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "First permanent settlers 1854; Columbia River Highway to The Dalles 1922",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River_County,_Oregon",
+    "quote": "The first permanent settlers in present-day Hood River County filed a donation land claim in 1854. … completed in 1922 from Portland to The Dalles",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell[0]",
+    "claim": "County leads the world in Anjou pears",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River_County,_Oregon",
+    "quote": "the county leads the world in Anjou pear production",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Cascade Locks about 1,940 mm; population 1,379 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cascade_Locks,_Oregon",
+    "quote": "The city receives an average of 76.27 in (1,937 mm) of precipitation per year.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[The Dalles]",
+    "claim": "Columbia Gorge Regional Airport 1991–2020 about 350 mm; BSk",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Dalles,_Oregon",
+    "quote": "The Dalles is usually classified as a semiarid (Köppen BSk) climate region. … Columbia Gorge Regional Airport … (1991–2020 normals) … 13.65",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Odell]",
+    "claim": "Population 2,328 (2020); valley of Odell Creek; 40% Hispanic in 2000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Odell,_Oregon",
+    "quote": "As of the 2020 census, Odell had a population of 2,328. … in the valley of Odell Creek … Hispanic or Latino of any race were 40.02%",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Parkdale]",
+    "claim": "Population 299 (2020); founded 1910 as Mount Hood Railroad terminus; 6,000-year-old lava flow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Parkdale,_Oregon",
+    "quote": "Parkdale was founded by David Eccles and R. J. McIsaac in 1910 to serve as a terminus for the Mount Hood Railroad.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[White Salmon]",
+    "claim": "Population 2,485 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/White_Salmon,_Washington",
+    "quote": "increased 11.7% to 2,485 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Hood summit 3,429 m; named 1792 by Broughton",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Hood",
+    "quote": "Elevation 11,249 ft (3,429 m) … given its present name on October 29, 1792, by Lt. William Broughton",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Hood River about 40 km long; forks fed by Ladd, Coe, Eliot, Newton-Clark glaciers; once Dog River",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_River_(Oregon)",
+    "quote": "Approximately 25 miles (40 km) long from its mouth to its farthest headwaters on the East Fork",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Watlala, Chinookan Cascade Indians; 1829 epidemic; 1855 Wasco treaty bands; removed to Warm Springs",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Watlala",
+    "quote": "in 1855 they joined in the Wasco Treaty under the name of the “Ki-gal-twal-la band of the Wascoes” and the “Dog River band of the Wasco,”",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "The Dalles Dam begun 1952; falls silenced 10 March 1957; 1855 treaties; $26.8 million; 2019 restoration call",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Celilo_Falls",
+    "quote": "On March 10, 1957, hundreds of observers looked on as a rising Lake Celilo rapidly silenced the falls",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Eagle Creek Fire started by fireworks on 2 September 2017; about 20,200 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eagle_Creek_Fire",
+    "quote": "The fire was started on September 2, 2017, by a 15-year-old boy igniting fireworks during a burn ban.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell[2]",
+    "claim": "Columbia Gorge AVA grapes include Pinot noir, Syrah, Chardonnay, Gewürztraminer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_Gorge_AVA",
+    "quote": "Chardonnay, Chenin blanc, Gewurztraminer, … Pinot noir, Sangiovese, Sauvignon blanc, Syrah",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Minoru Yasui born in Hood River; lawyer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Minoru_Yasui",
+    "quote": "was an American lawyer from Oregon. Born in Hood River, Oregon",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Issei hired to clear forest; grew 75% of strawberries",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/miin/learn/historyculture/hood-river-valley.htm",
+    "quote": "New landowners employed Japanese immigrants (Issei) to clear the forested area … cultivating 75% of the valley’s strawberries",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "1923 alien land bill; Anti-Alien Association; Kent Shoemaker notices; harassment",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/miin/learn/historyculture/hood-river-valley.htm",
+    "quote": "locals also formed an Anti-Alien Association, vowing to neither sell nor lease land to Asians",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Oregon warmed about 2 °F; snowpack down 20% since 1950; melt 3–4 weeks earlier by 2050",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf",
+    "quote": "reduced average snowpack in the Cascades by 20 percent since 1950 … by 2050, it is likely to melt three to four weeks earlier",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Area burned likely to more than double; Eastern Cascades forests more vulnerable; hot days and crop yields",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf",
+    "quote": "likely to more than double the area in the Northwest burned by forest fires during an average year by the end of the 21st century",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Christmas 1980 Polallie Creek debris flow destroyed about 10 km of Highway 35; one killed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/volcanoes/mount-hood/science/lahars-and-debris-avalanches-mount-hood-oregon",
+    "quote": "a flood surged down the East Fork, destroying about 10 km (6 mi) of Oregon Highway 35 … One person was killed.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "2021 and 2022 atmospheric rivers set off debris flows in the Eagle Creek burn area; closures and one fatality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/programs/landslide-hazards/science/columbia-river-gorge-landslides",
+    "quote": "two atmospheric river events in January 2021 and January 2022 triggered a series of debris flows … multiple highway closures and one fatality",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Grasshopper Fire reported 23 July 2026 on east side of Mt. Hood National Forest; Level 3",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r06/mthood/newsroom/releases/wind-and-heat-create-very-active-fire-day-forest-using-all-available",
+    "quote": "Grasshopper Fire was reported at 7:41pm on Thursday, July 23, 2026. The fire is located on the east side of the Mt. Hood National Forest",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Forecasters tie Troutdale east wind to the Portland–The Dalles offshore gradient",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/wrh/online_publications/talite/talite0601.pdf",
+    "quote": "Troutdale would develop east winds of at least 8 kts once the Portland to The Dalles (PDX-DLS) pressure gradient reached 3.0 mb offshore",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Hood River Experiment Station 1991–2020 snowfall about 44 cm; precipitation about 773 mm; elevation 152 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00354003&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "HOOD RVR EXP STN, OR US, 45.6847, -121.5175, 152.4, 30.42, 17.2",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file: aerial view of Hood River, Oregon; CC BY 2.0; Sam Beebe; 2009-10-07",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hood_River_OR_-_aerial.jpg",
+    "quote": "English: Aerial view of Hood River, Oregon, USA … Author Sam Beebe … Creative Commons Attribution 2.0 Generic license",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Grasshopper Fire about 36,700 ha by 17 August 2026; Level 3 in Hood River and Wasco counties; Highway 35 closed",
+    "verdict": "supported",
+    "sourceUrl": "https://apps.oregon.gov/oregon-newsroom/OR/OSFM/Posts/Post/grasshopper-817",
+    "quote": "the lightning-caused blaze, which has burned 90,667 acres, remains active",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Rowena Fire 2025 between Mosier and The Dalles, about 1,470 ha, at least 56 homes destroyed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.opb.org/article/2025/06/16/firefighter-crews-progress-oregon-rowena-ferry-wildfires/",
+    "quote": "the fire destroyed at least 56 homes, and more than 130 were still threatened",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Smoke closed Skibowl and Timberline outdoor operations on 5 August 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.kptv.com/2026/08/04/oregon-wildfires-mt-hood-meadows-under-go-now-evacuations/",
+    "quote": "Timberline Lodge posted that all outdoor operations were closed on Wednesday, August 5th, due to wildfire smoke",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "I-84 closed Troutdale to Hood River nearly 31 hours, January 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://content.govdelivery.com/accounts/ORDOT/bulletins/3859305",
+    "quote": "I-84 reopened between Troutdale (milepost 17) and Hood River (milepost 64) … ice storm that closed the interstate for nearly 31 hours",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "November 2006 Eliot Branch lahar traveled 48 km to the Columbia; at least about 340 mm in six days",
+    "verdict": "supported",
+    "sourceUrl": "https://gsa.confex.com/gsa/2008AM/webprogram/Paper151829.html",
+    "quote": "a minimum of 13.4 inches of precipitation in six days",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[Fruit Loop]",
+    "claim": "about 56 km loop with some 30-plus farms; lavender peaks in June",
+    "verdict": "supported",
+    "sourceUrl": "https://traveloregon.com/things-to-do/hood-river-fruit-loop",
+    "quote": "some 30-plus farms, vineyards, orchards and other businesses",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[Twin Tunnels]",
+    "claim": "about 7 km stretch Hood River–Mosier; tunnels built 1921",
+    "verdict": "supported",
+    "sourceUrl": "https://stateparks.oregon.gov/park_155.php",
+    "quote": "the 4.5 mile stretch of old highway between Hood River and Mosier, including the Mosier Twin Tunnels",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[Twin Tunnels]",
+    "claim": "Tunnel restoration completed in 2000",
+    "verdict": "supported",
+    "sourceUrl": "https://sos.oregon.gov/archives/exhibits/columbia-river-highway/Pages/history-restoration.aspx",
+    "quote": "the restoration of the Mosier Twin Tunnels was completed in 2000",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "1919 freeze killed apples; growers planted pears; pears main crop",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/hoodriver/tree-fruit-production-pest-control",
+    "quote": "in 1919 the Hood River Valley had a disastrous freeze that killed many apple trees. … growers began planting pear trees",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "More than 8,900 ha of orchards in Hood River and Wasco counties",
+    "verdict": "supported",
+    "sourceUrl": "https://agsci.oregonstate.edu/mcarec/mid-columbia-agricultural-research-and-extension-center",
+    "quote": "more than 22,000 acres of orchards in Hood River and Wasco counties",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Orchardists run wind machines to protect blossoms from frost",
+    "verdict": "supported",
+    "sourceUrl": "https://www.columbiagorgenews.com/news/earliest-bloom-in-decades/article_ea3ba9a8-5f02-56d2-a413-7f43121ac4ba.html",
+    "quote": "Orchardists turned on fans for the first time this spring to protect prematurely-developing pear, apple and cherry blossoms",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Hachiya: Silver Star, Leyte; left off roll due to Portland enlistment address; reinterred Idlewilde 1948",
+    "verdict": "supported",
+    "sourceUrl": "https://www.oregonencyclopedia.org/articles/hachiya_frank_1920_1945_/",
+    "quote": "Hachiya's name was left off Hood River's Roll of Honor because he enlisted in the army from an address in Portland",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Gorge Windsurfing opened in The Dalles in 1981; Hood River a declining timber town in the 1980s",
+    "verdict": "supported",
+    "sourceUrl": "https://content.library.pdx.edu/files/PDXScholar/Perspective_Summer_1986/6/",
+    "quote": "Gorge Windsurfing opened in The Dalles in 1981",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Hood series: very deep, well drained, silty or loamy lacustrine deposits on dissected terraces, about 30–300 m; type location Hood River County",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HOOD.html",
+    "quote": "very deep and well drained, formed in silty or loamy lacustrine deposits, and found on dissected terraces",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Hood River in USDA zone 8a (consistent with coldest night −10.9 °C in the grid record)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/oregon/hood-river/climate-data",
+    "quote": "Hood River is located in USDA Plant Hardiness Zone 8a",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "in the one near-sea-level trench through the Cascades",
+    "now": "in the deep trench the Columbia cuts through the Cascades almost to sea level",
+    "why": "Unsupported uniqueness: Wikipedia names four rivers that cross the Cascades (Columbia, Klamath, Pit, Fraser); the gorge reaching nearly to sea level is supported."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "The Columbia is the only river cutting the Cascades nearly at sea level, so",
+    "now": "The Columbia cuts through the Cascades in a gorge that drops nearly to sea level, so",
+    "why": "Same unsupported ‘only river’ claim; Wikipedia lists four rivers crossing the range."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "the only navigable route through the mountains",
+    "now": "one of only four rivers that cross the range",
+    "why": "The source page does not call it the only navigable route; it names four rivers crossing the Cascades."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "closed Interstate 84 to Hood River for nearly 31 hours",
+    "now": "closed Interstate 84 between Troutdale and Hood River for nearly 31 hours",
+    "why": "ODOT bulletin gives the closed section as Troutdale to Hood River."
+   },
+   {
+    "field": "place.risks.wildfire",
+    "was": "burned about 19,800 ha of the western gorge",
+    "now": "burned about 20,000 ha of the western gorge",
+    "why": "19,761 ha was the 28 September 2017 interim figure; the final burned area was 50,000 acres (about 20,200 ha)."
+   },
+   {
+    "field": "place.risks.wildfire",
+    "was": "passed 31,000 ha and brought Level 3 evacuations along Highway 35",
+    "now": "grew past 36,000 ha and brought Level 3 evacuations in Hood River and Wasco counties and closures of Highway 35",
+    "why": "OSFM reported 90,667 acres (about 36,700 ha) on 17 August 2026; Level 3 notices were in Hood River and Wasco counties and Highway 35 was closed."
+   },
+   {
+    "field": "place.thingsToDo[The Hook]",
+    "was": "The Port of Hood River built this protected harbour for windsurfing lessons beside the family-friendly Waterfront Park, out of the full force of the gorge wind.",
+    "now": "The port commission built this protected harbour for learning windsurfing; the town also has the family- and wind-sport-friendly Waterfront Park.",
+    "why": "Source says only that the port commission built a protected harbour for learning; ‘beside Waterfront Park’ and ‘out of the full force of the wind’ were unsupported."
+   },
+   {
+    "field": "place.thingsToDo[Twin Tunnels]",
+    "was": "through highway tunnels built in 1921 and restored in 2004.",
+    "now": "through highway tunnels built in 1921, filled with rock when Interstate 84 opened, and reopened to walkers and cyclists in 2000.",
+    "why": "Oregon State Archives and Friends of the Columbia Gorge give restoration and reopening as 2000, not 2004."
+   },
+   {
+    "field": "place.thingsToDo[Fruit Loop]",
+    "was": "lavender farms bloom from mid-June to late July.",
+    "now": "lavender at the farms peaks in early summer.",
+    "why": "The mid-June to late July window came from a travel blog; Travel Oregon gives a June peak."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "growers watch for frost on clear, still nights.",
+    "now": "orchardists switch on wind machines when frost threatens the blossoms.",
+    "why": "‘Clear, still nights’ was unsourced; Columbia Gorge News reports orchardists running fans to protect blossoms near freezing."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "on irrigated orchard land near Hood River,",
+    "now": "at Hood River,",
+    "why": "‘Irrigated orchard land’ could not be confirmed on a reachable page."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "frost protection on bloom-time nights remains part of the orchard year.",
+    "now": "orchardists still switch on wind machines to protect blossoms on frosty spring nights.",
+    "why": "Reworded to what Columbia Gorge News reports."
+   },
+   {
+    "field": "place.growability.growsWell[0]",
+    "was": "Anjou and other winter pears, the valley’s main commercial crop since growers replaced apples after the 1919 freeze",
+    "now": "Anjou pears, the valley’s main commercial crop since growers replaced apples after the 1919 freeze; the county leads the world in Anjou pear production",
+    "why": "‘Other winter pears’ unsourced; Hood River County Wikipedia: the county leads the world in Anjou pear production."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "was": "where the 2023 USDA map shades zone 7b",
+    "now": "which the editor reads as zone 7b on the 2023 USDA map",
+    "why": "The 7b shading is an editor’s reading of map colours, not a published zone lookup; stated as such."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "Chinookan-speaking people lived along this stretch of the Columbia; the Watlala, or Cascade people, were among them, and the river nations traded at Celilo Falls",
+    "now": "Chinookan-speaking peoples lived along this part of the Columbia, among them the Watlala, or Cascade Indians, at the Cascades of the Columbia to the west; the river nations traded at Celilo Falls",
+    "why": "The Watlala page places them at the Cascades of the Columbia, west of Hood River, not at the town."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "Epidemics devastated the river peoples, and in 1855 the survivors joined the Wasco treaty as the “Dog River band of the Wasco” and were removed",
+    "now": "An epidemic in 1829 killed about four-fifths of the region’s people, and in 1855 the Watlala joined the Wasco treaty as the “Ki-gal-twal-la” and “Dog River” bands of the Wasco and were removed",
+    "why": "Made specific to the Watlala page: 1829 epidemic, both band names in the treaty."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Japanese immigrants cleared much of the valley’s forest and eventually grew",
+    "now": "Landowners hired Japanese immigrants to clear forested land, and the Issei eventually grew",
+    "why": "NPS says Issei were employed to clear the forested area; ‘much of the valley’s forest’ overstated it."
+   },
+   {
+    "field": "profile.citations[NWS]",
+    "was": "NWS Western Region technical attachment 06-01 — Portland to The Dalles pressure gradient and gorge east wind",
+    "now": "NWS Western Region Technical Attachment 06-01 (WFO Portland, fog and stratus of 20–21 October 2005) — Troutdale east wind and the Portland–The Dalles pressure gradient",
+    "why": "The attachment is a fog-forecasting case study that uses the PDX–DLS gradient; label made accurate."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Aerial view of Hood River, Oregon, on the Columbia River, photographed by Sam Beebe in October 2009",
+    "now": "Aerial view of Hood River, Oregon, photographed by Sam Beebe in October 2009",
+    "why": "The Commons description says only ‘Aerial view of Hood River, Oregon, USA’, dated 2009-10-07."
+   }
+  ],
+  "removed": []
  }
 }
