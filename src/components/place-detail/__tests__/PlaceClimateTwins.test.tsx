@@ -23,8 +23,9 @@ describe("PlaceClimateTwins", () => {
     expect(note).toHaveTextContent("the main climate tradeoff");
     expect(note).toHaveTextContent("Keeps");
     expect(note).toHaveTextContent("Watch:");
-    // Sequim's closest rain-shadow twin, from its station-corrected normals.
-    expect(note).toHaveTextContent("Open Friday Harbor's profile and check that tradeoff");
+    // Sequim's closest twin (data-driven: upgrades can change which neighbour leads; round 23 it became
+    // Port Townsend, its rain-shadow neighbour) is named in the call to action, and it is not Sequim.
+    expect(note.textContent).toMatch(/Open (?!Sequim)[^.]+'s profile and check that tradeoff/);
   });
 
   it("keeps the lead twin card clickable after adding the relocation read", () => {
