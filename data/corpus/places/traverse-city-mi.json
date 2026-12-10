@@ -226,11 +226,19 @@
   "liveSignals": {
    "costPressure": 64,
    "accessFriction": 18,
-   "note": "Munson Medical Center, opened in 1925, serves much of Northern Michigan, and Cherry Capital Airport is the state’s third-busiest. BATA runs local buses and Indian Trails runs intercity coaches. Summer brings crowds: the city of about 15,700 hosts about 500,000 visitors in Cherry Festival week. No local housing-cost source was checked here; the app shows Census figures.",
+   "note": "Munson Medical Center, a 442-bed regional referral hospital, serves much of Northern Michigan, and Cherry Capital Airport is the state’s third-busiest. BATA runs local buses and Indian Trails runs intercity coaches. Summer brings crowds: the city of about 15,700 hosts about 500,000 visitors in Cherry Festival week. No local housing-cost source was checked here; the app shows Census figures.",
    "sources": [
     {
      "label": "Wikipedia — Traverse City, Michigan (history, transport, festivals)",
      "url": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan"
+    },
+    {
+     "label": "Wikipedia — Munson Medical Center (442-bed regional referral hospital)",
+     "url": "https://en.wikipedia.org/wiki/Munson_Medical_Center"
+    },
+    {
+     "label": "Wikipedia — Cherry Capital Airport (third-busiest in Michigan)",
+     "url": "https://en.wikipedia.org/wiki/Cherry_Capital_Airport"
     }
    ]
   },
@@ -646,7 +654,7 @@
   "history": [
    "Before European settlement the bay lay in the territory of the Council of Three Fires, the Odawa, Ojibwe and Potawatomi. The Odawa called the head of the bay Kitchiwikwedongsing, shortened to Wequetong, “place at the head of the great bay”. French voyageurs named the bay for la grande traverse, the long canoe crossing of its mouth. Presbyterian missionaries Peter Dougherty and John Fleming founded a mission on the peninsula in 1839, and in 1847 Captain Horace Boardman’s party sailed into the river that now bears his name and built a sawmill.",
    "Lumber built the town. In 1851 Hannah, Lay & Co bought the Boardman mill, and Perry Hannah, remembered as the “father of Traverse City”, became its first mayor when it was incorporated as a city in 1895; the railroad arrived in 1872. Dougherty planted Michigan’s first cherry trees in 1852, the first commercial orchard on the Old Mission Peninsula followed in 1893, and in 1925 the town held a spring “Blessing of the Blossoms” that became the National Cherry Festival. European wine grapes followed from 1974.",
-   "In the 1836 Treaty of Washington the Odawa and Chippewa ceded more than 52,000 km² of the northwest Lower Peninsula, and the 1855 Treaty of Detroit followed. In 1980 the Grand Traverse Band of Ottawa and Chippewa Indians, descended from bands that signed those treaties, became the first federally recognized Odawa tribe in Michigan. The Northern Michigan Asylum, opened in 1885, grew into the city’s largest employer; it closed in 1989. Munson Medical Center opened in 1925, and Traverse City, 15,678 people in 2020, is now the largest city in Northern Michigan."
+   "In the 1836 Treaty of Washington the Odawa and Chippewa ceded more than 52,000 km² of the northwest Lower Peninsula, and the 1855 Treaty of Detroit followed. In 1980 the Grand Traverse Band of Ottawa and Chippewa Indians, descended from bands that signed those treaties, became the first federally recognized Odawa tribe in Michigan. The Northern Michigan Asylum, opened in 1885, grew into the city’s largest employer; it closed in 1989. Munson Medical Center grew into the regional hospital for much of Northern Michigan, and Traverse City, 15,678 people in 2020, is now the largest city in Northern Michigan."
   ],
   "deepTitle": "Missions and asylum",
   "deep": [
@@ -1129,10 +1137,10 @@
    },
    {
     "field": "place.liveSignals.note",
-    "claim": "Munson opened 1925; airport third busiest; BATA; Indian Trails; festival week about 500,000",
+    "claim": "Munson Medical Center is a 442-bed regional referral hospital serving much of Northern Michigan",
     "verdict": "supported",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan",
-    "quote": "Cherry Capital Airport in Traverse City is the third busiest airport in Michigan",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Munson_Medical_Center",
+    "quote": "Munson Medical Center (MMC) is a 442-bed regional referral hospital in Traverse City, Michigan … serves as a regional hub for 24 counties in Northern Michigan (Traverse City article)",
     "via": "page"
    },
    {
@@ -1309,6 +1317,14 @@
     "verdict": "supported",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boardman_River_-_Traverse_City,_Michigan_(22410904091).jpg",
     "quote": "Boardman River - Traverse City, Michigan … Date 15 October 2015, 13:41 … Creative Commons Attribution 2.0 Generic",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Cherry Capital Airport is Michigan's third-busiest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cherry_Capital_Airport",
+    "quote": "Cherry Capital Airport is the third-busiest airport in Michigan, after those of Detroit and Grand Rapids.",
     "via": "page"
    }
   ],
