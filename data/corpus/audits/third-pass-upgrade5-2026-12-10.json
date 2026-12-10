@@ -1,0 +1,336 @@
+{
+ "results": [
+  {
+   "place": "port-townsend-wa",
+   "field": "place.summaryImmersive",
+   "claim": "Bell tower on the bluff called volunteer firefighters",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Port Townsend, Washington): 'The Bell Tower on the bluff above downtown ... was used from 1890 to the 1940s to call volunteer firefighters. It was restored in 2003 by the Jefferson County Historical Society.' Text says the tower 'once called volunteer firefighters' from the bluff above downtown.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+   "fix": ""
+  },
+  {
+   "place": "port-townsend-wa",
+   "field": "place.risks.storm",
+   "claim": "December 2018: seas of 4–6 ft cancelled first two Port Townsend–Coupeville runs",
+   "verdict": "correct",
+   "evidence": "Peninsula Daily News (12 Dec 2018, via search): the first two Port Townsend-Coupeville sailings on Tuesday morning were cancelled for high winds and seas of 4 to 6 ft (1.2-1.8 m). Separate PDN report headlined 'some 10,000 without power in East Jefferson County', with most of Port Townsend dark after a transmission line was lost (Jefferson PUD).",
+   "sourceUrl": "https://www.peninsuladailynews.com/?p=149719",
+   "fix": ""
+  },
+  {
+   "place": "port-townsend-wa",
+   "field": "place.thingsToDo",
+   "claim": "Chetzemoka Trail: with Jamestown S’Klallam Tribe, 18 sites, 12-mile loop to North Beach and Fort Worden",
+   "verdict": "correct",
+   "evidence": "Search results quoting Peninsula Daily News and PT Leader: the trail was created by the Quimper Unitarian Universalist Fellowship's Native Connections Action Group with the Jamestown S'Klallam Tribe, features 18 sites, and has 3-, 6- and 12-mile loops (12 mi = 19.3 km, so 'about 19 km'); a Volkssport 21 km version of the route includes North Beach and Fort Worden. Primary host (ptleader.com / peninsuladailynews.com) blocked; confirmed through search snippets.",
+   "sourceUrl": "https://peninsuladailynews.com/news/chetzemoka-trail-opens-in-port-townsend",
+   "fix": ""
+  },
+  {
+   "place": "port-townsend-wa",
+   "field": "history.history[0]",
+   "claim": "Town founded 24 April 1851; Chimakum, Klallam, Twana and others in Jefferson County",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Port Townsend): 'The official founding of the American city ... took place on April 24, 1851. Indian tribes located in what is now Jefferson County ... included the Chimakum, Hoh, Klallam, Quinault, and Twana.' Wikipedia (Chetzemoka): he was 'forty years old when the first white settlers arrived', nicknamed Duke of York, signed the 1855 Point No Point treaty keeping fishing/hunting/gathering rights. Burning of qatay on federal orders in Aug 1871 is supported by historical markers and PDN (via search). Note: one marker dates the anti-Indian housing ordinance to 1867, while PDN describes Ordinance No. 3 of May 1871; sources conflict, so the '1867' detail is supported but contested.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+   "fix": ""
+  },
+  {
+   "place": "port-townsend-wa",
+   "field": "hero",
+   "claim": "Commons file: CC BY-SA 4.0, described as the Adventuress schooner at Port Townsend Marina",
+   "verdict": "correct",
+   "evidence": "Wikimedia Commons file page: description 'English: Adventuress Schooner Port Townsend Marina , Washington State'; licence 'Creative Commons Attribution-Share Alike 4.0 International' (CC BY-SA 4.0), own work; category Adventuress (ship, 1913). Alt text matches.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adventuress_Schooner_Port_Townsend_Marina_,_Washington_State.jpg",
+   "fix": ""
+  },
+  {
+   "place": "port-townsend-wa",
+   "field": "place.risks.coastal",
+   "claim": "Study: reasonable chance of noticeable downtown flooding increase in winter storms by 2030",
+   "verdict": "framing",
+   "evidence": "The 2030 finding is real: Peninsula Daily News coverage (Aug-Sep 2015, via search) says a Washington Sea Grant study presented by Ian Miller found 'a reasonable chance for a noticeable flooding increase in downtown Port Townsend during winter storm events by 2030'. But it was presented as a regional Washington Sea Grant assessment of the North Olympic Peninsula, not a study 'for the city'. The city's own study, the 2022 sea level rise assessment by Cascadia Consulting Group, is separate, and no source tied the 2030 wording to it (cityofpt.us blocked). The 2019 evacuation is confirmed: six units of the Admiralty Apartments were evacuated in May 2019 after storm damage from the 27 Dec 2018 windstorm and high tide (PDN, PT Leader).",
+   "sourceUrl": "https://peninsuladailynews.com/news/seminar-in-sequim-on-thursday-to-detail-how-rising-sea-levels-could-impact-peninsula",
+   "fix": "In windy weather salt spray reaches Water Street downtown, a waterfront apartment building damaged in a storm at high tide was evacuated in 2019, and a 2015 Washington Sea Grant assessment points to a reasonable chance of noticeably more downtown flooding in winter storms by 2030."
+  },
+  {
+   "place": "hood-river-gorge",
+   "field": "experience.seasons.autumn",
+   "claim": "Before the autumn rains day–night differences can exceed 20 °C; far less wind than in spring",
+   "verdict": "correct",
+   "evidence": "Wikipedia (The Dalles, Oregon), climate section: 'Prior to the sudden onset of the rainy season in mid- to late fall, there are often days with a very wide disparity between daytime and nighttime temperatures, sometimes exceeding 36 F or 20 C. There is far less wind in the fall than in spring and early summer.' The other figures (27 C, 11 C) are grid values and were not judged.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/The_Dalles,_Oregon",
+   "fix": ""
+  },
+  {
+   "place": "hood-river-gorge",
+   "field": "place.liveSignals.note",
+   "claim": "SR 14 leads 13 km east to Dallesport and 18 km west to White Salmon, the closest road crossings",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Lyle, Washington): 'State Route 14 ... leading 8 miles (13 km) east to Dallesport and a junction with U.S. Route 197, and 11 miles (18 km) west to White Salmon. Dallesport and White Salmon are the locations of the closest road crossings of the Columbia River.' Rowena Fire article: a Wasco County spokesperson estimated over 50% of residents lacked home insurance because of cost, and there were few rentals in a market dominated by vacation and second homes.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lyle,_Washington",
+   "fix": ""
+  },
+  {
+   "place": "hood-river-gorge",
+   "field": "place.thingsToDo[wine region]",
+   "claim": "AVA runs from Hood River and Underwood east to Rowena and Lyle; 90+ vineyards, 50 wineries (2023); 526 ha planted",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Columbia Gorge AVA): the region 'stretches from Hood River, Oregon and Underwood, Washington in the west, to Rowena, Oregon and Lyle, Washington in the east'; 'As of 2023, the Columbia Gorge Winegrowers Association comprises 90 or more vineyards and 50 wineries'; 1,300 acres (526 ha) under vine. The text says 'about 90 vineyards and 50 wineries in 2023' and does not state the hectares. The 2004 TTB rule (govinfo) was blocked, so Wikipedia's summary of it was used.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_Gorge_AVA",
+   "fix": ""
+  },
+  {
+   "place": "hood-river-gorge",
+   "field": "profile.deepSections[1].paragraphs[2]",
+   "claim": "A 2021 fire also closed the Lyle Cherry Orchard preserve",
+   "verdict": "correct",
+   "evidence": "Search results quoting the Friends of the Columbia Gorge newsroom (13 Jul 2021): Friends closed the Lyle Cherry Orchard Preserve and all its trails because of the 2021 Lyle Hill fire, reopening in late August 2021. KPTV/KATU/OPB: the 2026 Lyle Hill Fire started Sunday 28 June 2026, forced evacuations, was later mapped at about 233 acres (~94 ha; the Friends said 226 acres), and the preserve closed indefinitely. Wikipedia confirms the rest of the paragraph's context: Rowena Fire 11 Jun 2025, 56 homes all in Rowena; Burdoin Fire 18 Jul 2025, 10,675 acres (4,320 ha), 14 homes, SR 14 closed MP 66-75.8, likely cause a faulty vehicle exhaust.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Burdoin_Fire",
+   "fix": ""
+  },
+  {
+   "place": "hood-river-gorge",
+   "field": "place.settlementsWithinZone[Rowena]",
+   "claim": "Rowena (45.670, −121.275), 192 people (2020), at the Rowena Gap; former ferry to Lyle; disputed name origin; Rowena Loops",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Rowena, Oregon): coordinates 45 deg 40'12\"N 121 deg 16'30\"W (45.670, -121.275); 2020 population 192; 'located west of The Dalles on the Columbia River, where the river passes through the natural feature Rowena Gap'. Computed from Lyle (45.69556, -121.28056): 2.9 km, bearing 171 deg = S, matching 'about 3 km south'. Rowena Fire article: 'All residential structures destroyed were located in Rowena' (56). The ferry, name origin and Loops in the summary are not in this text.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Rowena,_Oregon",
+   "fix": ""
+  },
+  {
+   "place": "hood-river-gorge",
+   "field": "place.soil.notes",
+   "claim": "Silty loams inside the AVA with slow to moderate permeability and high available water capacity; gravelly soils outside",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Columbia Gorge AVA, citing the 2004 federal rule): 'Soil types within the boundaries ... are silty loams, as opposed to the more gravelly soils found outside the area ... Permeability of the silty loams ... is slow to moderate, and the available water capacity is high'; outside soils 'above the 2,000 feet elevation line and eastward ... are generally gravelly'. The text puts the region's eastern end at Lyle, which matches. The govinfo rule PDF was blocked.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_Gorge_AVA",
+   "fix": ""
+  },
+  {
+   "place": "eureka-ca",
+   "field": "history.history[0]",
+   "claim": "Habitation on Tuluwat from about 900 CE",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Tuluwat Island): 1918 excavations by L. L. Loud 'showed evidence of habitation since around 900 CE'. Eureka article: Jaroujiji 'where you sit and rest'; homeland from Little River to Bear River Ridge; founded 13 May 1850. Humboldt Bay article: Wiyot name Wigi; O'Cain (Winship, Russian-American Company contract) found the bay in June 1806 and 'nothing came of' it; Gregg party rediscovered it on 20 Dec 1849; Laura Virginia entered on 14 Apr 1850. Fort Humboldt article: Bucksport is named after David Buck of the Gregg party.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tuluwat_Island",
+   "fix": ""
+  },
+  {
+   "place": "eureka-ca",
+   "field": "place.risks.flood",
+   "claim": "Christmas flood of 1964: $100 million damage in Humboldt County",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Christmas flood of 1964): the flood 'caused $100 million in damage in Humboldt County, California, alone'. Eureka article: greatest 24-hour precipitation 6.79 in (172.5 mm) on 27 Dec 2002. Caltrans: on 21 Dec 2025 flooding closed US 101 near College of the Redwoods, south of Eureka.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Christmas_flood_of_1964",
+   "fix": ""
+  },
+  {
+   "place": "eureka-ca",
+   "field": "history.deep[2]",
+   "claim": "Gunther three days before massacre, dairy ~40 years; 1998 fundraising; 0.6 ha in 2000; 2004; cleanup 2014; deed 21 Oct 2019; first without strings",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Tuluwat Island): Gunther acquired the island in 1860 'three days before the massacre' and 'ran dairy cattle there for nearly 40 years'. In 1998 fundraising began; 'first purchase of 1.5 acres (0.61 ha) was made in 2000'; June 2004 the city returned 67 acres; shipyard clean-up 'certified complete in 2014'; deeded on 21 Oct 2019; 'believed to be the first time a U.S. municipality has returned land to an Indigenous community without strings attached'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tuluwat_Island",
+   "fix": ""
+  },
+  {
+   "place": "eureka-ca",
+   "field": "history.history[2]",
+   "claim": "Grant at Fort Humboldt five months in 1854; fort from 1853",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Fort Humboldt State Historic Park): fort established 30 Jan 1853; Ulysses S. Grant 'was there for five months in 1854'. Grant resigned in 1854. 1860 Wiyot massacre article: 80 to 250 killed, mostly women and children, with hatchets, clubs and knives; other villages attacked the same week; Bret Harte's editorial in Union (Arcata) forced him to leave; no one prosecuted. Eureka article: in 1885 about 600 vigilantes expelled all 480 Chinese residents.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Humboldt_State_Historic_Park",
+   "fix": ""
+  },
+  {
+   "place": "eureka-ca",
+   "field": "profile.deepSections[eureka-humboldt-bay-slr]",
+   "claim": "Drowned river valley; buried salt marsh shows subsidence; about 10% of historic intertidal marsh remains",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Humboldt Bay): 'began to form when a river valley drowned about 10,000 to 15,000 years ago ... Bay sediments also contain buried salt marsh deposits showing that areas of the bay have subsided during episodic large-magnitude subduction earthquakes'; 'of the 10,000 acres of historic intertidal marsh, only about 10% remains', lost to levees, reclamation for hay or pasture, and the 1901 railroad. Incidental note outside the sampled claim: the same section calls the Nov 1980 quake 'magnitude 7.2, the largest recorded in the area'. Wikipedia gives Mw 7.3 (USGS lists M7.2) and calls it the largest in California since 1952. Comparable Ms 7.3 (1922) and 7.2 (1923) shocks hit the same area, so 'largest recorded in the area' is doubtful. The 2010 M6.5 that broke windows is confirmed.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Humboldt_Bay",
+   "fix": ""
+  },
+  {
+   "place": "eureka-ca",
+   "field": "place.settlementsWithinZone[Samoa]",
+   "claim": "229 (2020); cookhouse preserved when mill modernised",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Samoa, California): population 229 at the 2020 census; 'Some of the older worker housing was razed during construction of modern mill facilities, but the Samoa Cookhouse was preserved'; a former Hammond/Georgia-Pacific mill complex on the bay's northern peninsula.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Samoa,_California",
+   "fix": ""
+  },
+  {
+   "place": "point-reyes-ca",
+   "field": "place.growability.hardinessZone",
+   "claim": "USDA 2023 zone 9b at the head of Tomales Bay",
+   "verdict": "correct",
+   "evidence": "The USDA ARS zone finder (planthardiness.ars.usda.gov) is an ArcGIS app that could not be queried. Plantmaps, which uses USDA 2023 data (via search), gives Point Reyes Station as USDA zone 9b on the 2023 map (10a on the 2012 map). UC Marin Master Gardeners list 9b and 10a for Marin. Moderate confidence: no first-party USDA point lookup was possible.",
+   "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/california/point-reyes-station/climate-data",
+   "fix": ""
+  },
+  {
+   "place": "point-reyes-ca",
+   "field": "history.deep[2]",
+   "claim": "3 October 1995 illegal campfire, winds 64–80 km/h, 45 homes and structures destroyed",
+   "verdict": "correct",
+   "evidence": "NPS Vision Fire timeline: 'October 3: Illegal campfire ignites fuels in wilderness. Winds 40-50 mph [64-80 km/h] create fire storm which destroys 45 homes and structures.' NPS 10-year release: 12,354 acres (~5,000 ha). Wikipedia (Mount Vision Fire): all 45 homes burned in the first 24 hours, mostly in Paradise Ranch Estates above Inverness Park; 'Fourteen percent of the Point Reyes National Seashore burned'. NPS: Bishop pine regeneration across the burn.",
+   "sourceUrl": "https://www.nps.gov/pore/learn/nature/wildlandfire_visionfire_whathappened_19951014.htm",
+   "fix": ""
+  },
+  {
+   "place": "point-reyes-ca",
+   "field": "place.thingsToDo[4]",
+   "claim": "Earthquake Trail 0.97 km loop; fence pulled 5.5 m apart in 1906",
+   "verdict": "framing",
+   "evidence": "NPS 'Walk the Earthquake Trail': 'Distance: 0.6 mi. (1 km) loop ... A fence that was constructed half way around the trail illustrates the 16 feet ... of displacement that occurred during the infamous 1906 earthquake.' USGS photo caption: 'A reconstructed historical fence ... The original fence at this location was offset about 18 feet (5.5 m).' The loop length and 5.5 m figure are supported, but the fence a visitor walks past was built by the NPS to illustrate the offset. The text says it was 'pulled about 5.5 m apart in the 1906 earthquake'. The NPS gives 16 ft (4.9 m).",
+   "sourceUrl": "https://www.usgs.gov/media/images/a-photo-a-fence",
+   "fix": "A paved loop of just under 1 km near the Bear Valley Visitor Center follows the San Andreas Fault to a reconstructed fence that shows how the original fence here was offset about 5 m (16–18 ft) in the 1906 earthquake."
+  },
+  {
+   "place": "point-reyes-ca",
+   "field": "place.settlementsWithinZone[3]",
+   "claim": "Marshall on the east shore of Tomales Bay on Highway 1, an oyster centre",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Marshall, California): 'located on the east shore of Tomales Bay ... on State Route 1'; 'the town's major commerce is in oysters and clams, for which it is a center'. Coordinates 38 deg 9'38\"N 122 deg 53'39\"W; from the file's lat/lon (38.0697, -122.8069): 12.7 km, bearing 323 deg = NW, matching 'about 13 km northwest'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Marshall,_California",
+   "fix": ""
+  },
+  {
+   "place": "point-reyes-ca",
+   "field": "place.summaryImmersive",
+   "claim": "Fog can blanket the ocean more than 80 km offshore, heaviest July–September",
+   "verdict": "correct",
+   "evidence": "NPS Point Reyes Weather: 'The fog can blanket the ocean for more than 80 km (50 miles) off the shore ... Heavy fogs are most common in July, August and September'; lighthouse wind 'average about 32 km/h (20 mph)'; 'Inland temperatures in the summer are often 10 C (18 F) degrees warmer than temperatures on the Headlands and outer coast.'",
+   "sourceUrl": "https://www.nps.gov/pore/learn/nature/weather.htm",
+   "fix": ""
+  },
+  {
+   "place": "point-reyes-ca",
+   "field": "place.soil.notes",
+   "claim": "Inverness series: deep, well-drained, from granite, slopes 9–75%, strongly to moderately acid",
+   "verdict": "correct",
+   "evidence": "NRCS Official Series Description for INVERNESS (via search; host blocked): 'deep, well drained soils that formed in material weathered from granite'; 'on uplands and have slopes of 9 to 75 percent'; 'reaction is strongly acid or moderately acid with pH increasing with increasing depth'; type location in Point Reyes National Seashore, Marin County. The specific values pH 5.5 and 5.8 are consistent with those reaction classes (strongly acid 5.1-5.5, moderately acid 5.6-6.0), but the horizon text could not be read directly.",
+   "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/I/INVERNESS.html",
+   "fix": ""
+  },
+  {
+   "place": "truckee-ca",
+   "field": "history.deep",
+   "claim": "222 passengers and crew, stranded three days per the Donner Pass article",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Donner Pass): 'On January 13, 1952, 222 passengers and crew aboard a train became stranded ... at Yuba Gap ... stranded for three days'. Wikipedia (City of San Francisco): 'stranding it for six days', 196 passengers and 30 crew, and the rotary plows became frozen to the tracks. The text gives 222 and says accounts differ between three and six days, which is accurate. Yuba Gap track (39.3262, -120.593) to Donner Pass (39.3144, -120.3269) is 22.9 km straight-line ('about 23 km west'); Wikipedia's 27 km is a rail/road figure.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Donner_Pass",
+   "fix": ""
+  },
+  {
+   "place": "truckee-ca",
+   "field": "experience.seasons.summer",
+   "claim": "Station’s 1904–2009 mean July minimum −0.1 °C",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Truckee, California) climate table, source 2 WRCC mean maxima and minima 1904-2009: July mean minimum 31.9 F (-0.1 C). The text says 'the lowest July reading of an average year was -0.1 C'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Truckee,_California",
+   "fix": ""
+  },
+  {
+   "place": "truckee-ca",
+   "field": "place.nearbyContrasts",
+   "claim": "Reno at 1,373 m, about 39 km northeast; RNO 1991–2020 precipitation 187 mm, July maximum 34.4 °C, snowfall 53 cm",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Reno, Nevada): elevation 4,505 ft (1,373 m); coordinates 39 deg 31'34\"N 119 deg 48'45\"W, which is 38.7 km at 55 deg (NE) from Truckee's file coordinates (39.328, -120.1833). RNO 1991-2020 table: annual precipitation 7.35 in (187 mm), July mean daily maximum 93.9 F (34.4 C), annual snowfall 20.9 in (53 cm).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Reno,_Nevada",
+   "fix": ""
+  },
+  {
+   "place": "truckee-ca",
+   "field": "place.whyDistinct",
+   "claim": "A USGS scientist’s 2015 abstract treats the Truckee drainage as a cold-air pool that has reflected regional warming",
+   "verdict": "framing",
+   "evidence": "AGU Fall Meeting 2015 abstract GC13J-01 (via search; agu.confex.com blocked) is by Michael Dettinger of the USGS and Scripps. It describes Lake Tahoe pools that resisted regional warming and Truckee drainage pools that reflected it. So the Truckee cold-air pool characterisation is supported. But it is an AGU conference abstract by a USGS scientist, not a USGS publication. 'a 2015 U.S. Geological Survey conference abstract' suggests an agency product.",
+   "sourceUrl": "https://agu.confex.com/agu/fm15/webprogram/Paper59689.html",
+   "fix": "Truckee sits on the lee side of the Sierra crest in a basin of river flats ringed by higher, forested ridges. On clear, calm nights the ground loses heat quickly to the dry mountain sky, and air chilled against it is dense enough to drain toward low ground; the town station runs colder at night than the 1 km grid and than Tahoe City on the lake, and Boca, lower in the same drainage, colder still. That pooling is inferred from terrain and the stations’ pattern, not from a ridge-to-floor network of thermometers, though a 2015 conference abstract by a U.S. Geological Survey scientist also treats the Truckee drainage as a cold-air pool. Snow comes from the west: storms rising over Donner Pass drop about 1,045 cm a year at the pass, 525 cm at Truckee’s station, and 53 cm at Reno."
+  },
+  {
+   "place": "truckee-ca",
+   "field": "place.risks.flood",
+   "claim": "1997: warm subtropical rain on a deep snowpack",
+   "verdict": "correct",
+   "evidence": "USGS fact sheets on the January 1997 floods (via search; pubs.usgs.gov blocked) report record peak flows or stages at many gauges on the Carson, Truckee and Walker rivers in Nevada. Wikipedia (1997 Nevada floods) describes warm subtropical rain falling on a deep snowpack. USGS FS-037-97 cites river-system managers' estimate of 45,000-47,000 ft3/s at Reno without the reservoirs, about 2.5 times the measured peak. The USGS notes that this estimate ignores peak timing, which the text's 'river managers, in estimates cited by the USGS' correctly attributes.",
+   "sourceUrl": "https://www.usgs.gov/publications/flood-january-1997-truckee-river-basin-western-nevada",
+   "fix": ""
+  },
+  {
+   "place": "truckee-ca",
+   "field": "place.thingsToDo",
+   "claim": "River Ranch run from outlet gates, about 4.8 km, class 1 and 2",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Truckee River): 'A common rafting run is the River Ranch Run. Starting from the outlet gates at Lake Tahoe stretching about 3 miles (4.8 km), the run ends at the River Ranch Restaurant. These rapids are almost all class 1 and class 2.' The cacreeks guide (via search) also gives about 3 mi. Some outfitters advertise about 5 mi, so the length is approximate. No fees or dates are given.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Truckee_River",
+   "fix": ""
+  },
+  {
+   "place": "mammoth-lakes-ca",
+   "field": "place.thingsToDo[Hot Creek]",
+   "claim": "Order bars entry to a stretch of Hot Creek, hot springs and steam vents, effective through 31 Dec 2026",
+   "verdict": "correct",
+   "evidence": "Inyo National Forest Hot Creek Closure Order: 'effective from December 31, 2024, through December 31, 2026'; prohibits 'Entering or being in Hot Creek (including the Hot Creek hot springs and associated steam vents)' along a quarter-mile stretch, and being within 10 ft of it. The order expires at the end of this month (today is 2026-12-10), so this note will soon need checking against any renewal.",
+   "sourceUrl": "https://www.fs.usda.gov/r05/inyo/alerts/hot-creek-closure-order",
+   "fix": ""
+  },
+  {
+   "place": "mammoth-lakes-ca",
+   "field": "place.thingsToDo[Inyo Craters]",
+   "claim": "Three phreatic craters on Deer Mountain; southern pits about 180 m across with ponds; Hot Creek boiling water and fumaroles",
+   "verdict": "correct",
+   "evidence": "USGS Long Valley Caldera field guide, Inyo Craters (via search): 'three north-south-aligned steam-driven explosion craters on the summit and south flank of Deer Mountain'; the two southernmost hold small lakes and are about 200 m across. Wikipedia (Mono-Inyo Craters): 'about 600 feet (180 m) across ... each with small ponds covering their floors'. Hot Creek fumaroles and boiling water are covered in the separate Hot Creek entry.",
+   "sourceUrl": "https://www.usgs.gov/volcanoes/long-valley-caldera/science/long-valley-caldera-field-guide-inyo-craters",
+   "fix": ""
+  },
+  {
+   "place": "mammoth-lakes-ca",
+   "field": "place.liveSignals.note",
+   "claim": "2020 census: 9,330 housing units, 68.6% vacant; seasonal flights from Bishop airport",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Mammoth Lakes, California): 'There were 9,330 housing units ... of which 2,934 (31.4%) were occupied and 68.6% were vacant'; 'receives scheduled passenger airline service seasonally via the Eastern Sierra Regional Airport in Bishop'. NPS Devils Postpile directions: Reno to SR 203 on US 395 is about 170 miles (274 km).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California",
+   "fix": ""
+  },
+  {
+   "place": "mammoth-lakes-ca",
+   "field": "place.settlementsWithinZone[Lee Vining]",
+   "claim": "217 (2020); southwest shore of Mono Lake; SR 120 climbs to Tioga Pass, Yosemite east entrance",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Lee Vining, California): population 217 (2020); 'located on the southwest shore of Mono Lake'; 'State Route 120 climbs west from Lee Vining 12 miles to the top of Tioga Pass, the east entrance to Yosemite National Park'. Coordinates 37.955, -119.12833 are 36.7 km from the file's lat/lon (37.6485, -118.9721), bearing 338 deg = NNW, matching 'about 37 km north-northwest'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lee_Vining,_California",
+   "fix": ""
+  },
+  {
+   "place": "mammoth-lakes-ca",
+   "field": "profile.deepSections[caldera]",
+   "claim": "Material released about 500 times Mount St. Helens 1980 (600 vs 1.2 cubic km)",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Long Valley Caldera): the 760,000-year-old eruption 'released 600 cubic kilometers ... (The 1980 Mount St. Helens eruption was a VEI-5 eruption releasing 1.2 km3.)' 600 / 1.2 = 500. Caldera about 20 mi (32 km) long. Incidental note outside the sampled claim: the same section says CO2 'killed trees across about 69 ha near Horseshoe Lake'. USGS gives about 170 acres (69 ha) as the total across six tree-kill areas around the mountain, 'especially near Horseshoe Lake', so 69 ha is not all near Horseshoe Lake.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Long_Valley_Caldera",
+   "fix": ""
+  },
+  {
+   "place": "mammoth-lakes-ca",
+   "field": "place.settlementsWithinZone[Mammoth Lakes]",
+   "claim": "Population 7,191 (2020); only incorporated town in Mono County; incorporated 1984",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Mammoth Lakes, California): 2020 population 7,191; 'the only incorporated town in Mono County'; incorporated 20 Aug 1984. SR 203 links the town to US 395 and the ski area.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California",
+   "fix": ""
+  }
+ ],
+ "counts": {
+  "correct": 33,
+  "wrong": 0,
+  "framing": 3,
+  "unverifiable": 0,
+  "total": 36
+ },
+ "notes": "Upgrade batch 5 (Port Townsend, Lyle, Eureka, Point Reyes, Truckee, Mammoth Lakes): 36 claims drawn at random (6 per place, seed 20261217, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block. 33 correct, 0 wrong, 3 framing (Port Townsend's flood study is a 2015 Washington Sea Grant assessment, not 'for the city'; Point Reyes' Earthquake Trail fence is a reconstruction, offset about 5 m; Truckee's 2015 source is a conference abstract by a USGS scientist). The agent also noted four nearby problems outside the sample, all fixed by the owner: Mammoth's 69 ha of CO2 tree kill spans six areas; Eureka's 1980 quake is no longer called the area's largest (1922–23 shocks were as large); Port Townsend's ordinance year is given as disputed (1867 or 1871); Hot Creek's closure no longer names an end date that is weeks away."
+}
