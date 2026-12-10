@@ -794,6 +794,150 @@
         "url": "https://healthcare.ascension.org/Locations/Texas/AUSTN/AUSTN/seton-medical-center-austin"
       }
     ],
+    "avalon-ca": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=33.3408 lon=−118.3278 placeId=avalon-ca · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Avalon, California",
+        "kind": "usgs",
+        "note": "Avalon (Santa Catalina Island) · California · 33.3408,−118.3278",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 33.3408,−118.3278",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "California National Risk Index context for avalon-ca",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record, grid only)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "USDA ARS 2023 Plant Hardiness Zone Map, Southern California state map",
+        "kind": "usda",
+        "note": "Read from the map image: Catalina’s southeast end shows a mix of 10b and 11a, with 11a on the lower slopes.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+      },
+      {
+        "label": "Wikipedia — Avalon, California (history, Pleasure Pier gauge 1909–1988, 2020 census, transport)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+      },
+      {
+        "label": "Wikipedia — Santa Catalina Island (Tongva history, Catalina Airport climate 1981–2010, flora, Conservancy)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)"
+      },
+      {
+        "label": "Wikipedia — Catalina eddy",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Catalina_eddy"
+      },
+      {
+        "label": "Wikipedia — Catalina Airport",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Catalina_Airport"
+      },
+      {
+        "label": "Wikipedia — Catalina Casino",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Catalina_Casino"
+      },
+      {
+        "label": "Wikipedia — Trans-Catalina Trail",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Trans-Catalina_Trail"
+      },
+      {
+        "label": "EPA — What Climate Change Means for California (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+      },
+      {
+        "label": "USDA NRCS Official Series Description — Purser series (search result; page not opened)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PURSER.html"
+      },
+      {
+        "label": "Southern California Edison, Catalina water presentation by Ron Hite (September 2016, search result)",
+        "kind": "other",
+        "note": "Stage 3 from 6 September 2016; reservoir near 13% of capacity on 8 September 2016; second desalination plant supplying Avalon from 2016.",
+        "url": "https://www.slideshare.net/CCCASTAFF/ron-hite"
+      },
+      {
+        "label": "The Log — Avalon sea level rise vulnerability assessment report released (search result)",
+        "kind": "other",
+        "note": "Beaches below the Avalon Bay and Descanso Bay seawalls submerged at high tide with seas about 1.2 m higher.",
+        "url": "https://www.thelog.com/local/avalon-sea-level-rise-vulnerability-assessment-report-released/"
+      },
+      {
+        "label": "Wikipedia — Two Harbors, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Two_Harbors,_California"
+      },
+      {
+        "label": "Wikimedia Commons — hero photo file page",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Avalon_Catalina_Island_California_by_Don_Ramey_Logan.jpg"
+      },
+      {
+        "label": "Water Online — California island running out of water (2016, search result)",
+        "kind": "other",
+        "url": "https://www.wateronline.com/doc/california-island-running-out-of-water-0001"
+      },
+      {
+        "label": "Southern California Edison — Catalina water (search result)",
+        "kind": "other",
+        "url": "https://sce.com/catalina"
+      },
+      {
+        "label": "ABC7 — Catalina Island desalination plant (search result)",
+        "kind": "other",
+        "url": "https://abc7.com/post/catalina-island-drought-water-conservancy/11963003/"
+      },
+      {
+        "label": "Scientific American — Catalina damage from Hurricane Marie (2014, search result)",
+        "kind": "other",
+        "url": "https://www.scientificamerican.com/article/catalina-island-in-california-suffers-damage-from-hurricane-marie/"
+      },
+      {
+        "label": "LAist — Rock slide damages building on Catalina (search result)",
+        "kind": "other",
+        "url": "https://laist.com/news/rock-slide-damages-building-on-cata"
+      },
+      {
+        "label": "California Coastal Commission staff report W13a, February 2022 (search result)",
+        "kind": "other",
+        "url": "https://documents.coastal.ca.gov/reports/2022/2/W13a/W13a-2-2022-report.pdf"
+      },
+      {
+        "label": "The Log — Avalon seawall emergency funds (search result)",
+        "kind": "other",
+        "url": "https://www.thelog.com/local/avalon-city-council-releases-emergency-funds-to-stabilize-collapsed-seawall/"
+      },
+      {
+        "label": "UC Master Gardeners — Alternatives to citrus: fruit trees to plant (search result)",
+        "kind": "other",
+        "url": "https://ucanr.edu/site/alternatives-citrus-fight-against-acp-hlb/fruit-trees-what-plant"
+      },
+      {
+        "label": "UC ANR Topics in Subtropics — Fruit and nut trees for coastal California (search result)",
+        "kind": "other",
+        "url": "https://ucanr.edu/blog/topics-subtropics/article/fruit-and-nut-trees-coastal-california"
+      }
+    ],
     "bacalar-mx": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -6205,6 +6349,195 @@
         "label": "Wikimedia Commons — File:Hanalei, Kauai HI.JPG",
         "kind": "other",
         "url": "https://commons.wikimedia.org/wiki/File:Hanalei,_Kauai_HI.JPG"
+      }
+    ],
+    "hermann-mo": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=38.6992 lon=−91.4392 placeId=hermann-mo · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Hermann, Gasconade County, Missouri",
+        "kind": "usgs",
+        "note": "Hermann · Missouri · 38.6992,−91.4392",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 38.6992,−91.4392",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Missouri National Risk Index context for hermann-mo",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid estimate for the town cell, not checked against a station; the grid cell is 7 m above the climate anchor.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "USDA 2023 Plant Hardiness Zone Map — Missouri state map",
+        "kind": "usda",
+        "note": "Hermann plots in zone 6b (−20.6 to −17.8°C).",
+        "url": "https://planthardiness.ars.usda.gov/system/files/MO300_HS.png"
+      },
+      {
+        "label": "NWS Central Region Technical Attachment 21-02: Comparison of Two Major Floods, 1993 and 2019, on the Missouri River at Hermann",
+        "kind": "noaa",
+        "note": "Record crest about 11.3 m on 31 July 1993; eighth-highest crest about 10.2 m on 7 June 2019; drainage above Hermann about 99% of the Missouri basin.",
+        "url": "https://www.weather.gov/media/crh/publications/TA/TA_2102.pdf"
+      },
+      {
+        "label": "NWS St. Louis — The Great Flood of 1993",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/lsx/93flood"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Missouri (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mo.pdf"
+      },
+      {
+        "label": "Wikipedia — Hermann, Missouri",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hermann,_Missouri"
+      },
+      {
+        "label": "Wikipedia — Hermann AVA (citing the 1983 ATF final rule)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hermann_AVA"
+      },
+      {
+        "label": "Wikipedia — Menfro (Missouri state soil)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Menfro"
+      },
+      {
+        "label": "Wikipedia — Treaty of Fort Clark (1808)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Clark"
+      },
+      {
+        "label": "Wikimedia Commons — Stone Hill Winery and Hermann AVA.jpg",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Stone_Hill_Winery_and_Hermann_AVA.jpg"
+      },
+      {
+        "label": "Wikipedia — Stone Hill Winery",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Stone_Hill_Winery"
+      },
+      {
+        "label": "Wikipedia — Missouri Rhineland",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Missouri_Rhineland"
+      },
+      {
+        "label": "Wikipedia — Berger, Missouri",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Berger,_Missouri"
+      },
+      {
+        "label": "Wikipedia — McKittrick, Missouri",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/McKittrick,_Missouri"
+      },
+      {
+        "label": "Wikipedia — Gasconade, Missouri",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Gasconade,_Missouri"
+      },
+      {
+        "label": "Wikipedia — New Haven, Missouri",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/New_Haven,_Missouri"
+      },
+      {
+        "label": "Wikipedia — Gasconade County, Missouri",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Gasconade_County,_Missouri"
+      },
+      {
+        "label": "Wikipedia — Hermann station (Missouri)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hermann_station_(Missouri)"
+      },
+      {
+        "label": "Wikipedia — Hermann Bridge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hermann_Bridge"
+      },
+      {
+        "label": "Wikipedia — Katy Trail State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Katy_Trail_State_Park"
+      },
+      {
+        "label": "Wikipedia — Deutschheim State Historic Site",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Deutschheim_State_Historic_Site"
+      },
+      {
+        "label": "Wikipedia — Augusta AVA",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Augusta_AVA"
+      },
+      {
+        "label": "NPS Lewis and Clark trail — The Osage",
+        "kind": "other",
+        "url": "https://www.nps.gov/jeff/learn/historyculture/osage.htm"
+      },
+      {
+        "label": "ATF 1983 final rule, Establishment of the Hermann Viticultural Area (read as search result)",
+        "kind": "other",
+        "url": "https://www.ttb.gov/media/68797/download"
+      },
+      {
+        "label": "USDA NRCS Official Series Description — Menfro (read as search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MENFRO.html"
+      },
+      {
+        "label": "University of Missouri Grape and Wine Institute — Cold-Temperature Damage to the 2023 Missouri Wine Grape Crop (read as search result)",
+        "kind": "academic",
+        "url": "https://gwi.missouri.edu/2023-coldreport"
+      },
+      {
+        "label": "Missouri State University — Cold Hardiness of Grapes (read as search result)",
+        "kind": "academic",
+        "url": "https://ag.missouristate.edu/winery/hardiness"
+      },
+      {
+        "label": "Missouri State University — Growing Fruit for Home Use (read as search result)",
+        "kind": "academic",
+        "url": "https://ag.MissouriState.edu/MtnGrv/_Files/MS18GFFHUweb.pdf"
+      },
+      {
+        "label": "Missouri State University — Growing Blueberries (read as search result)",
+        "kind": "academic",
+        "url": "https://ag.MissouriState.edu/MtnGrv/_Files/B44GrowingBlueberries.pdf"
+      },
+      {
+        "label": "Missouri River at Hermann gauge impacts, NWS data mirror (read as search result)",
+        "kind": "noaa",
+        "url": "https://www.weatherforyou.com/rivers-lakes/lyon-mo/hrnm7"
+      },
+      {
+        "label": "BikeKatyTrail — McKittrick (Route 19 to Hermann; read as search result)",
+        "kind": "other",
+        "url": "https://bikekatytrail.com/mckittrick.aspx"
+      },
+      {
+        "label": "PlantMaps — Hermann, Missouri hardiness zone (read as search result)",
+        "kind": "other",
+        "url": "https://plantmaps.com/en/clim/f/us/missouri/hermann/climate-data"
       }
     ],
     "hermosillo-mx": [
@@ -13072,6 +13405,220 @@
         "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
       }
     ],
+    "put-in-bay-oh": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=41.6531 lon=−82.8172 placeId=put-in-bay-oh · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Village of Put-in-Bay, Put-in-Bay Township, Ottawa County, Ohio",
+        "kind": "usgs",
+        "note": "Put-in-Bay (South Bass Island) · Ohio · 41.6531,−82.8172",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 41.6531,−82.8172",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Ohio National Risk Index context for put-in-bay-oh",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid estimate, not checked against a temperature station; no long-record station lies within 15 km and 100 m of elevation.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA 1981–2010 normals for the Put-in-Bay station (USC00336882), as tabulated on Wikipedia",
+        "kind": "noaa",
+        "note": "Annual precipitation 843 mm; snowfall about 51 cm; record low −28 °C (the table mixes NOAA normals with Weatherbase records).",
+        "url": "https://en.wikipedia.org/wiki/Put-in-Bay,_Ohio"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Ohio",
+        "kind": "usda",
+        "note": "The Lake Erie islands are shaded 7a; the Ottawa County mainland near Port Clinton is mostly 6b.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/OH300_HS.png"
+      },
+      {
+        "label": "Wikipedia — Isle St. George AVA (1981 petition and 1982 ATF rule)",
+        "kind": "other",
+        "note": "206-day frost-free period on North Bass Island, the longest in Ohio; shallow sandy and silty loams with bedrock 51–76 cm down.",
+        "url": "https://en.wikipedia.org/wiki/Isle_St._George_AVA"
+      },
+      {
+        "label": "Wikipedia — Lake Erie AVA (citing Visher, Climatic Atlas of the United States, 1954)",
+        "kind": "other",
+        "note": "The Great Lakes add about 30–40 days to the frost-free season on their southern and eastern sides.",
+        "url": "https://en.wikipedia.org/wiki/Lake_Erie_AVA"
+      },
+      {
+        "label": "Wikipedia — Lake Erie",
+        "kind": "other",
+        "note": "Shallowest and warmest Great Lake, first to freeze; western basin depths average 7.6–9.1 m; mean elevation 174 m.",
+        "url": "https://en.wikipedia.org/wiki/Lake_Erie"
+      },
+      {
+        "label": "NWS Cleveland — Lake Erie high water, May 2019",
+        "kind": "noaa",
+        "note": "May 2019 average about 8 cm above the 1986 record; seiches on the western basin; Toledo minor flooding at about 1.8 m above low water datum.",
+        "url": "https://www.weather.gov/cle/event_20190511_Lake_HighWater"
+      },
+      {
+        "label": "NWS Cleveland — Severe storms of 24–25 August 2023 (storm reports)",
+        "kind": "noaa",
+        "note": "Several large trees blown down blocking roads on Put-in-Bay.",
+        "url": "https://www.weather.gov/cle/event_20230824_severe"
+      },
+      {
+        "label": "NWS Cleveland — Port Clinton tornado, 10 November 2002",
+        "kind": "noaa",
+        "note": "F2 tornado through Port Clinton dissipated on Catawba Island after a 16 km damage path.",
+        "url": "https://www.weather.gov/cle/event_20021002_tornado_outbreak_portclinton"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Ohio (EPA 430-F-16-037, 2016)",
+        "kind": "epa",
+        "note": "Great Lakes ice forming later or melting sooner; lakes to warm 1.7–3.9 °C in 70 years; 5–15 more days above 35 °C; more algal blooms.",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-oh.pdf"
+      },
+      {
+        "label": "NPS — Perry’s Victory: Directions & Transportation",
+        "kind": "other",
+        "note": "Ferries from Port Clinton, Sandusky, Catawba Island, Kelleys and Middle Bass; year-round flights from Port Clinton.",
+        "url": "https://www.nps.gov/pevi/planyourvisit/directions.htm"
+      },
+      {
+        "label": "NPS — Perry’s Victory: Operating Hours & Seasons",
+        "kind": "other",
+        "note": "Observation deck closed for the 2026 and 2027 seasons for the Upper Plaza rehabilitation.",
+        "url": "https://www.nps.gov/pevi/planyourvisit/hours.htm"
+      },
+      {
+        "label": "NPS — Lake Erie Islands (view from the memorial)",
+        "kind": "other",
+        "url": "https://www.nps.gov/pevi/planyourvisit/lake_erie_islands.htm"
+      },
+      {
+        "label": "Wikipedia — Perry’s Victory and International Peace Memorial",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Perry%27s_Victory_and_International_Peace_Memorial"
+      },
+      {
+        "label": "Wikipedia — Gibraltar Island (Stone Laboratory)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Gibraltar_Island"
+      },
+      {
+        "label": "Wikipedia — Crystal Cave (Ohio)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Crystal_Cave_(Ohio)"
+      },
+      {
+        "label": "Fong et al., Environmental Health Perspectives 2007 — groundwater contamination and the 2004 South Bass Island outbreak",
+        "kind": "academic",
+        "note": "Read through search-result abstracts, not the full paper.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1892145"
+      },
+      {
+        "label": "Wikimedia Commons — Perry’s Monument & Put-in-Bay (James St. John, CC BY 2.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Perry%27s_Monument_%26_Put-in-Bay_(South_Bass_Island,_Lake_Erie,_Ohio,_USA)_(48627794541).jpg"
+      },
+      {
+        "label": "Wikipedia — South Bass Island",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/South_Bass_Island"
+      },
+      {
+        "label": "Wikipedia — Put-in-Bay Township",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Put-in-Bay_Township,_Ottawa_County,_Ohio"
+      },
+      {
+        "label": "Wikipedia — Port Clinton, Ohio",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Port_Clinton,_Ohio"
+      },
+      {
+        "label": "Wikipedia — Kelleys Island, Ohio",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Kelleys_Island,_Ohio"
+      },
+      {
+        "label": "Wikipedia — Middle Bass Island",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Middle_Bass_Island"
+      },
+      {
+        "label": "Wikipedia — Middle Bass, Ohio",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Middle_Bass,_Ohio"
+      },
+      {
+        "label": "Wikipedia — Isle St. George, Ohio",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Isle_St._George,_Ohio"
+      },
+      {
+        "label": "Wikipedia — Put-in-Bay Dolomite",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Put-in-Bay_Dolomite"
+      },
+      {
+        "label": "Janssens, The Bass Islands Formation in its Type Region (Ohio Journal of Science)",
+        "kind": "academic",
+        "url": "https://kb.osu.edu/items/1f43c34e-dc8d-59a6-95f4-c39ed5932fd3"
+      },
+      {
+        "label": "NPS — Perry’s Victory: Nearby Attractions",
+        "kind": "other",
+        "url": "https://www.nps.gov/pevi/planyourvisit/nearbyattractions.htm"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description: Castalia (read through search results)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CASTALIA.html"
+      },
+      {
+        "label": "Ohioline HYG-1422 — Growing Blueberries in the Home Garden (read through search results)",
+        "kind": "academic",
+        "url": "https://ohioline.osu.edu/factsheet/HYG-1422"
+      },
+      {
+        "label": "Ohio Wine Hall of Fame — Lou Heineman (read through search results)",
+        "kind": "other",
+        "url": "https://www.ohiowines.org/hall-of-fame/lou-heineman"
+      },
+      {
+        "label": "Toledo Blade — Toledo air quality hits “very unhealthy” (29 June 2023; read through search results)",
+        "kind": "other",
+        "url": "https://toledoblade.com/local/environment/2023/06/29/toledo-air-quality-hits-very-unhealthy-ranks-among-worst-in-u-s"
+      },
+      {
+        "label": "Cleveland 19 — Port Clinton declares state of emergency over Lake Erie flooding (May 2019; read through search results)",
+        "kind": "other",
+        "url": "https://www.cleveland19.com/2019/05/16/port-clinton-mayor-declares-state-emergency-due-flooding-high-water-levels-lake-erie/"
+      },
+      {
+        "label": "PlantMaps — Put-in-Bay climate data (read through search results)",
+        "kind": "other",
+        "url": "https://plantmaps.com/en/clim/f/us/ohio/put-in-bay/climate-data"
+      },
+      {
+        "label": "Ideastream — Tourists leave and islanders take over as winter arrives at Put-in-Bay (2016; read through search results)",
+        "kind": "other",
+        "url": "https://ideastream.org/news/environment-energy/2016-12-15/tourists-leave-and-islanders-take-over-as-winter-arrives-at-put-in-bay"
+      }
+    ],
     "qualicum-bc": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -15227,6 +15774,221 @@
         "label": "PRISM Climate Group — gridded 1991–2020 normals",
         "kind": "prism",
         "url": "https://prism.oregonstate.edu/"
+      }
+    ],
+    "stowe-vt": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=44.4656 lon=−72.6850 placeId=stowe-vt · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Town of Stowe, Vermont",
+        "kind": "usgs",
+        "note": "Stowe (Mount Mansfield) · Vermont · 44.4656,−72.6850",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 44.4656,−72.6850",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Vermont National Risk Index context for stowe-vt",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid estimate, not station-corrected; compared with NCEI daily data for Morrisville–Stowe State Airport (USW00054771) and the village CoCoRaHS gauge (US1VTLM0001).",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NWS Burlington — Using the Froude Number to Improve Westerly Flow Upslope Snow Forecasts in the Green Mountains of Vermont",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/btv/froude"
+      },
+      {
+        "label": "NWS Eastern Region Technical Attachment 2015-05 (Muccilli) — Using the Froude Number to Improve Orographic Snow Forecasts in the Green Mountains of Vermont",
+        "kind": "noaa",
+        "note": "Twenty-five northwest-flow cases, 2007–2012; unblocked flow favours the spine and the towns immediately east, Waterbury and Stowe.",
+        "url": "https://www.weather.gov/media/erh/ta/ta2015-05.pdf"
+      },
+      {
+        "label": "NWS Burlington — The Great Vermont Flood of 10–11 July 2023: Preliminary Meteorological Summary",
+        "kind": "noaa",
+        "note": "48-hour totals of about 100–200 mm commonplace along the Green Mountain spine.",
+        "url": "https://www.weather.gov/btv/The-Great-Vermont-Flood-of-10-11-July-2023-Preliminary-Meteorological-Summary"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Vermont",
+        "kind": "usda",
+        "note": "Village and Little River valley floor shaded 4b; the slope farther up the Mountain Road shaded 5a.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/VT300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Vermont (EPA 430-F-16-047, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-vt.pdf"
+      },
+      {
+        "label": "EPA — New England continues to experience poor air quality due to smoke from Canadian wildfires (29 June 2023)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/newsreleases/new-england-continues-experience-poor-air-quality-due-smoke-canadian-wildfires-friday"
+      },
+      {
+        "label": "Wikipedia — Stowe, Vermont (history, geography, PRISM-based climate and vegetation summaries, 2020 census)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
+      },
+      {
+        "label": "Wikipedia — Mount Mansfield (elevation, alpine tundra, Abenaki name, soils, summit climate)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Mansfield"
+      },
+      {
+        "label": "Wikipedia — Stowe Mountain Resort",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Stowe_Mountain_Resort"
+      },
+      {
+        "label": "Wikipedia — Trapp Family Lodge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Trapp_Family_Lodge"
+      },
+      {
+        "label": "Wikipedia — Smugglers’ Notch Resort (Notch road and smuggling history)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Smugglers%27_Notch_Resort"
+      },
+      {
+        "label": "Wikipedia — Waterbury, Vermont (2020 census, Waterbury Dam, Irene)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Waterbury,_Vermont"
+      },
+      {
+        "label": "Wikipedia — Morrisville, Vermont",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Morrisville,_Vermont"
+      },
+      {
+        "label": "Wikipedia — Lamoille County, Vermont (2020 census housing, Abenaki history)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lamoille_County,_Vermont"
+      },
+      {
+        "label": "Wikipedia — Stowe (CDP), Vermont",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Stowe_(CDP),_Vermont"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description: Tunbridge",
+        "kind": "usda",
+        "note": "Read as a search result; the site could not be opened from here.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TUNBRIDGE.html"
+      },
+      {
+        "label": "Green Mountain Club / UVM FEMC — 2004 Mount Mansfield alpine photomonitoring report",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://www.uvm.edu/femc/attachments/project/1231/2004_Photomonitoring_Full_Final_Report_Low_Resolution.pdf"
+      },
+      {
+        "label": "Vermont Fish and Wildlife — Alpine Meadow natural community fact sheet (Bigelow’s sedge)",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.vtfishandwildlife.com/conserve/conservation-planning/natural-community-fact-sheets/alpine-meadow"
+      },
+      {
+        "label": "UVM Extension — Site Selection and Preparation in Vermont Apple Orchards",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://www.uvm.edu/d10-files/documents/2024-06/Site-Selection-and-Preparation-in-Vermont-Apple-Orchards.pdf"
+      },
+      {
+        "label": "UVM Extension Master Gardener — Getting Started with Vegetable Gardening (soil temperatures for planting)",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://www.uvm.edu/d10-files/documents/2024-10/GettingStartedVeg.pdf"
+      },
+      {
+        "label": "NCEI daily summaries — Stowe 0.2 SW CoCoRaHS gauge US1VTLM0001, precipitation 2011–2025",
+        "kind": "noaa",
+        "note": "Complete years 2011–2025 average about 1,245 mm.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=US1VTLM0001&dataTypes=PRCP&startDate=2011-01-01&endDate=2025-12-31&units=metric&format=csv"
+      },
+      {
+        "label": "NCEI daily summaries — Morrisville–Stowe State Airport USW00054771, precipitation 2011–2025",
+        "kind": "noaa",
+        "note": "Years 2011–2025 average about 900 mm.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00054771&dataTypes=PRCP&startDate=2011-01-01&endDate=2025-12-31&units=metric&format=csv"
+      },
+      {
+        "label": "Wikipedia — Moscow, Vermont",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Moscow,_Vermont"
+      },
+      {
+        "label": "Wikipedia — Vermont Ski and Snowboard Museum",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Vermont_Ski_and_Snowboard_Museum"
+      },
+      {
+        "label": "Green Mountain Club — Vermont’s alpine zones",
+        "kind": "other",
+        "note": "Read as a search result: about 45 ha of tundra on Mansfield.",
+        "url": "https://www.greenmountainclub.org/conservation/vermonts-alpine-zones/"
+      },
+      {
+        "label": "VTDigger — Mansfield summit is a last refuge for rare Vermont species, but it’s fragile (20 August 2023)",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://vtdigger.org/2023/08/20/mansfield-summit-is-a-last-refuge-for-rare-vermont-species-but-its-fragile/"
+      },
+      {
+        "label": "UVM — Measuring Mansfield’s alpine plants, one square meter at a time",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://www.uvm.edu/news/ovpr/measuring-mansfields-alpine-plants-one-square-meter-time"
+      },
+      {
+        "label": "VTDigger — Widespread flooding déjà vu for Lamoille County (22 December 2023)",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://vtdigger.org/2023/12/22/widespread-flooding-deja-vu-for-lamoille-county"
+      },
+      {
+        "label": "Plantmaps — Stowe, Vermont climate data (2023 hardiness zone 4b)",
+        "kind": "other",
+        "note": "Third-party lookup, read as a search result.",
+        "url": "https://www.plantmaps.com/en/clim/c/us/vermont/stowe/climate-data"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description: Stowe",
+        "kind": "usda",
+        "note": "Read as a search result.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/STOWE.html"
+      },
+      {
+        "label": "UVM Apple Program — Orchard primer introduction (Vermont varieties)",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://www.uvm.edu/~orchard/fruit/treefruit/tf_horticulture/AppleHortBasics/OrchardPrimerIntro.html"
+      },
+      {
+        "label": "UVM Food Feed — posts tagged tomatoes (Vermont field tomato season)",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://learn.uvm.edu/foodsystemsblog/tag/tomatoes"
+      },
+      {
+        "label": "Wikimedia Commons — View east-southeast towards Stowe Ski Resort from the Long Trail on Mount Mansfield (CC BY-SA 4.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:2017-09-11_13_10_01_View_east-southeast_towards_Stowe_Ski_Resort_from_the_Long_Trail_between_the_Nose_and_the_Chin_of_Mount_Mansfield_within_Mount_Mansfield_State_Forest_in_Stowe,_Lamoille_County,_Vermont.jpg"
       }
     ],
     "summerland-bc": [

@@ -8,21 +8,21 @@
   "region": "Vermont",
   "municipality": "Town of Stowe",
   "name": "Stowe (Mount Mansfield)",
-  "lat": 44.5006,
-  "lon": -72.7183,
-  "elevationM": 272,
-  "reliefContext": "Stowe lies at an elevation of 272 m in a broad valley between Mount Mansfield and other Green Mountain peaks to the west and the Worcester Range to the east. Mansfield, Vermont’s highest mountain, reaches an elevation of 1,339 m about 9 km west-northwest of the town point, and the Little River drains the valley south into the Waterbury Reservoir.",
+  "lat": 44.4656,
+  "lon": -72.685,
+  "elevationM": 220,
+  "reliefContext": "Stowe village lies at an elevation of 220 m where the West Branch meets the Little River, in a broad valley between Mount Mansfield and other Green Mountain peaks to the west and the Worcester Range to the east. Mansfield, Vermont’s highest mountain, reaches an elevation of 1,339 m about 14 km northwest of the village, and the Little River drains the valley south into the Waterbury Reservoir. On calm, clear nights cold air probably drains off those slopes onto the valley floor: the 2023 USDA hardiness map shades the village a half zone colder than the slope farther up the Mountain Road. That is an inference from the map and the terrain; no measurement of night-time inversions in the valley was found.",
   "biome": "Northern hardwoods and spruce in the valley, spruce–fir forest on the upper mountain, and alpine meadow of sedges and dwarf shrubs on the Mansfield ridge",
   "koppen": "Dfb",
   "archetypes": [
-   "alpine-tundra"
+   "cold-air-pool"
   ],
   "drivers": [
    "orographic-lift",
-   "elevation-lapse-rate"
+   "cold-air-drainage"
   ],
   "summaryShort": "A ski town in the valley east of Mount Mansfield, where a National Weather Service study found westerly upslope storms can favour towns just east of the Green Mountain spine.",
-  "summaryImmersive": "From the Long Trail on Mount Mansfield’s ridge, the view east-southeast looks down on the ski resort on the mountain’s eastern flank, above the valley where Stowe lies. The village sits where the Little River meets its West Branch, at the foot of Vermont’s highest mountain, with the Worcester Range across the valley. Winter afternoons stay below freezing, nights average about −12 °C, and snow lies on the ground on about 175 days in the grid estimate. Snow here owes much to the mountains: when moist northwest winds are forced up the Green Mountains, a National Weather Service study found, the heaviest snow can fall on the spine and the towns just east of it, Stowe among them. Summer afternoons reach about 24 °C with cool nights, and July is both the warmest and the wettest month. On the ridge above, Vermont’s largest patch of alpine tundra has survived since the Ice Age. The costs are a long, cold winter, river floods and a resort housing market.",
+  "summaryImmersive": "From the Long Trail on Mount Mansfield’s ridge, the view east-southeast looks down on the ski resort on the mountain’s eastern flank, above the valley where Stowe lies. The village sits where the Little River meets its West Branch, at the foot of Vermont’s highest mountain, with the Worcester Range across the valley. Winter afternoons stay below freezing, nights average about −11 °C, and snow lies on the ground on about 165 days in the grid estimate. Snow here owes much to the mountains: when moist northwest winds are forced up the Green Mountains, a National Weather Service study found, the heaviest snow can fall on the spine and the towns just east of it, Stowe among them. Summer afternoons reach about 25 °C with cool nights, and July is both the warmest and the wettest month. On the ridge above, Vermont’s largest patch of alpine tundra has survived since the Ice Age. The costs are a long, cold winter, river floods and a resort housing market.",
   "whyDistinct": "The National Weather Service notes that within about 24 km the ground rises from an elevation of about 90 m at Burlington’s airport to nearly 1,340 m on Mount Mansfield, a north–south wall across the westerly winds. Its study of 25 northwest-flow snow events from 2007 to 2012 found that when the air flows freely over that wall, the heaviest snow falls on the spine and the towns immediately east of it, naming Waterbury and Stowe; when the flow is blocked, it backs up onto the western slopes around Underhill and Jericho instead. Stowe’s grid record is wetter than Burlington’s, and the village’s own rain gauge has caught more than the Morrisville–Stowe airport farther from the spine. How much more snow falls in Stowe than in the next valley east has not been measured in the sources used here; the gradient is inferred from the study and the terrain.",
   "climate": {
    "tempHighC": [
@@ -70,7 +70,7 @@
    "annualPrecipMm": 1354.3,
    "frostFreeDays": 149,
    "gdd10": 1059,
-   "hardinessZone": "5a",
+   "hardinessZone": "4b",
    "diurnalSummerC": 11.6,
    "diurnalWinterC": 9.9
   },
@@ -86,7 +86,7 @@
   },
   "growability": {
    "score": 36,
-   "hardinessZone": "5a",
+   "hardinessZone": "4b",
    "growsWell": [
     "McIntosh apples",
     "Cortland and Macoun apples",
@@ -105,8 +105,8 @@
     "Tomatoes, whose outdoor season is short",
     "Apples on non-hardy rootstocks at cold sites"
    ],
-   "orchard": "Vermont’s orchards still specialise in McIntosh and its offspring, Cortland, Empire and Macoun. UVM advises planting cold sites to hardy varieties on hardy rootstocks such as the Budagovsky series; on the 2023 map the slope at the town point is shaded 5a, but the valley floor around the village is a half zone colder, 4b.",
-   "homeGarden": "About 149 frost-free days and roughly 1,060 growing degree days (base 10 °C) favour the peas, potatoes, kale, carrots and lettuce that UVM lists for soil of at least 4–10 °C. Peppers, eggplant and melons wait for soil of about 16–21 °C, and UVM notes that Vermont’s outdoor tomato season runs mainly through August and part of September."
+   "orchard": "Vermont’s orchards still specialise in McIntosh and its offspring, Cortland, Empire and Macoun. UVM advises planting cold sites to hardy varieties on hardy rootstocks such as the Budagovsky series; on the 2023 map the village and the Little River valley floor are shaded 4b, a half zone colder than the slope farther up the Mountain Road, which is 5a.",
+   "homeGarden": "About 150 frost-free days and roughly 1,170 growing degree days (base 10 °C) favour the peas, potatoes, kale, carrots and lettuce that UVM lists for soil of at least 4–10 °C. Peppers, eggplant and melons wait for soil of about 16–21 °C, and UVM notes that Vermont’s outdoor tomato season runs mainly through August and part of September."
   },
   "risks": {
    "wildfire": {
@@ -122,7 +122,7 @@
    "drought": {
     "level": "low",
     "trend": "mixed",
-    "note": "Every month averages 75 mm of precipitation or more and the longest dry spell of an average year is about 12 days, but EPA expects summer and autumn droughts to worsen."
+    "note": "Every month averages more than 65 mm of precipitation and the longest dry spell of an average year is about 13 days, but EPA expects summer and autumn droughts to worsen."
    },
    "extremeHeat": {
     "level": "low",
@@ -132,7 +132,7 @@
    "extremeCold": {
     "level": "elevated",
     "trend": "improving",
-    "note": "The coldest night of an average year is about −29 °C in the grid estimate; Wikipedia’s PRISM-based summary gives the village a low of −37.3 °C on 27 January 1994, and the 2023 USDA map shades the town point 5a but the village valley floor 4b."
+    "note": "The coldest night of an average year is about −28.5 °C in the grid estimate, at the boundary between zones 4b and 5a; Wikipedia’s PRISM-based summary gives the village a low of −37.3 °C on 27 January 1994, and the 2023 USDA map shades the village and the valley floor 4b, a half zone colder than the slope farther up the Mountain Road."
    },
    "smoke": {
     "level": "low",
@@ -159,7 +159,7 @@
    {
     "placeId": "burlington-vt",
     "label": "Burlington, VT (Champlain Valley)",
-    "note": "About 39 km west, on low lakeside ground west of the Green Mountain wall: the atlas record gives about 1,025 mm of precipitation a year and snow on the ground on about 125 days, against about 1,355 mm and 175 days at Stowe. NWS found the valley gets the heaviest upslope snow only when the flow is strongly blocked."
+    "note": "About 42 km west, on low lakeside ground west of the Green Mountain wall: the atlas record gives about 1,025 mm of precipitation a year and snow on the ground on about 125 days, against about 1,220 mm and 165 days at Stowe village. NWS found the valley gets the heaviest upslope snow only when the flow is strongly blocked."
    },
    {
     "label": "Underhill and Jericho (western slopes)",
@@ -168,7 +168,7 @@
    {
     "placeId": "mount-washington-nh",
     "label": "Mount Washington, NH",
-    "note": "About 115 km east-southeast, a higher alpine summit in New Hampshire; the atlas record there gives about 2,125 mm of precipitation and snow on the ground on about 345 days."
+    "note": "About 110 km east, a higher alpine summit in New Hampshire; the atlas record there gives about 2,125 mm of precipitation and snow on the ground on about 345 days."
    }
   ],
   "scores": {
@@ -189,19 +189,19 @@
    {
     "name": "Moscow",
     "role": "hamlet",
-    "note": "Unincorporated community in the town of Stowe, about 7 km south of the town point, on the Little River on its way to the Waterbury Reservoir."
+    "note": "Unincorporated community in the town of Stowe, about 4 km southwest of the village, on the Little River on its way to the Waterbury Reservoir."
    },
    {
     "name": "Morrisville",
     "role": "town",
     "population": "2,086 (2020)",
-    "note": "Village in Morristown, the county’s main commercial centre, about 12 km east-northeast, with a hospital and an airport."
+    "note": "Village in Morristown, the county’s main commercial centre, about 13 km north-northeast, with a hospital and an airport."
    },
    {
     "name": "Waterbury",
     "role": "town",
     "population": "5,331 (2020)",
-    "note": "Winooski valley town about 13 km south-southwest, on Interstate 89; the Waterbury Dam on the Little River was built in 1938 for flood control."
+    "note": "Winooski valley town about 10 km south-southwest, on Interstate 89; the Waterbury Dam on the Little River was built in 1938 for flood control."
    }
   ],
   "thingsToDo": [
@@ -251,7 +251,7 @@
   "liveSignals": {
    "costPressure": 80,
    "accessFriction": 35,
-   "note": "At the 2020 census 20.8% of Lamoille County’s housing units stood vacant and its rental vacancy rate was 8.2%. VT 100 reaches Interstate 89 at Waterbury, about 16 km by road from the village, and Morrisville, which has a hospital, lies about 12 km east-northeast.",
+   "note": "At the 2020 census 20.8% of Lamoille County’s housing units stood vacant and its rental vacancy rate was 8.2%. VT 100 reaches Interstate 89 at Waterbury, about 16 km by road from the village, and Morrisville, which has a hospital, lies about 13 km north-northeast.",
    "sources": [
     {
      "label": "Wikipedia — Lamoille County, Vermont (2020 census housing)",
@@ -281,16 +281,16 @@
    "mountain biking"
   ],
   "whoWouldLove": "Skiers, hikers and cross-country skiers who want reliable winter snow, a ridge of alpine tundra above town, and village trails and paths that work in every season.",
-  "whoMightNot": "Anyone who dislikes nearly six months of snow on the ground, nights far below freezing, flood-prone river lowlands, resort-level housing costs or a short, cool vegetable season.",
+  "whoMightNot": "Anyone who dislikes more than five months of snow on the ground, nights far below freezing, flood-prone river lowlands, resort-level housing costs or a short, cool vegetable season.",
   "confidence": "moderate"
  },
  "experience": {
-  "feel": "Snowy and cool for half the year: winter afternoons stay below freezing, nights average about −12 °C, and snow lies on the ground on about 175 days. Summers are mild, with afternoons near 24 °C and cool nights.",
+  "feel": "Snowy and cool for half the year: winter afternoons average just below freezing, nights about −11 °C, and snow lies on the ground on about 165 days. Summers are mild, with afternoons near 25 °C and cool nights.",
   "seasons": {
-   "winter": "Afternoons near −2 °C and nights near −12 °C from December to February. When moist northwest winds are forced over the Green Mountains, upslope snow can favour the towns just east of the spine, Stowe among them, and VT 108 through Smugglers’ Notch closes to cars.",
-   "spring": "Slow and wet. April afternoons average about 11 °C while nights still dip just below freezing, and snow lingers on the upper mountain. Wikipedia’s PRISM-based summary puts peak spring bloom in early May in the village and late May on the summit, where the air is colder.",
-   "summer": "Afternoons near 24 °C and nights near 13 °C from June to August, with July the warmest month at about 25 °C. July is also the wettest month, at about 155 mm, and Wikipedia’s PRISM-based summary names it the peak month for thunderstorms.",
-   "autumn": "Peak colour usually comes in late September in both the village and on the mountain, while September afternoons still average about 21 °C. October is wet, at about 130 mm, and by November nights average about −3 °C, with the long snow season close behind."
+   "winter": "Afternoons near −1 °C and nights near −11 °C from December to February. When moist northwest winds are forced over the Green Mountains, upslope snow can favour the towns just east of the spine, Stowe among them, and VT 108 through Smugglers’ Notch closes to cars.",
+   "spring": "Slow and wet. April afternoons average about 12 °C while nights still hover around freezing, and snow lingers on the upper mountain. Wikipedia’s PRISM-based summary puts peak spring bloom in early May in the village and late May on the summit, where the air is colder.",
+   "summer": "Afternoons near 25 °C and nights near 13 °C from June to August, with July the warmest month at about 26.5 °C. July is also the wettest month, at about 140 mm, and Wikipedia’s PRISM-based summary names it the peak month for thunderstorms.",
+   "autumn": "Peak colour usually comes in late September in both the village and on the mountain, while September afternoons still average about 22 °C. October is wet, at about 120 mm, and by November nights average about −2 °C, with the long snow season close behind."
   },
   "travelerFit": "Visitors come for skiing on Mount Mansfield and Spruce Peak, the toll road and ridge walk to the tundra, the recreation path, cross-country trails at the von Trapp lodge, and autumn colour in Smugglers’ Notch.",
   "residentFit": "It suits people who build a life around snow and trails and accept long winters, resort prices, a short growing season and a drive of about 14 km by road to Morrisville for hospital care.",
@@ -324,7 +324,7 @@
    {
     "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Vermont",
     "kind": "usda",
-    "note": "Town point shaded 5a; 4b begins about 1–2 km south and southeast.",
+    "note": "Village and Little River valley floor shaded 4b; the slope farther up the Mountain Road shaded 5a.",
     "url": "https://planthardiness.ars.usda.gov/system/files/VT300_HS.png"
    },
    {
@@ -488,9 +488,9 @@
     "url": "https://commons.wikimedia.org/wiki/File:2017-09-11_13_10_01_View_east-southeast_towards_Stowe_Ski_Resort_from_the_Long_Trail_between_the_Nose_and_the_Chin_of_Mount_Mansfield_within_Mount_Mansfield_State_Forest_in_Stowe,_Lamoille_County,_Vermont.jpg"
    }
   ],
-  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, not station-corrected. The grid cell sits at about 381 m, above the town’s published elevation of 272 m; against Morrisville–Stowe State Airport (USW00054771, 8.9 km away, 224 m, 1996–2025) grid afternoons run about 1 °C (0.8–1.3 °C) cooler and nights within about 0.5 °C; the village CoCoRaHS gauge (US1VTLM0001, 223 m) averaged about 1,245 mm a year over 2011–2025 and the airport about 900 mm, against the grid’s 1,354 mm, and a PRISM-based village table on Wikipedia gives about 1,086 mm for 1981–2010. Snow on the ground is the grid’s snowpack, not measured snowfall. The upslope-snow mechanism rests on an NWS study of 25 events; no measured snowfall gradient across the valley was found. Record temperatures quoted from Wikipedia come from PRISM, a different gridded dataset. The hardiness zone was read from the USDA 2023 state map: the town point, on the slope above the valley, is shaded 5a, while the village and the Little River valley floor are 4b, and a third-party ZIP lookup gives Stowe 4b. Hazard levels, scores and the soil pH range are editorial estimates.",
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for the village for 1996–2025, not station-corrected; the grid cell sits at 224 m, against the village’s published elevation of 220 m. Against Morrisville–Stowe State Airport (USW00054771, 9.3 km away and about 5 m lower, 29 overlapping years) grid afternoons agree within about 0.2 °C and grid nights run about 0.5 °C warmer than the airport’s. The airport’s gauge reads about 25% drier than the grid, but the village’s own CoCoRaHS gauge (US1VTLM0001, Stowe 0.2 SW) averaged about 1,245 mm a year over 2011–2025, within 2% of the grid’s 1,222 mm; a PRISM-based village table on Wikipedia gives about 1,086 mm for 1981–2010. Snow on the ground is the grid’s snowpack, not measured snowfall. The upslope-snow mechanism rests on an NWS study of 25 events; no measured snowfall gradient across the valley was found. Record temperatures quoted from Wikipedia come from PRISM, a different gridded dataset. The hardiness zone was read from the USDA 2023 state map, which shades the village and the Little River valley floor 4b and the slope farther up the Mountain Road 5a; a third-party ZIP lookup gives Stowe 4b, and the grid’s coldest night of an average year, about −28.5 °C, lies at the 4b/5a boundary. The cold-air-pool tag is inferred from that map and the valley’s shape; no local measurement of night-time inversions was found. Hazard levels, scores and the soil pH range are editorial estimates.",
   "climateChange": {
-   "outlook2050": "EPA reports that Vermont has warmed by more than 1 °C in the last century, almost twice as much as the rest of the contiguous United States, and that precipitation from extremely heavy storms in the Northeast rose 70% from 1958. It expects more winter and spring precipitation and more frequent heavy downpours. The generated record already shows January nights about 0.5 °C milder than the 1991–2020 average.",
+   "outlook2050": "EPA reports that Vermont has warmed by more than 1 °C in the last century, almost twice as much as the rest of the contiguous United States, and that precipitation from extremely heavy storms in the Northeast rose 70% from 1958. It expects more winter and spring precipitation and more frequent heavy downpours. The generated record already shows January nights about 0.6 °C milder than the 1991–2020 average.",
    "outlook2100": "Later in the century EPA expects flooding to be worse in winter and spring and droughts worse in summer and autumn. Warmer winters may bring more rain and less snow, shortening the season with snow on the ground that skiing depends on, and the suitable habitat for sugar maples is likely to shift north toward Canada.",
    "keyShifts": [
     {
@@ -506,7 +506,7 @@
     {
      "variable": "Winter temperatures",
      "direction": "up",
-     "note": "January nights in the 1996–2025 record run about 0.5 °C milder than the 1991–2020 average; EPA reports Vermont warmed by more than 1 °C in a century."
+     "note": "January nights in the 1996–2025 record run about 0.6 °C milder than the 1991–2020 average; EPA reports Vermont warmed by more than 1 °C in a century."
     },
     {
      "variable": "Summer and autumn drought",
@@ -514,7 +514,7 @@
      "note": "EPA: earlier snowmelt and more evaporation are likely to dry soils in summer and autumn."
     }
    ],
-   "resilienceNote": "In the editor’s reading, the lift that wrings precipitation from westerly air depends on the mountains, not on a particular temperature, so storms should keep favouring the spine and the towns just east of it. What is less certain is how often that precipitation will fall as snow rather than rain at the town’s elevation."
+   "resilienceNote": "In the editor’s reading, the lift that wrings precipitation from westerly air depends on the mountains, not on a particular temperature, so storms should keep favouring the spine and the towns just east of it. What is less certain is how often that precipitation will fall as snow rather than rain on the valley floor."
   },
   "deepSections": [
    {
@@ -558,14 +558,14 @@
    "Not everything was tourism. The Tubbs snowshoe factory made snowshoes in Stowe until it closed in 2009 and moved production overseas. The Stowe Land Trust, founded in 1987, has conserved 35 properties covering more than 18 km², including Wiessner Woods in 1992 and Cady Hill Forest in 2012.",
    "Smugglers’ Notch carries an older trade in its name. In the early nineteenth century smugglers used its forest and caves to move embargoed goods across the Canadian border, and the caves probably served bootleggers during Prohibition. The pass road between Mansfield and Spruce Peak still closes to cars each winter."
   ],
-  "why": "Stowe lies just east of the highest wall in the Green Mountains. When moist northwest winds flow freely over that wall, a National Weather Service study of 25 storms found, the greatest snowfall favours the spine and the towns immediately east of it, naming Waterbury and Stowe. The grid record gives the town about 1,350 mm of precipitation a year and snow on the ground on about 175 days, and the village’s own gauge has caught more than the airport farther east. Above the town, Mount Mansfield’s ridge keeps the largest of Vermont’s three remnants of alpine tundra."
+  "why": "Stowe lies just east of the highest wall in the Green Mountains. When moist northwest winds flow freely over that wall, a National Weather Service study of 25 storms found, the greatest snowfall favours the spine and the towns immediately east of it, naming Waterbury and Stowe. The grid record gives the village about 1,220 mm of precipitation a year and snow on the ground on about 165 days, and the village’s own gauge has caught more than the airport farther east. Above the town, Mount Mansfield’s ridge keeps the largest of Vermont’s three remnants of alpine tundra."
  },
  "hero": {
   "file": "2017-09-11 13 10 01 View east-southeast towards Stowe Ski Resort from the Long Trail between the Nose and the Chin of Mount Mansfield within Mount Mansfield State Forest in Stowe, Lamoille County, Vermont.jpg",
   "alt": "View east-southeast towards Stowe Ski Resort from the Long Trail between the Nose and the Chin of Mount Mansfield, in Mount Mansfield State Forest, Stowe, Vermont"
  },
  "verification": {
-  "checkedOn": "2026-12-09",
+  "checkedOn": "2026-12-10",
   "claims": [
    {
     "field": "place.municipality",
@@ -577,10 +577,10 @@
    },
    {
     "field": "place.elevationM / reliefContext",
-    "claim": "Town elevation 272 m (GNIS) at 44.50056 N, 72.71833 W",
+    "claim": "Stowe village (Stowe CDP) elevation 220 m at 44.46556 N, 72.68500 W",
     "verdict": "supported",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Stowe,_Vermont",
-    "quote": "elevation [272 m] (GNIS); coordinates 44°30′02″N 72°43′06″W",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stowe_(CDP),_Vermont",
+    "quote": "Elevation 722 ft (220 m); Coordinates 44°27′56″N 72°41′06″W, 44.46556°N 72.68500°W",
     "via": "page"
    },
    {
@@ -593,7 +593,7 @@
    },
    {
     "field": "place.reliefContext",
-    "claim": "Mount Mansfield, Vermont’s highest mountain, 1,339 m, about 9 km west-northwest",
+    "claim": "Mount Mansfield, Vermont’s highest mountain, 1,339 m, about 14 km northwest of the village (13.5 km at 310° from 44.4656, −72.6850)",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mansfield",
     "quote": "Mount Mansfield is the highest mountain in Vermont, reaching an elevation of [1,339 m]; coordinates 44.5439 N, 72.8143 W",
@@ -609,10 +609,10 @@
    },
    {
     "field": "place.koppen",
-    "claim": "Dfb: five months with mean above 10 °C, coldest month mean about −8.6 °C, no dry season",
+    "claim": "Dfb: five months with mean above 10 °C, coldest month mean about −7.9 °C, warmest month mean about 20.3 °C, no dry season",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "monthly highC/lowC: May 18.3/5.9 … Sep 20.6/8.9; Jan −3.6/−13.6; July high 25.3",
+    "quote": "monthly highC/lowC: May 19.5/6.2 … Sep 21.7/9.1; Oct 14.0/3.2; Jan −2.7/−13.1; July 26.5/14.1",
     "via": "datasheet"
    },
    {
@@ -640,43 +640,43 @@
     "via": "page"
    },
    {
-    "field": "place.summaryImmersive / experience.seasons.winter",
-    "claim": "Winter afternoons below freezing near −2 °C, nights about −12 °C; snow on the ground about 175 days",
+    "field": "place.summaryImmersive / experience.feel / experience.seasons.winter",
+    "claim": "Winter afternoons near −1 °C (just below freezing on average), nights about −11 °C; snow on the ground about 165 days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC −1.9, meanLowC −11.8; Dec high −0.4; snowpackDays 175.5",
+    "quote": "winter meanHighC −1, meanLowC −11.3; Dec high 0.4; snowpackDays 163.7",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons.summer",
-    "claim": "Summer afternoons near 24 °C, nights near 13 °C; July warmest (about 25 °C) and wettest (about 155 mm)",
+    "claim": "Summer afternoons near 25 °C, nights near 13 °C; July warmest (about 26.5 °C) and wettest (about 140 mm)",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "summer meanHighC 24.2, meanLowC 12.6; July high 25.3; July precip 153.3, highest month",
+    "quote": "summer meanHighC 25.3, meanLowC 12.9; July high 26.5; July precip 140, highest month",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons.spring / autumn",
-    "claim": "April afternoons about 11 °C, nights just below freezing; September about 21 °C; October about 130 mm; November nights about −3 °C",
+    "claim": "April afternoons about 12 °C, nights around freezing; September about 22 °C; October about 120 mm; November nights about −2 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "Apr high 10.7 low −0.9; Sep high 20.6; Oct precip 131.9; Nov low −3",
+    "quote": "Apr high 11.9 low −0.4; Sep high 21.7; Oct precip 118.4; Nov low −2.4",
     "via": "datasheet"
    },
    {
     "field": "growability.homeGarden",
-    "claim": "About 149 frost-free days and 1,060 growing degree days",
+    "claim": "About 150 frost-free days and 1,170 growing degree days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostFreeDays 149; growingDegreeDaysBase10C 1059",
+    "quote": "frostFreeDays 150; growingDegreeDaysBase10C 1172",
     "via": "datasheet"
    },
    {
     "field": "risks / nearbyContrasts",
-    "claim": "Annual precipitation about 1,355 mm; coldest night of an average year about −29 °C; no days above 35 °C; longest dry spell about 12 days",
+    "claim": "Annual precipitation about 1,220 mm; driest month above 65 mm; coldest night of an average year about −28.5 °C; no days above 35 °C; longest dry spell about 13 days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "precipMm 1354.3; coldestNightOfAnAverageYearC −28.6; daysAbove35C 0; longestDrySpellDays 12.3",
+    "quote": "precipMm 1222; Feb precip 67.7 (lowest month); coldestNightOfAnAverageYearC −28.5; daysAbove35C 0; longestDrySpellDays 12.7",
     "via": "datasheet"
    },
    {
@@ -689,10 +689,10 @@
    },
    {
     "field": "profile.climateChange.outlook2050",
-    "claim": "January nights about 0.5 °C milder than 1991–2020",
+    "claim": "January nights about 0.6 °C milder than 1991–2020",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "changeSince1991to2020: janLowDeltaC 0.5 °C (January nights milder)",
+    "quote": "changeSince1991to2020: janLowDeltaC 0.6 °C (January nights milder)",
     "via": "datasheet"
    },
    {
@@ -777,7 +777,7 @@
    },
    {
     "field": "settlementsWithinZone[1]",
-    "claim": "Moscow is an unincorporated community in the town of Stowe, about 7 km south",
+    "claim": "Moscow is an unincorporated community in the town of Stowe, about 4 km southwest of the village (3.6 km at 222°)",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Moscow,_Vermont",
     "quote": "Moscow is an unincorporated community in the town of Stowe in Lamoille County, Vermont; 44.44139 N, 72.71528 W",
@@ -785,7 +785,7 @@
    },
    {
     "field": "settlementsWithinZone[2]",
-    "claim": "Morrisville village 2,086 (2020), hospital and airport, about 12 km east-northeast; Morristown the county’s main commercial centre",
+    "claim": "Morrisville village 2,086 (2020), hospital and airport, about 13 km northeast of the village (12.6 km at 35°); Morristown the county’s main commercial centre",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Morrisville,_Vermont",
     "quote": "As of the 2020 census, the village population was 2,086. Morrisville has two country clubs, a hospital … and an airport.",
@@ -793,7 +793,7 @@
    },
    {
     "field": "settlementsWithinZone[3] / deepSections[2]",
-    "claim": "Waterbury 5,331 (2020); 1927 flood; Waterbury Dam on the Little River built 1938 by the Army Corps",
+    "claim": "Waterbury 5,331 (2020), about 10 km south-southwest of the village (10.5 km at 212°); 1927 flood; Waterbury Dam on the Little River built 1938 by the Army Corps",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Waterbury,_Vermont",
     "quote": "in 1938 the Waterbury Dam was built on the Little River by the Army Corps of Engineers to control future flooding",
@@ -921,7 +921,7 @@
    },
    {
     "field": "growability.hardinessZone",
-    "claim": "2023 USDA map shades the town point 5a and the village valley floor 4b",
+    "claim": "2023 USDA map shades the village and the Little River valley floor 4b and the slope farther up the Mountain Road 5a; the datasheet’s coldest night of an average year (−28.5 °C) lies at the 4b/5a boundary (−28.9 °C)",
     "verdict": "supported",
     "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/VT300_HS.png",
     "quote": "2023 USDA Plant Hardiness Zone Map Vermont; 4b −31.7 to −28.9; 5a −28.9 to −26.1",
@@ -1014,6 +1014,30 @@
     "sourceUrl": "https://vtdigger.org/2023/12/22/widespread-flooding-deja-vu-for-lamoille-county",
     "quote": "Stowe was spared serious damage as the waters of the Little River and West Branch mostly stayed within their banks, although village lowlands saw some flooding",
     "via": "search-snippet"
+   },
+   {
+    "field": "nearbyContrasts[0] / [2]",
+    "claim": "Burlington about 42 km west (41.8 km at 272°) and Mount Washington about 110 km east (111.9 km at 101°) of the village",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Burlington,_Vermont",
+    "quote": "Burlington 44.47611 N, 73.21306 W (atlas record 44.4759, −73.2121); Mount Washington atlas record 44.2706, −71.3033",
+    "via": "page"
+   },
+   {
+    "field": "profile.confidenceNotes / citations[0]",
+    "claim": "Grid vs Morrisville–Stowe State Airport (9.3 km, about 5 m lower, 29 overlapping years): afternoons within about 0.2 °C, nights about 0.5 °C warmer; airport gauge about 25% drier; village CoCoRaHS gauge about 1,245 mm a year 2011–2025, within 2% of the grid’s 1,222 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Owner’s round-17 diagnostics for the village grid cell (224 m): USW00054771 and US1VTLM0001 compared with the Daymet record; datasheet precipMm 1222",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.archetypes / drivers / reliefContext",
+    "claim": "Cold-air pool on the valley floor, inferred: the 2023 USDA map shades the village a half zone colder (4b) than the slope farther up the Mountain Road (5a); no local inversion measurement found",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/VT300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Vermont; 4b −31.7 to −28.9; 5a −28.9 to −26.1 (village 4b, slope above 5a, as read by the earlier checker)",
+    "via": "page"
    }
   ],
   "corrected": [
@@ -1106,6 +1130,198 @@
     "was": "the view east-southeast drops over the ski trails toward the valley where Stowe lies",
     "now": "looks down on the ski resort on the mountain’s eastern flank, above the valley where Stowe lies",
     "why": "the photo description names the ski resort; the village lies south-east, not east-south-east, of the ridge"
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "Stowe lies at an elevation of 272 m … about 9 km west-northwest of the town point …",
+    "now": "Stowe village lies at an elevation of 220 m … about 14 km northwest of the village …; added an inference-labelled sentence on cold-air drainage",
+    "why": "Re-anchored at the village (round 17): the village’s published elevation is 220 m (Stowe CDP, Wikipedia, 722 ft); Mansfield’s summit is 13.5 km at 310° from 44.4656, −72.6850, northwest; the cold-air-drainage sentence states the basis for the new archetype as inference."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "[\"alpine-tundra\"]",
+    "now": "[\"cold-air-pool\"]",
+    "why": "Re-anchored at the village (round 17): alpine-tundra described Mount Mansfield’s ridge, not the village; the village sits on a valley floor that the 2023 USDA map shades a half zone colder than the slope above it, the cold-air-pool pattern, stated as inference in reliefContext and confidenceNotes."
+   },
+   {
+    "field": "place.drivers",
+    "was": "[\"orographic-lift\", \"elevation-lapse-rate\"]",
+    "now": "[\"orographic-lift\", \"cold-air-drainage\"]",
+    "why": "Re-anchored at the village (round 17): the elevation lapse rate described the summit-to-valley contrast, not the village; orographic lift (the NWS upslope-snow study) stays, and cold-air drainage is the inferred night-time mechanism on the valley floor."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "nights average about −12 °C, and snow lies on the ground on about 175 days",
+    "now": "nights average about −11 °C, and snow lies on the ground on about 165 days",
+    "why": "Re-anchored at the village (round 17): datasheet winter meanLowC −11.3; snowpackDays 163.7."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Summer afternoons reach about 24 °C",
+    "now": "Summer afternoons reach about 25 °C",
+    "why": "Re-anchored at the village (round 17): datasheet summer meanHighC 25.3."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "5a",
+    "now": "4b",
+    "why": "Re-anchored at the village (round 17): the 2023 USDA map shades the village and the Little River valley floor 4b (5a only on the slope up the Mountain Road), Plantmaps gives ZIP 05672 4b, and the datasheet’s coldest night of an average year, −28.5 °C, lies at the 4b/5a boundary of −28.9 °C."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "5a",
+    "now": "4b",
+    "why": "Re-anchored at the village (round 17): as growability.hardinessZone: the village is 4b on the 2023 USDA map."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "on the 2023 map the slope at the town point is shaded 5a, but the valley floor around the village is a half zone colder, 4b.",
+    "now": "on the 2023 map the village and the Little River valley floor are shaded 4b, a half zone colder than the slope farther up the Mountain Road, which is 5a.",
+    "why": "Re-anchored at the village (round 17): the point is now the village, which the 2023 USDA map shades 4b."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "About 149 frost-free days and roughly 1,060 growing degree days",
+    "now": "About 150 frost-free days and roughly 1,170 growing degree days",
+    "why": "Re-anchored at the village (round 17): datasheet frostFreeDays 150, growingDegreeDaysBase10C 1172."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Every month averages 75 mm of precipitation or more and the longest dry spell of an average year is about 12 days",
+    "now": "Every month averages more than 65 mm of precipitation and the longest dry spell of an average year is about 13 days",
+    "why": "Re-anchored at the village (round 17): datasheet driest month February 67.7 mm; longestDrySpellDays 12.7."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The coldest night of an average year is about −29 °C in the grid estimate; Wikipedia’s PRISM-based summary gives the village a low of −37.3 °C on 27 January 1994, and the 2023 USDA map shades the town point 5a but the village valley floor 4b.",
+    "now": "The coldest night of an average year is about −28.5 °C in the grid estimate, at the boundary between zones 4b and 5a; Wikipedia’s PRISM-based summary gives the village a low of −37.3 °C on 27 January 1994, and the 2023 USDA map shades the village and the valley floor 4b, a half zone colder than the slope farther up the Mountain Road.",
+    "why": "Re-anchored at the village (round 17): datasheet coldestNightOfAnAverageYearC −28.5; the village, not the old slope point, is 4b on the 2023 USDA map."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "About 39 km west",
+    "now": "About 42 km west",
+    "why": "Re-anchored at the village (round 17): Burlington (44.4759, −73.2121) is 41.8 km at 272° from the village."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "against about 1,355 mm and 175 days at Stowe",
+    "now": "against about 1,220 mm and 165 days at Stowe village",
+    "why": "Re-anchored at the village (round 17): datasheet precipMm 1222, snowpackDays 163.7."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "About 115 km east-southeast",
+    "now": "About 110 km east",
+    "why": "Re-anchored at the village (round 17): Mount Washington (44.2706, −71.3033) is 111.9 km at 101° from the village, east on the 16-point compass."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "about 7 km south of the town point",
+    "now": "about 4 km southwest of the village",
+    "why": "Re-anchored at the village (round 17): Moscow (44.44139, −72.71528) is 3.6 km at 222° from the village."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "about 12 km east-northeast",
+    "now": "about 13 km northeast",
+    "why": "Re-anchored at the village (round 17): Morrisville (44.55833, −72.59333) is 12.6 km at 35° from the village."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "about 13 km south-southwest",
+    "now": "about 10 km south-southwest",
+    "why": "Re-anchored at the village (round 17): Waterbury (44.38528, −72.75556) is 10.5 km at 212° from the village."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "lies about 12 km east-northeast",
+    "now": "lies about 13 km northeast",
+    "why": "Re-anchored at the village (round 17): Morrisville is 12.6 km at 35° from the village."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "nearly six months of snow on the ground",
+    "now": "more than five months of snow on the ground",
+    "why": "Re-anchored at the village (round 17): datasheet snowpackDays 163.7, about five and a half months."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Snowy and cool for half the year: winter afternoons stay below freezing, nights average about −12 °C, and snow lies on the ground on about 175 days. Summers are mild, with afternoons near 24 °C and cool nights.",
+    "now": "Snowy and cool for half the year: winter afternoons average just below freezing, nights about −11 °C, and snow lies on the ground on about 165 days. Summers are mild, with afternoons near 25 °C and cool nights.",
+    "why": "Re-anchored at the village (round 17): datasheet winter meanHighC −1 (December 0.4), meanLowC −11.3, snowpackDays 163.7, summer meanHighC 25.3."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near −2 °C and nights near −12 °C",
+    "now": "Afternoons near −1 °C and nights near −11 °C",
+    "why": "Re-anchored at the village (round 17): datasheet winter meanHighC −1, meanLowC −11.3."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "April afternoons average about 11 °C while nights still dip just below freezing",
+    "now": "April afternoons average about 12 °C while nights still hover around freezing",
+    "why": "Re-anchored at the village (round 17): datasheet April high 11.9, low −0.4."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons near 24 °C and nights near 13 °C from June to August, with July the warmest month at about 25 °C. July is also the wettest month, at about 155 mm",
+    "now": "Afternoons near 25 °C and nights near 13 °C from June to August, with July the warmest month at about 26.5 °C. July is also the wettest month, at about 140 mm",
+    "why": "Re-anchored at the village (round 17): datasheet summer meanHighC 25.3, meanLowC 12.9; July high 26.5; July precipitation 140 mm, the highest month."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "September afternoons still average about 21 °C. October is wet, at about 130 mm, and by November nights average about −3 °C",
+    "now": "September afternoons still average about 22 °C. October is wet, at about 120 mm, and by November nights average about −2 °C",
+    "why": "Re-anchored at the village (round 17): datasheet September high 21.7; October precipitation 118.4 mm; November low −2.4."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "grid cell about 381 m above the town’s 272 m; afternoons about 1 °C cooler than the airport; grid 1,354 mm; town point 5a",
+    "now": "grid cell 224 m vs village 220 m; afternoons within about 0.2 °C, nights about 0.5 °C warmer than the airport; airport gauge about 25% drier; village gauge 1,245 mm within 2% of grid 1,222 mm; village 4b; cold-air-pool inferred",
+    "why": "Re-anchored at the village (round 17): replaced the old grid-cell (381 m) and airport comparison with the owner’s round-17 diagnostics for the village grid cell (224 m); rain 1,222 mm; hardiness now read at the village; archetype basis stated as inference."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "January nights about 0.5 °C milder",
+    "now": "January nights about 0.6 °C milder",
+    "why": "Re-anchored at the village (round 17): datasheet janLowDeltaC 0.6."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "run about 0.5 °C milder",
+    "now": "run about 0.6 °C milder",
+    "why": "Re-anchored at the village (round 17): datasheet janLowDeltaC 0.6."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "at the town’s elevation",
+    "now": "on the valley floor",
+    "why": "Re-anchored at the village (round 17): the point is now the village on the valley floor."
+   },
+   {
+    "field": "profile.citations[4].note",
+    "was": "Town point shaded 5a; 4b begins about 1–2 km south and southeast.",
+    "now": "Village and Little River valley floor shaded 4b; the slope farther up the Mountain Road shaded 5a.",
+    "why": "Re-anchored at the village (round 17): the point is now the village, shaded 4b."
+   },
+   {
+    "field": "history.why",
+    "was": "The grid record gives the town about 1,350 mm of precipitation a year and snow on the ground on about 175 days",
+    "now": "The grid record gives the village about 1,220 mm of precipitation a year and snow on the ground on about 165 days",
+    "why": "Re-anchored at the village (round 17): datasheet precipMm 1222, snowpackDays 163.7."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "about 13 km northeast",
+    "now": "about 13 km north-northeast",
+    "why": "Third pass side issue (round 17): Morrisville is 12.7 km from the village at a bearing of 33°, north-northeast on the 16-point compass."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "about 13 km northeast",
+    "now": "about 13 km north-northeast",
+    "why": "Third pass side issue (round 17): Morrisville is 12.7 km from the village at a bearing of 33°, north-northeast on the 16-point compass."
    }
   ],
   "removed": [

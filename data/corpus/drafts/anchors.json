@@ -17,22 +17,6 @@
    }
   },
   {
-   "id": "avalon-ca",
-   "name": "Avalon (Santa Catalina Island)",
-   "country": "USA",
-   "tier": "A",
-   "lat": 33.3408,
-   "lon": -118.3278,
-   "elevationM": 9,
-   "region": "California",
-   "climateAnchor": {
-    "lat": 33.3408,
-    "lon": -118.3278,
-    "elevationM": 9,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
    "id": "baker-nv",
    "name": "Baker (Great Basin)",
    "country": "USA",
@@ -49,38 +33,6 @@
    }
   },
   {
-   "id": "put-in-bay-oh",
-   "name": "Put-in-Bay (South Bass Island)",
-   "country": "USA",
-   "tier": "A",
-   "lat": 41.6531,
-   "lon": -82.8172,
-   "elevationM": 178,
-   "region": "Ohio",
-   "climateAnchor": {
-    "lat": 41.6531,
-    "lon": -82.8172,
-    "elevationM": 178,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "hermann-mo",
-   "name": "Hermann",
-   "country": "USA",
-   "tier": "A",
-   "lat": 38.6992,
-   "lon": -91.4392,
-   "elevationM": 167,
-   "region": "Missouri",
-   "climateAnchor": {
-    "lat": 38.6992,
-    "lon": -91.4392,
-    "elevationM": 167,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
    "id": "mount-magazine-ar",
    "name": "Mount Magazine",
    "country": "USA",
@@ -93,22 +45,6 @@
     "lat": 35.167,
     "lon": -93.6447,
     "elevationM": 837,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "stowe-vt",
-   "name": "Stowe (Mount Mansfield)",
-   "country": "USA",
-   "tier": "A",
-   "lat": 44.5006,
-   "lon": -72.7183,
-   "elevationM": 388,
-   "region": "Vermont",
-   "climateAnchor": {
-    "lat": 44.5006,
-    "lon": -72.7183,
-    "elevationM": 388,
     "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
    }
   },

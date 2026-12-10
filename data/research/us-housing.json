@@ -115,6 +115,20 @@
    "homeValueToIncome": 5.9,
    "rentersPaying30PctOrMore": 47.7
   },
+  "avalon-ca": {
+   "geoId": "1600000US0603274",
+   "geography": "Avalon city, California",
+   "level": "place",
+   "population": 3338,
+   "medianHomeValueUsd": 936000,
+   "medianHomeValueMoeUsd": 100720,
+   "medianHouseholdIncomeUsd": 105139,
+   "medianHouseholdIncomeMoeUsd": 27326,
+   "medianGrossRentUsd": 2006,
+   "medianGrossRentMoeUsd": 336,
+   "homeValueToIncome": 8.9,
+   "rentersPaying30PctOrMore": 58.6
+  },
   "bar-harbor-me": {
    "geoId": "1600000US2302830",
    "geography": "Bar Harbor CDP, Maine",
@@ -968,6 +982,20 @@
    "medianGrossRentMoeUsd": 1067,
    "homeValueToIncome": null,
    "rentersPaying30PctOrMore": null
+  },
+  "hermann-mo": {
+   "geoId": "1600000US2931762",
+   "geography": "Hermann city, Missouri",
+   "level": "place",
+   "population": 2290,
+   "medianHomeValueUsd": 191300,
+   "medianHomeValueMoeUsd": 19223,
+   "medianHouseholdIncomeUsd": 61979,
+   "medianHouseholdIncomeMoeUsd": 9479,
+   "medianGrossRentUsd": 721,
+   "medianGrossRentMoeUsd": 285,
+   "homeValueToIncome": 3.1,
+   "rentersPaying30PctOrMore": 45.1
   },
   "highlands-nc": {
    "geoId": "1600000US3731360",
@@ -1963,6 +1991,20 @@
    "homeValueToIncome": 8,
    "rentersPaying30PctOrMore": 52.5
   },
+  "put-in-bay-oh": {
+   "geoId": "1600000US3965032",
+   "geography": "Put-in-Bay village, Ohio",
+   "level": "place",
+   "population": 126,
+   "medianHomeValueUsd": 450000,
+   "medianHomeValueMoeUsd": 311565,
+   "medianHouseholdIncomeUsd": 63750,
+   "medianHouseholdIncomeMoeUsd": 22240,
+   "medianGrossRentUsd": 719,
+   "medianGrossRentMoeUsd": 595,
+   "homeValueToIncome": 7.1,
+   "rentersPaying30PctOrMore": null
+  },
   "rapid-city-sd": {
    "geoId": "1600000US4652980",
    "geography": "Rapid City city, South Dakota",
@@ -2270,6 +2312,20 @@
    "medianGrossRentMoeUsd": 55,
    "homeValueToIncome": 9.6,
    "rentersPaying30PctOrMore": 65.8
+  },
+  "stowe-vt": {
+   "geoId": "1600000US5070450",
+   "geography": "Stowe CDP, Vermont",
+   "level": "place",
+   "population": 1003,
+   "medianHomeValueUsd": 353400,
+   "medianHomeValueMoeUsd": 331471,
+   "medianHouseholdIncomeUsd": 85031,
+   "medianHouseholdIncomeMoeUsd": 51161,
+   "medianGrossRentUsd": 1904,
+   "medianGrossRentMoeUsd": 961,
+   "homeValueToIncome": 4.2,
+   "rentersPaying30PctOrMore": 13.5
   },
   "syracuse-ny": {
    "geoId": "1600000US3673000",
