@@ -1,30 +1,31 @@
 {
  "id": "mendocino-ca",
  "group": "usa-7",
- "draft": {
-  "mechanism": "Summer fog headlands; redwood fog drip",
-  "wikipedia": "https://en.wikipedia.org/wiki/Mendocino,_California",
-  "climateBasis": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 0 m from the site elevation. Owner check (round 16): the CoCoRaHS gauge at Caspar (US1CAMD0026, 6 km, 99 m) averaged about 1,130 mm over 9 complete years (2016–2024), matching the grid's 1,132 mm. No long-record temperature station within 15 km.",
-  "todo": "Writer fills every TODO; delete this draft block when done."
- },
  "place": {
   "id": "mendocino-ca",
   "tier": "A",
   "country": "USA",
   "region": "California",
-  "municipality": "TODO",
+  "municipality": "Mendocino (unincorporated, Mendocino County)",
   "name": "Mendocino",
   "lat": 39.3078,
   "lon": -123.7994,
   "elevationM": 47,
-  "reliefContext": "TODO",
-  "biome": "TODO",
-  "koppen": "TODO (computed class is checked by npm run sanity)",
-  "archetypes": [],
-  "drivers": [],
-  "summaryShort": "TODO",
-  "summaryImmersive": "TODO",
-  "whyDistinct": "TODO",
+  "reliefContext": "Mendocino stands at an elevation of 47 m on a flat marine terrace that ends in sea cliffs, coves and islets to the west and south, with the Big River estuary along its southern edge. Inland the coast climbs in a staircase of older uplifted terraces toward the redwood-covered Coast Ranges; Comptche, about 23 km by road across the ranges, lies at an elevation of 57 m.",
+  "biome": "North Coast redwood and Douglas-fir forest, with coastal prairie on the headlands and pygmy cypress–pine forest on the oldest marine terraces",
+  "koppen": "Csb",
+  "archetypes": [
+   "fog-belt-coast",
+   "coastal-upwelling",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "marine-layer",
+   "upwelling"
+  ],
+  "summaryShort": "A redwood-built village on a sea-cliff headland, where frequent summer fog off a cold, upwelling ocean keeps August mild while Ukiah, beyond the Coast Ranges, bakes.",
+  "summaryImmersive": "Main Street faces the sea rather than the highway. Mendocino’s wooden water towers and steep-gabled redwood houses stand on a flat terrace at an elevation of 47 m, wrapped by the cliffs, coves and coastal prairie of Mendocino Headlands State Park, with the Big River estuary along the southern edge. Summer is often grey: northwesterly winds push surface water offshore, colder water wells up from below, and air chilled over it becomes the fog California’s coast is known for. Rain almost stops from June to September, yet the redwood canyons behind town stay damp. Winters are wet and mild, with about 620 mm of rain from December to February and frost rare. The hard facts sit beside the beauty: wells that failed in 2021, a long drive over the mountains to the county seat, and a housing stock in which about one unit in five stood unoccupied at the 2020 census.",
+  "whyDistinct": "The cold comes from the sea. Northwesterly winds along the California Current push surface water offshore and draw colder water up from below; air passing over it chills and condenses into summer fog and low cloud. Mendocino sits right on that cold edge, on a headland bounded by the ocean to the west and south. Over the Coast Ranges the effect is gone: Ukiah’s 1991–2020 normal maximum for July is 32.8 °C, against 18.3 °C at the Fort Bragg station on the coast. No long-record station measures fog or temperature in the town itself, so how much cooler the headland runs than ridges a few kilometres inland is the editor’s inference from those stations and the terrain.",
   "climate": {
    "tempHighC": [
     13.8,
@@ -71,128 +72,765 @@
    "annualPrecipMm": 1132,
    "frostFreeDays": 310,
    "gdd10": 1285,
-   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "hardinessZone": "10a",
    "diurnalSummerC": 10.4,
    "diurnalWinterC": 7.6
   },
   "soil": {
-   "texture": "TODO",
-   "drainage": "TODO",
+   "texture": "Sandy loam formed in wind-deposited sand on the lower marine terraces (Heeser series); fine sandy loam over a cemented ortstein pan on older terraces (Blacklock series)",
+   "drainage": "good",
    "phRange": [
-    0,
-    0
+    5.6,
+    6.5
    ],
-   "waterHolding": "TODO",
-   "notes": "TODO"
+   "waterHolding": "low",
+   "notes": "The official Heeser description calls the soil very deep and somewhat excessively drained, and moderately or slightly acid; the pH range shown is the span of those two USDA reaction classes. Blacklock soils on older terraces are poorly drained above a cemented pan and carry pygmy forest. Water holding is the editor’s reading of the sandy texture."
   },
   "growability": {
-   "score": 0,
-   "hardinessZone": "TODO",
-   "growsWell": [],
-   "tricky": [],
-   "orchard": "TODO",
-   "homeGarden": "TODO"
+   "score": 56,
+   "hardinessZone": "10a",
+   "growsWell": [
+    "Rhododendrons",
+    "Heaths and heathers",
+    "Camellias",
+    "Fuchsias",
+    "Dahlias",
+    "Magnolias"
+   ],
+   "tricky": [
+    "Tomatoes, unless short-season cool-climate varieties such as Stupice or Siletz",
+    "Peppers",
+    "Eggplant",
+    "Melons"
+   ],
+   "orchard": "No local orchard guidance was found. UC advisers writing about the Bay Area note that cool, fog-influenced coastal sites keep relatively high winter chill, so check each fruit variety’s chill and summer-heat needs; in the editor’s reading, heat-loving stone fruit will struggle in foggy summers.",
+   "homeGarden": "The 2023 USDA map shades the headland coast 10a, with 9b a short way inland. A local garden column calls outdoor tomatoes a stretch on the coast and suggests short-season varieties, possibly under a low tunnel; the Mendocino Coast Botanical Gardens show what thrives: rhododendrons, heathers, camellias and fuchsias in acidic soil."
   },
   "risks": {
    "wildfire": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The 2018 Mendocino Complex burned about 1,860 km² inland in Mendocino, Lake, Colusa and Glenn counties, and its Ranch Fire was then the largest in modern California history; EPA expects heat and drought to make wildfires more severe and frequent."
    },
    "flood": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "stable",
+    "note": "The village stands on a terrace at an elevation of 47 m; flooding is confined to low ground at the Big River mouth and along the estuary."
    },
    "drought": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "In 2021 some aquifers feeding Mendocino’s shallow wells failed and water was brought in by tanker; EPA expects longer rainless periods to make California droughts more severe."
    },
    "extremeHeat": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "very-low",
+    "trend": "stable",
+    "note": "The Fort Bragg station’s record high since 1895 is 32.8 °C, set on 5 October 1987."
    },
    "extremeCold": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "very-low",
+    "trend": "stable",
+    "note": "The Fort Bragg station averages 11.6 days a year with freezing temperatures; its record low is −7.8 °C, on 21 December 1990."
    },
    "smoke": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Smoke from the 2020 inland fires reached the coast: Fort Bragg’s air quality index peaked at 110 on 28 August 2020, against 178 in Ukiah."
    },
    "storm": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "January 2023 storms closed Highway 1 in four places in Mendocino County with fallen trees, and a February 2024 storm left more than 19,960 county customers without power."
    },
    "landslide": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "stable",
+    "note": "No landslide events near the village were found in the sources checked; in the editor’s reading the sea-cliff edges and steep canyon roads are the exposed ground."
    },
    "coastal": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "County tsunami planning lists Big River among its coastal hazard zones and parts of Mendocino as exposed, and EPA expects eroding bluffs as seas stand about 0.3–1.2 m higher within a century."
    }
   },
-  "nearbyContrasts": [],
+  "nearbyContrasts": [
+   {
+    "label": "Ukiah, CA",
+    "note": "About 54 km east-southeast, beyond the Coast Ranges and about 71 km by road: its station’s 1991–2020 normal maximum is 32.8 °C in July, against 18.3 °C at the Fort Bragg station on the coast."
+   },
+   {
+    "placeId": "eureka-ca",
+    "label": "Eureka, CA",
+    "note": "About 169 km north on Humboldt Bay, another town in the coastal fog belt; the atlas record gives it about 1,120 mm of precipitation a year, close to Mendocino’s 1,130 mm."
+   },
+   {
+    "placeId": "point-reyes-ca",
+    "label": "Point Reyes Peninsula, CA",
+    "note": "About 162 km south-southeast: the atlas record gives about 835 mm of precipitation a year there, against about 1,130 mm at Mendocino."
+   }
+  ],
   "scores": {
-   "hiddenGem": 0,
-   "microclimateUniqueness": 0,
-   "comfort": 0,
-   "resilience": 0,
-   "growability": 0,
-   "tradeoff": 0
+   "hiddenGem": 30,
+   "microclimateUniqueness": 84,
+   "comfort": 66,
+   "resilience": 56,
+   "growability": 56,
+   "tradeoff": 62
   },
-  "settlementsWithinZone": [],
-  "thingsToDo": [],
+  "settlementsWithinZone": [
+   {
+    "name": "Mendocino",
+    "role": "hub",
+    "population": "932 (2020)",
+    "note": "Unincorporated village on the headland; most of it is the Mendocino and Headlands Historic District, listed in 1971."
+   },
+   {
+    "name": "Fort Bragg",
+    "role": "town",
+    "population": "6,983 (2020)",
+    "note": "The nearest city, about 15 km north of Mendocino; home to Glass Beach and the Skunk Train."
+   },
+   {
+    "name": "Caspar",
+    "role": "village",
+    "population": "500 (2020)",
+    "note": "Former Caspar Lumber Company town, about 6 km north-northwest, bounded by Point Cabrillo and Jug Handle state parks."
+   },
+   {
+    "name": "Little River",
+    "role": "hamlet",
+    "population": "94 (2020)",
+    "note": "Inns and bed and breakfasts on a bluff above the Little River mouth, about 4 km south-southeast."
+   },
+   {
+    "name": "Albion",
+    "role": "hamlet",
+    "population": "153 (2020)",
+    "note": "About 10 km south-southeast, at the Albion River, crossed there by a wooden highway bridge built in 1944."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Mendocino Headlands",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Footpaths cross coastal prairie west and north of town above coves and islets; the Ford House Museum on Main Street is the park’s visitor center."
+   },
+   {
+    "label": "Paddle the Big River estuary",
+    "kind": "water",
+    "season": "summer",
+    "note": "Canoes and kayaks can travel about 13 km through forest in the Big River Unit, which holds the longest undeveloped estuary in Northern California."
+   },
+   {
+    "label": "Walk the Ecological Staircase at Jug Handle",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "A trail of about 4 km climbs three marine terraces from prairie through redwood forest to pygmy forest of cypress and pine."
+   },
+   {
+    "label": "Hike to the Russian Gulch falls",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "About 3 km north-northeast of town; a hike of about 4 km from the campground trailhead, mostly on an old logging road, reaches a waterfall about 11 m high."
+   },
+   {
+    "label": "Pygmy forest boardwalk at Van Damme State Park",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "A boardwalked nature trail crosses stunted cypress, pine and rhododendron on poor, marshy soil; Little River Beach launches sea-cave kayak tours."
+   },
+   {
+    "label": "Point Cabrillo Light Station",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A light station of 1909, about 5 km north-northwest of town, still with a third-order Fresnel lens and described as one of the most complete in the United States."
+   },
+   {
+    "label": "Mendocino Music Festival",
+    "kind": "culture",
+    "season": "summer",
+    "note": "Held each July since 1987 in a large tent on the headlands at the edge of Main Street."
+   },
+   {
+    "label": "Mendocino Coast Botanical Gardens",
+    "kind": "nature",
+    "season": "spring",
+    "note": "Gardens of about 19 ha on the bluffs just south of Fort Bragg, with rhododendrons, camellias and a nationally recognized heath and heather collection."
+   }
+  ],
   "liveSignals": {
-   "costPressure": 0,
-   "accessFriction": 0,
-   "note": "TODO",
-   "sources": []
+   "costPressure": 80,
+   "accessFriction": 68,
+   "note": "At the 2020 census 21.4% of Mendocino’s 584 housing units stood unoccupied and 41.1% of residents were 65 or older; Ukiah, the county seat, is about 71 km by road over the Coast Ranges.",
+   "sources": [
+    {
+     "label": "Wikipedia — Mendocino, California (2020 census housing and age, roads)",
+     "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+    },
+    {
+     "label": "Wikipedia — Comptche, California (Comptche–Ukiah Road)",
+     "url": "https://en.wikipedia.org/wiki/Comptche,_California"
+    }
+   ]
   },
-  "relocationFit": [],
-  "travelFit": [],
-  "whoWouldLove": "TODO",
-  "whoMightNot": "TODO",
+  "relocationFit": [
+   "retirees",
+   "artists and writers",
+   "heat refugees",
+   "second-home owners"
+  ],
+  "travelFit": [
+   "headland walks",
+   "redwood forests",
+   "estuary paddling",
+   "historic village",
+   "summer music"
+  ],
+  "whoWouldLove": "People who would rather wear a sweater in August than run an air conditioner, walkers and painters drawn to a small arts village, and gardeners who prize rhododendrons, heathers and camellias over tomatoes.",
+  "whoMightNot": "Anyone who wants hot, sunny summers or big-city services close at hand, or who cannot live with trucked water in dry years, grey summer mornings and storm-season power cuts.",
   "confidence": "moderate"
  },
  "experience": {
-  "feel": "TODO",
+  "feel": "Cool, salty and often muffled. Fog and low cloud are common on summer mornings, rain nearly stops from June to September, and winter brings wet, mild weeks with afternoons near 13 °C rather than hard frost.",
   "seasons": {
-   "winter": "TODO",
-   "spring": "TODO",
-   "summer": "TODO",
-   "autumn": "TODO"
+   "winter": "Afternoons near 13 °C and nights near 6 °C, with about 620 mm of rain from December to February; December is the wettest month, at about 240 mm. Pacific storms come in series, and while the ocean keeps frost rare, wind can bring down trees and power lines.",
+   "spring": "Afternoons climb from about 15 °C in March to 18 °C in May while rain tapers from about 155 mm to 35 mm. Rhododendrons bloom from late winter into spring in the coast’s acidic soils, and the headland prairie greens before the long dry season.",
+   "summer": "Mild and often foggy: afternoons near 20 °C and nights near 11 °C in the generated record, and the Fort Bragg station is cooler still by day. Barely 20 mm of rain falls in three months; moisture arrives instead as fog off the cold, upwelling sea.",
+   "autumn": "September stays about as warm as August, with afternoons near 22 °C in the generated record, before the rain returns: about 65 mm in October and 140 mm in November. Smoke from inland fires has drifted to the coast in late summer, as in August 2020."
   },
-  "travelerFit": "TODO",
-  "residentFit": "TODO",
-  "texture": "TODO"
+  "travelerFit": "Visitors come for headland walks and the 19th-century village, the Big River estuary by canoe or kayak, the Ecological Staircase at Jug Handle, Point Cabrillo Light Station and the July music festival; pack layers in every season.",
+  "residentFit": "It suits retirees, artists and people leaving inland heat who accept a small, older community (median age 61.2 at the 2020 census), wells that can fail in drought, and long drives to Ukiah and beyond.",
+  "texture": "The fog that keeps summer gentle also keeps it grey, and the isolation that preserved the village makes it fragile: in 2021 wells ran dry and water came by tanker, and winter storms can cut power and close Highway 1."
  },
  "profile": {
-  "citations": [],
-  "confidenceNotes": "TODO",
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "Wikipedia — Fort Bragg, California (NOAA 1991–2020 normals table, extremes 1895–present)",
+    "kind": "noaa",
+    "note": "August normal maximum 18.4 °C, January normal minimum 4.6 °C, annual precipitation about 1,097 mm; freezing temperatures on 11.6 days a year.",
+    "url": "https://en.wikipedia.org/wiki/Fort_Bragg,_California"
+   },
+   {
+    "label": "Wikipedia — Ukiah, California (NOAA 1991–2020 normals table)",
+    "kind": "noaa",
+    "note": "July normal maximum 32.8 °C.",
+    "url": "https://en.wikipedia.org/wiki/Ukiah,_California"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Northern California",
+    "kind": "usda",
+    "note": "Headland coast near Mendocino shaded 10a, with 9b a short way inland.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Heeser (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HEESER.html"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Blacklock (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BLACKLOCK.html"
+   },
+   {
+    "label": "Limm, Simonin and Dawson — Foliar uptake of fog in the coast redwood ecosystem (USDA Forest Service PSW-GTR-238)",
+    "kind": "academic",
+    "url": "https://www.fs.usda.gov/psw/publications/documents/psw_gtr238/psw_gtr238_273.pdf"
+   },
+   {
+    "label": "EPA — What Climate Change Means for California (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+   },
+   {
+    "label": "Wikipedia — Mendocino, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+   },
+   {
+    "label": "Wikipedia — California Current (upwelling and coastal fog)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/California_Current"
+   },
+   {
+    "label": "Wikipedia — Jug Handle State Natural Reserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jug_Handle_State_Natural_Reserve"
+   },
+   {
+    "label": "Wikipedia — Mendocino Headlands State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mendocino_Headlands_State_Park"
+   },
+   {
+    "label": "Wikipedia — Van Damme State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Van_Damme_State_Park"
+   },
+   {
+    "label": "Wikipedia — Mendocino Complex Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mendocino_Complex_Fire"
+   },
+   {
+    "label": "UC Berkeley News — summer fog decline in the redwood region (2010, search result)",
+    "kind": "academic",
+    "url": "https://news.berkeley.edu/2010/02/16/fog_redwoods/"
+   },
+   {
+    "label": "California Geological Survey — new tsunami maps for the North Coast (search result)",
+    "kind": "other",
+    "url": "https://www.conservation.ca.gov/index/Pages/News/CGS-Issues-New-Tsunami-Maps-North-Coast.aspx"
+   }
+  ],
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, not checked against a station: no long-record station lies within 15 km and 100 m of elevation. The owner checked rainfall against a CoCoRaHS gauge at Caspar (US1CAMD0026, 6 km away), which averaged about 1,130 mm over 2016–2024, matching the grid’s 1,132 mm. Temperatures are unchecked; the grid runs about 4 °C warmer than the Fort Bragg station’s 1991–2020 late-summer normals, so summer warmth on the headland may be overstated. Fog in the town is not measured; the mechanism is documented regionally. Risk levels, scores and the hardiness reading are editorial.",
   "climateChange": {
-   "outlook2050": "TODO",
-   "outlook2100": "TODO",
-   "keyShifts": [],
-   "resilienceNote": "TODO"
+   "outlook2050": "EPA (2016) expects California to keep warming, with longer dry periods making droughts more severe and heat and drought raising wildfire risk. The generated record shows little change here so far: summer afternoons about 0.1 °C cooler and January nights about 0.2 °C milder than the 1991–2020 mean, with rainfall essentially unchanged.",
+   "outlook2100": "EPA says seas are likely to stand about 0.3–1.2 m higher within the next century and that along some shores homes will fall into the water as bluffs and cliffs erode. Whether summer fog thins further is uncertain: a Berkeley study found it was about a third more frequent early in the 20th century than in recent decades, without attributing the change to warming.",
+   "keyShifts": [
+    {
+     "variable": "Sea level and bluff erosion",
+     "direction": "up",
+     "note": "EPA expects seas about 0.3–1.2 m higher within a century, with cliffs and bluffs eroding."
+    },
+    {
+     "variable": "Length of dry spells",
+     "direction": "up",
+     "note": "EPA expects longer periods without rain and more severe droughts in California."
+    },
+    {
+     "variable": "Summer fog frequency",
+     "direction": "down",
+     "note": "Summer fog in the redwood region was about a third more frequent early in the 20th century than in recent decades; the cause and future are uncertain."
+    },
+    {
+     "variable": "Wildfire smoke",
+     "direction": "up",
+     "note": "EPA expects more severe, frequent and extensive wildfires; inland smoke reached the coast in 2020."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading the cold-water fog belt should keep the headland far cooler than the interior as California warms, but the town’s shallow wells, its bluff edges and its dependence on Highway 1 are where change will bite."
   },
-  "deepSections": []
+  "deepSections": [
+   {
+    "id": "cold-water-summer-fog",
+    "title": "Cold water and the summer fog",
+    "paragraphs": [
+     "The California Current carries cool water south along the coast, and in summer northwesterly winds push the surface layer offshore through the Ekman effect, drawing colder water up from below. That upwelling is the mechanism behind California’s coastal fog and cool ocean water. At the Fort Bragg station, about 15 km north of Mendocino, fog and low overcast are common, especially at night and early in the morning, while measurable rain falls on only two to four days a month from June to September.",
+     "The contrast inland is steep. Ukiah, about 54 km east-southeast beyond the Coast Ranges, has a 1991–2020 normal maximum of 32.8 °C in July; the Fort Bragg station’s normal for the same month is 18.3 °C. The generated record for Mendocino’s own grid cell runs about 4 °C warmer than the Fort Bragg station in late-summer afternoons, a gap that may reflect how a 1 km grid smooths a narrow fog belt. No long-record station sits in the town, so its exact place between the two is unmeasured."
+    ]
+   },
+   {
+    "id": "fog-in-the-redwoods",
+    "title": "Fog in the redwood canyons",
+    "paragraphs": [
+     "Fog washes over the coast redwood forests of northern California most often from May to September, when rain is largely absent. It raises humidity, lowers air temperature, cuts sunlight and adds water as leaf wetness and fog drip. Work by Emily Limm, Kevin Simonin and Todd Dawson, published by the Forest Service, describes fog water as an important subsidy for redwood forest plants as soil moisture falls through the summer.",
+     "In their glasshouse and field studies, 80 percent of the redwood forest species tested could absorb water directly through their leaves, and the sword fern Polystichum munitum gained about 5 percent in leaf water content after overnight wetting at most sites. Behind Mendocino the Big River winds through about 13 km of forest, and the Mendocino Woodlands camp stands among second-growth redwoods; no fog-drip measurement from these canyons was found, so their share of summer water is not known."
+    ]
+   },
+   {
+    "id": "terraces-and-pygmy-forest",
+    "title": "Terraces, sand and pygmy forest",
+    "paragraphs": [
+     "The coast around Mendocino rises inland in steps. At Jug Handle State Natural Reserve, north of Caspar, five marine terraces were cut by waves as sea level changed and lifted by tectonic uplift, each about 100,000 years older than the one below. The lowest carries prairie, the second redwood forest, and the third a pygmy forest of cypresses and pines about 1.5–3 m tall, with dwarfed rhododendron, manzanita and huckleberry.",
+     "Soils follow the steps. The Heeser series, a sandy loam formed in wind-deposited sand on marine terraces, is very deep, somewhat excessively drained and moderately or slightly acid. The Blacklock series is a poorly drained fine sandy loam shallow to a cemented ortstein pan. At Van Damme State Park a boardwalk crosses pygmy forest where poor soil has made marshy ground of stunted cypress, pine and rhododendron; the Jug Handle pygmy forest became a National Natural Landmark in 1969."
+    ]
+   },
+   {
+    "id": "water-on-the-headland",
+    "title": "Water on the headland",
+    "paragraphs": [
+     "Mendocino draws on wells, typically dug to depths of about 2.4–9.1 m. In 2021 some of the aquifers feeding them failed, and one well dug to a depth of 50 m found no water. Businesses brought in drinking water by tanker and some fitted chemical toilets, and in July 2021 Fort Bragg, worried about its own shortage, stopped selling water to the town.",
+     "The rain itself is ample in winter: about 1,130 mm a year in the generated record, matched by a volunteer gauge at Caspar over 2016–2024. The problem is timing. Almost none falls from June to September, the longest dry spell of an average year lasts about 105 days, and EPA expects longer rainless periods to make California droughts more severe. For a household, storage and conservation matter more than the annual total suggests."
+    ]
+   }
+  ]
  },
  "history": {
-  "history": [],
-  "deepTitle": "TODO",
-  "deep": []
+  "history": [
+   "Before 1850 a Pomo settlement called Buldam stood near the present town, on the north bank of the Big River. In 1856 the federal government established the Mendocino Indian Reservation at Noyo, to the north, an area of about 100 km²; a military post named Fort Bragg was set up on it in 1857, and by 1867 reservation and post had been abandoned and the land opened to settlers.",
+   "Agents of Henry Meiggs investigating the 1850 wreck of the Frolic at Point Cabrillo set off the area’s timber industry, and Mendocino was founded in 1852 as the logging town of what became the Mendocino Lumber Company, called at first Meiggsville and Big River. Lumber operations ran along the Little River from 1864, and the Caspar Lumber Company made Caspar a mill town from 1864 to 1955; schooners took on lumber in coves such as Russian Gulch.",
+   "Many early settlers were New Englanders, joined by Portuguese fishermen from the Azores and immigrants from Canton Province, who built the Temple of Kwan Tai. After the Mendocino Art Center was formed in 1959 the town became an artists’ colony; most of it was listed on the National Register of Historic Places in 1971, and 932 people lived in the census-designated place in 2020."
+  ],
+  "deepTitle": "Lumber to art colony",
+  "deep": [
+   "The Gothic Revival Mendocino Presbyterian Church on Main Street was dedicated on 5 July 1868 and is one of the oldest continuously used Protestant churches in California, Historical Landmark 714. The Temple of Kwan Tai on Albion Street, Landmark 927, may date from 1854 and is among the oldest Chinese houses of worship in the state.",
+   "Its likeness to villages in New England and the Maritime Provinces made the town a film set: Johnny Belinda (1947) used it for Prince Edward Island, East of Eden for turn-of-the-century Monterey, and Murder, She Wrote (1984–1996) for Cabot Cove, Maine. Nine episodes were filmed here, and the house used as Jessica Fletcher’s home is now the Blair House bed and breakfast.",
+   "Conservation came in stages. After years of public concern about building on the bluffs, Mendocino Headlands State Park began operating in 1974; in 2002 donors and agencies led by the Mendocino Land Trust bought the Big River lands from the Hawthorne Timber Company for the park’s Big River Unit. North of town, the pedologist Hans Jenny worked with the conservationist John Olmsted and local activists from 1968 to 1972 to save the Jug Handle bluffs, which became a state natural reserve in 1976.",
+   "A sister-city tie with Miasa, Japan, formalized in 1980, grew from the friendship of Mendocino artist Bill Zacha and the Japanese artist Tōshi Yoshida, and Miasa students visit every other year. Since 1987 the Mendocino Music Festival has filled a large tent on the headlands each July."
+  ],
+  "why": "Mendocino sits on a terrace at the edge of the cold California Current. Through summer, northwesterly winds draw chilled water up along the coast, and the air above it turns to fog and low cloud that drift over the headland and into the redwood canyons behind. That is why the town stays mild while valleys beyond the Coast Ranges pass 30 °C, and why redwoods grew tall enough here to make Mendocino a lumber port. The same cliffs and terraces shaped the village itself: a flat bench above coves where schooners loaded timber, and a skyline of water towers drawing on shallow wells."
  },
  "hero": {
-  "file": "TODO",
-  "alt": "TODO"
- }
+  "file": "Mendocino California.jpg",
+  "alt": "Mendocino, California, on a sunny day, photographed on 11 September 2006"
+ },
+ "draftSources": [
+  {
+   "field": "place.municipality",
+   "claim": "Mendocino is an unincorporated community and CDP in Mendocino County",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Town elevation 47 m (GNIS, 154 ft)",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Big River forms the southern edge of the community",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Headlands are rocky bluffs and islets surrounding the town",
+   "url": "https://en.wikipedia.org/wiki/Mendocino_Headlands_State_Park"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Comptche at an elevation of 57 m (187 ft)",
+   "url": "https://en.wikipedia.org/wiki/Comptche,_California"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Comptche–Ukiah Road leads 14 miles (23 km) to Comptche",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Staircase of uplifted marine terraces",
+   "url": "https://en.wikipedia.org/wiki/Jug_Handle_State_Natural_Reserve"
+  },
+  {
+   "field": "place.biome",
+   "claim": "Prairie, redwood forest and pygmy cypress–pine forest on successive terraces",
+   "url": "https://en.wikipedia.org/wiki/Jug_Handle_State_Natural_Reserve"
+  },
+  {
+   "field": "place.koppen",
+   "claim": "Mendocino has a warm-summer Mediterranean climate (Csb); consistent with datasheet monthly values",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Northwesterly winds drive Ekman offshore transport and upwelling, producing California’s coastal fog",
+   "url": "https://en.wikipedia.org/wiki/California_Current"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Ukiah July normal maximum 32.8 °C (1991–2020)",
+   "url": "https://en.wikipedia.org/wiki/Ukiah,_California"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Fort Bragg July normal maximum 18.3 °C (1991–2020)",
+   "url": "https://en.wikipedia.org/wiki/Fort_Bragg,_California"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Mendocino Headlands State Park surrounds the town; coastal prairie west and north of town",
+   "url": "https://en.wikipedia.org/wiki/Mendocino_Headlands_State_Park"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Wells failed in 2021; water brought in by tankers",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "2020: 584 housing units, 459 (78.6%) occupied",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Winters rarely, if ever, see frost",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "place.climate.hardinessZone",
+   "claim": "2023 USDA map shades the headland coast near Mendocino 10a, 9b just inland (read from map image)",
+   "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png"
+  },
+  {
+   "field": "place.soil",
+   "claim": "Heeser: sandy loam from wind-deposited sands on marine terraces, very deep, somewhat excessively drained, moderately or slightly acid (search result)",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HEESER.html"
+  },
+  {
+   "field": "place.soil",
+   "claim": "Blacklock: poorly drained, shallow to ortstein pan, sandy marine sediments, marine terraces, Mendocino County (search result)",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BLACKLOCK.html"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Collections suited to the mild coastal climate and acidic soils: heaths, heathers, rhododendrons, camellias, fuchsias, dahlias, magnolias",
+   "url": "https://en.wikipedia.org/wiki/Mendocino_Coast_Botanical_Gardens"
+  },
+  {
+   "field": "place.growability.homeGarden",
+   "claim": "Rhododendrons bloom late winter through spring (search result)",
+   "url": "https://pacifichorticulture.org/articles/mendocino-coast-botanical-gardens"
+  },
+  {
+   "field": "place.growability.tricky",
+   "claim": "Outdoor tomatoes a stretch on the Mendocino coast; Stupice, Glacier, Siletz, Oregon Spring, possibly under a low tunnel (search result)",
+   "url": "https://mendovoice.com/2026/06/your-mendocino-county-garden-june/"
+  },
+  {
+   "field": "place.growability.tricky",
+   "claim": "Tomatoes, eggplant, melons and peppers likely to struggle in most coastal areas (search result)",
+   "url": "https://ucanr.edu/blog/uc-master-gardeners-san-mateo-san-francisco-counties/article/tomatoes-our-coastal-climate"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Coastal fog-influenced sites keep relatively high winter chill (Bay Area UC article, search result)",
+   "url": "https://www.ucanr.edu/blog/over-fence-alameda-county/article/how-climate-change-affecting-bay-area-gardens-and-practical"
+  },
+  {
+   "field": "place.risks.wildfire.note",
+   "claim": "Mendocino Complex 2018 burned 459,123 acres (1,858 km²) in Mendocino, Lake, Colusa and Glenn counties; Ranch Fire largest in modern California history until 2020",
+   "url": "https://en.wikipedia.org/wiki/Mendocino_Complex_Fire"
+  },
+  {
+   "field": "place.risks.wildfire.note",
+   "claim": "EPA: higher temperatures and drought likely to increase severity, frequency and extent of wildfires",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+  },
+  {
+   "field": "place.risks.drought.note",
+   "claim": "2021 aquifer failures; water brought in by tankers",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "place.risks.drought.note",
+   "claim": "EPA: periods without rain likely to become longer, droughts more severe",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+  },
+  {
+   "field": "place.risks.extremeHeat.note",
+   "claim": "Record maximum 91 °F (32.8 °C) on October 5, 1987",
+   "url": "https://en.wikipedia.org/wiki/Fort_Bragg,_California"
+  },
+  {
+   "field": "place.risks.extremeCold.note",
+   "claim": "Freezing on 11.6 days annually; record minimum 18 °F (−7.8 °C) on December 21, 1990",
+   "url": "https://en.wikipedia.org/wiki/Fort_Bragg,_California"
+  },
+  {
+   "field": "place.risks.smoke.note",
+   "claim": "Fort Bragg AQI 110 and Ukiah 178 on August 28, 2020 (search result)",
+   "url": "https://mendovoice.com/2020/09/wildfires-have-drastically-increased-air-pollution-in-mendocino-co-how-will-it-impact-health/"
+  },
+  {
+   "field": "place.risks.storm.note",
+   "claim": "January 2023: Highway 1 closed in four places in Mendocino County by fallen trees (search result)",
+   "url": "https://mendovoice.com/2023/01/approaching-storm-brings-outages-to-more-than-4400-customers-in-mendocino-county-flooding-and-high-surf-in-the-forecast/"
+  },
+  {
+   "field": "place.risks.storm.note",
+   "claim": "February 2024: more than 19,960 customers without power in Mendocino County (search result)",
+   "url": "https://mendovoice.com/2024/02/new-storm-may-bring-winter-weather-high-winds-and-potential-flooding-to-north-coast-starting-this-evening/"
+  },
+  {
+   "field": "place.risks.coastal.note",
+   "claim": "County OES lists Big River among coastal tsunami hazard zones; parts of Mendocino in hazard zones (search result)",
+   "url": "https://www.conservation.ca.gov/index/Pages/News/CGS-Issues-New-Tsunami-Maps-North-Coast.aspx"
+  },
+  {
+   "field": "place.risks.coastal.note",
+   "claim": "EPA: sea level likely to rise one to four feet (about 0.3–1.2 m) in the next century; bluffs and cliffs erode",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+  },
+  {
+   "field": "place.nearbyContrasts[0]",
+   "claim": "Ukiah coordinates 39.15028, −123.20778; 54 km ESE by coordinates; 44 mi (71 km) by road via Comptche–Ukiah Road",
+   "url": "https://en.wikipedia.org/wiki/Ukiah,_California"
+  },
+  {
+   "field": "place.nearbyContrasts[0]",
+   "claim": "Road distance to Ukiah 71 km",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone[0]",
+   "claim": "Population 932 (2020); historic district listed 1971",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone[1]",
+   "claim": "Fort Bragg population 6,983 (2020); Glass Beach, Skunk Train; coordinates 39.4457, −123.8044 (15 km N)",
+   "url": "https://en.wikipedia.org/wiki/Fort_Bragg,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone[2]",
+   "claim": "Caspar population 500 (2020); Caspar Lumber Company 1864–1955; bounded by Point Cabrillo and Jug Handle; coordinates 39.36361, −123.81583 (6 km NNW)",
+   "url": "https://en.wikipedia.org/wiki/Caspar,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone[3]",
+   "claim": "Little River population 94 (2020); inns and B&Bs; coordinates 39.27083, −123.78833 (4 km SSE)",
+   "url": "https://en.wikipedia.org/wiki/Little_River,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone[4]",
+   "claim": "Albion population 153 (2020); Albion River Bridge built 1944, last wooden bridge; coordinates 39.22361, −123.76861 (10 km SSE)",
+   "url": "https://en.wikipedia.org/wiki/Albion,_California"
+  },
+  {
+   "field": "place.thingsToDo[0]",
+   "claim": "Footpaths across coastal prairie; Ford House Museum is park headquarters and visitor center",
+   "url": "https://en.wikipedia.org/wiki/Mendocino_Headlands_State_Park"
+  },
+  {
+   "field": "place.thingsToDo[1]",
+   "claim": "Canoes and kayaks paddle eight miles (13 km) of forest; longest undeveloped estuary in Northern California",
+   "url": "https://en.wikipedia.org/wiki/Mendocino_Headlands_State_Park"
+  },
+  {
+   "field": "place.thingsToDo[2]",
+   "claim": "Ecological Staircase 2.5-mile (4.0 km) trail across three terraces",
+   "url": "https://en.wikipedia.org/wiki/Jug_Handle_State_Natural_Reserve"
+  },
+  {
+   "field": "place.thingsToDo[3]",
+   "claim": "Russian Gulch: 2.5 mi (4.0 km) hike to a 36 ft (11 m) waterfall along abandoned logging road; park coordinates 39.333, −123.783 (3 km NNE)",
+   "url": "https://en.wikipedia.org/wiki/Russian_Gulch_State_Park"
+  },
+  {
+   "field": "place.thingsToDo[4]",
+   "claim": "Boardwalked nature trail through pygmy forest; Little River Beach launch for sea-cave kayak tours",
+   "url": "https://en.wikipedia.org/wiki/Van_Damme_State_Park"
+  },
+  {
+   "field": "place.thingsToDo[5]",
+   "claim": "Point Cabrillo Light, aid to navigation since 1909, third-order Fresnel lens, one of the most complete light stations in the US",
+   "url": "https://en.wikipedia.org/wiki/Point_Cabrillo_Light"
+  },
+  {
+   "field": "place.thingsToDo[6]",
+   "claim": "Mendocino Music Festival since 1987, in a tent on Main Street in the Headlands State Park; held in July",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "place.thingsToDo[7]",
+   "claim": "Gardens on 47 acres (19 ha), 1.1 km south of Fort Bragg; Heath and Heather Collection part of National Plant Consortium",
+   "url": "https://en.wikipedia.org/wiki/Mendocino_Coast_Botanical_Gardens"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "2020: 584 housing units, 78.6% occupied; 41.1% aged 65 or older; median age 61.2",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "experience.seasons.autumn",
+   "claim": "Smoke reached Mendocino County in August 2020 (search result)",
+   "url": "https://mendovoice.com/2020/09/wildfires-have-drastically-increased-air-pollution-in-mendocino-co-how-will-it-impact-health/"
+  },
+  {
+   "field": "profile.deepSections[1]",
+   "claim": "Fog frequent May–September; 80 percent of species show foliar uptake; P. munitum ~5 percent LWC increase at most sites",
+   "url": "https://www.fs.usda.gov/psw/publications/documents/psw_gtr238/psw_gtr238_273.pdf"
+  },
+  {
+   "field": "profile.deepSections[1]",
+   "claim": "Mendocino Woodlands surrounded by second-growth redwood forest",
+   "url": "https://en.wikipedia.org/wiki/Mendocino_Woodlands_State_Park"
+  },
+  {
+   "field": "profile.deepSections[2]",
+   "claim": "Five marine terraces, each ~100,000 years older; pygmy forest 1.5–3.0 m; NNL 1969",
+   "url": "https://en.wikipedia.org/wiki/Jug_Handle_State_Natural_Reserve"
+  },
+  {
+   "field": "profile.deepSections[3]",
+   "claim": "Wells 2.4–9.1 m deep; one dug 50 m without water; Fort Bragg stopped selling water July 2021",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "profile.climateChange.outlook2100",
+   "claim": "Summer fog frequency 33 percent greater early in the 20th century than recent decades; no attribution (search result)",
+   "url": "https://news.berkeley.edu/2010/02/16/fog_redwoods/"
+  },
+  {
+   "field": "history.history[0]",
+   "claim": "Pomo settlement Buldam on north bank of Big River before 1850",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "history.history[0]",
+   "claim": "Mendocino Indian Reservation at Noyo, spring 1856, 25,000 acres (100 km²); post 1857; abandoned by 1867",
+   "url": "https://en.wikipedia.org/wiki/Fort_Bragg,_California"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "Frolic wrecked at Point Cabrillo 1850; founded 1852; Meiggsville, Big River",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "Little River lumber operations 1864–1893",
+   "url": "https://en.wikipedia.org/wiki/Van_Damme_State_Park"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "Schooners stopped at Russian Gulch to take on redwood lumber",
+   "url": "https://en.wikipedia.org/wiki/Russian_Gulch_State_Park"
+  },
+  {
+   "field": "history.history[2]",
+   "claim": "New Englanders, Azorean Portuguese fishermen, Canton Province immigrants; Art Center 1959; NRHP 1971",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "history.deep[0]",
+   "claim": "Presbyterian Church dedicated July 5, 1868, CHL 714; Temple of Kwan Tai CHL 927, may be as old as 1854",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "history.deep[1]",
+   "claim": "Johnny Belinda (1947) set in PEI; Murder, She Wrote 1984–1996 as Cabot Cove",
+   "url": "https://en.wikipedia.org/wiki/Mendocino_and_Headlands_Historic_District"
+  },
+  {
+   "field": "history.deep[1]",
+   "claim": "East of Eden as Monterey; nine episodes filmed; Blair House",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "history.deep[2]",
+   "claim": "Park began operation 1974; Big River Unit 2002 via Mendocino Land Trust from Hawthorne Timber Company",
+   "url": "https://en.wikipedia.org/wiki/Mendocino_Headlands_State_Park"
+  },
+  {
+   "field": "history.deep[2]",
+   "claim": "Hans Jenny, John Olmsted, 1968–1972; reserve established 1976",
+   "url": "https://en.wikipedia.org/wiki/Jug_Handle_State_Natural_Reserve"
+  },
+  {
+   "field": "history.deep[3]",
+   "claim": "Sister city Miasa formalized 1980; Bill Zacha and Tōshi Yoshida; students visit every other year",
+   "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+  },
+  {
+   "field": "hero",
+   "claim": "Mendocino California.jpg, CC BY 2.0, description: Mendocino, California … on a rare sunny day; taken 11 September 2006",
+   "url": "https://commons.wikimedia.org/wiki/File:Mendocino_California.jpg"
+  },
+  {
+   "field": "place.thingsToDo[5]",
+   "claim": "Point Cabrillo coordinates 39.3486, −123.8261: about 5 km NNW of Mendocino by coordinates",
+   "url": "https://en.wikipedia.org/wiki/Point_Cabrillo_Light"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Historic district bounded by the Pacific Ocean on the west and south",
+   "url": "https://en.wikipedia.org/wiki/Mendocino_and_Headlands_Historic_District"
+  }
+ ]
 }

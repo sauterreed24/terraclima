@@ -1,30 +1,30 @@
 {
  "id": "avalon-ca",
  "group": "usa-7",
- "draft": {
-  "mechanism": "Channel Island maritime mediterranean pocket, sheltered leeward cove",
-  "wikipedia": "https://en.wikipedia.org/wiki/Avalon,_California",
-  "climateBasis": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 43 m above the site elevation. Owner check (round 16): the grid cell averages about 52 m against the town's published 9 m (the cell takes in hillside), and the only long-record station, Catalina airport, stands at 477 m on the island's ridge, so nothing local checks the grid. Treat it as an estimate for the harbor.",
-  "todo": "Writer fills every TODO; delete this draft block when done."
- },
  "place": {
   "id": "avalon-ca",
   "tier": "A",
   "country": "USA",
   "region": "California",
-  "municipality": "TODO",
+  "municipality": "Avalon",
   "name": "Avalon (Santa Catalina Island)",
   "lat": 33.3408,
   "lon": -118.3278,
   "elevationM": 9,
-  "reliefContext": "TODO",
-  "biome": "TODO",
-  "koppen": "TODO (computed class is checked by npm run sanity)",
-  "archetypes": [],
-  "drivers": [],
-  "summaryShort": "TODO",
-  "summaryImmersive": "TODO",
-  "whyDistinct": "TODO",
+  "reliefContext": "Avalon fills the mouth of Avalon Canyon on Santa Catalina Island, at an elevation of 9 m on the side of the island that faces the mainland. Behind it the island’s spine rises to 639 m at Mount Orizaba, and Catalina Airport sits on the ridge at an elevation of 488 m, about 11 km northwest of town.",
+  "biome": "Coastal sage scrub and chaparral, with island oak–ironwood woodland and grassland, on a Channel Island with about 400 native plant species",
+  "koppen": "BSk",
+  "archetypes": [
+   "cool-summer-maritime",
+   "mediterranean-pocket"
+  ],
+  "drivers": [
+   "marine-layer",
+   "aspect-slope"
+  ],
+  "summaryShort": "Catalina’s only city, a near car-free harbor town where the gridded record puts winter nights near 10 °C and summer afternoons near 21 °C, unchecked by any local station.",
+  "summaryImmersive": "Summer mornings on Avalon Bay often start under high fog that burns off by afternoon, leaving the moorings bright and the dry scrub on the canyon walls in full light. Avalon, home to 3,460 people (2020), fills the mouth of Avalon Canyon on Santa Catalina Island, with the round Catalina Casino at the north end of the harbor and the Cabrillo Mole, where the passenger boats land, at the south end. The ocean sets the terms: the gridded record gives winter nights near 10 °C, summer afternoons near 21 °C, no frost in an average year, and only about 255 mm of rain, most of it between November and March. Most residents drive golf-cart-sized autoettes because permits for full-size cars are scarce, and fresh water comes from a small reservoir and desalination plants. The calm coves and narrow streets come with limits: every trip, delivery and drought is shaped by the channel.",
+  "whyDistinct": "Avalon is a town at sea level on a dry island, and the water around Catalina holds its temperatures in a narrow band: on the grid the coldest months still average nights near 10 °C, and the day–night swing is only about 4–6 °C. Climb the ridge and that changes. Catalina Airport, at an elevation of 488 m, has a mean January minimum of 8.7 °C and a mean July maximum of 25.6 °C (1981–2010), so the interior is warmer by day in summer and cooler on winter nights than the harbor grid. The bay’s shelter is inferred from its mainland-facing position; no local measurement of it exists. Rain is the scarce thing: about 255 mm a year, almost none from May to September.",
   "climate": {
    "tempHighC": [
     16.8,
@@ -71,128 +71,680 @@
    "annualPrecipMm": 254.2,
    "frostFreeDays": 365,
    "gdd10": 2302,
-   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "hardinessZone": "10b/11a",
    "diurnalSummerC": 4.5,
    "diurnalWinterC": 6.3
   },
   "soil": {
-   "texture": "TODO",
-   "drainage": "TODO",
+   "texture": "Shallow clay loam over andesite and other volcanic rock on the hillsides (Purser-type soils)",
+   "drainage": "moderate",
    "phRange": [
-    0,
-    0
+    6.5,
+    7.0
    ],
-   "waterHolding": "TODO",
-   "notes": "TODO"
+   "waterHolding": "low",
+   "notes": "The Purser series, mapped on Catalina’s hillsides and mountain slopes at elevations of about 30–472 m, is a moderately well drained clay loam formed from andesite and volcanic rock, with hard bedrock about 38 cm down in its typical pedon. Its published typical pedon reads pH 6.5 at the surface and 7.0 below; that pair is used as the range here. That Purser soils underlie Avalon’s own slopes, and that their thin profile holds little water, are the editor’s inferences from the series description and the island’s Miocene volcanic bedrock, not a site survey; the town’s canyon floor is built over."
   },
   "growability": {
-   "score": 0,
-   "hardinessZone": "TODO",
-   "growsWell": [],
-   "tricky": [],
-   "orchard": "TODO",
-   "homeGarden": "TODO"
+   "score": 64,
+   "hardinessZone": "10b/11a",
+   "growsWell": [
+    "Avocado",
+    "Persimmon",
+    "Pomegranate",
+    "Feijoa (pineapple guava)",
+    "Guava",
+    "Catalina ironwood",
+    "St. Catherine’s lace"
+   ],
+   "tricky": [
+    "Citrus (UC Master Gardeners leave it off their list because of the Asian citrus psyllid)",
+    "Apples needing winter chill",
+    "Peaches needing winter chill",
+    "Jackfruit and other tropical fruit",
+    "Thirsty lawns and vegetable beds in rationing years"
+   ],
+   "orchard": "University of California advisers suggest avocado, persimmon, pomegranate, feijoa and guava for coastal Southern California; low-chill apples and peaches set fruit but are often insipid, and truly tropical fruit cannot take the coastal cold.",
+   "homeGarden": "Frost is absent in an average year, but rain is scarce and island water is rationed in drought, so drought-tolerant natives such as those shown at the Wrigley Memorial and Botanical Gardens suit the shallow, rocky hillside soils better than thirsty beds."
   },
   "risks": {
    "wildfire": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The May 2007 Island Fire burned about 19 km² just outside the city limits; firefighters brought over by hovercraft and helicopter held it, though one home and six commercial buildings were destroyed."
    },
    "flood": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "mixed",
+    "note": "No town flood record was found; the Pleasure Pier gauge’s heaviest 24-hour rain, 1909–1988, was 171 mm on 22 October 1941, and runoff from Avalon Canyon drains through town."
    },
    "drought": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "high",
+    "trend": "worsening",
+    "note": "Southern California Edison, the island’s water supplier, imposed Stage 3 rationing on 6 September 2016, when its reservoir stood near 13% of capacity, and customers were asked to cut use by 40–50%."
    },
    "extremeHeat": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The harbor grid averages fewer than one day a year above 35 °C, but the ridge-top airport reached 41 °C on 6 July 2018."
    },
    "extremeCold": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "very-low",
+    "trend": "stable",
+    "note": "No frost in an average year on the grid; the Pleasure Pier gauge’s lowest reading in 1909–1988 was −2 °C, on 2 January 1973."
    },
    "smoke": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "worsening",
+    "note": "No smoke record for Avalon was found; island wildfires such as the 2007 fire and mainland fires are the likely sources, an editor’s estimate."
    },
    "storm": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "In August 2014 surge and waves from Hurricane Marie drove sand, water and rocks of about 1,400 kg into a Catalina boatyard and destroyed two piers at island camps."
    },
    "landslide": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Rockslides have damaged a building and closed Pebbly Beach Road between town and the ferry mole, and the city has had to fill storm-damaged voids in the revetment that carries the road."
    },
    "coastal": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Avalon’s sea-level-rise vulnerability assessment projects that the beaches below the seawalls in Avalon Bay and Descanso Bay would be submerged at high tide with seas about 1.2 m higher; a storm surge has already collapsed part of the South Beach seawall."
    }
   },
-  "nearbyContrasts": [],
+  "nearbyContrasts": [
+   {
+    "label": "Catalina Airport (Airport in the Sky)",
+    "note": "On the island’s ridge about 11 km northwest, at an elevation of 488 m: its 1981–2010 record gives a mean July maximum of 25.6 °C and a mean January minimum of 8.7 °C, with about 12.5 days a year at or above 32 °C and a trace of snowfall, about 1 cm a year on average."
+   },
+   {
+    "label": "Two Harbors",
+    "note": "The island’s second village, about 19 km northwest on the narrow isthmus, where Isthmus Cove on the leeward side and Catalina Harbor on the windward side almost cut off the West End; no climate record was checked for it."
+   },
+   {
+    "placeId": "santa-barbara-ca",
+    "label": "Santa Barbara, CA",
+    "note": "A mainland mediterranean coast about 175 km northwest: the atlas record gives it a mean August maximum of 25.3 °C, a mean winter minimum of 8.3 °C and about 515 mm of rain a year, against 22.3 °C, 10.4 °C and about 255 mm at Avalon."
+   }
+  ],
   "scores": {
-   "hiddenGem": 0,
-   "microclimateUniqueness": 0,
-   "comfort": 0,
-   "resilience": 0,
-   "growability": 0,
-   "tradeoff": 0
+   "hiddenGem": 24,
+   "microclimateUniqueness": 78,
+   "comfort": 86,
+   "resilience": 40,
+   "growability": 64,
+   "tradeoff": 66
   },
-  "settlementsWithinZone": [],
-  "thingsToDo": [],
+  "settlementsWithinZone": [
+   {
+    "name": "Avalon",
+    "role": "hub",
+    "population": "3,460 (2020)",
+    "note": "Incorporated as a city on 26 June 1913; the only city on the Channel Islands and the southernmost in Los Angeles County."
+   },
+   {
+    "name": "Two Harbors",
+    "role": "village",
+    "note": "A small resort village on the isthmus, reached seasonally by ferry from Avalon, with one hotel, one restaurant, a general store and a large campground."
+   },
+   {
+    "name": "Middle Ranch",
+    "role": "ranching",
+    "note": "One of the small interior settlements, with Rancho Escondido, that make up the island’s scattered population outside the two harbors."
+   },
+   {
+    "name": "Pebbly Beach",
+    "role": "waypoint",
+    "note": "The industrial edge south of Avalon Bay, with the heliport, seaplane base and the generating plant that supplies the town’s power."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Tour the Catalina Casino",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Opened on 29 May 1929 on Sugarloaf Point, a ballroom and movie theater in Art Deco and Mediterranean Revival style; despite the name it has never been a gambling hall."
+   },
+   {
+    "label": "Dive or snorkel the Avalon Underwater Dive Park",
+    "kind": "water",
+    "season": "year-round",
+    "note": "At Casino Point, the first non-profit underwater park in the United States, known for bright orange garibaldi."
+   },
+   {
+    "label": "Snorkel or ride a glass-bottom boat at Lovers Cove",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "A marine reserve on the south side of town, used by snorkelers and the classic glass-bottom boat tours."
+   },
+   {
+    "label": "Walk to the Wrigley Memorial and Botanical Gardens",
+    "kind": "nature",
+    "season": "spring",
+    "note": "At the far inland end of town; the gardens emphasize Catalina’s endemic plants, and the memorial is built of island materials, including tile made on the island from 1927 to 1937."
+   },
+   {
+    "label": "Start the Trans-Catalina Trail",
+    "kind": "trail",
+    "season": "spring",
+    "note": "Its eastern trailhead is in Avalon; the official route runs 62 km to Parson’s Landing and back to Two Harbors, usually in 2–5 days, with camping by Conservancy permit."
+   },
+   {
+    "label": "Take an interior tour of Conservancy land",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "Jeep and bus tours enter the interior managed by the Catalina Island Conservancy, home to the island fox and a bison herd now left to dwindle."
+   }
+  ],
   "liveSignals": {
-   "costPressure": 0,
-   "accessFriction": 0,
-   "note": "TODO",
-   "sources": []
+   "costPressure": 85,
+   "accessFriction": 85,
+   "note": "At the 2020 census 37.7% of Avalon’s 2,195 housing units stood vacant and 70.8% of occupied homes were rented; residents need a scarce city permit for a full-size car, and everyone arrives by ferry, helicopter or small plane.",
+   "sources": [
+    {
+     "label": "Wikipedia — Avalon, California (2020 census housing, transport and vehicle permits)",
+     "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+    },
+    {
+     "label": "Wikipedia — Catalina Airport (location and use)",
+     "url": "https://en.wikipedia.org/wiki/Catalina_Airport"
+    }
+   ]
   },
-  "relocationFit": [],
-  "travelFit": [],
-  "whoWouldLove": "TODO",
-  "whoMightNot": "TODO",
+  "relocationFit": [
+   "mild year-round weather",
+   "car-light island life",
+   "marine and tourism work",
+   "small-town community"
+  ],
+  "travelFit": [
+   "snorkeling and diving",
+   "harbor-town walking",
+   "island hiking",
+   "Art Deco history",
+   "winter escape"
+  ],
+  "whoWouldLove": "People who want mild weather in every month, walkable streets and the sea at the door: divers, snorkelers, boaters, hikers bound for the Trans-Catalina Trail, and anyone content in a small town that lives on visitors.",
+  "whoMightNot": "Anyone who needs a car, cheap housing or quick trips to the mainland; gardeners who want summer heat and plentiful water; and those who dislike crowded ferry days or water rationing in droughts.",
   "confidence": "moderate"
  },
  "experience": {
-  "feel": "TODO",
+  "feel": "Soft, salty air that barely changes through the year: nights near 10 °C in winter and near 17 °C in summer, afternoons between about 17 and 22 °C, and canyon hills that green only after winter rain.",
   "seasons": {
-   "winter": "TODO",
-   "spring": "TODO",
-   "summer": "TODO",
-   "autumn": "TODO"
+   "winter": "Winter brings most of the year’s rain, about 160 mm from December to February, in a few storms that green the canyon slopes; between them afternoons sit near 17 °C and nights near 10 °C, because the surrounding ocean never cools far.",
+   "spring": "Spring stays cool, with afternoons near 17 °C and nights near 12 °C; the island scrub flowers as the rains end, and from April the marine layer of the Catalina eddy season can keep low cloud over the bay into the day.",
+   "summer": "Summer is almost rainless, about 5 mm from June to August; mornings can start under high fog that usually burns off by afternoon, and the sea keeps afternoons near 21 °C and nights near 17 °C while the ridge runs warmer.",
+   "autumn": "Autumn is the warm season on the water: September, the warmest month in the record, averages afternoons near 22 °C, and nights stay near 15 °C until the rains return in October and November."
   },
-  "travelerFit": "TODO",
-  "residentFit": "TODO",
-  "texture": "TODO"
+  "travelerFit": "Clear coves for snorkeling and diving, the Art Deco Casino and its tilework, gardens of island plants, and trailheads into the Conservancy interior, all within walking distance of the ferry landing.",
+  "residentFit": "A small working town of 3,460 (2020) where many jobs serve visitors, children attend one K–12 campus, and daily life runs on foot, by autoette and by ferry timetable.",
+  "texture": "The mildness is real, but island life has costs: most goods and every trip cross the channel, housing is scarce and largely rented, water was rationed hard in the 2016 drought, and day-trippers crowd the waterfront."
  },
  "profile": {
-  "citations": [],
-  "confidenceNotes": "TODO",
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record, grid only)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "USDA ARS 2023 Plant Hardiness Zone Map, Southern California state map",
+    "kind": "usda",
+    "note": "Read from the map image: Catalina’s southeast end shows a mix of 10b and 11a, with 11a on the lower slopes.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+   },
+   {
+    "label": "Wikipedia — Avalon, California (history, Pleasure Pier gauge 1909–1988, 2020 census, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+   },
+   {
+    "label": "Wikipedia — Santa Catalina Island (Tongva history, Catalina Airport climate 1981–2010, flora, Conservancy)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)"
+   },
+   {
+    "label": "Wikipedia — Catalina eddy",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Catalina_eddy"
+   },
+   {
+    "label": "Wikipedia — Catalina Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Catalina_Airport"
+   },
+   {
+    "label": "Wikipedia — Catalina Casino",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Catalina_Casino"
+   },
+   {
+    "label": "Wikipedia — Trans-Catalina Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Trans-Catalina_Trail"
+   },
+   {
+    "label": "EPA — What Climate Change Means for California (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+   },
+   {
+    "label": "USDA NRCS Official Series Description — Purser series (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PURSER.html"
+   },
+   {
+    "label": "Southern California Edison, Catalina water system drought application (2017, search result)",
+    "kind": "other",
+    "note": "Stage 3 rationing from 6 September 2016; reservoir near 13% of capacity on 8 September 2016.",
+    "url": "https://www.usbr.gov/drought/docs/apps/2017/planning/F009-SOUTHERN-CALIFORNIA-EDSION%20CATALINA-WATER-SYSTEM.pdf"
+   },
+   {
+    "label": "The Log — Avalon sea level rise vulnerability assessment report released (search result)",
+    "kind": "other",
+    "note": "Beaches below the Avalon Bay and Descanso Bay seawalls submerged at high tide with about 1.2 m of rise.",
+    "url": "https://www.thelog.com/local/avalon-sea-level-rise-vulnerability-assessment-report-released/"
+   }
+  ],
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate, not checked against a station: no long-record station lies within 15 km and 100 m of elevation. The grid cell averages about 52 m against the town’s published 9 m because it takes in hillside, and the only long-record station, Catalina Airport, stands at 488 m on the ridge, so treat the figures as an estimate for the harbor. Station figures quoted are named with their periods. The hardiness zone was read from the 2023 state map image, where the town’s cells mix 10b and 11a. Soil is matched from a series description, risk levels and scores are editorial, and the bay’s shelter is inferred, not measured.",
   "climateChange": {
-   "outlook2050": "TODO",
-   "outlook2100": "TODO",
-   "keyShifts": [],
-   "resilienceNote": "TODO"
+   "outlook2050": "EPA expects California to keep warming, with longer periods without rain making droughts more severe and wildfires more frequent and extensive; for Avalon that means more pressure on a small water supply. On the grid, 1996–2025 summer afternoons already average about 1.1 °C warmer, and rain about 18% lower, than the 1991–2020 normal.",
+   "outlook2100": "EPA expects sea level to rise about 0.3–1.2 m over the next century; the town’s own assessment finds that seas about 1.2 m higher would submerge the beaches below the Avalon Bay and Descanso Bay seawalls at high tide. Whether the summer marine layer thins is unresolved.",
+   "keyShifts": [
+    {
+     "variable": "Drought and water supply",
+     "direction": "up",
+     "note": "EPA expects longer dry periods; the island already rationed water hard in 2016."
+    },
+    {
+     "variable": "Sea level and waterfront flooding",
+     "direction": "up",
+     "note": "About 0.3–1.2 m of rise expected over the next century, per EPA."
+    },
+    {
+     "variable": "Wildfire on island slopes",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase wildfire severity, frequency and extent."
+    },
+    {
+     "variable": "Summer marine layer",
+     "direction": "mixed",
+     "note": "No projection for the Catalina eddy was found; treated as uncertain."
+    }
+   ],
+   "resilienceNote": "The ocean keeps heat and frost extremes rare, but the town’s weaknesses are supply lines: water from one reservoir and desalination, goods and people by boat, and a waterfront built against seawalls."
   },
-  "deepSections": []
+  "deepSections": [
+   {
+    "id": "one-grid-two-gauges",
+    "title": "One grid, two gauges, and a gap between them",
+    "paragraphs": [
+     "Avalon’s figures in this atlas come from a 1 km climate grid, and nothing local checks it. A cooperative weather gauge stood on the Avalon Pleasure Pier from 1909 through 1988; it recorded a mean January maximum of 18.1 °C and minimum of 9.6 °C, a mean August maximum of 24.1 °C and minimum of 17.8 °C, about 300 mm of rain a year on 34 days, and a lowest reading of −2 °C on 2 January 1973. Those are older figures from a different period, not a check on the grid.",
+     "The record that continues is on the ridge. Catalina Airport, at an elevation of 488 m, reported a mean January minimum of 8.7 °C and a mean July maximum of 25.6 °C over 1981–2010, about 12.5 days a year at or above 32 °C, and its all-time high of 41 °C on 6 July 2018. Snowfall there averages about 1 cm a year, and 7.6 cm fell in January 1949. The harbor sits below all of this, with the sea on one side."
+    ]
+   },
+   {
+    "id": "water-on-a-dry-island",
+    "title": "Water on a dry island",
+    "paragraphs": [
+     "Rain on the grid averages about 255 mm a year, and the longest dry spell in an average year lasts about 152 days. Southern California Edison supplies the island’s water from the Middle Ranch Reservoir, groundwater and two seawater desalination plants, the second of which entered service in April 2016. In a wet run of years the reservoir carries the town; in a long drought it does not.",
+     "The drought that brought rationing from 2013 showed the limit. Edison activated Stage 3 rationing on 6 September 2016, when the reservoir held about 13% of its capacity, and customers were asked to cut use by 40–50%. Stage 1 returned in July 2022 after the reservoir fell below about 740,000 m³. For residents, water is a ration in hard years, not a utility taken for granted, and gardens follow."
+    ]
+   },
+   {
+    "id": "fire-swell-and-rock",
+    "title": "Fire, swell and rock: the hazards that have struck",
+    "paragraphs": [
+     "Fire is the hazard with the clearest record. The Island Fire of May 2007 burned about 19 km² just outside the city limits; more than 200 firefighters were brought across by Marine Corps hovercraft and helicopter, and one home and six commercial buildings were lost. In May 2011 another fire near the Isthmus Yacht Club burned about 47 ha before it was put out the next day.",
+     "The sea and the slopes come next. In August 2014 surge and waves from Hurricane Marie drove sand, water and large rocks into a Catalina boatyard and destroyed two piers at island camps. Rockslides have damaged a building and closed Pebbly Beach Road, and storm surge has collapsed part of the South Beach seawall, while the city’s assessment finds that seas about 1.2 m higher would drown the beaches below its seawalls at high tide."
+    ]
+   },
+   {
+    "id": "a-town-built-for-small-cars",
+    "title": "A town built for small cars and boats",
+    "paragraphs": [
+     "Avalon limits cars as a matter of law. Most residents drive autoettes, small gasoline or electric vehicles under 140 cm wide, 300 cm long and 820 kg; a household may hold one permit, and only one new permit is issued for every two that lapse or are surrendered. There is no regular car ferry, and an on-demand van service, City of Avalon Seaside Transit, runs within the city from 7 am to 9 pm.",
+     "Getting off the island means a boat or an aircraft. High-speed passenger boats run daily to San Pedro, Long Beach, Dana Point and Newport Beach; helicopters land at Pebbly Beach, south of the bay; and small planes use Catalina Airport, about 11 km northwest on the ridge. The schools belong to the Long Beach Unified School District, and visiting teams must cross by boat to play."
+    ]
+   }
+  ]
  },
  "history": {
-  "history": [],
-  "deepTitle": "TODO",
-  "deep": []
+  "history": [
+   "The Tongva lived on the island they called Pimu, and archaeological evidence of people on Catalina reaches back to about 7000 BC. Their largest villages stood at the Isthmus, at present-day Avalon, at Shark or Little Harbor and at Emerald Bay, and they quarried the island’s soapstone for cooking vessels traded along the coast, crossing from the mainland in plank boats called ti’at. Disease brought by the Spanish and forced removal to the missions and ranches had emptied the island of its native people by the 1830s.",
+   "Juan Rodríguez Cabrillo claimed the island for Spain in 1542, and Sebastián Vizcaíno renamed it for Saint Catherine in 1602. In 1846 the Mexican governor Pío Pico granted it to Thomas M. Robbins, and by 1864 it belonged entirely to James Lick. In the 1860s Augustus William Timms ran sheep and ferried pleasure seekers to the bay, then called Timms’s Landing. George Shatto bought the island in 1887, built the first hotel and pier, and his sister-in-law Etta Whitney named the town after the island of Tennyson’s Idylls of the King.",
+   "The sons of Phineas Banning bought the island in 1891 and built Avalon into a resort; the city incorporated on 26 June 1913, and a fire on 29 November 1915 burned half its buildings. William Wrigley Jr. took control in 1919, opened the Casino in 1929, and brought the Chicago Cubs for spring training from 1921 to 1951, except the war years. In 1975 Philip K. Wrigley deeded the family’s shares to the Catalina Island Conservancy, which now stewards 88 percent of the island."
+  ],
+  "deepTitle": "Pimu to Avalon",
+  "deep": [
+   "Catalina’s isolation made it a proving ground for messages. Gold prospectors used homing pigeons to reach the mainland, and pigeons carried residents’ messages until 1899. A commercial wireless telegraph went up in Avalon in 1902 where the Chimes Tower now stands, and on 16 July 1920 the world’s first commercial radiotelephone toll circuit opened between San Pedro and Avalon. Anyone with a radio could listen in, so in 1923 two submarine cables were laid 37 km from Avalon to San Pedro.",
+   "The waterfront people walk today is largely Philip K. Wrigley’s. In 1934 he redesigned the Crescent Avenue front with decorative pavers, fountains, palms and the serpentine seawall, and the Wrigley Memorial at the inland end of town was built of island materials, including the pottery and tile made on Catalina from 1927 through 1937. During World War II the island closed to tourists, its steamships became troop transports, and the U.S. Maritime Service trained seamen in Avalon until September 1945, when it announced that training would move to ships at Long Beach.",
+   "Modern Avalon has had to repair its own foundations. Water regulators cited the city in February 2011 for sewage reaching the ocean in six spills since 2005, and that June an environmental group listed Avalon among the ten most chronically polluted beaches in the nation; the cause was a sewer system of century-old clay and metal pipe. After a cease and desist order in 2012 the city rebuilt sewer mains, and by 2014 Avalon Beach had left the list.",
+   "The island beyond town tells a conservation story. Plains bison brought over in the 1920s and 1930s for filming grew to as many as 600, but under birth control the herd no longer breeds and is expected to disappear within decades. The island fox, endemic to Catalina, fell to about 100 animals after a 1999 distemper outbreak and recovered to more than 1,570 by 2018 through captive breeding and vaccination."
+  ],
+  "why": "Avalon sits on the side of Santa Catalina Island that faces the mainland, at the mouth of a canyon opening onto a small bay. The ocean around the island holds temperatures in a narrow band: on the gridded record winter nights average near 10 °C, August afternoons near 22 °C, and frost is absent in an average year. The ridge behind town is a different climate, warmer on summer days and cooler on winter nights at the airport, at an elevation of 488 m. Rain is the scarce thing, about 255 mm a year and almost none from May to September, which is why the island has rationed water and turned to desalination."
  },
  "hero": {
-  "file": "TODO",
-  "alt": "TODO"
- }
+  "file": "Avalon Catalina Island California by Don Ramey Logan.jpg",
+  "alt": "Morning aerial photograph of Avalon on Santa Catalina Island, with the round, red-roofed Catalina Casino on the waterfront and Avalon Canyon extending inland"
+ },
+ "draftSources": [
+  {
+   "field": "place.municipality",
+   "claim": "Avalon, the only incorporated city on Santa Catalina Island",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Town elevation 9 m (GNIS, infobox)",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Mount Orizaba, island high point, 639 m",
+   "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Catalina Airport at an elevation of 488 m, coordinates 33.405 N 118.416 W (straight line about 11 km northwest of Avalon)",
+   "url": "https://en.wikipedia.org/wiki/Catalina_Airport"
+  },
+  {
+   "field": "place.biome",
+   "claim": "Chaparral, coastal sage scrub, island oak–ironwood woodland and grassland; about 400 native plant species",
+   "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)"
+  },
+  {
+   "field": "place.koppen",
+   "claim": "Avalon has a semi-arid climate (Köppen BSk); computed class from the sheet is also BSk",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Coastal high fog is common during summer, but usually burns off by the afternoon (airport climate section)",
+   "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Population 3,460 (2020); Catalina Casino at the north end of the harbor; Cabrillo Mole at the south end as the main dock for cross-channel passenger boats",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Autoettes are the main transport; permits for full-size vehicles very difficult to get",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Catalina has two desalination plants (search result)",
+   "url": "https://abc7.com/post/catalina-island-drought-water-conservancy/11963003/"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Catalina Airport 1981–2010: January mean minimum 8.7 °C, July mean maximum 25.6 °C",
+   "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)"
+  },
+  {
+   "field": "place.climate.hardinessZone",
+   "claim": "2023 USDA map shows the southeast end of Catalina as a mix of 10b and 11a (read from the state map image; town cells mixed)",
+   "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+  },
+  {
+   "field": "place.soil",
+   "claim": "Purser series: moderately well drained, formed in andesite and volcanic rock residuum; clay loam; Catalina hillsides and mountain slopes about 30–472 m; bedrock about 15 in (about 38 cm); pH 6.5 surface, 7.0 below (search result)",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PURSER.html"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Miocene volcanic rocks (andesite, dacite) and a quartz diorite pluton form most of the southeastern half of the island (search result)",
+   "url": "https://pubs.usgs.gov/bul/1071b/report.pdf"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "UC Master Gardeners suggest avocado, persimmon, pomegranate, feijoa and guava instead of citrus; citrus left off because of the Asian citrus psyllid (search result)",
+   "url": "https://ucanr.edu/site/alternatives-citrus-fight-against-acp-hlb/fruit-trees-what-plant"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Low-chill apples and peaches often insipid; tropical fruit such as jackfruit cannot handle coastal California cold (search result)",
+   "url": "https://ucanr.edu/blog/topics-subtropics/article/fruit-and-nut-trees-coastal-california"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Endemics include Santa Catalina Island ironwood and St. Catherine’s lace; Wrigley Memorial & Botanical Gardens emphasize endemic plants",
+   "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)"
+  },
+  {
+   "field": "place.risks.wildfire.note",
+   "claim": "May 2007 Island Fire burned 4,750 acres (19.2 km²) just outside city limits; over 200 firefighting recruits by hovercraft and helicopter; one residence and six commercial structures destroyed",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "place.risks.flood.note",
+   "claim": "Pleasure Pier gauge 1909–1988; most rain in 24 hours 6.75 in (171 mm) on 22 October 1941",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "place.risks.drought.note",
+   "claim": "Stage 3 rationing activated 6 September 2016; reservoir about 13% of capacity on 8 September 2016 (search result)",
+   "url": "https://www.usbr.gov/drought/docs/apps/2017/planning/F009-SOUTHERN-CALIFORNIA-EDSION%20CATALINA-WATER-SYSTEM.pdf"
+  },
+  {
+   "field": "place.risks.drought.note",
+   "claim": "Customers asked to cut water use by 40–50% (search result)",
+   "url": "https://abc7.com/post/catalina-island-drought-water-conservancy/11963003/"
+  },
+  {
+   "field": "place.risks.extremeHeat.note",
+   "claim": "Airport record high 105 °F (41 °C) on 6 July 2018",
+   "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)"
+  },
+  {
+   "field": "place.risks.extremeCold.note",
+   "claim": "Pleasure Pier lowest recorded temperature 29 °F (−2 °C) on 2 January 1973",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "place.risks.storm.note",
+   "claim": "Hurricane Marie (August 2014): sand, water and 3,000-pound (about 1,400 kg) rocks into a boatyard; two piers at satellite camps destroyed (search result)",
+   "url": "https://www.scientificamerican.com/article/catalina-island-in-california-suffers-damage-from-hurricane-marie/"
+  },
+  {
+   "field": "place.risks.landslide.note",
+   "claim": "Rock slide damaged a building; city closed Pebbly Beach Road from the Catherine Hotel to the ferry port, the Mole (search result)",
+   "url": "https://laist.com/news/rock-slide-damages-building-on-cata"
+  },
+  {
+   "field": "place.risks.landslide.note",
+   "claim": "City proposed to stabilize 46 storm-caused voids in the rock revetment supporting Pebbly Beach Road (search result)",
+   "url": "https://documents.coastal.ca.gov/reports/2022/2/W13a/W13a-2-2022-report.pdf"
+  },
+  {
+   "field": "place.risks.coastal.note",
+   "claim": "Beaches below the seawalls in Avalon Bay and Descanso Bay submerged at high tide with 4 ft (about 1.2 m) of sea-level rise (search result)",
+   "url": "https://www.thelog.com/local/avalon-sea-level-rise-vulnerability-assessment-report-released/"
+  },
+  {
+   "field": "place.risks.coastal.note",
+   "claim": "South Beach seawall gave way due to storm surge (search result)",
+   "url": "https://www.thelog.com/local/avalon-city-council-releases-emergency-funds-to-stabilize-collapsed-seawall/"
+  },
+  {
+   "field": "place.nearbyContrasts[0]",
+   "claim": "Airport 1981–2010: 12.5 days at or above 90 °F (32 °C); snowfall averages 0.4 in (about 1 cm) a year",
+   "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)"
+  },
+  {
+   "field": "place.nearbyContrasts[1]",
+   "claim": "Two Harbors at 33.44 N 118.498 W (straight line about 19 km northwest); Isthmus Cove leeward (northern), Catalina Harbor windward (southern), almost cutting off the West End",
+   "url": "https://en.wikipedia.org/wiki/Two_Harbors,_California"
+  },
+  {
+   "field": "place.nearbyContrasts[2]",
+   "claim": "Santa Barbara figures from the atlas datasheet for santa-barbara-ca: August high 25.3 °C, winter low 8.3 °C, 513 mm; straight line about 174 km at 314°",
+   "url": "https://en.wikipedia.org/wiki/Santa_Barbara,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone[0]",
+   "claim": "Incorporated 26 June 1913; only incorporated city on the Channel Islands; southernmost city in Los Angeles County",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone[1]",
+   "claim": "Two Harbors: one restaurant, one hotel, one general store, large campground; seasonal ferry from Avalon",
+   "url": "https://en.wikipedia.org/wiki/Two_Harbors,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone[2]",
+   "claim": "Smaller settlements of Rancho Escondido and Middle Ranch",
+   "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)"
+  },
+  {
+   "field": "place.settlementsWithinZone[3]",
+   "claim": "Pebbly Beach: industrial area south of the bay with the seaplane base, heliport and generating station that powers Avalon",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "place.thingsToDo[0]",
+   "claim": "Casino opened 29 May 1929 on the former Sugarloaf Point; ballroom and movie theater; Art Deco and Mediterranean Revival; never a gambling facility",
+   "url": "https://en.wikipedia.org/wiki/Catalina_Casino"
+  },
+  {
+   "field": "place.thingsToDo[1]",
+   "claim": "Avalon Underwater Dive Park at Casino Point, first non-profit underwater park in the United States; garibaldi",
+   "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)"
+  },
+  {
+   "field": "place.thingsToDo[2]",
+   "claim": "Lovers Cove dive park, a marine reserve used by snorkelers and glass-bottom boat tours, south of the bay",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "place.thingsToDo[3]",
+   "claim": "Wrigley Memorial and Botanical Gardens at the farthest end of town away from the bay; native island materials including pottery and tile made 1927–1937",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "place.thingsToDo[4]",
+   "claim": "Trans-Catalina Trail: eastern trailhead in Avalon; 38.5 mi (62 km); 2–5 days; camping by Conservancy permit",
+   "url": "https://en.wikipedia.org/wiki/Trans-Catalina_Trail"
+  },
+  {
+   "field": "place.thingsToDo[5]",
+   "claim": "Jeep and bus tours of the Conservancy interior; bison herd no longer reproducing as of 2025; island fox",
+   "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "2020 census: 2,195 housing units, 37.7% vacant, 70.8% of occupied units rented",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "experience.seasons.spring",
+   "claim": "Catalina eddies occur mainly April to September with a peak in June, bringing June Gloom",
+   "url": "https://en.wikipedia.org/wiki/Catalina_eddy"
+  },
+  {
+   "field": "experience.residentFit",
+   "claim": "Avalon Schools: one campus for elementary, middle and high school",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "experience.texture",
+   "claim": "Stage 3 rationing in September 2016 (search result)",
+   "url": "https://www.usbr.gov/drought/docs/apps/2017/planning/F009-SOUTHERN-CALIFORNIA-EDSION%20CATALINA-WATER-SYSTEM.pdf"
+  },
+  {
+   "field": "profile.climateChange",
+   "claim": "California likely to see longer dry periods, more severe droughts, more wildfire; sea level likely to rise 1–4 ft (about 0.3–1.2 m) in the next century",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+  },
+  {
+   "field": "profile.deepSections[0]",
+   "claim": "Pleasure Pier gauge 1909–1988: January 18.1/9.6 °C, August 24.1/17.8 °C, 11.88 in (about 300 mm) on 34 days",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "profile.deepSections[0]",
+   "claim": "Airport snowfall 0.4 in (about 1 cm) a year; 3.0 in (7.6 cm) in January 1949",
+   "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)"
+  },
+  {
+   "field": "profile.deepSections[1]",
+   "claim": "Desal Plant #2 placed into service April 2016; Middle Ranch Reservoir (search result)",
+   "url": "https://www.usbr.gov/drought/docs/apps/2017/planning/F009-SOUTHERN-CALIFORNIA-EDSION%20CATALINA-WATER-SYSTEM.pdf"
+  },
+  {
+   "field": "profile.deepSections[1]",
+   "claim": "Stage 1 since July 2022 after the reservoir fell below 600 acre-feet (about 740,000 m³) (search result)",
+   "url": "https://sce.com/catalina"
+  },
+  {
+   "field": "profile.deepSections[2]",
+   "claim": "May 2011 fire near the Isthmus Yacht Club burned 117 acres (about 47 ha), extinguished the next day",
+   "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)"
+  },
+  {
+   "field": "profile.deepSections[3]",
+   "claim": "Autoette limits under 55 in (140 cm) wide, 120 in (300 cm) long, 1,800 lb (820 kg); one permit per household; one new permit per two lapsed; COAST on-demand service 7 am to 9 pm",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "profile.deepSections[3]",
+   "claim": "Daily boats to San Pedro, Long Beach, Dana Point and Newport Beach; Pebbly Beach Heliport; Long Beach Unified schools; visiting teams travel by boat",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "history.history[0]",
+   "claim": "Tongva name Pimu; evidence from 7000 BC; villages at the Isthmus, Avalon, Shark/Little Harbor, Emerald Bay; soapstone; ti’at plank boats; removed by the 1830s",
+   "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "Cabrillo 1542; Vizcaíno 1602; Pío Pico grant to Thomas M. Robbins 1846; Lick by 1864",
+   "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "Timms’s Landing in the 1860s; Shatto 1887; Etta Whitney named Avalon after Idylls of the King",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "history.history[2]",
+   "claim": "Bannings 1891; fire 29 November 1915; Wrigley 1919; Casino 1929; Cubs 1921–1951; Conservancy 1975 stewarding 88 percent",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "history.deep[0]",
+   "claim": "Pigeons until 1899; wireless telegraph 1902 at the Chimes Tower site; radiotelephone 16 July 1920; two submarine cables 23 mi (37 km) in 1923",
+   "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)"
+  },
+  {
+   "field": "history.deep[1]",
+   "claim": "Philip K. Wrigley redesign in 1934; Wrigley Memorial of native materials incl. pottery and tile 1927–1937; Maritime Service announced 19 September 1945 that training would move to three ships at Long Beach",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "history.deep[2]",
+   "claim": "Sewage spills since 2005 cited February 2011; NRDC list June 2011; cease and desist 2012; off the list by 2014",
+   "url": "https://en.wikipedia.org/wiki/Avalon,_California"
+  },
+  {
+   "field": "history.deep[3]",
+   "claim": "Bison brought in the 1920s–1930s for a movie, up to 600; island fox fell to about 100 in 1999 and recovered to more than 1,570 by 2018",
+   "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)"
+  },
+  {
+   "field": "hero",
+   "claim": "Commons file, CC BY-SA 4.0, by Don Ramey Logan; description names Avalon on Santa Catalina Island",
+   "url": "https://commons.wikimedia.org/wiki/File:Avalon_Catalina_Island_California_by_Don_Ramey_Logan.jpg"
+  },
+  {
+   "field": "profile.deepSections[1]",
+   "claim": "Stage 1 activated June 2013; reasons included depleting groundwater (search result)",
+   "url": "https://www.usbr.gov/drought/docs/apps/2017/planning/F009-SOUTHERN-CALIFORNIA-EDSION%20CATALINA-WATER-SYSTEM.pdf"
+  }
+ ]
 }
