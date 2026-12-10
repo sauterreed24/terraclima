@@ -44,10 +44,12 @@ const hasFields = (place: Place) => place.citations !== undefined;
 /** Hand a loaded group's experience copy and In depth chapter text to search. */
 function indexChapters(data: GroupData): void {
   for (const [id, fields] of Object.entries(data)) {
+    const notes = fields.placeNotes;
     addDeferredSearchProse(
       id,
       experienceSearchParts(fields.experience),
       (fields.deepSections ?? []).map(sec => `${sec.title} ${sec.paragraphs.join(" ")}`),
+      notes ? { settlement: notes.settlementNotes, activity: notes.activityNotes, contrast: notes.contrastNotes } : undefined,
     );
   }
 }

@@ -45,6 +45,7 @@ import { LazyRouteErrorBoundary } from "./components/LazyRouteErrorBoundary";
 import { RouteLoadingFallback } from "./components/RouteLoadingFallback";
 import { resonantWindowFor } from "./lib/best-months";
 import { buildExplorerScoutBrief, type ExplorerScoutBrief } from "./lib/explorer-scout-brief";
+import { loadProfileExtras } from "./data/profile-extras/registry";
 import { buildShortlistPacketCue } from "./lib/shortlist-packet";
 import { buildShortlistReadiness } from "./lib/shortlist-readiness";
 import { buildScenarioReshuffleSummary } from "./lib/scenario-reshuffle";
@@ -1106,9 +1107,22 @@ export default function App() {
     }),
     [scenarioRankingLabel, activeDossierFitBundle],
   );
+  // The brief's field check quotes the leader's nearby-contrast or settlement note, which loads with
+  // the leader's profile file: fetch it and rebuild the brief when it lands.
+  const scoutLeaderId = ranked[0]?.place.id ?? null;
+  const [scoutNotesVersion, setScoutNotesVersion] = useState(0);
+  useEffect(() => {
+    if (!scoutLeaderId) return;
+    let live = true;
+    void loadProfileExtras({ id: scoutLeaderId }).then(ok => {
+      if (live && ok) setScoutNotesVersion(v => v + 1);
+    });
+    return () => { live = false; };
+  }, [scoutLeaderId]);
   const scoutBrief = useMemo(
     () => buildExplorerScoutBrief(ranked, scenarioRankingLabel, deferredFilters, climateScenario),
-    [ranked, scenarioRankingLabel, deferredFilters, climateScenario],
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- scoutNotesVersion: rebuild when the leader's notes arrive
+    [ranked, scenarioRankingLabel, deferredFilters, climateScenario, scoutNotesVersion],
   );
   const mapStageContext = useMemo(
     () => buildMapStageContext({

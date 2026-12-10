@@ -163,3 +163,45 @@ describe("long notes load with the profile, not on first load (round 12)", () =>
     expect(usMerged.liveSignals?.sources?.length).toBe(us.livedSourceCount);
   });
 });
+
+describe("settlement, activity and contrast notes load with the profile (round 19)", () => {
+  it("atlas places keep the lists without their notes; the full list carries the corpus files' notes", () => {
+    let settlementNotes = 0, activityNotes = 0, contrastNotes = 0;
+    PLACES.forEach((p, i) => {
+      const full = PLACES_FULL[i]!;
+      const src = JSON.parse(readFileSync(`data/corpus/places/${p.id}.json`, "utf8")).place;
+      expect(p.settlementsWithinZone?.length, p.id).toBe(src.settlementsWithinZone?.length);
+      expect(p.thingsToDo?.length, p.id).toBe(src.thingsToDo?.length);
+      expect(p.nearbyContrasts?.length, p.id).toBe(src.nearbyContrasts?.length);
+      for (const s of p.settlementsWithinZone ?? []) expect(s.note, p.id).toBeUndefined();
+      for (const a of p.thingsToDo ?? []) expect(a.note, p.id).toBeUndefined();
+      for (const c of p.nearbyContrasts ?? []) expect(c.note, p.id).toBe("");
+      expect(full.settlementsWithinZone, p.id).toEqual(src.settlementsWithinZone);
+      expect(full.thingsToDo, p.id).toEqual(src.thingsToDo);
+      expect(full.nearbyContrasts, p.id).toEqual(src.nearbyContrasts);
+      settlementNotes += (src.settlementsWithinZone ?? []).filter((s: { note?: string }) => s.note).length;
+      activityNotes += (src.thingsToDo ?? []).filter((a: { note?: string }) => a.note).length;
+      contrastNotes += (src.nearbyContrasts ?? []).filter((c: { note?: string }) => c.note).length;
+    });
+    expect(settlementNotes).toBeGreaterThan(200);
+    expect(activityNotes).toBeGreaterThan(200);
+    expect(contrastNotes).toBeGreaterThan(200);
+  });
+
+  it("the Explorer's scout brief is the same once the leader's notes have arrived", async () => {
+    const { buildExplorerScoutBrief } = await import("../explorer-scout-brief");
+    for (const profile of ALL_RANKING_PROFILES.slice(0, 6)) {
+      const a = buildExplorerScoutBrief(rankPlaces(profile, [...PLACES], NOW), profile);
+      const b = buildExplorerScoutBrief(rankPlaces(profile, [...PLACES_FULL], NOW), profile);
+      expect(values(a?.fieldCheck), profile).toEqual(values(b?.fieldCheck));
+    }
+  });
+
+  it("search finds a place by words only its notes use, once its profile file has arrived", () => {
+    const withNote = PLACES_FULL.find(p => (p.thingsToDo ?? []).some(a => (a.note ?? "").length > 40))!;
+    const word = (withNote.thingsToDo ?? []).map(a => a.note ?? "").join(" ").split(/\s+/).find(w => w.length > 9 && /^[a-z]+$/i.test(w))!;
+    const a = [...searchPlaces(PLACES, word).rankByPlace].map(([p, r]) => [p.id, r]);
+    const b = [...searchPlaces(PLACES_FULL, word).rankByPlace].map(([p, r]) => [p.id, r]);
+    expect(a, word).toEqual(b);
+  });
+});

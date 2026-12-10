@@ -1,4 +1,5 @@
 import type { Place, ScenarioId } from "../types";
+import { withProfileExtras } from "../data/profile-extras/registry";
 import { scenarioMeta } from "./climate-projection";
 import { ARCHETYPE_LABELS } from "../types";
 import { getVisitWindow } from "./best-months";
@@ -319,8 +320,12 @@ function buildScoutNextStep(
   };
 }
 
-function buildFieldCheck(leader: Place): ExplorerScoutBrief["fieldCheck"] {
-  const nearby = leader.nearbyContrasts?.find(contrast => contrast.note.trim());
+function buildFieldCheck(leaderPlace: Place): ExplorerScoutBrief["fieldCheck"] {
+  // Settlement and contrast notes load with the profile files (round 19); App prefetches the
+  // leader's file and rebuilds the brief when it arrives. Until then the brief reads the lists alone.
+  const leader = leaderPlace;
+  const noted = withProfileExtras(leaderPlace);
+  const nearby = noted.nearbyContrasts?.find(contrast => contrast.note.trim());
   if (nearby) {
     return {
       label: "Check in person",
@@ -344,7 +349,7 @@ function buildFieldCheck(leader: Place): ExplorerScoutBrief["fieldCheck"] {
     };
   }
 
-  const anchor = leader.settlementsWithinZone?.find(settlement => settlement.name.trim());
+  const anchor = noted.settlementsWithinZone?.find(settlement => settlement.name.trim());
   if (anchor) {
     return {
       label: "Check in person",

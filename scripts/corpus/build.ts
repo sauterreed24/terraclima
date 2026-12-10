@@ -120,6 +120,20 @@ function splitPlaceNotes(place: AnyJson): { atlas: AnyJson; notes: AnyJson | und
     atlas.livedSourceCount = countLivedSourceEvidence(sources);
     notes.liveSources = sources;
   }
+  // One-line notes of settlements, things to do and nearby contrasts: the lists stay (counts, chips,
+  // names for search); the notes load with the profile and join search when their group arrives.
+  if (Array.isArray(place.settlementsWithinZone) && place.settlementsWithinZone.some((s: AnyJson) => s.note !== undefined)) {
+    notes.settlementNotes = place.settlementsWithinZone.map((s: AnyJson) => s.note ?? null);
+    atlas.settlementsWithinZone = place.settlementsWithinZone.map(({ note: _note, ...rest }: AnyJson) => rest);
+  }
+  if (Array.isArray(place.thingsToDo) && place.thingsToDo.some((a: AnyJson) => a.note !== undefined)) {
+    notes.activityNotes = place.thingsToDo.map((a: AnyJson) => a.note ?? null);
+    atlas.thingsToDo = place.thingsToDo.map(({ note: _note, ...rest }: AnyJson) => rest);
+  }
+  if (Array.isArray(place.nearbyContrasts) && place.nearbyContrasts.length) {
+    notes.contrastNotes = place.nearbyContrasts.map((c: AnyJson) => c.note);
+    atlas.nearbyContrasts = place.nearbyContrasts.map((c: AnyJson) => ({ ...c, note: "" }));
+  }
   return { atlas, notes: Object.keys(notes).length ? notes : undefined };
 }
 /**
