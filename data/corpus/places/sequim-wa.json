@@ -11,21 +11,21 @@
   "lat": 48.0793,
   "lon": -123.1081,
   "elevationM": 55,
-  "reliefContext": "North-facing lee of the Olympic Range; the Bailey Range crest lies ~40 km SW and rises to ~2200 m.",
-  "biome": "Temperate coastal prairie-woodland mosaic",
+  "reliefContext": "Sequim lies on river terraces and old alluvial fans between the Dungeness River and Sequim Bay, on the Strait of Juan de Fuca shore of the Olympic Peninsula. Mount Olympus, the range’s highest summit at an elevation of 2,432 m, stands about 54 km southwest; Hurricane Ridge rises to 1,598 m about 25 km southwest.",
+  "biome": "Once an open, oak-studded prairie on gravelly, sandy soils, now farmland and housing, with Douglas-fir, western red cedar, Pacific madrone and Garry oak in the surrounding forest",
   "koppen": "Csb",
   "archetypes": [
    "rain-shadow-sanctuary",
-   "mild-winter-foothills",
-   "mediterranean-pocket"
+   "mediterranean-pocket",
+   "cool-summer-maritime"
   ],
   "drivers": [
    "rain-shadow",
    "marine-layer"
   ],
-  "summaryShort": "The famed Olympic rain shadow keeps Sequim sunny and dry while the Hoh, 65 km southwest, receives 4000 mm of rain a year.",
-  "summaryImmersive": "Sequim sits in one of the most dramatic rain shadows in North America. Pacific systems ride up the Olympic Range, shed their moisture on the windward Quinault and Hoh valleys — among the wettest places on the continent — then descend toward the Dungeness lowland warmer, drier, and already half clear. The town registers roughly 430 mm of annual precipitation, about an eighth of what falls in the Hoh valley 65 km to the southwest. Summers are cool and breezy off the Strait of Juan de Fuca. Winter mornings glitter under high pressure, with the snowy Olympics standing to the south and Mount Baker visible northeast across the strait. The light here has a distinct quality — a clean, cold-shadow brightness more common in the inland mountain West than along the Pacific.",
-  "whyDistinct": "Prevailing southwesterlies force moist marine air up the Olympic Range, condensing rain and snow on the windward slopes. The same air compresses and dries as it descends toward the Dungeness lowland, producing a narrow band — perhaps 30 km wide — of genuinely Mediterranean character on an otherwise soaking coast. The Strait of Juan de Fuca moderates temperatures in every season.",
+  "summaryShort": "Sequim, in the lee of the Olympic Mountains, gets about 425 mm of precipitation a year, about an eighth of what soaks the Hoh Rain Forest 65 km west-southwest.",
+  "summaryImmersive": "July here averages less than 10 mm of rain. On the far side of the same mountains, about 65 km west-southwest, the Hoh Rain Forest takes about 3,600 mm a year; Sequim takes about 425 mm, which is why locals call the dry pocket the “Blue Hole”. Summer afternoons reach about 21°C and nights fall to about 10°C. The Strait of Juan de Fuca is close enough that fog and cool breezes keep the air more humid than the rainfall suggests. Winter is mild but not frost-free, with afternoons near 8°C and nights near 0°C. Settlers knew the dry prairie as “the desert” before ditches from the Dungeness River reached it in the 1890s. Dairy farms followed, then lavender in the mid-1990s, and now a retirement town where almost half the residents were 65 or older in 2020. The water still comes from Olympic snow, and late-summer river flows are the constraint every newcomer inherits.",
+  "whyDistinct": "Weather fronts moving east from the Pacific are forced up a range whose highest summit, Mount Olympus, stands only about 56 km from the ocean; that lift wrings out an estimated 6,100 mm a year on Olympus and 3,600–4,300 mm in the Hoh valley. Sequim lies on the far, northeastern side, in the rain shadow the mountains cast, where the descending air has already lost most of its moisture. The Sequim 2 E station’s 1991–2020 normal is about 428 mm. The Strait of Juan de Fuca to the north supplies fog and cool breezes, so summers stay mild and the air humid. Dry summers and wet winters put the town in the warm-summer Mediterranean class (Csb); Wikipedia gives the same class to the Hoh Rain Forest, so what sets Sequim apart is how little falls, not when.",
   "climate": {
    "tempHighC": [
     7.8,
@@ -120,102 +120,116 @@
    "diurnalWinterC": 6.5
   },
   "soil": {
-   "texture": "Sandy loam to gravelly loam on glacial outwash",
-   "drainage": "good",
+   "texture": "Gravelly sandy loam with a dark surface layer over sandy, gravel-rich subsoil, on river terraces and alluvial fans (the Sequim series)",
+   "drainage": "excessive",
    "phRange": [
-    5.8,
-    6.5
+    6.1,
+    7.3
    ],
    "organicMatterPct": [
     3,
     5
    ],
-   "waterHolding": "moderate",
-   "notes": "Glaciofluvial outwash from the Dungeness River provides generally workable, well-drained soils. Irrigation from the Dungeness is historically crucial — lowland farms depend on it through the dry summer."
+   "waterHolding": "low",
+   "notes": "Most soils under the city belong to the Sequim series, which the USDA describes as very deep, somewhat excessively drained soils formed in old alluvium on river terraces and alluvial fans. It is one of the few Mollisols in western Washington: low rainfall leaches few bases, so the dark topsoil keeps a high base saturation. The series description gives near-neutral horizons (pH about 6.6–6.8 in its typical pedon); the 6.1–7.3 range here is an editor’s estimate, not a published figure, and the lavender growers’ festival site claims a higher 7.0–8.0. Test before planting. The low water-holding rating is inferred from the sandy-skeletal class, and the organic-matter range is also an editor’s estimate."
   },
   "growability": {
    "score": 78,
    "hardinessZone": "8b",
    "growsWell": [
-    "Lavender (commercially renowned)",
-    "Cool-climate grapes",
-    "Apples",
-    "Pears",
-    "Cherries (some cultivars)",
-    "Cool-season greens",
-    "Blueberries",
-    "Mediterranean herbs"
+    "Lavender, the valley’s signature crop since the mid-1990s",
+    "Mediterranean herbs on fast-draining ground",
+    "Pasture and hay under irrigation",
+    "Cool-season vegetables and greens",
+    "Berries, with summer watering"
    ],
    "tricky": [
-    "Heat-loving crops like watermelon and okra",
-    "Tomatoes (possible but slow)",
-    "Peppers (choose short-season varieties)"
+    "Tomatoes and other heat-loving crops in a short, cool season",
+    "Anything unirrigated through the dry July–August stretch",
+    "Plants that need consistently moist soil on the fast-draining gravels",
+    "Tender plants in low spots on clear, calm winter nights"
    ],
-   "orchard": "Strong cool-climate orchard potential; Sequim is already famous for cherry and apple heritage varieties. Vineyard experiments succeed with Müller-Thurgau, Siegerrebe, and Pinot Noir Precoce.",
-   "homeGarden": "A gardener's puzzle in a good way: summer dryness demands irrigation, but mild winters let Mediterranean herbs and some borderline perennials overwinter reliably. Lavender production is emblematic for a reason."
+   "orchard": "No local orchard trial was opened for this profile. In the editor’s reading, the frost-free season of about 205 days and the mild summers suit cool-climate fruit, but trees on the gravelly Sequim soils will need summer irrigation, since July and August bring under 10 mm of rain each in the atlas record.",
+   "homeGarden": "The 2023 USDA map puts Sequim in zone 8b, and the Clallam County Master Gardeners describe a short, cool growing season: their tomato classes at the Woodcock Demonstration Garden in Sequim focus on varieties that ripen here and on planting to make the most of available heat. Water is the other constraint, because the soils drain fast and summers are dry."
   },
   "risks": {
    "wildfire": {
-    "level": "low",
-    "trend": "worsening",
-    "note": "Irrigated lowland itself is low-ignition, but Olympic Peninsula smoke events increase."
-   },
-   "flood": {
-    "level": "low",
-    "trend": "stable"
-   },
-   "drought": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "Irrigation-dependent; snowpack decline pressures water availability."
+    "note": "The irrigated lowland burns less readily than forest, but summers are dry, with a longest dry spell of about 40 days in an average year; in September 2020, when most of the state stood at very high or extreme fire danger, the Department of Natural Resources rated Clallam County “high”."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The lower Dungeness River floods its lowland near the bay; the Army Corps levee built there in the 1960s has been set back in a county and Jamestown S’Klallam project to reconnect floodplain, with a final phase still in planning."
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Farms and homes depend on Olympic snowmelt and groundwater; Ecology’s 2013 water rule requires mitigation for new wells, and in July 2026 local reporting described the Dungeness River water system as at its limits, with irrigators facing cutbacks at critical low flows."
    },
    "extremeHeat": {
     "level": "low",
     "trend": "worsening",
-    "note": "The 2021 heat dome was an outlier; marine moderation normally keeps highs below 30°C."
+    "note": "The station-corrected record averages no days above 35°C; the Sequim station’s record high is 37.2°C, set on 16 July 1941."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −8°C, but the station’s record low is −19.4°C, on 19 January 1935 and 4 February 1989."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke from distant fires reaches the strait: Clallam County’s air quality reached the hazardous range on 11–12 September 2020, and smoke from the Bear Gulch Fire cancelled Sequim Middle School sports on 17 September 2025."
    },
    "storm": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The rain shadow does not stop wind: the bomb cyclone of 19 November 2024 brought trees down on power lines and outages across Sequim and Clallam County."
    },
    "landslide": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Feeder bluffs in the Dungeness drift cell retreated about 36 cm a year on average in 2001–2012, with local rates up to about 1.9 m a year, and Clallam County code requires a geotechnical analysis that sets building setbacks on marine bluffs."
    },
    "coastal": {
-    "level": "low",
-    "trend": "worsening",
-    "note": "Sea-level rise affects some low bluffs; most of Sequim sits well above the strait."
+    "level": "moderate",
+    "trend": "stable",
+    "note": "State tsunami models for a magnitude 9 Cascadia earthquake show water about 3 m high at Dungeness and about 1.5 m high at Blyn; most of the city lies on higher terraces, and only about 1% of its businesses were in the hazard zone in the state’s 2011 data."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 50,
+    "radiusKm": 65,
     "precipDeltaPct": -88,
-    "note": "vs the windward slopes of the Olympics — roughly a tenth of the annual precipitation."
+    "note": "vs the Hoh Rain Forest, about 65 km west-southwest, which averages about 3,600 mm a year."
    },
    {
-    "radiusKm": 100,
-    "precipDeltaPct": -55,
-    "note": "vs the broader Olympic Peninsula average."
+    "radiusKm": 96,
+    "precipDeltaPct": -85,
+    "note": "vs Forks, about 96 km west, where the atlas record gives about 2,770 mm a year."
    }
   ],
   "nearbyContrasts": [
    {
-    "label": "Forks, WA (95 km W)",
-    "note": "Forks averages about 2,800 mm of annual precipitation — among the wettest lowlands in the lower 48. Sequim averages ~430 mm."
+    "placeId": "forks-wa",
+    "label": "Forks, WA",
+    "note": "About 96 km west, on the windward side of the Olympics: the atlas record gives about 2,770 mm of precipitation a year against about 425 mm at Sequim, with similar summer afternoons near 20–21°C."
    },
    {
+    "placeId": "port-townsend-wa",
     "label": "Port Townsend, WA",
-    "note": "Also in the rain shadow but marginally cooler in summer due to stronger marine exposure."
+    "note": "About 26 km east, also in the rain shadow: the atlas record gives about 470 mm a year and about 243 frost-free days, against about 205 at Sequim, where winter nights fall a little lower."
+   },
+   {
+    "placeId": "victoria-bc",
+    "label": "Victoria, BC",
+    "note": "About 43 km north-northwest across the Strait of Juan de Fuca: the atlas record gives about 755 mm a year and winter nights near 3°C, against near 0°C at Sequim."
+   },
+   {
+    "label": "Hoh Rain Forest, WA",
+    "note": "About 65 km west-southwest, in Olympic National Park: about 3,600 mm of precipitation a year, among the rainiest places in the United States."
    }
   ],
   "scores": {
@@ -229,157 +243,1337 @@
   "liveSignals": {
    "costPressure": 48,
    "accessFriction": 32,
-   "note": "Clallam-County housing has tightened with retirees but remains well below Bay Area / Marin levels; Port Angeles serves daily needs and Sea-Tac is a 2.5-hour drive plus ferry.",
+   "note": "A retirement town: at the 2020 census the median age was 63.7 and 47.6% of residents were 65 or older, and 7.0% of housing units stood vacant. Clallam Transit runs fare-free buses to Port Angeles and a fare route to the Bainbridge Island ferry; a Greyhound-run line continues to Seattle. Port Angeles, about 28 km west-northwest, has the ferry to Victoria and the county’s larger services.",
    "sources": [
     {
-     "label": "Niche — Sequim WA reviews",
-     "url": "https://www.niche.com/places-to-live/sequim-clallam-wa/"
+     "label": "Wikipedia — Sequim, Washington (2020 census; transportation)",
+     "url": "https://en.wikipedia.org/wiki/Sequim,_Washington"
     },
     {
-     "label": "Clallam County — housing & demographics",
-     "url": "https://www.clallamcountywa.gov/"
+     "label": "Wikipedia — Port Angeles, Washington (ferry, county seat)",
+     "url": "https://en.wikipedia.org/wiki/Port_Angeles,_Washington"
     }
    ]
   },
   "relocationFit": [
    "retirees",
-   "remote workers",
-   "small-farm gardeners",
-   "Mediterranean-climate lovers",
-   "heat-averse"
+   "gardeners who will irrigate",
+   "dry-summer lovers",
+   "heat-averse",
+   "cyclists",
+   "birders"
   ],
   "travelFit": [
-   "lavender bloom (July)",
-   "Olympic NP gateway",
-   "dark-sky observers",
-   "low-crowd Pacific NW"
+   "lavender in July",
+   "Dungeness Spit walk",
+   "Olympic National Park gateway",
+   "birding",
+   "rail-trail cycling"
   ],
-  "whoWouldLove": "Anyone who wants Pacific Northwest proximity without Pacific Northwest drizzle. Gardeners chasing Mediterranean-style perennials. Those allergic to both heat and humidity.",
-  "whoMightNot": "Hot-summer lovers; strict four-season enthusiasts; anyone who resents cool cloudy Junes (the Pacific NW 'June gloom' applies in reduced form).",
-  "confidence": "high"
+  "whoWouldLove": "People who want Northwest scenery with far less rain, mild summers without air conditioning, a small town with ferries and Olympic trailheads nearby, and a long, gentle season for lavender, herbs and berries.",
+  "whoMightNot": "Anyone who wants hot summers, deep snow or a young population, or who expects to garden without irrigation; families should know almost half the town is 65 or older, and new wells need water-right mitigation under a state rule.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Sequim",
+    "role": "hub",
+    "population": "8,024 (2020)",
+    "note": "Incorporated in 1913 between the Dungeness River and Sequim Bay; US 101 bypasses the downtown on the south side."
+   },
+   {
+    "name": "Carlsborg",
+    "role": "village",
+    "population": "1,100 (2020)",
+    "note": "Census-designated place about 4 km west-northwest on US 101, near the privately owned Sequim Valley Airport."
+   },
+   {
+    "name": "Blyn",
+    "role": "tribal",
+    "population": "108 (2020)",
+    "note": "At the south end of Sequim Bay, about 11 km southeast; home of the Jamestown S’Klallam Tribe’s small reservation, tribal centre and Seven Cedars Casino."
+   },
+   {
+    "name": "Dungeness",
+    "role": "hamlet",
+    "note": "Unincorporated waterfront community about 8 km north, near the base of Dungeness Spit; the Dungeness crab takes its name from the area."
+   },
+   {
+    "name": "Diamond Point",
+    "role": "hamlet",
+    "note": "Mostly residential community about 15 km east on the Miller Peninsula, at the northwest corner of Discovery Bay, served by a small airport."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk Dungeness Spit to the New Dungeness Light Station",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Dungeness National Wildlife Refuge; the round trip on the sand to the lighthouse is about 18 km, so check tide tables. A daily entrance fee applies, and the refuge is open from sunrise to half an hour before sunset."
+   },
+   {
+    "label": "Sequim Lavender Weekend",
+    "kind": "seasonal",
+    "season": "July",
+    "note": "Held each July since the first festival in 1997, with farm visits across the valley."
+   },
+   {
+    "label": "Irrigation Festival",
+    "kind": "culture",
+    "season": "May",
+    "note": "First held on 1 May 1896 to mark a year of Dungeness River water on the prairie; the longest continually running festival in Washington, with a street parade."
+   },
+   {
+    "label": "Cycle the Olympic Discovery Trail over the Dungeness River",
+    "kind": "trail",
+    "season": "spring–autumn",
+    "note": "The rail trail crosses the river at Railroad Bridge Park, owned by the Jamestown S’Klallam Tribe, on a steel span that replaced a trestle lost in 2015."
+   },
+   {
+    "label": "Dig clams and watch birds at Sequim Bay State Park",
+    "kind": "water",
+    "season": "summer",
+    "note": "A 37-hectare park with about 1.5 km of shoreline on Sequim Bay, about 7 km east-southeast of town, with camping and crabbing."
+   },
+   {
+    "label": "See the Manis mastodon at the Sequim Museum & Arts",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Bones from the 1977 find south of town, with a cast of the rib that holds a bone projectile point."
+   },
+   {
+    "label": "Drive up to Hurricane Ridge",
+    "kind": "vista",
+    "season": "summer",
+    "note": "In Olympic National Park about 25 km southwest, about 29 km by road from Port Angeles; at an elevation of 1,598 m, with snow on trails sometimes into July. Check park road status before going."
+   }
+  ]
  },
  "experience": {
-  "feel": "Sequim feels like someone cut a dry, luminous window into the Pacific Northwest's gray. The Olympics wring the storms out to the southwest, so the Dungeness lowland stays bright and breezy while the Hoh drowns 65 km away — a clean, cold-shadow light you usually only find in the inland mountain West.",
+  "feel": "Mild, breezy and dry for the Northwest: summer afternoons near 21°C, winter nights near freezing, and about 425 mm of precipitation a year, most of it between October and March.",
   "seasons": {
-   "winter": "Mornings glitter under high pressure — snow on the Olympics to the south, Mount Baker across the strait — with afternoons near 8°C and frosty starts near 1°C. It is the gray season by Northwest standards, yet Sequim still steals far more sun than Seattle.",
-   "spring": "The brightest, driest stretch arrives early: afternoons climb through the teens, the lavender fields green up, and the rain shadow keeps showers brief while the rest of the coast stays sodden.",
-   "summer": "Cool, dry, and breezy off the Strait of Juan de Fuca — afternoons top out near 21°C and rarely push past it, sunshine peaks, and rain nearly vanishes. This is open-window, no-AC weather that pulls climate refugees off hotter coasts.",
-   "autumn": "The lavender light lingers into October before the storm track returns. Highs ease back through the teens, the first real rains arrive in November, and the Olympics take their first snow."
+   "winter": "Afternoons near 8°C and nights near 0°C, with frost on about 64 nights a year and snow on the ground on only about 2 days. The station normal is about 4 cm of snowfall a year. December is wet by local standards, at about 65 mm.",
+   "spring": "Afternoons climb from about 11°C in March to about 17°C in May, nights from about 1°C to 7°C. Rain tapers to about 25 mm in May, and the Olympics keep their snow above the town.",
+   "summer": "Afternoons near 21°C and nights near 10°C, with no days above 35°C in an average year. July and August together bring under 20 mm of rain, and fog and breezes off the strait keep the air humid.",
+   "autumn": "Afternoons fall from about 19°C in September to about 11°C in November. Rain returns in October, and November is the wettest month, at about 70 mm."
   },
-  "travelerFit": "Visitors come for the lavender farms, the Dungeness Spit, and a sunny base camp for Olympic National Park's rainforests and alpine meadows.",
-  "residentFit": "It rewards retirees, gardeners, and weather-weary transplants from Seattle and the outer coast who want Northwest scenery without the relentless gray.",
-  "texture": "An unusually gentle place to settle — the main things to weigh are a short, low-angle winter and the fact that the dry, sunny pocket is small enough that homes inside it command a premium."
+  "travelerFit": "Visitors come for the Dungeness Spit walk, the July lavender weekend, the Olympic Discovery Trail, and a drier base for Olympic National Park, whose Hurricane Ridge lies about 25 km southwest.",
+  "residentFit": "It suits retirees, gardeners and cyclists who want mild weather and a small town, provided they accept irrigation, a water rule for new wells and limited services nearby.",
+  "texture": "The dryness that sells the town is also its limit. The prairie needed ditches to farm; today the same snow-fed river serves farms, salmon and new homes, and late summer is when that arithmetic is tightest."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA Climate Normals 1991–2020 — Sequim 2 E",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Sequim 2 E station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Sequim 2 E, WA (USC00457544), annual normals",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "note": "Annual precipitation about 428 mm; annual snowfall about 36 mm; annual mean maximum about 14.1 °C and minimum about 4.7 °C.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00457544&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL"
    },
    {
-    "label": "PRISM 30-year normals precipitation grid",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/normals/"
-   },
-   {
-    "label": "USDA Plant Hardiness Zone Map 2023",
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
     "kind": "usda",
-    "url": "https://planthardiness.ars.usda.gov/"
+    "note": "Read from the state map; Sequim falls in zone 8b (−9.4 to −6.7°C).",
+    "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png"
    },
    {
-    "label": "Washington State Climatologist — Olympic rain-shadow notes",
-    "kind": "academic",
-    "url": "https://climate.washington.edu/"
+    "label": "Wikipedia — Sequim, Washington (climate table, history, 2020 census, soils)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sequim,_Washington"
+   },
+   {
+    "label": "Wikipedia — Olympic Mountains (precipitation gradient, glaciers)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Olympic_Mountains"
+   },
+   {
+    "label": "Wikipedia — Hoh Rainforest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hoh_Rainforest"
+   },
+   {
+    "label": "Wikipedia — Manis Mastodon site",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Manis_Mastodon_site"
+   },
+   {
+    "label": "Wikipedia — Jamestown S’Klallam Tribe",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jamestown_S%27Klallam_Tribe"
+   },
+   {
+    "label": "Wikipedia — Treaty of Point No Point",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Point_No_Point"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Dungeness National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/dungeness"
+   },
+   {
+    "label": "Wikipedia — Dungeness Spit",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dungeness_Spit"
+   },
+   {
+    "label": "EPA — Salish Sea indicators: stream flow",
+    "kind": "epa",
+    "note": "Dungeness and Elwha wells, summer low-flow trends, Olympic snowpack decline 1900–2009.",
+    "url": "https://www.epa.gov/salish-sea/stream-flow"
+   },
+   {
+    "label": "Washington Department of Ecology — Dungeness water management",
+    "kind": "other",
+    "url": "https://ecology.wa.gov/water-shorelines/water-supply/protecting-stream-flows/instream-flow-implementation/dungeness-water-management"
+   },
+   {
+    "label": "Washington Department of Ecology — Measuring bluff erosion in Clallam County",
+    "kind": "other",
+    "url": "https://ecology.wa.gov/research-data/monitoring-assessment/coastal-monitoring-assessment/projects/clallam-county-bluffs"
+   },
+   {
+    "label": "Sequim Gazette — Geologists map 9.0 magnitude quake’s impact on Olympic Peninsula (2022)",
+    "kind": "other",
+    "url": "https://www.sequimgazette.com/2022/02/16/geologists-map-9-0-magnitude-quakes-impact-on-olympic-peninsula/"
+   },
+   {
+    "label": "Wikipedia — Olympic Discovery Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Olympic_Discovery_Trail"
+   },
+   {
+    "label": "Wikipedia — Sequim Bay State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sequim_Bay_State_Park"
+   },
+   {
+    "label": "Wikipedia — Hurricane Ridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Ridge"
+   },
+   {
+    "label": "Wikimedia Commons — Sequim WA Lavender Farm.JPG (hero photo, CC BY-SA 3.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Sequim_WA_Lavender_Farm.JPG"
+   },
+   {
+    "label": "Wikipedia — Mount Olympus (Washington)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Olympus_(Washington)"
+   },
+   {
+    "label": "Wikipedia — Carlsborg, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Carlsborg,_Washington"
+   },
+   {
+    "label": "Wikipedia — Blyn, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Blyn,_Washington"
+   },
+   {
+    "label": "Wikipedia — Dungeness, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dungeness,_Washington"
+   },
+   {
+    "label": "Wikipedia — Diamond Point, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Diamond_Point,_Washington"
+   },
+   {
+    "label": "Wikipedia — Port Angeles, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Angeles,_Washington"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description: Sequim",
+    "kind": "other",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SEQUIM.html"
+   },
+   {
+    "label": "Sequim Lavender Festival — Why Sequim lavender",
+    "kind": "other",
+    "url": "https://lavenderfestival.com/lavender"
+   },
+   {
+    "label": "WSU Extension Clallam County — Growing tomatoes well here (2025)",
+    "kind": "other",
+    "url": "https://extension.wsu.edu/clallam/event/digging-deeper-2025-growing-tomatoes-well-here/"
+   },
+   {
+    "label": "Plantmaps — Sequim, Washington climate data",
+    "kind": "other",
+    "url": "https://plantmaps.com/en/clim/f/us/washington/sequim/climate-data"
+   },
+   {
+    "label": "Sequim Gazette — wildfire danger, September 2020",
+    "kind": "other",
+    "url": "https://www.sequimgazette.com/?p=37230"
+   },
+   {
+    "label": "Clallam County — Dungeness/Towne Road levee updates",
+    "kind": "other",
+    "url": "https://clallamcountywa.gov/1764/DungenessTowne-Rd-Levee-Updates"
+   },
+   {
+    "label": "Peninsula Daily News — Dungeness River water system at its limits (2026)",
+    "kind": "other",
+    "url": "https://www.peninsuladailynews.com/2026/07/27/dungeness-river-water-system-at-its-limits/"
+   },
+   {
+    "label": "Peninsula Daily News — Eastern Washington fires blanket Peninsula in smoke (2020)",
+    "kind": "other",
+    "url": "https://www.peninsuladailynews.com/news/eastern-washington-fires-blanket-peninsula-in-smoke/"
+   },
+   {
+    "label": "Sequim Gazette — Bear Gulch Fire smoke (2025)",
+    "kind": "other",
+    "url": "https://www.sequimgazette.com/?p=101844"
+   },
+   {
+    "label": "Sequim Gazette — Bomb cyclone causes outages across Sequim, Clallam County (2024)",
+    "kind": "other",
+    "url": "https://www.sequimgazette.com/?p=96495"
+   },
+   {
+    "label": "GSA 2018 abstract — bluff recession in the Elwha and Dungeness littoral cells",
+    "kind": "other",
+    "url": "https://gsa.confex.com/gsa/2018AM/webprogram/Paper317291.html"
+   },
+   {
+    "label": "Clallam County Code — geologically hazardous areas",
+    "kind": "other",
+    "url": "https://clallam.county.codes/CCC/27.12.315"
+   },
+   {
+    "label": "Washington Emergency Management Division — Sequim tsunami exposure fact sheet",
+    "kind": "other",
+    "url": "https://mil.wa.gov/asset/5ba420a822c5a"
+   },
+   {
+    "label": "Washington State Register — Dungeness instream flow rule (WSR 12-23-054)",
+    "kind": "other",
+    "url": "https://lawfilesext.leg.wa.gov/law/wsr/2012/23/12-23-054.htm"
+   },
+   {
+    "label": "Sequim Gazette — The curious case of ‘Crazy’ Callen",
+    "kind": "other",
+    "url": "https://www.sequimgazette.com/?p=3868"
+   },
+   {
+    "label": "Spokesman-Review — Lavender fields forever (2022)",
+    "kind": "other",
+    "url": "https://www.spokesman.com/stories/2022/aug/06/lavender-fields-forever-sequim-in-the-olympic-peni/"
+   },
+   {
+    "label": "Port of Port Angeles — John Wayne Marina",
+    "kind": "other",
+    "url": "https://portofpa.com/marine/john-wayne-marina/"
+   },
+   {
+    "label": "AirportGuide — Sequim Valley Airport",
+    "kind": "other",
+    "url": "https://airportguide.com/airport/info/SQV"
    }
   ],
-  "confidenceNotes": "Sequim is one of the best-studied rain-shadow microclimates in North America. Station data at WA Sequim 2 E (USC00457544) and PRISM agree well on the precipitation anomaly.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, corrected to the Sequim 2 E station (GHCN-Daily USC00457544, 3.3 km away, 31 overlapping years). The validation notes warn that the raw grid blends in wetter foothills and misses the cold-air pool, which is why the station correction matters. Sunshine is not measured here, so no sunshine figures are given. The station’s 1991–2020 normals (about 428 mm a year) agree closely with the corrected record. The hardiness zone was read from the 2023 USDA state map and matches the record’s coldest night of about −8°C. Risk levels, trends and the soil pH range are editorial.",
   "climateChange": {
-   "outlook2050": "Mild warming and modestly drier summers projected. Growing season extends into early November; frost becomes rarer. Irrigation demand rises sharply as summer precip declines.",
-   "outlook2100": "Continued warming (+2 to +3°C on summers), increased evaporative demand, and possible Olympic snowpack declines threaten summer streamflow for irrigation. The rain shadow persists; the dryness does not go away — it intensifies in summer.",
+   "outlook2050": "The corrected record shows only small changes so far: summer afternoons about 0.2°C warmer and January nights about 0.2°C warmer than the 1991–2020 means, with precipitation about 4% lower. The larger pressure is water. EPA cites projections that Washington’s spring snowpack falls about 44% by the 2040s under a moderate scenario, and the Dungeness is a snow-fed river.",
+   "outlook2100": "The same projections reach about a 65% loss of spring snowpack in Washington by the 2080s, and Olympic glaciers are expected largely to disappear by 2070. In the editor’s reading, the rain shadow itself will persist because it is set by the mountains, but late-summer river flow, already the valley’s limiting resource, is likely to tighten further.",
    "keyShifts": [
-    {
-     "variable": "Summer dry-season length",
-     "direction": "up",
-     "note": "Longer, drier summers."
-    },
     {
      "variable": "Olympic snowpack",
      "direction": "down",
-     "note": "Affects Dungeness River late-summer flow."
+     "note": "EPA reports a 34% decline in Olympic Mountains snowpack from 1900 to 2009."
     },
     {
-     "variable": "Winter rain intensity",
-     "direction": "up"
+     "variable": "Washington spring snowpack",
+     "direction": "down",
+     "note": "Projected to fall about 29% by the 2020s, 44% by the 2040s and 65% by the 2080s under a moderate scenario (EPA)."
     },
     {
-     "variable": "Wildfire smoke days",
+     "variable": "Summer low flow in Salish Sea rivers",
+     "direction": "down",
+     "note": "8 of 17 monitored rivers showed significant declines in summer flow since 1975 (EPA)."
+    },
+    {
+     "variable": "Groundwater demand",
      "direction": "up",
-     "note": "From regional fires, not local ignitions."
+     "note": "Wells in the Dungeness and Elwha basins rose 275% from 1986 to 2006 while population grew 28% (EPA)."
     }
    ],
-   "resilienceNote": "Marine moderation buffers Sequim from extreme heat. Irrigation supply — not rainfall — is the primary climate-change pressure."
+   "resilienceNote": "Marine air off the strait keeps heat extremes rare. The vulnerability is supply, not rainfall: the town depends on snow-fed river water and groundwater, now managed under Ecology’s 2013 rule and a metering pilot."
   },
   "deepSections": [
    {
-    "id": "sequim-air-masses",
-    "title": "Air masses, fronts, and the Olympic barrier",
+    "id": "sequim-rain-shadow",
+    "title": "How the Olympics wring out the storms",
     "paragraphs": [
-     "In winter and spring, mid-latitude cyclones approach the Pacific Northwest with deeply maritime air. The Olympic Mountains act as a towering wall: saturated westerly flow lifts on windward slopes, wringing out thousands of millimetres on the Quinault and Hoh. Air that reaches the northern rain-shadow has already surrendered most of its water; subsidence and downslope drying further warm and clear it. That is why Sequim can sit under high pressure with crisp visibility while Forks, about 95 km to the west, records another soaking day.",
-     "Summer brings a different rhythm: the North Pacific subtropical high strengthens, and the strait becomes a corridor for cool, stable northwesterlies. June can still feel muted — the Pacific Northwest ‘June gloom’ reaches Sequim in softened form — but July and August are genuinely dry. The combination of rain-shadow subsidence and strait ventilation keeps afternoon highs modest even when interior Washington and Oregon bake."
+     "The Olympic Mountains are not especially high, but they rise abruptly close to the sea. Mount Olympus, at an elevation of 2,432 m, stands only about 56 km from the Pacific, and weather fronts moving east from the Pacific are forced up its flanks. The result is an estimated 6,100 mm of rain and snow a year on Olympus and 3,600–4,300 mm in the Hoh Rain Forest, among the wettest measured places in the contiguous United States.",
+     "Sequim sits on the opposite, northeastern side. By the time air crosses the range and descends toward the strait, it has already given up most of its water; the Sequim 2 E station’s 1991–2020 normal is about 428 mm a year, and the corrected atlas record gives about 425 mm. Local people call this pocket the “Blue Hole”, and settlers once called the prairie “the desert”.",
+     "Dry does not mean arid air. Fogs and cool breezes from the Strait of Juan de Fuca make Sequim more humid than its rainfall suggests, and the atlas record gives average relative humidity between about 74% and 93% across the year. The strait also caps summer heat: afternoons in July and August average about 22°C, and the station’s record high, 37.2°C, dates from 1941."
     ]
    },
    {
-    "id": "sequim-hydrology",
-    "title": "Hydrology, irrigation, and snowpack teleconnections",
+    "id": "sequim-water",
+    "title": "Snowmelt, ditches and a river at its limits",
     "paragraphs": [
-     "Annual precipitation near 475 mm is far below crop demand for most row crops; the Dungeness River and its glacial outwash aquifers are the economic backbone of the valley. Summer irrigation demand rises with temperature and evaporation just as natural recharge is minimal — a classic Mediterranean-style water stress pattern transposed onto the cool Pacific margin.",
-     "Olympic snowpack on the Bailey Range and Mount Olympus is the upstream reservoir. Mid-century warming projects earlier melt and tighter late-summer streamflow — a direct challenge for irrigated agriculture and salmon habitat in the lower Dungeness. The microclimate story is not only about rainfall totals; it is about when water arrives and when it does not."
+     "Rain alone never made the prairie farmable. In 1895 settlers led by D. R. “Crazy” Callen formed the Sequim Prairie Ditch Company and brought Dungeness River water up onto the prairie; a community picnic on 1 May 1896 marked the first year of irrigation and became the Irrigation Festival. More ditches followed, and dairy farms filled the valley for most of the twentieth century.",
+     "The river is fed by Olympic snow, and EPA reports that Olympic Mountains snowpack declined 34% from 1900 to 2009. Demand grew at the same time: between 1986 and 2006 the number of wells in the Dungeness and Elwha basins rose 275% while population grew 28%. In 2013 the Department of Ecology’s Dungeness water rule set instream flows for the basin and required mitigation for new groundwater use, and since then new homes have needed mitigation certificates from the Dungeness Water Exchange.",
+     "Ecology identified a mainstem flow of about 5.1 m³/s in August and September as the level that would help support healthy fish runs. Local reporting in July 2026 described the river’s water system as at its limits: flows are now posted as adequate, low, critical low or extreme, and irrigators may have to cut back or stop diverting at the lowest levels. Anyone buying land here inherits that calendar along with the sunshine."
     ]
    },
    {
-    "id": "sequim-ecology",
-    "title": "Ecology, land use, and the lavender belt",
+    "id": "sequim-soil-lavender",
+    "title": "Prairie soil and the lavender turn",
     "paragraphs": [
-     "The rain-shadow mosaic blends temperate grassland openings, Douglas-fir and Garry oak patches, and intensive agriculture. Commercial lavender production took off partly because dry summers and mild winters mimic Mediterranean production regions without continental heat. The same dryness that delights gardeners stresses native forest regeneration — fire historically played a smaller role here than east of the Cascades, but regional wildfire smoke is now a recurring summer air-quality issue.",
-     "Bird migration along the Strait of Juan de Fuca is intense: raptors use thermals on the Olympic lee, and shorebirds stage on tidal flats. The climatic contrast between Sequim and the windward coast is mirrored in vegetation within a short drive — a living lab for orographic effects."
+     "Before ditches and housing, much of the area was open prairie studded with Garry oak, on somewhat excessively drained gravelly and sandy soils. Most soils under the city belong to the Sequim series, one of the few Mollisols in western Washington. Its dark, base-rich topsoil is attributed to the low rainfall, which leaches little out of the profile, and the USDA series description gives a near-neutral reaction.",
+     "Those fast-draining soils and dry summers became a selling point in the mid-1990s, when civic leaders looking for agritourism chose lavender. Five lavender farms opened in 1995, a growers’ association formed in 1996, and the first festival was held in 1997, its founders picturing purple fields in place of fallow dairy pasture. Sequim is now nicknamed the “Lavender Capital of North America”, a promotional title rather than an independent ranking.",
+     "For home gardeners the same conditions cut both ways. The Clallam County Master Gardeners teach classes on growing tomatoes in a short, cool season, choosing varieties and siting beds to capture heat. Drought-tolerant herbs and lavender thrive on the gravels, while thirstier crops need steady irrigation through July and August, when the atlas record gives under 10 mm of rain a month."
     ]
    },
    {
-    "id": "sequim-methods",
-    "title": "How we know — stations, PRISM, and residual uncertainty",
+    "id": "sequim-shore",
+    "title": "The spit, the bluffs and the Cascadia question",
     "paragraphs": [
-     "Sequim 2 E (USC00457544) anchors the lowland signal; PRISM grids capture the sharp gradient toward the Hoh. Residual uncertainty lies in garden-level frost on radiative nights — local cold-air pooling in the Dungeness valley can dip below grid expectations, especially under clear, calm inversions after snow in the Olympics.",
-     "Confidence in the rain-shadow magnitude is high; confidence in any single farm’s last frost date remains moderate because micro-scale topography within the lowland still matters at the 100–500 m scale."
-    ]
-   },
-   {
-    "id": "sequim-strait-ventilation",
-    "title": "Strait ventilation, ebb-and-flood breezes, and the Olympic lee",
-    "paragraphs": [
-     "The Strait of Juan de Fuca is not merely a water body — it is a pressure-gradient corridor. When interior British Columbia builds summer high pressure and the Pacific maintains lower pressure offshore, the strait funnels cool, stable northwesterlies onto the northern Olympic lowland. Those breezes cap afternoon heating and keep relative humidity from collapsing the way it does in California’s interior valleys.",
-     "Tidal and local sea-breeze circulations add a second, finer-scale rhythm: onshore components strengthen on many summer afternoons even when synoptic flow is weak. For gardeners, that means afternoon relief and reduced heat stress on crops that would scorch in a continental rain shadow at the same latitude."
+     "Dungeness Spit runs about 8 km into the strait, the longest natural sand spit in the United States, and it is still growing by about 4.6 m a year. Its sand comes from feeder bluffs to the west, which a study for the Department of Ecology measured retreating about 36 cm a year on average in 2001–2012 in the Dungeness drift cell, with local rates up to about 1.9 m a year.",
+     "The same process that builds the refuge threatens houses on the bluff tops, and Clallam County code requires a geotechnical analysis that sets building setbacks on marine bluffs. Further offshore lies the Cascadia subduction zone. State models of a magnitude 9 earthquake, reported in 2022, show water about 3 m high in parts of the Dungeness area and about 1.5 m high at Blyn, as reported by the Sequim Gazette, without tides or landslide-triggered waves. Most of the city sits on higher terraces, but the waterfront communities do not."
     ]
    }
   ]
  },
  "history": {
-  "why": "Southwesterlies lift Pacific air up the Olympic Range, wringing rain and snow onto the Hoh and Quinault before the same air descends, compresses, and dries toward the Dungeness prairie. Sequim sits in that lee, a band perhaps 30 km wide of genuinely Mediterranean summers on a coast that is otherwise rainforest. The Strait of Juan de Fuca still moderates every season: winters stay milder than the interior, summers cooler than eastern Washington. Elevation near 55 m does not make the climate. The mountain wall and the strait do. Nearby Forks, on the windward slope, is the same latitude and a different planet of rain.",
+  "why": "Sequim’s dryness is borrowed from the mountains. Weather fronts moving east from the Pacific climb the Olympic Range and drop thousands of millimetres on the Hoh and Quinault valleys; air reaching the northeastern lowland has already lost most of its water. The station normal here is about 428 mm a year. The Strait of Juan de Fuca to the north adds fog and cool breezes, holding summer afternoons near 21°C and keeping winter nights near freezing rather than far below. That combination of dry summers, wet winters and mild temperatures is the warm-summer Mediterranean climate (Csb), and it shaped everything from the prairie to the lavender fields.",
   "history": [
-   "In 1977 a Sequim resident named Emanuel Manis was digging a pond on his property when his backhoe turned up a pair of mastodon tusks. Archaeologists who came to look found something stranger: a bone projectile point lodged in one of the animal's ribs. Dated to roughly 13,800 years ago, the Manis Mastodon is one of the oldest records of people hunting in North America, and it was found on the same dry prairie that S'Klallam families later burned each autumn to keep camas meadows open and deer browse fresh. The town's name comes from a S'Klallam word usually rendered as a place for going to shoot — a hunting ground, then as now.",
-   "George Vancouver sailed past in 1792 and, thinking the long sand spit off the river mouth looked like the shingle at Dungeness in Kent, named it New Dungeness. The 1855 Treaty of Point No Point took most of the land and reserved fishing rights; settler fences did the rest. In 1874 a S'Klallam leader known as Lord James Balch persuaded families to pool their savings and buy 210 acres on the bay outright rather than accept removal, and Jamestown still stands on that purchase. Meanwhile homesteaders discovered the catch of the rain shadow: glorious sun and almost no water. In 1895 a farmer the neighbours nicknamed Crazy Callen talked them into digging an irrigation ditch from the Dungeness River, and on 1 May 1896 water spilled onto the prairie. Sequim has thrown a party for that day ever since — the Irrigation Festival, the oldest continuously running festival in Washington.",
-   "Ditches turned the prairie into dairy country for most of the next century. John Wayne fell for Sequim Bay while anchoring his converted minesweeper, the Wild Goose, and his family later gave the land that became the John Wayne Marina. When milk prices sank in the 1990s, growers noticed that the same dry, cool summers that suit a cow pasture suit Provençal lavender even better; the first Lavender Festival in 1997 turned purple fields into the town's postcard. Retirees chasing sunshine followed, and the old farm grid filled with cul-de-sacs. The Jamestown S'Klallam Tribe, federally recognised again in 1981, is now one of the area's largest employers — and the snowpack that feeds the ditches is shrinking, which makes every summer a negotiation over the river."
+   "People were hunting here long before the town. In August 1977 Emanuel Manis, excavating a dry peat bog on his land in Happy Valley just south of Sequim, uncovered two mastodon tusks; the excavation that followed, led by Carl Gustafson of Washington State University, found a rib with a bone projectile point embedded in it. A 2011 study dated the find to about 13,800 years ago. The S’Klallam, “the strong people”, lived along this shore when Europeans arrived, and the town’s name comes from the Klallam word sxʷčkʷíyəŋ, “hunting ground” or “place for going to shoot”.",
+   "Manuel Quimper and George Vancouver explored the coast in the 1790s; in 1792 Vancouver named the long sand spit New Dungeness after the Dungeness headland in England. Under the Treaty of Point No Point, signed on 26 January 1855, the S’Klallam and neighbouring nations ceded their land. In 1874, facing removal, S’Klallam families bought about 85 hectares near Dungeness and named their community Jamestown after their leader, James Balch, at a time when Native people were barred from buying land. Settlers arrived in the 1850s, and the town took the name Sequim in 1879.",
+   "Ditches from the Dungeness River reached the dry prairie in the 1890s, and Sequim, incorporated in 1913, grew up among small dairy farms. A railway linking Port Angeles and Port Townsend arrived near the end of the First World War. The Jamestown S’Klallam Tribe won federal recognition on 10 February 1981 and today runs a tribal centre and the Seven Cedars Casino at Blyn and owns Railroad Bridge Park. Lavender arrived in the mid-1990s; the population, 3,013 in 1980, reached 8,024 in 2020, when almost half the residents were 65 or older."
   ],
-  "deepTitle": "Ditch and lavender",
+  "deepTitle": "Tusks to lavender",
   "deep": [
-   "The Manis site rewrote a textbook. In the 1970s the reigning story held that the first Americans were Clovis big-game hunters who arrived around 13,000 years ago; a hunted mastodon in Washington, centuries older, was hard to square with that. The bone point was argued over for decades until a 2011 re-analysis using CT scans and protein evidence confirmed it was made from mastodon bone and driven into a living animal. The prairie where the find was made is unremarkable to look at — which is part of the point. People have been reading this rain-shadow lowland as good hunting ground for a very long time.",
-   "Lord James Balch earned his English nickname from settlers; his own people knew him as a persuasive headman who could see where the land rush was going. The 1874 purchase was an act of quiet defiance: by buying title under the newcomers' own rules, the families kept a shoreline village while other S'Klallam bands were pushed toward reservations far from home. Jamestown sat outside federal recognition for more than a century, running its affairs on that private land until the tribe regained its government-to-government standing in 1981. Today it operates a health clinic, a casino resort at Blyn, and salmon-restoration work on the very river the settlers ditched.",
-   "D.R. Callen's ditch was dug largely by hand with plows, horses and stubbornness, and the first irrigation company was soon joined by a dozen more until the valley was laced with laterals carrying snowmelt from the Olympics onto the outwash gravels. The Irrigation Festival began as a picnic for the ditch-diggers in 1896 and grew a parade, a royalty court and a logging show; it has run, by local count, every spring since. The ditches mattered because the rain shadow is a genuine anomaly: the town averages well under a fifth of the rain that soaks the Hoh rainforest on the other side of the same mountains.",
-   "Lavender arrived as an experiment. A handful of farms planted it in the mid-1990s, the 1997 festival drew crowds, and within a decade Sequim was billing itself as the lavender capital of North America, with July weekends that fill every motel on the peninsula. Behind the purple there is arithmetic. The Dungeness carries less water in late summer than it once did, salmon runs are listed, and farmers, tribes and new subdivisions have spent years hammering out water-sharing agreements. The sunny pocket that sells the town is small, and everyone who lives in it is drawing on the same mountain snow."
+   "The Manis find unsettled a long-held story. Archaeologists had believed since the 1950s that Clovis people, about 13,000 years ago, were the first inhabitants of North America. The 2011 analysis, using DNA, CT scans and radiocarbon dating, concluded that the point was made of bone from another mastodon and sharpened by people, making the site about 800 years older than Clovis. Some researchers remain less certain about its human origin. The bones are now at the Sequim Museum & Arts.",
+   "Jamestown’s 1874 purchase let the families keep a shoreline community without the federal assistance that relocation would have brought. The tribe spent six years seeking federal recognition before the Interior Department granted it in 1981. Its reservation at Blyn is small, about 5.5 hectares and administrative rather than residential, but the tribe owns more than 400 hectares in Clallam and Jefferson counties, and its natural resources department, focused mainly on the Dungeness River watershed, has helped complete more than 40 watershed plans, studies and recovery plans since 1989.",
+   "Who “Crazy” Callen was is still not fully settled: a Sequim Gazette article reported researchers checking whether a David R. Callen who died in Michigan in 1922 was the same man. What is certain is that the ditch company he helped found was incorporated in 1895, and that the picnic held near Callen’s Corner on 1 May 1896 is counted as the first Irrigation Festival, which reached its 130th edition in 2025.",
+   "John Wayne kept his yacht, the Wild Goose, on Sequim Bay and had pictured a marina there before he died in 1979. His family later donated about 9 hectares of shoreline, and the Port of Port Angeles built John Wayne Marina on it in 1985."
   ]
  },
  "hero": {
-  "file": "D Spit 5783.jpg",
-  "alt": "Dungeness Spit reaching into the Strait of Juan de Fuca on a clear rain-shadow day"
+  "file": "Sequim WA Lavender Farm.JPG",
+  "alt": "A lavender farm in Sequim, Washington, during the Lavender Festival, photographed in 2004"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryShort",
+    "claim": "About 425 mm of precipitation a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "datasheet annual figure: annual precipMm 425.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July under 10 mm of rain",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly precipMm July 7.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons about 21 °C, nights about 10 °C; winter afternoons near 8 °C, nights near 0 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 20.8, meanLowC 10.3; winter meanHighC 8.3, meanLowC −0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Mount Olympus 56 km from the Pacific; about 6,100 mm on Olympus; 3,600–4,300 mm in the Hoh",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Olympic_Mountains",
+    "quote": "a mere 35 miles (56 km) from the Pacific Ocean … 240 inches (6,100 mm) … 140 to 170 inches (3,600 to 4,300 mm) of rain falls on the Hoh",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Sequim lies in the rain shadow to the northeast of the range",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Olympic_Mountains",
+    "quote": "Areas to the northeast of the mountains are located in a rain shadow cast by the mountain themselves … around the city of Sequim",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Sequim 2 E 1991–2020 normal about 428 mm; snowfall about 36 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00457544&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL",
+    "quote": "STATION USC00457544: ANN-PRCP-NORMAL 16.85, ANN-SNOW-NORMAL 1.4 (inches)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Fog and cool breezes from the strait make the climate more humid; “Blue Hole”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+    "quote": "This climate anomaly is sometimes called the \"Blue Hole of Sequim\". Fogs and cool breezes from the Strait of Juan de Fuca make Sequim's climate more humid",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csb: driest summer month 7.9 mm (under 1/3 of wettest winter month 71.3 mm), warmest month mean about 16.3 °C, coldest about 4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul high 21.6 low 10.8; Aug high 21.8 low 10.8; Jan high 8.1 low 0; Nov precip 71.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Sequim classified Csb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+    "quote": "Sequim experiences a warm-summer Mediterranean climate (Köppen climate classification Csb)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "The Hoh Rain Forest is also classed Csb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hoh_Rainforest",
+    "quote": "It is a Warm-summer Mediterranean climate (Köppen climate classification: Csb)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Between the Dungeness River and Sequim Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+    "quote": "It is located on the north side of the Olympic Peninsula between the Dungeness River and Sequim Bay.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Sequim series on river terraces and alluvial fans, formed in old alluvium",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SEQUIM.html",
+    "quote": "very deep, somewhat excessively drained soils that formed in old alluvium … on river terraces and alluvial fans",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Olympus 2,432 m, highest summit of the Olympics",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Olympic_Mountains",
+    "quote": "Mount Olympus is the highest summit at 7,980 ft (2,432 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Olympus about 54 km southwest (53.9 km, 236°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Olympus_(Washington)",
+    "quote": "Coordinates: 47.801298806; -123.710837242 (Mount Olympus infobox)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Hurricane Ridge 1,598 m, about 25 km southwest (24.4 km, 227°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Ridge",
+    "quote": "At an elevation of 5,242 feet (1,598 m), Hurricane Ridge is a year-round destination.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Open oak-studded prairie; Douglas-fir, western red cedar, Pacific madrone, Garry oak",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+    "quote": "much of the area was an open, oak-studded prairie, supported by somewhat excessively-drained gravelly and sandy loam soil",
+    "via": "page"
+   },
+   {
+    "field": "place.hardinessZone",
+    "claim": "2023 USDA zone 8b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png",
+    "quote": "Map colour at Sequim matches the 8b legend swatch (15 to 20 °F, −9.4 to −6.7 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.hardinessZone",
+    "claim": "Sequim zone 8b (second source)",
+    "verdict": "supported",
+    "sourceUrl": "https://plantmaps.com/en/clim/f/us/washington/sequim/climate-data",
+    "quote": "Sequim listed in Zone 8b, 15°F to 20°F",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.hardinessZone",
+    "claim": "Coldest night of an average year about −8 °C, consistent with 8b",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "datasheet annual figure: coldestNightOfAnAverageYearC −8.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Sequim series one of few Mollisols in western Washington; high base saturation from low rainfall",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+    "quote": "This \"Sequim series\" is one of the few Mollisols in western Washington and its high base saturation … is attributed to the minimal leaching",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Typical pedon has neutral horizons around pH 6.6–6.8",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SEQUIM.html",
+    "quote": "gravelly ashy sandy loam … neutral (pH 6.6) … (pH 6.8)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Festival site claims soil pH 7.0–8.0",
+    "verdict": "supported",
+    "sourceUrl": "https://lavenderfestival.com/lavender",
+    "quote": "the naturally alkaline pH (7.0-8.0) of our soil",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Master Gardener tomato sessions at the Woodcock Demonstration Garden for a short, cool season",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.wsu.edu/clallam/event/digging-deeper-2025-growing-tomatoes-well-here/",
+    "quote": "growing tomatoes successfully in our short, cool growing season … how to plant tomatoes to optimize available heat",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Frost-free season about 205 days; July and August under 10 mm each",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 205; precip Jul 7.9, Aug 9.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Longest dry spell about 40 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "datasheet annual figure: longestDrySpellDays 40.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "DNR rated Clallam “high” while most counties were very high/extreme (September 2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.sequimgazette.com/?p=37230",
+    "quote": "DNR lists Clallam and Jefferson Counties as one of the few counties to be in \"high\" wildfire danger zones",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "1960s Army Corps levee set back; county and tribal floodplain restoration, final phase in planning",
+    "verdict": "supported",
+    "sourceUrl": "https://clallamcountywa.gov/1764/DungenessTowne-Rd-Levee-Updates",
+    "quote": "final portion of the Lower Dungeness River Floodplain Restoration Project is in the final stages of planning",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Dungeness rule effective 2 January 2013 requires mitigation for new groundwater use; Water Exchange certificates",
+    "verdict": "supported",
+    "sourceUrl": "https://ecology.wa.gov/water-shorelines/water-supply/protecting-stream-flows/instream-flow-implementation/dungeness-water-management",
+    "quote": "Since the rule took effect in January 2013, people building new homes have purchased mitigation certificates from the Dungeness Water Exchange",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "July 2026: water system at its limits; colour-coded flow levels; irrigators may cut back",
+    "verdict": "supported",
+    "sourceUrl": "https://www.peninsuladailynews.com/2026/07/27/dungeness-river-water-system-at-its-limits/",
+    "quote": "Irrigation companies … may have to cut back or halt withdrawals during the orange and red levels",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "No days above 35 °C in an average year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "datasheet annual figure: daysAbove35C 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Record high 37.2 °C on 16 July 1941; record low −19.4 °C on 19 January 1935 and 4 February 1989",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+    "quote": "The highest temperature recorded in Sequim was 99 °F (37.2 °C) on July 16, 1941, and the lowest −3 °F (−19.4 °C) on January 19, 1935 and February 4, 1989.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "datasheet annual figure: coldestNightOfAnAverageYearC −8.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Clallam County air quality hazardous on 11–12 September 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.peninsuladailynews.com/news/eastern-washington-fires-blanket-peninsula-in-smoke/",
+    "quote": "pollution value of 304 in Clallam County, down from 347 the day before, but still in the hazardous range",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Bear Gulch Fire smoke cancelled Sequim Middle School sports on 17 September 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.sequimgazette.com/?p=101844",
+    "quote": "Sequim Middle School cancelled a cross country meet and football practice",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "19 November 2024 bomb cyclone: outages in the Sequim area from trees on lines",
+    "verdict": "supported",
+    "sourceUrl": "https://www.sequimgazette.com/?p=96495",
+    "quote": "Several thousand Clallam PUD customers in the Sequim area lost power … due to high winds bringing down trees",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Dungeness drift-cell bluffs mean 0.36 m a year 2001–2012, range 0–1.88 m",
+    "verdict": "supported",
+    "sourceUrl": "https://gsa.confex.com/gsa/2018AM/webprogram/Paper317291.html",
+    "quote": "recession rates from 2001 to 2012 range from 0 to 1.88 m/yr … 0.36 ± 0.24 m/yr in Dungeness",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "County code sets bluff building setbacks from geotechnical analysis",
+    "verdict": "supported",
+    "sourceUrl": "https://clallam.county.codes/CCC/27.12.315",
+    "quote": "Identifying minimum buffer and building setback areas at the top or toe of slope based on geotechnical site constraints",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "M9 model: about 10 ft (3 m) at Dungeness, 5 ft (1.5 m) at Blyn; no tides or landslide tsunamis",
+    "verdict": "supported",
+    "sourceUrl": "https://www.sequimgazette.com/2022/02/16/geologists-map-9-0-magnitude-quakes-impact-on-olympic-peninsula/",
+    "quote": "inundation of about 10 feet in Dungeness … and 5 feet in Blyn",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "About 1% of Sequim businesses in the tsunami hazard zone (2011 data)",
+    "verdict": "supported",
+    "sourceUrl": "https://mil.wa.gov/asset/5ba420a822c5a",
+    "quote": "only 1% of Sequim's businesses are located within the tsunami hazard zone",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.localContrast",
+    "claim": "Hoh about 3,600 mm (140 in) a year; about 65 km west-southwest (64.9 km, 249°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hoh_Rainforest",
+    "quote": "The rainforest receives an average of 140 inches (360 cm) of annual precipitation—among the rainiest places in the United States.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Forks about 2,770 mm, summer afternoons about 20 °C; 95.7 km west",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "forks-wa annual precip 2770.3; summer meanHighC 20.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Port Townsend about 470 mm, 243 frost-free days; 26.4 km east",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "port-townsend-wa precip 470.5; frostFreeDays 243; winter low 1.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Victoria about 755 mm, winter nights about 3 °C; 43.6 km north-northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "victoria-bc precip 755.1; winter meanLowC 3.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Median age 63.7; 47.6% 65 or older; 7.0% of housing units vacant (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+    "quote": "The median age was 63.7 years … 47.6% were 65 years of age or older … 4,369 housing units, of which 7.0% were vacant.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Fare-free Clallam Transit; Strait Shot to Bainbridge ferry; Greyhound-run Dungeness Line to Seattle",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+    "quote": "Clallam Transit, a local fare-free bus system … Strait Shot … still charges fares … the Dungeness Line, a private bus line operated by Greyhound",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Port Angeles has the ferry to Victoria and is the county seat; 27.8 km west-northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Angeles,_Washington",
+    "quote": "Ferry service is provided across the Strait of Juan de Fuca to Victoria, British Columbia, Canada on the MV Coho.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Sequim 8,024 (2020); incorporated 31 October 1913; US 101 south of downtown",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+    "quote": "The population was 8,024 as of the 2020 census … officially incorporated on October 31, 1913.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Carlsborg CDP 1,100 (2020) on US 101; 4.4 km west-northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Carlsborg,_Washington",
+    "quote": "The population was 1,100 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Sequim Valley Airport privately owned, near Carlsborg",
+    "verdict": "supported",
+    "sourceUrl": "https://airportguide.com/airport/info/SQV",
+    "quote": "Privately owned: ANDY SALLEE PO BOX 101 CARLSBORG, WA 98324",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Blyn 108 (2020), south end of Sequim Bay, Jamestown S’Klallam reservation; 11.2 km southeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blyn,_Washington",
+    "quote": "As of the 2020 census, Blyn had a population of 108.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Dungeness north of Sequim; Dungeness crab named for the area; 8.2 km north",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dungeness,_Washington",
+    "quote": "Dungeness crab get their name from the area",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Diamond Point on the Miller Peninsula at the northwest corner of Discovery Bay, mostly residential, served by Diamond Point Airport; 14.8 km east",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Diamond_Point,_Washington",
+    "quote": "Diamond Point is mostly residential and is serviced by Diamond Point Airport.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Lighthouse via 11-mile (about 18 km) round trip; $3 daily fee; sunrise to half an hour before sunset; consult tide tables",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/dungeness",
+    "quote": "Accessible by an 11-mile roundtrip hike on the Dungeness Spit",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Lavender Weekend held in July since 1997; Irrigation Festival first held 1 May 1896, longest continually running in the state",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+    "quote": "It was first held on May 1, 1896 … longest continually running festival in the state, reaching its 130th edition in 2025.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Railroad Bridge Park owned by the tribe; trestle destroyed 2015 replaced by a steel span",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Olympic_Discovery_Trail",
+    "quote": "the wood trestle was destroyed in the spring of 2015 … replace the washed-out trestle with a 750' steel span",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Sequim Bay State Park 37 ha, over 1,500 m of shoreline, clam digging, crabbing, camping; 7.1 km east-southeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequim_Bay_State_Park",
+    "quote": "covering 92 acres (37 ha) … has over 4,900 feet (1,500 m) of shoreline",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Museum holds the mastodon bones and a cast of the rib with the embedded point",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Manis_Mastodon_site",
+    "quote": "The fossil remains of the mastodon were donated to the Sequim Museum & Arts in Sequim and are now on display.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Hurricane Ridge 29 km by road from Port Angeles; snow on trails as late as July",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Ridge",
+    "quote": "Approximately 18 miles (29 km) by road from Port Angeles … snow on the trails even as late as July",
+    "via": "page"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "About 74% of precipitation falls October–March",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Oct–Mar 43.1+71.3+64.3+59.4+39.9+39.1 = 317 of 425.6 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Frost on about 64 nights; snow on the ground about 2 days; December about 65 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 64.1; snowpackDays 1.8; Dec precip 64.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Station normal snowfall about 4 cm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+    "quote": "Average snowfall inches (cm) … 1.4 (3.6)",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March high 10.9, May 16.5; lows 1.3 to 6.6; May rain 25.4 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 10.9, May 16.5; lowC Mar 1.3, May 6.6; precip May 25.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September high 19.1, November 10.6; November wettest at 71.3 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 19.1, Nov 10.6; precip Nov 71.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "July and August together under 20 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precip Jul 7.9, Aug 9.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Relative humidity about 74–93%; July–August afternoons about 22 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "humidityPct 73.5–93.1; highC Jul 21.6, Aug 21.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Changes since 1991–2020: +0.2 °C summer highs, +0.2 °C January lows, −4.4% precipitation",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2; janLowDeltaC 0.2; annualPrecipDeltaPct −4.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Olympic snowpack −34% 1900–2009; WA spring snowpack −29/−44/−65%; 8 of 17 rivers; wells +275%; SB 6091 metering pilot",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/salish-sea/stream-flow",
+    "quote": "From 1900-2009 the North Cascades snow-pack retreated 56% while the Olympic Mountains snow-pack declined 34%.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Olympic glaciers expected largely to disappear by 2070",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Olympic_Mountains",
+    "quote": "Due to global warming, glaciers in the Olympics are expected to largely disappear by 2070.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Ditch company incorporated November 1895; picnic near Callen’s Corner on 1 May 1896; David R. Callen question",
+    "verdict": "supported",
+    "sourceUrl": "https://www.sequimgazette.com/?p=3868",
+    "quote": "a founding member of the Sequim Prairie Ditch Company, incorporated in November 1895",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "180 cfs (about 5.1 m³/s) in August and September supports healthy fish runs",
+    "verdict": "supported",
+    "sourceUrl": "https://lawfilesext.leg.wa.gov/law/wsr/2012/23/12-23-054.htm",
+    "quote": "an instream flow level of 180 cfs in August through September has been determined as the level that will help support healthy fish runs",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Five lavender farms opened 1995; growers’ association 1996; first festival 1997; fallow dairy pasture; civic leaders chose lavender for agritourism",
+    "verdict": "supported",
+    "sourceUrl": "https://www.spokesman.com/stories/2022/aug/06/lavender-fields-forever-sequim-in-the-olympic-peni/",
+    "quote": "civic leaders floated the idea of introducing agritourism to the area and chose lavender as the star crop",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Spit about 8 km long, longest natural sand spit in the US, growing about 4.6 m a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dungeness_Spit",
+    "quote": "approximately 5 miles (8 km) … the longest natural sand spit in the United States … growing in length by about 15 feet (4.6 m) per year",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Manis found two tusks 8 August 1977 in a dry peat bog in Happy Valley; Gustafson; 13,800-year-old point",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Manis_Mastodon_site",
+    "quote": "was excavating a dry peat bog on his property in Happy Valley (just south of Sequim, WA) with a backhoe when he found two tusks",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Name from Klallam sxʷčkʷíyəŋ, “hunting ground” or “place for going to shoot”; adopted 1879; S’Klallam means “the strong people”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+    "quote": "The name Sequim is derived from the Klallam word sxʷčkʷíyəŋ, which means \"hunting ground\" or \"place for going to shoot\".",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Quimper and Vancouver in the 1790s; settlers in the 1850s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+    "quote": "Manuel Quimper and George Vancouver explored the region's coast in the 1790s. The first European settlers arrived in the Dungeness Valley in the 1850s",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Vancouver named New Dungeness in 1792 after the Dungeness headland in England",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dungeness_Spit",
+    "quote": "British explorer George Vancouver named the landform in 1792 … He named it after the Dungeness headland in England.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Treaty of Point No Point signed 26 January 1855; land ceded",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_Point_No_Point",
+    "quote": "The Point No Point Treaty was signed on January 26, 1855",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1874 purchase of 210 acres (85 ha); Jamestown named for James Balch; Native people barred from buying property",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jamestown_S%27Klallam_Tribe",
+    "quote": "a group purchased a tract of 210 acres (0.85 km2) and established a community near Dungeness named \"Jamestown\" in honor of village leader James Balch",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Railway near the end of WWI; dairy farms; population 3,013 (1980)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+    "quote": "Near the end of World War I, Sequim became a stop for a railway that passed through from Port Angeles to Port Townsend",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Recognition 10 February 1981; tribal centre and Seven Cedars Casino at Blyn; tribe owns Railroad Bridge Park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jamestown_S%27Klallam_Tribe",
+    "quote": "the United States Department of the Interior granted them such recognition on February 10, 1981.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "2011 DNA, CT and radiocarbon study; point sharpened by human hands; 800 years older than Clovis; some less certain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Manis_Mastodon_site",
+    "quote": "The CT scan clearly established the spear point had been sharpened to a needle point by human hands.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Six-year effort; reservation 13.49 acres (about 5.5 ha), administrative; more than 1,000 acres owned; 40+ watershed documents since 1989",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jamestown_S%27Klallam_Tribe",
+    "quote": "comprising 0.145 km (13.49 acres) … The reservation is the location of the tribal government administration, not a residential area.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Irrigation Festival 130th edition in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+    "quote": "reaching its 130th edition in 2025",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Marina built 1985 on 22 acres donated by the Wayne family; Wild Goose; Port of Port Angeles",
+    "verdict": "supported",
+    "sourceUrl": "https://portofpa.com/marine/john-wayne-marina/",
+    "quote": "John Wayne Marina was constructed in 1985 on 22 acres of land donated by the John Wayne family.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file: “A lavender farm in Sequim, WA during the Lavender Festival”, 2004-08, CC BY-SA 3.0 / GFDL, by Kgrr",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sequim_WA_Lavender_Farm.JPG",
+    "quote": "English: A lavender farm in Sequim, WA during the Lavender Festival",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "stands about 55 km southwest",
+    "now": "stands about 54 km southwest",
+    "why": "Straight-line distance between Wikipedia coordinates for Sequim and Mount Olympus is 53.9 km."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The prairie was dry enough that settlers called it “the desert” until ditches from the Dungeness River reached it in the 1890s.",
+    "now": "Settlers knew the dry prairie as “the desert” before ditches from the Dungeness River reached it in the 1890s.",
+    "why": "Wikipedia says the prairie was known as “the desert” and that canals arrived in the 1890s; it does not say the name ended then."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Pacific storms reach the Olympic Mountains from the west and southwest and are forced up",
+    "now": "Weather fronts moving east from the Pacific are forced up",
+    "why": "No source gives a west and southwest storm track; the Hurricane Ridge article says fronts travel east toward the peninsula."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Dry summers and wet winters put the town in the warm-summer Mediterranean class (Csb), rare on this coast.",
+    "now": "Dry summers and wet winters put the town in the warm-summer Mediterranean class (Csb); Wikipedia gives the same class to the Hoh Rain Forest, so what sets Sequim apart is how little falls, not when.",
+    "why": "“Rare on this coast” is contradicted: Wikipedia classes the Hoh Rain Forest and Carlsborg as Csb too."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "in September 2020 the state Department of Natural Resources raised Clallam County to very high or extreme fire danger.",
+    "now": "in September 2020, when most of the state stood at very high or extreme fire danger, the Department of Natural Resources rated Clallam County “high”.",
+    "why": "The Sequim Gazette report says DNR listed Clallam and Jefferson counties as “high” while most counties were very high or extreme."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "a federal levee built in 1963 is being set back, with county and tribal projects aimed at improving flood safety and reconnecting floodplain.",
+    "now": "the Army Corps levee built there in the 1960s has been set back in a county and Jamestown S’Klallam project to reconnect floodplain, with a final phase still in planning.",
+    "why": "Sources give the levee as built in the 1960s (one county document says 1964), not 1963; the setback has largely been built."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "and in 2026 local reporting described a river system at its limits in late summer.",
+    "now": "and in July 2026 local reporting described the Dungeness River water system as at its limits, with irrigators facing cutbacks at critical low flows.",
+    "why": "Restated to what the July 2026 Peninsula Daily News report says."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "air quality peaked in the very unhealthy range in Clallam County in September 2020, and smoke cancelled school sports in Sequim in September 2025.",
+    "now": "Clallam County’s air quality reached the hazardous range on 11–12 September 2020, and smoke from the Bear Gulch Fire cancelled Sequim Middle School sports on 17 September 2025.",
+    "why": "Reported values were 347 and 304 (hazardous), not very unhealthy; 2025 detail made specific to the Sequim Gazette report."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Feeder bluffs along the strait west of Dungeness Spit retreated about 36 cm a year on average in 2001–2012, with episodic slumps, and Clallam County requires homes to set back from the edge.",
+    "now": "Feeder bluffs in the Dungeness drift cell retreated about 36 cm a year on average in 2001–2012, with local rates up to about 1.9 m a year, and Clallam County code requires a geotechnical analysis that sets building setbacks on marine bluffs.",
+    "why": "The study gives a mean of 0.36 m a year and a range of 0–1.88 m a year; county code sets setbacks from site analysis rather than a fixed edge setback."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "only about 1% of its businesses are in the hazard zone.",
+    "now": "only about 1% of its businesses were in the hazard zone in the state’s 2011 data.",
+    "why": "The state fact sheet uses 2011 economic data."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Port Angeles, about 28 km west,",
+    "now": "Port Angeles, about 28 km west-northwest,",
+    "why": "Bearing from Sequim to Port Angeles is 282°, west-northwest."
+   },
+   {
+    "field": "place.settlementsWithinZone[Carlsborg].note",
+    "was": "Census-designated place about 5 km west on US 101, near the private Sequim Valley Airport.",
+    "now": "Census-designated place about 4 km west-northwest on US 101, near the privately owned Sequim Valley Airport.",
+    "why": "Straight-line distance 4.4 km at 285°; the 5 km figure in Wikipedia is by road."
+   },
+   {
+    "field": "place.thingsToDo[Sequim Bay State Park].note",
+    "was": "about 7 km southeast of town",
+    "now": "about 7 km east-southeast of town",
+    "why": "Bearing 121°, east-southeast."
+   },
+   {
+    "field": "place.thingsToDo[Hurricane Ridge].note",
+    "was": "reached by a road about 29 km long from Port Angeles",
+    "now": "about 29 km by road from Port Angeles",
+    "why": "Wikipedia gives 18 miles (29 km) by road from Port Angeles."
+   },
+   {
+    "field": "place.growability.growsWell[4]",
+    "was": "Berries, a focus of local Master Gardener programmes",
+    "now": "Berries, with summer watering",
+    "why": "No source for a Master Gardener berry focus was found."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "since July and August bring well under 10 mm of rain each in the atlas record",
+    "now": "since July and August bring under 10 mm of rain each in the atlas record",
+    "why": "August is 9.4 mm in the datasheet, not well under 10 mm."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Gravelly and cobbly loamy sand under a dark surface layer, on river terraces and alluvial fans (the Sequim series)",
+    "now": "Gravelly sandy loam with a dark surface layer over sandy, gravel-rich subsoil, on river terraces and alluvial fans (the Sequim series)",
+    "why": "The series is sandy-skeletal with a gravelly sandy loam surface; Wikipedia describes gravelly and sandy loam; “cobbly” unsupported."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "…with rapid permeability… (pH 6.8 in its typical pedon)… the lavender growers’ association quotes a higher 7.0–8.0",
+    "now": "Permeability claim dropped; pH given as 6.6–6.8 in the typical pedon; 7.0–8.0 attributed to the festival site; water-holding marked as inference",
+    "why": "Rapid permeability came from a neighbouring series page; the typical pedon shows neutral pH 6.6 and 6.8 horizons."
+   },
+   {
+    "field": "profile.citations[NOAA].note",
+    "was": "Annual precipitation 16.85 in (about 428 mm); annual snowfall 1.4 in (about 36 mm).",
+    "now": "metric only",
+    "why": "House rule: imperial figures converted everywhere."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "and storms arriving from the west and southwest are forced up its flanks.",
+    "now": "and weather fronts moving east from the Pacific are forced up its flanks.",
+    "why": "No source for a west and southwest storm track; fronts travel east per Wikipedia."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "set instream flows for a basin it describes as critical for endangered fish, and since then",
+    "now": "set instream flows for the basin and required mitigation for new groundwater use, and since then",
+    "why": "The “critical for endangered fish” wording could not be confirmed on a reachable page."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "Local reporting in 2026 described a water system at its limits, with less snow, earlier melt and a river that runs low for longer.",
+    "now": "Local reporting in July 2026 described the river’s water system as at its limits: flows are now posted as adequate, low, critical low or extreme, and irrigators may have to cut back or stop diverting at the lowest levels.",
+    "why": "The report’s content is the colour-coded flow levels and irrigation cutbacks; “less snow, earlier melt” was not found in it."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "The growers’ association now bills Sequim as the lavender capital of North America; that is its own branding, not an independent title.",
+    "now": "Sequim is now nicknamed the “Lavender Capital of North America”, a promotional title rather than an independent ranking.",
+    "why": "Wikipedia gives the nickname as the city’s, not only the association’s."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "when the atlas record gives well under 10 mm of rain a month.",
+    "now": "when the atlas record gives under 10 mm of rain a month.",
+    "why": "August is 9.4 mm in the datasheet."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "which the Department of Ecology measured retreating about 36 cm a year on average in 2001–2012 in the Dungeness drift cell, with episodic slumps much larger than that.",
+    "now": "which a study for the Department of Ecology measured retreating about 36 cm a year on average in 2001–2012 in the Dungeness drift cell, with local rates up to about 1.9 m a year.",
+    "why": "The study reports a mean of 0.36 m a year and a range of 0–1.88 m a year; “episodic slumps” was not in the source."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "and Clallam County requires homes to set back from the edge.",
+    "now": "and Clallam County code requires a geotechnical analysis that sets building setbacks on marine bluffs.",
+    "why": "County code sets bluff setbacks by site analysis."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "show water about 3 m high at Dungeness and about 1.5 m high at Blyn,",
+    "now": "show water about 3 m high in parts of the Dungeness area and about 1.5 m high at Blyn, as reported by the Sequim Gazette,",
+    "why": "The state release gives about 1.5 m at the New Dungeness lighthouse; the 3 m figure is the Gazette’s for the Dungeness area."
+   },
+   {
+    "field": "history.why",
+    "was": "Pacific storms climb the Olympic Range from the west and southwest and drop",
+    "now": "Weather fronts moving east from the Pacific climb the Olympic Range and drop",
+    "why": "No source for a west and southwest storm track."
+   },
+   {
+    "field": "history.why",
+    "was": "is the warm-summer Mediterranean climate, rare on this rainforest coast, and it shaped",
+    "now": "is the warm-summer Mediterranean climate (Csb), and it shaped",
+    "why": "Wikipedia classes the Hoh Rain Forest as Csb too, so the class is not rare on this coast."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "named the long sand spit New Dungeness after the headland in Kent.",
+    "now": "named the long sand spit New Dungeness after the Dungeness headland in England.",
+    "why": "Sources say England; Kent is not in the sources read."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "bought 210 acres (about 85 hectares) near Dungeness",
+    "now": "bought about 85 hectares near Dungeness",
+    "why": "House rule: metric only."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Lavender arrived in the mid-1990s, and retirees followed: the population rose from 3,013 in 1980 to 8,024 in 2020.",
+    "now": "Lavender arrived in the mid-1990s; the population, 3,013 in 1980, reached 8,024 in 2020, when almost half the residents were 65 or older.",
+    "why": "No source says retirees followed the lavender; the growth began well before it."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "let the families keep a shoreline community without federal help or a reservation.",
+    "now": "let the families keep a shoreline community without the federal assistance that relocation would have brought.",
+    "why": "The source says the band stayed without the federal assistance relocation would have enabled; the tribe now has a small reservation."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "but the tribe owns more than 1,000 acres in Clallam and Jefferson counties, and its natural resources department has worked mainly on the Dungeness River watershed since 1989.",
+    "now": "but the tribe owns more than 400 hectares in Clallam and Jefferson counties, and its natural resources department, focused mainly on the Dungeness River watershed, has helped complete more than 40 watershed plans, studies and recovery plans since 1989.",
+    "why": "Metric conversion; the 1989 date belongs to the count of watershed documents, not to the start of the work."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "donated about 22 acres (about 9 hectares) of shoreline",
+    "now": "donated about 9 hectares of shoreline",
+    "why": "House rule: metric only."
+   },
+   {
+    "field": "hero.alt",
+    "was": "A lavender farm in Sequim, Washington, photographed in 2004",
+    "now": "A lavender farm in Sequim, Washington, during the Lavender Festival, photographed in 2004",
+    "why": "Matched to the Commons description."
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "Tusk, ditch, lavender",
+    "now": "Tusks to lavender",
+    "why": "House rule: at most 20 characters."
+   }
+  ],
+  "removed": []
  }
 }

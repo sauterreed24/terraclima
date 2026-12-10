@@ -10,22 +10,21 @@
   "name": "Bishop & the Owens Valley",
   "lat": 37.3614,
   "lon": -118.395,
-  "elevationM": 1253,
-  "reliefContext": "Owens Valley floor, with the Sierra Nevada crest ~25 km west (Mt. Whitney, 4421 m, rises ~90 km south-southeast) and the White Mountains (White Mtn Peak, 4344 m) just east.",
-  "biome": "Great Basin sagebrush steppe",
+  "elevationM": 1260,
+  "reliefContext": "Bishop lies at an elevation of 1,260 m near the northern end of the Owens Valley, between the Sierra Nevada and the White Mountains. Mount Tom, about 23 km west, stands at an elevation of 4,163 m and Mount Humphreys, about 27 km west-southwest, at an elevation of 4,265 m; White Mountain Peak, about 33 km north-northeast, stands at an elevation of 4,344 m.",
+  "biome": "Great Basin and Mojave transition: big sagebrush, rabbitbrush and saltbush shrubland on alluvial fans and basin floor, with cottonwood and willow along irrigated creeks",
   "koppen": "BWk",
   "archetypes": [
    "rain-shadow-sanctuary",
-   "high-desert-escape",
-   "desert-oasis"
+   "high-desert-escape"
   ],
   "drivers": [
    "rain-shadow",
    "elevation-lapse-rate"
   ],
-  "summaryShort": "North America's deepest rain shadow, held between the two highest walls of the continental US.",
-  "summaryImmersive": "Bishop sits in the lee of the Sierra — the mountain wall that wrings Pacific storms dry before they reach the Owens Valley. Annual precipitation is just ~130 mm, yet Sierra snowmelt flows through the valley in irrigation ditches older than California statehood. Summers are hot but dry; winter nights bite under brilliantly clear skies. On a clear February morning you can stand in the valley and see both Whitney's summit and the bristlecone pines of the White Mountains — the oldest non-clonal trees on Earth — in a single view.",
-  "whyDistinct": "The Sierra Nevada rises over 3000 m immediately west, producing one of the most extreme rain-shadow gradients on the continent. Yearly precipitation drops from ~550 mm at Mammoth Lakes, much of it as snow, to ~130 mm at Bishop only ~50 km east.",
+  "summaryShort": "Bishop sits on the Owens Valley floor in the rain shadow of the Sierra Nevada, with about 126 mm of precipitation a year, hot dry afternoons and hard-frost nights.",
+  "summaryImmersive": "Looking west from Main Street, the Sierra Nevada rises as a granite wall more than 3,000 m above the valley floor; to the east the White Mountains climb as high. Bishop sits between them on the Owens Valley floor, which the Sierra keeps in its rain shadow: about 126 mm of precipitation falls in an average year, most of it from December to February. Summer afternoons average about 36 °C, yet the dry air lets nights fall back to about 12 °C. Winter afternoons are mild, near 13 °C, over nights below freezing. Water still comes down Bishop Creek from the high country, but most of the valley’s land and water rights have belonged to Los Angeles since the 1920s, and that settlement shapes the town as much as the weather does.",
+  "whyDistinct": "Pacific storms rise over the Sierra Nevada and drop most of their moisture on the western slope, so air reaching the Owens Valley has little left to give. The atlas record puts Bishop’s precipitation at about 126 mm a year, against about 539 mm at Mammoth Lakes, at an elevation of 2,400 m about 60 km west-northwest. The valley floor’s elevation keeps summer cooler than the low deserts, while dry, clear air lets it lose heat fast at night, giving a summer day-night swing of about 23.5 °C.",
   "climate": {
    "tempHighC": [
     8.6,
@@ -114,97 +113,110 @@
    "annualPrecipMm": 131,
    "frostFreeDays": 165,
    "gdd10": 2100,
-   "hardinessZone": "7b",
+   "hardinessZone": "8a",
    "chillHours": 1600,
    "diurnalSummerC": 18,
    "diurnalWinterC": 14
   },
   "soil": {
-   "texture": "Gravelly sandy loam on alluvial fans",
-   "drainage": "excessive",
+   "texture": "Loamy sand to loam on alluvial fans and low terraces; calcareous loams, some saline, on the valley floor and floodplain",
+   "drainage": "good",
    "phRange": [
-    7.2,
-    8.4
-   ],
-   "organicMatterPct": [
-    0.5,
-    2
+    6.2,
+    8.5
    ],
    "waterHolding": "low",
-   "notes": "Alkaline desert soils; irrigation and organic amendments are essential."
+   "notes": "NRCS describes Dehy soils on Owens Valley fans and terraces as loamy sand to loam, strongly acid to neutral, and the Bishop series on floodplains and fans as poorly drained and calcareous. A UC Cooperative Extension table for West Bishop lists Dehy at pH 6.2–6.8 and saline Pokonahbe–Numu soils at pH 8.5. The 6.2–8.5 span joins those published values and is an editor’s estimate, as are the drainage and water-holding ratings."
   },
   "growability": {
    "score": 58,
-   "hardinessZone": "7b",
+   "hardinessZone": "8a",
    "growsWell": [
-    "Apples (heritage)",
+    "Apples",
     "Pears",
-    "Figs",
-    "Peaches (with irrigation)",
-    "Grapes",
-    "Mediterranean herbs",
-    "Alfalfa"
+    "Quinces",
+    "Berries and other small fruits",
+    "Tomatoes and peppers from transplants, with frost protection",
+    "Irrigated hay and pasture"
    ],
    "tricky": [
-    "Blueberries (soil pH)",
-    "Most leafy greens in summer heat",
-    "Non-irrigated anything"
+    "Pomegranates (may not ripen on the valley floor north of the Poverty Hills)",
+    "Nut trees (not recommended locally)",
+    "Early-blooming fruit in low spots where frost settles",
+    "Anything without irrigation"
    ],
-   "orchard": "Historic orchard belts along Bishop Creek. Dependent on irrigation but climate is well-matched for stone fruit and pome fruit."
+   "orchard": "Inyo and Mono Master Gardeners say tree fruit is not easy here, mostly because of frequent late frosts, and name apples, pears and quinces as the most reliable. Frost damage is likelier in low ground where cold air settles. They list about 2,200–2,500 chill hours (below about 7 °C) for Bishop, and suggest small fruits as an easier start than trees.",
+   "homeGarden": "Local Master Gardeners put Bishop’s average last frost in early to mid-May and advise planting when the soil warms, using transplants for tomatoes and peppers and keeping frost protection on tomatoes until at least the end of May. With about 126 mm of precipitation a year, every bed needs irrigation."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "On 6 February 2015 the Round Fire burned about 28 km² and destroyed 40 homes at Swall Meadows and Paradise, about 26 km northwest; EPA expects heat and drought to make California fires more severe, frequent and extensive."
    },
    "flood": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "In March 2023 every Owens Valley waterway reached flood stage and the National Weather Service expected flooding in Bishop; Owens River out-of-bank flooding followed from May with the big snowmelt."
    },
    "drought": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 126 mm falls in an average year and the longest dry spell averages about 106 days; the station’s driest rain year (July 2006 to June 2007) brought about 38 mm, and Los Angeles exports most valley water."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The atlas record averages about 72 days a year above 35 °C; the airport station reached its record 44 °C on 10 July 2021, and its 1991–2020 normals give about 29 days a year at or above 38 °C."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −12.8 °C, with about 135 frost nights a year; the station’s record low is −22 °C, set in December 1988 and again in December 1990."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 6 September 2020 smoke from the Creek Fire and SQF Complex west of the Sierra drifted into Bishop, where ABC30 reported an air quality index of 449; Owens Lake dust is a separate air hazard down-valley."
    },
    "storm": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "A Monthly Weather Review study found Owens Valley high-wind events most frequent in spring and early autumn, peaking in the afternoon and raising dust storms, and the Weather Service issues High Wind Warnings for the northern Owens Valley."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town sits on gentle valley floor and fans, but debris flows do reach fans: in 1952 one ran down the Cottonwood Canyon fan near Bishop after a White Mountains thunderstorm, and burned slopes raise the risk."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Bishop lies inland behind the Sierra Nevada at an elevation of 1,260 m, with no sea, tidal or lake-shore exposure; its flood risk comes from snowmelt and storms."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 50,
-    "precipDeltaPct": -75,
-    "note": "vs Mammoth Lakes below the Sierra crest — Bishop receives less than a quarter of the precipitation."
+    "radiusKm": 60,
+    "precipDeltaPct": -77,
+    "note": "Against Mammoth Lakes, about 60 km west-northwest just below the Sierra crest: the atlas records give about 126 mm a year at Bishop and about 539 mm at Mammoth Lakes."
    }
   ],
   "nearbyContrasts": [
    {
-    "label": "Mammoth Lakes (2400 m, 50 km NW)",
-    "note": "Roughly four times Bishop's precipitation, much of it as deep snow; ski-town snow climate."
+    "placeId": "mammoth-lakes-ca",
+    "label": "Mammoth Lakes, CA",
+    "note": "At an elevation of 2,400 m about 60 km west-northwest, close under the Sierra crest: the atlas record gives about 539 mm of precipitation a year, snow on the ground on about 180 days and about 105 frost-free days, against about 126 mm, 6 days and 171 days at Bishop."
    },
    {
-    "label": "Death Valley (south, lower)",
-    "note": "Driest place in NA; Bishop's shadow is still in the rain-shadow belt but higher and cooler."
+    "placeId": "lone-pine-ca",
+    "label": "Lone Pine, CA",
+    "note": "About 89 km south-southeast at the southern end of the same valley, below Mount Whitney; the atlas record gives winter nights near 1 °C and about 247 frost-free days, against about −4 °C and 171 days at Bishop."
+   },
+   {
+    "placeId": "death-valley-ca",
+    "label": "Death Valley (Furnace Creek), CA",
+    "note": "About 169 km southeast and below sea level: the atlas record gives summer afternoons near 46 °C and about 54 mm of precipitation a year, against about 36 °C and 126 mm at Bishop."
    }
   ],
   "scores": {
@@ -218,133 +230,732 @@
   "liveSignals": {
    "costPressure": 62,
    "accessFriction": 58,
-   "note": "Bishop is the eastern Sierra's practical hub, but the live-here friction is real: local housing-element material flags limited supply and rental pressure in Bishop/Inyo, while Inyo's community health assessment frames housing, transportation, and care access as social-determinant constraints. Northern Inyo gives the valley a local emergency-care anchor and Eastern Sierra Transit links Bishop north/south, yet specialist depth, airports, and urban services still require long US-395 travel.",
+   "note": "Bishop is the services hub of the northern Owens Valley, but room to grow is scarce: the Los Angeles Department of Water and Power controls much of the surrounding land, and at the 2020 census 63% of the city’s occupied homes were rented, with a homeowner vacancy rate of 0.9%. Northern Inyo Hospital runs the only emergency department in Bishop and northern Inyo County. Eastern Sierra Transit buses reach Reno and Lancaster, and United Express flies from the airport just east of town; most specialist care and big-city services mean long drives on US 395.",
    "sources": [
     {
-     "label": "City of Bishop - 2021-2029 Housing Element",
-     "url": "https://cms9files1.revize.com/bishopca/Document%20Center/Department/Planning/General%20Plan/FINAL%202021-2029%20HOUSING%20ELEMENT.pdf"
+     "label": "Wikipedia — Bishop, California (2020 census housing, land control, transport)",
+     "url": "https://en.wikipedia.org/wiki/Bishop,_California"
     },
     {
-     "label": "Inyo County - Community Health Assessment Report (2024)",
-     "url": "https://www.inyocounty.us/sites/default/files/2025-05/Inyo%20County%20Community%20Health%20Assessment%20Report_5.29.2024_0.pdf"
+     "label": "Wikipedia — Eastern Sierra Regional Airport (scheduled service)",
+     "url": "https://en.wikipedia.org/wiki/Eastern_Sierra_Regional_Airport"
     },
     {
-     "label": "Northern Inyo Healthcare District - Emergency Services",
-     "url": "https://www.nih.org/services/hospital-services/emergency/"
-    },
-    {
-     "label": "Eastern Sierra Transit Authority - Routes & Schedules",
-     "url": "https://www.estransit.com/routes-schedules"
+     "label": "Northern Inyo Healthcare District — Emergency Department (read as a search result)",
+     "url": "https://www.nih.org/services/emergency-department/"
     }
    ]
   },
   "relocationFit": [
-   "climbers",
-   "remote workers",
-   "high-desert lovers"
+   "climbers and boulderers",
+   "anglers and backcountry packers",
+   "high-desert lovers",
+   "remote workers who want mountain access"
   ],
   "travelFit": [
-   "Sierra eastside climbing/skiing access",
-   "bristlecone pine forest",
-   "dark-sky"
+   "bouldering and climbing",
+   "ancient bristlecone pines",
+   "eastern Sierra trailheads",
+   "Mule Days",
+   "petroglyphs and rail history"
   ],
-  "whoWouldLove": "High-desert romantics; climbers; anyone who wants big-mountain access without mountain-town prices.",
-  "whoMightNot": "Humidity-lovers; those needing close cultural/urban amenities; anyone sensitive to summer smoke.",
-  "confidence": "high"
+  "whoWouldLove": "Climbers, anglers, packers and high-desert people who want granite, trout water and the bristlecone forest close by, and who like dry air, big skies and a small town.",
+  "whoMightNot": "Anyone who needs a city, a wide choice of rentals, specialist medical care nearby or a green lawn without irrigation; summer brings weeks above 35 °C and wildfire smoke.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Bishop",
+    "role": "hub",
+    "population": "3,819 (2020)",
+    "note": "Inyo County’s only incorporated city, incorporated in 1903 and named for Bishop Creek; Wikipedia counts 19,016 people in the wider built-up area at the 2020 census."
+   },
+   {
+    "name": "West Bishop",
+    "role": "town",
+    "population": "2,754 (2020)",
+    "note": "Census-designated place about 6 km west of the city centre, one of the unincorporated communities that make up most of greater Bishop."
+   },
+   {
+    "name": "Dixon Lane–Meadow Creek",
+    "role": "town",
+    "population": "2,780 (2020)",
+    "note": "Census-designated place about 3 km northwest of the city centre; with West Bishop and the reservation it adds about 15,000 people to greater Bishop, by Wikipedia’s count."
+   },
+   {
+    "name": "Bishop Paiute Reservation",
+    "role": "tribal",
+    "note": "Reservation of the Bishop Paiute Tribe, about 3.6 km² on the lower slopes and fan west of the city; about 1,441 tribal members live there, according to Wikipedia."
+   },
+   {
+    "name": "Big Pine",
+    "role": "town",
+    "population": "1,875 (2020)",
+    "note": "About 24 km south-southeast on US 395; the Big Pine Paiute Tribe of the Owens Valley has its headquarters here."
+   },
+   {
+    "name": "Swall Meadows",
+    "role": "hamlet",
+    "population": "178 (2020)",
+    "note": "Residential community about 26 km northwest on the Sherwin Grade, at an elevation of about 2,000 m; the Round Fire destroyed 39 of its homes in February 2015."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk among the bristlecone pines of the White Mountains",
+    "kind": "nature",
+    "season": "mid-May to November",
+    "note": "The Ancient Bristlecone Pine Forest is generally open from mid-May to the end of November, weather permitting; the Methuselah Grove trail is a 7.2 km loop from the Schulman Grove visitor centre, which stands at an elevation of 3,001 m."
+   },
+   {
+    "label": "Boulder at the Happy and Sad Boulders on the Volcanic Tableland",
+    "kind": "nature",
+    "season": "autumn to spring",
+    "note": "Two drainages in the Bishop Tuff on the Inyo–Mono county line, managed by the BLM; by BLM directions the Happy Boulders parking is about 3.7 km along Chalk Bluff Road. Summer afternoons on the valley floor average about 36 °C."
+   },
+   {
+    "label": "Climb the granite boulders of the Buttermilks",
+    "kind": "nature",
+    "season": "autumn to spring",
+    "note": "Quartz monzonite boulders below Basin Mountain west of town; Wikipedia counts more than 2,000 bouldering locations around Bishop."
+   },
+   {
+    "label": "See the Fish Slough petroglyphs",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "By BLM directions, take US 6 north for about 2.3 km, Five Bridges Road for about 3.9 km and Fish Slough Road for about 9.8 km; the rock art is beside the road, and touching it damages it."
+   },
+   {
+    "label": "Visit the Laws Railroad Museum",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A historical site built around the original depot of the narrow-gauge Carson and Colorado line, where the first train arrived on 1 April 1883."
+   },
+   {
+    "label": "Watch the Bishop Mule Days parade",
+    "kind": "culture",
+    "season": "late May",
+    "note": "First held in 1970 and now spread around Memorial Day weekend; the Saturday parade on US 395 allows no motorised vehicles, only people on foot, mules and horses."
+   },
+   {
+    "label": "Visit the Owens Valley Paiute Shoshone Cultural Center",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Run by the Bishop Paiute Tribe, with art and artefacts of the area’s Paiute and Timbisha peoples and a store selling contemporary beadwork and basketry."
+   },
+   {
+    "label": "Climb in the Owens River Gorge",
+    "kind": "nature",
+    "season": "autumn to spring",
+    "note": "A 16 km canyon cut by the Owens River through the Bishop Tuff north of town; the lower gorge was dried by diversion from 1953 to 1991 and has had limited flows restored since."
+   }
+  ]
  },
  "experience": {
-  "feel": "Bishop feels like the desert pressed up against the High Sierra. It sits in North America's deepest rain shadow — barely 130 mm of rain a year — yet Sierra snowmelt runs through town in century-old ditches, and the light off Mount Whitney and the White Mountains is almost unreal.",
+  "feel": "Dry and bright. Summer afternoons average about 36 °C but nights fall to about 12 °C, and winter brings mild afternoons near 13 °C over nights below freezing, under a wall of Sierra granite.",
   "seasons": {
-   "winter": "Cold, clear, and sharply diurnal — afternoons near 13°C under brilliant sun, nights dropping below freezing, and just enough valley snow to dust the sage before it melts.",
-   "spring": "Windy and luminous — afternoons climbing through the teens into the 20s, the Sierra peaks still deep in snow, and the eastside coming alive for climbers and anglers.",
-   "summer": "Hot and bone-dry — afternoons near 34°C with humidity often below 10%, but the huge day-night swing drops evenings back into real comfort. Wildfire smoke off the Sierra is the summer wildcard.",
-   "autumn": "Arguably the finest season — golden cottonwoods, calm warm days, crisp nights, and the famous eastside light at its sharpest before winter."
+   "winter": "Afternoons near 13 °C and nights near −4 °C, with frost most nights. December to February bring most of the year’s precipitation, about 71 mm in all, yet snow lies on the ground on only about 6 days a year; the airport station averages about 17 cm of snowfall a season.",
+   "spring": "Warming fast: April afternoons average about 23 °C, but nights still sit near 2 °C and the average last frost comes in early to mid-May. Spring and early autumn bring the valley’s most frequent high winds, which can raise dust.",
+   "summer": "Hot and dry, with afternoons near 36 °C and about 72 days a year above 35 °C, but nights near 12 °C, because the dry air sheds heat after sunset. Smoke from Sierra fires can drift in during the fire season.",
+   "autumn": "October afternoons average about 25 °C and nights about 3 °C, with little rain. The first frosts return, and the day-night swing stays wide until the winter storms."
   },
-  "travelerFit": "Visitors come for Sierra eastside climbing and skiing, the ancient bristlecone pines, and some of the darkest skies in California.",
-  "residentFit": "It rewards climbers, anglers, and high-desert people who want big-mountain access without mountain-town prices.",
-  "texture": "A spare, spectacular place to live: the main things to weigh are intense summer heat and aridity, Sierra wildfire smoke, and water that depends entirely on the snowpack above."
+  "travelerFit": "Visitors come for bouldering on the Volcanic Tableland and in the Buttermilks, the bristlecone pines of the White Mountains, Sierra trailheads and trout water, petroglyphs, rail history and the Mule Days parade.",
+  "residentFit": "It suits climbers, anglers, packers and retirees who want a small, practical hub under the Sierra and accept heat, smoke, scarce housing and long drives for big-city care.",
+  "texture": "Water and land set the terms here more than climate does. Los Angeles owns most of the surrounding land and water, so the town cannot spread far; gardens live on irrigation, summer brings weeks of 35 °C afternoons and some smoky days, and Reno and Los Angeles are long drives away on US 395."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA Climate Normals — Bishop AP",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Temperature and precipitation corrected to GHCN-Daily USW00023157 (Bishop AP, 3.4 km away, 35 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual, Bishop AP (USW00023157)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "note": "Annual precipitation normal about 123 mm; about 29 days a year at or above about 38 °C and 139 nights at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00023157&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,ANN-TMAX-AVGNDS-GRTH090,ANN-TMIN-AVGNDS-LSTH032,ANN-TMAX-AVGNDS-GRTH100&includeStationName=true&includeStationLocation=1"
    },
    {
-    "label": "California Dept. of Water Resources",
-    "kind": "oss-data"
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
+    "kind": "usda",
+    "note": "The Owens Valley floor around Bishop is shaded 8a, with 7b on the rising ground toward the Sierra; the station’s average yearly low of about −14 °C would fall in 7b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
    },
    {
-    "label": "USGS Owens Valley studies",
-    "kind": "usgs",
-    "url": "https://www.usgs.gov/"
+    "label": "US EPA — What Climate Change Means for California (EPA 430-F-16-007, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+   },
+   {
+    "label": "Wikipedia — Bishop, California (history, station climate table, 2020 census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bishop,_California"
+   },
+   {
+    "label": "Wikipedia — Owens Valley (rain shadow, geology, water diversion)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Owens_Valley"
+   },
+   {
+    "label": "Wikipedia — California water wars",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/California_water_wars"
+   },
+   {
+    "label": "Wikipedia — Owens Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Owens_Lake"
+   },
+   {
+    "label": "Wikipedia — Mono people (Owens Valley Paiute districts and names)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mono_people"
+   },
+   {
+    "label": "Wikipedia — Owens Valley Indian War",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Owens_Valley_Indian_War"
+   },
+   {
+    "label": "Wikipedia — Bishop Paiute Tribe",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bishop_Paiute_Tribe"
+   },
+   {
+    "label": "Wikipedia — Ancient Bristlecone Pine Forest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ancient_Bristlecone_Pine_Forest"
+   },
+   {
+    "label": "Wikipedia — Bishop Mule Days",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bishop_Mule_Days"
+   },
+   {
+    "label": "Wikipedia — Swall Meadows, California (Round Fire, 2015)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Swall_Meadows,_California"
+   },
+   {
+    "label": "Wikipedia — Mammoth Lakes, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
+   },
+   {
+    "label": "Wikipedia — Bishop Tuff",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bishop_Tuff"
+   },
+   {
+    "label": "Wikipedia — Los Angeles Aqueduct",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Los_Angeles_Aqueduct"
+   },
+   {
+    "label": "Wikipedia — Owens River Gorge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Owens_River_Gorge"
+   },
+   {
+    "label": "Wikipedia — Mount Tom, Mount Humphreys and White Mountain Peak (coordinates and elevations)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Tom_(California)"
+   },
+   {
+    "label": "BLM — Happy Boulders, Volcanic Tableland",
+    "kind": "other",
+    "url": "https://www.blm.gov/visit/happy-boulders"
+   },
+   {
+    "label": "BLM — Fish Slough Petroglyphs",
+    "kind": "other",
+    "url": "https://www.blm.gov/visit/fish-slough-petroglyphs"
+   },
+   {
+    "label": "NPS — Manzanar National Historic Site, directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/manz/planyourvisit/directions.htm"
+   },
+   {
+    "label": "Wikimedia Commons — Downtown Bishop with the Sierra Nevada Mountains in the background.jpg (CC BY-SA 4.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Downtown_Bishop_with_the_Sierra_Nevada_Mountains_in_the_background.jpg"
+   },
+   {
+    "label": "UC Master Gardeners of Inyo and Mono Counties — local fruit information",
+    "kind": "academic",
+    "note": "Read as a search result; the site could not be opened from here.",
+    "url": "https://ucanr.edu/blog/backyard-gardener/article/local-fruit-information"
+   },
+   {
+    "label": "UC Master Gardeners of Inyo and Mono Counties — fruit chill hours",
+    "kind": "academic",
+    "note": "Read as a search result.",
+    "url": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/fruit-chill-hours"
+   },
+   {
+    "label": "UC Master Gardeners of Inyo and Mono Counties — Owens Valley tomatoes guide",
+    "kind": "academic",
+    "note": "Read as a search result.",
+    "url": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/article/ov-tomatoes-guide"
+   },
+   {
+    "label": "UC Cooperative Extension — West Bishop soils table",
+    "kind": "academic",
+    "note": "Read as a search result.",
+    "url": "https://class.ucanr.edu/sites/default/files/2020-04/323602.pdf"
+   },
+   {
+    "label": "USDA NRCS — Official soil series descriptions: Bishop and Dehy",
+    "kind": "usda",
+    "note": "Read as search results.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DEHY.html"
+   },
+   {
+    "label": "Inyo County — joint press release on storm impacts, 10 March 2023",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://Inyocounty.us/sites/default/files/2023-04/JOINT%20PRESS%20RELEASE%20-%20Storm%20Impacts%201%2003.10.23.pdf"
+   },
+   {
+    "label": "Zhong, Li and Whiteman (2008), high-wind events in the Owens Valley, Monthly Weather Review",
+    "kind": "academic",
+    "note": "Read as a search result.",
+    "url": "https://home.chpc.utah.edu/~whiteman/homepage/articles/Zhong2008Mon. Wea. Rev.pdf"
+   },
+   {
+    "label": "ABC30 — Creek Fire: air quality impacted as fire continues to grow (September 2020)",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://abc30.com/creek-fire-air-quality-impacted-as-fire-continues-to-grow/6413172/"
+   },
+   {
+    "label": "National Research Council — Alluvial Fan Flooding (1996), case histories",
+    "kind": "academic",
+    "note": "Read as a search result.",
+    "url": "https://www.nap.edu/read/5364/chapter/4"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to the Bishop airport station (GHCN-Daily USW00023157, 3.4 km away, 35 overlapping years) because the raw grid ran warmer at night and wetter than the valley floor. Station records, extremes and snowfall come from the airport’s published normals. The rain-shadow mechanism is well documented; the size of the gradient rests on the atlas records for Bishop and Mammoth Lakes. Hazard levels, scores, the pH span, drainage and water holding are editorial estimates.",
   "climateChange": {
-   "outlook2050": "Hotter summers, reduced Sierra snowpack, increasing wildfire smoke from Sierra fires.",
-   "outlook2100": "Sierra snowpack decline is the critical variable — the rain shadow stays, but the irrigation supply that makes Bishop livable is directly threatened.",
+   "outlook2050": "EPA reports that California is warming, with heat waves becoming more common and snow melting earlier in spring, and that the state’s snowpack has declined since the 1950s. For Bishop the snowpack above the valley matters most: it feeds the creeks, the groundwater and the aqueduct that decide how much water stays in the valley. The atlas record shows summer afternoons about 0.5 °C warmer than in 1991–2020.",
+   "outlook2100": "EPA expects a warmer climate to increase the need for water while reducing the supply, to make droughts more severe as dry spells lengthen, and to increase the severity, frequency and extent of wildfires. In the editor’s reading the rain shadow itself will not change, but a thinner, earlier-melting Sierra snowpack would leave the valley drier in late summer.",
    "keyShifts": [
     {
      "variable": "Sierra snowpack",
-     "direction": "down"
+     "direction": "down",
+     "note": "EPA: California snowpack has declined since the 1950s and melts earlier in spring."
     },
     {
      "variable": "Summer heat",
-     "direction": "up"
+     "direction": "up",
+     "note": "EPA reports heat waves becoming more common; the atlas record’s summer afternoons are about 0.5 °C warmer than the 1991–2020 means."
     },
     {
-     "variable": "Smoke days",
-     "direction": "up"
+     "variable": "Wildfire and smoke",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of wildfires; smoke reached Bishop from Sierra fires in 2020."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA expects drier soils and longer periods without rain to make droughts more severe."
     }
    ],
-   "resilienceNote": "Economic and agricultural resilience is directly tied to the Sierra snowpack above."
+   "resilienceNote": "Bishop’s water depends less on its own rain than on Sierra snow and on agreements over how much of it Los Angeles exports; the 1991 Inyo–Los Angeles Long Term Water Agreement governs groundwater pumping, and county studies have found continuing harm to groundwater-dependent alkali meadows."
   },
   "deepSections": [
    {
     "id": "bishop-sierra-rain-shadow",
-    "title": "Sierra lee subsidence and the steepest precipitation gradient in the West",
+    "title": "A rain shadow behind 4,000-metre peaks",
     "paragraphs": [
-     "Pacific storms approach the range as saturated westerly flow; orographic lift on the windward San Joaquin side wrings out most of the column before air descends into the Owens. Subsidence warms and dries the lee slope — the thermodynamic core of Bishop’s ~130 mm annual precipitation while Mammoth Lakes, about 50 km northwest and 1,200 m higher, gets roughly four times as much.",
-     "That gradient is not a curiosity; it is the entire basis of eastern Sierra life: snowpack as distant reservoir, ditches as historical lifeline, and a summer sky so clear that radiative cooling dominates every night."
+     "West of Bishop the Sierra Nevada rises in one escarpment: Mount Humphreys, about 27 km west-southwest, stands at an elevation of 4,265 m, more than 3,000 m above the town. Winter storms from the Pacific are lifted over that wall and lose most of their moisture on the western slope. Air sinking into the Owens Valley warms and dries, and Wikipedia’s summary of the valley calls it a rain shadow, the “Land of Little Rain” of Mary Austin’s 1903 book.",
+     "The atlas records show the size of the effect. Mammoth Lakes, at an elevation of 2,400 m close under the crest about 60 km west-northwest, gets about 539 mm of precipitation a year; Bishop gets about 126 mm, and the airport station’s 1991–2020 normal is about 123 mm. Height explains part of the gap, since high ground wrings out more rain anywhere, so the two figures show a gradient rather than measure the shadow alone. No line of gauges between the two was found."
     ]
    },
    {
-    "id": "bishop-los-angeles-aqueduct",
-    "title": "Owens River hydrology — snowmelt, exports, and the irrigation economy",
+    "id": "bishop-water-and-land",
+    "title": "Snowmelt, ditches and an aqueduct",
     "paragraphs": [
-     "The Owens Valley’s water story is inseparable from Los Angeles’s imports — a century-long rearrangement of surface flow that still shapes how much native vegetation, ranching, and orchard irrigation can rely on local rivers versus groundwater.",
-     "For microclimate interpretation, the point is simple: apparent aridity at Bishop is moderated by engineered flow in ditches and by alluvial aquifers along Bishop Creek. Without that plumbing, the climate numbers would feel even harsher on the ground than they already do."
+     "The valley’s Mono name, Payahüünadü, is usually given as “place of flowing water”: snowmelt creeks such as Bishop Creek leave the Sierra and spread across the fans. The Nüümü watered land with ditches long before ranchers came, and settlers later took over many of those ditches. A 2022 study used radiocarbon dating on an irrigation system on Horton Creek, at the edge of the Pitana Patü district, supporting a precolonial origin that earlier scholars had debated.",
+     "Since 1913 much of that water has gone south in the Los Angeles Aqueduct. A second aqueduct opened in 1970, and groundwater pumping followed; springs and seeps dried and groundwater-dependent plants died. The 1991 Inyo–Los Angeles Long Term Water Agreement set rules for pumping, but county studies after 2003 found continuing harm to alkali meadows. For anyone living here, the practical upshot is that the city’s water department controls much of the land around town and most of the water that crosses it."
     ]
    },
    {
-    "id": "bishop-eastside-wind",
-    "title": "Downslope winds, dust, and smoke from the Sierra–White Mountain corridor",
+    "id": "bishop-day-night-swing",
+    "title": "Hot afternoons, frosty nights and spring wind",
     "paragraphs": [
-     "Strong pressure gradients across the Sierra crest occasionally produce fierce northeast downslope events — winds that strip snow, raise dust from dry lake beds, and fan wildfire plumes from the range. Smoke from Sierra fires is the summer air-quality signature even when Bishop itself is not burning.",
-     "Gardeners and residents learn to read wind direction as a hazard dial: clear nights for cold, windy days for particulates, and monsoon surges from the southeast as the rare moisture exception."
+     "Dry, clear air lets the valley floor heat and cool quickly. The atlas record gives a summer day-night swing of about 23.5 °C and a winter swing of about 17.7 °C, with about 135 nights a year at or below freezing and only about 171 frost-free days, even though summer afternoons pass 35 °C on about 72 days. The station correction notes that the floor runs colder at night than the surrounding grid.",
+     "That swing shapes gardens and orchards. Local Master Gardeners list 2,200–2,500 chill hours for Bishop, put the average last frost in early to mid-May and warn that late frosts make tree fruit hard, worst in low ground where cold air settles. Wind is the other spring hazard: a Monthly Weather Review study found high-wind events most frequent in spring and early autumn, peaking in the afternoon, and able to lift dust from the dry bed of Owens Lake."
     ]
    }
   ]
  },
  "history": {
-  "why": "The Sierra Nevada rises more than 3,000 m immediately west, wringing Pacific storms on the windward slope, then dumping dry, compressed air into the Owens Valley so Bishop sits in a bright rain shadow at the foot of 4,000-metre granite. Yearly precipitation drops from roughly 550 mm at Mammoth Lakes, much of it as deep snow, to about 130 mm at Bishop only some 50 km away. Nights cool hard because the valley is a high desert trench, not a coastal plain. The same topography that makes the light famous also made the river worth stealing. Elevation near 1,253 m stretches the diurnal range; it does not bring rain.",
+  "why": "Bishop’s weather is set by the Sierra Nevada. Pacific storms drop most of their moisture on the range’s western slope, so the Owens Valley floor below its eastern wall gets about 126 mm of precipitation a year, against about 539 mm at Mammoth Lakes, near the crest about 60 km west-northwest. Dry air at an elevation of 1,260 m then gives a wide day-night swing: summer afternoons near 36 °C, nights near 12 °C and frost on about 135 nights a year. Snowmelt creeks crossing that dry floor made the valley worth irrigating, first for the Nüümü and settlers, then for Los Angeles.",
   "history": [
-   "On 5 November 1913, forty thousand people gathered at the foot of the San Fernando Valley to watch water from the Owens River pour down a concrete spillway. William Mulholland, the engineer who had built the Los Angeles Aqueduct, reportedly told the crowd: There it is. Take it. Some four hundred kilometres to the north, Bishop's farmers had just watched their river leave. Before the city came, the Owens Valley Paiute — the Nüümü — had already been irrigating it for generations, diverting Sierra creeks to water fields of wild seed and edible tubers, one of the few native irrigation systems recorded in the Great Basin.",
-   "Ranchers followed the snowmelt in the 1860s. A cattleman named Samuel Bishop drove his herd to a creek below the Sierra in 1861, and the creek — and later the town — took his name. Within two years the valley was at war: settlers and soldiers fought the Paiute through 1862 and 1863, and in July 1863 nearly a thousand people were marched south over the mountains to Fort Tejon. Many slipped back home in the following years, and Bishop grew into a ranching and supply town for the silver camps of the region, with orchards and alfalfa fields stretching across the valley floor.",
-   "Then Los Angeles quietly bought the land and the water rights to go with it. By the 1920s furious ranchers were dynamiting the aqueduct, and in November 1924 they seized the Alabama Gates and turned the city's water back into the river. The rebellion collapsed when the local bank failed in 1927 and its owners went to prison for embezzlement. Owens Lake dried into an alkali flat that became the largest single source of dust pollution in the United States. During the Second World War, Manzanar, an hour south, held some ten thousand Japanese Americans behind barbed wire. Bishop today is a climbing, fishing and packing town that throws the world's biggest party for mules every Memorial Day."
+   "The Nüümü, the Owens Valley Paiute, also called the Eastern Mono, call the valley Payahüünadü, usually given as “place of flowing water”. They lived in fixed settlements along snowmelt-fed creeks and springs, and the Bishop area formed the district of Pitana Patü. Partly artificial irrigation let them store food and support larger groups than their neighbours to the west. Ranchers arrived in 1861, and in the Owens Valley War of 1862–1863 the US Army and settlers fought the Mono and their Shoshone and Kawaiisu allies; in July 1863 more than nine hundred people were taken south under escort to Fort Tejon.",
+   "Samuel Addison Bishop reached the valley on 22 August 1861 with about 600 cattle and 50 horses, to supply beef to the mining camp at Aurora, and Bishop Creek and the town took his name. Inyo County was formed in 1866, the narrow-gauge Carson and Colorado reached nearby Laws in 1883, and Bishop was incorporated in 1903. From 1905 Fred Eaton, a former mayor of Los Angeles, bought valley land and water rights; the Los Angeles Aqueduct opened in 1913, and by 1928 the city owned 90% of the valley’s water.",
+   "Diversion ended most farming and emptied Owens Lake by 1926. In 1924 armed ranchers seized the aqueduct’s Alabama Gates, but resistance collapsed in August 1927 when the Inyo County Bank failed and its owners, the Watterson brothers, were convicted of embezzlement. In 1912 a Paiute reservation of about 270 km² had been set aside; in 1932 it was cut to about 3.5 km² next to Bishop, and a 1937 land exchange created the Bishop, Big Pine and Lone Pine reservations. Hollywood westerns, and later packing and climbing, brought new trade."
   ],
-  "deepTitle": "Water war",
+  "deepTitle": "Dust, mules, granite",
   "deep": [
-   "The story of how Los Angeles got the Owens River is a tale of insiders. Fred Eaton, a former mayor, bought ranches and options in the valley while a federal reclamation engineer, Joseph Lippincott, was surveying the same water for a local irrigation project. Residents believed the government was coming to help them; instead the land ended up in the hands of the city. The aqueduct itself was an engineering triumph — gravity carries the water the entire way — and a political scar that the valley has never stopped picking at. The 1974 film Chinatown borrowed the outline of the story and invented the rest.",
-   "The so-called water wars were serious but rarely deadly. Men with dynamite blew holes in the aqueduct more than a dozen times between 1924 and 1927; armed ranchers occupied the Alabama Gates spillway for four days while their families brought picnics. The Watterson brothers, whose Inyo County Bank financed the resistance, were found to have been embezzling from it, and when their bank collapsed in 1927 so did much of the valley's ability to fight. Most of Bishop's farms were sold to the city within a few years.",
-   "Owens Lake was once a working inland sea, with steamboats hauling silver bullion from Cerro Gordo across its surface in the 1870s. By 1926 it was dry, and its windblown salts and heavy metals were drifting across the valley. Since the late 1990s Los Angeles has spent well over a billion dollars on dust control — shallow flooding, gravel blankets and managed vegetation — making the dry lake one of the most expensive pieces of land in the American West to keep still.",
-   "Bishop's identity now leans on its mountains. Climbers come for the granite boulders of the Buttermilks and the volcanic tablelands, anglers for the trout streams, and everyone eventually drives up to the White Mountains to see bristlecone pines that were already growing when the pyramids of Giza were built. Mule Days, started in 1969 to celebrate the packers who supply the backcountry, draws tens of thousands of visitors. Underneath it all, the city of Los Angeles still owns most of the valley's land, and the Paiute nations of Bishop, Big Pine and Lone Pine still press their own claims to the water."
+   "Owens Lake, at the valley’s southern end, was a working lake before the aqueduct: from 1872 the steam barge Bessie Brady carried charcoal and silver-lead bullion across it for the Cerro Gordo mines, cutting a three-day haul around the shore to three hours. Once dry, its bed became, by 2013, the largest single source of dust pollution in the United States. Los Angeles now holds the dust down with shallow flooding of about 70 km² of salt pan, gravel covers and saltgrass.",
+   "Mule Days began on 30 May 1970 as a one-day event run by the Eastern Sierra Packers Association, celebrating the pack mules that have long served the area. It grew into Bishop’s largest event, with mule and packing contests at the fairgrounds and a parade on US 395 that bars motor vehicles. Ronald Reagan, then governor, led the 1974 parade as grand marshal.",
+   "The rock that draws climbers comes from two sources. To the north, the Bishop Tuff formed about 765,000 years ago, in the eruption that made the Long Valley Caldera, and now caps the Volcanic Tableland. The BLM says only local climbers knew its boulders in the early 1990s; by the late 1990s thousands came from around the world. West of town the Buttermilks offer quartz monzonite boulders below Basin Mountain.",
+   "During the Second World War the valley held Manzanar, one of ten camps where the US government incarcerated Japanese immigrants and Japanese American citizens; the NPS places it about 14 km by road north of Lone Pine on US 395. Tule elk, introduced in 1933, still graze the valley floor, with the herd now managed at about 490 animals."
   ]
  },
  "hero": {
   "file": "Downtown Bishop with the Sierra Nevada Mountains in the background.jpg",
-  "alt": "Bishop on the Owens Valley floor with the Sierra Nevada rising behind"
- }
+  "alt": "Downtown Bishop along US 395 with the Sierra Nevada rising behind, September 2017"
+ },
+ "draftSources": [
+  {
+   "field": "place.elevationM",
+   "claim": "Bishop elevation 1,260 m (GNIS 2409852)",
+   "url": "https://en.wikipedia.org/wiki/Bishop,_California"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Mount Tom 4,163 m, coordinates 37.3385N 118.6585W",
+   "url": "https://en.wikipedia.org/wiki/Mount_Tom_(California)"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Mount Humphreys 4,265 m, coordinates 37.2705N 118.6730W",
+   "url": "https://en.wikipedia.org/wiki/Mount_Humphreys"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "White Mountain Peak 4,344 m, coordinates 37.6341N 118.2557W",
+   "url": "https://en.wikipedia.org/wiki/White_Mountain_Peak"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Bishop near the northern end of the Owens Valley, east of the Sierra Nevada and west of the White Mountains",
+   "url": "https://en.wikipedia.org/wiki/Bishop,_California"
+  },
+  {
+   "field": "place.biome",
+   "claim": "Upper Owens Valley vegetation: big sagebrush, rabbitbrush, saltbush; split between Great Basin and Mojave deserts",
+   "url": "https://en.wikipedia.org/wiki/Owens_Valley"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "The Sierra Nevada casts the valley in a rain shadow",
+   "url": "https://en.wikipedia.org/wiki/Owens_Valley"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Mammoth Lakes at an elevation of 2,400 m",
+   "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "By 1928 Los Angeles owned 90 percent of the land and water rights in Owens Valley",
+   "url": "https://en.wikipedia.org/wiki/Bishop,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Bishop population 3,819 (2020); built-up area 19,016; incorporated May 6, 1903; named for Bishop Creek",
+   "url": "https://en.wikipedia.org/wiki/Bishop,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "West Bishop population 2,754 (2020)",
+   "url": "https://en.wikipedia.org/wiki/West_Bishop,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Dixon Lane-Meadow Creek population 2,780 (2020)",
+   "url": "https://en.wikipedia.org/wiki/Dixon_Lane-Meadow_Creek,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Bishop reservation about 3.55 km²; about 1,441 tribal members live on it",
+   "url": "https://en.wikipedia.org/wiki/Bishop_Paiute_Tribe"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Big Pine population 1,875 (2020); Big Pine Paiute tribal headquarters",
+   "url": "https://en.wikipedia.org/wiki/Big_Pine,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Swall Meadows population 178 (2020), elevation about 1,999 m; Round Fire destroyed 39 homes there, 6 Feb 2015",
+   "url": "https://en.wikipedia.org/wiki/Swall_Meadows,_California"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Bristlecone forest open mid-May to end of November; Methuselah Grove trail 7.2 km loop from visitor center at 3,001 m",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Bristlecone_Pine_Forest"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Happy and Sad drainages on the Inyo-Mono county line; Happy Boulder parking about 3.7 km along Chalk Bluff Road; BLM tableland",
+   "url": "https://www.blm.gov/visit/happy-boulders"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Buttermilks quartz monzonite; over 2,000 bouldering locations",
+   "url": "https://en.wikipedia.org/wiki/Bishop,_California"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Fish Slough petroglyphs directions: US 6 north about 2.3 km, Five Bridges Road about 3.9 km, Fish Slough Road about 9.8 km",
+   "url": "https://www.blm.gov/visit/fish-slough-petroglyphs"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Laws museum around the original 1883 depot; first train April 1, 1883 (read as a search result)",
+   "url": "https://lawsmuseum.org/what-laws-railroad-museum-and-historical-site"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Mule Days around Memorial Day weekend; first held 30 May 1970; parade on US 395 with no motorized vehicles",
+   "url": "https://en.wikipedia.org/wiki/Bishop_Mule_Days"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Owens Valley Paiute Shoshone Cultural Center run by the Bishop Paiute Tribe",
+   "url": "https://en.wikipedia.org/wiki/Bishop_Paiute_Tribe"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Owens River Gorge 16 km long; lower gorge dewatered 1953 to 1991, limited flows since",
+   "url": "https://en.wikipedia.org/wiki/Owens_River_Gorge"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Dehy series on alluvial fans and low terraces in Owens Valley, loamy sand to loam, strongly acid to neutral (read as a search result)",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DEHY.html"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Bishop series poorly drained and calcareous on floodplains and alluvial fans (read as a search result)",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BISHOP.html"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "West Bishop table: Dehy pH 6.2–6.8; Pokonahbe-Numu pH 8.5, saline (read as a search result)",
+   "url": "https://class.ucanr.edu/sites/default/files/2020-04/323602.pdf"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Tree fruit hard because of frequent late frosts; apples, pears and quinces most reliable; small fruits do well (read as a search result)",
+   "url": "https://ucanr.edu/blog/backyard-gardener/article/local-fruit-information"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Bishop 2,200–2,500 chill hours, counted below about 7 °C; pomegranates may not ripen north of Poverty Hills; nuts not recommended (read as a search result)",
+   "url": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/fruit-chill-hours"
+  },
+  {
+   "field": "place.growability.homeGarden",
+   "claim": "Average last frost Bishop early/mid-May; plant when soil warms; transplants for tomatoes and peppers (read as a search result)",
+   "url": "https://ucanr.edu/node/139459"
+  },
+  {
+   "field": "place.growability.homeGarden",
+   "claim": "In Bishop tomatoes need frost protection until at least the end of May (read as a search result)",
+   "url": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/article/ov-tomatoes-guide"
+  },
+  {
+   "field": "place.growability.hardinessZone",
+   "claim": "2023 USDA map shades the Owens Valley floor near Bishop 8a",
+   "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+  },
+  {
+   "field": "place.risks.wildfire.note",
+   "claim": "Round Fire 6 Feb 2015 burned about 28 km² and destroyed 40 homes in Swall Meadows and Paradise",
+   "url": "https://en.wikipedia.org/wiki/Swall_Meadows,_California"
+  },
+  {
+   "field": "place.risks.wildfire.note",
+   "claim": "EPA: higher temperatures and drought likely to increase severity, frequency and extent of wildfires",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+  },
+  {
+   "field": "place.risks.flood.note",
+   "claim": "March 2023: all Owens Valley waterways at flood stage; NWS expected flooding in Bishop (read as a search result)",
+   "url": "https://Inyocounty.us/sites/default/files/2023-04/JOINT%20PRESS%20RELEASE%20-%20Storm%20Impacts%201%2003.10.23.pdf"
+  },
+  {
+   "field": "place.risks.flood.note",
+   "claim": "Owens River out-of-bank flooding since May 2023 (read as a search result)",
+   "url": "https://www.inyocounty.us/sites/default/files/2023-05/Joint%20FAQ%20-%202023%20Spring%20Runoff.pdf"
+  },
+  {
+   "field": "place.risks.drought.note",
+   "claim": "Driest rain year July 2006 to June 2007 with about 38 mm",
+   "url": "https://en.wikipedia.org/wiki/Bishop,_California"
+  },
+  {
+   "field": "place.risks.extremeHeat.note",
+   "claim": "Record high 44 °C on July 10, 2021",
+   "url": "https://en.wikipedia.org/wiki/Bishop,_California"
+  },
+  {
+   "field": "place.risks.extremeHeat.note",
+   "claim": "Bishop AP 1991–2020: 28.9 days with highs at or above about 38 °C",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00023157&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,ANN-TMAX-AVGNDS-GRTH090,ANN-TMIN-AVGNDS-LSTH032,ANN-TMAX-AVGNDS-GRTH100&includeStationName=true&includeStationLocation=1"
+  },
+  {
+   "field": "place.risks.extremeCold.note",
+   "claim": "Record low −22 °C on December 22, 1990 and December 27, 1988",
+   "url": "https://en.wikipedia.org/wiki/Bishop,_California"
+  },
+  {
+   "field": "place.risks.smoke.note",
+   "claim": "Smoke from SQF Complex and Creek fires moved into Bishop; AQI 449 (read as a search result)",
+   "url": "https://abc30.com/creek-fire-air-quality-impacted-as-fire-continues-to-grow/6413172/"
+  },
+  {
+   "field": "place.risks.smoke.note",
+   "claim": "Owens Lake largest single source of dust pollution in the US as of 2013",
+   "url": "https://en.wikipedia.org/wiki/Owens_Lake"
+  },
+  {
+   "field": "place.risks.storm.note",
+   "claim": "NWS High Wind Warning for Owens Valley North (read as a search result)",
+   "url": "https://tgftp.ncep.noaa.gov/data/forecasts/zone/ca/caz582.txt"
+  },
+  {
+   "field": "place.risks.storm.note",
+   "claim": "High wind events most frequent in spring and early fall, afternoon peak, dust storms from Owens Lake (read as a search result)",
+   "url": "https://home.chpc.utah.edu/~whiteman/homepage/articles/Zhong2008Mon. Wea. Rev.pdf"
+  },
+  {
+   "field": "place.risks.landslide.note",
+   "claim": "1952 debris flow down the Cottonwood Canyon fan near Bishop after a White Mountains thunderstorm (read as a search result)",
+   "url": "https://www.nap.edu/read/5364/chapter/4"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "LADWP controls much of the surrounding area; 63.3% of occupied units renter-occupied; homeowner vacancy 0.9%; ESTA buses to Reno and Lancaster",
+   "url": "https://en.wikipedia.org/wiki/Bishop,_California"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "Scheduled United Express service at Eastern Sierra Regional Airport, about 3 km east of Bishop",
+   "url": "https://en.wikipedia.org/wiki/Eastern_Sierra_Regional_Airport"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "Only emergency department in Bishop and northern Inyo County (read as a search result)",
+   "url": "https://www.nih.org/services/emergency-department/"
+  },
+  {
+   "field": "experience.seasons.winter",
+   "claim": "Snowfall averages about 17 cm per season at the airport station",
+   "url": "https://en.wikipedia.org/wiki/Bishop,_California"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "Owens Valley called the “Land of Little Rain” after Mary Austin (1903)",
+   "url": "https://en.wikipedia.org/wiki/Owens_Valley"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "Payahüünadü, place of flowing water; Nüümü self-name",
+   "url": "https://en.wikipedia.org/wiki/Mono_people"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "2022 radiocarbon dating of a Horton Creek irrigation system (read as a search result)",
+   "url": "https://escholarship.org/content/qt2jd034xj/qt2jd034xj.pdf"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "Second aqueduct 1970; springs and seeps dried; 1991 Long Term Water Agreement; impacts on alkali meadows continue after 2003",
+   "url": "https://en.wikipedia.org/wiki/California_water_wars"
+  },
+  {
+   "field": "profile.climateChange",
+   "claim": "California snowpack declined since the 1950s; heat waves more common; snow melting earlier; droughts more severe",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+  },
+  {
+   "field": "history.history",
+   "claim": "Eastern Mono settled along rivers and springs fed by Sierra snowmelt; partly artificial irrigation; Pitana Patü district at Bishop",
+   "url": "https://en.wikipedia.org/wiki/Mono_people"
+  },
+  {
+   "field": "history.history",
+   "claim": "Over nine hundred people left under escort to Fort Tejon, 11 July 1863; Owens Valley War 1862–1863 with Shoshone and Kawaiisu allies",
+   "url": "https://en.wikipedia.org/wiki/Owens_Valley_Indian_War"
+  },
+  {
+   "field": "history.history",
+   "claim": "Samuel Addison Bishop arrived 22 August 1861 with about 600 cattle and 50 horses; beef for Aurora; Inyo County 1866",
+   "url": "https://en.wikipedia.org/wiki/Bishop,_California"
+  },
+  {
+   "field": "history.history",
+   "claim": "Reservation of about 270 km² in 1912 reduced in 1932 to about 3.5 km²",
+   "url": "https://en.wikipedia.org/wiki/Bishop,_California"
+  },
+  {
+   "field": "history.history",
+   "claim": "1937 Land Exchange Act created the Bishop, Big Pine and Lone Pine reservations",
+   "url": "https://en.wikipedia.org/wiki/Los_Angeles_Aqueduct"
+  },
+  {
+   "field": "history.history",
+   "claim": "Eaton former mayor; 1924 armed ranchers seized the Alabama Gates; Inyo County Bank collapsed August 1927; Wattersons convicted; by 1928 LA owned 90% of the water",
+   "url": "https://en.wikipedia.org/wiki/California_water_wars"
+  },
+  {
+   "field": "history.history",
+   "claim": "Owens Lake completely emptied by 1926",
+   "url": "https://en.wikipedia.org/wiki/Owens_Valley"
+  },
+  {
+   "field": "history.history",
+   "claim": "Jack Foley persuaded studios to film westerns at Bishop",
+   "url": "https://en.wikipedia.org/wiki/Bishop,_California"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Bessie Brady steam barge launched 1872 cut three-day freight journey to three hours; dust control by shallow flooding of about 70 km², gravel, saltgrass",
+   "url": "https://en.wikipedia.org/wiki/Owens_Lake"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Mule Day first held 30 May 1970 by the Eastern Sierra Packers Association; Reagan grand marshal 1974; festival celebrates contributions of pack mules to the area",
+   "url": "https://en.wikipedia.org/wiki/Bishop_Mule_Days"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Bishop Tuff formed 764,800 ± 600 years ago in the Long Valley Caldera eruption; caps the Volcanic Tableland",
+   "url": "https://en.wikipedia.org/wiki/Bishop_Tuff"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Tableland visited only by local climbers in the early 90s; thousands by the late 90s",
+   "url": "https://www.blm.gov/visit/happy-boulders"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Manzanar one of ten camps; about 14 km by road north of Lone Pine on US 395",
+   "url": "https://www.nps.gov/manz/planyourvisit/directions.htm"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Manzanar incarcerated Japanese immigrants and Japanese American citizens",
+   "url": "https://www.nps.gov/manz/index.htm"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Tule elk introduced 1933; herd managed at about 490",
+   "url": "https://en.wikipedia.org/wiki/Owens_Valley"
+  },
+  {
+   "field": "hero",
+   "claim": "CC BY-SA 4.0; description: Bishop, CA sits near the Sierra Nevada Mountain Range, 13 September 2017",
+   "url": "https://commons.wikimedia.org/wiki/File:Downtown_Bishop_with_the_Sierra_Nevada_Mountains_in_the_background.jpg"
+  }
+ ]
 }

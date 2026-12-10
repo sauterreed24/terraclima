@@ -10,24 +10,23 @@
   "name": "Monterey & the Fog Coast",
   "lat": 36.6002,
   "lon": -121.8947,
-  "elevationM": 23,
-  "reliefContext": "Open Pacific coast at the head of the Monterey submarine canyon; Santa Lucia range rises sharply south, Salinas Valley opens northeast.",
-  "biome": "Coastal evergreen scrub and Monterey pine forest",
+  "elevationM": 8,
+  "reliefContext": "Monterey lies on the southern shore of Monterey Bay, where the Monterey Peninsula meets the curve of the bay, at an elevation of about 8 m downtown. The Santa Lucia Range rises to the south, the Salinas Valley opens to the east-northeast, and Monterey Canyon, one of the largest submarine canyons on the Pacific coast of North America, begins off Moss Landing in the middle of the bay.",
+  "biome": "Coastal dunes and scrub, closed-cone forest of Monterey, knobcone and Bishop pine, and chaparral of manzanita, chamise and ceanothus on the drier eastern slopes",
   "koppen": "Csb",
   "archetypes": [
    "fog-belt-coast",
    "cool-summer-maritime",
-   "coastal-upwelling",
-   "mediterranean-pocket"
+   "coastal-upwelling"
   ],
   "drivers": [
    "upwelling",
    "marine-layer",
-   "gap-winds"
+   "sea-breeze"
   ],
-  "summaryShort": "One of the most extreme summer cool pockets in North America — the Pacific refuses to let July arrive.",
-  "summaryImmersive": "Monterey's climate is built on the ocean's cold shoulder. Deep water upwells offshore all summer, kept cold by northwesterlies dragging surface water south. That icy sea chills the overlying air into a persistent marine stratus deck that floods the coast every evening and retreats each mid-morning. The result is an astonishing seasonal inversion: August afternoons near 20°C while Salinas, twenty minutes inland, sits near 30°C. Winters are mild and wet, summers are paradoxically the coolest season, and coastal redwoods in nearby canyons drink from the fog itself. Light here is unmistakable — flat, silver, and slow in the mornings; brilliant on the clear afternoons when the marine layer retreats. A single drive from Monterey to Salinas to Paicines crosses a thirty-degree temperature gradient on a bright July day.",
-  "whyDistinct": "The California Current and intense summer upwelling keep sea-surface temperatures near 12°C even in August. Cold sea surface + warmer air aloft produces a durable marine inversion, capping a 300–600 m stratus layer that dominates coastal weather. Inland valleys escape the marine layer and heat normally, producing one of the continent's sharpest short-distance climate gradients.",
+  "summaryShort": "A harbour city on Monterey Bay’s southern shore, where cold upwelled water keeps summer afternoons near 20 °C and September, not July, is usually the warmest month.",
+  "summaryImmersive": "Summer mornings on Cannery Row often begin under a low grey ceiling, the bay flat and cold below the old cannery walls. The cold is the point. From spring into late summer, northwesterly winds blowing along the coast push surface water offshore, and deeper water of about 10–13 °C rises in its place, with upwelling plumes off Point Año Nuevo to the north and Point Sur to the south. Air crossing that water chills into the marine layer, and the sea breeze drawn by heating in California’s interior carries it ashore. The 1996–2025 record puts June–August afternoons near 20 °C and nights near 12 °C, while 1991–2020 normals give King City, about 81 km east-southeast up the Salinas Valley, July afternoons near 29 °C. September, after upwelling usually slackens, is Monterey’s warmest month. Winters are mild and wet, and almost no rain falls from June to September.",
+  "whyDistinct": "Monterey’s summer is set by the sea in front of it. From spring into late summer, northwesterly winds blowing parallel to the coast drive warm surface water offshore and colder, nutrient-rich water rises to replace it; NOAA’s sanctuary accounts describe plumes off Point Año Nuevo and Point Sur feeding the bay, with surface water near 10–13 °C. Large heating differences between the Central Valley and the cool marine air drive a sea breeze that strengthens through each summer day, carrying that chilled, moist air ashore while the valleys inland heat freely. When upwelling slackens, typically in August or September, coastal water warms, which in the editor’s reading is why September is the warmest month here. No local fog-frequency measurement is used; the fog pattern is described from regional NOAA accounts.",
   "climate": {
    "tempHighC": [
     16.4,
@@ -122,106 +121,108 @@
    "diurnalWinterC": 9
   },
   "soil": {
-   "texture": "Sandy loams on marine terraces; fertile alluvial soils in nearby valleys",
+   "texture": "Sands and loamy sands on old dunes and marine terraces, with coarse sandy loam on the hills",
    "drainage": "good",
    "phRange": [
-    6,
-    7.2
+    5.1,
+    7.3
    ],
-   "organicMatterPct": [
-    2,
-    4
-   ],
-   "waterHolding": "moderate",
-   "notes": "Coastal sands give way quickly to deep alluvial loams in the Salinas Valley. The 'Salad Bowl of the World' draws directly on these soils."
+   "waterHolding": "low",
+   "notes": "Monterey’s soils formed in Quaternary alluvium, old dunes and marine terraces: Baywood fine sand on the east side of the city, Narlon loamy sand on the west, Sheridan coarse sandy loam on hilly ground and pale Tangair sand under the closed-cone pines. The pH range is the Baywood series’ published reaction, neutral to strongly acid, read as about 5.1–7.3 on NRCS reaction classes, with a typical surface near 6.0. Narlon soils are somewhat poorly drained over clayey marine deposits, so drainage varies from lot to lot."
   },
   "growability": {
    "score": 74,
    "hardinessZone": "10a",
    "growsWell": [
-    "Artichokes (Castroville)",
-    "Brassicas",
-    "Lettuces",
-    "Strawberries",
-    "Cool-climate Pinot Noir / Chardonnay",
-    "Fuchsia",
-    "Cymbidium orchids",
-    "Coastal natives"
+    "Lettuce, kale and other leafy greens",
+    "Broccoli, cauliflower and other brassicas",
+    "Artichokes and strawberries, staples of the nearby Salinas Valley",
+    "Coastal natives such as manzanita and ceanothus"
    ],
    "tricky": [
-    "Tomatoes (short, cool season unless in warm pockets)",
-    "Peppers",
-    "Eggplant",
-    "Citrus (limited; fine in warm microsites)"
+    "Tomatoes, unless a fog-tested variety in the sunniest spot",
+    "Peppers, eggplant and other heat-loving crops in a cool, often overcast summer",
+    "Monterey cypress, prone to cypress canker even in its native groves",
+    "Wine grapes, which the region grows inland rather than on the fog coast"
    ],
-   "orchard": "Cool-climate orchard work is possible (apples, pears) but summer coolness limits stone fruit. Santa Lucia Highlands, up-canyon, produces world-class Pinot Noir on exactly this climate premise.",
-   "homeGarden": "Extremely long mild growing season with cool constant temperatures rewards leafy greens, brassicas, and cool-climate perennials. Heat lovers need a hot microsite or a greenhouse."
+   "orchard": "EPA warns that winter chilling will become insufficient in much of California for the fruit trees grown today; on the peninsula, with frost on fewer than one night a year, the editor would lean towards low-chill fruit. UC’s Central Coast fruit and nut programme publishes guidance on which avocado varieties do best around Monterey Bay. Commercial vineyards lie inland, in the Santa Lucia Highlands on the range’s eastern flank above the Salinas Valley, where Pinot Noir and Chardonnay are among the grapes grown.",
+   "homeGarden": "The UC Master Gardeners of Monterey, San Benito and Santa Cruz counties treat the Pacific Grove coastal fog belt as its own zone, distinct from warmer Carmel Valley and the hot South County. Nearby coastal programmes recommend lettuce, kale and other brassicas for foggy plots and tomato varieties tested under coastal influence, and name light, not frost, as the main limit: the marine layer can block sun for half the day."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "City proper is low-exposure; inland canyons (Big Sur, 2016 Soberanes Fire) are high."
+    "note": "The city’s drier eastern slopes carry chaparral and its hills closed-cone pine; in 2016 the Soberanes Fire, started by an illegal campfire in Garrapata State Park, burned about 53,470 ha of the Santa Lucia Mountains and destroyed 57 homes."
    },
    "flood": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "Atmospheric rivers cause coastal flooding; Salinas River flooding nearby."
+    "note": "In January 2023 storm flooding seriously damaged the Governor Alvarado adobe downtown, and the Army warned that Salinas River flooding could cut the two main roads onto the peninsula."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Almost no rain falls from June to September, and since 2009 a State Water Board order has curbed California American Water’s unauthorised Carmel River pumping, the peninsula’s main supply alongside the Seaside groundwater basin."
    },
    "extremeHeat": {
-    "level": "very-low",
+    "level": "low",
     "trend": "worsening",
-    "note": "Among the lowest-heat coasts on the continent."
+    "note": "Monterey’s 1991–2020 normals give about one day a year at 32 °C or above, but the record reached 40 °C in October, and EPA expects heat waves to grow more common statewide."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "Frost comes on fewer than one night in an average year in the station-corrected record; the lowest reading in the 1995–2019 station extremes is −3.3 °C."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In August 2020 the regional air district warned that smoke from the River and CZU lightning fires had pushed air quality in Monterey County to moderate and, in places, unhealthy for sensitive groups."
    },
    "storm": {
     "level": "moderate",
     "trend": "mixed",
-    "note": "Atmospheric river events; periodic cliff erosion."
+    "note": "From late December 2022 to mid-January 2023 about six storms brought surf more than 9 m high, gusts above 160 km/h and river flooding to the Bay Area and Monterey Bay."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The city identifies the large undeveloped area in its northwest as having high potential for landslides and erosion; most of downtown sits on low ground near the bay."
    },
    "coastal": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "Bluff erosion and SLR concern along Monterey Bay."
+    "note": "USGS measured dune recession of about 0.5 m a year at Monterey, worse farther north; EPA expects seas about 0.3–1.2 m higher within a century, and the maximum credible tsunami is a wave about 2.7 m high."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 25,
-    "summerHighDeltaC": -8,
-    "humidityDeltaPct": 18,
-    "note": "vs Salinas; on a July afternoon Salinas may sit 25–30°C while Monterey holds at 18–20°C."
+    "radiusKm": 23,
+    "summerHighDeltaC": -2.9,
+    "precipDeltaPct": 36,
+    "note": "vs Salinas Municipal Airport, about 23 km east-northeast: 1991–2020 normals give June–August afternoons of 21.7 °C there against 18.8 °C at Monterey, and about 320 mm of rain a year against 435 mm."
    },
    {
-    "radiusKm": 100,
-    "summerHighDeltaC": -15,
-    "precipDeltaPct": 20,
-    "note": "vs King City / inland Salinas Valley."
+    "radiusKm": 81,
+    "summerHighDeltaC": -10.3,
+    "precipDeltaPct": 45,
+    "note": "vs King City, about 81 km east-southeast up the Salinas Valley: 1991–2020 normals give June–August afternoons of 29.1 °C there against 18.8 °C at Monterey."
    }
   ],
   "nearbyContrasts": [
    {
-    "label": "Salinas, CA (20 km inland)",
-    "note": "Summer highs often 8–12°C warmer; same latitude, different climate."
+    "label": "Salinas, CA",
+    "note": "About 23 km east-northeast on the floor of the Salinas Valley: 1991–2020 normals give July afternoons of 21.5 °C, against 18.8 °C at Monterey, and about 320 mm of rain a year against 435 mm."
    },
    {
-    "label": "Big Sur / Santa Lucia crest",
-    "note": "Redwood microclimates fed by direct fog drip; dramatically wetter understory than bay shore."
+    "placeId": "big-sur-ca",
+    "label": "Big Sur",
+    "note": "About 38 km south-southeast down the Santa Lucia coast: the atlas record gives June–August afternoons near 24 °C and about 960 mm of rain a year, roughly twice Monterey’s."
+   },
+   {
+    "placeId": "paso-robles-ca",
+    "label": "Paso Robles",
+    "note": "About 156 km southeast in the upper Salinas River country: the atlas record gives June–August afternoons near 33 °C, about 36 days a year above 35 °C and frost on about 41 nights."
    }
   ],
   "scores": {
@@ -235,159 +236,709 @@
   "liveSignals": {
    "costPressure": 86,
    "accessFriction": 22,
-   "note": "Median home values cluster well above $1M and the housing-burdened share is among California's highest.",
+   "note": "Water, not land, limits growth: since 2009 a State Water Board cease-and-desist order has curbed California American Water’s Carmel River pumping, and a 2026 Board notice describes the order as barring new service connections. The largest employers include the Naval Postgraduate School, the Defense Language Institute and the Community Hospital of the Monterey Peninsula; no sourced comparison of housing costs is given here.",
    "sources": [
     {
-     "label": "Salary.com — Monterey CA cost of living (May 2026 snapshot)",
-     "url": "https://www.salary.com/research/cost-of-living/monterey-ca"
+     "label": "California State Water Resources Control Board — California American Water Company current issues",
+     "url": "https://www.waterboards.ca.gov/waterrights/water_issues/projects/california_american_water_company/index.html"
     },
     {
-     "label": "Niche — Monterey County cost-of-living comparison",
-     "url": "https://www.niche.com/places-to-live/search/cost-of-living/c/monterey-county-ca/"
-    },
-    {
-     "label": "Home & Money — Pros & Cons of Living in Monterey CA 2026",
-     "url": "https://homeandmoney.com/blog/moving-to-monterey-ca/"
+     "label": "Wikipedia — Monterey, California (2015 employer list; 2020 census)",
+     "url": "https://en.wikipedia.org/wiki/Monterey,_California"
     }
    ]
   },
   "relocationFit": [
-   "heat-averse",
+   "heat-averse households",
    "retirees",
-   "cool-summer obsessives",
-   "marine biologists",
-   "artists"
+   "marine and ocean researchers",
+   "cool-climate gardeners"
   ],
   "travelFit": [
-   "summer fog escape",
-   "marine wildlife",
-   "Highway 1 drive",
-   "Mediterranean shoulder-season"
+   "summer heat escape",
+   "whale watching and marine wildlife",
+   "aquarium and Cannery Row",
+   "Spanish and Mexican-era history",
+   "coastal walking and cycling"
   ],
-  "whoWouldLove": "Anyone who has ever sweated through a humid summer and sworn never again. Fog-lovers, ocean people, climate-stable seekers.",
-  "whoMightNot": "Sun lovers through July and August; heat-crop gardeners; those who want strong four-season contrast. Cost-burdened relocators — Monterey's median home values sit well above $1M and Pacific Grove fog can persist for weeks at a time.",
-  "confidence": "high"
+  "whoWouldLove": "People who wilt in heat and want summer afternoons near 20 °C, divers, kayakers and whale watchers, readers of California history, and gardeners content with greens, brassicas and coastal natives.",
+  "whoMightNot": "Anyone who wants hot, sunny summers, a warm sea for swimming or big ripe tomatoes, or who needs a new water hookup quickly: a state order limits the peninsula’s water company, and the dune shore east of downtown is eroding.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Monterey",
+    "role": "hub",
+    "population": "30,218 (2020)",
+    "note": "Capital of Alta California from 1770 to 1849; home to Cannery Row, the Monterey Bay Aquarium, the Naval Postgraduate School and the Defense Language Institute."
+   },
+   {
+    "name": "Pacific Grove",
+    "role": "town",
+    "population": "15,090 (2020)",
+    "note": "Beside Monterey at the tip of the peninsula; founded as a Methodist retreat after 1875, with the Monarch Grove Sanctuary, Asilomar and Point Pinos Lighthouse."
+   },
+   {
+    "name": "Seaside",
+    "role": "town",
+    "population": "32,366 (2020)",
+    "note": "Formerly East Monterey, incorporated in 1954, about 5 km east-northeast; California State University, Monterey Bay stands on the former Fort Ord beyond it."
+   },
+   {
+    "name": "Carmel-by-the-Sea",
+    "role": "village",
+    "population": "3,220 (2020)",
+    "note": "About 6 km south-southwest on Carmel Bay; laid out as a cottage village from 1902, near the mission Serra moved to the Carmel River in 1771."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Monterey Bay Aquarium",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "Opened in October 1984 around the boiler house of the old Hovden cannery; its kelp forest exhibit, about 8.5 m tall, was the first living kelp forest shown in an aquarium and runs on seawater pumped from the bay."
+   },
+   {
+    "label": "Walk or cycle the Monterey Bay Coastal Recreation Trail",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "About 29 km from Castroville to Pacific Grove, much of it on the old Southern Pacific line, passing Fisherman’s Wharf, Cannery Row and the aquarium."
+   },
+   {
+    "label": "Whale watching from Fisherman’s Wharf",
+    "kind": "wildlife",
+    "season": "December–April for gray whales; summer and autumn for humpbacks",
+    "note": "Gray whales migrate through the bay in winter and spring, with peaks in January and March; humpbacks feed here mostly in summer and autumn."
+   },
+   {
+    "label": "Monterey State Historic Park and the Custom House",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Restored adobes of California’s first capital, California’s First Theatre and the Custom House, where the American flag was raised on 7 July 1846."
+   },
+   {
+    "label": "Point Lobos State Natural Reserve",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "About 10 km south-southwest: one of only two native groves of Monterey cypress, kelp forests fed by upwelling from the Carmel Submarine Canyon, and diving from Whaler’s Cove."
+   },
+   {
+    "label": "Monterey Jazz Festival",
+    "kind": "seasonal",
+    "season": "September",
+    "note": "Held since 1958 on the oak-studded Monterey County Fairgrounds over the third full weekend in September, the warmest month on the coast."
+   },
+   {
+    "label": "Fort Ord National Monument",
+    "kind": "trail",
+    "season": "spring",
+    "note": "Former army land designated a national monument in 2012 and managed by the BLM for hiking, cycling and riding; trailheads include Creekside Terrace and Badger Hills off Highway 68."
+   },
+   {
+    "label": "Birding at Lake El Estero",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "A downtown lake park with paddleboats and Dennis the Menace Park, popular with birders for its easy access and variety of birdlife."
+   }
+  ]
  },
  "experience": {
-  "feel": "Monterey feels like a place where summer never quite lands. The cold upwelling sea breathes a silver marine layer over the coast each evening, so August afternoons hover in the high teens while Salinas bakes near 30°C twenty minutes inland — one of the sharpest short-distance climate gradients on the continent.",
+  "feel": "Cool and steady all year: afternoons stay between about 15 °C and 22 °C in every month, frost comes on fewer than one night a year, and summer belongs to the marine layer more than to the sun.",
   "seasons": {
-   "winter": "Mild and wet is the rhythm — afternoons near 16°C, nights around 7°C, and the year's heaviest rain rolling through between spells of brilliant clarity. Frost is essentially unknown.",
-   "spring": "The skies clear and steady: afternoons in the high teens, wildflowers lighting the headlands, and the marine layer not yet settled into its summer routine.",
-   "summer": "Paradoxically the coolest, grayest season on the immediate coast — fog floods in each evening and burns back by mid-morning, holding afternoons near 20°C. Drive inland and you escape into real heat; stay put and you'll want a sweater at the beach.",
-   "autumn": "The warmest, clearest stretch arrives once the fog relents — calm, luminous afternoons in the low 20s, the sea still cold, and the best beach weather of the year deep into October."
+   "winter": "Afternoons near 16 °C and nights near 7 °C, with about 280 mm of rain, more than half the year’s total, falling from December to February. Snow is extremely rare; light coatings fell in 1962, 1976 and 1997, and about 8 cm in March 2006.",
+   "spring": "Afternoons edge from about 17 °C in March to 18 °C in May. Between March and May a sudden strengthening of the northwesterly winds can start upwelling and drop the sea’s surface temperature by as much as 5 °C within days, and humpback whales begin arriving to feed.",
+   "summer": "Afternoons near 20 °C and nights near 12 °C, with only about 3 mm of rain all season. Fog and low cloud persist on the shore, broken by sunny, warmer spells, while the sea breeze builds each day as the interior heats.",
+   "autumn": "September is the warmest month, with afternoons near 22 °C, as upwelling usually eases and coastal water warms. Rain returns in October and November, and the Monterey Jazz Festival fills the fairgrounds in September."
   },
-  "travelerFit": "Visitors come for the aquarium and Cannery Row, Big Sur and 17-Mile Drive, and a cool-summer refuge when the rest of California swelters.",
-  "residentFit": "It rewards anyone who treasures cool, stable, fog-washed air year-round — heat-averse remote workers, retirees, and gardeners of cool-climate plants.",
-  "texture": "An easy climate to live in, with real costs attached: the main things to weigh are Bay-Area-adjacent housing prices and long, sunless summer fog stretches on the immediate coast."
+  "travelerFit": "Visitors come for the Monterey Bay Aquarium and Cannery Row, whale-watching trips from Fisherman’s Wharf, the adobes of Monterey State Historic Park, the coastal trail to Pacific Grove, and summer afternoons near 20 °C while inland California is far hotter.",
+  "residentFit": "It suits people who want mild weather all year with very little heat, and many residents work for the peninsula’s large institutions: the Naval Postgraduate School, the Defense Language Institute, the hospital, the aquarium and the Middlebury Institute.",
+  "texture": "The comfort comes with constraints: a water supply limited by state order since 2009, soft dune shores that retreat most in big El Niño winters, smoke when the Santa Lucia Mountains burn, and summers when fog and low cloud persist on the shore while the valleys inland heat up."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA Climate Normals 1991–2020 — Monterey Peninsula AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USC00045795 (Monterey) (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected over 31 overlapping years; the grid ran summer afternoons about 2 °C warm on this fog coast.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "NOAA Coastal Upwelling Index (PFEL)",
-    "kind": "noaa",
-    "url": "https://www.pfeg.noaa.gov/products/PFEL/modeled/indices/upwelling/upwelling.html"
+    "label": "Wikipedia — Monterey, California (history, ecology, soils, climate table from NOAA 1991–2020 normals, Monterey WFO)",
+    "kind": "other",
+    "note": "July mean high 18.8 °C; annual precipitation 435 mm; about 1.3 days a year at 32 °C or above; record low −3.3 °C.",
+    "url": "https://en.wikipedia.org/wiki/Monterey,_California"
    },
    {
-    "label": "NOAA Office for Coastal Management — Sea Level Rise Viewer",
-    "kind": "noaa",
-    "url": "https://coast.noaa.gov/slr/"
+    "label": "Wikipedia — Salinas, California (climate table, Salinas Municipal Airport, 1991–2020 normals)",
+    "kind": "other",
+    "note": "July mean high 21.5 °C; annual precipitation about 320 mm.",
+    "url": "https://en.wikipedia.org/wiki/Salinas,_California"
    },
    {
-    "label": "USDA Hardiness Zone Map 2023",
+    "label": "Wikipedia — King City, California (climate table, 1991–2020 normals)",
+    "kind": "other",
+    "note": "July mean high 29.4 °C; record high 47 °C.",
+    "url": "https://en.wikipedia.org/wiki/King_City,_California"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
     "kind": "usda",
-    "url": "https://planthardiness.ars.usda.gov/"
+    "note": "Monterey Peninsula shaded zone 10a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+   },
+   {
+    "label": "USGS — Sand mining impacts on long-term dune erosion in southern Monterey Bay",
+    "kind": "usgs",
+    "note": "Dune recession about 0.5 m a year at Monterey and 1.5 m a year mid-bay; 1997–98 El Niño loss about seven times the annual mean.",
+    "url": "https://www.usgs.gov/publications/sand-mining-impacts-long-term-dune-erosion-southern-monterey-bay"
+   },
+   {
+    "label": "EPA — What Climate Change Means for California (August 2016)",
+    "kind": "epa",
+    "note": "Sea level likely to rise about 0.3–1.2 m within a century; more severe droughts and wildfires; chilling insufficient for many fruit trees.",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+   },
+   {
+    "label": "NWS San Francisco Bay Area/Monterey — Atmospheric rivers, 26 December 2022 – 17 January 2023",
+    "kind": "noaa",
+    "note": "Surf more than 9 m high, gusts above 160 km/h, widespread flooding.",
+    "url": "https://www.weather.gov/mtr/AtmosphericRivers_12_2022-01_2023"
+   },
+   {
+    "label": "NOAA Monterey Bay National Marine Sanctuary — upwelling and climate pages",
+    "kind": "noaa",
+    "note": "Read through search results: northwesterly winds drive upwelling from spring to late summer; upwelled water about 10–13 °C; spring transition can cut sea-surface temperature by up to 5 °C in days.",
+    "url": "https://montereybay.noaa.gov/sitechar/phys23.html"
+   },
+   {
+    "label": "NOAA Monterey Bay National Marine Sanctuary — Climate & Meteorology",
+    "kind": "noaa",
+    "note": "Read through search results: sea-breeze circulation driven by heating differences between the Central Valley and the marine air.",
+    "url": "https://montereybay.noaa.gov/sitechar/clim1.html"
+   },
+   {
+    "label": "Wikipedia — Cannery Row",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cannery_Row"
+   },
+   {
+    "label": "Wikipedia — Monterey Bay Aquarium",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Monterey_Bay_Aquarium"
+   },
+   {
+    "label": "Wikipedia — Monterey Canyon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Monterey_Canyon"
+   },
+   {
+    "label": "Wikipedia — Monterey Bay National Marine Sanctuary",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Monterey_Bay_National_Marine_Sanctuary"
+   },
+   {
+    "label": "Wikipedia — Carmel Mission",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Carmel_Mission"
+   },
+   {
+    "label": "Wikipedia — Soberanes Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Soberanes_Fire"
+   },
+   {
+    "label": "Wikipedia — Point Lobos",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Point_Lobos"
+   },
+   {
+    "label": "California State Water Resources Control Board — California American Water Company current issues",
+    "kind": "other",
+    "note": "Read through search results: Order WR 2009-0060 and its amendments.",
+    "url": "https://www.waterboards.ca.gov/waterrights/water_issues/projects/california_american_water_company/index.html"
+   },
+   {
+    "label": "USDA NRCS Official Series Description — Baywood series",
+    "kind": "usda",
+    "note": "Read through search results: neutral to strongly acid; typical pedon pH 6.0 near the surface.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BAYWOOD.html"
+   },
+   {
+    "label": "Johnstone & Dawson (2010), PNAS — summer fog decline in the coast redwood region",
+    "kind": "academic",
+    "note": "Read through search results; fog decline inferred from the coast–inland temperature contrast.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2822705"
+   },
+   {
+    "label": "Wikimedia Commons — DowntownMonterey&Harbor.jpg (public domain)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:DowntownMonterey%26Harbor.jpg"
    }
   ],
-  "confidenceNotes": "Dense NOAA network coverage; Monterey Peninsula Airport station provides high-quality normals.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, with temperature corrected to GHCN-Daily USC00045795 (Monterey, 3.6 km away, 31 overlapping years), because the grid ran summer afternoons about 2 °C warm on this fog coast; three Monterey stations agree. Station normals for Monterey, Salinas and King City are 1991–2020 figures read from Wikipedia’s NOAA tables, so they differ a little from the grid record. The upwelling and sea-breeze mechanism comes from regional NOAA accounts read through search results; fog frequency is not measured here, and the link between September warmth and the end of upwelling is the editor’s inference. The hardiness zone is read from the 2023 USDA map and agrees with the grid’s coldest night of an average year (1.1 °C). The soil pH range is a published series reaction read through search results. Risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Upwelling may intensify temporarily in some projections, keeping coastal summer cool — but marine heatwaves and stratification threaten that stability. Wildfire smoke episodes increase.",
-   "outlook2100": "High uncertainty: some scenarios preserve cool-summer coast, others show weakening upwelling and meaningful warming. Acidification and ecosystem stress on the marine shelf are near-certain.",
+   "outlook2050": "EPA expects California to keep warming, with more common heat waves, drier soils, more severe droughts and more frequent and extensive wildfires. On this coast the cold sea should keep blunting heat, but drought matters more than heat here, because the peninsula’s water supply is already constrained. No downscaled projection for Monterey is used.",
+   "outlook2100": "EPA expects sea level to rise about 0.3–1.2 m within a century, which would push storm waves further into the dune shore east of downtown, already receding about 0.5 m a year. Whether upwelling and summer fog will strengthen or weaken is not settled in the sources consulted, so the cool summer is likely but not guaranteed.",
    "keyShifts": [
     {
-     "variable": "Marine heatwaves",
-     "direction": "up"
-    },
-    {
-     "variable": "Summer fog frequency",
-     "direction": "mixed",
-     "note": "Some research suggests fog has declined over the past century."
-    },
-    {
-     "variable": "Wildfire smoke",
-     "direction": "up"
-    },
-    {
      "variable": "Sea level",
-     "direction": "up"
+     "direction": "up",
+     "note": "EPA: seas likely about 0.3–1.2 m higher within the next century."
+    },
+    {
+     "variable": "Summer fog",
+     "direction": "mixed",
+     "note": "A 2010 study inferred a decline in summer fog in the coast redwood region since the early 1900s; no Monterey fog record is used here."
+    },
+    {
+     "variable": "Wildfire and smoke",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of California wildfires."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA expects drier soils and longer rainless periods to make droughts more severe."
+    },
+    {
+     "variable": "Summer afternoons",
+     "direction": "mixed",
+     "note": "The 1996–2025 record runs June–August afternoons only 0.2 °C warmer than the 1991–2020 one, with about 8 % less rain a year."
     }
    ],
-   "resilienceNote": "Among the most climate-resilient lived environments in California for heat — but increasingly affected by smoke, fire on the Santa Lucia flanks, and coastal erosion."
+   "resilienceNote": "The cold sea gives Monterey one of the steadiest climates in California, and heat is unlikely to be its main climate problem. Water supply, coastal erosion, sea-level rise and smoke from fires in the Santa Lucia Mountains are the exposures to weigh, and the editor reads them as rising."
   },
   "deepSections": [
    {
-    "id": "monterey-upwelling",
-    "title": "California Current, upwelling, and cold sea-surface temperatures",
+    "id": "cold-water-northwest-wind",
+    "title": "Cold water on a northwest wind",
     "paragraphs": [
-     "Equatorward surface transport in the California Current draws deep, nutrient-rich water toward the surface along the central coast — the same process that feeds kelp forests and cold-water fisheries. Near Monterey Canyon, bathymetry and wind-stress curl intensify upwelling filaments; sea-surface temperatures in summer can sit near 10–14°C only a few kilometres offshore.",
-     "That cold water is the thermodynamic anchor for the marine layer: warm air aloft over cold water yields strong inversions, capping stratus and fog until solar heating or offshore flow breaks the cap."
+     "Monterey Bay lies on the eastern edge of the North Pacific high, and from spring into late summer that high drives northwesterly winds along the coast. Blowing parallel to the shore, they push warm surface water offshore and draw colder, nutrient-rich water up from below. NOAA’s sanctuary accounts place the main upwelling centres outside the bay, with plumes off Point Año Nuevo to the north and Point Sur to the south, and give upwelled surface water of about 10–13 °C, typically 3–5 °C colder than the sea 100 km offshore.",
+     "The season can switch on abruptly. A sudden strengthening of the northwesterlies, usually between March and May, can start the “spring transition”, when local sea-surface temperature falls by as much as 5 °C within a few days. Upwelling usually ends in August or September, sometimes abruptly; sea level along the coast rises, the California Current slows and coastal water can warm markedly. The record’s warmest month, September, with afternoons near 22 °C, follows that release, a link drawn by the editor rather than measured.",
+     "The same water feeds the shore’s life. At Point Lobos, about 10 km south-southwest, kelp forests are sustained by cold, nutrient-rich upwelling from the Carmel Submarine Canyon, and the bay hosts sea otters, harbour seals, migrating gray and humpback whales, and a breeding site for elephant seals. Monterey Canyon, which begins off Moss Landing in the middle of the bay, lets scientists reach the deep sea within hours of shore."
     ]
    },
    {
-    "id": "monterey-diurnal-marine-layer",
-    "title": "Diurnal cycle of the marine layer — why August feels like spring",
+    "id": "one-summer-three-towns",
+    "title": "One summer, three towns",
     "paragraphs": [
-     "Overnight, longwave cooling and onshore flow deepen the stratus; mornings are gray and cool. By mid-morning, solar absorption on land strengthens the thermal contrast that eventually erodes the inversion — the layer retreats offshore, revealing blue sky while Salinas and inland valleys heat rapidly. Afternoon onshore breezes can rebuild fog at the immediate shoreline while a few kilometres inland stays clear.",
-     "This oscillation inverts the seasonal expectation many newcomers carry: summer is the cool, cloudy season at the water’s edge; the warmest, sunniest afternoons for coastal residents often arrive in autumn when offshore flow weakens."
+     "Station normals for 1991–2020 show how fast the marine air loses its grip inland. At Monterey, July afternoons average 18.8 °C. At Salinas Municipal Airport, about 23 km east-northeast on the floor of the Salinas Valley, they average 21.5 °C. At King City, about 81 km east-southeast and farther up the valley, they average 29.4 °C, and the record there is 47 °C. Monterey’s own highest reading in its 1995–2019 extremes is 40 °C, set in October, and an average year brings only about one day at 32 °C or above.",
+     "NOAA describes the summer circulation as a classic sea breeze: large heating differences between the Central Valley and the cool marine air drive an onshore wind that strengthens from about 2.5 m/s at night to about 8 m/s by early afternoon. Farming follows the gradient. The Salinas Valley, nicknamed America’s Salad Bowl, grows lettuce, spinach, strawberries, broccoli, cauliflower, artichokes and celery, and the Santa Lucia Highlands appellation on the range’s eastern flank, established in 1992, grows Pinot Noir and Chardonnay among other grapes."
     ]
    },
    {
-    "id": "monterey-fog-ecology",
-    "title": "Fog drip, redwoods, and coastal prairie",
+    "id": "sand-storms-water",
+    "title": "Sand, storms and a limited water supply",
     "paragraphs": [
-     "Coast redwoods and closed-cone pines along canyons intercept fog droplets that supplement summer rainfall — a hidden hydrologic input not captured in rain-gauge totals alone. Prairie openings on warmer, drier aspects host rare endemic plants tuned to wind and salt spray.",
-     "The ecological edge between fog-fed forest and Salinas Valley heat is sharp enough to measure in plant community turnover across a single afternoon drive."
-    ]
-   },
-   {
-    "id": "monterey-coastal-hazards",
-    "title": "Coastal hazards — erosion, SLR, and atmospheric rivers",
-    "paragraphs": [
-     "Monterey Bay’s sandy bluffs and soft cliffs respond quickly to storm waves and El Niño winters. Atmospheric river events deliver most annual precipitation in a handful of intense storms — useful for reservoirs inland, erosive at the coast. Sea-level rise amplifies surge reach in the harbor and low marina districts.",
-     "Planning here is explicitly climate-aware: wastewater, desalination, and harbor infrastructure must anticipate both warmer offshore waters and higher baseline sea level over infrastructure lifetimes."
-    ]
-   },
-   {
-    "id": "monterey-salinas-coupling",
-    "title": "Salinas Valley heat, coastal stratus, and the agricultural fog economy",
-    "paragraphs": [
-     "Monterey’s cool shore is inseparable from the Salinas River corridor’s summer warmth twenty minutes inland. The same subsidence inversion that traps stratus at the coast allows solar heating to run freely once the marine layer tears eastward — producing the continent’s sharpest short-distance vegetable and berry economy. Growers time plantings to the stratus calendar: leaf crops and brassicas hug the fog belt; heat-demanding row crops push slightly inland where GDD accumulates.",
-     "Fog drip on coastal terraces and canyon redwoods supplements gauge-captured rainfall for perennial systems — a hidden moisture budget embedded in orchard and vineyard siting. Climate change questions here are as much about fog frequency and offshore stratification as about mean temperature."
+     "The shore east of downtown is soft. Southern Monterey Bay was the most intensively mined shoreline in the United States from 1906 until 1990, with sand taken straight from the surf zone, and its dunes stand up to 46 m high. A USGS study found long-term dune recession of about 0.5 m a year at Monterey, rising to about 1.5 m a year in the middle of the bay, with losses coming in episodes when storm waves coincide with high tides; the 1997–98 El Niño winter alone removed almost seven times the average yearly volume.",
+     "Winter storms test the rest of the coast. Between late December 2022 and mid-January 2023 about six storm systems brought surf more than 9 m high, gusts above 160 km/h and widespread river flooding to the Bay Area and Monterey Bay, and the flooding seriously damaged the Governor Alvarado adobe downtown. Water runs short in the other direction: since 2009 a State Water Board order has limited California American Water’s unauthorised pumping from the Carmel River, and recycled water from Pure Water Monterey is stored in the Seaside groundwater basin to help replace it."
     ]
    }
   ]
  },
  "history": {
-  "why": "The California Current and intense summer upwelling keep sea-surface temperatures near 12 °C even in August. Cold water under warmer air aloft builds a durable marine inversion, capping a 300–600 m stratus layer that owns the peninsula's summer. Inland valleys a short drive away escape the marine layer and heat normally, one of the continent's sharpest short-distance climate gradients. Fog and kelp are not scenery. They are the pantry and the thermostat. The open Pacific at the head of Monterey Canyon, with the Santa Lucias rising south, is the whole mechanism.",
+  "why": "Monterey stands where a cold ocean meets a hot continent. In spring and summer, winds from the northwest blow along the coast, push warm surface water offshore and let cold water rise in its place, so the sea off the peninsula runs near 10–13 °C. The interior of California heats strongly, and the contrast pulls a sea breeze off that cold water and across the coast as each day warms. The result is a city whose summer afternoons hover near 20 °C while King City, up the Salinas Valley, averages near 29 °C in July. The same upwelled water feeds the kelp, sardines, squid and whales that run through the town’s history.",
   "history": [
-   "Monterey began with a sales pitch. In 1602 the Spanish explorer Sebastián Vizcaíno anchored here, named the bay for the Count of Monterrey, and reported a magnificent harbour sheltered from every wind. When Gaspar de Portolá marched up the coast in 1769 to claim it, the description was so inflated that he stood on the shore, failed to recognise the place, and kept walking — stumbling instead onto San Francisco Bay. He came back the next year, and on 3 June 1770 he and Father Junípero Serra founded the presidio and mission on land where Rumsen Ohlone families had lived for thousands of years, harvesting mussels, abalone, acorns and the endless fish of a cold, upwelling sea.",
-   "For three-quarters of a century Monterey was the capital of Alta California, first Spanish and then Mexican, with a custom house where every ship trading on the coast had to pay its duties. On 7 July 1846 Commodore John Sloat raised the American flag over that custom house, and three years later delegates crowded into the new Colton Hall to write California's first constitution. Robert Louis Stevenson turned up in 1879, broke and lovesick, to chase the woman he would marry, and wrote about the town's fog and adobe. By then Chinese fishermen had built a village at Point Alones and pioneered night fishing for squid by torchlight, and Italian, Japanese and Portuguese crews were following them onto the water.",
-   "Sardines made the twentieth century. Canneries lined Ocean View Avenue, reduction plants filled the air with a smell residents called the smell of money, and Ed Ricketts collected tide-pool creatures in his lab between them while his friend John Steinbeck turned the whole scene into Cannery Row in 1945. Within a few years the sardines were gone, fished out as the ocean shifted under them. The street took Steinbeck's title in 1958, the Monterey Jazz Festival started that same year, and in June 1967 Jimi Hendrix set his guitar on fire at the Monterey Pop Festival. In 1984 the Monterey Bay Aquarium opened inside the shell of the old Hovden cannery, and the cold water that once fed the canneries became the town's main attraction."
+   "Long before Spanish ships arrived, the Rumsen, one of seven linguistically distinct Ohlone groups, lived around the bay, in villages that included Ichxenta at Point Lobos and Rumsien at today’s Carmel; shell middens along about 19 km of rocky shore between Monterey’s wharf and Carmel show how much they ate mussels and abalone. Sebastián Vizcaíno anchored in the harbour on 16 December 1602 and named it for the Count of Monterrey, viceroy of New Spain, praising it as a fine harbour sheltered from all winds. The Portolá expedition passed it in October 1769 without recognising it and went on to San Francisco Bay. Gaspar de Portolá returned in 1770, raised the presidio, and on 3 June Junípero Serra founded the mission church inside it.",
+   "Monterey was the capital of Alta California from 1770 to 1849 and its only official port of entry: taxable cargo arriving by sea had to pass through the Custom House, begun under Spain in 1814 and finished by the United States in 1846. In the 1830s secularisation turned most mission pasture into private ranchos. On 7 July 1846 Commodore John D. Sloat raised the American flag over the Custom House, and in 1849 delegates met in the new Colton Hall to draft California’s first constitution, in English and Spanish. Fishing then shaped the shore: Chinese families at Point Alones, there as early as 1853, began California’s squid fishery by fishing at night, and from 1902 sardine canneries spread along Ocean View Avenue until about 30 canneries and reduction plants lined it in the early 1940s.",
+   "At their peak the canneries employed 3,000 to 4,000 people, nearly half of Monterey’s 10,000 residents: mostly Sicilian and Japanese fishermen, and a workforce that included Portuguese, Sicilian, Hispanic, Chinese and Anglo-European workers, many of them women, called to the lines by each plant’s own whistle. John Steinbeck set Cannery Row (1945) here, drawing his Doc from the marine biologist Ed Ricketts. After the 1946 peak the sardine catch collapsed, probably from overfishing combined with shifts in the ocean, and Hovden, the last cannery, closed in 1973. The street took Steinbeck’s title in 1958, the year the Monterey Jazz Festival began, and in October 1984 the Monterey Bay Aquarium opened on the Hovden site."
   ],
-  "deepTitle": "Presidio to aquarium",
+  "deepTitle": "Capital to cannery",
   "deep": [
-   "Mission San Carlos Borromeo did not stay in Monterey for long. Serra moved it to the Carmel River in 1771, partly to get his converts away from the soldiers at the presidio and partly because the river valley had better soil and water. The mission records that survive there read as both a religious archive and a demographic catastrophe: baptisms of Rumsen and Esselen people, marriages, and then, year after year, burials as disease and forced labour took their toll. Serra himself is buried beneath the church floor in Carmel. Rumsen descendants still live on the peninsula and in the valleys behind it.",
-   "Mexican Monterey was a small, cosmopolitan port where Yankee traders married into Californio families, hides and tallow went out by the shipload, and the wide-verandahed Monterey Colonial style was born when New England carpentry met adobe walls. Thomas Larkin's house, built in the 1830s, is the classic example. Walter Colton, the first American alcalde, co-founded the state's first newspaper here in 1846 and then built the stone hall that hosted the constitutional convention, paying for it partly with fines levied on gamblers and drunks.",
-   "The Chinese village at Point Alones burned in 1906 under circumstances that many in the community considered no accident, and its residents were pushed off land the Pacific Improvement Company wanted for development. The sardine canneries that followed employed thousands, many of them immigrant women working shifts timed to the arrival of the boats. When the catch collapsed, scientists argued for years over whether overfishing or a natural ocean cycle was to blame; the honest answer is both, and the debate helped give birth to modern fisheries science.",
-   "Today the peninsula runs on salt water and language schools. The Naval Postgraduate School occupies the grand old Hotel Del Monte, the Defense Language Institute teaches dozens of languages on the presidio hill, and the Monterey Bay National Marine Sanctuary, created in 1992, protects the deep canyon offshore that makes the upwelling possible. Fort Ord's closure in 1994 turned a vast army base into a university and a national monument. The fog that once kept tourists away now sells a cool-summer refuge, and housing on the peninsula is priced accordingly."
+   "The mission did not stay beside the soldiers. Serra’s aims clashed with Pedro Fages, the presidio’s commander, and the land at the mouth of the Carmel River was better for farming, so the mission was re-established there on 1 August 1771, close to the Rumsen villages of Tucutnut and Achasta and about 16 km from the nearest Esselen territory. The Monterey church carried on as the Royal Presidio Chapel; rebuilt in sandstone and completed in 1794 by Indian labour, it is the oldest stone building in California. Serra died in 1784 and was buried beneath the floor of the Carmel mission chapel.",
+   "Monterey was raided before it was conquered. On 24 November 1818 the Argentine privateer Hippolyte Bouchard landed about 7 km from the presidio, took the fort after about an hour’s fighting and held the town for six days, burning the fort, the governor’s residence and other buildings. In 1834 Agustín Zamorano set up California’s first print shop here, and the merchant Thomas Larkin built the house now held up as an early example of the Monterey Colonial style. Walter Colton, the first American alcalde, co-published The Californian, the state’s first newspaper, in 1846, and paid for Colton Hall with town-lot sales, convict labour, liquor taxes and fines on gamblers.",
+   "Point Alones, between Lovers Point and the western edge of Monterey, held the Chinese fishing village, described as the oldest and longest-running on the West Coast and notable for having as many women as men. Its land passed from David Jacks to the Pacific Improvement Company, which tried to remove the community in 1905. In 1906 the village burned; during the fight to save it a fire hose was suspiciously cut, and the families dispersed. Stanford’s Hopkins Marine Station now stands on the ground.",
+   "The Navy bought the old Hotel Del Monte and its grounds after the Second World War, and the Naval Postgraduate School moved in in December 1951. With the Defense Language Institute it made the city a teaching town, and in 1995 Governor Pete Wilson proclaimed Monterey the “Language Capital of the World”. Fort Ord, the army post on the bay beyond Seaside, closed in 1994; much of its land went to California State University, Monterey Bay, and in 2012 about 5,929 ha became Fort Ord National Monument. Offshore, the Monterey Bay National Marine Sanctuary, designated on 18 September 1992, protects 444 km of coast from just north of the Golden Gate to Cambria."
   ]
  },
  "hero": {
-  "file": "2016-06-03 USA, CA, Point Lobos DSC 8596 DxO 1.jpg",
-  "alt": "Fogbound cypress and rocky Pacific cliffs at Point Lobos on the Monterey fog coast"
- }
+  "file": "DowntownMonterey&Harbor.jpg",
+  "alt": "Downtown Monterey and Monterey Harbor seen from the Coast Guard pier, photographed in September 2009"
+ },
+ "draftSources": [
+  {
+   "field": "place.elevationM",
+   "claim": "Monterey elevation 8 m in the infobox",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Monterey on the southern edge of Monterey Bay; Monterey Canyon begins off Moss Landing in the middle of the bay; largest submarine canyon on the Pacific coast of North America",
+   "url": "https://en.wikipedia.org/wiki/Monterey_Canyon"
+  },
+  {
+   "field": "place.biome",
+   "claim": "Closed-cone pine forest of Monterey, knobcone and Bishop pine; chaparral of manzanita, chamise and ceanothus on drier eastern slopes; dunes",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "place.koppen",
+   "claim": "Monterey climate is Köppen Csb",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Northwesterly winds parallel to the coast drive upwelling from spring to late summer; upwelled water about 10–13 °C; plumes off Point Año Nuevo and Point Sur",
+   "url": "https://montereybay.noaa.gov/sitechar/phys23.html"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "King City July mean high 29.4 °C (1991–2020)",
+   "url": "https://en.wikipedia.org/wiki/King_City,_California"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Sea breeze driven by heating differences between the Central Valley and coastal marine air; wind rises from 2.5 m/s at night to 8 m/s by early afternoon",
+   "url": "https://montereybay.noaa.gov/sitechar/clim1.html"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Upwelling ends typically in August or September and coastal sea-surface temperatures may rise markedly",
+   "url": "https://montereybay.noaa.gov/sitechar/phys23.html"
+  },
+  {
+   "field": "place.soil",
+   "claim": "Soils are Quaternary alluvium; Baywood fine sand east, Narlon loamy sand west, Sheridan coarse sandy loam on hills, Tangair sand under closed-cone pine",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "place.soil.phRange",
+   "claim": "Baywood series: neutral to strongly acid; typical pedon pH 6.0 near the surface; formed in old dunes",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BAYWOOD.html"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Narlon series: somewhat poorly drained, old eolian deposits over clayey marine deposits, on marine terraces; established in Monterey County",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NARLON.html"
+  },
+  {
+   "field": "place.climate.hardinessZone",
+   "claim": "Monterey Peninsula shaded zone 10a on the 2023 USDA map",
+   "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+  },
+  {
+   "field": "place.growability",
+   "claim": "Salinas Valley crops: lettuce, spinach, strawberries, broccoli, cauliflower, artichokes, celery; America’s Salad Bowl",
+   "url": "https://en.wikipedia.org/wiki/Salinas_Valley"
+  },
+  {
+   "field": "place.growability.homeGarden",
+   "claim": "Monterey Bay Master Gardeners distinguish the Pacific Grove coastal fog belt from Carmel Valley and South County",
+   "url": "https://ucanr.edu/site/uc-master-gardeners-monterey-santa-cruz-counties/collection/monthly-gardening-newsletter"
+  },
+  {
+   "field": "place.growability.homeGarden",
+   "claim": "Fog-tolerant tomato varieties; light is the main challenge as the marine layer blocks sun for half the day",
+   "url": "https://ucanr.edu/blog/uc-master-gardeners-san-mateo-san-francisco-counties/article/tomatoes-our-coastal-climate"
+  },
+  {
+   "field": "place.growability.homeGarden",
+   "claim": "Lettuce, kale and other brassicas recommended for shady, foggy coastal plots",
+   "url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/fog-and-flora-gardening-marins-microclimates"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Guidance on which avocado varieties do best in the Monterey Bay area",
+   "url": "https://ccfruitandnuts.ucanr.edu/node/152370/printable/print"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Chilling will be insufficient in much of California for current fruit trees",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Santa Lucia Highlands AVA on the eastern flank of the Santa Lucia Range, established 1992; grapes include Pinot noir and Chardonnay",
+   "url": "https://en.wikipedia.org/wiki/Santa_Lucia_Highlands_AVA"
+  },
+  {
+   "field": "place.growability.tricky",
+   "claim": "Monterey cypress groves vulnerable to cypress canker",
+   "url": "https://en.wikipedia.org/wiki/Point_Lobos"
+  },
+  {
+   "field": "place.risks.wildfire",
+   "claim": "Soberanes Fire 2016: illegal campfire in Garrapata State Park, 53,470 ha, 57 homes destroyed",
+   "url": "https://en.wikipedia.org/wiki/Soberanes_Fire"
+  },
+  {
+   "field": "place.risks.flood",
+   "claim": "Governor Alvarado House seriously damaged in January 2023 floods",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "place.risks.flood",
+   "claim": "Presidio of Monterey warned of projected flooding of the two main roads serving the peninsula (search result)",
+   "url": "https://www.army.mil/article/263545/presidio_of_monterey_stakeholders_come_together_for_storm_response"
+  },
+  {
+   "field": "place.risks.drought",
+   "claim": "Order WR 2009-0060 cease-and-desist order on Cal-Am’s unauthorised Carmel River diversions; Seaside basin and Carmel River are the two main sources; Pure Water Monterey stored in Seaside basin",
+   "url": "https://www.waterboards.ca.gov/waterrights/water_issues/projects/california_american_water_company/index.html"
+  },
+  {
+   "field": "place.risks.extremeHeat",
+   "claim": "About 1.3 days a year at or above 32.2 °C; record high 40 °C in October",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "place.risks.extremeHeat",
+   "claim": "Heat waves becoming more common in California",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+  },
+  {
+   "field": "place.risks.extremeCold",
+   "claim": "Record low −3.3 °C, 1998 and 2007",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "place.risks.smoke",
+   "claim": "Air district advisory of 18 August 2020: smoke from River, Warnella and CZU fires degraded air quality to moderate and unhealthy for sensitive groups (search result)",
+   "url": "https://www.santacruzcountyca.gov/Portals/0/County/CAO/press releases/2020/WildfireSmokeAdvisory_8.18.2020.pdf"
+  },
+  {
+   "field": "place.risks.storm",
+   "claim": "About six storm systems, surf more than 9 m high, gusts above 160 km/h, widespread flooding, Bay Area and Monterey Bay, Dec 2022 – Jan 2023",
+   "url": "https://www.weather.gov/mtr/AtmosphericRivers_12_2022-01_2023"
+  },
+  {
+   "field": "place.risks.landslide",
+   "claim": "Considerable undeveloped area in the northwest of the city has high potential for landslides and erosion",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "place.risks.coastal",
+   "claim": "Long-term dune erosion about 0.5 m/yr at Monterey to 1.5 m/yr mid-range; most intensively mined US shoreline 1906–1990; dunes up to 46 m; 1997–98 loss about seven times mean",
+   "url": "https://www.usgs.gov/publications/sand-mining-impacts-long-term-dune-erosion-southern-monterey-bay"
+  },
+  {
+   "field": "place.risks.coastal",
+   "claim": "Maximum credible 100-year tsunami a wave about 2.7 m high",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "place.risks.coastal",
+   "claim": "Sea level likely to rise about 0.3–1.2 m in the next century",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+  },
+  {
+   "field": "place.localContrast",
+   "claim": "Salinas Municipal Airport 1991–2020 normals: Jun–Aug highs 21.3, 21.5, 22.4 °C; annual precipitation about 320 mm",
+   "url": "https://en.wikipedia.org/wiki/Salinas,_California"
+  },
+  {
+   "field": "place.localContrast",
+   "claim": "Monterey 1991–2020 normals: Jun–Aug highs 18.2, 18.8, 19.4 °C; annual precipitation 435 mm",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "place.localContrast",
+   "claim": "King City 1991–2020 normals: Jun–Aug highs 28.2, 29.4, 29.6 °C; annual precipitation about 300 mm; record 47 °C",
+   "url": "https://en.wikipedia.org/wiki/King_City,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Monterey 30,218 (2020)",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Pacific Grove 15,090 (2020); Methodist retreat founded after 1875; Monarch Grove Sanctuary, Asilomar, Point Pinos Lighthouse",
+   "url": "https://en.wikipedia.org/wiki/Pacific_Grove,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Seaside 32,366 (2020), formerly East Monterey, incorporated 1954; CSUMB on former Fort Ord",
+   "url": "https://en.wikipedia.org/wiki/Seaside,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Carmel-by-the-Sea 3,220 (2020); core village subdivision 1902; mission relocated 1771",
+   "url": "https://en.wikipedia.org/wiki/Carmel-by-the-Sea,_California"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Aquarium opened 20 October 1984 on Hovden Cannery site; first to exhibit a living kelp forest; Kelp Forest exhibit about 8.5 m tall; seawater pumped from the bay",
+   "url": "https://en.wikipedia.org/wiki/Monterey_Bay_Aquarium"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Coastal trail about 29 km from Castroville to Pacific Grove, largely on the former Southern Pacific route",
+   "url": "https://en.wikipedia.org/wiki/Monterey_Bay_Coastal_Recreation_Trail"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Gray whales best December through April, peaks January and March (search result)",
+   "url": "https://www.seemonterey.com/things-to-do/outdoors/whale-watching/"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Humpbacks mostly sighted in summer and fall (search result)",
+   "url": "https://montereybay.noaa.gov/visitor/whalewatching/whales.html"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Custom House: first American flag raised 7 July 1846; park includes California’s first theatre and Pacific House Museum",
+   "url": "https://en.wikipedia.org/wiki/Monterey_State_Historic_Park"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Point Lobos: one of two native Monterey cypress groves; kelp forests sustained by upwelling from the Carmel Submarine Canyon; divers start at Whaler’s Cove",
+   "url": "https://en.wikipedia.org/wiki/Point_Lobos"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Jazz festival debuted 3 October 1958; held on the Monterey County Fairgrounds on the third full weekend in September",
+   "url": "https://en.wikipedia.org/wiki/Monterey_Jazz_Festival"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Fort Ord National Monument designated 2012; trailheads Creekside Terrace and Badger Hills off Highway 68; horseback riders",
+   "url": "https://www.blm.gov/visit/fort-ord-national-monument"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Lake El Estero: paddleboats, Dennis the Menace Park, popular with birders",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "place.nearbyContrasts",
+   "claim": "Salinas July mean high 21.5 °C and Monterey 18.8 °C, 1991–2020",
+   "url": "https://en.wikipedia.org/wiki/Salinas,_California"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "2026 Board notice: order prohibits Cal-Am from creating new service connections (search result)",
+   "url": "https://www.waterboards.ca.gov/waterrights/water_issues/projects/california_american_water_company/index.html"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "Top employers: Naval Postgraduate School, Defense Language Institute, Community Hospital of the Monterey Peninsula",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "experience.seasons.winter",
+   "claim": "Light snow in January 1962, February 1976 and December 1997; about 8 cm in March 2006",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "experience.seasons.spring",
+   "claim": "Spring transition, usually March–May, can drop sea-surface temperature by up to 5 °C within days (search result)",
+   "url": "https://montereybay.noaa.gov/sitechar/phys23.html"
+  },
+  {
+   "field": "experience.seasons.spring",
+   "claim": "Humpbacks arrive in the bay by April (search result)",
+   "url": "https://montereybaywhalewatch.com/blog/spring-brings-humpback-whales-to-feed-in-monterey-bay/"
+  },
+  {
+   "field": "experience.seasons.summer",
+   "claim": "Summer migratory systems produce sunny warm periods that punctuate persistent fog and cool weather (search result)",
+   "url": "https://montereybay.noaa.gov/sitechar/clim1.html"
+  },
+  {
+   "field": "experience.residentFit",
+   "claim": "Employers include Naval Postgraduate School, Defense Language Institute, hospital, aquarium, Middlebury Institute",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "Bay hosts sea otters, harbor seals, gray and humpback whales; breeding site for elephant seals",
+   "url": "https://en.wikipedia.org/wiki/Monterey_Bay"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "Monterey Canyon gives scientists access to the deep sea within hours",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "profile.climateChange",
+   "claim": "EPA: heat waves more common; droughts more severe; wildfires more severe, frequent and extensive; sea level about 0.3–1.2 m higher",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+  },
+  {
+   "field": "profile.climateChange",
+   "claim": "Fog decline in the coast redwood region inferred from weakening coast–inland temperature contrast (search result)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2822705"
+  },
+  {
+   "field": "history.history",
+   "claim": "Rumsen, one of seven linguistically distinct Ohlone groups; villages Ichxenta, Rumsien; middens along 19 km of coast; mussels and abalone",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "history.history",
+   "claim": "Vizcaíno anchored 16 December 1602 and named Puerto de Monterrey; Portolá failed to recognise it 1769; presidio and church 3 June 1770",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "history.history",
+   "claim": "Capital 1770–1849; only port of entry; Custom House built 1814–1846; Sloat 7 July 1846; Colton Hall 1849 convention",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "history.history",
+   "claim": "Chinese village at Point Alones from as early as 1853; night squid fishing",
+   "url": "https://en.wikipedia.org/wiki/Pacific_Grove,_California"
+  },
+  {
+   "field": "history.history",
+   "claim": "Canning began 1902; 30 canneries and reduction plants in early 1940s; 3,000–4,000 employed; 1946 peak; Hovden closed 1973; renamed 1958",
+   "url": "https://en.wikipedia.org/wiki/Cannery_Row"
+  },
+  {
+   "field": "history.history",
+   "claim": "Monterey Jazz Festival debuted 1958",
+   "url": "https://en.wikipedia.org/wiki/Monterey_Jazz_Festival"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Mission re-established at the Carmel River 1 August 1771; near Tucutnut and Achasta; 16 km from Esselen territory; Serra interred beneath the chapel floor",
+   "url": "https://en.wikipedia.org/wiki/Carmel_Mission"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Royal Presidio Chapel completed 1794 by Indian labor; oldest stone building in California; Bouchard raid 1818; Zamorano print shop 1834; Larkin House",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Colton co-published The Californian in 1846",
+   "url": "https://en.wikipedia.org/wiki/Walter_Colton"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Colton Hall paid for by town lots, convict labour, liquor taxes and fines on gamblers",
+   "url": "https://en.wikipedia.org/wiki/Colton_Hall"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Point Alones fire 1906, firehose suspiciously cut; Pacific Improvement Company removal attempt 1905",
+   "url": "https://en.wikipedia.org/wiki/Pacific_Grove,_California"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Hotel Del Monte purchase; Naval Postgraduate School moved December 1951",
+   "url": "https://en.wikipedia.org/wiki/Naval_Postgraduate_School"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Language Capital of the World proclamation, November 1995",
+   "url": "https://en.wikipedia.org/wiki/Monterey,_California"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Fort Ord closed 1994; CSUMB; 5,929 ha designated national monument 2012",
+   "url": "https://en.wikipedia.org/wiki/Fort_Ord"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Sanctuary designated 18 September 1992; 444 km of shoreline from north of the Golden Gate to Cambria",
+   "url": "https://en.wikipedia.org/wiki/Monterey_Bay_National_Marine_Sanctuary"
+  },
+  {
+   "field": "hero",
+   "claim": "File description: Downtown Monterey and Monterey Harbor as seen from the Coast Guard pier, Monterey, CA; released into the public domain; September 2009",
+   "url": "https://commons.wikimedia.org/wiki/File:DowntownMonterey%26Harbor.jpg"
+  }
+ ]
 }

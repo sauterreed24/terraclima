@@ -10,23 +10,22 @@
   "name": "Portal & the Chiricahua Sky Island",
   "lat": 31.9133,
   "lon": -109.1414,
-  "elevationM": 1460,
-  "reliefContext": "Chiricahua Mountains rise over 1600 m above the San Simon and Animas basins, creating one of the premier Madrean sky islands.",
-  "biome": "Madrean pine-oak woodland above Chihuahuan desert",
-  "koppen": "BSk (valley) / Csb-Cfb analog (summit)",
+  "elevationM": 1451,
+  "reliefContext": "Portal lies at an elevation of 1,451 m at the mouth of Cave Creek Canyon on the east side of the Chiricahua Mountains. The range rises from valleys at an elevation of about 1,100 m to Chiricahua Peak, at an elevation of 2,975 m and about 16 km west-southwest of Portal; the Sulphur Springs Valley lies to the west and the San Simon Valley to the east.",
+  "biome": "Madrean sky island: walnut, sycamore and cypress along Cave Creek, oak–juniper–piñon woodland in the lower canyon, pine and Douglas-fir higher up, above desert grassland and scrub",
+  "koppen": "BSk",
   "archetypes": [
    "sky-island-refuge",
-   "monsoon-edge",
-   "high-desert-escape"
+   "monsoon-edge"
   ],
   "drivers": [
+   "monsoon-lift",
    "orographic-lift",
-   "elevation-lapse-rate",
-   "monsoon-lift"
+   "elevation-lapse-rate"
   ],
-  "summaryShort": "A premier Madrean sky island where pine-oak forests and tanagers ride thousands of meters above creosote flats.",
-  "summaryImmersive": "Portal is the gateway into one of North America's most biologically celebrated microclimates. The Chiricahuas rise abruptly from the Chihuahuan Desert floor — from creosote and mesquite at 1200 m to Douglas-fir and aspen above 2700 m, a vertical stack of biomes compressed into a single afternoon's drive. The canyon village itself sits at the foot of Cave Creek, sheltered by rhyolitic cliffs that channel cool morning air out of the mountains and buffer afternoon sun. Summer monsoon storms build reliably against the range from July onward, often so localized that you watch rain fall on one ridge while the next stays dry. Winters are sunny and cold at night, with snow on the high peaks and only occasional light snow in the village. The Chiricahuas are also one of the northernmost homes of the elegant trogon, a marker of just how profoundly elevation rewrites climate this far south.",
-  "whyDistinct": "The Chiricahuas' 1700 m rise intercepts both winter Pacific systems and summer monsoon moisture. Lapse-rate cooling drops mean annual temperature at the summits by ~10°C relative to the surrounding basin, and orographic lift doubles annual precipitation. The village of Portal itself benefits from canyon shelter and cold-air drainage from the peaks, producing a microclimate distinct from both the basin floor and the summits.",
+  "summaryShort": "A canyon-mouth hamlet at an elevation of 1,451 m where Cave Creek leaves the Chiricahua sky island, with July–August storms bringing almost half the year’s rain.",
+  "summaryImmersive": "Cave Creek comes out of the Chiricahua Mountains between walls of fused volcanic tuff, and Portal sits where the canyon opens onto the San Simon Valley. Behind the village the range climbs through oak, pine and Douglas-fir to Chiricahua Peak, at an elevation of 2,975 m and about 16 km west-southwest; in front lies open ranch country running across the state line into New Mexico. The year turns on water. April and May bring about 10 mm of rain between them, and mean humidity sinks to about 20 per cent in May; then monsoon moisture reaches southeast Arizona in early July, and July and August together bring about 172 mm, close to half the annual total. Winter afternoons reach about 15 °C, nights fall below freezing on about 81 days a year, and snow lies on the ground on only about 2 days. Birders come for the elegant trogon; residents accept long drives for hospitals and supermarkets.",
+  "whyDistinct": "Portal sits at the eastern foot of a sky island: the Chiricahuas rise about 1,800 m above the surrounding valleys, and Chiricahua Peak rises about 1,520 m above the village. The village itself is semi-arid; what sets it apart is the mountain behind it. At the standard lapse rate of 6.5 °C per km the summit would run roughly 10 °C cooler — an inference from terrain, not a measurement. Rain follows the same slope: NOAA’s Portal 4 SW station, whose name places it about 6 km toward the range, averaged about 498 mm a year in 1991–2020, against about 377 mm in the 1996–2025 grid record for Portal itself. The periods and sites differ, but the gap is consistent with monsoon air being lifted over the range, where July and August thunderstorms build — again an inference.",
   "climate": {
    "tempHighC": [
     14.2,
@@ -121,102 +120,98 @@
    "diurnalWinterC": 16
   },
   "soil": {
-   "texture": "Gravelly loam derived from volcanic rhyolite; thin rocky soils at higher elevation",
+   "texture": "Gravelly alluvium on the canyon-mouth fan, washed down from canyon walls of fused volcanic tuff and other rocks of the range; the mapped soil series at Portal was not confirmed",
    "drainage": "good",
    "phRange": [
     6.8,
     8.1
    ],
-   "organicMatterPct": [
-    1,
-    3
-   ],
    "waterHolding": "low",
-   "notes": "Volcanic parent material produces mineral-rich soils but with limited depth and water-holding capacity. Canyon-bottom alluvium is deeper and more forgiving for gardens."
+   "notes": "Cave Creek’s walls are fused volcanic tuff, and the village stands on the gravelly fan below them. Cochise County extension writers note that where less than about 510 mm of rain falls a year, as at Portal, soils are alkaline, and they describe caliche, a cemented hardpan that lets very little water through. The pH range is an editor’s estimate spanning nearby Cochise County alluvial-fan series, not a published figure for Portal."
   },
   "growability": {
    "score": 56,
    "hardinessZone": "8a",
    "growsWell": [
-    "Drought-tolerant natives",
-    "Piñon / oak / pistachio analogs",
-    "Figs (in canyon)",
-    "Stone fruit (with irrigation)",
-    "Peppers",
-    "Prickly pear",
-    "Mediterranean herbs"
+    "Late-blooming fruit-tree varieties",
+    "Wine grapes, as grown around Willcox",
+    "Warm-season vegetables planted after the last frost",
+    "Drought- and alkali-tolerant trees and shrubs"
    ],
    "tricky": [
-    "Leafy greens in summer heat",
-    "High-water crops without drip irrigation",
-    "Humidity lovers"
+    "Early-blooming fruit trees (spring frost)",
+    "Acid-loving plants in alkaline soil",
+    "Deep roots where caliche lies close under the surface",
+    "Anything left unwatered through the dry April–June stretch"
    ],
-   "orchard": "Dry-farmed orchards are difficult; stone fruit succeeds with drip irrigation. Pecan and pistachio analogs match the climate.",
-   "homeGarden": "A xeriscape gardener's dream. Deep root systems, thick mulch, and morning irrigation strategies pay huge dividends; heavy summer watering is a losing strategy."
+   "orchard": "Cochise County Master Gardener advice is to choose late-blooming fruit varieties, because hard frost can strike until about 1 April. Around Willcox, about 75 km west-northwest, the high desert’s wide day–night temperature swing supports Arizona’s largest grape-growing region.",
+   "homeGarden": "About 204 frost-free days and roughly 2,530 growing degree days (base 10 °C) suit warm-season crops planted after the last frost, but April and May bring only about 10 mm of rain, so beds need regular watering."
   },
   "risks": {
    "wildfire": {
     "level": "high",
     "trend": "worsening",
-    "note": "The 2011 Horseshoe Two Fire burned ~90,000 ha of the range. Fire is the defining ongoing risk."
+    "note": "The Horseshoe Two Fire started near Portal on 8 May 2011 and burned about 90,000 ha of the range by 25 June; the EPA expects heat and drought to make Arizona fires more severe and frequent."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening",
-    "note": "Post-fire debris flows in Cave Creek drainages."
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "Monsoon storms can drop about 59 mm in the wettest five days of an average year (datasheet), and after the 2011 fire a USGS emergency assessment put the chance of debris flows from steep burned basins as high as 100 per cent in a 10-year, 30-minute storm."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The longest dry spell in an average year runs about 69 days, April and May bring about 10 mm together, and the EPA says Arizona’s precipitation has fallen over the last century, with droughts likely to grow more severe."
    },
    "extremeHeat": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "Mitigated by elevation; canyon village rarely exceeds 35°C."
+    "note": "About 29 days a year top 35 °C (datasheet) and June afternoons average about 34 °C; the elevation spares Portal low-desert extremes, but the EPA notes heat waves becoming more common across the Southwest."
    },
    "extremeCold": {
-    "level": "low",
-    "trend": "improving"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Nights fall below freezing on about 81 days a year and the coldest night of an average year reaches about −10 °C; the Portal 4 SW station’s record low is −24 °C."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Fires in the surrounding sky islands can burn for weeks, as the Horseshoe Two Fire did from May into late June 2011, and the EPA notes wildfire smoke reduces air quality and increases medical visits."
    },
    "storm": {
-    "level": "moderate",
+    "level": "elevated",
     "trend": "stable",
-    "note": "Afternoon convective storms; flash flooding in arroyos."
+    "note": "Summer thunderstorms bring most of the rain from July, and the National Park Service describes lightning frequency in the sky islands as extremely high, and says lightning plays a key role in igniting wildfires."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "After the 2011 fire, a monsoon thunderstorm in July 2011 set off debris flows on burned slopes that blocked Forest Road 42, the road over the range between Pinery Canyon and Cave Creek Canyon."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Portal lies far inland at an elevation of 1,451 m, so sea-level rise and storm surge cannot reach it."
    }
   },
-  "localContrast": [
-   {
-    "radiusKm": 25,
-    "summerHighDeltaC": -5,
-    "precipDeltaPct": 45,
-    "note": "vs San Simon Valley floor — substantially cooler and wetter."
-   },
-   {
-    "radiusKm": 50,
-    "summerHighDeltaC": -7,
-    "precipDeltaPct": 70
-   }
-  ],
   "nearbyContrasts": [
    {
-    "label": "San Simon Valley floor",
-    "note": "~1200 m; June highs near 38°C, annual precip ~230 mm."
+    "placeId": "huachuca-az",
+    "label": "Huachuca Sky Island",
+    "note": "Another Madrean sky island, about 118 km west-southwest of Portal. Its 1996–2025 grid record is almost a twin, with summer highs averaging 33.2 °C and about 378 mm a year, but its winter lows average 0.7 °C against Portal’s −1.5 °C."
    },
    {
-    "label": "Chiricahua summit ridges (~2600 m)",
-    "note": "Ponderosa-fir forest; July highs ~24°C, annual precip ~650 mm."
+    "placeId": "silver-city-nm",
+    "label": "Silver City, New Mexico",
+    "note": "About 125 km northeast of Portal and higher; its summer highs average 30.7 °C against Portal’s 33.2 °C, and the year brings about 417 mm of precipitation against Portal’s 377 mm."
+   },
+   {
+    "label": "Portal 4 SW (NOAA station)",
+    "note": "NOAA’s 1991–2020 normals for this station give about 498 mm of precipitation and about 10 cm of snowfall a year, with a record low of −24 °C; its name places it about 6 km southwest of Portal, toward the range."
+   },
+   {
+    "label": "Chiricahua Peak",
+    "note": "At an elevation of 2,975 m and about 16 km west-southwest of Portal, the summit rises about 1,520 m above the village. No measurement is used here; at the standard lapse rate of 6.5 °C per km it would average roughly 10 °C cooler."
    }
   ],
   "scores": {
@@ -230,243 +225,1085 @@
   "liveSignals": {
    "costPressure": 42,
    "accessFriction": 82,
-   "note": "Tiny-market housing and quiet community fabric are not the hard part; long service drives, volunteer fire/EMS dependence, wildfire planning, and specialty-care distance are the real live-here filter.",
+   "note": "Portal is unincorporated and has no separate census count. Fire and emergency medical service come from Portal Rescue, an all-volunteer group funded by donations, fundraising and state wildland-fire income; the hospital in Willcox is about 75 km west-northwest in a straight line, and the NPS calls the Pinery Canyon road across the range winding and rocky.",
    "sources": [
     {
-     "label": "Arizona OEO - ZCTA 85632 population profile",
-     "url": "https://www.azcommerce.com/media/1544608/pop-sdc-azzcta-service-area-statistics.pdf"
+     "label": "Wikipedia — Portal, Arizona (unincorporated community; Portal Peak Store)",
+     "url": "https://en.wikipedia.org/wiki/Portal,_Arizona"
     },
     {
-     "label": "Portal Rescue - volunteer fire and EMS",
-     "url": "https://www.portalrescue.com/"
+     "label": "Portal Rescue — about us (all-volunteer fire and EMS)",
+     "url": "https://www.portalrescue.com/about-us/"
     },
     {
-     "label": "Cochise County - community wildfire protection plan",
-     "url": "https://www.cochise.az.gov/288/County-Emergency-Plans"
+     "label": "Wikipedia — Willcox, Arizona (Northern Cochise Community Hospital)",
+     "url": "https://en.wikipedia.org/wiki/Willcox,_Arizona"
     },
     {
-     "label": "Northern Cochise Community Hospital - Willcox services",
-     "url": "https://www.ncch.com/en"
+     "label": "NPS Chiricahua — directions (roads from Portal)",
+     "url": "https://www.nps.gov/chir/planyourvisit/directions.htm"
     }
    ]
   },
   "relocationFit": [
    "naturalists",
    "birders",
-   "writers/artists",
-   "off-grid minded",
-   "heat-tolerant"
+   "amateur astronomers",
+   "writers and artists",
+   "self-reliant rural households"
   ],
   "travelFit": [
-   "birding (elegant trogon, 14 hummingbird species)",
-   "dark sky",
-   "monsoon storm watchers",
-   "wildflower season"
+   "birding (elegant trogon)",
+   "dark-sky stargazing",
+   "canyon hiking",
+   "monsoon storm season",
+   "autumn maple colour"
   ],
-  "whoWouldLove": "Desert romantics who want elevation-cooled summers and vivid summer monsoons; anyone captivated by vertical ecology.",
-  "whoMightNot": "Those who need services nearby, humidity-lovers, people who fear wildfire smoke, or anyone who hates driving dirt roads.",
-  "confidence": "high",
+  "whoWouldLove": "Birders, naturalists and amateur astronomers who want a quiet canyon village with mild winter afternoons, a real monsoon season and pine forest a short drive uphill.",
+  "whoMightNot": "Anyone who needs a hospital, supermarket or paid fire service close by, or who would lose sleep over wildfire, summer flash floods and smoke.",
+  "confidence": "moderate",
   "settlementsWithinZone": [
    {
     "name": "Portal",
-    "role": "village",
-    "population": "~80",
-    "note": "Canyon-mouth hamlet of the Chiricahua range; the Portal Store is the social center."
+    "role": "hamlet",
+    "population": "not counted separately",
+    "note": "Unincorporated community at the mouth of Cave Creek Canyon, with the Portal Peak Store; the census does not report a separate population for it."
    },
    {
     "name": "Paradise",
     "role": "ghost-town",
-    "population": "~10",
-    "note": "Former silver-mining camp up Cave Creek; scattered residents and one of the best-regarded birding lodges in the southwest."
+    "population": "5 residents (June 2011)",
+    "note": "Mining camp founded in 1901 about 8 km west-northwest of Portal; its post office closed in 1943, and five permanent residents and 29 standing structures were there when the 2011 fire swept through."
    },
    {
-    "name": "Rodeo, NM",
+    "name": "Rodeo, New Mexico",
     "role": "waypoint",
-    "population": "~80",
-    "note": "San Simon Valley crossroads 15 km east across the state line; gas and a post office."
+    "population": "108 (2020)",
+    "note": "About 14 km southeast of Portal, just across the state line on NM 80; founded in 1902 as a railway stop, it became the cattle-shipping centre of the San Simon Valley."
    },
    {
-    "name": "San Simon, AZ",
+    "name": "Animas, New Mexico",
+    "role": "village",
+    "population": "180 (2020)",
+    "note": "Unincorporated Hidalgo County community about 31 km east of Portal, at the junction of State Roads 9 and 338, with a post office since 1909 and its own public schools."
+   },
+   {
+    "name": "San Simon, Arizona",
     "role": "waypoint",
-    "population": "~150",
-    "note": "I-10 exit and ranch-supply stop at the valley's north end."
+    "population": "158 (2020)",
+    "note": "Interstate 10 community about 40 km north-northwest of Portal; it shares Portal’s ZIP code and runs one of Arizona’s smallest high schools."
    },
    {
-    "name": "Animas, NM",
-    "role": "ranching",
-    "population": "~230",
-    "note": "Bootheel ranching community about 30 km east across the state line, in Malpai Borderlands ranch country."
-   },
-   {
-    "name": "Willcox, AZ",
+    "name": "Willcox, Arizona",
     "role": "town",
-    "population": "~3,200",
-    "note": "Playa-basin town 90 km northwest; wine country and sandhill-crane staging on the Willcox Playa."
+    "population": "3,213 (2020)",
+    "note": "Sulphur Springs Valley town about 75 km west-northwest of Portal, with Northern Cochise Community Hospital and Arizona’s largest wine-grape district."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Bird Cave Creek Canyon for the elegant trogon",
+    "label": "Walk the South Fork Trail for elegant trogons",
     "kind": "wildlife",
-    "season": "May – early September",
-    "note": "One of ~5 reliable US sites for elegant trogon; the Southwestern Research Station hummingbird feeders routinely draw 14+ species."
+    "season": "spring and summer (breeding season)",
+    "note": "The Forest Service trail follows the South Fork of Cave Creek through walnut, sycamore and cypress; besides trogons, look for blue-throated hummingbirds, painted redstarts and red-faced warblers. The trailhead is reached by about 3 km on FR 42 and 1.6 km on the South Fork road (Forest Service figures)."
    },
    {
-    "label": "Hike South Fork Cave Creek to the Silver Peak trail junction",
-    "kind": "trail",
-    "season": "year-round; best March – November",
-    "note": "~6 km round-trip through sycamore-Arizona cypress riparian into sky-island pine-oak."
+    "label": "See the October maples at Maple Camp",
+    "kind": "seasonal",
+    "season": "October",
+    "note": "Maple Camp lies about 2.6 km up the South Fork Trail, where Rocky Mountain maples turn gold and scarlet beside the cascades and shallow pools of the creek."
    },
    {
-    "label": "Drive the Chiricahua National Monument loop (Heart of Rocks)",
+    "label": "Drive to Massai Point in Chiricahua National Park",
     "kind": "vista",
-    "season": "year-round; closed briefly in severe winter storms",
-    "note": "Balanced rhyolite pinnacles over 20+ km of scenic drive and trail; the Massai Point overlook is iconic."
-   },
-   {
-    "label": "Stargaze the Chiricahua Dark-Sky Communities area",
-    "kind": "stargazing",
     "season": "year-round",
-    "note": "Bortle 1–2 across the San Simon Valley; Arizona Sky Village, a private community near Portal, is built around backyard observatories."
+    "note": "The scenic drive climbs about 13 km past thousands of balanced rocks to Massai Point. The only entrance is on the west side: from Portal the NPS suggests going round by Willcox or Douglas for pavement, or Pinery Canyon Road (FR 42), a dirt road where high clearance or four-wheel drive is recommended."
    },
    {
-    "label": "Taste wine at the Willcox AVA",
-    "kind": "food-drink",
-    "season": "year-round; harvest September – October",
-    "note": "Arizona's largest wine AVA sits on the valley playa 90 km northwest; over 20 producers."
+    "label": "Stargaze under Portal’s dark skies",
+    "kind": "stargazing",
+    "season": "year-round; clearest outside the July–August storms",
+    "note": "The Arizona Sky Village, an astronomy community whose first residents were the astrophotographer Jack Newton and the developer Gene Turner, is at Portal because the skies here are free of light pollution."
    },
    {
-    "label": "Watch sandhill cranes at Willcox Playa",
-    "kind": "wildlife",
-    "season": "late October – February",
-    "note": "Up to 30,000 cranes wintering on the playa; dawn fly-outs are spectacular."
-   },
-   {
-    "label": "Visit the Southwestern Research Station",
-    "kind": "culture",
-    "season": "open to day visitors most seasons",
-    "note": "American Museum of Natural History field station in Cave Creek Canyon; public tours and natural-history lectures."
-   },
-   {
-    "label": "Drive Paradise Road to the ghost-town ruins",
+    "label": "Stop at the Geronimo Surrender Monument",
     "kind": "historic",
-    "season": "year-round; high-clearance advised",
-    "note": "Classic southwestern boom-to-bust story with scattered foundations and 19th-century graves along the creek."
+    "season": "year-round",
+    "note": "The monument stands on SR 80 at Skeleton Canyon Road, about 25 km south of Portal; the 1886 surrender site, at the western edge of Skeleton Canyon, is on private land."
+   },
+   {
+    "label": "Visit the Paradise ghost town and cemetery",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "About 8 km west-northwest of Portal, surrounded by national forest; a few homes and a cemetery remain from the mining camp whose post office ran from 1901 to 1943."
+   },
+   {
+    "label": "Taste wine in the Willcox wine region",
+    "kind": "food-drink",
+    "season": "year-round; spring festival on the third weekend of May",
+    "note": "Arizona’s second federally designated wine-growing region (2016) grows about 74 per cent of the state’s wine grapes; Willcox is about 75 km west-northwest of Portal."
+   },
+   {
+    "label": "Watch wintering sandhill cranes near Willcox",
+    "kind": "wildlife",
+    "season": "winter",
+    "note": "Sandhill cranes winter around Willcox; the Willcox Playa, the dry remnant of Ice Age Lake Cochise, lies about 8 km south of the city."
    }
   ]
  },
  "experience": {
-  "feel": "Portal feels like the desert's front porch to a forested mountain world. The Chiricahuas leap more than 1,600 m straight out of the creosote, so a single morning's drive climbs from cactus heat into Douglas-fir and aspen — and the canyon village sits in the cool seam between, fed by mountain air draining down Cave Creek at dawn.",
+  "feel": "Dry and high for most of the year, Portal feels like the edge of two worlds: open ranch country to the east, and behind the houses a canyon of tuff cliffs, sycamore and walnut climbing into pine forest. The air turns damp only after the monsoon arrives in July.",
   "seasons": {
-   "winter": "Bright, still, and sharply diurnal: afternoons in the low teens under relentless sun, nights dropping below freezing near −2°C. Snow whitens the high peaks and only now and then dusts the village floor.",
-   "spring": "Dry and dazzling — afternoons warm through the 20s toward 28°C, skies stay deep blue, and the legendary spring birding peaks before the heat and the rains arrive.",
-   "summer": "Hot afternoons near 32°C give way to the monsoon from July onward: towering storms build against the range so locally you can watch rain fall on one ridge while the next stays bone-dry. Nights stay mild and the desert smells of creosote and wet stone.",
-   "autumn": "The monsoon fades into golden, calm weeks — warm days, cool nights, and the canyon sycamores turning. It is arguably the finest season to be here."
+   "winter": "Afternoons near 15 °C and nights near −2 °C, a daily swing of about 17 °C as the dry air loses its heat after dark. December to February bring about 72 mm of precipitation, and snow lies on the ground on only about 2 days a year.",
+   "spring": "The driest stretch: April and May bring about 10 mm of rain between them, mean humidity falls to about 20 per cent in May, and highs climb from about 25 °C in April to about 30 °C in May. Breeding birds return, and in the dry spring lightning often starts wildfires.",
+   "summer": "June is the hottest month, with afternoons near 34 °C, until monsoon moisture reaches southeast Arizona in early July. Through the summer afternoons stay near 33 °C and nights near 16 °C, and July and August bring about 172 mm, mostly in thunderstorms that build over the range.",
+   "autumn": "September still brings about 39 mm as the monsoon fades, then October and November dry out, with highs near 26 °C in October and about 20 °C in November. In October the Rocky Mountain maples at Maple Camp on the South Fork turn gold and scarlet."
   },
-  "travelerFit": "Visitors come for world-famous birding — the elegant trogon among them — Cave Creek Canyon's rhyolite cliffs, and dark-sky nights at the wilderness edge.",
-  "residentFit": "It rewards naturalists, astronomers, and self-reliant desert-mountain people who are comfortable far from services in one of the continent's great biological crossroads.",
-  "texture": "This is a remote, self-sufficient life: the main things to weigh are summer heat on the basin floor, wildfire in the range, and a long drive to the nearest town for anything beyond the basics."
+  "travelerFit": "Birders come for Cave Creek Canyon, where the Forest Service says the elegant trogon has been added to many a life list; others come for dark skies, canyon hiking and the rock spires of Chiricahua National Park on the far side of the range.",
+  "residentFit": "Suits self-reliant naturalists, astronomers and writers who can live with volunteer fire and EMS, a small village store and long drives to hospitals and supermarkets, in exchange for quiet and a mountain at the door.",
+  "texture": "The tradeoffs are distance and fire. Portal Rescue is all-volunteer, the paved way to the national park’s entrance goes round by Willcox or Douglas, and in 2011 the Horseshoe Two Fire started near the community and burned about 90,000 ha of the range."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA RAWS — Portal 4 SW",
-    "kind": "noaa",
-    "url": "https://raws.dri.edu/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid cell at 1,452 m, 1 m above the published elevation of 1,451 m; validation is a reviewed exception awaiting a station mapping, confidence moderate.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM gridded climate",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "Wikipedia — Portal, Arizona (GNIS elevation, Köppen BSk, Portal 4 SW 1991–2020 normals)",
+    "kind": "other",
+    "note": "Elevation 1,451 m; station normals about 498 mm of precipitation and about 10 cm of snowfall a year; record low −24 °C.",
+    "url": "https://en.wikipedia.org/wiki/Portal,_Arizona"
    },
    {
-    "label": "USFS Southwestern Region sky-island vegetation surveys",
+    "label": "Wikipedia — Chiricahua Mountains (relief, geology, history, wildlife)",
+    "kind": "other",
+    "note": "Range rises from valleys at about 1,100 m to 2,975 m; Turkey Creek Caldera; Cochise culture sites in Cave Creek Canyon; about 375 bird species.",
+    "url": "https://en.wikipedia.org/wiki/Chiricahua_Mountains"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Arizona",
+    "kind": "usda",
+    "note": "The Portal area appears shaded 8a on the state map (visual reading); the datasheet’s coldest night of an average year (−9.7 °C) is also within 8a (−12.2 to −9.4 °C).",
+    "url": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png"
+   },
+   {
+    "label": "NPS Chiricahua — Horseshoe Two Fire, 2011",
+    "kind": "other",
+    "note": "Started 8 May 2011 on the east side of the range near Portal; burned about 223,000 acres (about 90,000 ha).",
+    "url": "https://www.nps.gov/chir/learn/nature/horseshoe-two-fire-2011.htm"
+   },
+   {
+    "label": "NPS — Sky Island Fire Ecology",
+    "kind": "other",
+    "note": "Three fire regimes; lightning frequency extremely high in the sky islands; vegetation mosaic.",
+    "url": "https://www.nps.gov/articles/sky-island-fire-ecology.htm"
+   },
+   {
+    "label": "Wikipedia — Horseshoe 2 Fire",
+    "kind": "other",
+    "note": "8 May–25 June 2011; 90,226 ha; fifth-largest wildfire in Arizona history by 17 June.",
+    "url": "https://en.wikipedia.org/wiki/Horseshoe_2_Fire"
+   },
+   {
+    "label": "USDA Forest Service, Coronado NF — South Fork Trail #243",
+    "kind": "other",
+    "note": "Riparian walnut, sycamore and cypress; elegant trogon; Maple Camp about 2.6 km from the trailhead; road directions from Portal.",
+    "url": "https://www.fs.usda.gov/r03/coronado/recreation/south-fork-243"
+   },
+   {
+    "label": "NPS — Chiricahua National Monument becomes America’s newest national park (20 October 2026)",
+    "kind": "other",
+    "url": "https://www.nps.gov/chir/learn/news/chiricahua-national-monument-becomes-america-s-newest-national-park.htm"
+   },
+   {
+    "label": "NPS Chiricahua — Directions",
+    "kind": "other",
+    "note": "One entrance on the west side; Pinery Canyon (FR 42) is a winding, rocky dirt road.",
+    "url": "https://www.nps.gov/chir/planyourvisit/directions.htm"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Arizona (2016)",
+    "kind": "epa",
+    "note": "About 2 °F (about 1.1 °C) of warming in the last century; precipitation down; more severe droughts and wildfires expected.",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf"
+   },
+   {
+    "label": "Wikipedia — North American monsoon",
+    "kind": "other",
+    "note": "Monsoon rain reaches New Mexico and southeast Arizona in early July after a hot, dry late spring.",
+    "url": "https://en.wikipedia.org/wiki/North_American_monsoon"
+   },
+   {
+    "label": "Cook and Seager (2013), The response of the North American Monsoon to increased greenhouse gas forcing",
     "kind": "academic",
-    "url": "https://www.fs.usda.gov/r3/"
+    "note": "Read via search summary: CMIP5 models under RCP8.5 shift monsoon rain from June–July to September–October with small change in the total.",
+    "url": "https://ocp.ldeo.columbia.edu/res/div/ocp/drought/PDFS/Cook_Seager_2013.pdf"
    },
    {
-    "label": "Warshall, P. 'The Madrean Sky Island Archipelago' (1995)",
-    "kind": "academic"
+    "label": "Wikipedia — Chiricahua (Apache)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chiricahua"
+   },
+   {
+    "label": "Wikipedia — Paradise, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Paradise,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Skeleton Canyon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Skeleton_Canyon"
+   },
+   {
+    "label": "American Museum of Natural History — Southwestern Research Station",
+    "kind": "other",
+    "note": "Station at about 1,650 m in riparian habitat surrounded by oak–juniper–piñon woodland (read via search summary).",
+    "url": "https://www.amnh.org/our-research/southwestern-research-station/"
+   },
+   {
+    "label": "Wikipedia — Chiricahua Peak",
+    "kind": "other",
+    "note": "Coordinates used for the 16 km west-southwest distance.",
+    "url": "https://en.wikipedia.org/wiki/Chiricahua_Peak"
+   },
+   {
+    "label": "Wikipedia — Lapse rate",
+    "kind": "other",
+    "note": "International standard atmosphere lapse rate of 6.5 °C per km.",
+    "url": "https://en.wikipedia.org/wiki/Lapse_rate"
+   },
+   {
+    "label": "Wikipedia — Elegant trogon",
+    "kind": "other",
+    "note": "With the eared quetzal the northernmost trogon; breeds in southeast Arizona canyons.",
+    "url": "https://en.wikipedia.org/wiki/Elegant_trogon"
+   },
+   {
+    "label": "Wikipedia — Galeyville, Arizona",
+    "kind": "other",
+    "note": "Founded 1881.",
+    "url": "https://en.wikipedia.org/wiki/Galeyville,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Rodeo, New Mexico",
+    "kind": "other",
+    "note": "108 (2020); founded 1902 as a rail stop.",
+    "url": "https://en.wikipedia.org/wiki/Rodeo,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Animas, New Mexico",
+    "kind": "other",
+    "note": "180 (2020); post office 1909.",
+    "url": "https://en.wikipedia.org/wiki/Animas,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — San Simon, Arizona",
+    "kind": "other",
+    "note": "158 (2020); ZIP 85632; second-smallest AIA high school.",
+    "url": "https://en.wikipedia.org/wiki/San_Simon,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Willcox, Arizona",
+    "kind": "other",
+    "note": "3,213 (2020); 74 per cent of Arizona’s wine grapes; Willcox Playa.",
+    "url": "https://en.wikipedia.org/wiki/Willcox,_Arizona"
+   },
+   {
+    "label": "USGS — Postwildfire debris flows in the 2011 Horseshoe II burn area",
+    "kind": "other",
+    "note": "Debris-flow probabilities up to 100 per cent for a 10-year, 30-minute storm.",
+    "url": "https://www.usgs.gov/publications/probability-and-volume-potential-postwildfire-debris-flows-2011-horseshoe-ii-burn-area"
+   },
+   {
+    "label": "Arizona Daily Star — debris flows block Forest Road 42 (2011)",
+    "kind": "other",
+    "note": "Read via search summary.",
+    "url": "https://tucson.com/news/local/article_8c00c007-0095-59f4-8801-bc141a69825c.html"
+   },
+   {
+    "label": "Cochise County Master Gardener newsletter, October 2001",
+    "kind": "other",
+    "note": "Read via search summary: soils alkaline below about 510 mm of rain; caliche hardpan.",
+    "url": "https://ag.arizona.edu/cochise/mg/sites/cals.arizona.edu.cochise.mg/files/newsletter/Oct01.pdf"
+   },
+   {
+    "label": "Cochise County Master Gardener newsletter, February 2003",
+    "kind": "other",
+    "note": "Read via search summary: late-blooming fruit varieties; hard frost until 1 April.",
+    "url": "https://ag.arizona.edu/cochise/mg/sites/cals.arizona.edu.cochise.mg/files/newsletter/Feb03.pdf"
+   },
+   {
+    "label": "Portal Rescue — about us",
+    "kind": "other",
+    "note": "Read via search summary: all-volunteer; donations, fundraisers, state wildland-fire income.",
+    "url": "https://www.portalrescue.com/about-us/"
+   },
+   {
+    "label": "Astronomy magazine — Arizona Sky Village (April 2004)",
+    "kind": "other",
+    "note": "Read via search summary: Jack Newton and Gene Turner its first residents.",
+    "url": "https://www.astronomy.com/observing/arizona-sky-village-2/"
+   },
+   {
+    "label": "Portal–Rodeo community history — Southwestern Research Station",
+    "kind": "other",
+    "note": "Read via search summary: station 1955 to date.",
+    "url": "https://portalrodeo.com/southwestern-reserarch-station.html"
+   },
+   {
+    "label": "USPS ZIP data — 85632 (San Simon; Portal acceptable)",
+    "kind": "other",
+    "note": "Read via search summary.",
+    "url": "https://www.zip-codes.com/zip-code/85632/zip-code-85632.asp"
+   },
+   {
+    "label": "Northern Cochise Community Hospital (Willcox)",
+    "kind": "other",
+    "note": "Read via search summary: critical access hospital in Willcox.",
+    "url": "https://crh.arizona.edu/northern-cochise-community-hospital"
    }
   ],
-  "confidenceNotes": "Portal/Rodeo climate values use RAWS and USHCN data; summit data extrapolated from Chiricahua NM stations.",
+  "confidenceNotes": "Climate figures are the Daymet V4 R1 1 km grid for 1996–2025; the record is a reviewed exception still awaiting a station mapping, so confidence is moderate. Station figures quoted are NOAA’s Portal 4 SW 1991–2020 normals, for a different period and site. Summit cooling and orographic rain are inferred from terrain, not measured; risk levels, scores and the soil pH range are editorial.",
   "climateChange": {
-   "outlook2050": "Warmer nights and extended fire seasons. Monsoon expected to shift later and become more erratic — fewer, heavier storms rather than steady rhythm. Drought intensification in pre-monsoon window.",
-   "outlook2100": "Significant ecosystem migration upslope; lower Madrean oaks may retreat hundreds of meters uphill. Fire regime change is the dominant threat — sky islands are uniquely fire-vulnerable because species have nowhere higher to go.",
+   "outlook2050": "The EPA expects Arizona to keep warming and drying: about 1.1 °C (2 °F) of warming came in the last century, precipitation has fallen, and longer rainless periods are likely to make droughts and wildfires more severe. Portal’s own 1996–2025 record has so far changed little from the 1991–2020 means. No downscaled projection for Portal is used here.",
+   "outlook2100": "Models studied by Cook and Seager (2013) keep total monsoon rain about the same in a high-emissions future but shift it later in the summer, though other studies project a weaker monsoon, so the outlook is contested. The EPA warns that fire and drought could turn some grassland to desert and some forest to grassland or desert — a hard prospect for cool-climate forest that cannot move higher than the summit.",
    "keyShifts": [
     {
-     "variable": "Pre-monsoon drought",
-     "direction": "up"
+     "variable": "Temperature",
+     "direction": "up",
+     "note": "Arizona warmed about 1.1 °C (2 °F) in the last century, and heat waves are becoming more common across the Southwest (EPA)."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA: precipitation fell in Arizona over the last century and may keep falling, so dry spells are likely to lengthen and droughts to deepen."
+    },
+    {
+     "variable": "Wildfire",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of Arizona’s wildfires."
     },
     {
      "variable": "Monsoon timing",
      "direction": "mixed",
-     "note": "Arrival shifting later; intensity uncertain."
-    },
-    {
-     "variable": "Fire frequency/severity",
-     "direction": "up"
-    },
-    {
-     "variable": "Summit snowpack",
-     "direction": "down"
+     "note": "Cook and Seager (2013): less rain in June–July and more in September–October, with little change in the total; other studies project a weaker monsoon, so this is uncertain."
     }
    ],
-   "resilienceNote": "Sky islands are both stunning and fragile. Elevation buffers summit climates, but fire and drought pressure the system from below."
+   "resilienceNote": "Height keeps Portal out of the worst low-desert heat, but the village sits below a range that has already burned at landscape scale; fire, smoke and post-fire floods are the changes to plan around."
   },
   "deepSections": [
    {
+    "id": "portal-vertical",
+    "title": "A staircase of climates above the canyon mouth",
+    "paragraphs": [
+     "Chiricahua Peak stands at an elevation of 2,975 m, about 16 km west-southwest of Portal, and rises about 1,520 m above the village; the range as a whole rises about 1,800 m above the valleys on either side, and five of the nine classic life zones are found in it. The Forest Service describes the South Fork of Cave Creek, just up-canyon, as riparian forest of walnut, sycamore and cypress with Apache, ponderosa and Chihuahua pine, Douglas-fir and Arizona madrone; higher up, its trail climbs through aspen toward the Crest Trail.",
+     "No summit station feeds this record, so the cooling with height is an inference: at the standard lapse rate of 6.5 °C per km the peak should average roughly 10 °C cooler than the village. The National Park Service adds a caution that applies here too. In sky islands the zones form a mosaic rather than a neat staircase, because slope, aspect and canyon shade let a walker pass through several plant communities with little change in height."
+    ]
+   },
+   {
     "id": "portal-monsoon",
-    "title": "North American Monsoon — dynamics at the range edge",
+    "title": "Dry spring, wet July: the monsoon at the range edge",
     "paragraphs": [
-     "From late June into September, subtropical moisture penetrates northwest Mexico and the southwestern US. The Chiricahuas intercept that flow: orographic lifting triggers afternoon convection that can be hyper-local — rain on the south face while the San Simon valley stays sun-baked. Lightning ignitions and flash floods in arroyos are the flip side of the monsoon’s generosity.",
-     "Pre-monsoon May and June are the stress window: extreme heat, low humidity, and high fire danger before the first reliable storms. Climate projections emphasize longer, drier pre-monsoon windows even when total monsoon moisture does not collapse — a recipe for ecological stress."
+     "Monsoon rain reaches New Mexico and southeast Arizona in early July, after a late spring that is very hot and dry, with dew points often well below freezing. Portal’s record shows the contrast plainly: April and May together bring about 10 mm of rain, the longest dry spell of an average year lasts about 69 days, and mean humidity is about 20 per cent in May. That stretch, when vegetation is driest, is when lightning finds the most fuel.",
+     "Then July and August bring about 172 mm, close to half of the year’s 377 mm, and the wettest five days of an average year total about 59 mm. Models examined by Cook and Seager (2013) kept total monsoon rain about the same in a high-emissions future but moved it later, with less in June and July and more in September and October. Other studies project a weaker monsoon instead, so the outlook is contested."
     ]
    },
    {
-    "id": "portal-vertical-climate",
-    "title": "Vertical climate stacking and rhyolite terrain",
+    "id": "portal-fire",
+    "title": "Fire, then water: the 2011 Horseshoe Two Fire",
     "paragraphs": [
-     "Roughly 1,500 m of relief within a few kilometres produces a full Madrean vertical sequence: desert scrub and sycamore-ash riparian in the canyon mouths, oak-pine woodlands mid-slope, mixed conifer and fir on cool north aspects near the crest. Temperatures fall roughly 6–7°C per 1,000 m of ascent — enough to move mean annual temperature from basin heat to montane coolness in one hike.",
-     "Rhyolitic hoodoos and jointed cliffs add micro-shade and radiative cooling at dawn; canyon bottoms pool cold air on clear nights, so Portal’s morning minima can diverge sharply from exposed ridges only hundreds of metres above."
+     "The Horseshoe Two Fire began on 8 May 2011 in Horseshoe Canyon, on the east side of the range near Portal, and was caused by human activity. It burned more than 3,600 ha on its first day, spread north-west, reached the corner of what was then Chiricahua National Monument on 8 June, and by 17 June had become the fifth-largest wildfire in Arizona history. When it was contained on 25 June it had burned about 90,000 ha.",
+     "The danger did not end with containment. A USGS emergency assessment found that the steep, severely burned basins could yield debris flows, with chances up to 100 per cent in a 10-year, 30-minute storm, and in July 2011 debris flows blocked Forest Road 42 over the range. The Park Service describes the region’s fires shifting from frequent, low-intensity burns before about 1870, through a century of suppression, to today’s larger and more intense fires."
     ]
    },
    {
-    "id": "portal-research",
-    "title": "Field science, birding economy, and fire memory",
+    "id": "portal-geology",
+    "title": "Tuff walls and a mineral belt",
     "paragraphs": [
-     "The Southwestern Research Station and a constellation of feeder networks have made Cave Creek one of the most sampled bird communities in North America. The same sky-island structure that concentrates species also concentrates fire risk — the 2011 Horseshoe Two Fire reshaped thousands of hectares of habitat and debris-flow hazard.",
-     "Ecotourism and research are now co-equal economic drivers with ranching. Understanding the microclimate is not academic; it determines trail access after storms, fire closures, and hummingbird migration timing."
-    ]
-   },
-   {
-    "id": "portal-borderlands-water",
-    "title": "Bootheel hydrology, grazing, and the San Pedro–Animas groundwater story",
-    "paragraphs": [
-     "Portal sits at the hinge between the San Simon and Animas basins — ranching country where shallow alluvium and fractured volcanic aquifers hold just enough water to support cottonwood corridors and human settlement. Summer monsoon storms recharge arroyos episodically; the rest of the year, baseflow and wells carry the landscape.",
-     "That hydrologic thin margin is why fire and drought compound so quickly: vegetation stress in the foothills propagates into sediment yield in Cave Creek after burns. The sky-island climate is glorious on paper, but its lived resilience is tied to groundwater, grazing history, and post-fire recovery in the same canyon walls that shelter the village."
+     "The Chiricahuas are an uplifted block of the Basin and Range, built around a caldera complex formed by eruptions 35 to 25 million years ago. The last major eruption, 27 million years ago, created the Turkey Creek Caldera and laid down volcanic ash about 610 m thick that fused into welded rhyolite tuff. Erosion of that rock made the hoodoos now protected in Chiricahua National Park, and the walls of Cave Creek Canyon above Portal are fused tuff as well.",
+     "A band of sedimentary rock about 1.6–3.2 km wide runs from south of Portal north-west through Paradise toward the Dos Cabezas Mountains, and it holds the range’s mineral deposits. The first recorded mining claim, the Hidden Treasure, was filed in 1881, and mining has continued on and off since, busiest in the 1920s and 1950s. The Hilltop mine, the largest in the district, had three connected levels totalling about 6.1 km of workings."
     ]
    }
   ]
  },
  "history": {
-  "why": "The Chiricahuas rise about 1,700 m above the San Simon and Animas basins, intercepting winter Pacific storms and summer monsoon moisture on a Madrean sky island. Lapse-rate cooling drops summit temperatures by roughly 10 °C relative to the surrounding desert, and orographic lift roughly doubles the rain. Portal itself sits in Cave Creek Canyon, where shelter and cold-air drainage off the peaks make a climate distinct from both the creosote floor and the fir-and-aspen crest. The village is not a generic Arizona basin town. It is the desert's front porch to a forested mountain, with a long drive for groceries as the everyday price.",
+  "why": "Portal sits where Cave Creek leaves the Chiricahua Mountains, a sky island that rises about 1,800 m above the surrounding valleys. The village is semi-arid, with about 377 mm of rain a year, but the mountain behind it shapes the season: monsoon moisture arrives in early July, and thunderstorms building over the range bring close to half the year’s rain in July and August. Uphill, forest replaces desert grassland, and NOAA’s station toward the range records more rain than the village grid. Cold air draining off the slopes probably sharpens the canyon’s clear-night chill, though no local measurement isolates it. The result is a semi-arid village with a forested mountain at its door.",
   "history": [
-   "On the morning of 4 September 1886, Geronimo rode into Skeleton Canyon in the Peloncillo Mountains, a day's ride east of where Portal now stands, and surrendered to General Nelson Miles. It was the end of the Apache wars and of Chiricahua freedom in the range that still carries their name; within days the band was on a train to Florida. For centuries before that, the Chiricahuas had been a refuge and a pantry. Their canyons held water when the San Simon flats did not, the oak and pine slopes fed deer and acorn gathering, and the peaks served as lookouts over every approach. Earlier Mogollon farmers had used the same staircase of climates long before anyone wrote down a treaty.",
-   "The vacuum filled quickly and not always respectably. North of Cave Creek, near Turkey Creek, the silver camp of Galeyville boomed in 1880 and briefly became a hangout for Curly Bill Brocius and the rustlers known as the Cowboys, the same crowd that would end up on the wrong side of the Earps in Tombstone. Stephen Reed's family built one of the first settler cabins in the canyon in 1879, and the mining camp of Paradise sprang up after 1900 with its own saloons and dreams of copper that never quite paid. Portal, at the canyon mouth, took its name from being exactly that — the doorway into the mountains — and grew into a post office, a store and a scattering of ranches.",
-   "The scientists came in 1955, when the American Museum of Natural History bought the old Painted Canyon Ranch with help from David Rockefeller and opened the Southwestern Research Station. The attraction was the climate staircase itself: in a single drive you climb from creosote desert to Douglas-fir, crossing half a dozen life zones that elsewhere are separated by hundreds of kilometres. Birders discovered the elegant trogon, a coppery tropical bird at the northern tip of its range, and Cave Creek became a pilgrimage. In 2011 the Horseshoe Two fire burned roughly 90,000 hectares of the range; the floods and debris flows that followed now shape the canyon's year as much as the birds do."
+   "People used these canyons long before the present name. Clovis sites lie in the region, and the Cochise culture, a pre-ceramic tradition dated about 3000–200 BCE, was defined partly from sites around the range, Cave Creek Canyon among them. Later Mogollon and Mimbres artifacts span about 150 BCE to 1450. The name Chiricahua is thought to come from the Opata Chiwi Kawi, “Turkey Mountain”. By the 19th century the range lay within the lands of the Chiricahua Apache bands — the Chokonen (Tsokanende), the Chihenne (Tchihende), and the Nednhi and Bedonkohe (Ndendahe) — who call themselves Nde, “the People”.",
+   "In 1872 General Oliver O. Howard, helped by Thomas Jeffords, made peace with Cochise, and an executive order of 14 December 1872 created a Chiricahua Reservation that took in these mountains. It lasted about four years; in 1876 the government moved the Chiricahua to the San Carlos reservation. Resistance went on until Geronimo surrendered to General Nelson A. Miles on 4 September 1886 at the western edge of Skeleton Canyon, about 37 km south-southeast of Portal; the last holdouts were sent by train from Bowie Station to Fort Marion, Florida. Miners and ranchers moved in: the first recorded claim in the range was filed in 1881, Galeyville was founded that year, Paradise gained a post office in 1901, and Rodeo began in 1902 as a railway stop for San Simon Valley cattle.",
+   "Science and visitors came next. In 1955 the American Museum of Natural History opened its Southwestern Research Station in Cave Creek Canyon, at an elevation of about 1,650 m among oak, juniper and piñon. Birders followed the elegant trogon, and the Spofford ranch was a well-known birdwatching stop until it closed in 2002; the writer Nancy Farmer has made her home here, and the astrophotographer Jack Newton was among the first residents of the Arizona Sky Village, an astronomy community drawn by the dark skies. Chiricahua National Monument, protected since 1924 on the far side of the range, became Chiricahua National Park on 20 October 2026."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Canyon and exile",
   "deep": [
-   "The Chiricahua Apache were not one tribe but several bands — the Chokonen under Cochise, the Bedonkohe and Chihenne, the Nednhi of the Sierra Madre — and these mountains sat at the centre of their world. After Cochise made peace in 1872, the government promised a reservation here, then broke it up in 1876 and moved people north to San Carlos. That decision set off the decade of breakouts, raids and pursuits that ended in Skeleton Canyon. The descendants of those prisoners of war still live in Oklahoma and New Mexico; the mountains they were taken from now draw visitors from around the world.",
-   "Galeyville lasted only a couple of years. John Galey's smelter failed, the ore was thinner than promised, and the town's most enduring reputation was as a place where stolen Mexican cattle changed hands and nobody asked questions. Paradise, its successor up the canyon, had a brief copper-and-silver fling after 1901 and then dwindled to a few cabins, a famous birding lodge and a cemetery. Neither town ever made the money Tombstone or Bisbee did, which is partly why the canyon kept its sycamores and its cliffs instead of tailings piles.",
-   "The research station turned a dead-end ranch road into one of the most-cited addresses in field biology. Generations of graduate students have studied spiders, snakes, bats, moths and frogs here precisely because the mountain packs so many climates into so little horizontal space. The station's records also captured the arrival of new problems: drier winters, hotter Junes and longer fire seasons in a range where the forest on the peaks is already a relic of a cooler past.",
-   "Living in Portal means accepting distance. Groceries, hospitals and most services are an hour or more away, across the state line in New Mexico or out on the interstate. In exchange you get dark skies, a canyon that funnels cool air down from the peaks at dawn, and the odd experience of watching a monsoon storm pour onto one ridge while the house stays dry. After the 2011 burn, residents also learned to read the creek: a big July storm on the blackened slopes can send a wall of mud and boulders down a channel that was dry an hour earlier."
+   "The Chiricahua were never a single band, and the name was given by the Spanish. The Western Apache called them Ha’i’ą́há and the San Carlos Apache called them Hák’ą́yé, “People in the East”; their own word was Nde or Néndé. After 1886 the exiles were held far from Arizona, and two men, Massai and Gray Lizard, escaped from a prison car and made their way back to San Carlos, a journey of about 1,900 km. Today most Chiricahua descendants are enrolled in the Fort Sill Apache Tribe near Apache, Oklahoma, which also holds a small reservation outside Deming, New Mexico, or in the Mescalero Apache and San Carlos Apache tribes.",
+   "Skeleton Canyon, which links the San Simon Valley of Arizona with the Animas Valley of New Mexico, was long a main route across the border for legal and illegal traffic alike. First called Guadalupe Canyon, it took its later name from the bones of cattle and people left along it. In July 1881 Curly Bill Brocius attacked and killed about a dozen Mexican smugglers there, and in August 1896 a posse fought the High Fives gang at its mouth. The monument to Geronimo’s surrender stands on SR 80 because the site itself is private land.",
+   "The height range that stacks the climates also gathers species. About 375 bird species have been recorded in the Chiricahuas, some of them Mexican species at the northern limit of their range. The elegant trogon, with the eared quetzal the world’s northernmost trogon, ranges north only as far as the mountains of southeast Arizona, apart from occasional vagrants,, where it spends the breeding season in canyons of sycamore, oak and juniper. A male jaguar that wildlife officials named Sombra has been found in these mountains, perhaps the last in the United States.",
+   "Paradise shows how thin the mining fortunes were. The Chiricahua Development Company found a vein there in 1901, and at its peak the camp had saloons, general stores, a jail and a hotel; when the mines failed it emptied, and the post office closed on 30 September 1943. A few people stayed. In June 2011 the town had five permanent residents and 29 standing structures when the Horseshoe Two Fire swept through, and today a few homes and the cemetery remain among the national forest."
   ]
  },
  "hero": {
-  "file": "Echo Canyon Trail, Chiricahua National Monument, Willcox, AZ.jpg",
-  "alt": "Hoodoo canyon along Echo Canyon in the Chiricahua sky island",
-  "focusY": 32
+  "file": "Cave Creek Canyon 1.jpg",
+  "alt": "Cave Creek Canyon in the Chiricahua Mountains, photographed in February 2010",
+  "focusY": 50
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons about 15 °C, frost on about 81 nights, snow on the ground about 2 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 15.6; frostDays 80.9; snowpackDays 1.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 15 °C, nights near −2 °C, swing about 17 °C, about 72 mm Dec–Feb",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 15.6, meanLowC −1.5, precipMm 72.1; winterDayNightSwingC 17.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "April and May about 10 mm; May humidity about 20 per cent; highs about 25 °C April, 30 °C May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Apr 5.5, May 4.7; humidityPct May 20.2; highC Apr 24.9, May 29.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "June afternoons near 34 °C; summer highs near 33 °C, nights near 16 °C; July–August about 172 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Jun 34.3; summer meanHighC 33.2, meanLowC 16.4; precipMm Jul 89.9, Aug 82.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September about 39 mm; highs near 26 °C in October and 20 °C in November",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Sep 39.1; highC Oct 25.7, Nov 19.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "About 29 days above 35 °C; coldest night about −10 °C; wettest 5 days about 59 mm; longest dry spell about 69 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 28.9; coldestNightOfAnAverageYearC −9.7; wettest5DayMm 58.9; longestDrySpellDays 69.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 204 frost-free days and roughly 2,530 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 204; growingDegreeDaysBase10C 2532",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "377 mm a year, July–August close to half",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 376.8; Jul 89.9 + Aug 82.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Record changed little from 1991–2020 means",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.1; janLowDeltaC −0.1; annualPrecipDeltaPct −2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BSk: mean about 15.8 °C (<18 °C); 377 mm below the dry threshold (about 456 mm, 64 per cent of rain Apr–Sep)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC/lowC mean about 15.8 °C; annual precipMm 376.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Portal has a semi-arid climate (Köppen BSk)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Portal,_Arizona",
+    "quote": "Typical of upland Arizona, Portal has a semi-arid climate (Köppen BSk)",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "GNIS elevation 1,451 m; coordinates 31.9136, −109.1414",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Portal,_Arizona",
+    "quote": "Elevation 4,761 ft (1,451 m) … 31.91361°N 109.14139°W",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mouth of Cave Creek Canyon on the east side of the Chiricahuas; walls of fused volcanic tuff",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Portal,_Arizona",
+    "quote": "at the mouth of Cave Creek Canyon on the east side of the Chiricahua Mountains … composed of fused volcanic tuff",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Portal 4 SW 1991–2020: about 498 mm precipitation, about 10 cm snowfall, record low −24 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Portal,_Arizona",
+    "quote": "Average precipitation 19.59 (497.9) … snowfall 3.8 (9.71) … Record low −11 (−24)",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Spofford ranch closed 2002; Nancy Farmer a resident; Sky Village chose Portal for dark skies",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Portal,_Arizona",
+    "quote": "popular birdwatching destination before closing in 2002 … the writer Nancy Farmer … free of light pollution",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Valleys about 1,100 m; Chiricahua Peak 2,975 m; about 1,800 m above valleys; Sulphur Springs Valley west, San Simon Valley east",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chiricahua_Mountains",
+    "quote": "Rising from surrounding valleys at about 3,600 feet (1,100 m) … 9,759 feet (2,975 m) … Sulphur Springs Valley lies to the west",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Caldera complex 35–25 million years ago; Turkey Creek Caldera 27 million years ago; about 610 m of ash into welded rhyolite tuff",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chiricahua_Mountains",
+    "quote": "last major eruption, 27 million years ago, created the Turkey Creek Caldera and laid down 2,000 feet (610 m) of volcanic ash",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Mineral band 1.6–3.2 km wide through Paradise; Hidden Treasure claim 1881; Hilltop mine 6.1 km of workings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chiricahua_Mountains",
+    "quote": "Hidden Treasure claim filed in 1881 … Hilltop mine … 3 interconnected levels totaling 6,098 metres",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Clovis sites; Cochise culture 3000–200 BCE incl. Cave Creek Canyon; Mogollon/Mimbres 150 BCE–1450; Opata Chiwi Kawi",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chiricahua_Mountains",
+    "quote": "Cochise culture … spanning 3000–200 BCE was defined from sites around the Chiricahua Mountains, including Cave Creek Canyon",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "About 375 bird species; five of nine life zones; jaguar Sombra",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chiricahua_Mountains",
+    "quote": "Three hundred and seventy-five avian species … Five of the 9 life zones … a male named Sombra",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Chiricahua Peak about 16 km west-southwest of Portal (computed 16.0 km, 242°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chiricahua_Peak",
+    "quote": "Coordinates: 31°50′47″N 109°17′29″W / 31.8464771°N 109.2914408°W",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Standard lapse rate 6.5 °C per km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lapse_rate",
+    "quote": "international standard atmosphere (ISA) with a temperature lapse rate of 6.50 °C/km",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Horseshoe Two Fire began 8 May 2011 near Portal, burned 223,000 acres (about 90,000 ha)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/chir/learn/nature/horseshoe-two-fire-2011.htm",
+    "quote": "On May 8, 2011, the Horseshoe Two Fire started on the east side of the Chiricahua Mountains near the community of Portal",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Reached the monument on 8 June, heading northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/chir/learn/nature/horseshoe-two-fire-2011.htm",
+    "quote": "heading to the northwest, and on June 8, the fire reached Chiricahua National Monument",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Horseshoe Canyon; human-caused; 3,600 ha first day; fifth-largest by 17 June; contained 25 June at 90,226 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Horseshoe_2_Fire",
+    "quote": "burned over 9,000 acres (14 sq mi; 3,600 ha) in its first day … fifth-largest wildfire in Arizona history",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Lightning frequency extremely high in the sky islands; lightning in dry spring often starts fires",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/sky-island-fire-ecology.htm",
+    "quote": "In the Sky Islands, lightning during dry, spring conditions often starts fires. In fact, lightning frequency is extremely high",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Sky islands form a mosaic rather than a staircase of zones",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/sky-island-fire-ecology.htm",
+    "quote": "Sky Island sites like Chiricahua National Monument resemble a mosaic, rather than a staircase, of zones",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Frequent low-intensity fire before about 1870, then suppression, then larger, more intense fires",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/sky-island-fire-ecology.htm",
+    "quote": "Uncharacteristically large, intense fires disrupt ecosystems that historically experienced frequent, but low-intensity wildfire",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Walnut, sycamore, cypress; trogons, blue-throated hummingbirds, painted redstarts, red-faced warblers; FR 42 about 2 mi then 1 mi",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r03/coronado/recreation/south-fork-243",
+    "quote": "riparian forest of walnut, sycamore, and cypress … blue-throated hummingbirds, painted redstarts, red-faced warblers",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Rocky Mountain maples turn gold and scarlet in October near Maple Camp, 1.6 mi (2.6 km) from trailhead",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r03/coronado/recreation/south-fork-243",
+    "quote": "in October, the gold and scarlet leaves of Rocky Mountain maples … Maple Camp (1.6 miles from trailhead)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Trail climbs through aspen and Douglas-fir to the Crest Trail",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r03/coronado/recreation/south-fork-243",
+    "quote": "The climb here takes you through aspens and Douglas-fir … to a junction with the Crest Trail",
+    "via": "page"
+   },
+   {
+    "field": "experience.travelerFit",
+    "claim": "Elegant trogon added to many a birder’s life list",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r03/coronado/recreation/south-fork-243",
+    "quote": "the elegant trogon … has been added to many a birder’s life list",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Monument protected 1924; became Chiricahua National Park 20 October 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/chir/learn/news/chiricahua-national-monument-becomes-america-s-newest-national-park.htm",
+    "quote": "signing of the Chiricahua National Park Act into law on Oct. 20, 2026 … First protected as a national monument in 1924",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "One entrance; from Portal pavement via Willcox or Douglas; Pinery Canyon (FR 42) winding, rocky, high clearance recommended",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/chir/planyourvisit/directions.htm",
+    "quote": "Driving from Portal, Rodeo, or Bowie: If you prefer pavement, go through Willcox or Douglas. Pinery Canyon (FR 42) … winding, rocky",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "8-mile (about 13 km) scenic drive past thousands of balanced rocks to Massai Point",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/chir/index.htm",
+    "quote": "See thousands of balanced rocks as you drive the 8 miles up to Massai Point",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Arizona warmed about 2 °F (1.1 °C); precipitation decreased; heat waves more common; fires more severe; smoke raises medical visits; grassland and forest may become desert",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+    "quote": "warmed about two degrees (F) in the last century … some forests may change to desert or grassland",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Late spring very hot and dry, dew points often below freezing; monsoon reaches SE Arizona in early July",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_American_monsoon",
+    "quote": "reaching New Mexico and southeast Arizona in early July",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Cook and Seager (2013): less June–July, more September–October rain, little change in total",
+    "verdict": "supported",
+    "sourceUrl": "https://ocp.ldeo.columbia.edu/res/div/ocp/drought/PDFS/Cook_Seager_2013.pdf",
+    "quote": "significant declines in early monsoon season precipitation (June-July) and increases in late monsoon season (September-October)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1872 peace; reservation 14 December 1872; 1876 removal to San Carlos; Bowie Station to Fort Marion",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chiricahua",
+    "quote": "On December 14, 1872, President Ulysses Grant issued an Executive Order establishing the Chiricahua Reservation",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Exonyms Ha’i’ą́há and Hák’ą́yé; Massai and Gray Lizard 1,900 km; Fort Sill, Mescalero, San Carlos tribes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chiricahua",
+    "quote": "Massai and Gray Lizard, escaped from their prison car … 1,200-mile (1,900 km) journey",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Geronimo surrendered to Miles 4 September 1886 at the western edge of Skeleton Canyon (canyon about 37 km SSE: computed 37.3 km, 165°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Skeleton_Canyon",
+    "quote": "Geronimo's final surrender to General Nelson A. Miles on September 4, 1886, occurred at the western edge of the canyon",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Monument on SR 80 at Skeleton Canyon Road about 25 km south (computed 24.8 km, 178°); site on private land",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Skeleton_Canyon",
+    "quote": "a commemorative monument has been erected to the northwest along SR 80, where it intersects with Skeleton Canyon Road",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Guadalupe Canyon renamed; Curly Bill July 1881; High Fives shootout August 1896",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Skeleton_Canyon",
+    "quote": "In July 1881, Curly Bill Brocius attacked and killed about a dozen Mexican smugglers",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Galeyville founded 1881",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Galeyville,_Arizona",
+    "quote": "Founded in 1881, it is now a ghost town",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Paradise: 1901; post office closed 1943; 5 residents, 29 structures June 2011; about 8 km WNW (computed 7.7 km, 288°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paradise,_Arizona",
+    "quote": "In June 2011, there were five permanent residents and 29 standing structures",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Rodeo 108 (2020); founded 1902 as rail stop; cattle-shipping centre; about 14 km SE (computed 13.6 km, 127°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rodeo,_New_Mexico",
+    "quote": "As of the 2020 census, Rodeo had a population of 108",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Animas 180 (2020); State Roads 9 and 338; post office 1909; about 31 km east (computed 31.3 km, 83°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Animas,_New_Mexico",
+    "quote": "As of the 2020 census, Animas had a population of 180",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "San Simon 158 (2020); I-10; ZIP 85632; second-smallest AIA high school; about 40 km NNW (computed 40.3 km, 348°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Simon,_Arizona",
+    "quote": "As of the 2020 census, it had a population of 158 … ZIP code of 85632",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Portal shares ZIP 85632",
+    "verdict": "supported",
+    "sourceUrl": "https://www.zip-codes.com/zip-code/85632/zip-code-85632.asp",
+    "quote": "Preferred Name, USPS San Simon, AZ 85632 Acceptable Alternative Portal, AZ 85632",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone[5]",
+    "claim": "Willcox 3,213 (2020); 74 per cent of wine grapes; 2016 designation; Playa five miles south; cranes; about 75 km WNW (computed 74.7 km, 300°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Willcox,_Arizona",
+    "quote": "As of the 2020 census, Willcox had a population of 3,213",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Northern Cochise Community Hospital is in Willcox",
+    "verdict": "supported",
+    "sourceUrl": "https://crh.arizona.edu/northern-cochise-community-hospital",
+    "quote": "critical access hospital at 901 W. Rex Allen Drive in Willcox",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Portal Rescue all-volunteer; donations, fundraisers, state wildland income",
+    "verdict": "supported",
+    "sourceUrl": "https://www.portalrescue.com/about-us/",
+    "quote": "funded through donations, fundraisers, and some income from the state provided for fighting wildland fires",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Jack Newton and Gene Turner first residents of Arizona Sky Village",
+    "verdict": "supported",
+    "sourceUrl": "https://www.astronomy.com/observing/arizona-sky-village-2/",
+    "quote": "Arizona Sky Village is the vision of its first residents, Jack Newton and Gene Turner",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Southwestern Research Station at about 5,400 ft (1,650 m) in oak–juniper–piñon woodland",
+    "verdict": "supported",
+    "sourceUrl": "https://www.amnh.org/our-research/southwestern-research-station/",
+    "quote": "located at around 5400 feet elevation in riparian habitat, surrounded by oak-juniper-pinyon pine woodlands",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Station dates from 1955",
+    "verdict": "supported",
+    "sourceUrl": "https://portalrodeo.com/southwestern-reserarch-station.html",
+    "quote": "Southwestern Research Station:1955- to Date",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Elegant trogon with eared quetzal northernmost trogon; breeds in southeast Arizona canyons",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Elegant_trogon",
+    "quote": "Along with the eared quetzal, it is the northernmost species of trogon in the world",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Soils alkaline where under 20 in (about 510 mm) of rain; caliche hardpan",
+    "verdict": "supported",
+    "sourceUrl": "https://ag.arizona.edu/cochise/mg/sites/cals.arizona.edu.cochise.mg/files/newsletter/Oct01.pdf",
+    "quote": "areas with less than 20 inches, such as the county's lower elevations, have alkaline soils",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Choose late-blooming fruit varieties; hard frost until 1 April",
+    "verdict": "supported",
+    "sourceUrl": "https://ag.arizona.edu/cochise/mg/sites/cals.arizona.edu.cochise.mg/files/newsletter/Feb03.pdf",
+    "quote": "choosing late-blooming varieties of fruit trees due to our propensity for hard frost until April 1",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "USGS: debris-flow probabilities up to 100 per cent for 10-year, 30-minute rainfall",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/probability-and-volume-potential-postwildfire-debris-flows-2011-horseshoe-ii-burn-area",
+    "quote": "to a high of 100 percent in response to the 10-year-recurrence, 30-minute-duration rainfall",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Debris flows blocked Forest Road 42 between Pinery Canyon and Cave Creek Canyon",
+    "verdict": "supported",
+    "sourceUrl": "https://tucson.com/news/local/article_8c00c007-0095-59f4-8801-bc141a69825c.html",
+    "quote": "Debris flows this week blocked Forest Road 42 - the transmountain road traversing the Chiricahuas from Pinery Canyon",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "USDA 2023 zone 8a",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png",
+    "quote": "Map legend 8a: −12.2 to −9.4 °C; Portal area shaded pale 8a (visual reading)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Coldest night of an average year within 8a",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC −9.7 (8a spans −12.2 to −9.4 °C)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Huachuca summer highs 33.2 °C, winter lows 0.7 °C, 378 mm; Silver City summer highs 30.7 °C, 417 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "huachuca-az summer meanHighC 33.2, winter meanLowC 0.7, 377.9 mm; silver-city-nm summer meanHighC 30.7, 417.4 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "hero",
+    "claim": "Cave Creek Canyon, Chiricahua Mountains; CC0; Exif 11 February 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cave_Creek_Canyon_1.jpg",
+    "quote": "English: Cave Creek Canyon, Chiricahua Mountains. … Creative Commons CC0 1.0 Universal Public Domain Dedication",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "hero.alt",
+    "was": "Cave Creek Canyon in the Chiricahua Mountains, the canyon that opens at Portal, on a February morning in 2010",
+    "now": "Cave Creek Canyon in the Chiricahua Mountains, photographed in February 2010",
+    "why": "The Commons description says only “Cave Creek Canyon, Chiricahua Mountains”; the date comes from the file’s Exif data, and the time of day is not in the description."
+   },
+   {
+    "field": "place.biome",
+    "was": "oak–juniper–piñon woodland around the canyon mouth",
+    "now": "oak–juniper–piñon woodland in the lower canyon",
+    "why": "The AMNH source describes oak–juniper–piñon woodland around the research station, about 1,650 m up the canyon, not at the canyon mouth itself."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "The Arizona Sky Village astronomy community, founded in 2003 by astrophotographer Jack Newton and developer Gene Turner, chose Portal because the skies are free of light pollution.",
+    "now": "The Arizona Sky Village, an astronomy community whose first residents were the astrophotographer Jack Newton and the developer Gene Turner, is at Portal because the skies here are free of light pollution.",
+    "why": "No source found gives a 2003 founding date; Astronomy magazine (April 2004) calls Newton and Turner its first residents."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "In May 1955 the American Museum of Natural History",
+    "now": "In 1955 the American Museum of Natural History",
+    "why": "Only the year 1955 was found (a local history page); no source read gives the month."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "and in 2003 the astrophotographer Jack Newton co-founded the Arizona Sky Village for its dark skies.",
+    "now": "and the astrophotographer Jack Newton was among the first residents of the Arizona Sky Village, an astronomy community drawn by the dark skies.",
+    "why": "No source found gives a 2003 founding date."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "and that caliche hardpan is a common problem.",
+    "now": "and they describe caliche, a cemented hardpan that lets very little water through.",
+    "why": "The newsletter (seen through a search summary) describes caliche as a hardpan; “a common problem” was not found."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Cochise County extension advice is to choose late-blooming fruit varieties, because spring frost can strike until about April, and trees that tolerate strong sun, wind, sudden hard freezes and alkaline soil. Around Willcox the same high-desert climate supports Arizona’s largest wine-grape district.",
+    "now": "Cochise County Master Gardener advice is to choose late-blooming fruit varieties, because hard frost can strike until about 1 April. Around Willcox, about 75 km west-northwest, the high desert’s wide day–night temperature swing supports Arizona’s largest grape-growing region.",
+    "why": "The late-blooming advice is in the February 2003 newsletter, not October 2001; the sun, wind and alkaline-soil list was not found; Willcox’s page ties its wine to the large diurnal swing, not to “the same” climate as Portal."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "so beds need drip irrigation; the University of Arizona notes local extension offices may test soil pH.",
+    "now": "so beds need regular watering.",
+    "why": "The extension soil-testing claim could not be opened (host unreachable) and was removed."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "and after the 2011 fire the Forest Service’s emergency assessment listed the Cave Creek watershed, downstream landowners, campgrounds and roads as values at risk from flooding.",
+    "now": "and after the 2011 fire a USGS emergency assessment put the chance of debris flows from steep burned basins as high as 100 per cent in a 10-year, 30-minute storm.",
+    "why": "The BAER fact sheet could not be opened and no search result confirmed its list of values at risk; the USGS assessment page was read instead."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "After the 2011 fire, torrential rain scoured burned slopes in the Chiricahuas into debris flows, and debris flows blocked Forest Road 42, the road over the range from Cave Creek Canyon.",
+    "now": "After the 2011 fire, a monsoon thunderstorm in July 2011 set off debris flows on burned slopes that blocked Forest Road 42, the road over the range between Pinery Canyon and Cave Creek Canyon.",
+    "why": "AZGS wording not confirmed; the July 2011 thunderstorm and the blocked road come from the USGS report and the Arizona Daily Star (search summaries)."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "The Forest Service’s Burned Area Emergency Response team classed about 12 per cent of the soil in the burn as high severity and listed the Cave Creek watershed, downstream landowners, campgrounds and roads among the values at risk; debris flows blocked Forest Road 42 that July.",
+    "now": "A USGS emergency assessment found that the steep, severely burned basins could yield debris flows, with chances up to 100 per cent in a 10-year, 30-minute storm, and in July 2011 debris flows blocked Forest Road 42 over the range.",
+    "why": "The 12 per cent high-severity figure and the BAER values-at-risk list could not be confirmed."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "a leading cause of wildfire ignitions.",
+    "now": "and says lightning plays a key role in igniting wildfires.",
+    "why": "The NPS page says lightning “continues to play a key role in igniting wildfires” and that many fires today are set by humans; “a leading cause” overstated it."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "Later work finds the models disagree on timing, so the shift is uncertain.",
+    "now": "Other studies project a weaker monsoon instead, so the outlook is contested.",
+    "why": "Later work (Pascale et al., 2019) projects weakening rather than a timing disagreement as such."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "though later work finds models disagree on timing.",
+    "now": "though other studies project a weaker monsoon, so the outlook is contested.",
+    "why": "As above."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "models disagree, so this is uncertain.",
+    "now": "other studies project a weaker monsoon, so this is uncertain.",
+    "why": "As above."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "The Chiricahua were never a single tribe, and",
+    "now": "The Chiricahua were never a single band, and",
+    "why": "The source says the bands were “not historically a single band nor the same Apache division”."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "By the 19th century the range lay at the centre of the lands of",
+    "now": "By the 19th century the range lay within the lands of",
+    "why": "The source describes Chiricahua territory spanning SE Arizona, SW New Mexico and northern Mexico; it does not place the range at its centre."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "reaches no farther north than the mountains of southeast Arizona",
+    "now": "ranges north only as far as the mountains of southeast Arizona, apart from occasional vagrants,",
+    "why": "The source notes vagrants occasionally found beyond southeast Arizona."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "a single village store",
+    "now": "a small village store",
+    "why": "Sources name the Portal Peak Store but do not say it is the only store."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid cell 8 m below the published elevation;",
+    "now": "Grid cell at 1,452 m, 1 m above the published elevation of 1,451 m;",
+    "why": "The datasheet’s −8 m difference is against an authored 1,460 m, not the published 1,451 m."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "The periods differ, but the gap fits monsoon air being lifted over the range, where July and August thunderstorms build.",
+    "now": "The periods and sites differ, but the gap is consistent with monsoon air being lifted over the range, where July and August thunderstorms build — again an inference.",
+    "why": "The orographic explanation is not measured; stated as inference."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "The University of Arizona notes local extension offices may test soil pH",
+    "why": "Source PDF on an unreachable host; no search result confirmed it."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "BAER team classed about 12 per cent of the soil in the burn as high severity",
+    "why": "BAER fact sheet on an unreachable host; no search result gave the figure."
+   }
+  ]
  }
 }
