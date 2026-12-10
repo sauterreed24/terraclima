@@ -11,7 +11,7 @@
   "lat": 40.8021,
   "lon": -124.1637,
   "elevationM": 12,
-  "reliefContext": "Eureka spreads over low terraces on the east shore of Humboldt Bay, the only deep-water bay between San Francisco Bay and Coos Bay, Oregon; behind the city the hills of the Coast Ranges quickly rise to an elevation of more than 600 m.",
+  "reliefContext": "Eureka spreads over low terraces on the east shore of Humboldt Bay, the only deep-water bay between San Francisco Bay and Coos Bay, Oregon; behind the city the ridges of the Coast Ranges climb to an elevation of more than 800 m at Kneeland, about 22 km east-southeast.",
   "biome": "Second-growth coast redwood and Douglas-fir at the city’s eastern edge; eelgrass flats, tidal marsh and dunes around Humboldt Bay",
   "koppen": "Csb",
   "archetypes": [
@@ -25,8 +25,8 @@
    "sea-breeze"
   ],
   "summaryShort": "Humboldt Bay’s port city, where cold upwelled Pacific water holds August afternoons near 18 °C and the bayside station has not passed 31 °C in records since 1886.",
-  "summaryImmersive": "Summer mornings on the Eureka waterfront often begin under low grey stratus, and the reason lies offshore. Northwesterly winds push surface water away from the coast and colder water wells up from below; in July the sea off Eureka averages about 14 °C, against 23 °C off New York at the same latitude. Air crossing that water arrives cool and damp, so the atlas record puts August afternoons at about 18 °C and January afternoons at about 13 °C. Winter is the wet season, with about 1,120 mm of rain a year and frost on only about five nights. Behind the Victorian streets of Old Town, second-growth redwood and Douglas-fir climb hills that quickly rise to an elevation of more than 600 m, and beyond them Willow Creek’s July normal maximum is 35.1 °C. The tradeoffs are grey skies, a long way to big-city services, and a bay shore exposed to tsunamis and the fastest sea-level rise in California.",
-  "whyDistinct": "Prevailing northwesterly winds drive surface water offshore through Ekman transport, and colder water rises to replace it, cooling the already cold California Current; the July sea temperature off Eureka averages about 14 °C. Air moving onshore is chilled from below, forming the marine layer and fog. Researchers tie that fog to the contrast with the hot interior and to a summer temperature inversion. In the editor’s reading, the inversion and the Coast Ranges behind the bay keep the chilled layer low over the city while inland valleys such as the Trinity at Willow Creek heat up; no local measurement of that layer was found for this profile.",
+  "summaryImmersive": "Summer mornings on the Eureka waterfront often begin under low grey stratus, and the reason lies offshore. Northwesterly winds push surface water away from the coast and colder water wells up from below; in July the sea off Eureka averages about 14 °C, against 23 °C off New York at the same latitude. Air crossing that water arrives cool and damp, so the atlas record puts August afternoons at about 18 °C and January afternoons at about 13 °C. Winter is the wet season, with about 1,120 mm of rain a year and frost on only about five nights. Behind the Victorian streets of Old Town, second-growth redwood and Douglas-fir climb toward ridges that reach an elevation of more than 800 m at Kneeland, and beyond them Willow Creek’s July normal maximum is 35.1 °C. The tradeoffs are grey skies, a long way to big-city services, and a bay shore exposed to tsunamis and the fastest sea-level rise in California.",
+  "whyDistinct": "Prevailing northwesterly winds drive surface water offshore through Ekman transport, and colder water rises to replace it, cooling the already cold California Current; the July sea temperature off Eureka averages about 14 °C. Air moving onshore is chilled from below, forming the marine layer and fog. Researchers studying coastal fog tie it to the temperature contrast between the coast and the hot interior and to the summer temperature inversion, which keeps a lid on the cool marine layer. In the editor’s reading, the inversion and the Coast Ranges behind the bay keep the chilled layer low over the city while inland valleys such as the Trinity at Willow Creek heat up; no local measurement of that layer was found for this profile.",
   "climate": {
    "tempHighC": [
     12.1,
@@ -117,18 +117,16 @@
    "score": 60,
    "hardinessZone": "9b",
    "growsWell": [
-    "Cool-season vegetables, which the local Master Gardeners say do best at about 13–24 °C; some grow year-round",
-    "Apples, with roughly 400–600 chill hours a winter around Humboldt Bay",
-    "Low-chill nectarines of the ‘Arctic’ series; Arctic Queen fruits in the Arcata Bottoms",
+    "Cool-season vegetables, which the local Master Gardeners say do best at average temperatures of about 13–24 °C; some grow year-round in parts of Humboldt County",
     "Rhododendrons, celebrated in Eureka’s April festival and grown in Sequoia Park"
    ],
    "tricky": [
     "Tomatoes and peppers, which the local Master Gardeners call difficult except in a greenhouse",
-    "Fruit varieties that need long cold winters, more than about 600 chill hours",
-    "Disease-prone fruit: the damp climate favours fungal disease, and fog and dew can russet the skins"
+    "High-chill fruit: the Master Gardeners give most apples 500–1,000 hours of winter chill below about 7 °C; no local chill count was found for Eureka",
+    "Fruit prone to fungal disease, which long spells of damp weather favour"
    ],
-   "orchard": "Humboldt Bay winters give roughly 400–600 chill hours, enough for many apples (most need 500–1,000; low-chill types 300–600) and for low-chill stone fruit such as the ‘Arctic’ nectarines. Choose disease-resistant varieties, because the damp favours fungal disease, plant two varieties that bloom together for cross-pollination, and expect some fog russeting on the skins.",
-   "homeGarden": "The 2023 USDA map puts Eureka in zone 9b, and frost comes on only about five nights a year, but summers are too cool for heat-lovers: the UC Master Gardeners of Humboldt and Del Norte counties say tomatoes and peppers are difficult outside a greenhouse, while cool-season crops thrive and some grow all year. Their coastal planting calendar, adapted from Eddie Tanner’s The Humboldt Kitchen Gardener, is the local guide."
+   "orchard": "The UC Master Gardeners of Humboldt and Del Norte counties give most apple varieties a winter-chill need of 500–1,000 hours below about 7 °C and low-chill varieties 300–600 hours. No published chill count for Eureka was found, and with frost on only a few nights a year the editor would start with low-chill varieties and ask the local Master Gardeners. Choose disease-resistant varieties, because damp weather favours fungal disease.",
+   "homeGarden": "The 2023 USDA map puts Eureka in zone 9b, and frost comes on only about five nights a year, but summers are too cool for heat-lovers: the UC Master Gardeners of Humboldt and Del Norte counties say tomatoes and peppers are difficult outside a greenhouse, while cool-season crops do well and some grow all year. Their coastal planting calendar, adapted from Eddie Tanner’s The Humboldt Kitchen Gardener, is the local guide."
   },
   "risks": {
    "wildfire": {
@@ -154,27 +152,27 @@
    "extremeCold": {
     "level": "very-low",
     "trend": "improving",
-    "note": "Frost comes on about five nights a year in the atlas record; the station has never had a day that stayed below freezing, and its record low is −6.7 °C, set in January 1888."
+    "note": "Frost comes on about five nights a year in the atlas record, and on about eight in the Woodley Island station’s 1991–2020 normals; the station has never had a day that stayed below freezing, and its record low is −6.7 °C, set in January 1888."
    },
    "smoke": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "During the 2020 fire season the North Coast air district forecast unhealthy air for Eureka on 11 September, while Hoopa and Willow Creek, inland, were put under a hazardous-air alert on 30 September."
+    "note": "In the 2020 fire season the North Coast air district forecast unhealthy air for Eureka on 29 September and put Hoopa and Willow Creek, inland, under an air quality alert for hazardous air the next day."
    },
    "storm": {
     "level": "moderate",
     "trend": "stable",
-    "note": "Winter Pacific storms batter the bay entrance: its jetties were rebuilt after storm damage ten times between 1911 and 1995, and storms in 1886 nearly destroyed the first harbour lighthouse."
+    "note": "Winter Pacific storms batter the bay entrance: its jetties were rebuilt after storm damage ten times between 1911 and 1995, and fierce storms in 1886 nearly destroyed the Humboldt Harbor Light on the North Spit."
    },
    "landslide": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "The city sits on gentle terraces, but the roads out cross slide-prone ground: US 101 north toward Crescent City was closed by an active slide at Last Chance Grade in February 2021, and Caltrans plans a tunnel there."
+    "note": "The city sits on gentle terraces, but the roads out cross slide-prone ground: US 101 north toward Crescent City was closed for several days by a landslide at Last Chance Grade in 2021, and in 2024 Caltrans chose a tunnel to bypass the slide."
    },
    "coastal": {
     "level": "high",
     "trend": "worsening",
-    "note": "Eureka sits near the south end of the Cascadia subduction zone; the state geological survey says a great Cascadia earthquake could send tsunami surges up to about 9 m high onto the outer coast of Humboldt Bay, and the North Spit tide gauge records California’s fastest relative sea-level rise, about 5 mm a year, as the land subsides."
+    "note": "Eureka sits near the south end of the Cascadia subduction zone; the California Geological Survey said in 2021 that a great Cascadia earthquake could send tsunami surges up to about 9 m high onto the outer coast of Humboldt Bay, and the North Spit tide gauge records California’s fastest relative sea-level rise, about 5 mm a year, as the land subsides."
    }
   },
   "localContrast": [
@@ -299,7 +297,7 @@
     "label": "Bird the Humboldt Bay National Wildlife Refuge",
     "kind": "wildlife",
     "season": "winter",
-    "note": "Run by the U.S. Fish and Wildlife Service; the Shorebird Loop Trail starts at the Salmon Creek Unit south of the city, and in winter the bay feeds and shelters more than 100,000 birds."
+    "note": "Run by the U.S. Fish and Wildlife Service; the Shorebird Loop Trail starts at the refuge’s Salmon Creek Unit, off US 101, and in winter the bay feeds and shelters more than 100,000 birds."
    },
    {
     "label": "Visit the Sequoia Park Zoo",
@@ -342,7 +340,7 @@
    "autumn": "September afternoons, near 18 °C, are as warm as August’s, and the station’s record high of 30.6 °C was set on autumn days in 1993, 2017 and 2020. Rain returns in October, about 70 mm, and builds to about 150 mm in November as the Pacific storm season resumes."
   },
   "travelerFit": "Visitors come for Old Town’s Victorian streets and the Carson Mansion, birding on the Humboldt Bay National Wildlife Refuge, the Sequoia Park Zoo’s redwood Sky Walk and Fort Humboldt, and as a base for the redwood parks and for the Lost Coast beyond Ferndale.",
-  "residentFit": "It suits heat-averse households, cool-season gardeners, birders and anglers, and people who want a small regional city with a hospital, a community college and a university next door in Arcata, provided they accept grey summers, isolation and coastal hazards.",
+  "residentFit": "It suits heat-averse households, cool-season gardeners, birders and anglers, and people who want a small regional city with a hospital, a community college, and a university in Arcata, about 10 km northeast, provided they accept grey summers, isolation and coastal hazards.",
   "texture": "The cold ocean that keeps Eureka cool lies over the south end of the Cascadia subduction zone. Strong earthquakes recur, as in December 2022, tsunami maps cover the bay shore, and the land around the bay is sinking, so local sea level rises faster than anywhere else in California."
  },
  "profile": {
@@ -356,7 +354,7 @@
     "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Eureka WFO Woodley Island, CA (USW00024213), monthly normals",
     "kind": "noaa",
     "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00024213&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL&includeStationName=true",
-    "note": "August normal maximum 64.0 °F (17.8 °C), December normal minimum 40.0 °F (4.4 °C), annual precipitation about 1,026 mm."
+    "note": "August normal maximum 64.0 °F (17.8 °C), December normal minimum 40.0 °F (4.4 °C), annual precipitation 40.40 in (about 1,026 mm), snowfall normal 0.0; about 7.7 nights a year at or below 0 °C (annual normals)."
    },
    {
     "label": "Wikipedia — Eureka, California (history, NOAA climate table with extremes since 1886, 2020 census)",
@@ -386,7 +384,7 @@
     "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
    },
    {
-    "label": "UC Berkeley News — summer fog decline in the redwood region (2010, search result)",
+    "label": "UC Berkeley News — summer fog decline in the redwood region; fog records from the Arcata and Monterey airports; summer inversion (2010, search result)",
     "kind": "academic",
     "url": "https://news.berkeley.edu/2010/02/16/fog_redwoods/"
    },
@@ -394,11 +392,6 @@
     "label": "Scientific American — fog that nourishes California redwoods is declining (2010, search result)",
     "kind": "other",
     "url": "https://www.scientificamerican.com/article/fog-that-nourishes-california-redwoods-declining/"
-   },
-   {
-    "label": "California Geological Survey — new tsunami hazard maps for Humboldt County (2020, search result)",
-    "kind": "other",
-    "url": "https://conservation.ca.gov/index/Pages/News/CGS-Issues-New-Tsunami-Maps-for-Humboldt-County.aspx"
    },
    {
     "label": "OEHHA — Indicators of Climate Change in California, sea level rise (search result)",
@@ -481,17 +474,7 @@
     "url": "https://ucanr.edu/sites/hdnmastergardeners/Resources_for_Home_Gardeners/Fruit_Trees_Berries_and_Grapes/Pomes/"
    },
    {
-    "label": "UC Master Gardeners — The Coastal Gardener, chill hours on the North Coast (search result)",
-    "kind": "other",
-    "url": "https://ucanr.edu/node/107840"
-   },
-   {
-    "label": "Lost Coast Outpost — North Coast air district smoke forecast, 11 September 2020 (search result)",
-    "kind": "other",
-    "url": "https://lostcoastoutpost.com/2020/sep/11/todays-air-quality-unhealthy-very-unhealthy-throug"
-   },
-   {
-    "label": "Lost Coast Outpost — hazardous smoke for Hoopa and Willow Creek, 30 September 2020 (search result)",
+    "label": "Lost Coast Outpost — air quality alert, hazardous for Hoopa and Willow Creek, 30 September 2020 (search result)",
     "kind": "other",
     "url": "https://lostcoastoutpost.com/2020/sep/30/smoke-report-air-will-be-hazardous-health-hoopa-an"
    },
@@ -499,11 +482,6 @@
     "label": "Caltrans News — storm crews and December 2025 flooding on US 101 (search result)",
     "kind": "other",
     "url": "https://dot.ca.gov/ctnews/archive/2026-03/news/90-crew"
-   },
-   {
-    "label": "Lost Coast Outpost — US 101 closed at Last Chance Grade, February 2021 (search result)",
-    "kind": "other",
-    "url": "https://lostcoastoutpost.com/2021/feb/14/highway-101-remains-closed-last-chance-grade-due-s"
    },
    {
     "label": "Wikipedia — Christmas flood of 1964 (search result)",
@@ -539,12 +517,54 @@
     "label": "Wikimedia Commons — File:Samoa Beach near Eureka, California.jpg (CC BY-SA 4.0, Frank Schulenburg)",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:Samoa_Beach_near_Eureka,_California.jpg"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Eureka WFO Woodley Island, annual normals (snowfall, nights at or below freezing)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00024213&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMIN-AVGNDS-LSTH032,ANN-TMAX-NORMAL&includeStationName=true",
+    "note": "Annual precipitation 40.40 in (about 1,026 mm); snowfall 0.0; 7.7 days with a minimum at or below 0 °C."
+   },
+   {
+    "label": "California Geological Survey — new tsunami maps for the North Coast (March 2021, search result)",
+    "kind": "other",
+    "url": "https://www.conservation.ca.gov/index/Pages/News/CGS-Issues-New-Tsunami-Maps-North-Coast.aspx",
+    "note": "Surges up to 30 ft (about 9 m) high along the outer coast of Humboldt Bay and the Eureka area."
+   },
+   {
+    "label": "California Geological Survey — tsunami maps for Humboldt County (August 2020, search result)",
+    "kind": "other",
+    "url": "https://conservation.ca.gov/index/Pages/News/CGS-Issues-New-Tsunami-Maps-for-Humboldt-County.aspx"
+   },
+   {
+    "label": "North Coast Unified Air Quality Management District — advisory for 29 September 2020 (search result)",
+    "kind": "other",
+    "url": "https://p.northcoastjournal.com/media/pdf/ncuaqmd_advisory_for_9-29-20.pdf"
+   },
+   {
+    "label": "Wikipedia — Last Chance Grade",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Last_Chance_Grade"
+   },
+   {
+    "label": "Caltrans District 1 — tunnel alternative selected for Last Chance Grade (June 2024, search result)",
+    "kind": "other",
+    "url": "https://dot.ca.gov/caltrans-near-me/district-1/d1-news/d1-news-release-2024-06-13"
+   },
+   {
+    "label": "Kinetic Grand Championship — spectators’ guide (search result)",
+    "kind": "other",
+    "url": "https://www.kineticgrandchampionship.com/spectators"
+   },
+   {
+    "label": "PlantMaps — Eureka, California climate data (USDA zone 9b; search result)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/california/eureka/climate-data"
    }
   ],
   "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025 with temperature corrected to the Eureka WFO Woodley Island station (GHCN-Daily USW00024213, 0.9 km away, 35 overlapping years), because the raw grid ran summer afternoons warm on this fog coast. The corrected monthly highs and lows sit within about 0.6 °C of the station’s 1991–2020 normals, while the grid’s precipitation, about 1,120 mm a year, runs about 9% above the station normal of about 1,026 mm. Sunshine is the station’s 1961–1990 figure. How the marine layer is held against the hills is the editor’s inference from terrain; hazard levels, scores, the soil pH span and water holding are editorial estimates.",
   "climateChange": {
    "outlook2050": "EPA notes that all of California is warming and that heat waves are becoming more common; on Eureka’s own record the change is small so far, with summer afternoons about 0.1 °C warmer in 1996–2025 than in 1991–2020. The sharper local change is the sea: the North Spit gauge already shows California’s fastest relative rise, about 5 mm a year, because the land is subsiding.",
-   "outlook2100": "EPA expects seas about 0.3–1.2 m higher along California within the next century, and Humboldt Bay’s subsidence adds to that; only about a tenth of the bay’s historic tidal marsh remains, much of the rest diked farmland and roadbed that rising water would test. Researchers have tied a past decline in summer fog to a weakening coast-to-interior temperature contrast; whether that continues is uncertain.",
+   "outlook2100": "EPA expects seas about 0.3–1.2 m higher along California within the next century, and Humboldt Bay’s subsidence adds to that; only about a tenth of the bay’s historic intertidal marsh remains, and much of its shore is held by levees that rising water would test. Researchers have tied a past decline in summer fog to a weakening coast-to-interior temperature contrast; whether that continues is uncertain.",
    "keyShifts": [
     {
      "variable": "Relative sea level on Humboldt Bay",
@@ -554,7 +574,7 @@
     {
      "variable": "Summer fog frequency",
      "direction": "down",
-     "note": "Johnstone and Dawson estimated roughly a 30% decline in northern California coastal fog since 1951; the future trend is uncertain."
+     "note": "Johnstone and Dawson reported roughly a 30% decline in summer coastal fog over six decades of airport records; the future trend is uncertain."
     },
     {
      "variable": "Wildfire smoke from inland fires",
@@ -583,15 +603,15 @@
     "title": "Fog water for the redwoods",
     "paragraphs": [
      "Summer is almost rainless, with about 26 mm for the season in the atlas record, yet the coast redwood forest does not dry out the way inland woods do. Fog lowers temperatures, raises humidity and wets the leaves, and some of it drips to the forest floor. Forest Service-published research found that 80 percent of the redwood forest species studied can take up fog water through their leaves.",
-     "That subsidy may be shrinking. Johnstone and Dawson, working from northern California records back to 1951, estimated roughly a 30 percent decline in coastal fog and linked it to a weaker temperature contrast between coast and interior. Dawson suggested mature coastal redwoods are unlikely to die outright, but that fewer young trees might establish; Eureka has no long fog record of its own to test this."
+     "That subsidy may be shrinking. Johnstone and Dawson, using fog records kept since the 1950s at the Arcata and Monterey airports, reported roughly a 30 percent decline in coastal fog over six decades and linked it to a weaker temperature contrast between coast and interior. Dawson suggested mature coastal redwoods are unlikely to die outright, but that fewer young trees might establish."
     ]
    },
    {
     "id": "eureka-humboldt-bay-slr",
     "title": "A sinking bay on the Cascadia margin",
     "paragraphs": [
-     "Humboldt Bay is a drowned river valley at the south end of the Cascadia subduction zone, and buried salt-marsh layers in its sediments show the land dropping during past great earthquakes. Strong shaking recurs: a magnitude 7.2 earthquake struck offshore in 1980, a 6.5 in January 2010 broke shop windows in Eureka, and a 6.4 centred near Ferndale struck in December 2022.",
-     "The slow version of the same process is visible at the tide gauge. Relative sea level at the North Spit rises about 5 mm a year, the fastest in California, while Crescent City, to the north, has seen sea level fall as its land rises. About 90 percent of the bay’s historic tidal marsh has been diked or filled, and the California Geological Survey’s 2020 maps show where a Cascadia tsunami could send surges up to about 9 m high onto the outer coast."
+     "Humboldt Bay is a drowned river valley at the south end of the Cascadia subduction zone, and buried salt-marsh layers in its sediments show the land dropping during past great earthquakes. Strong shaking recurs: a magnitude 7.2 earthquake, the largest recorded in the area, struck in November 1980, a 6.5 in January 2010 broke shop windows in Eureka, and a 6.4 centred near Ferndale struck in December 2022.",
+     "The slow version of the same process is visible at the tide gauge. Relative sea level at the North Spit rises about 5 mm a year, the fastest in California, while Crescent City, to the north, has seen sea level fall as its land rises. Only about 10 percent of the bay’s historic intertidal marsh remains, the rest lost to levees, pasture and railroad fill. The California Geological Survey mapped Humboldt County’s tsunami hazard areas in 2020, and in 2021 said a Cascadia tsunami could send surges up to about 9 m high onto the outer coast of the bay."
     ]
    }
   ]
@@ -600,402 +620,913 @@
   "why": "Eureka’s even climate starts at sea. Northwesterly winds along the coast push surface water offshore, and cold water from below rises to replace it, so the sea off Eureka averages only about 14 °C in July. Air crossing that water arrives cool and nearly saturated, building the marine layer and the fog that drifts over Humboldt Bay through the dry season. Researchers link the fog to the contrast with the hot interior; in the editor’s reading, the hills of the Coast Ranges help hold the chilled air along the shore. The result is a city where the warmest month averages only about 6 °C more than the coldest.",
   "immersive": "In summer, stratus often hangs over Humboldt Bay well into the day, and Old Town’s Victorian rooflines and the old mill waterfront sit under the same grey lid. The water just offshore averages about 14 °C in July, and the wind comes in off it, so a summer afternoon here rarely feels like the California of postcards. Winter is the rain season rather than a freeze, with frost on only a handful of nights. The same steady cool is why local gardeners grow tomatoes under glass and why rhododendrons, not palms, are the city’s festival flower.",
   "history": [
-   "The Wiyot call the place where Eureka stands Jaroujiji, “where you sit and rest,” and Humboldt Bay Wigi. Their homeland ran from the Little River to Bear River Ridge and around the whole bay, and excavations on Tuluwat Island, in the bay off the city, show habitation from about 900 CE. Outsiders missed the bay for centuries, because its narrow entrance hides behind sandbars and fog. Hunters from the ship O’Cain, sailing for the Russian-American Company, found it in 1806, and nothing came of it. On 20 December 1849 David Buck, of an overland party led by Josiah Gregg from the Trinity River mines, found it again; ships crossed the bar in April 1850, and Eureka was founded on 13 May 1850.",
-   "Gold drew the first settlers, but timber kept them. By 1854 seven of the nine mills on Humboldt Bay stood in Eureka, and in 1853 alone 143 ships loaded with lumber crossed the bar, twelve of them wrecking there. Logging railroads fed the mills of the region into the city’s wharves; the Northwestern Pacific Railroad arrived in 1914 and the Redwood Highway was finished by 1922. Fishing grew alongside, with landings peaking in 1981, and the bay now produces more than half of California’s farmed oysters. After the Second World War timber and fishing declined, and tourism, health care and services now provide most jobs.",
-   "Settlement came at a terrible cost to the Wiyot. On 26 February 1860, during the World Renewal Ceremony on Tuluwat, settlers crossed the bay and killed between 80 and 250 people, mostly women, children and elders, with hatchets, clubs and knives; other Wiyot villages were attacked the same week. In Union, now Arcata, the young editor Bret Harte condemned the killings and soon had to leave under threat, and the killers were never prosecuted. In 1885 a mob of about 600 drove all 480 Chinese residents out of the city. Fort Humboldt, garrisoned from 1853, held Captain Ulysses S. Grant for five months in 1854, the year he resigned from the army. In 2019 the city deeded its remaining land on Tuluwat to the Wiyot Tribe."
+   "The Wiyot call the place where Eureka stands Jaroujiji, “where you sit and rest,” and Humboldt Bay Wigi. Their homeland ran from the Little River to Bear River Ridge and around the whole bay, and excavations on Tuluwat Island, in the bay off the city, show habitation from about 900 CE. Outsiders missed the bay for centuries, because its narrow entrance hides behind sandbars and fog. Otter hunters from the Boston ship O’Cain, under contract to the Russian-American Company, found it in 1806, and nothing came of it. On 20 December 1849 David Buck, of an overland party led by Josiah Gregg from the Trinity River mines, found it again; the schooner Laura Virginia crossed the bar into the bay on 14 April 1850, and Eureka was founded on 13 May 1850.",
+   "Gold drew the first settlers, but timber kept them. By 1854 seven of the nine mills on Humboldt Bay stood in Eureka, and in 1853 alone 143 ships loaded with lumber crossed the bar, twelve of them wrecking there. Logging railroads fed the mills of the region into the city’s wharves; the Northwestern Pacific Railroad arrived in 1914 and the Redwood Highway was finished by 1922. Fishing grew alongside, with landings peaking in 1981, and the bay now produces more than half of California’s farmed oysters. After the Second World War timber and fishing declined; today tourism and timber remain major industries, while health care and services provide the most jobs.",
+   "Settlement came at a terrible cost to the Wiyot. On 26 February 1860, during the World Renewal Ceremony on Tuluwat, settlers crossed the bay and killed between 80 and 250 people, mostly women, children and elders, with hatchets, clubs and knives; other Wiyot villages were attacked the same week. In Union, now Arcata, Bret Harte condemned the killings in the town’s newspaper and soon had to leave under threat, and the killers were never prosecuted. In 1885 a mob of about 600 drove all 480 Chinese residents out of the city. Fort Humboldt, garrisoned from 1853, held Captain Ulysses S. Grant for five months in 1854, the year he resigned from the army. In 2019 the city deeded its remaining land on Tuluwat to the Wiyot Tribe."
   ],
   "deepTitle": "Bar, bay and island",
   "deep": [
    "The Gregg party left Rich Bar on the Trinity River on 5 November 1849 with ten days’ rations, having been told the sea was eight days away. Their food was gone by 13 November, and in the redwoods, where fallen timber had to be chopped through, they made only about 3 km a day. When Gregg stopped at a river mouth to fix its latitude, the others left without him, and the river was named the Mad for his temper. The party later split in two, and Gregg died on the way south in February 1850, reportedly of starvation; his papers and specimens were lost.",
    "The bar that hid the bay also punished those who used it. Eighty-one people drowned crossing it between 1853 and 1880, and ships could wait weeks in port for a safe passage. Jetties begun from the South Spit in 1889 have been rebuilt after storm damage again and again, and in 1971 and 1984 they were armoured with 38-tonne concrete dolosse cast on the spit; one of the 1972 batch never went to sea and now stands in Madaket Plaza.",
    "Robert Gunther, who acquired Tuluwat three days before the massacre, diked it and ran dairy cattle there for nearly 40 years, and a later shipyard left contamination. In 1998 the Wiyot began raising money to buy the island back so they could again hold the World Renewal Ceremony there. They bought about 0.6 ha in 2000, the city returned a larger part in 2004, the shipyard clean-up was certified complete in 2014, and on 21 October 2019 the city deeded the rest of its land, a return believed to be the first by an American city made without conditions.",
-   "William Carson, a woodsman from New Brunswick, felled the first tree cut commercially on Humboldt Bay in November 1850 and in 1863 founded the Dolbeer and Carson Lumber Company; his partner John Dolbeer invented the steam donkey engine in 1881. The San Francisco firm Newsom and Newsom built Carson’s house from 1884 to 1886, mixing Queen Anne, Eastlake, Italianate and Stick styles. A private club has owned it since 1950, and its silhouette has been copied as far away as the train-station clock tower at Disneyland."
+   "William Carson, a woodsman from New Brunswick, felled, with Jerry Whitmore, the first tree cut commercially on Humboldt Bay in November 1850 and in 1863 founded the Dolbeer and Carson Lumber Company; his partner John Dolbeer invented the steam donkey engine in 1881. The San Francisco firm Newsom and Newsom built Carson’s house from 1884 to 1886, mixing Queen Anne, Eastlake, Italianate and Stick styles. A private club has owned it since 1950, and its silhouette has been copied as far away as the train-station clock tower at Disneyland."
   ]
  },
  "hero": {
   "file": "Samoa Beach near Eureka, California.jpg",
-  "alt": "Samoa Beach on the ocean side of the Samoa Peninsula, across Humboldt Bay from Eureka, photographed in August 2020"
+  "alt": "Samoa Beach on the ocean side of the Samoa Peninsula near Eureka, California, photographed in August 2020"
  },
- "draftSources": [
-  {
-   "field": "place.elevationM",
-   "claim": "Eureka elevation 39 ft (12 m), GNIS feature 277605",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Humboldt Bay is the only deep-water bay between San Francisco Bay and Coos Bay, Oregon",
-   "url": "https://en.wikipedia.org/wiki/Humboldt_Bay"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Coast range hills behind Eureka quickly exceed 2,000 ft (610 m)",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "place.biome",
-   "claim": "City encroaches eastward into redwood and Douglas-fir second-growth forest",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "place.biome",
-   "claim": "More than 5,000 acres of eelgrass habitat in Humboldt Bay; tidal marsh",
-   "url": "https://en.wikipedia.org/wiki/Humboldt_Bay"
-  },
-  {
-   "field": "place.summaryShort",
-   "claim": "Record high 87 °F (30.6 °C), extremes 1886–present at Woodley Island",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "Northwesterly winds drive Ekman transport and upwelling, producing coastal fog; July SST at Eureka 57 °F (14 °C) vs 73 °F (23 °C) at New York",
-   "url": "https://en.wikipedia.org/wiki/California_Current"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "Fog decline linked to weaker coast-inland temperature gradient and summer temperature inversion",
-   "url": "https://news.berkeley.edu/2010/02/16/fog_redwoods/"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Willow Creek July normal maximum 95.2 °F (35.1 °C), 1981–2010",
-   "url": "https://en.wikipedia.org/wiki/Willow_Creek,_California"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Humboldt Bay has the highest rate of sea-level rise in California",
-   "url": "https://journal.wildlife.ca.gov/2022/11/22/sea-level-rise-vulnerability-assessment-for-state-wildlife-areas-surrounding-humboldt-bay-northern-california/"
-  },
-  {
-   "field": "place.growability.hardinessZone",
-   "claim": "2023 USDA map shades Eureka 9b",
-   "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png"
-  },
-  {
-   "field": "place.soil",
-   "claim": "Arcata series: very deep, well-drained soils in marine deposits; strongly to moderately acid",
-   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/A/ARCATA.html"
-  },
-  {
-   "field": "place.soil",
-   "claim": "Hookton series: very deep, somewhat poorly drained soils in alluvium",
-   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HOOKTON.html"
-  },
-  {
-   "field": "place.growability",
-   "claim": "Tomatoes and peppers difficult except in a greenhouse; cool-season crops best at 55–75 °F; some crops year-round; coastal calendar from The Humboldt Kitchen Gardener",
-   "url": "https://ucanr.edu/site/uc-master-gardeners-humboldt-del-norte-counties/edible-gardens"
-  },
-  {
-   "field": "place.growability.orchard",
-   "claim": "Apples: most varieties 500–1,000 chill hours, low-chill 300–600; fog and dew cause russetting; cross-pollination needed",
-   "url": "https://ucanr.edu/sites/hdnmastergardeners/Resources_for_Home_Gardeners/Fruit_Trees_Berries_and_Grapes/Pomes/"
-  },
-  {
-   "field": "place.growability.orchard",
-   "claim": "Humboldt Bay has roughly 400–600 chill hours; Arctic nectarines likely successes, Arctic Queen fruits in the Arcata Bottoms; damp climate favours fungal disease",
-   "url": "https://ucanr.edu/node/107840"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Rhododendron Festival in April; rhododendrons in Sequoia Park",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "place.risks.wildfire",
-   "claim": "EPA: higher temperatures and drought likely to increase severity, frequency and extent of wildfires",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
-  },
-  {
-   "field": "place.risks.flood",
-   "claim": "Greatest 24-hour precipitation 6.79 in (172.5 mm) on 27 December 2002",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "place.risks.flood",
-   "claim": "Christmas flood of 1964 caused about $100 million damage in Humboldt County",
-   "url": "https://en.wikipedia.org/wiki/Christmas_flood_of_1964"
-  },
-  {
-   "field": "place.risks.flood",
-   "claim": "December 2025 flooding on US 101 near College of the Redwoods south of Eureka",
-   "url": "https://dot.ca.gov/ctnews/archive/2026-03/news/90-crew"
-  },
-  {
-   "field": "place.risks.drought",
-   "claim": "Eureka supplied by Humboldt Bay Municipal Water District; region historically has a significant surplus of water",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "place.risks.extremeHeat",
-   "claim": "Record high 87 °F (30.6 °C) on 26 Oct 1993, 2 Sep 2017 and 28 Sep 2020",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "place.risks.extremeCold",
-   "claim": "Never an ice day; record low 20 °F (−6.7 °C) on 14 January 1888",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "place.risks.smoke",
-   "claim": "NCUAQMD expected unhealthy conditions in Eureka (Rio Dell to Trinidad), 11 September 2020",
-   "url": "https://lostcoastoutpost.com/2020/sep/11/todays-air-quality-unhealthy-very-unhealthy-throug"
-  },
-  {
-   "field": "place.risks.smoke",
-   "claim": "Air quality alert, hazardous, for Hoopa and Willow Creek, 30 September 2020",
-   "url": "https://lostcoastoutpost.com/2020/sep/30/smoke-report-air-will-be-hazardous-health-hoopa-an"
-  },
-  {
-   "field": "place.risks.storm",
-   "claim": "Jetties rebuilt after storm damage in 1911, 1927, 1932, 1939, 1950, 1957, 1963, 1971, 1988 and 1995; 1886 storms nearly destroyed the Harbor Light",
-   "url": "https://en.wikipedia.org/wiki/Humboldt_Bay"
-  },
-  {
-   "field": "place.risks.landslide",
-   "claim": "US 101 closed at Last Chance Grade by an active slide, February 2021",
-   "url": "https://lostcoastoutpost.com/2021/feb/14/highway-101-remains-closed-last-chance-grade-due-s"
-  },
-  {
-   "field": "place.risks.landslide",
-   "claim": "Caltrans plans a tunnel at Last Chance Grade on US 101 between Eureka and Crescent City",
-   "url": "https://www.planetizen.com/node/135672"
-  },
-  {
-   "field": "place.risks.coastal",
-   "claim": "Cascadia event could send surges up to 30 ft high onto the outer coast of Humboldt Bay and the Eureka area",
-   "url": "https://conservation.ca.gov/index/Pages/News/CGS-Issues-New-Tsunami-Maps-for-Humboldt-County.aspx"
-  },
-  {
-   "field": "place.risks.coastal",
-   "claim": "Relative sea level rising fastest at Eureka's North Spit, 5.0 mm/year",
-   "url": "https://oehha.ca.gov/sites/default/files/media/2026-09/03_SeaLevelRise.pdf"
-  },
-  {
-   "field": "place.risks.coastal",
-   "claim": "Eureka near the southern end of the Cascadia subduction zone",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "place.nearbyContrasts",
-   "claim": "Kneeland Airport on a ridge at over 2,700 ft (820 m), used as alternate when low airports are fogged",
-   "url": "https://en.wikipedia.org/wiki/Kneeland_Airport"
-  },
-  {
-   "field": "place.nearbyContrasts",
-   "claim": "Willow Creek climate classed hot-summer Mediterranean (Csa)",
-   "url": "https://en.wikipedia.org/wiki/Willow_Creek,_California"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Eureka population 26,512 (2020); largest coastal city between San Francisco and Portland; entire city a state historic landmark",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Arcata 18,857 (2020), founded as Union in 1850, home of Cal Poly Humboldt",
-   "url": "https://en.wikipedia.org/wiki/Arcata,_California"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "McKinleyville 16,262 (2020); Arcata–Eureka Airport sited to test landings in heavy fog",
-   "url": "https://en.wikipedia.org/wiki/McKinleyville,_California"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Fortuna 12,516 (2020), on the Eel River, mill origins, known for vegetables, berries and fruit",
-   "url": "https://en.wikipedia.org/wiki/Fortuna,_California"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Ferndale 1,398 (2020), Victorian storefronts, northern gateway to the Lost Coast",
-   "url": "https://en.wikipedia.org/wiki/Ferndale,_California"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Samoa 229 (2020); Samoa Cookhouse preserved",
-   "url": "https://en.wikipedia.org/wiki/Samoa,_California"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Wiyot Tribe located in Loleta, Table Bluff reservation",
-   "url": "https://en.wikipedia.org/wiki/Humboldt_Bay"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Old Town historic district of over 150 buildings; Carson Mansion private club not open to public",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Carson Mansion built 1884–1886, owned by the Ingomar Club, not open to the public",
-   "url": "https://en.wikipedia.org/wiki/Carson_Mansion"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Hikshari' Trail paved walking and bike path with art installations",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Humboldt Bay NWR Salmon Creek Unit and Shorebird Loop Trail",
-   "url": "https://www.fws.gov/refuge/humboldt-bay"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "More than 100,000 birds use the bay in winter",
-   "url": "https://en.wikipedia.org/wiki/Humboldt_Bay"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Sequoia Park Zoo is California's oldest zoo, 67 acres of second-growth redwood, Sky Walk",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Fort Humboldt SHP displays fort 1853–1870, logging equipment, functional steam donkey",
-   "url": "https://en.wikipedia.org/wiki/Fort_Humboldt_State_Historic_Park"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Clarke Historical Museum basketry collection",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Kinetic sculpture race in May; first of three days ends in Old Town",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Samoa Beach on the ocean side of the Samoa Peninsula near Eureka",
-   "url": "https://commons.wikimedia.org/wiki/File:Samoa_Beach_near_Eureka,_California.jpg"
-  },
-  {
-   "field": "place.liveSignals",
-   "claim": "US 101: 283 miles (455 km) north of San Francisco",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "place.liveSignals",
-   "claim": "Arcata-Eureka Airport in McKinleyville; United to SF, LA, Denver; Alaska and Breeze starting 2026; Amtrak Thruway to Martinez; St. Joseph Hospital largest acute-care hospital north of the Bay Area on the coast",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "experience.seasons.winter",
-   "claim": "Snowfall normal 0.0 in at Woodley Island (1991–2020)",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "experience.seasons.spring",
-   "claim": "Rhododendron Festival in April; Kinetic sculpture race in May",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "experience.residentFit",
-   "claim": "College of the Redwoods and St. Joseph Hospital in Eureka; Cal Poly Humboldt in Arcata",
-   "url": "https://en.wikipedia.org/wiki/Arcata,_California"
-  },
-  {
-   "field": "experience.texture",
-   "claim": "Ferndale earthquake M6.4 on 20 December 2022",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "80 percent of redwood forest species studied capable of foliar fog uptake; fog drip",
-   "url": "https://www.fs.usda.gov/psw/publications/documents/psw_gtr238/psw_gtr238_273.pdf"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Fog estimated to decline roughly 30% since 1951; mature redwoods unlikely to die but less recruitment",
-   "url": "https://www.scientificamerican.com/article/fog-that-nourishes-california-redwoods-declining/"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Earthquakes M7.2 in 1980 and 6.5 in January 2010 offshore; broken shop windows",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Humboldt Bay a drowned river valley; buried salt marsh deposits show subsidence during subduction earthquakes; only about 10% of historic intertidal marsh remains",
-   "url": "https://en.wikipedia.org/wiki/Humboldt_Bay"
-  },
-  {
-   "field": "profile.climateChange",
-   "claim": "EPA: sea level likely to rise one to four feet in the next century; heat waves more common; all of California warming",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
-  },
-  {
-   "field": "profile.climateChange",
-   "claim": "Crescent City relative sea level declined due to uplift",
-   "url": "https://oehha.ca.gov/sites/default/files/media/2026-09/03_SeaLevelRise.pdf"
-  },
-  {
-   "field": "history.history",
-   "claim": "Wiyot name Jaroujiji for Eureka; homeland Little River to Bear River Ridge; founded 13 May 1850",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "history.history",
-   "claim": "Wiyot name for Humboldt Bay is Wigi; O'Cain hunters found the bay in 1806; Buck rediscovered it 20 December 1849; Laura Virginia entered April 1850; 143 lumber ships in 1853, 12 wrecked",
-   "url": "https://en.wikipedia.org/wiki/Humboldt_Bay"
-  },
-  {
-   "field": "history.history",
-   "claim": "Habitation on Tuluwat since around 900 CE",
-   "url": "https://en.wikipedia.org/wiki/Tuluwat_Island"
-  },
-  {
-   "field": "history.history",
-   "claim": "Seven of nine mills in Eureka by 1854; Northwestern Pacific 1914; Redwood Highway 1922; landings peak 1981; post-war decline; Chinese expulsion 1885 of 480 residents by 600 vigilantes; perpetrators never faced legal consequences",
-   "url": "https://en.wikipedia.org/wiki/Eureka,_California"
-  },
-  {
-   "field": "history.history",
-   "claim": "Massacre 26 February 1860 during World Renewal Ceremony, 80 to 250 killed with hatchets, clubs and knives; Bret Harte editorial and departure",
-   "url": "https://en.wikipedia.org/wiki/1860_Wiyot_massacre"
-  },
-  {
-   "field": "history.history",
-   "claim": "Grant at Fort Humboldt for five months in 1854; fort established 30 January 1853",
-   "url": "https://en.wikipedia.org/wiki/Fort_Humboldt_State_Historic_Park"
-  },
-  {
-   "field": "history.history",
-   "claim": "Grant resigned from the army in 1854",
-   "url": "https://www.nps.gov/articles/000/grant-searches-for-a-civilian-career.htm"
-  },
-  {
-   "field": "history.history",
-   "claim": "City deeded remaining Tuluwat land to Wiyot Tribe on 21 October 2019",
-   "url": "https://en.wikipedia.org/wiki/Tuluwat_Island"
-  },
-  {
-   "field": "history.deep",
-   "claim": "Gregg party left Rich Bar 5 November 1849 with ten days' rations; food gone by 13 November; 2 miles a day in redwoods; Mad River named for his temper; party split; Gregg died February 1850; papers lost",
-   "url": "https://en.wikipedia.org/wiki/Josiah_Gregg"
-  },
-  {
-   "field": "history.deep",
-   "claim": "81 drowned crossing the bar 1853–1880; jetties begun 1889; dolosse 42 short tons added 1971 and 1984; one dolos moved to Madaket Plaza",
-   "url": "https://en.wikipedia.org/wiki/Humboldt_Bay"
-  },
-  {
-   "field": "history.deep",
-   "claim": "Gunther acquired island three days before massacre, dairy ~40 years; fundraising from 1998; 1.5 acres in 2000; 2004 return; cleanup certified 2014; 2019 deed; first municipal return without strings",
-   "url": "https://en.wikipedia.org/wiki/Tuluwat_Island"
-  },
-  {
-   "field": "history.deep",
-   "claim": "Carson felled first commercial tree November 1850; Dolbeer and Carson 1863; steam donkey 1881; Newsom and Newsom 1884–1886; Ingomar Club since 1950; Disneyland clock tower replica",
-   "url": "https://en.wikipedia.org/wiki/Carson_Mansion"
-  },
-  {
-   "field": "hero",
-   "claim": "Commons file: Samoa Beach on the ocean side of the Samoa Peninsula near Eureka, 22 August 2020, CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Samoa_Beach_near_Eureka,_California.jpg"
-  }
- ]
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryShort",
+    "claim": "August afternoons near 18 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC for August is 18.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January afternoons about 13 °C; about 1,120 mm a year; frost on about five nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan highC 13.2; annual precipMm 1121.1; frostDays 4.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 13 °C, nights near 5 °C, about 560 mm Dec–Feb, December about 220 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 13.1, meanLowC 5.2, precipMm 562.2; Dec precip 219",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Afternoons 13 °C in March to 16 °C in May; rain 160 mm in March to 40 mm in May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Mar high 13.4, May high 15.5; Mar precip 160, May 42.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 17–18 °C, nights near 11 °C, about 26 mm, July about 3 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 17.5, meanLowC 11.4, precipMm 26.2; Jul precip 3.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September afternoons near 18 °C; October about 70 mm, November about 150 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep high 17.9; Oct precip 69.9; Nov 149",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.why",
+    "claim": "Warmest month averages about 6 °C more than the coldest",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Aug mean (18.2+12.2)/2=15.2; Dec mean (13.0+5.0)/2=9.0",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Summer highs about 0.1 °C warmer in 1996–2025 than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "change since 1991–2020: jjaHighDeltaC is 0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Longest dry spell about 73 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longestDrySpellDays is 73.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "No days above 35 °C in the atlas record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual daysAbove35C is 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csb",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Driest summer month 3.4 mm vs wettest winter 219 mm; warmest month mean 15.2 °C; five months mean above 10 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csb (published)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "Eureka has a mild, temperate cool-summer mediterranean climate (Köppen climate classification: Csb).",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Mendocino]",
+    "claim": "Summer afternoons near 19 °C; about 1,130 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "mendocino-ca summer meanHighC 19.1; annual precipMm 1132",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Corrected highs and lows within about 0.6 °C of the station 1991–2020 normals; station precipitation about 1,026 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00024213&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL&includeStationName=true",
+    "quote": "Aug TMAX 64.0 °F, TMIN 53.0; Dec TMAX 54.7, TMIN 40.0; annual PRCP 40.40 in",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Station 1991–2020 snowfall normal is zero",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00024213&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMIN-AVGNDS-LSTH032,ANN-TMAX-NORMAL&includeStationName=true",
+    "quote": "EUREKA WFO WOODLEY ISLAND ANN-SNOW-NORMAL 0.0 (inches)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "About eight nights a year at or below freezing at the station",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00024213&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMIN-AVGNDS-LSTH032,ANN-TMAX-NORMAL&includeStationName=true",
+    "quote": "EUREKA WFO WOODLEY ISLAND ANN-TMIN-AVGNDS-LSTH032 7.7 (days)",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "12 m (39 ft), GNIS",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "Elevation[2] | 39 ft (12 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "40.802, −124.164",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "infobox map coordinates are -124.16361, 40.80194",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Station record high 30.6 °C, records since 1886",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "extremes 1886–present … only 87 °F (30.6 °C) on October 26, 1993, September 2, 2017, and September 28, 2020",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Never an ice day; record low −6.7 °C on 14 January 1888",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "Eureka has never recorded an ice day … 20 °F (−6.7 °C) on January 14, 1888",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Wettest day 172.5 mm on 27 December 2002",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "The greatest 24-hour precipitation was 6.79 in (172.5 mm) on December 27, 2002.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Humboldt Bay Municipal Water District; historic surplus",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "one of the few places in California that has historically enjoyed a significant surplus of water",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "City encroaches east into second-growth redwood and Douglas-fir",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "The city gently encroaches at least two miles (3.2 km) eastward into primarily Redwood and Douglas-fir second growth forests.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Eureka]",
+    "claim": "26,512 (2020); largest coastal city between SF and Portland; whole city a state historic landmark",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "At the 2020 census, the population of the city was 26,512 … The entire city is a state historic landmark",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "455 km north of San Francisco by US 101",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "U.S. Route 101 is 283 miles (455 km) north of San Francisco",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Arcata–Eureka Airport in McKinleyville; United to SF, LA, Denver; Alaska and Breeze from 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "primarily served by United Airlines, with Alaska Airlines and Breeze Airways starting services in 2026",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Amtrak Thruway bus to Martinez; St. Joseph Hospital largest acute-care hospital on the coast north of the Bay Area",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "St. Joseph Hospital, which is the largest medical acute care hospital north of the San Francisco Bay Area on the California Coast",
+    "via": "page"
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "College of the Redwoods; Cal Poly Humboldt in Arcata",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "Institutions of higher learning include the College of the Redwoods and California State Polytechnic University, Humboldt in Arcata.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Old Town]",
+    "claim": "National Register district of over 150 buildings; Carson Mansion at 2nd and M",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "The district is made up of over 150 buildings",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Hikshari’ Trail]",
+    "claim": "Paved walking and bike path with art installations",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "The Hikshari' Trail, also known as the Eureka Waterfront Trail, provides a paved walking and bike path … decorated with art installations",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Sequoia Park Zoo]",
+    "claim": "California’s oldest zoo, about 27 ha of second-growth redwood, Sky Walk",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "situated on more than 67 acres of mature second-growth redwood forest and includes a Sky Walk",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Clarke Museum]",
+    "claim": "Indigenous basketry collection in Old Town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "An extensive collection of intricate basketry of the area's indigenous groups exists in the Clarke Historical Museum in Old Town Eureka.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Rhododendron Festival in April; Kinetic race in May",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "Rhododendron Festival – April; Kinetic sculpture race – May",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Kinetic Grand Championship]",
+    "claim": "Three-day race; first day ends in Old Town Eureka",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "approaches the Old Town Eureka finish line, completing the first day of three",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Kinetic Grand Championship]",
+    "claim": "Event name Kinetic Grand Championship",
+    "verdict": "supported",
+    "sourceUrl": "https://www.kineticgrandchampionship.com/spectators",
+    "quote": "sculptures end day 1 at Halvorsen Park in Eureka",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[eureka-humboldt-bay-slr]",
+    "claim": "M7.2 in 1980; M6.5 January 2010 broke shop windows; M6.4 Ferndale December 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "On December 20, 2022, a magnitude 6.4 earthquake struck Ferndale … broken windows in shops … The largest recorded in the area was the 7.2 Mw event on November 8, 1980.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Wiyot name Jaroujiji, “where you sit and rest”; homeland Little River to Bear River Ridge; founded 13 May 1850",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "Jaroujiji (Wiyot for 'where you sit and rest') … from the Little River in the north to Bear River Ridge in the south",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Seven of nine mills in Eureka by 1854; NWP 1914; Redwood Highway 1922; landings peaked 1981",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "By 1854 … seven of nine mills processing timber … on Humboldt Bay were within Eureka.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Major industries tourism, timber, health care and services",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "major industries are tourism, timber (in value), and healthcare and services (in number of jobs)",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "1885: 600 vigilantes expelled all 480 Chinese residents",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "A group of 600 White vigilantes forcibly and permanently evicted all 480 Chinese residents",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Only deep-water bay between San Francisco Bay and Coos Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Humboldt_Bay",
+    "quote": "Humboldt Bay is the only deep-water bay between the San Francisco Bay and Coos Bay, Oregon.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Eelgrass habitat in Humboldt Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Humboldt_Bay",
+    "quote": "More than 5,000 acres (20 km2) are primarily eelgrass habitat",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Wigi; O’Cain 1806; rediscovery 20 December 1849; Laura Virginia 14 April 1850",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Humboldt_Bay",
+    "quote": "on April 14, 1850, he piloted the Laura Virginia into the bay",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "143 lumber ships crossed the bar in 1853, 12 wrecked",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Humboldt_Bay",
+    "quote": "by 1853 … 143 ships loaded with lumber for markets crossed the bar. Of those … 12 ships wrecked on the bar.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "81 drowned 1853–1880; jetties from 1889; dolosse 1971 and 1984; 1972 dolos in Madaket Plaza",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Humboldt_Bay",
+    "quote": "Eighty-one people drowned between 1853 and 1880 during bar crossings",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Jetties rebuilt ten times 1911–1995; 1886 storms nearly destroyed the Harbor Light",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Humboldt_Bay",
+    "quote": "rebuilding the jetties in 1911, 1927, 1932, 1939, 1950, 1957, 1963, 1971, 1988 and 1995 … fierce storms nearly destroyed the Harbor Light",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[eureka-humboldt-bay-slr]",
+    "claim": "Drowned river valley; buried salt marsh shows subsidence; about 10% of historic intertidal marsh remains",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Humboldt_Bay",
+    "quote": "of the 10,000 acres of historic intertidal marsh, only about 10% remains",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Humboldt Bay NWR]",
+    "claim": "More than 100,000 birds in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Humboldt_Bay",
+    "quote": "In the winter, the bay serves as a feeding and resting site for more than 100,000 birds.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "More than half of California’s farmed oysters",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Humboldt_Bay",
+    "quote": "producing more than half of all oysters farmed in California",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Wiyot Tribe]",
+    "claim": "Tribe located in Loleta, Table Bluff reservation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Humboldt_Bay",
+    "quote": "The Wiyot Tribe is located in Loleta, California. Tribal members reside on … the Table Bluff reservation",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Northwesterly winds, Ekman upwelling, fog; July SST 14 °C at Eureka vs 23 °C New York",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/California_Current",
+    "quote": "the average July SST at New York City at 40.7°N is 73 °F (23 °C), while at the same latitude in Eureka, CA is 57 °F (14 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Fog tied to coast–interior contrast and summer inversion",
+    "verdict": "supported",
+    "sourceUrl": "https://news.berkeley.edu/2010/02/16/fog_redwoods/",
+    "quote": "If the inversion is strong, its lower boundary … keeps a lid on the cool marine layer",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[eureka-redwood-fog-drip]",
+    "claim": "Fog records from Arcata and Monterey airports; Dawson: less recruitment",
+    "verdict": "supported",
+    "sourceUrl": "https://news.berkeley.edu/2010/02/16/fog_redwoods/",
+    "quote": "fog data collected beginning in the 1950s from two coastal airports – Monterey and Arcata",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[fog]",
+    "claim": "Roughly 30% decline over six decades",
+    "verdict": "supported",
+    "sourceUrl": "https://www.scientificamerican.com/article/fog-that-nourishes-california-redwoods-declining/",
+    "quote": "the region's fog has decreased by 30 percent in the past six decades",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[eureka-redwood-fog-drip]",
+    "claim": "80 percent of redwood forest species studied take up fog through leaves",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/psw/publications/documents/psw_gtr238/psw_gtr238_273.pdf",
+    "quote": "We found that 80 percent of the redwood forest species we studied exhibit foliar uptake.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "EPA: seas likely 0.3–1.2 m higher in the next century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Sea level is likely to rise between one and four feet in the next century.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "EPA: higher temperatures and drought likely to increase wildfire severity and frequency",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "All of California warming; heat waves more common",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "all of the state is becoming warmer. Heat waves are becoming more common",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "North Spit fastest relative sea-level rise in California, about 5 mm a year; Crescent City falling",
+    "verdict": "supported",
+    "sourceUrl": "https://oehha.ca.gov/sites/default/files/media/2026-09/03_SeaLevelRise.pdf",
+    "quote": "Relative sea levels are rising the fastest at Eureka's North Spit (5.0 mm/year)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Cascadia tsunami surges up to about 9 m on the outer coast of Humboldt Bay (2021)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.conservation.ca.gov/index/Pages/News/CGS-Issues-New-Tsunami-Maps-North-Coast.aspx",
+    "quote": "30 feet high along the outer coast of Humboldt Bay and the Eureka area",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Southern end of the Cascadia subduction zone",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka,_California",
+    "quote": "situated on the southern end the Cascadia subduction zone",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Christmas flood of 1964: $100 million damage in Humboldt County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Christmas_flood_of_1964",
+    "quote": "caused $100 million in damage in Humboldt County, California, alone",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "December 2025 flooding on US 101 near College of the Redwoods south of Eureka",
+    "verdict": "supported",
+    "sourceUrl": "https://dot.ca.gov/ctnews/archive/2026-03/news/90-crew",
+    "quote": "rising waters along U.S. Highway 101 near College of the Redwoods south of Eureka",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Last Chance Grade closed several days by a 2021 slide; 2024 tunnel choice",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Last_Chance_Grade",
+    "quote": "a 2021 landslide completely closed the route for several days … In 2024, Caltrans chose … a 6,000-foot tunnel",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Unhealthy forecast for Eureka 29 September 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://p.northcoastjournal.com/media/pdf/ncuaqmd_advisory_for_9-29-20.pdf",
+    "quote": "forecast unhealthy conditions in Eureka and unhealthy to very unhealthy conditions in Hoopa and Willow Creek",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Hazardous air alert for Hoopa and Willow Creek 30 September 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://lostcoastoutpost.com/2020/sep/30/smoke-report-air-will-be-hazardous-health-hoopa-an",
+    "quote": "issued an Air Quality Alert for both communities, with hazardous conditions forecast",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "9b on the 2023 USDA map",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png",
+    "quote": "Map image read by checker: Eureka dot in 9b (25 to 30 °F) shading; 10a patch on the coast to the south",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "9b (second source; also consistent with station annual minimum about −1.7 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/california/eureka/climate-data",
+    "quote": "places Eureka in USDA Plant Hardiness Zone 9b",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Arcata series: very deep, well drained, marine deposits, strongly to moderately acid",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/A/ARCATA.html",
+    "quote": "very deep well drained soils formed in marine deposits … strongly to moderately acid",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Hookton series: very deep, somewhat poorly drained, alluvium",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HOOKTON.html",
+    "quote": "very deep soils that are somewhat poorly drained and formed in mixed alluvium",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "Tomatoes/peppers difficult except in greenhouse; cool-season 55–75 °F; some crops year-round; calendar from The Humboldt Kitchen Gardener",
+    "verdict": "supported",
+    "sourceUrl": "https://ucanr.edu/site/uc-master-gardeners-humboldt-del-norte-counties/edible-gardens",
+    "quote": "cool-season vegetables do best when average temperatures run from 55 to 75°F",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Apples: most 500–1,000 chill hours, low-chill 300–600",
+    "verdict": "supported",
+    "sourceUrl": "https://ucanr.edu/sites/hdnmastergardeners/Resources_for_Home_Gardeners/Fruit_Trees_Berries_and_Grapes/Pomes/",
+    "quote": "500-1000 hours for most varieties and 300-600 hours for low-chill varieties",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts[Willow Creek]",
+    "claim": "July mean max 35.1 °C (1981–2010); Csa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Willow_Creek,_California",
+    "quote": "Mean daily maximum … 95.2 (35.1) [July] … Willow Creek has a hot-summer Mediterranean climate (Csa)",
+    "via": "page"
+   },
+   {
+    "field": "place.localContrast",
+    "claim": "Summer high delta about −16 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Willow_Creek,_California",
+    "quote": "Willow Creek Jun–Aug mean max 30.1, 35.1, 34.7 (mean 33.3) vs Eureka sheet 17.5",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext / nearbyContrasts[Kneeland]",
+    "claim": "Kneeland Airport on a ridge above 820 m; alternate when low airports fogged",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kneeland_Airport",
+    "quote": "Located on a mountain ridge at over 2,700 feet (820 m) … seek an alternate airport when nearby low-lying airports are under fog",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Habitation on Tuluwat from about 900 CE",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tuluwat_Island",
+    "quote": "showed evidence of habitation since around 900 CE",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Gunther three days before massacre, dairy ~40 years; 1998 fundraising; 0.6 ha in 2000; 2004; cleanup 2014; deed 21 Oct 2019; first without strings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tuluwat_Island",
+    "quote": "deeding it to the Wiyot Tribe on October 21, 2019 … first time a U.S. municipality has returned land … without strings attached",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "26 Feb 1860, 80–250 killed with hatchets, clubs and knives; Bret Harte; no prosecution",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1860_Wiyot_massacre",
+    "quote": "they used primarily handheld weapons: hatchets, clubs, and knives … no one was ever prosecuted",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Rich Bar 5 Nov 1849, ten days’ rations, food gone 13 Nov, 2 miles a day, Mad River, split, Gregg died Feb 1850, papers lost",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Josiah_Gregg",
+    "quote": "By November 13, the provisions were gone … averaged only about 2 miles (3.2 km) a day",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "David Buck found the bay 20 December 1849",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Josiah_Gregg",
+    "quote": "On December 20, 1849, David A. Buck was the first to discover what this party named \"Trinity Bay\"",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Grant at Fort Humboldt five months in 1854; fort from 1853",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Humboldt_State_Historic_Park",
+    "quote": "a young captain, Ulysses S. Grant, who was there for five months in 1854",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Fort Humboldt]",
+    "claim": "Displays on 1853–1870 post, logging equipment, working steam donkey; bluff",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Humboldt_State_Historic_Park",
+    "quote": "staffed from 1853 to 1870 … including a fully functional Steam Donkey engine",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Grant resigned from the army in 1854",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/000/grant-searches-for-a-civilian-career.htm",
+    "quote": "Upon resigning from the army in 1854 Ulysses made his way back",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Carson from New Brunswick; first commercial tree Nov 1850; Dolbeer and Carson 1863; steam donkey 1881; Newsom and Newsom 1884–86; club since 1950; Disneyland",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Carson_Mansion",
+    "quote": "In November 1850, Carson and Jerry Whitmore felled a tree, the first for commercial purposes on Humboldt Bay.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Carson Mansion]",
+    "claim": "Private club, not open to the public",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Carson_Mansion",
+    "quote": "The house and grounds are not open to the public.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Arcata]",
+    "claim": "18,857 (2020); founded as Union 1850; Cal Poly Humboldt",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arcata,_California",
+    "quote": "At the 2020 census, Arcata's population was 18,857. Arcata was first founded in 1850 as Union",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[McKinleyville]",
+    "claim": "16,262 (2020); airport sited to test fog landings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/McKinleyville,_California",
+    "quote": "The location of this airport was chosen to serve as an experimental field to test landing during heavy fog conditions.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Fortuna]",
+    "claim": "12,516 (2020); Eel River; redwood mill; vegetables, berries, fruit",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fortuna,_California",
+    "quote": "became known for its agricultural prowess in vegetable crops, berries and fruits",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Ferndale]",
+    "claim": "1,398 (2020); Victorian; Eel River plain; Lost Coast gateway",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ferndale,_California",
+    "quote": "Ferndale is the northern gateway to California's Lost Coast",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Samoa]",
+    "claim": "229 (2020); cookhouse preserved when mill modernised",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Samoa,_California",
+    "quote": "Some of the older worker housing was razed during construction of modern mill facilities, but the Samoa Cookhouse was preserved.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Humboldt Bay NWR]",
+    "claim": "Run by FWS; Salmon Creek Unit and Shorebird Loop Trail, off US 101",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/humboldt-bay",
+    "quote": "Salmon Creek Unit & Shorebird Loop Trail … Take Exit 696 off Highway 101",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Samoa Beach near Eureka, 22 August 2020, CC BY-SA 4.0, Frank Schulenburg",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samoa_Beach_near_Eureka,_California.jpg",
+    "quote": "Samoa Beach on the ocean side of the Samoa Peninsula near Eureka, California",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "the hills of the Coast Ranges quickly rise to an elevation of more than 600 m",
+    "now": "the ridges of the Coast Ranges climb to an elevation of more than 800 m at Kneeland, about 22 km east-southeast",
+    "why": "No source found for hills passing 600 m; the cited Eureka page does not say it. Kneeland Airport, on a ridge east-southeast of the city, is at 834 m (Wikipedia)."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "climb hills that quickly rise to an elevation of more than 600 m",
+    "now": "climb toward ridges that reach an elevation of more than 800 m at Kneeland",
+    "why": "Same unsupported 600 m figure; replaced with Kneeland Airport’s published 834 m."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Researchers tie that fog to the contrast with the hot interior and to a summer temperature inversion.",
+    "now": "Researchers studying coastal fog tie it to the temperature contrast between the coast and the hot interior and to the summer temperature inversion, which keeps a lid on the cool marine layer.",
+    "why": "Clarified what the Berkeley summary of Johnstone and Dawson says about the inversion."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Humboldt Bay winters give roughly 400–600 chill hours … low-chill stone fruit such as the ‘Arctic’ nectarines … plant two varieties … expect some fog russeting",
+    "now": "Master Gardener chill figures for apples only; local chill stated as unknown; low-chill choice marked as the editor’s reading",
+    "why": "The local chill range, Arctic nectarine, cross-pollination and russeting claims could not be confirmed."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "while cool-season crops thrive and some grow all year",
+    "now": "while cool-season crops do well and some grow all year",
+    "why": "Wording kept to what the Master Gardeners say."
+   },
+   {
+    "field": "place.risks.smoke",
+    "was": "During the 2020 fire season the North Coast air district forecast unhealthy air for Eureka on 11 September, while Hoopa and Willow Creek, inland, were put under a hazardous-air alert on 30 September.",
+    "now": "In the 2020 fire season the North Coast air district forecast unhealthy air for Eureka on 29 September and put Hoopa and Willow Creek, inland, under an air quality alert for hazardous air the next day.",
+    "why": "The 11 September forecast for Eureka could not be confirmed; the district’s 29 September advisory, found in search results, forecast unhealthy conditions in Eureka."
+   },
+   {
+    "field": "place.risks.storm",
+    "was": "storms in 1886 nearly destroyed the first harbour lighthouse",
+    "now": "fierce storms in 1886 nearly destroyed the Humboldt Harbor Light on the North Spit",
+    "why": "The source names the Humboldt Harbor Light; “first” was the writer’s addition."
+   },
+   {
+    "field": "place.risks.landslide",
+    "was": "was closed by an active slide at Last Chance Grade in February 2021, and Caltrans plans a tunnel there",
+    "now": "was closed for several days by a landslide at Last Chance Grade in 2021, and in 2024 Caltrans chose a tunnel to bypass the slide",
+    "why": "Wikipedia gives a 2021 closure of several days and the 2024 tunnel choice; the February date came only from a news URL that could not be opened."
+   },
+   {
+    "field": "place.risks.coastal",
+    "was": "the state geological survey says a great Cascadia earthquake could send",
+    "now": "the California Geological Survey said in 2021 that a great Cascadia earthquake could send",
+    "why": "The 9 m (30 ft) figure is from the survey’s March 2021 North Coast release, not the 2020 Humboldt County release the draft cited."
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "was": "Frost comes on about five nights a year in the atlas record;",
+    "now": "Frost comes on about five nights a year in the atlas record, and on about eight in the Woodley Island station’s 1991–2020 normals;",
+    "why": "Added the station normal (7.7 nights at or below 0 °C) so readers see both figures."
+   },
+   {
+    "field": "place.thingsToDo[Humboldt Bay NWR]",
+    "was": "the Shorebird Loop Trail starts at the Salmon Creek Unit south of the city",
+    "now": "the Shorebird Loop Trail starts at the refuge’s Salmon Creek Unit, off US 101",
+    "why": "The refuge page gives the unit’s Highway 101 exit but not its position relative to the city."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "a community college and a university next door in Arcata",
+    "now": "a community college, and a university in Arcata, about 10 km northeast",
+    "why": "“Next door” is relational wording for a city about 10 km away."
+   },
+   {
+    "field": "profile.deepSections[eureka-redwood-fog-drip]",
+    "was": "Johnstone and Dawson, working from northern California records back to 1951, estimated roughly a 30 percent decline in coastal fog and linked it to a weaker temperature contrast between coast and interior. Dawson suggested mature coastal redwoods are unlikely to die outright, but that fewer young trees might establish; Eureka has no long fog record of its own to test this.",
+    "now": "Johnstone and Dawson, using fog records kept since the 1950s at the Arcata and Monterey airports, reported roughly a 30 percent decline in coastal fog over six decades and linked it to a weaker temperature contrast between coast and interior. Dawson suggested mature coastal redwoods are unlikely to die outright, but that fewer young trees might establish.",
+    "why": "One of the study’s two fog records is the Arcata airport at McKinleyville, just north of the bay, so “Eureka has no long fog record” misled; the record start is given as the 1950s."
+   },
+   {
+    "field": "profile.deepSections[eureka-humboldt-bay-slr]",
+    "was": "a magnitude 7.2 earthquake struck offshore in 1980",
+    "now": "a magnitude 7.2 earthquake, the largest recorded in the area, struck in November 1980",
+    "why": "The source does not say offshore; it says it was the largest recorded in the area."
+   },
+   {
+    "field": "profile.deepSections[eureka-humboldt-bay-slr]",
+    "was": "About 90 percent of the bay’s historic tidal marsh has been diked or filled, and the California Geological Survey’s 2020 maps show where a Cascadia tsunami could send surges up to about 9 m high onto the outer coast.",
+    "now": "Only about 10 percent of the bay’s historic intertidal marsh remains, the rest lost to levees, pasture and railroad fill. The California Geological Survey mapped Humboldt County’s tsunami hazard areas in 2020, and in 2021 said a Cascadia tsunami could send surges up to about 9 m high onto the outer coast of the bay.",
+    "why": "The source says about 10 percent remains and names levees, reclamation and railroad; the 9 m figure is from the 2021 North Coast release, not the 2020 maps."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "only about a tenth of the bay’s historic tidal marsh remains, much of the rest diked farmland and roadbed that rising water would test.",
+    "now": "only about a tenth of the bay’s historic intertidal marsh remains, and much of its shore is held by levees that rising water would test.",
+    "why": "Matched the source (levees, reclamation and railroad) rather than “diked farmland and roadbed”."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[fog]",
+    "was": "estimated roughly a 30% decline in northern California coastal fog since 1951",
+    "now": "reported roughly a 30% decline in summer coastal fog over six decades of airport records",
+    "why": "Scientific American gives “30 percent in the past six decades”; Berkeley’s 33% compares with the early 20th century."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "ships crossed the bar in April 1850",
+    "now": "the schooner Laura Virginia crossed the bar into the bay on 14 April 1850",
+    "why": "One schooner, the Laura Virginia, entered the bay on 14 April 1850; “ships” overstated it."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "Hunters from the ship O’Cain, sailing for the Russian-American Company, found it in 1806",
+    "now": "Otter hunters from the Boston ship O’Cain, under contract to the Russian-American Company, found it in 1806",
+    "why": "The O’Cain was a Boston ship contracted to the Russian-American Company."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "After the Second World War timber and fishing declined, and tourism, health care and services now provide most jobs.",
+    "now": "After the Second World War timber and fishing declined; today tourism and timber remain major industries, while health care and services provide the most jobs.",
+    "why": "Wikipedia: major industries are tourism, timber (in value), and healthcare and services (in number of jobs)."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "In Union, now Arcata, the young editor Bret Harte condemned the killings and soon had to leave under threat",
+    "now": "In Union, now Arcata, Bret Harte condemned the killings in the town’s newspaper and soon had to leave under threat",
+    "why": "“Young editor” is not in the source; it says Harte wrote an editorial in the Union paper."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "felled the first tree cut commercially on Humboldt Bay in November 1850",
+    "now": "felled, with Jerry Whitmore, the first tree cut commercially on Humboldt Bay in November 1850",
+    "why": "The source credits Carson and Jerry Whitmore together."
+   },
+   {
+    "field": "hero.alt",
+    "was": "… across Humboldt Bay from Eureka …",
+    "now": "… near Eureka, California …",
+    "why": "Alt text limited to the Commons description (“near Eureka, California”)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Apples with roughly 400–600 chill hours a winter around Humboldt Bay; low-chill ‘Arctic’ nectarines, Arctic Queen fruiting in the Arcata Bottoms",
+    "why": "The cited Coastal Gardener page could not be opened (host blocked) and searches found no source for the Humboldt Bay chill-hour range or the Arctic nectarine claims."
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "more than about 600 chill hours; fog and dew russet the skins",
+    "why": "No source found for a 600-hour local limit or for fog russeting."
+   }
+  ]
+ }
 }

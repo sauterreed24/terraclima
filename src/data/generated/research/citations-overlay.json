@@ -6701,29 +6701,219 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Eureka/Woodley Island",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Eureka WFO Woodley Island station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Eureka WFO Woodley Island, CA (USW00024213), monthly normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "August normal maximum 64.0 °F (17.8 °C), December normal minimum 40.0 °F (4.4 °C), annual precipitation 40.40 in (about 1,026 mm), snowfall normal 0.0; about 7.7 nights a year at or below 0 °C (annual normals).",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00024213&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL&includeStationName=true"
       },
       {
-        "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+        "label": "Wikipedia — Eureka, California (history, NOAA climate table with extremes since 1886, 2020 census)",
+        "kind": "other",
+        "note": "Record high 87 °F (30.6 °C); record low 20 °F (−6.7 °C) in January 1888; about 55% of possible sunshine (1961–1990).",
+        "url": "https://en.wikipedia.org/wiki/Eureka,_California"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Northern California",
+        "kind": "usda",
+        "note": "Read from the map image: Eureka shaded 9b, with a small patch of 10a on the coast to the south.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png"
+      },
+      {
+        "label": "Wikipedia — California Current (upwelling; July sea temperature at Eureka)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/California_Current"
+      },
+      {
+        "label": "Limm, Simonin and Dawson — Foliar uptake of fog in the coast redwood ecosystem (USDA Forest Service PSW-GTR-238)",
+        "kind": "academic",
+        "url": "https://www.fs.usda.gov/psw/publications/documents/psw_gtr238/psw_gtr238_273.pdf"
+      },
+      {
+        "label": "EPA — What Climate Change Means for California (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+      },
+      {
+        "label": "UC Berkeley News — summer fog decline in the redwood region; fog records from the Arcata and Monterey airports; summer inversion (2010, search result)",
+        "kind": "academic",
+        "url": "https://news.berkeley.edu/2010/02/16/fog_redwoods/"
+      },
+      {
+        "label": "Scientific American — fog that nourishes California redwoods is declining (2010, search result)",
+        "kind": "other",
+        "url": "https://www.scientificamerican.com/article/fog-that-nourishes-california-redwoods-declining/"
+      },
+      {
+        "label": "OEHHA — Indicators of Climate Change in California, sea level rise (search result)",
+        "kind": "other",
+        "url": "https://oehha.ca.gov/sites/default/files/media/2026-09/03_SeaLevelRise.pdf"
+      },
+      {
+        "label": "California Fish and Wildlife Journal — sea-level rise vulnerability of wildlife areas around Humboldt Bay (2022, search result)",
+        "kind": "academic",
+        "url": "https://journal.wildlife.ca.gov/2022/11/22/sea-level-rise-vulnerability-assessment-for-state-wildlife-areas-surrounding-humboldt-bay-northern-california/"
+      },
+      {
+        "label": "Wikipedia — Humboldt Bay",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Humboldt_Bay"
+      },
+      {
+        "label": "Wikipedia — Tuluwat Island",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tuluwat_Island"
+      },
+      {
+        "label": "Wikipedia — 1860 Wiyot massacre",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/1860_Wiyot_massacre"
+      },
+      {
+        "label": "Wikipedia — Josiah Gregg",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Josiah_Gregg"
+      },
+      {
+        "label": "Wikipedia — Fort Humboldt State Historic Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fort_Humboldt_State_Historic_Park"
+      },
+      {
+        "label": "National Park Service — Grant searches for a civilian career",
+        "kind": "other",
+        "url": "https://www.nps.gov/articles/000/grant-searches-for-a-civilian-career.htm"
+      },
+      {
+        "label": "Wikipedia — Carson Mansion",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Carson_Mansion"
+      },
+      {
+        "label": "Wikipedia — Willow Creek, California (NOAA 1981–2010 normals table)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Willow_Creek,_California"
+      },
+      {
+        "label": "Wikipedia — Kneeland Airport",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Kneeland_Airport"
+      },
+      {
+        "label": "U.S. Fish and Wildlife Service — Humboldt Bay National Wildlife Refuge",
+        "kind": "other",
+        "url": "https://www.fws.gov/refuge/humboldt-bay"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Arcata (search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/A/ARCATA.html"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Hookton (search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HOOKTON.html"
+      },
+      {
+        "label": "UC Master Gardeners of Humboldt and Del Norte Counties — edible gardens (search result)",
+        "kind": "other",
+        "url": "https://ucanr.edu/site/uc-master-gardeners-humboldt-del-norte-counties/edible-gardens"
+      },
+      {
+        "label": "UC Master Gardeners of Humboldt and Del Norte Counties — pome fruit (search result)",
+        "kind": "other",
+        "url": "https://ucanr.edu/sites/hdnmastergardeners/Resources_for_Home_Gardeners/Fruit_Trees_Berries_and_Grapes/Pomes/"
+      },
+      {
+        "label": "Lost Coast Outpost — air quality alert, hazardous for Hoopa and Willow Creek, 30 September 2020 (search result)",
+        "kind": "other",
+        "url": "https://lostcoastoutpost.com/2020/sep/30/smoke-report-air-will-be-hazardous-health-hoopa-an"
+      },
+      {
+        "label": "Caltrans News — storm crews and December 2025 flooding on US 101 (search result)",
+        "kind": "other",
+        "url": "https://dot.ca.gov/ctnews/archive/2026-03/news/90-crew"
+      },
+      {
+        "label": "Wikipedia — Christmas flood of 1964 (search result)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Christmas_flood_of_1964"
+      },
+      {
+        "label": "Wikipedia — Arcata, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Arcata,_California"
+      },
+      {
+        "label": "Wikipedia — McKinleyville, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/McKinleyville,_California"
+      },
+      {
+        "label": "Wikipedia — Fortuna, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fortuna,_California"
+      },
+      {
+        "label": "Wikipedia — Ferndale, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ferndale,_California"
+      },
+      {
+        "label": "Wikipedia — Samoa, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Samoa,_California"
+      },
+      {
+        "label": "Wikimedia Commons — File:Samoa Beach near Eureka, California.jpg (CC BY-SA 4.0, Frank Schulenburg)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Samoa_Beach_near_Eureka,_California.jpg"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Eureka WFO Woodley Island, annual normals (snowfall, nights at or below freezing)",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+        "note": "Annual precipitation 40.40 in (about 1,026 mm); snowfall 0.0; 7.7 days with a minimum at or below 0 °C.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00024213&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMIN-AVGNDS-LSTH032,ANN-TMAX-NORMAL&includeStationName=true"
       },
       {
-        "label": "Niche — Eureka CA reviews",
+        "label": "California Geological Survey — new tsunami maps for the North Coast (March 2021, search result)",
         "kind": "other",
-        "url": "https://www.niche.com/places-to-live/eureka-humboldt-ca/reviews/"
+        "note": "Surges up to 30 ft (about 9 m) high along the outer coast of Humboldt Bay and the Eureka area.",
+        "url": "https://www.conservation.ca.gov/index/Pages/News/CGS-Issues-New-Tsunami-Maps-North-Coast.aspx"
       },
       {
-        "label": "TravelSafe Abroad — Pros & Cons of Living in Eureka, CA 2026",
+        "label": "California Geological Survey — tsunami maps for Humboldt County (August 2020, search result)",
         "kind": "other",
-        "url": "https://www.travelsafe-abroad.com/pros-and-cons-of-living-in-eureka-ca/"
+        "url": "https://conservation.ca.gov/index/Pages/News/CGS-Issues-New-Tsunami-Maps-for-Humboldt-County.aspx"
       },
       {
-        "label": "Home & Money — Pros & Cons of Living in Eureka, CA",
+        "label": "North Coast Unified Air Quality Management District — advisory for 29 September 2020 (search result)",
         "kind": "other",
-        "url": "https://homeandmoney.com/blog/moving-to-eureka-c/"
+        "url": "https://p.northcoastjournal.com/media/pdf/ncuaqmd_advisory_for_9-29-20.pdf"
+      },
+      {
+        "label": "Wikipedia — Last Chance Grade",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Last_Chance_Grade"
+      },
+      {
+        "label": "Caltrans District 1 — tunnel alternative selected for Last Chance Grade (June 2024, search result)",
+        "kind": "other",
+        "url": "https://dot.ca.gov/caltrans-near-me/district-1/d1-news/d1-news-release-2024-06-13"
+      },
+      {
+        "label": "Kinetic Grand Championship — spectators’ guide (search result)",
+        "kind": "other",
+        "url": "https://www.kineticgrandchampionship.com/spectators"
+      },
+      {
+        "label": "PlantMaps — Eureka, California climate data (USDA zone 9b; search result)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/california/eureka/climate-data"
       }
     ],
     "eureka-springs-ar": [
@@ -9327,51 +9517,163 @@
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
         "kind": "daymet",
-        "note": "pixel lat=45.6950 lon=−121.2380 placeId=hood-river-gorge · 1996-01-01/2025-12-31 · V4 R1",
+        "note": "pixel lat=45.6956 lon=−121.2806 placeId=hood-river-gorge · 1996-01-01/2025-12-31 · V4 R1",
         "url": "https://daymet.ornl.gov/"
       },
       {
-        "label": "U.S. place identity — Hood River (Gorge East), Oregon",
+        "label": "U.S. place identity — Lyle, Washington",
         "kind": "usgs",
-        "note": "Columbia Gorge Gap Corridor · Oregon · 45.6950,−121.2380",
+        "note": "Lyle & the Rowena Gap · Washington · 45.6956,−121.2806",
         "url": "https://www.census.gov/quickfacts/"
       },
       {
         "label": "USDA SSURGO / Web Soil Survey",
         "kind": "usda",
-        "note": "SSURGO context near 45.6950,−121.2380",
+        "note": "SSURGO context near 45.6956,−121.2806",
         "url": "https://websoilsurvey.nrcs.usda.gov/"
       },
       {
         "label": "U.S. hazard context — FEMA / NOAA / USGS products",
         "kind": "fema",
-        "note": "Oregon National Risk Index context for hood-river-gorge",
+        "note": "Washington National Risk Index context for hood-river-gorge",
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — The Dalles 1991–2020",
+        "label": "Daymet V4 R1 daily 1 km grid at Lyle, 1996–2025 means, temperature corrected to the Dallesport airport station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NWS Pendleton — June 2021 Month in Review (Dallesport 118 °F, about 48 °C, on 28 June 2021, tying the Washington record)",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "url": "https://www.weather.gov/media/pdt/June%202021_MIR.pdf"
       },
       {
-        "label": "USGS Gorge Climate Transect",
-        "kind": "usgs",
-        "url": "https://www.usgs.gov/"
+        "label": "US EPA — What Climate Change Means for Washington (EPA 430-F-16-049, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf"
       },
       {
-        "label": "City of Hood River — housing & community development",
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+        "kind": "usda",
+        "note": "Editor’s reading of the state map colours: 8a along the river at Lyle, 7b on the hills east of town. Legend: 7b −15 to −12.2 °C; 8a −12.2 to −9.4 °C.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png"
+      },
+      {
+        "label": "US Fish and Wildlife Service — Salmon fishing in the Klickitat River (Yakama dip-net fishery)",
         "kind": "other",
-        "url": "https://www.hoodriver.or.us/community/page/housing"
+        "url": "https://www.fws.gov/media/salmon-fishing-rushing-waters-klickitat-river"
       },
       {
-        "label": "USFS — Eagle Creek Fire recovery",
+        "label": "Wikipedia — Columbia Gorge AVA (rain gradient from the 2004 federal rule)",
         "kind": "other",
-        "url": "https://www.fs.usda.gov/detail/columbiariver/home/?cid=fseprd555444"
+        "url": "https://en.wikipedia.org/wiki/Columbia_Gorge_AVA"
       },
       {
-        "label": "Mid-Columbia Medical Center",
+        "label": "Wikipedia — Lyle, Washington",
         "kind": "other",
-        "url": "https://www.mcmc.net/"
+        "url": "https://en.wikipedia.org/wiki/Lyle,_Washington"
+      },
+      {
+        "label": "Wikipedia — Rowena Fire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Rowena_Fire"
+      },
+      {
+        "label": "Wikipedia — Burdoin Fire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Burdoin_Fire"
+      },
+      {
+        "label": "Wikipedia — The Dalles, Oregon (climate and Columbia Gorge Regional Airport normals)",
+        "kind": "other",
+        "note": "Columbia Gorge Regional Airport (Dallesport) 1991–2020 normals: July mean high 31.3 °C; annual precipitation about 347 mm; record low −22 °C.",
+        "url": "https://en.wikipedia.org/wiki/The_Dalles,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Columbia River Gorge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Columbia_River_Gorge"
+      },
+      {
+        "label": "Wikipedia — Klickitat people",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Klickitat_people"
+      },
+      {
+        "label": "Wikipedia — Missoula floods",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Missoula_floods"
+      },
+      {
+        "label": "Wikipedia — Columbia Hills Historical State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Columbia_Hills_State_Park"
+      },
+      {
+        "label": "Wikimedia Commons — Lyle, Washington seen from Rowena Crest (hero photo, CC BY-SA 4.0, Joe Mabel)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Lyle,_Washington_seen_across_the_Columbia_River_from_Rowena_Crest,_Oregon_01.jpg"
+      },
+      {
+        "label": "Wikipedia — Rowena, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Rowena,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Mosier, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mosier,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Dallesport, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Dallesport,_Washington"
+      },
+      {
+        "label": "US Forest Service — Klickitat Trail",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/visit/destination/klickitat-trail"
+      },
+      {
+        "label": "Friends of the Columbia Gorge — Lyle Cherry Orchard hike",
+        "kind": "other",
+        "url": "https://gorgefriends.org/find-a-hike/lyle-cherry-orchard/"
+      },
+      {
+        "label": "Friends of the Columbia Gorge — preserve closed by wildfire (July 2021)",
+        "kind": "other",
+        "url": "https://gorgefriends.org/newsroom/blog/2021-07-13/friends-closes-lyle-cherry-orchard-preserve-due-to-wild.html"
+      },
+      {
+        "label": "OPB — Evacuation orders for wildfire in Lyle (28 June 2026)",
+        "kind": "other",
+        "url": "https://www.opb.org/article/2026/06/28/wildfire-lyle-wash-prompts-evacuation-order/"
+      },
+      {
+        "label": "KPTV — Lyle Hill Fire 60% contained (30 June 2026)",
+        "kind": "other",
+        "url": "https://www.kptv.com/2026/06/30/lyle-hill-fire-60-contained-burns-233-acres-klickitat-county/"
+      },
+      {
+        "label": "Willamette Week — Lyle Cherry Orchard closed indefinitely (20 July 2026)",
+        "kind": "other",
+        "url": "https://www.wweek.com/news/environment/2026/07/20/lyle-cherry-orchard-closed-indefinitely-following-june-wildfire/"
+      },
+      {
+        "label": "WSDOT — SR 14 west of Chamberlain Lake rest area, unstable slope",
+        "kind": "other",
+        "url": "https://wsdot.wa.gov/construction-planning/search-projects/sr-14-07-02-miles-w-chamberlain-lake-rest-area-unstable-slope"
+      },
+      {
+        "label": "Plantmaps — Lyle, Washington climate data (USDA zone 8a)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/washington/lyle/climate-data"
+      },
+      {
+        "label": "KATU — Lyle Hill Fire burns 233 acres; investigators ask for pictures (2026)",
+        "kind": "other",
+        "url": "https://katu.com/news/wildfire-season/lyle-hill-fire-prompts-level-2-and-level-3-evacuations-shelter-opens-in-white-salmon-klickitat-county-washington-columbia-river-gorge-nwcc-northwest-interagency-coordination-center"
       }
     ],
     "hood-river-or": [
@@ -12770,24 +13072,178 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Mammoth Lakes Ranger Station",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid-only; station validation pending.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Mammoth Lakes RS (USC00045280), seasonal normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Station at an elevation of 2,379 m about 1 km east of the atlas point: Dec–Feb highs 5.1 °C and lows −8.3 °C, Jun–Aug highs 24.0 °C and lows 7.9 °C, annual precipitation about 602 mm.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00045280&format=csv&dataTypes=ANN-PRCP-NORMAL,DJF-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMAX-NORMAL,JJA-TMIN-NORMAL&includeStationName=true&includeStationLocation=1"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
-      },
-      {
-        "label": "Town of Mammoth Lakes — housing",
+        "label": "Wikipedia — Mammoth Lakes, California (climate table, NWS snowfall 2006–2020; 2020 census; history)",
         "kind": "other",
-        "url": "https://www.townofmammothlakes.ca.gov/departments/housing"
+        "note": "Station snowfall about 430 cm a year (2006–2020); records 1993–2021 of 33 °C and −27 °C.",
+        "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
       },
       {
-        "label": "Mammoth Hospital",
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Northern California",
+        "kind": "usda",
+        "note": "The town point lies in 6a, with 5b on the Long Valley Caldera floor immediately to the north and east.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png"
+      },
+      {
+        "label": "USGS — Long Valley Caldera",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/volcanoes/long-valley-caldera"
+      },
+      {
+        "label": "USGS — Mammoth Mountain",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/volcanoes/mammoth-mountain"
+      },
+      {
+        "label": "National Park Service — American Indians of the Middle Fork Valley (Devils Postpile)",
         "kind": "other",
-        "url": "https://www.mammothhospital.org/"
+        "url": "https://www.nps.gov/depo/learn/historyculture/american-indians-of-the-middle-fork-valley.htm"
+      },
+      {
+        "label": "National Park Service — Devils Postpile directions",
+        "kind": "other",
+        "url": "https://www.nps.gov/depo/planyourvisit/directions.htm"
+      },
+      {
+        "label": "USDA Forest Service — Long Valley Caldera region, Inyo National Forest",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r05/inyo/recreation/long-valley-caldera-region"
+      },
+      {
+        "label": "EPA — What Climate Change Means for California (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+      },
+      {
+        "label": "Wikipedia — Long Valley Caldera",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Long_Valley_Caldera"
+      },
+      {
+        "label": "Wikipedia — Mammoth Mountain",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mammoth_Mountain"
+      },
+      {
+        "label": "Wikipedia — Dave McCoy",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Dave_McCoy"
+      },
+      {
+        "label": "Wikipedia — 1980 Mammoth Lakes earthquakes",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/1980_Mammoth_Lakes_earthquakes"
+      },
+      {
+        "label": "Wikipedia — Devils Postpile National Monument",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Devils_Postpile_National_Monument"
+      },
+      {
+        "label": "Wikipedia — Mono people",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mono_people"
+      },
+      {
+        "label": "Wikipedia — June Lake, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/June_Lake,_California"
+      },
+      {
+        "label": "Wikipedia — Crowley Lake, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Crowley_Lake,_California"
+      },
+      {
+        "label": "Wikipedia — Lee Vining, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lee_Vining,_California"
+      },
+      {
+        "label": "USDA Forest Service — Inyo Craters trailhead",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r05/inyo/recreation/inyo-craters-trailhead"
+      },
+      {
+        "label": "USDA Forest Service — Hot Creek closure order",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r05/inyo/alerts/hot-creek-closure-order"
+      },
+      {
+        "label": "USDA Forest Service — Inyo National Forest winter sports",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r05/inyo/recreation/opportunities/winter-sports"
+      },
+      {
+        "label": "CAL FIRE — Pack Fire incident",
+        "kind": "other",
+        "url": "https://www.fire.ca.gov/incidents/2025/11/13/pack-fire"
+      },
+      {
+        "label": "Town of Mammoth Lakes — 2022/23 Winter Storms After Action Report",
+        "kind": "other",
+        "url": "https://townofmammothlakes.ca.gov/1306/202223-Winter-Storms-After-Action-Report"
+      },
+      {
+        "label": "InciWeb — Inyo National Forest flood response, road update of 13 July 2023",
+        "kind": "other",
+        "url": "https://inciweb.wildfire.gov/incident-publication/cainf-inyo-national-forestflood-response/road-openings-and-closures-update-on-inyo-national-forestjuly-13"
+      },
+      {
+        "label": "Great Basin Unified APCD — wildfire smoke exceptional event demonstration, Mammoth Lakes, Sept–Oct 2020",
+        "kind": "other",
+        "url": "https://www.gbuapcd.org/District/AirQualityPlans/MammothLakes/20230914_EE_DemonstrationMammothLakesSeptOct2020FINAL.pdf"
+      },
+      {
+        "label": "NPR — Mammoth Mountain wraps up its second-longest ski season (2023)",
+        "kind": "other",
+        "url": "https://www.npr.org/2023/08/08/1192634111/mammoth-mountain-wraps-up-its-second-longest-ski-season-in-history"
+      },
+      {
+        "label": "AMA FREIDA — Mammoth Hospital",
+        "kind": "other",
+        "url": "https://freida.ama-assn.org/institution/050248"
+      },
+      {
+        "label": "Mono County EMS — receiving hospitals",
+        "kind": "other",
+        "url": "https://monocounty.ca.gov/ems/page/receiving-hospitals"
+      },
+      {
+        "label": "Northern Inyo Healthcare District — childbirth services with Mammoth Hospital (2022)",
+        "kind": "other",
+        "url": "https://nih.org/nihd-news/2022/march/nihd-and-mammoth-hospital-collaborate-on-childbi"
+      },
+      {
+        "label": "UC Master Gardeners of Inyo and Mono Counties — annuals",
+        "kind": "other",
+        "url": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/annuals"
+      },
+      {
+        "label": "UC Master Gardeners of Inyo and Mono Counties — getting started",
+        "kind": "other",
+        "url": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/getting-started"
+      },
+      {
+        "label": "Plantmaps — Mammoth Lakes climate data (hardiness zone)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/california/mammoth-lakes/climate-data"
+      },
+      {
+        "label": "Wikimedia Commons — Lake Mary Mammoth September 2016.jpg",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Lake_Mary_Mammoth_September_2016.jpg"
       }
     ],
     "marfa-tx": [
@@ -16497,24 +16953,175 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Pt Reyes lighthouse",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid-only for this place; station validation pending.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
-      },
-      {
-        "label": "NPS — Point Reyes weather & climate",
+        "label": "NPS — Point Reyes weather (fog, wind, rainfall by side of Inverness Ridge)",
         "kind": "other",
         "url": "https://www.nps.gov/pore/learn/nature/weather.htm"
       },
       {
-        "label": "NPS — Point Reyes climate brief PDF",
+        "label": "NPS — Visit the Point Reyes Lighthouse",
         "kind": "other",
-        "url": "https://www.nps.gov/pore/learn/upload/sitebulletin_climate.pdf"
+        "url": "https://www.nps.gov/pore/planyourvisit/lighthouse.htm"
+      },
+      {
+        "label": "NPS — Woodward Fire, August 2020",
+        "kind": "other",
+        "url": "https://www.nps.gov/pore/learn/nature/wildlandfire_woodwardfire.htm"
+      },
+      {
+        "label": "NPS — Vision Fire, October 1995: what happened",
+        "kind": "other",
+        "url": "https://www.nps.gov/pore/learn/nature/wildlandfire_visionfire_whathappened_19951014.htm"
+      },
+      {
+        "label": "NPS — Ranching history at Point Reyes",
+        "kind": "other",
+        "url": "https://www.nps.gov/pore/learn/historyculture/stories_ranching.htm"
+      },
+      {
+        "label": "NPS — Tule elk at Point Reyes",
+        "kind": "other",
+        "url": "https://www.nps.gov/pore/learn/nature/tule_elk.htm"
+      },
+      {
+        "label": "NPS — Coast Miwok at Point Reyes",
+        "kind": "other",
+        "url": "https://www.nps.gov/pore/learn/historyculture/people_coastmiwok.htm"
+      },
+      {
+        "label": "NPS — Adapting Drakes Beach visitor facilities to sea-level rise",
+        "kind": "other",
+        "url": "https://www.nps.gov/pore/getinvolved/planning_drakesbeach_adaptation.htm"
+      },
+      {
+        "label": "NPS — Geodiversity atlas, Point Reyes National Seashore",
+        "kind": "other",
+        "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-point-reyes-national-seashore-california.htm"
+      },
+      {
+        "label": "USGS — Landslides, floods and marine effects of the storm of January 3–5, 1982",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/publications/landslides-floods-and-marine-effects-storm-january-3-5-1982-san-francisco-bay-region"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Northern California",
+        "kind": "usda",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for California (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+      },
+      {
+        "label": "Wikipedia — Point Reyes Station, California (2020 census, location, history)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Point_Reyes_Station,_California"
+      },
+      {
+        "label": "Wikipedia — Point Reyes National Seashore",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
+      },
+      {
+        "label": "Wikipedia — Point Reyes Lighthouse (coordinates, first lit 1870, Coast Guard description)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Point_Reyes_Lighthouse"
+      },
+      {
+        "label": "Wikipedia — Point Reyes (1906 offset, Cermeño, Vizcaíno)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Point_Reyes"
+      },
+      {
+        "label": "Wikipedia — Nova Albion (Drake landing, porcelain evidence)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Nova_Albion"
+      },
+      {
+        "label": "Wikipedia — Drake’s Plate of Brass",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Drake%27s_Plate_of_Brass"
+      },
+      {
+        "label": "Wikipedia — Mount Vision Fire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Vision_Fire"
+      },
+      {
+        "label": "Wikipedia — Orange Skies Day",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Orange_Skies_Day"
+      },
+      {
+        "label": "Wikipedia — Point Reyes Light (newspaper)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Point_Reyes_Light_(newspaper)"
+      },
+      {
+        "label": "Wikipedia — Tomales Bay",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tomales_Bay"
+      },
+      {
+        "label": "Wikipedia — Inverness, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Inverness,_California"
+      },
+      {
+        "label": "Wikipedia — Olema, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Olema,_California"
+      },
+      {
+        "label": "Wikipedia — Marshall, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Marshall,_California"
+      },
+      {
+        "label": "Wikipedia — Bolinas, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bolinas,_California"
+      },
+      {
+        "label": "County of Marin — Storm update, 11 December 2014",
+        "kind": "other",
+        "url": "https://www.marincounty.org/main/county-press-releases/press-releases/2014/storm-update-1-121114"
+      },
+      {
+        "label": "USDA NRCS — Official series description, Inverness series (read via search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/I/INVERNESS.html"
+      },
+      {
+        "label": "USDA NRCS — Ecological site group F004BM100CA (read via search result)",
+        "kind": "usda",
+        "url": "https://edit.jornada.nmsu.edu/catalogs/esg/004B/F004BM100CA"
+      },
+      {
+        "label": "UC Marin Master Gardeners — Fruit trees",
+        "kind": "academic",
+        "url": "https://www.ucanr.edu/site/uc-marin-master-gardeners/fruit-trees"
+      },
+      {
+        "label": "UC Marin Master Gardeners — Fog and flora: gardening Marin’s microclimates",
+        "kind": "academic",
+        "url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/fog-and-flora-gardening-marins-microclimates"
+      },
+      {
+        "label": "UC Marin Master Gardeners — Tomatoes",
+        "kind": "academic",
+        "url": "https://ucanr.edu/site/uc-marin-master-gardeners/documents/tomato"
+      },
+      {
+        "label": "PlantMaps — Point Reyes Station climate data (2023 hardiness zone, read via search result)",
+        "kind": "other",
+        "url": "https://plantmaps.com/en/clim/f/us/california/point-reyes-station/climate-data"
       }
     ],
     "port-orford-cape-blanco-or": [
@@ -16594,19 +17201,217 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Port Townsend coop 1991–2020",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Port Townsend station (generated climate record)",
+        "kind": "daymet",
+        "note": "Corrected to GHCN-Daily USC00456678 (Port Townsend, 0.2 km, 14 overlapping years); Coupeville and Sequim agree.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
-      },
-      {
-        "label": "Niche — Port Townsend WA",
+        "label": "Wikipedia — Port Townsend, Washington",
         "kind": "other",
-        "url": "https://www.niche.com/places-to-live/port-townsend-jefferson-wa/"
+        "note": "Elevation 154 ft (about 47 m) from GNIS; 2020 population 10,148; NOAA 1991–2020 station normal of 19.04 in (about 484 mm); history, transport and culture.",
+        "url": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington"
+      },
+      {
+        "label": "Wikipedia — Climate of Seattle",
+        "kind": "other",
+        "note": "Seattle–Tacoma airport 1991–2020 normals (about 999 mm a year); Olympic rain shadow, Hoh Rain Forest about 3,600 mm, Sequim about 410 mm.",
+        "url": "https://en.wikipedia.org/wiki/Climate_of_Seattle"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+        "kind": "usda",
+        "note": "The Quimper Peninsula is shaded 8b.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Washington (2016)",
+        "kind": "epa",
+        "note": "Snowpack, streamflow, sea level, wildfire and ocean acidity.",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf"
+      },
+      {
+        "label": "Wikipedia — Fort Worden",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fort_Worden"
+      },
+      {
+        "label": "Wikipedia — Port Townsend Historic District",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Port_Townsend_Historic_District"
+      },
+      {
+        "label": "Wikipedia — Chetzemoka",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Chetzemoka"
+      },
+      {
+        "label": "Wikipedia — Strait of Juan de Fuca",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Strait_of_Juan_de_Fuca"
+      },
+      {
+        "label": "Wikipedia — Port Hadlock-Irondale, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Port_Hadlock-Irondale,_Washington"
+      },
+      {
+        "label": "Wikipedia — Port Ludlow, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Port_Ludlow,_Washington"
+      },
+      {
+        "label": "Wikipedia — Coupeville, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Coupeville,_Washington"
+      },
+      {
+        "label": "Wikimedia Commons — Adventuress Schooner Port Townsend Marina (hero photo, CC BY-SA 4.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Adventuress_Schooner_Port_Townsend_Marina_,_Washington_State.jpg"
+      },
+      {
+        "label": "Wikipedia — Klallam",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Klallam"
+      },
+      {
+        "label": "Peninsula Daily News — lack of water could temporarily shut down port townsend paper corp mill",
+        "kind": "other",
+        "url": "https://www.peninsuladailynews.com/news/lack-of-water-could-temporarily-shut-down-port-townsend-paper-corp-mill"
+      },
+      {
+        "label": "Washington State Department of Health — Port Townsend water system (2015)",
+        "kind": "other",
+        "url": "https://doh.wa.gov/Portals/1/Documents/Pubs/331-562-PortTownsend.pdf"
+      },
+      {
+        "label": "KPTZ local news (May 2025) — mill water",
+        "kind": "other",
+        "url": "https://cdn.kptz.org/2025/05/0528News-Perkins.pdf"
+      },
+      {
+        "label": "City of Port Townsend — Water supply mill agreement",
+        "kind": "other",
+        "url": "https://cityofpt.us/engagept/page/water-supply-mill-agreement"
+      },
+      {
+        "label": "Peninsula Daily News — update some 10000 without power in east jefferson county most clallam county outages on east side of county",
+        "kind": "other",
+        "url": "https://www.peninsuladailynews.com/news/update-some-10000-without-power-in-east-jefferson-county-most-clallam-county-outages-on-east-side-of-county"
+      },
+      {
+        "label": "Peninsula Daily News — port townsend coupeville ferry sailings canceled for high winds",
+        "kind": "other",
+        "url": "https://www.peninsuladailynews.com/news/port-townsend-coupeville-ferry-sailings-canceled-for-high-winds"
+      },
+      {
+        "label": "Peninsula Daily News — eastern washington fires blanket peninsula in smoke",
+        "kind": "other",
+        "url": "https://www.peninsuladailynews.com/news/eastern-washington-fires-blanket-peninsula-in-smoke/"
+      },
+      {
+        "label": "Port Townsend Leader — smoke from forest fires creating unhealthy very unhealthy air quality",
+        "kind": "other",
+        "url": "https://ptleader.com/stories/smoke-from-forest-fires-creating-unhealthy-very-unhealthy-air-quality,71221"
+      },
+      {
+        "label": "Peninsula Daily News — port townsend warning stay clear of shaky bluff",
+        "kind": "other",
+        "url": "https://www.peninsuladailynews.com/news/port-townsend-warning-stay-clear-of-shaky-bluff/"
+      },
+      {
+        "label": "Quimper Geology — North Beach bluff guide (2021)",
+        "kind": "other",
+        "url": "https://quimpergeology.org/wp-content/uploads/2021/06/2021-NB-bluff-guide-final.pdf"
+      },
+      {
+        "label": "Port Townsend Leader — is it weather or climate",
+        "kind": "other",
+        "url": "https://ptleader.com/stories/is-it-weather-or-climate,67579"
+      },
+      {
+        "label": "Peninsula Daily News — coastal hazards specialist tells of ways to adapt to sea level rise on north olympic peninsula",
+        "kind": "other",
+        "url": "https://peninsuladailynews.com/news/coastal-hazards-specialist-tells-of-ways-to-adapt-to-sea-level-rise-on-north-olympic-peninsula"
+      },
+      {
+        "label": "Historical Marker Database — Port Townsend marker",
+        "kind": "other",
+        "url": "https://www.hmdb.org/m.asp?m=179731"
+      },
+      {
+        "label": "Port Townsend Leader — take a walk into history on the chetzemoka trail",
+        "kind": "other",
+        "url": "https://ptleader.com/stories/take-a-walk-into-history-on-the-chetzemoka-trail,80327"
+      },
+      {
+        "label": "Wikipedia — Port Townsend Wooden Boat Festival",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Port_Townsend_Wooden_Boat_Festival"
+      },
+      {
+        "label": "Washington State Parks — Canoe Journey press release",
+        "kind": "other",
+        "url": "https://parks.wa.gov/node/3750"
+      },
+      {
+        "label": "Port Townsend Leader — marrowstone couple fosters garry oak seedlings",
+        "kind": "other",
+        "url": "https://www.ptleader.com/stories/marrowstone-couple-fosters-garry-oak-seedlings,69017"
+      },
+      {
+        "label": "Historical Marker Database — Port Townsend marker",
+        "kind": "other",
+        "url": "https://www.hmdb.org/m.asp?m=179762"
+      },
+      {
+        "label": "Washington Native Plant Society (archived) — ecosystems",
+        "kind": "other",
+        "url": "https://webarchive.library.unt.edu/eot2008/20090116081805/http://www.wnps.org/ecosystems/eco_system_home.htm"
+      },
+      {
+        "label": "University of Washington — Pacific Northwest weather course notes",
+        "kind": "other",
+        "url": "https://atmos.uw.edu/academics/classes/2011Q1/101/PNW_weather_2.pdf"
+      },
+      {
+        "label": "USDA NRCS Official Series Description — Townsend",
+        "kind": "other",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TOWNSEND.html"
+      },
+      {
+        "label": "USDA NRCS Official Series Description — Swantown",
+        "kind": "other",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SWANTOWN.html"
+      },
+      {
+        "label": "Finnriver Farm & Cidery — mission",
+        "kind": "other",
+        "url": "https://finnriver.com/mission"
+      },
+      {
+        "label": "Plant guide — Port Townsend, WA zone listing",
+        "kind": "other",
+        "url": "https://plant-guide-online-frontend-eha9hneubkd8aqcs.eastus-01.azurewebsites.net/states/WA/4023"
+      },
+      {
+        "label": "Wikipedia — Mount Olympus (Washington)",
+        "kind": "other",
+        "note": "Mount Olympus, the range’s highest summit, about 2,430 m (7,980 ft).",
+        "url": "https://en.wikipedia.org/wiki/Mount_Olympus_(Washington)"
+      },
+      {
+        "label": "Wikipedia — Hood Canal Bridge",
+        "kind": "other",
+        "note": "Bridge opened 12 August 1961.",
+        "url": "https://en.wikipedia.org/wiki/Hood_Canal_Bridge"
+      },
+      {
+        "label": "Washington Department of Ecology — Port Townsend paper mill penalty, September 2026",
+        "kind": "other",
+        "note": "The mill was operating with about 300 employees in September 2026 (search result).",
+        "url": "https://ecology.wa.gov/about-us/who-we-are/news/2026/september-16-734-000-fine-issued-to-port-townsend-paper-mill"
       }
     ],
     "portal-az": [
@@ -21288,24 +22093,201 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Truckee Ranger Station",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Truckee ranger station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Truckee RS (USC00049043) and Boca (USC00040931), annual normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Truckee: precipitation about 776 mm, snowfall about 525 cm a year. Boca: about 573 mm and about 250 cm.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00049043,USC00040931&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,DJF-TMIN-NORMAL,JJA-TMAX-NORMAL"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
-      },
-      {
-        "label": "Town of Truckee — housing",
+        "label": "Wikipedia — Truckee, California (elevation, history, station normals and extremes, 2020 census, transport)",
         "kind": "other",
-        "url": "https://www.truckee.ca.gov/departments/community-development/housing"
+        "url": "https://en.wikipedia.org/wiki/Truckee,_California"
       },
       {
-        "label": "Tahoe Forest Health System",
+        "label": "Wikipedia — Boca, California (ice and brewing history; California’s record low)",
         "kind": "other",
-        "url": "https://www.tfhd.com/"
+        "url": "https://en.wikipedia.org/wiki/Boca,_California"
+      },
+      {
+        "label": "Wikipedia — Donner Pass (elevation, Summit Tunnel, 1952 train, precipitation and snowfall)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Donner_Pass"
+      },
+      {
+        "label": "Wikipedia — Tahoe City, California (1991–2020 normals)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tahoe_City,_California"
+      },
+      {
+        "label": "Wikipedia — Reno, Nevada (elevation, 1991–2020 normals)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Reno,_Nevada"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Northern California",
+        "kind": "usda",
+        "note": "Read by the editor: the country around Truckee is shaded in a mix of 6a and 6b; the town is read as 6a.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for California (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+      },
+      {
+        "label": "Wikipedia — Caldor Fire (2021)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Caldor_Fire"
+      },
+      {
+        "label": "Wikipedia — Lake Tahoe (Washoe homeland, outlet, never freezes)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake_Tahoe"
+      },
+      {
+        "label": "Wikipedia — Washoe people",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Washoe_people"
+      },
+      {
+        "label": "Wikipedia — Truckee River (names, outlet, water rights, rafting)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Truckee_River"
+      },
+      {
+        "label": "Wikipedia — Donner Memorial State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Donner_Memorial_State_Park"
+      },
+      {
+        "label": "Wikipedia — Tahoe National Forest (vegetation zones)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tahoe_National_Forest"
+      },
+      {
+        "label": "Wikipedia — Kings Beach, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Kings_Beach,_California"
+      },
+      {
+        "label": "Wikipedia — Olympic Valley, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Olympic_Valley,_California"
+      },
+      {
+        "label": "Wikipedia — Palisades Tahoe",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Palisades_Tahoe"
+      },
+      {
+        "label": "Wikipedia — Donner Party",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Donner_Party"
+      },
+      {
+        "label": "Wikipedia — The Gold Rush (1925 film)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/The_Gold_Rush"
+      },
+      {
+        "label": "Wikipedia — City of San Francisco (train)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/City_of_San_Francisco_(train)"
+      },
+      {
+        "label": "Wikipedia — Charles Fayette McGlashan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Charles_Fayette_McGlashan"
+      },
+      {
+        "label": "Wikipedia — Iceland, California (ice harvesting)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Iceland,_California"
+      },
+      {
+        "label": "Sierra Sun — Truckee’s ice industry kept the West cool",
+        "kind": "other",
+        "url": "https://www.sierrasun.com/news/history-truckees-ice-industry-kept-the-west-cool/"
+      },
+      {
+        "label": "Town of Truckee — Fire Hazard Severity Zone Update (Ordinance 2025-04)",
+        "kind": "other",
+        "url": "https://townoftruckee.com/679/Fire-Hazard-Severity-Zone-Update"
+      },
+      {
+        "label": "The Mountain Messenger — Cal Fire maps bring state rules to local doorsteps",
+        "kind": "other",
+        "url": "https://themountainmessenger.org/article/cal-fire-maps-bring-state-rules-to-local-doorsteps"
+      },
+      {
+        "label": "UC Master Gardeners of the Lake Tahoe Basin — Growing food in the Lake Tahoe Basin",
+        "kind": "academic",
+        "url": "https://ucanr.edu/site/uc-master-gardeners-lake-tahoe-basin/article/growing-food-lake-tahoe-basin-site-soil-and"
+      },
+      {
+        "label": "UC Master Gardeners of the Lake Tahoe Basin — Chard growing instructions",
+        "kind": "academic",
+        "url": "https://ucanr.edu/site/uc-master-gardeners-lake-tahoe-basin/article/central-sierra-chard-growing-instructions"
+      },
+      {
+        "label": "USDA NRCS — Official series description, Martis",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MARTIS.html"
+      },
+      {
+        "label": "Plantmaps — Truckee, California hardiness zone (second source for 6a)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/california/truckee/climate-data"
+      },
+      {
+        "label": "USGS Fact Sheet 1998-093 — January 1997 floods (rain on snow)",
+        "kind": "usgs",
+        "url": "https://pubs.usgs.gov/fs/1998/0093/report.pdf"
+      },
+      {
+        "label": "USGS Fact Sheet 037-97 — Flood-control effects of Truckee River Basin reservoirs, 1996–97",
+        "kind": "usgs",
+        "url": "https://pubs.usgs.gov/fs/1997/0037/report.pdf"
+      },
+      {
+        "label": "Nevada Bureau of Mines and Geology newsletter — 1997 floods",
+        "kind": "academic",
+        "url": "https://nbmg.unr.edu/_docs/Newsletters/nl33.htm"
+      },
+      {
+        "label": "CBS Sacramento — I-80 reopens after the March 2024 blizzard",
+        "kind": "other",
+        "url": "https://www.cbsnews.com/amp/sacramento/live-updates/first-alert-action-day-bracing-for-blizzards-in-the-sierra"
+      },
+      {
+        "label": "NOAA Weather Prediction Center — Storm summary, March 2024",
+        "kind": "noaa",
+        "url": "https://www.wpc.ncep.noaa.gov/storm_summaries/2024/storm9/stormsum_6.html"
+      },
+      {
+        "label": "KQED — Palisades Tahoe reopens after deadly avalanche (January 2024)",
+        "kind": "other",
+        "url": "https://www.kqed.org/news/11972320/palisades-tahoe-ski-resort-reopens-in-wake-of-deadly-avalanche"
+      },
+      {
+        "label": "Dettinger, AGU Fall Meeting 2015, GC13J-01 — cold-air pools and regional warming",
+        "kind": "academic",
+        "url": "https://agu.confex.com/agu/fm15/webprogram/Paper59689.html"
+      },
+      {
+        "label": "UC Davis TERC — Tahoe: State of the Lake Report 2016",
+        "kind": "academic",
+        "url": "https://tahoe.ucdavis.edu/sites/g/files/dgvnsk4286/files/inline-files/2016sotl_v3-sm.pdf"
+      },
+      {
+        "label": "UC Davis TERC — State of the Lake, meteorology chapter",
+        "kind": "academic",
+        "url": "https://tahoe.ucdavis.edu/sites/g/files/dgvnsk4286/files/inline-files/7_meteorology_0.pdf"
       }
     ],
     "tryon-nc": [

@@ -12,7 +12,7 @@
   "lon": -122.8069,
   "elevationM": 15,
   "reliefContext": "Point Reyes Station lies near the head of Tomales Bay, just east of the San Andreas Fault and about 1.3 km from the nearest tidal flats. West of the fault the Point Reyes Peninsula rises to Inverness Ridge, whose high point, Mount Wittenberg, stands at an elevation of 429 m.",
-  "biome": "Coastal prairie, coastal scrub and grazed rangeland; Bishop pine on the northern part of Inverness Ridge and Douglas-fir forest on the southern part",
+  "biome": "Coastal prairie, coastal scrub and grazed rangeland; Bishop pine on slopes in the northern half of the park and Douglas-fir forest on the southern part",
   "koppen": "Csb",
   "archetypes": [
    "fog-belt-coast",
@@ -23,7 +23,7 @@
    "marine-layer",
    "sea-breeze"
   ],
-  "summaryShort": "Point Reyes Station sits on the sheltered side of Inverness Ridge, where summer afternoons average about 24 °C, while fog and wind rule the headlands about 21 km west-southwest.",
+  "summaryShort": "Point Reyes Station lies on the sheltered east side of Inverness Ridge; a grid estimate puts summer afternoons near 24 °C, while fog rules headlands about 21 km west-southwest.",
   "summaryImmersive": "Fog is the first fact of Point Reyes. Cold water wells up close to this shore, and moist Pacific air passing over it condenses into banks that can cover the ocean for more than 80 km out to sea, thickest from July to September. Out on the headlands the wind at the lighthouse averages about 32 km/h. The figures in this profile belong to Point Reyes Station, the village near the head of Tomales Bay on the east side of Inverness Ridge, where the Park Service says summer is often 10 °C warmer than on the outer coast. In the village June–August afternoons average about 24 °C and nights about 11 °C; winter afternoons sit near 15 °C, and December to February brings about three-fifths of the year’s 834 mm of rain. Dairy cattle have grazed the cool coastal prairie since the 1850s, inside a national seashore since 1962.",
   "whyDistinct": "For most of the year the sea next to this coast is colder than the ocean farther west, because cold water wells up along the shore. Moist air moving east cools over it and condenses into fog, and from late spring through summer warm air aloft presses that cloud into a low marine layer. Inverness Ridge splits the result: the headlands and outer beaches take the fog and wind, while the east side of the ridge and the Tomales Bay shore are sheltered and often 10 °C warmer in summer. Rain differs as sharply, from about 300 mm a year on the Point to about 900 mm at Bear Valley.",
   "climate": {
@@ -109,7 +109,7 @@
     6.8
    ],
    "waterHolding": "moderate",
-   "notes": "The official Inverness series description, read through a search result, describes deep, well-drained loams weathered from granite on uplands with slopes of 9–75%, and an NRCS ecological site description calls the soils of this coastal area mainly old, shallow and acidic. East of the San Andreas Fault the bedrock is Franciscan Complex, with different soils and plants. No published pH range was found; the range shown is an editor’s estimate."
+   "notes": "The official Inverness series description, read through a search result, describes deep, well-drained soils weathered from granite on uplands with slopes of 9–75%, strongly acid near the surface (pH about 5.5) and moderately acid below (about 5.8). An NRCS ecological site description says the soils under Bishop pine in this coastal region are mainly old, shallow, acidic and poorly drained. East of the San Andreas Fault, where the village stands, the bedrock is Franciscan Complex, with different soils and plants. No published pH range covers the village itself; the range shown is an editor’s estimate."
   },
   "growability": {
    "score": 58,
@@ -136,17 +136,17 @@
    "wildfire": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "An illegal campfire on Mount Vision in October 1995 burned about 5,000 ha and destroyed 45 homes in Inverness Park; in August 2020 lightning started the Woodward Fire, which burned nearly 2,000 ha of seashore wilderness."
+    "note": "An illegal campfire on Mount Vision in October 1995 burned about 5,000 ha and destroyed 45 homes and structures, most in Inverness Park; in August 2020 lightning started the Woodward Fire, which burned nearly 2,000 ha of seashore wilderness."
    },
    "flood": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "In December 2014 Marin County reported Highway 1 between Point Reyes Station and Olema closed by severe flooding; the wettest five days of an average year bring about 155 mm in the grid estimate."
+    "note": "On 11 December 2014 Marin County reported Highway 1 between Point Reyes Station and Olema closed by severe flooding and the Olema campground evacuated; the wettest five days of an average year bring about 155 mm in the grid estimate."
    },
    "drought": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "Summers are almost rainless, with a longest dry spell of about 125 days in an average year; in the 2012–2015 drought nearly half the tule elk penned on Tomales Point died for lack of water."
+    "note": "Summers are almost rainless, with a longest dry spell of about 125 days in an average year. In the 2012–2015 drought the elk penned on Tomales Point fell from 540 in 2012 to 286 in 2014; an AP report blamed drought, but the Park Service says water stayed available and puts the low counts down to crowding and poor dry-season forage."
    },
    "extremeHeat": {
     "level": "low",
@@ -287,7 +287,7 @@
     "label": "See northern elephant seals near Chimney Rock",
     "kind": "wildlife",
     "season": "winter",
-    "note": "Elephant seals founded a breeding colony at Chimney Beach in 1981, under cliffs about 30 m high; volunteers help with viewing in winter, and the Chimney Rock trail is noted for spring wildflowers."
+    "note": "Elephant seals founded a breeding colony at Chimney Beach in 1981, under cliffs about 30 m high; docents help keep visitors safe in winter, and the Chimney Rock trail is noted for spring wildflowers."
    },
    {
     "label": "Walk among tule elk on Tomales Point",
@@ -305,7 +305,7 @@
     "label": "Visit Kule Loklo",
     "kind": "culture",
     "season": "year-round",
-    "note": "A re-created Coast Miwok village a short walk from the Bear Valley Visitor Center; the Park Service notes it was built where no village is known to have stood."
+    "note": "A re-created Coast Miwok village a short walk from the Bear Valley Visitor Center; the Park Service notes it stands where no village ever was, though one might have."
    },
    {
     "label": "Paddle and picnic on Tomales Bay",
@@ -402,7 +402,7 @@
     "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
    },
    {
-    "label": "Wikipedia — Point Reyes Station, California (2020 census, GNIS elevation 12 m)",
+    "label": "Wikipedia — Point Reyes Station, California (2020 census, location, history)",
     "kind": "other",
     "url": "https://en.wikipedia.org/wiki/Point_Reyes_Station,_California"
    },
@@ -410,22 +410,117 @@
     "label": "Wikipedia — Point Reyes National Seashore",
     "kind": "other",
     "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
+   },
+   {
+    "label": "Wikipedia — Point Reyes Lighthouse (coordinates, first lit 1870, Coast Guard description)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Point_Reyes_Lighthouse"
+   },
+   {
+    "label": "Wikipedia — Point Reyes (1906 offset, Cermeño, Vizcaíno)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Point_Reyes"
+   },
+   {
+    "label": "Wikipedia — Nova Albion (Drake landing, porcelain evidence)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nova_Albion"
+   },
+   {
+    "label": "Wikipedia — Drake’s Plate of Brass",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Drake%27s_Plate_of_Brass"
+   },
+   {
+    "label": "Wikipedia — Mount Vision Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Vision_Fire"
+   },
+   {
+    "label": "Wikipedia — Orange Skies Day",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Orange_Skies_Day"
+   },
+   {
+    "label": "Wikipedia — Point Reyes Light (newspaper)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Point_Reyes_Light_(newspaper)"
+   },
+   {
+    "label": "Wikipedia — Tomales Bay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tomales_Bay"
+   },
+   {
+    "label": "Wikipedia — Inverness, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Inverness,_California"
+   },
+   {
+    "label": "Wikipedia — Olema, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Olema,_California"
+   },
+   {
+    "label": "Wikipedia — Marshall, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Marshall,_California"
+   },
+   {
+    "label": "Wikipedia — Bolinas, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bolinas,_California"
+   },
+   {
+    "label": "County of Marin — Storm update, 11 December 2014",
+    "kind": "other",
+    "url": "https://www.marincounty.org/main/county-press-releases/press-releases/2014/storm-update-1-121114"
+   },
+   {
+    "label": "USDA NRCS — Official series description, Inverness series (read via search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/I/INVERNESS.html"
+   },
+   {
+    "label": "USDA NRCS — Ecological site group F004BM100CA (read via search result)",
+    "kind": "usda",
+    "url": "https://edit.jornada.nmsu.edu/catalogs/esg/004B/F004BM100CA"
+   },
+   {
+    "label": "UC Marin Master Gardeners — Fruit trees",
+    "kind": "academic",
+    "url": "https://www.ucanr.edu/site/uc-marin-master-gardeners/fruit-trees"
+   },
+   {
+    "label": "UC Marin Master Gardeners — Fog and flora: gardening Marin’s microclimates",
+    "kind": "academic",
+    "url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/fog-and-flora-gardening-marins-microclimates"
+   },
+   {
+    "label": "UC Marin Master Gardeners — Tomatoes",
+    "kind": "academic",
+    "url": "https://ucanr.edu/site/uc-marin-master-gardeners/documents/tomato"
+   },
+   {
+    "label": "PlantMaps — Point Reyes Station climate data (2023 hardiness zone, read via search result)",
+    "kind": "other",
+    "url": "https://plantmaps.com/en/clim/f/us/california/point-reyes-station/climate-data"
    }
   ],
-  "confidenceNotes": "Village climate figures are a Daymet 1 km grid estimate for 1996–2025 with no station check yet (validation is grid-only and rated low). Headland rain, wind and the 10 °C summer contrast come from Park Service pages, not the grid. The hardiness zone is read from the USDA 2023 state map; risk levels and archetypes are editorial.",
+  "confidenceNotes": "Village climate figures are a Daymet 1 km grid estimate for 1996–2025 with no station check yet (validation is grid-only and rated low). Headland rain, wind and the 10 °C summer contrast come from Park Service pages, not the grid. The hardiness zone is read from the USDA 2023 state map and agrees with a PlantMaps listing, though the grid’s coldest night of an average year (about 0 °C) would fall in zone 10a. Soil pH is an editor’s estimate; risk levels and archetypes are editorial.",
   "climateChange": {
-   "outlook2050": "No downscaled projections are loaded for this place. EPA expects a warmer, drier California with longer spells without rain and more severe wildfires. On this coast the open question is the fog: UC Berkeley researchers interviewed by the Park Service found coastal California fog has declined by about 30% in a century.",
-   "outlook2100": "EPA puts likely sea-level rise at about 0.3–1.2 m over the next century, and the state planning standard the Park Service cites at Drakes Beach assumes seas about 1.4 m higher by 2100. Low beaches, estuaries and the Drakes Beach visitor area are most exposed; the village itself stands back from the tide.",
+   "outlook2050": "No downscaled projections are loaded for this place. EPA expects a warmer, drier California with longer spells without rain and more severe wildfires. On this coast the open question is the fog: a UC Berkeley researcher interviewed for a 2012 Park Service podcast said coastal California fog has declined by about 30% in about 100 years.",
+   "outlook2100": "EPA expects seas likely to stand about 0.3–1.2 m higher within the next century, and the state planning standard the Park Service cites at Drakes Beach assumes seas about 1.4 m higher by 2100. Low beaches, estuaries and the Drakes Beach visitor area are most exposed; the village itself stands back from the tide.",
    "keyShifts": [
     {
      "variable": "Summer fog",
      "direction": "down",
-     "note": "Coastal California fog has declined by about 30% in about 100 years, according to UC Berkeley research described by the Park Service."
+     "note": "Coastal California fog has declined by about 30% in about 100 years, according to a UC Berkeley researcher interviewed for a 2012 Park Service podcast."
     },
     {
      "variable": "Sea level",
      "direction": "up",
-     "note": "EPA expects about 0.3–1.2 m of rise over the next century; state planning standards assume seas about 40 cm higher by 2050."
+     "note": "EPA expects seas likely about 0.3–1.2 m higher within the next century; state planning standards assume seas about 40 cm higher by 2050."
     },
     {
      "variable": "Wildfire",
@@ -445,7 +540,7 @@
     "id": "two-sides-of-the-ridge",
     "title": "Two climates on one peninsula",
     "paragraphs": [
-     "The Park Service explains Point Reyes fog in three steps. Through most of the year the water near the coast is colder than the ocean farther west; warm, moist air moving east cools over it and condenses; and from late spring through summer warm air sinking aloft presses the cloud into a low marine layer. The fog can blanket the ocean for more than 80 km offshore and is heaviest in July, August and September.",
+     "A Park Service page and a researcher on a 2012 Park Service podcast explain Point Reyes fog in three steps. Through most of the year the water near the coast is colder than the ocean farther west; warm, moist air moving east cools over it and condenses; and from late spring through summer warm air sinking aloft presses the cloud into a low marine layer. The fog can blanket the ocean for more than 80 km offshore and is heaviest in July, August and September.",
      "Inverness Ridge decides who gets it. The headlands and outer beaches are often smothered, while the east side of the ridge and the Tomales Bay beaches are sheltered, and the Park Service says inland summer temperatures are often 10 °C warmer than on the outer coast. Point Reyes Station sits on that sheltered side: its grid estimate gives June–August afternoons near 24 °C, against winter afternoons near 15 °C. No weather station in the village checks those grid figures yet."
     ]
    },
@@ -454,7 +549,7 @@
     "title": "Wind and fog at the lighthouse",
     "paragraphs": [
      "The headlands reach about 16 km out to sea, and they take the full force of the Pacific. The Park Service gives the average wind at the lighthouse as about 32 km/h, with storm gusts of 112 km/h and a strongest measured wind of 213 km/h; the hardest blows come with southerly gales in November and December. A Coast Guard description of the station called it, by official records, the windiest and foggiest on the Pacific Coast.",
-     "That is why the light was built low. Lit on 1 December 1870, it stands down 313 steps from the observation deck, so that its beam shines beneath the high fog rather than into it. The fog matters on land too: in rainless summers, researchers interviewed for a Park Service podcast estimate, fog drip can supply about a third of the water reaching coastal plant communities."
+     "That is why the light was built low. Lit on 1 December 1870, it stands down 313 steps from the observation deck, so that its beam shines beneath the high fog rather than into it. The fog matters on land too: a 2012 Park Service podcast notes that in rainless summers fog can account for a third of the ecosystem’s water input."
     ]
    },
    {
@@ -486,456 +581,799 @@
   "file": "Chimney Rock Trail Point Reyes December 2016 panorama 2.jpg",
   "alt": "Headlands near Chimney Rock in Point Reyes National Seashore, seen from the Chimney Rock Trail in December 2016"
  },
- "draftSources": [
-  {
-   "field": "place.elevationM",
-   "claim": "GNIS elevation of Point Reyes Station is 39 ft (12 m); stored 15 m is within 5 m and kept",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_Station,_California"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Point Reyes Station is slightly east of the San Andreas Fault near the south end of Tomales Bay, about 0.8 mi (1.3 km) from the nearest tidal flats",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_Station,_California"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Mount Wittenberg, 1,407 ft (429 m), is the highest point in the park",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
-  },
-  {
-   "field": "place.biome",
-   "claim": "Coastal prairie, coastal scrub, rangeland; Bishop pine in northern half; Douglas-fir forest across the southern half of Inverness Ridge",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Fog forms where moist air crosses cold coastal water, can blanket the ocean more than 80 km offshore, heaviest July–September; lighthouse wind averages about 32 km/h",
-   "url": "https://www.nps.gov/pore/learn/nature/weather.htm"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "East side of Inverness Ridge and Tomales Bay beaches are sheltered; inland summer temperatures often 10 °C warmer than headlands; rain about 30 cm on the Point and about 90 cm at Bear Valley",
-   "url": "https://www.nps.gov/pore/learn/nature/weather.htm"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "Upwelling of cold water, warm moist air condenses into fog, warm air masses aloft create an inversion forming the marine layer, late spring through summer",
-   "url": "https://www.nps.gov/pore/learn/nature/weather.htm"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Dairy ranching on the peninsula began with Home Ranch in 1857; the seashore was authorized in 1962",
-   "url": "https://www.nps.gov/pore/learn/historyculture/stories_ranching.htm"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Point Reyes National Seashore authorized on September 13, 1962",
-   "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-point-reyes-national-seashore-california.htm"
-  },
-  {
-   "field": "place.climate.hardinessZone",
-   "claim": "2023 USDA map shades the Point Reyes Station area 9b (outer peninsula 10a)",
-   "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png"
-  },
-  {
-   "field": "place.climate.hardinessZone",
-   "claim": "Point Reyes Station is in USDA zone 9b on the 2023 map (10a on the 2012 map)",
-   "url": "https://plantmaps.com/en/clim/f/us/california/point-reyes-station/climate-data"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Inverness series: deep, well-drained soils formed in material weathered from granite, loam, uplands, slopes 9–75%",
-   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/I/INVERNESS.html"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Soils in this coastal area are primarily old, shallow, acidic and poorly drained",
-   "url": "https://edit.jornada.nmsu.edu/catalogs/esg/004B/F004BM100CA"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "East of the fault is the Franciscan Complex with different soil and flora",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
-  },
-  {
-   "field": "place.growability.orchard",
-   "claim": "Choose fruit trees for the microclimate; apples and pears flourish in northern Marin, pomegranates and figs may thrive better in southern Marin",
-   "url": "https://www.ucanr.edu/site/uc-marin-master-gardeners/fruit-trees"
-  },
-  {
-   "field": "place.growability.homeGarden",
-   "claim": "Cool-season vegetables can be planted year-round in foggy coastal microclimates; artichokes planted September–December give two crops a year",
-   "url": "https://ucanr.edu/node/128547"
-  },
-  {
-   "field": "place.growability.homeGarden",
-   "claim": "In cool West Marin it may take 90 or more calendar days for 70–75 warm and sunny days; choose coastal-cool tomato varieties",
-   "url": "https://ucanr.edu/site/uc-marin-master-gardeners/documents/tomato"
-  },
-  {
-   "field": "place.growability.tricky",
-   "claim": "Tomatoes, eggplants and other nightshades are notoriously difficult in shady conditions",
-   "url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/fog-and-flora-gardening-marins-microclimates"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Cool-season crops include alliums, artichokes, asparagus, brassicas, greens, peas and root vegetables",
-   "url": "https://ucanr.edu/node/128547"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Cool, moist climate gave near-ideal conditions for dairy cows; abundant grass and forbs",
-   "url": "https://www.nps.gov/pore/learn/historyculture/stories_ranching.htm"
-  },
-  {
-   "field": "place.risks.wildfire",
-   "claim": "Vision Fire October 1995: illegal campfire, 12,354 acres, 45 homes destroyed in Inverness Park",
-   "url": "https://en.wikipedia.org/wiki/Mount_Vision_Fire"
-  },
-  {
-   "field": "place.risks.wildfire",
-   "claim": "Vision Fire: 45 homes and structures destroyed; winds 40–50 mph",
-   "url": "https://www.nps.gov/pore/learn/nature/wildlandfire_visionfire_whathappened_19951014.htm"
-  },
-  {
-   "field": "place.risks.wildfire",
-   "claim": "Woodward Fire: lightning, August 2020, 4,929 acres",
-   "url": "https://www.nps.gov/pore/learn/nature/wildlandfire_woodwardfire.htm"
-  },
-  {
-   "field": "place.risks.flood",
-   "claim": "December 2014: Highway 1 South between Point Reyes Station and Olema closed due to severe flooding (search result)",
-   "url": "https://www.marincounty.org/main/county-press-releases/press-releases/2014/storm-update-1-121114"
-  },
-  {
-   "field": "place.risks.drought",
-   "claim": "2012–2015 drought: nearly half the Tomales Point elk died from lack of water",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
-  },
-  {
-   "field": "place.risks.extremeHeat",
-   "claim": "Heat waves are becoming more common in California",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
-  },
-  {
-   "field": "place.risks.smoke",
-   "claim": "Orange Skies Day, 9 September 2020, smoke from North Complex Fire and more than 20 other wildfires",
-   "url": "https://en.wikipedia.org/wiki/Orange_Skies_Day"
-  },
-  {
-   "field": "place.risks.smoke",
-   "claim": "Seashore closed to all public use on 21 August 2020 due to the Woodward Fire",
-   "url": "https://www.nps.gov/pore/learn/nature/wildlandfire_woodwardfire.htm"
-  },
-  {
-   "field": "place.risks.storm",
-   "claim": "Storm gusts 112 km/h, strongest measured 213 km/h; strongest winds in November and December southerly gales",
-   "url": "https://www.nps.gov/pore/learn/nature/weather.htm"
-  },
-  {
-   "field": "place.risks.landslide",
-   "claim": "January 3–5, 1982 storm: more than 18,000 slides transformed into debris flows in the Bay region",
-   "url": "https://www.usgs.gov/publications/landslides-floods-and-marine-effects-storm-january-3-5-1982-san-francisco-bay-region"
-  },
-  {
-   "field": "place.risks.landslide",
-   "claim": "Part of Arch Rock collapsed on March 21, 2015, killing one person",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
-  },
-  {
-   "field": "place.risks.coastal",
-   "claim": "Drakes Beach lot regularly flooded in winter; wave erosion required riprap; Coastal Conservancy standards 40 cm by 2050 and 1.4 m by 2100",
-   "url": "https://www.nps.gov/pore/getinvolved/planning_drakesbeach_adaptation.htm"
-  },
-  {
-   "field": "place.nearbyContrasts[0]",
-   "claim": "Lighthouse coordinates 37.9956, −123.0232 (about 21 km WSW of the village by coordinates)",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_Lighthouse"
-  },
-  {
-   "field": "place.nearbyContrasts[0]",
-   "claim": "Allow 45 minutes to drive ~20 mi (~32 km) from Point Reyes Station area to the lighthouse lot",
-   "url": "https://www.nps.gov/pore/planyourvisit/lighthouse.htm"
-  },
-  {
-   "field": "place.nearbyContrasts[0]",
-   "claim": "Coast Guard description: by official records the windiest and foggiest on the Pacific Coast",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_Lighthouse"
-  },
-  {
-   "field": "place.settlementsWithinZone[0]",
-   "claim": "Population 895 (2020); formerly Olema Station; Cowgirl Creamery located there; provides most services to the peninsula",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_Station,_California"
-  },
-  {
-   "field": "place.settlementsWithinZone[0]",
-   "claim": "Point Reyes Station provides most services to the seashore",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
-  },
-  {
-   "field": "place.settlementsWithinZone[1]",
-   "claim": "Inverness: 1,379 (2020), west shore of Tomales Bay, surrounded by the seashore, summer resort from the 1890s, small marina, general store",
-   "url": "https://en.wikipedia.org/wiki/Inverness,_California"
-  },
-  {
-   "field": "place.settlementsWithinZone[2]",
-   "claim": "Olema: Miwok Olemaloke, “coyote valley”; at Highway 1 and Sir Francis Drake Boulevard; Bear Valley Visitor Center nearby",
-   "url": "https://en.wikipedia.org/wiki/Olema,_California"
-  },
-  {
-   "field": "place.settlementsWithinZone[3]",
-   "claim": "Marshall on the northeast shore of Tomales Bay on State Route 1",
-   "url": "https://en.wikipedia.org/wiki/Marshall,_California"
-  },
-  {
-   "field": "place.settlementsWithinZone[3]",
-   "claim": "Hog Island and Tomales Bay Oyster Company on the east shore of Tomales Bay",
-   "url": "https://en.wikipedia.org/wiki/Tomales_Bay"
-  },
-  {
-   "field": "place.settlementsWithinZone[4]",
-   "claim": "Bolinas: 1,483 (2020); downtown at Bolinas Lagoon",
-   "url": "https://en.wikipedia.org/wiki/Bolinas,_California"
-  },
-  {
-   "field": "place.settlementsWithinZone[4]",
-   "claim": "Palomarin trailhead at the park’s southern entrance outside Bolinas",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
-  },
-  {
-   "field": "place.thingsToDo[0]",
-   "claim": "Bear Valley Trail most popular; fern-laden canyon, Divide Meadow, Arch Rock; Arch Rock collapse 2015",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
-  },
-  {
-   "field": "place.thingsToDo[1]",
-   "claim": "Lighthouse built 1870, 313 steps, about 70 m below observation deck; stairs close in high winds",
-   "url": "https://www.nps.gov/pore/planyourvisit/lighthouse.htm"
-  },
-  {
-   "field": "place.thingsToDo[1]",
-   "claim": "Lighthouse built low to get the light below the fog; gray whales south mid-January, north mid-March",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
-  },
-  {
-   "field": "place.thingsToDo[2]",
-   "claim": "Elephant seal colony at Chimney Beach 1981, 100-ft (30 m) cliffs; docents in winter; Chimney Rock wildflowers",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
-  },
-  {
-   "field": "place.thingsToDo[3]",
-   "claim": "Ten tule elk to Tomales Point 1978; free-ranging herds at Drakes Beach and Limantour",
-   "url": "https://www.nps.gov/pore/learn/nature/tule_elk.htm"
-  },
-  {
-   "field": "place.thingsToDo[3]",
-   "claim": "December 2024 the Tomales Point fence was breached by the NPS",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
-  },
-  {
-   "field": "place.thingsToDo[4]",
-   "claim": "Earthquake Trail 0.6-mile (0.97 km) loop; fence pulled 18 ft (5.5 m) apart in 1906",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
-  },
-  {
-   "field": "place.thingsToDo[5]",
-   "claim": "Kule Loklo re-created village stands where no village ever was; short walk from visitor center",
-   "url": "https://www.nps.gov/pore/learn/historyculture/people_coastmiwok.htm"
-  },
-  {
-   "field": "place.thingsToDo[6]",
-   "claim": "Tomales Bay over submerged San Andreas Fault; Heart’s Desire, Shell Beach; dangerous sandbar",
-   "url": "https://en.wikipedia.org/wiki/Tomales_Bay"
-  },
-  {
-   "field": "place.thingsToDo[7]",
-   "claim": "Hog Island and Tomales Bay Oyster Company retail oysters and have picnic grounds",
-   "url": "https://en.wikipedia.org/wiki/Tomales_Bay"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "2020: 895 people, median age 56.0, 487 housing units of which 394 occupied",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_Station,_California"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "Inverness 2020: 35.3% of housing units vacant",
-   "url": "https://en.wikipedia.org/wiki/Inverness,_California"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "No food services west of Inverness; closest gas station 20 mi (32 km) away in Point Reyes Station",
-   "url": "https://www.nps.gov/pore/planyourvisit/lighthouse.htm"
-  },
-  {
-   "field": "experience.residentFit",
-   "claim": "San Francisco is 42 miles (68 km) via roads",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_Station,_California"
-  },
-  {
-   "field": "experience.travelerFit",
-   "claim": "2.5 million visitors annually",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
-  },
-  {
-   "field": "experience.travelerFit",
-   "claim": "237 km of hiking trails",
-   "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-point-reyes-national-seashore-california.htm"
-  },
-  {
-   "field": "experience.seasons.summer",
-   "claim": "Heavy fogs most common in July, August and September",
-   "url": "https://www.nps.gov/pore/learn/nature/weather.htm"
-  },
-  {
-   "field": "profile.deepSections[1]",
-   "claim": "Average wind 32 km/h, gusts 112 km/h, strongest 213 km/h",
-   "url": "https://www.nps.gov/pore/learn/nature/weather.htm"
-  },
-  {
-   "field": "profile.deepSections[1]",
-   "claim": "Headlands jut 16 km out to sea; lighthouse 1870",
-   "url": "https://www.nps.gov/pore/planyourvisit/lighthouse.htm"
-  },
-  {
-   "field": "profile.deepSections[1]",
-   "claim": "First-order lens first lit December 1, 1870",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_Lighthouse"
-  },
-  {
-   "field": "profile.deepSections[1]",
-   "claim": "Fog can account for 1/3 of the ecosystem’s water input in rainless summers",
-   "url": "https://www.nps.gov/pore/learn/nature/weather.htm"
-  },
-  {
-   "field": "profile.deepSections[2]",
-   "claim": "Plutonic rocks from a southern California batholith displaced by lateral fault motion",
-   "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-point-reyes-national-seashore-california.htm"
-  },
-  {
-   "field": "profile.deepSections[2]",
-   "claim": "Northern half of fault below Tomales Bay, southern half along Olema Creek; Salinian Block",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
-  },
-  {
-   "field": "profile.deepSections[2]",
-   "claim": "In the 1906 earthquake Point Reyes moved north 21 ft (6.4 m)",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes"
-  },
-  {
-   "field": "profile.climateChange",
-   "claim": "Fog declined by about 30 percent in about 100 years in coastal California (Dawson, podcast on NPS page)",
-   "url": "https://www.nps.gov/pore/learn/nature/weather.htm"
-  },
-  {
-   "field": "profile.climateChange",
-   "claim": "Sea level likely to rise one to four feet in the next century; wildfires more severe",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "Coast Miwok villages of 75 to several hundred people; tamál-húye is the Coast Miwok name for Drakes Bay; San Agustín wrecked 1595",
-   "url": "https://www.nps.gov/pore/learn/historyculture/people_coastmiwok.htm"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "Tomales Bay, Coast Miwok Tamal Liwa",
-   "url": "https://en.wikipedia.org/wiki/Tomales_Bay"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "More than 120 archeological sites document a 5,000-year occupation",
-   "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-point-reyes-national-seashore-california.htm"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "Drake landed 17 June 1579, left 23 July; NHL designation October 2012",
-   "url": "https://en.wikipedia.org/wiki/Nova_Albion"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "Vizcaíno named the headland on 6 January 1603, Three Kings’ Day",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes"
-  },
-  {
-   "field": "history.history[1]",
-   "claim": "Feral cattle introduced 1817 with San Rafael Asistencia; Shafters owned almost the whole peninsula by 1857; 31 ranches named by letter A–Z; butter by schooner",
-   "url": "https://www.nps.gov/pore/learn/historyculture/stories_ranching.htm"
-  },
-  {
-   "field": "history.history[1]",
-   "claim": "Olema Station when the railroad arrived in 1875",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_Station,_California"
-  },
-  {
-   "field": "history.history[1]",
-   "claim": "North Pacific Coast Railroad dismantled in 1930",
-   "url": "https://en.wikipedia.org/wiki/Tomales_Bay"
-  },
-  {
-   "field": "history.history[2]",
-   "claim": "Clem Miller introduced the bill in 1962; ranches leased back; January 2025 buy-out of most ranchers, cattle from about 10,000 to 200",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
-  },
-  {
-   "field": "history.history[2]",
-   "claim": "Tule elk extirpated in the 1850s, reintroduced 1978",
-   "url": "https://www.nps.gov/pore/learn/nature/tule_elk.htm"
-  },
-  {
-   "field": "history.history[2]",
-   "claim": "1979 Pulitzer Prize for Public Service for Synanon reporting",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_Light_(newspaper)"
-  },
-  {
-   "field": "history.history[2]",
-   "claim": "Federated Indians of Graton Rancheria recognized December 2000",
-   "url": "https://www.nps.gov/pore/learn/historyculture/people_coastmiwok.htm"
-  },
-  {
-   "field": "history.deep[0]",
-   "claim": "Plate found 1936 by Beryle Shinn, taken to Bolton; failed tests late 1970s; 2002 account of E Clampus Vitus prank; planted around 1933",
-   "url": "https://en.wikipedia.org/wiki/Drake%27s_Plate_of_Brass"
-  },
-  {
-   "field": "history.deep[1]",
-   "claim": "Drake shards sharp breaks vs Cermeño surf-worn; San Agustín kilns began about 1590",
-   "url": "https://en.wikipedia.org/wiki/Nova_Albion"
-  },
-  {
-   "field": "history.deep[1]",
-   "claim": "Cermeño with 70 survivors in an open launch reached Acapulco January 1596",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes"
-  },
-  {
-   "field": "history.deep[1]",
-   "claim": "2008 Tamál-Húye Archeological Project studied indigenous salvage and reuse",
-   "url": "https://www.nps.gov/pore/learn/historyculture/people_coastmiwok.htm"
-  },
-  {
-   "field": "history.deep[2]",
-   "claim": "Vision Fire burned 14% of the seashore; started October 3",
-   "url": "https://en.wikipedia.org/wiki/Mount_Vision_Fire"
-  },
-  {
-   "field": "history.deep[2]",
-   "claim": "Bishop pines grew from seeds released after the 1995 Vision fire",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
-  },
-  {
-   "field": "history.deep[2]",
-   "claim": "Woodward Fire mixed burn severity considered ecologically beneficial",
-   "url": "https://www.nps.gov/pore/learn/nature/wildlandfire_woodwardfire.htm"
-  },
-  {
-   "field": "history.deep[3]",
-   "claim": "Lairds Landing: Felix family c.1861 to 1955, NRHP 2015; oyster farm bought 1972, 40-year permit, closed end of 2014; 1,700 tonnes removed by May 2017",
-   "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
-  },
-  {
-   "field": "hero.file",
-   "claim": "Commons: CC BY-SA 4.0; description names Chimney Rock headlands, Point Reyes National Seashore",
-   "url": "https://commons.wikimedia.org/wiki/File:Chimney_Rock_Trail_Point_Reyes_December_2016_panorama_2.jpg"
-  }
- ]
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryShort",
+    "claim": "Summer afternoons near 24 °C in the village (grid estimate)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 24.1, meanLowC 11.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "June–August nights about 11 °C; winter afternoons near 15 °C; three-fifths of 834 mm falls December–February",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 14.9, precipMm 506.2; annual precipMm 833.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 15 °C, nights near 6 °C, December about 187 mm, frost about one night a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 14.9, meanLowC 6.5; December precip 187.4; frostDays 0.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March–May afternoons about 19 °C, nights about 8 °C, rain about 100 mm in March to 24 mm in May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "spring meanHighC 18.7, meanLowC 8.2; March 101.9 mm, May 24.2 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "June–August about 8 mm, afternoons about 24 °C, nights about 11 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer precipMm 7.8, meanHighC 24.1, meanLowC 11.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September afternoons near 25 °C like August; October about 22 °C; 43 mm October, 97 mm November",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Aug and Sep highC 24.9; Oct 22.4; precip Oct 43.1, Nov 96.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About one day a year above 35 °C and almost no nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 1.2; nightsAbove20C 0.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about 0 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC -0.2; frostDays 0.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Longest dry spell about 125 days; wettest five days about 155 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 124.9; wettest5DayMm 154.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "About 1,700 growing degree days (base 10 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 1707; frostFreeDays 365",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csb: dry summer, warmest month mean below 22 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Aug high 24.9, low 12 (mean about 18.5); July precip 0.1 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "June–August highs 0.1 °C lower than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "change since 1991–2020: jjaHighDeltaC -0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Fog can blanket the ocean more than 80 km offshore, heaviest July–September",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/nature/weather.htm",
+    "quote": "The fog can blanket the ocean for more than 80 km (50 miles) off the shore",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Wind at the lighthouse averages about 32 km/h",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/nature/weather.htm",
+    "quote": "wind speeds tend to average about 32 km/h (20 mph) at the Lighthouse on the Point",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "East side of Inverness Ridge sheltered; inland summer often 10 °C warmer than the headlands",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/nature/weather.htm",
+    "quote": "Inland temperatures in the summer are often 10°C (18°F) degrees warmer than temperatures on the Headlands",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Rain about 300 mm on the Point and about 900 mm at Bear Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/nature/weather.htm",
+    "quote": "Rainfall averages about 30 cm (12 inches) per year out on the Point ... about 90 cm (36 inches) a year at Bear Valley",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Upwelling cold water, moist air condenses, warm air aloft forms the marine layer late spring through summer",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/nature/weather.htm",
+    "quote": "We have upwelling of really cold waters ... so it becomes this so-called marine layer. And this occurs late spring through the summer.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Gusts often 112 km/h, strongest 213 km/h, strongest winds with southerly gales in November and December",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/nature/weather.htm",
+    "quote": "storms often bring winds with gusts of 112 km/h (70 mph), with the strongest winds measured at 213 km/h",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Fog can account for a third of the ecosystem’s water input in rainless summers",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/nature/weather.htm",
+    "quote": "this fog—which can account for 1/3 of the ecosystem's water input—is critical",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Fog declined about 30% in about 100 years in coastal California",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/nature/weather.htm",
+    "quote": "it's declined by about 30 percent in about 100 years here in coastal California",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "About 32 km by road from the Point Reyes Station area to the lighthouse; nearest fuel in Point Reyes Station",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/planyourvisit/lighthouse.htm",
+    "quote": "allow forty-five minutes to drive the ~20 miles (~32 km) from the Bear Valley/Olema/Point Reyes Station area",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "No food services west of Inverness",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/planyourvisit/lighthouse.htm",
+    "quote": "There are no food services west of Inverness",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "313 steps, about 70 m below the observation deck; stairs close in high winds; built 1870",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/planyourvisit/lighthouse.htm",
+    "quote": "the lighthouse—which is located ~240 feet (~70 meters) below the Observation Deck",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Headlands reach about 16 km out to sea",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/planyourvisit/lighthouse.htm",
+    "quote": "The Point Reyes Headlands jut 10 miles (16 km) out to sea",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Woodward Fire, August 2020, lightning, nearly 2,000 ha; seashore closed to all public use",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/nature/wildlandfire_woodwardfire.htm",
+    "quote": "By Thursday, October 1, 2020, the Woodward Fire was 100% contained at 4,929 acres in size.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Woodward Fire mixed severity considered ecologically beneficial",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/nature/wildlandfire_woodwardfire.htm",
+    "quote": "Ecologists consider the Woodward Fire to be ecologically beneficial because it had a mix of burn severity.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "3 October 1995 illegal campfire, winds 64–80 km/h, 45 homes and structures destroyed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/nature/wildlandfire_visionfire_whathappened_19951014.htm",
+    "quote": "October 3: Illegal campfire ignites fuels in wilderness. Winds 40-50 mph. create fire storm which destroys 45 homes and structures.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Vision Fire burned about 5,000 ha, 14% of the seashore, homes in Inverness Park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Vision_Fire",
+    "quote": "Fourteen percent of the Point Reyes National Seashore burned in the fire.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Cattle 1817 with San Rafael asistencia; Shafters owned almost the whole peninsula by 1857; 31 ranches lettered A to Z on Mount Wittenberg; butter by schooner",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/historyculture/stories_ranching.htm",
+    "quote": "In all, the Shafters and Howard dairy ranches numbered 31. ... “Z” Ranch was located at the summit of Mt. Wittenberg",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Dairying on the cool coastal prairie since the 1850s",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/historyculture/stories_ranching.htm",
+    "quote": "The early American settlers of the 1850s were impressed with the cool, moist climate of Point Reyes",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Ten tule elk to Tomales Point in 1978; extirpated in the 1850s; free-ranging herds near Drakes Beach and Limantour",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/nature/tule_elk.htm",
+    "quote": "ten animals (eight females and two males) were transplanted ... to a 2,600-acre fenced enclosure on Tomales Point in 1978",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Park Service says Tomales Point elk had water through the 2012–2015 drought; low counts from overpopulation and poor forage",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/nature/tule_elk.htm",
+    "quote": "The tule elk at Tomales Point had access to water throughout the 2012–2015 drought years.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Coast Miwok villages of 75 to several hundred; tamál-húye is Drakes Bay; San Agustín wrecked 1595",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/historyculture/people_coastmiwok.htm",
+    "quote": "Village communities of 75 to several hundred people developed in sheltered places near fresh water",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Federal recognition in December 2000 as the Federated Indians of Graton Rancheria",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/historyculture/people_coastmiwok.htm",
+    "quote": "Legislation was signed in December 2000 granting the Federated Indians of Graton Rancheria",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Kule Loklo stands where no village ever was",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/historyculture/people_coastmiwok.htm",
+    "quote": "It stands where no village ever was, but where one might have stood.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "2008 Tamál-Húye Archeological Project studied salvage and reuse of the San Agustín cargo",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/learn/historyculture/people_coastmiwok.htm",
+    "quote": "The study examined evidence for indigenous salvage and reuse of the ship's cargo",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Drakes Beach lot floods in winter, riprap needed; standards of 40 cm by 2050 and 1.4 m by 2100",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pore/getinvolved/planning_drakesbeach_adaptation.htm",
+    "quote": "projects should anticipate Sea Level Rise of 40 cm (16 inches) by 2050 and 1.4 meters (55 inches) by 2100",
+    "via": "page"
+   },
+   {
+    "field": "experience.travelerFit",
+    "claim": "237 km of trails; 120 archaeological sites over 5,000 years; seashore authorized 1962",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/nps-geodiversity-atlas-point-reyes-national-seashore-california.htm",
+    "quote": "237 km (147 mi) of hiking trails ... More than 120 archeological sites in Point Reyes document an extensive 5,000-year human occupation",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Granodiorite from a southern California batholith displaced by lateral fault motion",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/nps-geodiversity-atlas-point-reyes-national-seashore-california.htm",
+    "quote": "These intrusive rocks originated from a massive batholith in southern California and were subsequently displaced by lateral fault motion",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Heat waves becoming more common in California; sea level likely up one to four feet in a century; wildfires more severe",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Heat waves are becoming more common ... Sea level is likely to rise between one and four feet in the next century.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "January 1982 storm: more than 18,000 slides became debris flows",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/landslides-floods-and-marine-effects-storm-january-3-5-1982-san-francisco-bay-region",
+    "quote": "more than 18,000 of the slides induced by the storm transformed into debris flows",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "11 December 2014 Highway 1 between Point Reyes Station and Olema closed by severe flooding",
+    "verdict": "supported",
+    "sourceUrl": "https://www.marincounty.org/main/county-press-releases/press-releases/2014/storm-update-1-121114",
+    "quote": "Highway 1 South between Point Reyes Station and Olema is closed due to severe flooding",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "USDA 2023 zone 9b at the head of Tomales Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Northern California; 9b 25 to 30 °F",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Point Reyes Station zone 9b on the 2023 map (10a on 2012 map)",
+    "verdict": "supported",
+    "sourceUrl": "https://plantmaps.com/en/clim/f/us/california/point-reyes-station/climate-data",
+    "quote": "Point Reyes Station is located in USDA Plant Hardiness Zone 9b",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Inverness series: deep, well-drained, from granite, slopes 9–75%, strongly to moderately acid",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/I/INVERNESS.html",
+    "quote": "deep, well drained soils formed in material weathered from granite; strongly acid (pH 5.5)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Bishop pine soils in MLRA 4B mainly old, shallow, acidic and poorly drained",
+    "verdict": "supported",
+    "sourceUrl": "https://edit.jornada.nmsu.edu/catalogs/esg/004B/F004BM100CA",
+    "quote": "within MLRA 4B the soils are primarily old, shallow, acidic and poorly drained",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Apples and pears flourish in northern Marin; figs and pomegranates in southern Marin",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ucanr.edu/site/uc-marin-master-gardeners/fruit-trees",
+    "quote": "in northern Marin, apples and pears flourish, while in southern Marin, pomegranates and figs may thrive better",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Cool-season vegetables year-round in foggy coastal microclimates; artichokes planted September–December give two crops",
+    "verdict": "supported",
+    "sourceUrl": "https://ucanr.edu/site/uc-marin-master-gardeners/article/fog-and-flora-gardening-marins-microclimates",
+    "quote": "In our foggy, coastal microclimates, planting cool-season vegetables is possible year-round",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "90 or more calendar days for 70–75 warm sunny days in parts of West Marin",
+    "verdict": "supported",
+    "sourceUrl": "https://ucanr.edu/site/uc-marin-master-gardeners/documents/tomato",
+    "quote": "it may take 90 or more calendar days for 70-75 warm and sunny days to occur",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "895 residents (2020), median age 56, 487 housing units of which 394 occupied",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_Station,_California",
+    "quote": "There were 487 housing units ... of which 394 (80.9%) were occupied.",
+    "via": "page"
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "San Francisco 68 km by road",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_Station,_California",
+    "quote": "San Francisco is 42 miles (68 km) to the southeast via Point Reyes–Petaluma Road",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Slightly east of the San Andreas Fault; about 1.3 km from the nearest tidal flats",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_Station,_California",
+    "quote": "left Point Reyes Station approximately 0.8 miles (1.3 km) from the nearest tidal flats",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Called Olema Station when the railroad arrived in 1875; Cowgirl Creamery",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_Station,_California",
+    "quote": "The place was called “Olema Station” when the railroad arrived in 1875.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Wittenberg 429 m, highest point in the park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore",
+    "quote": "Mount Wittenberg, at 1,407 feet (429 m), the highest point in the park",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Douglas-fir across southern Inverness Ridge; Bishop pine in northern half; coastal prairie, scrub, rangeland",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore",
+    "quote": "The Bishop pine ( Pinus muricata ) forest is found on slopes in the northern half of the park.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Many Bishop pines grew from seed released after the 1995 fire",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore",
+    "quote": "Many of these trees growing in thick swaths came from seeds released after the 1995 Mt. Vision fire.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Point Reyes Station provides most services to the peninsula",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore",
+    "quote": "The small town of Point Reyes Station, while not located on the peninsula, provides most services to it.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Bear Valley Trail most popular; fern-laden canyon; Divide Meadow; Arch Rock collapse 21 March 2015 killed one",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore",
+    "quote": "A portion of Arch Rock collapsed on March 21, 2015, killing one person.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Elephant seal colony at Chimney Beach 1981 under 30 m cliffs; docents in winter; Chimney Rock wildflowers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore",
+    "quote": "The first elephant seal breeding colony was established at Chimney Beach, which is protected by 100-foot (30 m) cliffs",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Park Service breached the Tomales Point fence in December 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore",
+    "quote": "In December 2024 the Tomales Point fence was breached by the National Park Service",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "January 2025 buy-out cut cattle from about 10,000 to 200",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore",
+    "quote": "reducing the number of cattle from about 10,000 to 200 over the next 1.5 years",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Clem Miller’s bill in 1962 headed off development above Drakes Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore",
+    "quote": "Clem Miller ... wrote and introduced the bill for the establishment of Point Reyes National Seashore in 1962",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Earthquake Trail 0.97 km loop; fence pulled 5.5 m apart in 1906",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore",
+    "quote": "a fence that was pulled 18 feet (5.5 m) apart during the 1906 San Francisco earthquake",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Lighthouse built low to put the light below the fog; whales south mid-January, north mid-March",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore",
+    "quote": "the Point Reyes lighthouse was built low to get the light below the fog",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Lairds Landing settled c.1861 by Felix family, left 1955, NRHP 2015; oyster farm bought 1972, closed end of 2014, 1,700 tonnes removed by May 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore",
+    "quote": "The work to remove the offshore racks and onshore buildings was completed in May 2017; 1,700 tonnes",
+    "via": "page"
+   },
+   {
+    "field": "experience.travelerFit",
+    "claim": "2.5 million visitors annually",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore",
+    "quote": "The Point Reyes National Seashore attracts 2.5 million visitors annually.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Northern half of fault under Tomales Bay, southern half along Olema Creek; Franciscan Complex east of the fault",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore",
+    "quote": "The northern half of the fault is sunk below sea level and forms Tomales Bay and the southern half lies along Olema Creek",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Inverness 1,379 (2020), west shore, surrounded by the seashore, resort from the 1890s, marina, general store; 35.3% vacant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Inverness,_California",
+    "quote": "Surrounded by Point Reyes National Seashore, it is primarily a residential community",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Olema from Olemaloke, coyote valley; Highway 1 at Sir Francis Drake Boulevard; Bear Valley Visitor Center nearby",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Olema,_California",
+    "quote": "The name Olema comes from the Coast Miwok placename meaning “coyote valley”.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Marshall on the east shore of Tomales Bay on Highway 1, an oyster centre",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marshall,_California",
+    "quote": "It is located on the northeast shore of Tomales Bay",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Bolinas 1,483 (2020), bordered by Bolinas Lagoon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bolinas,_California",
+    "quote": "As of the 2020 census, it had a population of 1,483.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Tomales Bay on the submerged San Andreas Fault; Heart’s Desire and Shell Beach; dangerous sandbar",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tomales_Bay",
+    "quote": "The sandbar at the mouth of Tomales Bay is notoriously dangerous, with a long history of small-boat accidents.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7]",
+    "claim": "Hog Island and Tomales Bay Oyster Company, the two largest, retail oysters with picnic grounds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tomales_Bay",
+    "quote": "The two largest producers are Hog Island Oyster Company and Tomales Bay Oyster Company",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "North Pacific Coast Railroad dismantled in 1930; Tamal Liwa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tomales_Bay",
+    "quote": "extended to the Russian River until it was dismantled in 1930",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Lit 1 December 1870; Coast Guard: windiest and foggiest on the Pacific Coast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_Lighthouse",
+    "quote": "Point Reyes is, by official records, the windiest and foggiest on the Pacific Coast.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Lighthouse at 37.9956, −123.0232, about 21 km west-southwest of the village",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_Lighthouse",
+    "quote": "Coordinates : 37°59′44″N 123°01′24″W 37.995621°N 123.023215°W",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Point Reyes moved 6.4 m north in 1906",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes",
+    "quote": "In the 1906 earthquake, Point Reyes moved north 21 ft (6.4 m).",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Cermeño with 70 survivors in an open launch reached Acapulco January 1596",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes",
+    "quote": "loaded it with the 70 surviving crew members ... arrived safely in Acapulco in January 1596",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Vizcaíno named the point on 6 January 1603, Three Kings’ Day",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes",
+    "quote": "on the Day of the Three Kings ... on January 6, 1603",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Drake landed 17 June 1579 and left 23 July; NHL designation October 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nova_Albion",
+    "quote": "a National Historic Landmark designation by the United States Department of the Interior in October 2012",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Drake shards clean-broken, Cermeño shards surf-worn; San Agustín kilns began about 1590",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nova_Albion",
+    "quote": "The San Agustin cargo included pieces from kilns which only began production in about 1590.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Plate found 1936 by Beryle Shinn; tests late 1970s; 2002 account of an E Clampus Vitus prank aimed at Bolton; planted 1933, thrown away and found again",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Drake%27s_Plate_of_Brass",
+    "quote": "The plate was found again, three years later, in 1936, by Beryle Shinn, a shop clerk.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "9 September 2020 smoke from North Complex and more than 20 other fires",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Orange_Skies_Day",
+    "quote": "smoke from the North Complex Fire (including the Bear Fire) and more than 20 other wildfires",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Point Reyes Light won the 1979 Pulitzer Prize for Public Service for Synanon reporting",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Reyes_Light_(newspaper)",
+    "quote": "In 1979, the Light won the Pulitzer Prize for Public Service for a six month investigation into Synanon",
+    "via": "page"
+   },
+   {
+    "field": "hero.file",
+    "claim": "CC BY-SA 4.0 panorama of Chimney Rock headlands from Chimney Rock Trail, Point Reyes National Seashore, 3 December 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chimney_Rock_Trail_Point_Reyes_December_2016_panorama_2.jpg",
+    "quote": "Three-segment panorama of Chimney Rock headlands from Chimney Rock Trail, Point Reyes National Seashore",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort",
+    "was": "sits on the sheltered side of Inverness Ridge, where summer afternoons average about 24 °C,",
+    "now": "Point Reyes Station lies on the sheltered east side of Inverness Ridge; a grid estimate puts summer afternoons near 24 °C, while fog rules headlands about 21 km west-southwest.",
+    "why": "The 24 °C figure is a Daymet grid estimate with no station check; summaryShort must not state it as a measurement."
+   },
+   {
+    "field": "place.biome",
+    "was": "Bishop pine on the northern part of Inverness Ridge",
+    "now": "Bishop pine on slopes in the northern half of the park",
+    "why": "Wikipedia places Bishop pine forest “on slopes in the northern half of the park”, not specifically on the ridge."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "an NRCS ecological site description calls the soils of this coastal area mainly old, shallow and acidic … No published pH range was found",
+    "now": "the NRCS statement is about soils under Bishop pine; Inverness series pH about 5.5–5.8 added; range kept as editor’s estimate",
+    "why": "The NRCS ecological-site sentence describes Bishop pine soils in MLRA 4B, not the whole coastal area; the Inverness series description does publish reaction classes."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "in the 2012–2015 drought nearly half the tule elk penned on Tomales Point died for lack of water",
+    "now": "elk fell from 540 (2012) to 286 (2014); AP blamed drought, the Park Service says water stayed available and cites crowding and poor forage",
+    "why": "The Park Service tule elk page says the Tomales Point elk “had access to water throughout the 2012–2015 drought years”; the death-from-thirst claim is disputed."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "In December 2014 Marin County reported Highway 1 between Point Reyes Station and Olema closed by severe flooding;",
+    "now": "On 11 December 2014 Marin County reported Highway 1 between Point Reyes Station and Olema closed by severe flooding and the Olema campground evacuated;",
+    "why": "Added the date and detail given in the county release."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "destroyed 45 homes in Inverness Park",
+    "now": "destroyed 45 homes and structures, most in Inverness Park",
+    "why": "NPS counts “45 homes and structures”; Wikipedia says most were in one neighbourhood above Inverness Park."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "volunteers help with viewing in winter",
+    "now": "docents help keep visitors safe in winter",
+    "why": "Wikipedia: “Docents help keep the public safe during the winter months”; no source says they assist viewing."
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "it was built where no village is known to have stood",
+    "now": "it stands where no village ever was, though one might have",
+    "why": "Matches the Park Service wording."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "UC Berkeley researchers interviewed by the Park Service found coastal California fog has declined by about 30% in a century.",
+    "now": "a UC Berkeley researcher interviewed for a 2012 Park Service podcast said coastal California fog has declined by about 30% in about 100 years.",
+    "why": "The source is one researcher (Todd Dawson) speaking on a 2012 podcast, not a Park Service finding."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "EPA puts likely sea-level rise at about 0.3–1.2 m over the next century,",
+    "now": "EPA expects seas likely to stand about 0.3–1.2 m higher within the next century,",
+    "why": "House units rule: give a metre range with a height cue (“higher”) so the app converts it."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[Summer fog]",
+    "was": "according to UC Berkeley research described by the Park Service.",
+    "now": "according to a UC Berkeley researcher interviewed for a 2012 Park Service podcast.",
+    "why": "Attribute to the researcher and podcast, as the source does."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[Sea level]",
+    "was": "EPA expects about 0.3–1.2 m of rise over the next century;",
+    "now": "EPA expects seas likely about 0.3–1.2 m higher within the next century;",
+    "why": "House units rule: “m of rise” does not convert; use “higher”."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "The Park Service explains Point Reyes fog in three steps.",
+    "now": "A Park Service page and a researcher on a 2012 Park Service podcast explain Point Reyes fog in three steps.",
+    "why": "The upwelling and inversion steps come from Mike Vasey on the podcast, not from the Park Service page text."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "The fog matters on land too: in rainless summers, researchers interviewed for a Park Service podcast estimate, fog drip can supply about a third of the water reaching coastal plant communities.",
+    "now": "The fog matters on land too: a 2012 Park Service podcast notes that in rainless summers fog can account for a third of the ecosystem’s water input.",
+    "why": "The one-third figure is stated by the podcast narrator, not estimated by the researchers, and the source does not say “fog drip” or “plant communities”."
+   },
+   {
+    "field": "profile.citations[Point Reyes Station]",
+    "was": "Wikipedia — Point Reyes Station, California (2020 census, GNIS elevation 12 m)",
+    "now": "Wikipedia — Point Reyes Station, California (2020 census, location, history)",
+    "why": "The label stated a 12 m elevation that differs from place.elevationM (15 m); the elevation doubt is reported in flags instead."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is read from the USDA 2023 state map; risk levels and archetypes are editorial.",
+    "now": "adds the PlantMaps cross-check, the grid’s 10a-like coldest night, and the soil pH caveat",
+    "why": "Disclose the second source and the remaining doubt."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.drought.note",
+    "claim": "nearly half the tule elk penned on Tomales Point died for lack of water",
+    "why": "Contradicted by the Park Service tule elk page (water available throughout 2012–2015); replaced by the sourced counts and both explanations."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "researchers estimate fog drip supplies a third of the water reaching coastal plant communities",
+    "why": "Not what the source says; replaced with the podcast’s own wording."
+   }
+  ]
+ }
 }

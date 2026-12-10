@@ -11,8 +11,8 @@
   "lat": 37.6485,
   "lon": -118.9721,
   "elevationM": 2461,
-  "reliefContext": "Mammoth Lakes lies at an elevation of 2,461 m on the southwest edge of the Long Valley Caldera, a volcanic basin about 32 km long. Mammoth Mountain, a lava-dome complex partly inside the town limits, rises to 3,369 m on the caldera’s southwest rim, and the Sherwin Range closes the view to the south.",
-  "biome": "Subalpine conifer forest of lodgepole pine, red fir and Jeffrey pine on pumice-covered ground, with sagebrush steppe on the caldera floor to the east",
+  "reliefContext": "Mammoth Lakes lies at an elevation of 2,461 m on the southwest edge of the Long Valley Caldera, a volcanic basin about 32 km long. Mammoth Mountain, a lava-dome complex partly inside the town limits, rises to an elevation of 3,369 m on the caldera’s southwest rim, and the Sherwin Range closes the view to the south.",
+  "biome": "Montane and subalpine conifer forest of lodgepole pine, red fir and Jeffrey pine, with pumice covering much of the ground nearby",
   "koppen": "Dsb",
   "archetypes": [
    "volcanic-upland"
@@ -22,7 +22,7 @@
    "elevation-lapse-rate"
   ],
   "summaryShort": "A ski town at an elevation of 2,461 m on the Long Valley Caldera’s edge, under a mountain whose deep snow is credited to a low Sierra gap.",
-  "summaryImmersive": "Snow is the town’s water, economy and main hazard. In the grid record it lies on the ground on about 180 days a year, and more than half of the year’s 540 mm falls between December and February. Summer is dry and bright: July afternoons reach about 26 °C, nights fall to about 8 °C, and June to August brings only about 35 mm. The ground underfoot is volcanic. The town sits on the edge of the Long Valley Caldera, left by an eruption about 760,000 years ago, and Mammoth Mountain above it still vents carbon dioxide that has killed trees near Horseshoe Lake. Earthquake swarms in May 1980 led to a second road out of town, now the Mammoth Scenic Loop. Winter 2022–23 brought record snow and a local emergency; smoke and nearby wildfires are the summer watch-items.",
+  "summaryImmersive": "Snow is the town’s water, economy and main hazard. In the grid record it lies on the ground on about 180 days a year, and more than half of the year’s 540 mm falls between December and February. Summer is dry and bright: July afternoons reach about 26 °C, nights fall to about 8 °C, and June to August brings only about 35 mm. The ground underfoot is volcanic. The town sits on the edge of the Long Valley Caldera, left by an eruption about 760,000 years ago, and Mammoth Mountain above it still vents carbon dioxide that has killed trees near Horseshoe Lake. Earthquake swarms in May 1980 led to a second road out of town, now the Mammoth Scenic Loop. Winter 2022–23 brought record snow and a local emergency; wildfire and its smoke are the other watch-items.",
   "whyDistinct": "West of town the Sierra crest dips to Mammoth Pass, at an elevation of about 2,835 m the lowest point for more than 400 km along the crest, according to the Park Service. Wikipedia attributes Mammoth Mountain’s unusually heavy snowfall, compared with other eastern Sierra peaks, to this low gap. In the editor’s reading, Pacific storms that elsewhere drop their moisture on higher crests can carry more of it through the gap, which fits the grid record: about 540 mm a year here against about 126 mm at Bishop in the Owens Valley. Elevation then keeps it cold, with frost on about 212 nights a year.",
   "climate": {
    "tempHighC": [
@@ -86,34 +86,30 @@
    "hardinessZone": "6a"
   },
   "soil": {
-   "texture": "Pumice and volcanic ash over glacial deposits and volcanic rock; detailed texture not confirmed from a soil survey",
+   "texture": "Pumice and volcanic ash over volcanic rock in the editor’s reading; texture not confirmed from a soil survey",
    "drainage": "excessive",
    "phRange": [
     5.5,
     7
    ],
    "waterHolding": "low",
-   "notes": "The eruption that made the Long Valley Caldera spread ash and pumice across the region, and the Park Service notes that pumice covering much of nearby Devils Postpile tends to inhibit the growth of understory plants. No county soil survey was read; the pH range is an editor’s estimate for young volcanic soils under conifers, and drainage and water holding are inferred from the pumice."
+   "notes": "Wikipedia says ash from the eruption that made the Long Valley Caldera blanketed much of the western United States, and the Park Service notes that pumice covering much of nearby Devils Postpile tends to inhibit the growth of understory fuels. No county soil survey was read; the pH range is an editor’s estimate for young volcanic soils under conifers, and drainage and water holding are inferred from the pumice."
   },
   "growability": {
    "score": 20,
    "hardinessZone": "6a",
    "growsWell": [
-    "Lettuce",
-    "Spinach",
-    "Radishes",
-    "Beets",
-    "Carrots",
+    "Short-season vegetables, planted as early as frost allows",
     "Pansies and snapdragons",
-    "Native perennials such as California goldenrod and mule ears"
+    "Larkspur and stock"
    ],
    "tricky": [
     "Tomatoes, squash and other warm-season crops",
     "Fruit trees",
     "Anything planted out before late spring without frost cover"
    ],
-   "orchard": "No orchard tradition was found here, and the UC Master Gardeners give their frost dates for Bishop, far lower in the Owens Valley. With about 105 frost-free days and about 660 growing degree days (base 10 °C) in the grid record, fruit trees are a gamble at this elevation.",
-   "homeGarden": "UC Master Gardeners of Inyo and Mono Counties say high-elevation places such as Mammoth Lakes have a very limited growing season: plant early, choose short-season crops, use cold frames or water tents and always be ready to cover plants against frost."
+   "orchard": "No orchard tradition was found here. With about 105 frost-free days and about 660 growing degree days (base 10 °C) in the grid record, the editor judges fruit trees a gamble at this elevation.",
+   "homeGarden": "UC Master Gardeners of Inyo and Mono Counties say high-elevation places such as Mammoth Lakes have a very limited growing season, with frosts that make planning difficult. For the mountains they advise planting as soon as you can, growing short-season crops and always being ready to protect plants from frost."
   },
   "risks": {
    "wildfire": {
@@ -124,7 +120,7 @@
    "flood": {
     "level": "moderate",
     "trend": "mixed",
-    "note": "Flooding here comes from snowmelt rather than rivers in town: after the record snow of 2023 the Inyo National Forest ran a flood response with road closures during the spring runoff."
+    "note": "After the record snow of 2023 the Inyo National Forest ran a flood response, closing forest roads damaged by storms and by record snowmelt runoff through June and July."
    },
    "drought": {
     "level": "elevated",
@@ -149,12 +145,12 @@
    "storm": {
     "level": "elevated",
     "trend": "mixed",
-    "note": "The Town’s after-action report describes the 2022–23 winter, with record snowfalls of up to about 1,800 cm, as an unparalleled challenge; the Town Manager proclaimed a local emergency."
+    "note": "The Town’s after-action report reports record snowfalls of up to 715 inches, about 1,800 cm, in 2022–23, and the Town Manager proclaimed a local emergency on 3 March 2023."
    },
    "landslide": {
     "level": "moderate",
     "trend": "stable",
-    "note": "The earthquake swarm of May 1980 set off landslides and rockfalls, and nine people were injured, mainly by falling rocks; steep slopes and avalanche terrain surround the town."
+    "note": "The 25 May 1980 shocks set off rockfalls that injured nine people, at least two of them in Yosemite, and a shock on 27 May injured four more; the Forest Service warns that rockslides and avalanches happen in the surrounding mountains."
    },
    "coastal": {
     "level": "very-low",
@@ -173,19 +169,23 @@
   "liveSignals": {
    "costPressure": 72,
    "accessFriction": 70,
-   "note": "A resort town: at the 2020 census 68.6% of its 9,330 housing units were counted vacant, which in the editor’s reading reflects second homes and visitor lodging. Mammoth Hospital is a 17-bed critical access hospital without labor and delivery services; Northern Inyo Hospital in Bishop is among the county’s receiving hospitals. Reno’s airport is about 274 km away by road, and Bishop’s airport has seasonal flights.",
+   "note": "A resort town: at the 2020 census 68.6% of its 9,330 housing units were counted vacant, which in the editor’s reading reflects second homes and visitor lodging. Mammoth Hospital is a 17-bed critical access hospital, and Northern Inyo Hospital in Bishop is among the county’s receiving hospitals; in 2022 a nursing shortage led Mammoth Hospital to direct expectant mothers to Northern Inyo for births. Reno is about 274 km by road on US 395, by the Park Service’s figure, and Bishop’s airport has seasonal flights.",
    "sources": [
     {
      "label": "Wikipedia — Mammoth Lakes, California (2020 census housing; transportation)",
      "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
     },
     {
-     "label": "AMA FREIDA — Mammoth Hospital (beds, trauma status)",
+     "label": "AMA FREIDA — Mammoth Hospital (beds)",
      "url": "https://freida.ama-assn.org/institution/050248"
     },
     {
      "label": "Mono County EMS — receiving hospitals",
      "url": "https://monocounty.ca.gov/ems/page/receiving-hospitals"
+    },
+    {
+     "label": "Northern Inyo Healthcare District — NIHD and Mammoth Hospital collaborate on childbirth (2022)",
+     "url": "https://nih.org/nihd-news/2022/march/nihd-and-mammoth-hospital-collaborate-on-childbi"
     },
     {
      "label": "National Park Service — Devils Postpile directions (road distance from Reno)",
@@ -207,7 +207,7 @@
    "Devils Postpile"
   ],
   "whoWouldLove": "Skiers and snowboarders who want long seasons, runners and other athletes who train at altitude, and anyone who likes dry, bright summers with cold nights and volcanic country to explore.",
-  "whoMightNot": "Gardeners wanting a long season, people who dislike shovelling snow for months or driving icy passes, and anyone needing specialist medical care, maternity services or a large airport close by.",
+  "whoMightNot": "Gardeners wanting a long season, people who dislike shovelling snow for months or driving icy passes, and anyone needing specialist medical care or a large airport close by.",
   "confidence": "moderate",
   "nearbyContrasts": [
    {
@@ -232,7 +232,7 @@
     "name": "June Lake",
     "role": "village",
     "population": "611 (2020)",
-    "note": "About 17 km northwest, strung along the June Lake Loop (State Route 158) under the Sierra escarpment; its summer population grows by an estimated 2,500 visitors."
+    "note": "About 17 km northwest, strung along the June Lake Loop (State Route 158); its summer population grows by an estimated 2,500 visitors."
    },
    {
     "name": "Crowley Lake",
@@ -249,7 +249,7 @@
    {
     "name": "Mammoth City",
     "role": "ghost-town",
-    "note": "Mining camp of 1878 that served the Mineral Hill claims south of today’s town; it reached about 1,500 people before heavy winters, the company’s closure in 1880 and a fire emptied it."
+    "note": "Mining camp of 1878 that served the Mineral Hill claims south of today’s town; it reached about 1,500 people, then heavy winters, the company’s closure in early 1880 and a fire that November, which destroyed almost half of it, left fewer than 10 people by 1888."
    }
   ],
   "thingsToDo": [
@@ -257,7 +257,7 @@
     "label": "Ski or ride Mammoth Mountain",
     "kind": "winter-sport",
     "season": "winter to spring",
-    "note": "Founded by Dave McCoy, with more than 1,400 ha of terrain and a vertical drop of about 940 m served by 25 lifts; in summer the gondola carries mountain bikers and sightseers."
+    "note": "Founded by Dave McCoy; the Forest Service counts 34 lifts, two gondolas and 150 named trails, and Wikipedia gives a vertical drop of about 940 m. In summer the gondola carries mountain bikers and sightseers."
    },
    {
     "label": "Take the shuttle to Devils Postpile and Rainbow Falls",
@@ -269,25 +269,25 @@
     "label": "Walk to the Inyo Craters",
     "kind": "trail",
     "season": "summer to autumn",
-    "note": "Three steam-explosion craters on Deer Mountain, off the Mammoth Scenic Loop; the two southern pits are about 180 m across, with small ponds in their floors."
+    "note": "Three steam-explosion craters on Deer Mountain, reached by a spur road off the Mammoth Scenic Loop; the two southern pits are about 180 m across, with small ponds in their floors."
    },
    {
-    "label": "Look into Hot Creek Geologic Site",
+    "label": "Look into Hot Creek",
     "kind": "nature",
     "season": "summer to autumn",
-    "note": "Boiling water rises from the creek bed among fumaroles; a Forest Service order bars entry to the creek, its hot springs and steam vents, so watch from the trail."
+    "note": "Boiling water rises from the creek bed among fumaroles; a Forest Service order in force through 2026 bars entry to a stretch of the creek, its hot springs and steam vents, so watch from above."
    },
    {
-    "label": "Paddle and fish in the Mammoth Lakes Basin",
+    "label": "Visit the lakes of the Mammoth Lakes Basin",
     "kind": "water",
     "season": "summer",
     "note": "Lake Mary, south of town, has recreation facilities; Horseshoe Lake nearby sits in the tree-kill area where volcanic carbon dioxide seeps from the ground."
    },
    {
-    "label": "Cross-country ski the groomed forest trails",
+    "label": "Cross-country ski the groomed basin trails",
     "kind": "winter-sport",
     "season": "winter",
-    "note": "The Forest Service grooms more than 50 km of non-motorized winter trails in and around Mammoth Lakes."
+    "note": "In the Mammoth Lakes Basin, Tamarack Lodge Nordic Center and Mammoth Nordic groom more than 39 km of trails, and since January 2025 the Town of Mammoth Lakes manages the winter trail grooming program the Forest Service ran."
    }
   ]
  },
@@ -296,7 +296,7 @@
   "seasons": {
    "winter": "Afternoons near 6 °C and nights near −8 °C, with about 290 mm of precipitation from December to February; the ranger station averaged about 260 cm of snowfall over those three months in 2006–2020. In 2022–23 record snow brought a local emergency.",
    "spring": "Snow lingers while the days lengthen: afternoons climb from about 9 °C in March to 16 °C in May, and nights stay below freezing until May, when they reach about 0 °C.",
-   "summer": "Dry and bright: afternoons near 25 °C, nights near 7 °C and only about 35 mm of rain from June to August. The Devils Postpile shuttle runs and the lakes open for boats.",
+   "summer": "Dry and bright: afternoons near 25 °C, nights near 7 °C and only about 35 mm of rain from June to August. The Park Service’s shuttle to Devils Postpile typically runs in summer.",
    "autumn": "Afternoons fall from about 22 °C in September to 10 °C in November and nights drop below freezing by October, when precipitation returns after a dry September."
   },
   "travelerFit": "Visitors come for Mammoth Mountain’s long ski season, the basalt columns of Devils Postpile, the Inyo Craters and Hot Creek, and summer lakes, trails and mountain biking.",
@@ -326,7 +326,7 @@
    {
     "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Northern California",
     "kind": "usda",
-    "note": "Town shaded 6a at its boundary with 5b on the higher ground to the west.",
+    "note": "The town point lies in 6a, with 5b on the Long Valley Caldera floor immediately to the north and east.",
     "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png"
    },
    {
@@ -388,9 +388,99 @@
     "label": "Wikipedia — Mono people",
     "kind": "other",
     "url": "https://en.wikipedia.org/wiki/Mono_people"
+   },
+   {
+    "label": "Wikipedia — June Lake, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/June_Lake,_California"
+   },
+   {
+    "label": "Wikipedia — Crowley Lake, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Crowley_Lake,_California"
+   },
+   {
+    "label": "Wikipedia — Lee Vining, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lee_Vining,_California"
+   },
+   {
+    "label": "USDA Forest Service — Inyo Craters trailhead",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r05/inyo/recreation/inyo-craters-trailhead"
+   },
+   {
+    "label": "USDA Forest Service — Hot Creek closure order",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r05/inyo/alerts/hot-creek-closure-order"
+   },
+   {
+    "label": "USDA Forest Service — Inyo National Forest winter sports",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r05/inyo/recreation/opportunities/winter-sports"
+   },
+   {
+    "label": "CAL FIRE — Pack Fire incident",
+    "kind": "other",
+    "url": "https://www.fire.ca.gov/incidents/2025/11/13/pack-fire"
+   },
+   {
+    "label": "Town of Mammoth Lakes — 2022/23 Winter Storms After Action Report",
+    "kind": "other",
+    "url": "https://townofmammothlakes.ca.gov/1306/202223-Winter-Storms-After-Action-Report"
+   },
+   {
+    "label": "InciWeb — Inyo National Forest flood response, road update of 13 July 2023",
+    "kind": "other",
+    "url": "https://inciweb.wildfire.gov/incident-publication/cainf-inyo-national-forestflood-response/road-openings-and-closures-update-on-inyo-national-forestjuly-13"
+   },
+   {
+    "label": "Great Basin Unified APCD — wildfire smoke exceptional event demonstration, Mammoth Lakes, Sept–Oct 2020",
+    "kind": "other",
+    "url": "https://www.gbuapcd.org/District/AirQualityPlans/MammothLakes/20230914_EE_DemonstrationMammothLakesSeptOct2020FINAL.pdf"
+   },
+   {
+    "label": "NPR — Mammoth Mountain wraps up its second-longest ski season (2023)",
+    "kind": "other",
+    "url": "https://www.npr.org/2023/08/08/1192634111/mammoth-mountain-wraps-up-its-second-longest-ski-season-in-history"
+   },
+   {
+    "label": "AMA FREIDA — Mammoth Hospital",
+    "kind": "other",
+    "url": "https://freida.ama-assn.org/institution/050248"
+   },
+   {
+    "label": "Mono County EMS — receiving hospitals",
+    "kind": "other",
+    "url": "https://monocounty.ca.gov/ems/page/receiving-hospitals"
+   },
+   {
+    "label": "Northern Inyo Healthcare District — childbirth services with Mammoth Hospital (2022)",
+    "kind": "other",
+    "url": "https://nih.org/nihd-news/2022/march/nihd-and-mammoth-hospital-collaborate-on-childbi"
+   },
+   {
+    "label": "UC Master Gardeners of Inyo and Mono Counties — annuals",
+    "kind": "other",
+    "url": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/annuals"
+   },
+   {
+    "label": "UC Master Gardeners of Inyo and Mono Counties — getting started",
+    "kind": "other",
+    "url": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/getting-started"
+   },
+   {
+    "label": "Plantmaps — Mammoth Lakes climate data (hardiness zone)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/california/mammoth-lakes/climate-data"
+   },
+   {
+    "label": "Wikimedia Commons — Lake Mary Mammoth September 2016.jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Lake_Mary_Mammoth_September_2016.jpg"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the datasheet marks them grid-only, with station validation pending. The NOAA 1991–2020 normals for the Mammoth Lakes ranger station, about 1 km away, agree within about 1 °C on seasonal highs and lows, though the station’s annual precipitation is higher, about 602 mm against 540 mm. Snowfall figures come from named station or Town sources, not the grid. The storm-spillover explanation for the snow is the editor’s reading of the low gap in the crest; no local measurement of it was found. Risk levels are editorial.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the datasheet marks them grid-only, with station validation pending. The NOAA 1991–2020 normals for the Mammoth Lakes ranger station, about 1 km away, agree within about 1.5 °C on seasonal highs and lows (the station’s summer nights are about 1.4 °C milder), though the station’s annual precipitation is higher, about 602 mm against 540 mm. Snowfall figures come from named station or Town sources, not the grid. The storm-spillover explanation for the snow is the editor’s reading of the low gap in the crest; no local measurement of it was found. Risk levels are editorial.",
   "climateChange": {
    "outlook2050": "EPA reports that California has warmed and that less precipitation falls as snow while more melts during winter; at this elevation snow should persist, but the editor expects more mixed rain at the lower edge of town and shorter seasons in thin years.",
    "outlook2100": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of California wildfires, and declining snowpack to shorten winter recreation seasons; no downscaled projection for Mammoth Lakes was used here.",
@@ -432,9 +522,9 @@
     "id": "living-on-a-restless-caldera",
     "title": "Living on a restless caldera",
     "paragraphs": [
-     "About 760,000 years ago an eruption emptied a magma chamber here and the ground collapsed into the Long Valley Caldera, about 32 km long. Wikipedia puts the material it released at about 500 times that of Mount St. Helens in 1980. The caldera is still thermally active, and USGS says its geothermal system fuels the Casa Diablo power plant, which makes enough electricity for 40,000 homes.",
+     "About 760,000 years ago an eruption emptied a magma chamber here and the ground collapsed into the Long Valley Caldera, about 32 km long. By Wikipedia’s figures it released about 500 times as much material as Mount St. Helens in 1980. The caldera is still thermally active, and USGS says its geothermal system fuels the Casa Diablo power plant, which makes enough electricity for 40,000 homes.",
      "Unrest is recent. In May 1980 a swarm that included four magnitude-6 earthquakes struck the caldera’s southern margin, with a dome-shaped uplift of the caldera floor about 25 cm high; a second road out of town was built and named the Mammoth Scenic Loop after local objections to “Mammoth Escape Route”. USGS ties later seismicity, gas emission and tree kill to a dike intrusion beneath Mammoth Mountain in 1989.",
-     "The gas is the hazard residents meet most directly. Carbon dioxide seeping from the mountain’s south flank killed trees across about 69 ha near Horseshoe Lake, and in April 2006 three ski patrollers died after falling into a fumarole on the mountain. USGS runs a dense network of sensors here to track unrest, and the Forest Service keeps Hot Creek’s waters closed to entry."
+     "Gas has done visible harm. Carbon dioxide seeping from the mountain’s south flank killed trees across about 69 ha near Horseshoe Lake, and in April 2006 three ski patrollers died after falling into a fumarole on the mountain. USGS runs a dense network of sensors here to track unrest, and a Forest Service order in force through 2026 bars entry to a stretch of Hot Creek and its hot springs."
     ]
    },
    {
@@ -442,7 +532,7 @@
     "title": "Snow as living and hazard",
     "paragraphs": [
      "The town lives on snow. Dave McCoy, a hydrographer who skied to measure the snowpack, set up a rope tow on Mammoth Mountain in 1942 and opened its first chairlift in 1955, and Wikipedia describes the town’s economy as primarily tourism-based. In 2023 the resort’s season ran into August, its second-longest, after a record winter.",
-     "That winter shows the other side. The Town’s after-action report describes record snowfalls of up to about 1,800 cm in 2022–23 and a local emergency proclaimed by the Town Manager, and the following spring the Inyo National Forest ran a flood response as the snowpack melted. EPA, meanwhile, reports that California’s snowpack has declined since the 1950s and warns that thinner snow can shorten ski seasons.",
+     "That winter shows the other side. The Town’s after-action report describes record snowfalls of up to 715 inches, about 1,800 cm, in 2022–23 and a local emergency proclaimed by the Town Manager on 3 March 2023, and as the snow melted that spring and summer the Inyo National Forest ran a flood response and closed storm-damaged roads. EPA, meanwhile, reports that California’s snowpack has declined since the 1950s and warns that thinner snow can shorten ski seasons.",
      "Summer brings a different risk. In September and October 2020 smoke from the Creek Fire, the Slink Fire and the SQF Complex reached the air monitors in Mammoth Lakes, and in November 2025 the Pack Fire burned about 8 km² near Crowley Lake, destroying 30 structures. EPA expects heat and drought to make California’s fires more severe, frequent and extensive."
     ]
    }
@@ -452,7 +542,7 @@
   "why": "Mammoth Lakes sits on the east side of the Sierra Nevada, below the lowest notch in the crest for hundreds of kilometres. Wikipedia credits that gap with Mammoth Mountain’s unusually heavy snow, and the grid record gives the town about four times Bishop’s precipitation, most of it in winter. Elevation keeps it cold: at an elevation of 2,461 m frost comes on about 212 nights a year and snow covers the ground for about half the year. Below it lies the Long Valley Caldera, still warm enough to feed hot springs and a power plant, and the mountain above still breathes carbon dioxide. Snow, sun and volcanic ground together made the place a ski town.",
   "immersive": "Pumice crunches underfoot on the forest trails, a reminder that the town stands on the rim of a collapsed volcano. Winter afternoons hover near 6 °C, and snow lies on the ground for about half the year. By July the air is dry and the afternoons warm to about 26 °C, but the nights still cool to about 8 °C. East of town the forest opens onto the sagebrush floor of the caldera, where Hot Creek boils up from its bed; west and up the hill, the gondola climbs Mammoth Mountain, and near Horseshoe Lake dead trees stand where gas from below killed them.",
   "seasons": {
-   "summer": "Bright and dry: afternoons near 25 °C, nights near 7 °C and only about 35 mm of rain from June to August. The lakes open for fishing and boating, the shuttle runs down to Devils Postpile, and smoke from Sierra fires is the season’s wildcard, as in 2020."
+   "summer": "Bright and dry: afternoons near 25 °C, nights near 7 °C and only about 35 mm of rain from June to August. The shuttle runs down to Devils Postpile, and smoke from Sierra fires is the season’s wildcard, as in 2020."
   },
   "contrasts": [
    {
@@ -466,361 +556,757 @@
   ],
   "history": [
    "People crossed the Sierra crest near here for thousands of years. The Park Service says archaeological evidence points to crossings east of Devils Postpile at least 7,500 years ago, and obsidian fragments that likely came from Casa Diablo, in the caldera east of town, show the area’s part in the California obsidian trade 2,500 to 5,000 years ago. North Fork Mono trading parties came over Mammoth Pass to meet the Paiute and often stayed until the pine nuts ripened. The Eastern Mono, the Owens Valley Paiute who call themselves Nüümü, ranged along the Owens River from Long Valley south to Owens Lake.",
-   "Mining brought the first town. In 1877 prospectors staked claims on Mineral Hill south of today’s town, and by the end of 1878 about 1,500 people lived in the camp of Mammoth City. Heavy snow in 1879 and 1880, the mining company’s closure in early 1880 and a fire that November emptied it. A smaller settlement, now Old Mammoth, grew near Mammoth Creek on logging and tourism; the post office opened in 1923, and when State Route 203 was finished in 1937 businesses moved north to the present town site. In 1911 President Taft made Devils Postpile a national monument after a proposed dam threatened the basalt columns.",
-   "Skiing made the modern town. Dave McCoy, a Los Angeles Department of Water and Power hydrographer who skied to measure snowpack, ran a rope tow on McGee Mountain from 1938, moved to Mammoth Mountain in 1942, won a Forest Service permit in 1953 and opened the first chairlift in 1955. A 1972 state Supreme Court ruling in a local lawsuit, Friends of Mammoth, extended California’s environmental review law to private projects that need government approval. The town incorporated in 1984; McCoy sold the ski area in 2005 and died in 2020, aged 104."
+   "Mining brought the first town. In 1877 prospectors staked claims on Mineral Hill south of today’s town, and by the end of 1878 about 1,500 people lived in the camp of Mammoth City. Heavy snow in 1879 and 1880 and the mining company’s closure in early 1880 began its decline, a fire that November destroyed almost half the camp, and by 1888 fewer than 10 people remained. A smaller settlement, now Old Mammoth, grew near Mammoth Creek on logging and tourism; the post office opened in 1923, and when State Route 203 was finished in 1937 businesses moved north to the present town site. In 1911 President Taft made Devils Postpile a national monument after a proposed dam threatened the basalt columns.",
+   "Skiing made the modern town. Dave McCoy, a hydrographer for the City of Los Angeles who skied to measure snowpack, ran a rope tow on McGee Mountain from 1938, moved to Mammoth Mountain in 1942, received a Forest Service permit in 1953, after no one bid for it, and opened the first chairlift in 1955. A 1972 state Supreme Court ruling in a local lawsuit, Friends of Mammoth, extended California’s environmental review law to private projects that need government approval. The town incorporated in 1984; McCoy sold the ski area in 2005 and died in 2020, aged 104."
   ],
   "deepTitle": "Caldera ski town",
   "deep": [
-   "The eruption that formed Long Valley sent ash across much of the western United States and left a layer of welded ash, the Bishop Tuff, that fills the caldera floor and runs south toward Bishop. Afterward a lake filled the caldera until it overtopped the southern rim and cut the Owens River Gorge; Crowley Lake, a reservoir behind a dam in the gorge, partly restores it.",
+   "The eruption that formed Long Valley sent ash across much of the western United States and left solidified ash, the Bishop Tuff, across the caldera floor and down the slope southeast toward Bishop. Afterward a lake filled the caldera until it overtopped the southern rim and cut the Owens River Gorge; Crowley Lake, a reservoir behind a dam in the gorge, partly restores it.",
    "McCoy’s first rope tow ran on parts from a Model A Ford truck, and a Bishop bank turned down his loan until the bank’s secretary, Roma Carriere, urged it to lend; they married in 1941. When no one bid for a Mammoth Mountain permit, the Forest Service gave it to McCoy on condition that he develop the area, and his crew dug and poured the footings for the first chairlift themselves by Thanksgiving 1955.",
-   "The Friends of Mammoth case began in 1971, when residents sued over two proposed apartment buildings. Until then the state’s environmental review law was commonly taken to cover only publicly funded projects; the 1972 ruling set the precedent that private projects needing government approval must be reviewed too, and for the town it came as it was growing fast around the ski area.",
+   "The Friends of Mammoth case began in 1971, when residents sued over two proposed apartment buildings. Until then the state’s environmental review law was commonly taken to cover only publicly funded projects; the 1972 ruling set the precedent that private projects needing government approval must be reviewed too.",
    "The earthquakes of 25 to 27 May 1980 struck over the Memorial Day weekend. Damage was worst in Mammoth Lakes, with collapsed chimneys, broken water pipes and a surface rupture under the elementary school; eighty people were rescued from stalled lifts on the mountain, and visitors jammed the main road leaving town. Property values fell on fears of an eruption."
   ]
  },
  "hero": {
   "file": "Lake Mary Mammoth September 2016.jpg",
-  "alt": "Lake Mary in the Mammoth Lakes Basin, Mono County, California, ringed by conifers in September 2016"
+  "alt": "Lake Mary, south of Mammoth Lakes in Mono County, California, reflecting forest, mountains and clouds on 5 September 2016"
  },
- "draftSources": [
-  {
-   "field": "place.elevationM",
-   "claim": "Mammoth Lakes elevation 2,461 m in the infobox, GNIS feature 2412936",
-   "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Long Valley Caldera about 32 km long east–west",
-   "url": "https://en.wikipedia.org/wiki/Long_Valley_Caldera"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Mammoth Mountain is a 3,369 m lava-dome complex on the southwest rim of Long Valley Caldera",
-   "url": "https://www.usgs.gov/volcanoes/mammoth-mountain"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Mammoth Mountain partially located in the town; Sherwin Range dominates the view to the south",
-   "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
-  },
-  {
-   "field": "place.biome",
-   "claim": "Lodgepole pine, red fir and Jeffrey pine forests; pumice covering the area",
-   "url": "https://www.nps.gov/depo/learn/historyculture/american-indians-of-the-middle-fork-valley.htm"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "Mammoth Pass, at an elevation of about 2,835 m, is the lowest point for more than 400 km along the Sierra crest",
-   "url": "https://www.nps.gov/depo/learn/historyculture/american-indians-of-the-middle-fork-valley.htm"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "Mammoth Mountain’s unusually large snowfall compared with other Eastern Sierra peaks is due to its location in a low gap in the Sierra crest",
-   "url": "https://en.wikipedia.org/wiki/Mammoth_Mountain"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Caldera formed 760,000 years ago; May 1980 swarm with four M6 earthquakes; secondary road named Mammoth Scenic Loop",
-   "url": "https://en.wikipedia.org/wiki/Long_Valley_Caldera"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Carbon dioxide degassing near Horseshoe Lake killed trees across about 69 ha",
-   "url": "https://en.wikipedia.org/wiki/Mammoth_Mountain"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Record snowfalls of up to about 1,800 cm in 2022–23; Town Manager proclaimed a local emergency",
-   "url": "https://townofmammothlakes.ca.gov/1306/202223-Winter-Storms-After-Action-Report"
-  },
-  {
-   "field": "place.climate.hardinessZone",
-   "claim": "2023 USDA map shades Mammoth Lakes 6a at the boundary with 5b to the west",
-   "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png"
-  },
-  {
-   "field": "place.koppen",
-   "claim": "Mammoth Lakes has a warm-summer humid continental climate (Dsb)",
-   "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Pumice covering the Devils Postpile area tends to inhibit the growth of understory fuels",
-   "url": "https://www.nps.gov/depo/learn/historyculture/american-indians-of-the-middle-fork-valley.htm"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Bishop Tuff eruption ash blanketed much of the western United States",
-   "url": "https://en.wikipedia.org/wiki/Long_Valley_Caldera"
-  },
-  {
-   "field": "place.growability.homeGarden",
-   "claim": "High elevations such as Mammoth Lakes have a very limited growing season; plant early, short-season crops, be ready to protect from frost",
-   "url": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/annuals"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Cool-season crop list: lettuce, spinach, beets, carrots, radishes; season extenders such as cold frames and water tents",
-   "url": "https://ucanr.edu/sites/newinyomonomg/Eastern_Sierra_Gardening/Vegetables/"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Cool-season annuals for high-elevation summers include pansies and snapdragons",
-   "url": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/annuals"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Native perennials California goldenrod and narrowleaf mule ears, marked deer resistant",
-   "url": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/plant-selection"
-  },
-  {
-   "field": "place.risks.wildfire",
-   "claim": "Pack Fire began 13 November 2025 on McGee Creek Road near Crowley Lake; about 800 ha; 30 structures destroyed",
-   "url": "https://www.fire.ca.gov/incidents/2025/11/13/pack-fire"
-  },
-  {
-   "field": "place.risks.wildfire",
-   "claim": "Higher temperatures and drought are likely to increase the severity, frequency and extent of wildfires",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
-  },
-  {
-   "field": "place.risks.flood",
-   "claim": "Inyo National Forest flood response with road openings and closures",
-   "url": "https://inciweb.wildfire.gov/incident-publication/cainf-inyo-national-forestflood-response/road-openings-and-closures-update-on-inyo-national-forestjuly-13"
-  },
-  {
-   "field": "place.risks.flood",
-   "claim": "2023 spring runoff joint FAQ for the eastern Sierra",
-   "url": "https://www.inyocounty.us/sites/default/files/2023-05/Joint%20FAQ%20-%202023%20Spring%20Runoff.pdf"
-  },
-  {
-   "field": "place.risks.drought",
-   "claim": "Periods without rain are likely to become longer, making droughts more severe",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
-  },
-  {
-   "field": "place.risks.extremeHeat",
-   "claim": "Station record high 33 °C and record low −27 °C, extremes 1993–2021",
-   "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
-  },
-  {
-   "field": "place.risks.smoke",
-   "claim": "Wildfire smoke from the Creek, Slink and SQF Complex fires affected Mammoth Lakes monitors in September–October 2020",
-   "url": "https://www.gbuapcd.org/District/AirQualityPlans/MammothLakes/20230914_EE_DemonstrationMammothLakesSeptOct2020FINAL.pdf"
-  },
-  {
-   "field": "place.risks.storm",
-   "claim": "2022–23 record snowfalls up to about 1,800 cm; unparalleled challenge; local emergency",
-   "url": "https://townofmammothlakes.ca.gov/1306/202223-Winter-Storms-After-Action-Report"
-  },
-  {
-   "field": "place.risks.landslide",
-   "claim": "Nine people injured, associated with rockfalls; landslides and rockfalls accompanied the shocks",
-   "url": "https://en.wikipedia.org/wiki/1980_Mammoth_Lakes_earthquakes"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Mammoth Lakes population 7,191 (2020); only incorporated town in Mono County; incorporated 1984",
-   "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "June Lake population 611 (2020); along State Route 158; summer population grows by an estimated 2,500 visitors",
-   "url": "https://en.wikipedia.org/wiki/June_Lake,_California"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Crowley Lake population 980 (2020), elevation 2,115 m",
-   "url": "https://en.wikipedia.org/wiki/Crowley_Lake,_California"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Crowley Lake reservoir behind a dam in the Owens River Gorge partly restores the caldera lake",
-   "url": "https://en.wikipedia.org/wiki/Long_Valley_Caldera"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Lee Vining population 217 (2020), southwest shore of Mono Lake; SR 120 to Tioga Pass, east entrance of Yosemite",
-   "url": "https://en.wikipedia.org/wiki/Lee_Vining,_California"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Mammoth City 1878 camp of 1,500; heavy snow 1879–80; company shut 1880; November 1880 fire",
-   "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Ski area founded by McCoy; about 1,420 ha, about 940 m vertical, 25 lifts; summer gondola for mountain bikers",
-   "url": "https://en.wikipedia.org/wiki/Mammoth_Mountain"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Devils Postpile columns up to 18 m long; Rainbow Falls on Middle Fork San Joaquin; mandatory shuttle",
-   "url": "https://en.wikipedia.org/wiki/Devils_Postpile_National_Monument"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Most visitors must park at the ski area and use the mandatory shuttle",
-   "url": "https://www.nps.gov/depo/planyourvisit/directions.htm"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Inyo Craters: three phreatic craters on Deer Mountain; southern pits about 180 m across with small ponds; Hot Creek boiling water and fumaroles",
-   "url": "https://www.fs.usda.gov/r05/inyo/recreation/long-valley-caldera-region"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Forest order restricts entry close to Hot Creek, including hot springs and steam vents",
-   "url": "https://www.fs.usda.gov/r05/inyo/alerts/hot-creek-closure-order"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Lake Mary is south of the town and has recreation facilities",
-   "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "More than 50 km of groomed non-motorized winter trails in and around Mammoth Lakes",
-   "url": "https://www.fs.usda.gov/r05/inyo/recreation/opportunities/winter-sports"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "2020 census: 9,330 housing units, 68.6% vacant; Bishop airport seasonal service",
-   "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "Mammoth Hospital 17 beds; trauma center indicator No",
-   "url": "https://freida.ama-assn.org/institution/050248"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "Mammoth Hospital is a modern, 17-bed Critical Access Hospital",
-   "url": "https://local.mammothtimes.com/mammoth-lakes-ca/mammoth-hospital-760-934-3311"
-  },
-  {
-   "field": "place.growability.orchard",
-   "claim": "Owens Valley guide gives average frost dates for Bishop",
-   "url": "https://ucanr.edu/sites/newinyomonomg/Eastern_Sierra_Gardening/Vegetables/"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Pack Fire started on McGee Creek Road west of Highway 395 near Crowley Lake",
-   "url": "https://www.fire.ca.gov/incidents/2025/11/13/pack-fire"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "Northern Inyo Hospital in Bishop listed as a receiving hospital; no labor and delivery at Mammoth Hospital",
-   "url": "https://monocounty.ca.gov/ems/page/receiving-hospitals"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "From Reno drive south on US 395 about 274 km to State Route 203",
-   "url": "https://www.nps.gov/depo/planyourvisit/directions.htm"
-  },
-  {
-   "field": "place.whoWouldLove",
-   "claim": "Elite long-distance runners live and train in the thin air",
-   "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
-  },
-  {
-   "field": "profile.citations",
-   "claim": "Mammoth Lakes RS normals 1991–2020: DJF highs 5.1 °C, lows −8.3 °C; JJA highs 24.0 °C, lows 7.9 °C; annual precipitation about 602 mm; elevation 2,379 m",
-   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00045280&format=csv&dataTypes=ANN-PRCP-NORMAL,DJF-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMAX-NORMAL,JJA-TMIN-NORMAL&includeStationName=true&includeStationLocation=1"
-  },
-  {
-   "field": "profile.citations",
-   "claim": "Average snowfall about 430 cm (2006–2020, NWS); Dec–Feb about 262 cm",
-   "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
-  },
-  {
-   "field": "profile.climateChange",
-   "claim": "Snowpack declined since the 1950s; less precipitation falls as snow; diminishing snowpack can shorten ski seasons",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Bishop Tuff eruption released about 500 times the material of Mount St. Helens in 1980",
-   "url": "https://en.wikipedia.org/wiki/Long_Valley_Caldera"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Casa Diablo power plant generates enough power for 40,000 homes; USGS dense sensor array",
-   "url": "https://www.usgs.gov/volcanoes/long-valley-caldera"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Unrest including seismicity, gas emission and tree kill linked to a 1989 dike intrusion beneath Mammoth Mountain",
-   "url": "https://www.usgs.gov/volcanoes/mammoth-mountain"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Three ski patrollers died in April 2006 after falling into a fumarole",
-   "url": "https://en.wikipedia.org/wiki/Mammoth_Mountain"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "1980 uplift about 25 cm high; name changed from Mammoth Escape Route to Mammoth Scenic Loop",
-   "url": "https://en.wikipedia.org/wiki/Long_Valley_Caldera"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Resort season ran into August 2023, its second-longest",
-   "url": "https://www.npr.org/2023/08/08/1192634111/mammoth-mountain-wraps-up-its-second-longest-ski-season-in-history"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Economy primarily tourism-based",
-   "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
-  },
-  {
-   "field": "history.history",
-   "claim": "Crossings at least 7,500 years ago; Casa Diablo obsidian trade 2,500–5,000 years ago; North Fork Mono over Mammoth Pass to meet the Paiute until pine nuts ripened",
-   "url": "https://www.nps.gov/depo/learn/historyculture/american-indians-of-the-middle-fork-valley.htm"
-  },
-  {
-   "field": "history.history",
-   "claim": "Eastern Mono (Owens Valley Paiute) self-name Nüümü; ranged from Long Valley south to Owens Lake",
-   "url": "https://en.wikipedia.org/wiki/Mono_people"
-  },
-  {
-   "field": "history.history",
-   "claim": "1877 claims on Mineral Hill; 1923 post office; 1937 Highway 203; 1972 Friends of Mammoth ruling",
-   "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
-  },
-  {
-   "field": "history.history",
-   "claim": "Gold found near Mammoth Lakes in 1905; dam proposal; Taft protected Devils Postpile in 1911",
-   "url": "https://en.wikipedia.org/wiki/Devils_Postpile_National_Monument"
-  },
-  {
-   "field": "history.history",
-   "claim": "McCoy: LADWP hydrographer; McGee Mountain rope tow 1938; Mammoth 1942; permit 1953; chairlift 1955; sold 2005; died 2020 aged 104",
-   "url": "https://en.wikipedia.org/wiki/Dave_McCoy"
-  },
-  {
-   "field": "history.deep",
-   "claim": "Model A Ford parts; bank secretary Roma Carriere; married 1941; no one bid for the permit; lift installed by Thanksgiving 1955",
-   "url": "https://en.wikipedia.org/wiki/Dave_McCoy"
-  },
-  {
-   "field": "history.deep",
-   "claim": "Lake filled the caldera and overtopped the southern rim, cutting the Owens River Gorge",
-   "url": "https://en.wikipedia.org/wiki/Long_Valley_Caldera"
-  },
-  {
-   "field": "history.deep",
-   "claim": "Memorial Day 1980 quakes: collapsed chimneys, surface rupture under elementary school, 80 rescued from lifts, road congestion",
-   "url": "https://en.wikipedia.org/wiki/1980_Mammoth_Lakes_earthquakes"
-  },
-  {
-   "field": "history.deep",
-   "claim": "1980 earthquake sent property values plummeting on fears of an eruption",
-   "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
-  },
-  {
-   "field": "hero",
-   "claim": "CC BY-SA 4.0 own work; description “Lake Mary, Mono County, California”; categories Mammoth Lakes, California and Mammoth Lakes Basin",
-   "url": "https://commons.wikimedia.org/wiki/File:Lake_Mary_Mammoth_September_2016.jpg"
-  }
- ]
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Snow on the ground about 180 days; about 540 mm a year, more than half in Dec–Feb; July highs about 26 °C, lows about 8 °C; Jun–Aug about 35 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "snowpackDays 179.6; annual precipMm 539.4; winter precipMm 288.2; Jul highC 26.2, lowC 8; summer precipMm 34.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter afternoons near 6 °C, nights near −8 °C, about 290 mm; summer afternoons near 25 °C, nights near 7 °C; spring 9→16 °C; autumn 22→10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 6.2, meanLowC -8.4, precipMm 288.2; summer meanHighC 24.6, meanLowC 6.5; Mar 8.9, May 16.4; Sep 21.6, Nov 10",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Frost on about 212 nights; about 105 frost-free days; about 660 growing degree days; longest dry spell about 62 days; coldest night of an average year about −20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 212.1; frostFreeDays 105; growingDegreeDaysBase10C 662; longestDrySpellDays 61.9; coldestNightOfAnAverageYearC -20",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Bishop about 126 mm a year and summer highs near 36 °C; Yosemite Valley about 900 mm, snow on the ground about 18 days, summer highs near 29 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "bishop-ca annual precipMm 126.1, summer meanHighC 36; yosemite-valley-ca precipMm 902.5, snowpackDays 18.4, summer meanHighC 29.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "June–August highs about 0.4 °C above the 1991–2020 means",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.4, janLowDeltaC -0.2, annualPrecipDeltaPct 1.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.citations[NOAA]",
+    "claim": "Mammoth Lakes RS 1991–2020: DJF highs 5.1 °C, lows −8.3 °C; JJA highs 24.0 °C, lows 7.9 °C; 602 mm; elevation 2,379 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00045280&format=csv&dataTypes=ANN-PRCP-NORMAL,DJF-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMAX-NORMAL,JJA-TMIN-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "MAMMOTH LAKES RS, 37.6478, -118.9617, 2378.7, ANN-PRCP 23.72, DJF-TMAX 41.2, DJF-TMIN 17.1, JJA-TMAX 75.2, JJA-TMIN 46.2",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 2,461 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California",
+    "quote": "Elevation 8,075 ft (2,461 m) … GNIS feature ID 2412936",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Mammoth Lakes]",
+    "claim": "Population 7,191 (2020); only incorporated town in Mono County; incorporated 1984",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California",
+    "quote": "Mammoth Lakes is the only incorporated town in Mono County … As of the 2020 United States census, the population was 7,191",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Warm-summer humid continental climate (Dsb)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California",
+    "quote": "Mammoth Lakes has a warm-summer humid continental climate (Dsb) with long, very snowy winters, and warm, dry summers.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Station snowfall about 430 cm a year and about 260 cm Dec–Feb (NWS 2006–2020); records 33 °C and −27 °C (1993–2021)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California",
+    "quote": "Average snowfall inches (cm) … 34.4 (87) Dec, 33.5 (85) Jan, 35.5 (90) Feb … 169.6 (429.9); record high 91 (33), record low −16 (−27)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mammoth Mountain partly in the town; Sherwin Range dominates the view south; Lake Mary south of town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California",
+    "quote": "on the west, Mammoth Mountain looms over the town, while to the south, the Sherwin Range dominates the view … Lake Mary is south of the town",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "2020 census: 9,330 housing units, 68.6% vacant; seasonal flights from Bishop airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California",
+    "quote": "There were 9,330 housing units … of which 2,934 (31.4%) were occupied and 68.6% were vacant",
+    "via": "page"
+   },
+   {
+    "field": "place.whoWouldLove",
+    "claim": "Elite long-distance runners train at altitude here",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California",
+    "quote": "great for high-altitude athletic training, including among elite long-distance runners, who live and train in the thin air",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1877 Mineral Hill claims; 1,500 people in Mammoth City by end of 1878; heavy snow 1879–80; company shut 1880; November 1880 fire",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California",
+    "quote": "By the end of 1878, 1,500 people settled in the mining camp called Mammoth City … In November 1880, a large fire destroyed almost half of the settlement",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Old Mammoth near Mammoth Creek; post office 1923; Highway 203 completed 1937",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California",
+    "quote": "The first post office at Mammoth Lakes opened in 1923. The completion of Highway 203 in 1937 led many businesses from Old Mammoth to relocate north",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Friends of Mammoth: 1971 suit over two apartment buildings; 1972 ruling extended CEQA to private projects needing government approval",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California",
+    "quote": "In 1971, a group of Mammoth Lakes residents filed a lawsuit against two proposed apartment buildings … Prior to the lawsuit, CEQA was commonly understood as only applying to publicly funded developments",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "1980 quake sent property values down on eruption fears",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California",
+    "quote": "sent area property values plummeting on fears of a potential volcanic eruption",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[snow]",
+    "claim": "Economy primarily tourism-based",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California",
+    "quote": "Mammoth Lakes' economy is primarily tourism-based.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Long Valley Caldera about 32 km long",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Long_Valley_Caldera",
+    "quote": "measuring about 20 miles (32 km) long (east-west), 11 miles (18 km) wide (north-south)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Caldera formed 760,000 years ago; ash blanketed much of the western US",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Long_Valley_Caldera",
+    "quote": "The caldera was formed 760,000 years ago … Ash from this eruption blanketed much of the western part of what is now the United States.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[caldera]",
+    "claim": "Material released about 500 times Mount St. Helens 1980 (600 vs 1.2 cubic km)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Long_Valley_Caldera",
+    "quote": "released 600 cubic kilometers (144 cu mi) of material … Mount St. Helens eruption was a VEI-5 eruption releasing 1.2 km3",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[caldera]",
+    "claim": "May 1980 swarm with four magnitude-6 quakes; 25 cm dome uplift; Mammoth Escape Route renamed Mammoth Scenic Loop",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Long_Valley_Caldera",
+    "quote": "four Richter magnitude 6 earthquakes … 10-inch (25 cm) dome-shaped uplift … changed to the Mammoth Scenic Loop after Mammoth-area businesses and landowners complained",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Bishop Tuff fills the slope toward Bishop; caldera lake overtopped southern rim, cut Owens River Gorge; Crowley Lake partial restoration",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Long_Valley_Caldera",
+    "quote": "overtopped the southern rim of the caldera, eroded the sill, and created the Owens River Gorge. A human-made dam in the gorge has created Crowley Lake",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Mammoth Mountain’s unusually large snowfall is due to a low gap in the Sierra crest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Mountain",
+    "quote": "notable for the unusually large amount of snowfall it receives compared to other Eastern Sierra peaks … due to its location in a low gap in the Sierra crest",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[caldera]",
+    "claim": "CO2 from the south flank killed trees on about 69 ha near Horseshoe Lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Mountain",
+    "quote": "degassing large amounts of carbon dioxide out of its south flank, near Horseshoe Lake … six regions that total about 170 acres (0.69 km2)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[caldera]",
+    "claim": "Three ski patrollers died in April 2006 at a fumarole",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Mountain",
+    "quote": "In April 2006, three members of the Mammoth Mountain Ski Area ski patrol died while on duty when a fumarole caused a snow bridge to collapse",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[ski]",
+    "claim": "Vertical about 940 m; summer gondola for mountain bikers and sightseers; Mammoth Mountain partly in the town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Mountain",
+    "quote": "3,100 ft (940 m) of vertical … In the summer months the ski gondolas are used by mountain bikers and tourists",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mammoth Mountain is a 3,369 m lava-dome complex on the southwest rim of Long Valley Caldera",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/volcanoes/mammoth-mountain",
+    "quote": "Mammoth Mountain is a 3,369-m (11,053 ft) high lava-dome complex on the southwest topographic rim of Long Valley Caldera.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[caldera]",
+    "claim": "Unrest including seismicity, gas emission and tree kill tied to a 1989 dike intrusion; USGS dense sensor array",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/volcanoes/mammoth-mountain",
+    "quote": "Recent volcanic unrest, including seismicity, gas emission, and tree kill, is thought to be related to a dike intrusion beneath Mammoth Mountain in 1989.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[caldera]",
+    "claim": "Geothermal system fuels Casa Diablo plant, enough power for 40,000 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/volcanoes/long-valley-caldera",
+    "quote": "A robust geothermal system inside the caldera fuels the Casa Diablo power plant, which generates enough power for 40,000 homes.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "McCoy: hydrographer who skied to measure snowpack; McGee rope tow 1938 on Model A parts; Mammoth 1942; permit 1953 after no bids; chairlift by Thanksgiving 1955",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dave_McCoy",
+    "quote": "In 1953, the Forest Service gave McCoy the permit on the condition that he develop the mountain as a ski resort.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Bank secretary, his future wife, urged the loan; married Roma Carriere 1941",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dave_McCoy",
+    "quote": "The bank initially turned him down, but the bank's secretary, his future wife, urged the bank to make the loan.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "McCoy sold the ski area in 2005 and died in 2020 aged 104",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dave_McCoy",
+    "quote": "In 2005, McCoy announced that he was retiring … died on February 8, 2020 … at the age of 104.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Memorial Day 1980 quakes: chimneys, water pipes, rupture under the elementary school, 80 rescued on the mountain, road congestion",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1980_Mammoth_Lakes_earthquakes",
+    "quote": "A surface rupture propagated beneath and damaged the town's elementary school considerably. Eighty people had to be rescued on Mammoth Mountain",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Nine rockfall injuries on 25 May; four more on 27 May",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1980_Mammoth_Lakes_earthquakes",
+    "quote": "There were nine injuries associated with rockfalls including at least two reported in Yosemite National Park … The additional shock on May 27 injured another four people",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Devils Postpile]",
+    "claim": "Basalt columns up to 18 m long; Rainbow Falls on the Middle Fork San Joaquin",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Devils_Postpile_National_Monument",
+    "quote": "many are up to 60 feet (18 m) long",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Taft protected Devils Postpile in 1911 after a dam proposal",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Devils_Postpile_National_Monument",
+    "quote": "a proposal to build a hydroelectric dam called for blasting the Postpile into the river … in 1911, President William Howard Taft protected the area",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Eastern Mono (Owens Valley Paiute), self-name Nüümü, ranged from Long Valley to Owens Lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mono_people",
+    "quote": "along the Owens Rivers from Long Valley on the north to Owens Lake on the south",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[June Lake]",
+    "claim": "611 (2020); along SR 158; summer population grows by about 2,500 visitors",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/June_Lake,_California",
+    "quote": "The population of the CDP was 611 at the 2020 census. In the summer, the population can grow by an estimated 2,500 visitors",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Crowley Lake]",
+    "claim": "980 (2020) at an elevation of 2,115 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crowley_Lake,_California",
+    "quote": "Crowley Lake sits at an elevation of 6,939 feet (2,115 m). The 2020 United States census reported Crowley Lake's population as 980.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Lee Vining]",
+    "claim": "217 (2020); southwest shore of Mono Lake; SR 120 climbs to Tioga Pass, Yosemite east entrance",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lee_Vining,_California",
+    "quote": "State Route 120 climbs west from Lee Vining 12 miles (19 km) to the top of Tioga Pass, the east entrance to Yosemite National Park.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Mammoth Pass at 9,300 ft (about 2,835 m), lowest point for more than 250 miles (about 400 km) of the crest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/depo/learn/historyculture/american-indians-of-the-middle-fork-valley.htm",
+    "quote": "Mammoth Pass, which at 9,300 feet is the lowest point for more than 250 miles along the Sierra crest",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Crossings at least 7,500 years ago; Casa Diablo obsidian trade 2,500–5,000 years ago; North Fork Mono stayed until pine nuts ripened",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/depo/learn/historyculture/american-indians-of-the-middle-fork-valley.htm",
+    "quote": "humans began crossing the Sierra Crest east of Devils Postpile at least 7,500 years ago. Obsidian fragments, likely originating from the Casa Diablo",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Lodgepole pine, red fir and Jeffrey pine forests; pumice inhibits understory fuels",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/depo/learn/historyculture/american-indians-of-the-middle-fork-valley.htm",
+    "quote": "red fir and Jeffrey pine forests … the extent of the pumice covering the area, which tends to inhibit the growth of understory fuels",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Reno to SR 203 about 170 miles (274 km) on US 395; shuttle from the ski area",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/depo/planyourvisit/directions.htm",
+    "quote": "From Reno, drive south on U.S. Highway 395 for approximately 3 hours (170 miles) to State Route 203.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Inyo Craters]",
+    "claim": "Three phreatic craters on Deer Mountain; southern pits about 180 m across with ponds; Hot Creek boiling water and fumaroles",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r05/inyo/recreation/long-valley-caldera-region",
+    "quote": "The two southern most Inyo Craters are open pits in a forested area that are about 600 feet across",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Inyo Craters]",
+    "claim": "Reached by a turnoff from the Mammoth Scenic Loop",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r05/inyo/recreation/inyo-craters-trailhead",
+    "quote": "turn right on Mammoth Scenic Loop. Follow this paved, two-lane road 2.7 miles to the Inyo Craters turnoff",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[Hot Creek]",
+    "claim": "Order bars entry to a stretch of Hot Creek, hot springs and steam vents, effective through 31 Dec 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r05/inyo/alerts/hot-creek-closure-order",
+    "quote": "Entering or being in Hot Creek (including the Hot Creek hot springs and associated steam vents) … effective from December 31, 2024, through December 31, 2026",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[cross-country]",
+    "claim": "Nordic centers groom over 24 miles (about 39 km); grooming program transferred to the Town in January 2025; FS counts 34 lifts, two gondolas",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r05/inyo/recreation/opportunities/winter-sports",
+    "quote": "Tamarack Lodge Nordic Center and Mammoth Nordic groom over 24 miles of trails … 34 lifts, two gondolas, 150 named trails",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Snowpack declined since the 1950s; less precipitation as snow; shorter ski seasons; more severe, frequent, extensive wildfires; longer rainless periods",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Since the 1950s, the snowpack has declined in California … Diminishing snowpack can shorten the season for skiing",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Pack Fire began 13 Nov 2025 on McGee Creek Road near Crowley Lake; 1,974 acres (about 8 km²); 30 structures destroyed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fire.ca.gov/incidents/2025/11/13/pack-fire",
+    "quote": "started November 13, 2025 near McGee Creek Road west of Highway 395 at Crowley Lake … 1,974 acres … 30 structures destroyed",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Record snowfalls up to 715 inches in 2022–23; Town Manager proclaimed a local emergency 3 March",
+    "verdict": "supported",
+    "sourceUrl": "https://townofmammothlakes.ca.gov/1306/202223-Winter-Storms-After-Action-Report",
+    "quote": "record snowfalls reaching up to 715 inches … On March 3, the Town Manager proclaimed a local emergency",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "2023 Inyo National Forest flood response closed roads after storm damage and record snowmelt runoff",
+    "verdict": "supported",
+    "sourceUrl": "https://inciweb.wildfire.gov/incident-publication/cainf-inyo-national-forestflood-response/road-openings-and-closures-update-on-inyo-national-forestjuly-13",
+    "quote": "Repairs were slowed by record-breaking snowmelt runoff and thunderstorms",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Smoke from the Creek, Slink and SQF Complex fires affected Mammoth Lakes PM10 monitors in Sept–Oct 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.gbuapcd.org/District/AirQualityPlans/MammothLakes/20230914_EE_DemonstrationMammothLakesSeptOct2020FINAL.pdf",
+    "quote": "Exceptional Event Demonstration for Wildfire Smoke Impacts to Mammoth Lakes PM10 Monitors in September and October 2020",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[snow]",
+    "claim": "2022–23 season ran into August, the second-longest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.npr.org/2023/08/08/1192634111/mammoth-mountain-wraps-up-its-second-longest-ski-season-in-history",
+    "quote": "Mammoth Mountain wraps up its second-longest ski season in history",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Mammoth Hospital has 17 beds and is a critical access hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://freida.ama-assn.org/institution/050248",
+    "quote": "17 beds, and it is a critical access hospital",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Northern Inyo Hospital in Bishop is a Mono County receiving hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://monocounty.ca.gov/ems/page/receiving-hospitals",
+    "quote": "Northern Inyo Hospital 150 Pioneer Lane Bishop, CA 93514",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "In 2022 a nursing shortage led Mammoth Hospital to direct expectant mothers to NIHD",
+    "verdict": "supported",
+    "sourceUrl": "https://nih.org/nihd-news/2022/march/nihd-and-mammoth-hospital-collaborate-on-childbi",
+    "quote": "the extreme nationwide nursing shortage has impacted Mammoth Hospital's ability to adequately staff its Labor and Delivery unit",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "High elevations such as Mammoth Lakes have a very limited growing season; cool-season annuals include pansies, snapdragons, larkspur, stock",
+    "verdict": "supported",
+    "sourceUrl": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/annuals",
+    "quote": "High elevations such as Mammoth Lakes and Aspendell have a very limited growing season",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "In the mountains plant as soon as you can, grow short-season crops, be ready to protect from frost",
+    "verdict": "supported",
+    "sourceUrl": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/getting-started",
+    "quote": "Plant everything as soon as you can and grow short-season crops. Always be ready to protect from a frost.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA map shades the town point 6a, with 5b on the caldera floor to the north and east",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Northern California; zone 6a −23.3 to −20.6 °C; 5b −26.1 to −23.3 °C (map read at the town point)",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Second source: Mammoth Lakes in zone 6a",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/california/mammoth-lakes/climate-data",
+    "quote": "Plantmaps lists Mammoth Lakes in USDA Plant Hardiness Zone 6a",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "CC BY-SA 4.0; description “Lake Mary, Mono County, California.”; taken 5 September 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Mary_Mammoth_September_2016.jpg",
+    "quote": "Lake Mary, Mono County, California. … Creative Commons Attribution-Share Alike 4.0 International license",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Directions and distances: Bishop 60 km ESE, Yosemite Valley 54 km WNW, June Lake 17 km NW, Crowley Lake 21 km ESE, Lee Vining 37 km NNW, station 1 km E",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crowley_Lake,_California",
+    "quote": "Coordinates: 37.56806°N 118.75139°W (computed: 21.4 km at 115°, east-southeast)",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "rises to 3,369 m",
+    "now": "rises to an elevation of 3,369 m",
+    "why": "Phrased with a cue word so the app converts the height; figure unchanged (USGS 3,369 m)."
+   },
+   {
+    "field": "place.biome",
+    "was": "Subalpine conifer forest of lodgepole pine, red fir and Jeffrey pine on pumice-covered ground, with sagebrush steppe on the caldera floor to the east",
+    "now": "Montane and subalpine conifer forest of lodgepole pine, red fir and Jeffrey pine, with pumice covering much of the ground nearby",
+    "why": "The sagebrush-steppe clause had no source; the Park Service page lists lodgepole pine, red fir and Jeffrey pine forests and pumice for nearby Devils Postpile."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "smoke and nearby wildfires are the summer watch-items",
+    "now": "wildfire and its smoke are the other watch-items",
+    "why": "The nearby Pack Fire burned in November, not summer; the 2020 smoke was in September–October."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Pumice and volcanic ash over glacial deposits and volcanic rock; detailed texture not confirmed from a soil survey",
+    "now": "Pumice and volcanic ash over volcanic rock in the editor’s reading; texture not confirmed from a soil survey",
+    "why": "No source was found for “glacial deposits” under the pumice; removed and the texture marked as the editor’s reading."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The eruption that made the Long Valley Caldera spread ash and pumice across the region, and the Park Service notes that pumice covering much of nearby Devils Postpile tends to inhibit the growth of understory plants.",
+    "now": "Wikipedia says ash from the eruption that made the Long Valley Caldera blanketed much of the western United States, and the Park Service notes that pumice covering much of nearby Devils Postpile tends to inhibit the growth of understory fuels.",
+    "why": "The Park Service says “understory fuels”, not plants; Wikipedia speaks of ash, not pumice, spread across the region."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "[\"Lettuce\", \"Spinach\", \"Radishes\", \"Beets\", \"Carrots\", \"Pansies and snapdragons\", \"Native perennials such as California goldenrod and mule ears\"]",
+    "now": "[\"Short-season vegetables, planted as early as frost allows\", \"Pansies and snapdragons\", \"Larkspur and stock\"]",
+    "why": "Only the high-elevation annuals list (larkspur, snapdragons, pansies, stock) and the advice to grow short-season crops could be confirmed for Mammoth Lakes; the vegetable list came from an Owens Valley guide, and California goldenrod and mule ears could not be confirmed."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "No orchard tradition was found here, and the UC Master Gardeners give their frost dates for Bishop, far lower in the Owens Valley. With about 105 frost-free days and about 660 growing degree days (base 10 °C) in the grid record, fruit trees are a gamble at this elevation.",
+    "now": "No orchard tradition was found here. With about 105 frost-free days and about 660 growing degree days (base 10 °C) in the grid record, the editor judges fruit trees a gamble at this elevation.",
+    "why": "The claim about Master Gardener frost dates for Bishop could not be confirmed; the judgement is now marked as the editor’s."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "UC Master Gardeners of Inyo and Mono Counties say high-elevation places such as Mammoth Lakes have a very limited growing season: plant early, choose short-season crops, use cold frames or water tents and always be ready to cover plants against frost.",
+    "now": "UC Master Gardeners of Inyo and Mono Counties say high-elevation places such as Mammoth Lakes have a very limited growing season, with frosts that make planning difficult. For the mountains they advise planting as soon as you can, growing short-season crops and always being ready to protect plants from frost.",
+    "why": "Cold frames and water tents appear in a UC page that is not about Inyo or Mono counties; removed from the Inyo–Mono attribution."
+   },
+   {
+    "field": "place.risks.flood",
+    "was": "Flooding here comes from snowmelt rather than rivers in town: after the record snow of 2023 the Inyo National Forest ran a flood response with road closures during the spring runoff.",
+    "now": "After the record snow of 2023 the Inyo National Forest ran a flood response, closing forest roads damaged by storms and by record snowmelt runoff through June and July.",
+    "why": "“Snowmelt rather than rivers in town” had no source (Mammoth Creek runs through town); restated as what the Forest Service reported."
+   },
+   {
+    "field": "place.risks.storm",
+    "was": "describes the 2022–23 winter, with record snowfalls of up to about 1,800 cm, as an unparalleled challenge; the Town Manager proclaimed a local emergency.",
+    "now": "reports record snowfalls of up to 715 inches, about 1,800 cm, in 2022–23, and the Town Manager proclaimed a local emergency on 3 March 2023.",
+    "why": "“Unparalleled challenge” could not be confirmed as the report’s wording; the date and the source figure were added."
+   },
+   {
+    "field": "place.risks.landslide",
+    "was": "The earthquake swarm of May 1980 set off landslides and rockfalls, and nine people were injured, mainly by falling rocks; steep slopes and avalanche terrain surround the town.",
+    "now": "The 25 May 1980 shocks set off rockfalls that injured nine people, at least two of them in Yosemite, and a shock on 27 May injured four more; the Forest Service warns that rockslides and avalanches happen in the surrounding mountains.",
+    "why": "Wikipedia counts nine rockfall injuries on 25 May (some in Yosemite) and four more on 27 May; “steep slopes and avalanche terrain surround the town” had no source and was replaced with the Forest Service warning."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Mammoth Hospital is a 17-bed critical access hospital without labor and delivery services; Northern Inyo Hospital in Bishop is among the county’s receiving hospitals.",
+    "now": "Mammoth Hospital is a 17-bed critical access hospital, and Northern Inyo Hospital in Bishop is among the county’s receiving hospitals; in 2022 a nursing shortage led Mammoth Hospital to direct expectant mothers to Northern Inyo for births.",
+    "why": "No current source confirms that Mammoth Hospital has no labor and delivery; the 2022 Northern Inyo Healthcare District report is given with its date."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Reno’s airport is about 274 km away by road",
+    "now": "Reno is about 274 km by road on US 395, by the Park Service’s figure",
+    "why": "The Park Service gives the drive from Reno to State Route 203 (170 miles), not from the airport."
+   },
+   {
+    "field": "place.settlementsWithinZone[Mammoth City].note",
+    "was": "Mining camp of 1878 that served the Mineral Hill claims south of today’s town; it reached about 1,500 people before heavy winters, the company’s closure in 1880 and a fire emptied it.",
+    "now": "Mining camp of 1878 that served the Mineral Hill claims south of today’s town; it reached about 1,500 people, then heavy winters, the company’s closure in early 1880 and a fire that November, which destroyed almost half of it, left fewer than 10 people by 1888.",
+    "why": "Wikipedia says the fire destroyed almost half the camp and the decline continued until 1888; “emptied it” overstated."
+   },
+   {
+    "field": "place.thingsToDo[ski].note",
+    "was": "Founded by Dave McCoy, with more than 1,400 ha of terrain and a vertical drop of about 940 m served by 25 lifts; in summer the gondola carries mountain bikers and sightseers.",
+    "now": "Founded by Dave McCoy; the Forest Service counts 34 lifts, two gondolas and 150 named trails, and Wikipedia gives a vertical drop of about 940 m. In summer the gondola carries mountain bikers and sightseers.",
+    "why": "Wikipedia’s 25 lifts conflicts with the Forest Service count of 34 lifts and two gondolas; the agency figure is used and the hectare figure dropped."
+   },
+   {
+    "field": "place.thingsToDo[Inyo Craters].note",
+    "was": "off the Mammoth Scenic Loop",
+    "now": "reached by a spur road off the Mammoth Scenic Loop",
+    "why": "Forest Service directions: the turnoff is on the Mammoth Scenic Loop, then a signed road to the trailhead."
+   },
+   {
+    "field": "place.thingsToDo[Hot Creek].label",
+    "was": "Look into Hot Creek Geologic Site",
+    "now": "Look into Hot Creek",
+    "why": "“Geologic Site” name not on the Forest Service page read."
+   },
+   {
+    "field": "place.thingsToDo[Hot Creek].note",
+    "was": "a Forest Service order bars entry to the creek, its hot springs and steam vents, so watch from the trail.",
+    "now": "a Forest Service order in force through 2026 bars entry to a stretch of the creek, its hot springs and steam vents, so watch from above.",
+    "why": "The closure order covers a half-mile stretch and runs from 31 December 2024 to 31 December 2026."
+   },
+   {
+    "field": "place.thingsToDo[lakes].label",
+    "was": "Paddle and fish in the Mammoth Lakes Basin",
+    "now": "Visit the lakes of the Mammoth Lakes Basin",
+    "why": "Paddling and fishing were not confirmed by a source; Wikipedia says only that Lake Mary has recreation facilities."
+   },
+   {
+    "field": "place.thingsToDo[cross-country].note",
+    "was": "The Forest Service grooms more than 50 km of non-motorized winter trails in and around Mammoth Lakes.",
+    "now": "In the Mammoth Lakes Basin, Tamarack Lodge Nordic Center and Mammoth Nordic groom more than 39 km of trails, and since January 2025 the Town of Mammoth Lakes manages the winter trail grooming program the Forest Service ran.",
+    "why": "The Forest Service page says the Nordic centers groom over 24 miles (about 39 km) and that grooming was transferred to the Town in January 2025; the “Forest Service grooms more than 50 km” claim is contradicted."
+   },
+   {
+    "field": "place.thingsToDo[cross-country].label",
+    "was": "Cross-country ski the groomed forest trails",
+    "now": "Cross-country ski the groomed basin trails",
+    "why": "Grooming is by Nordic centers and the Town, not the Forest Service."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": " The Devils Postpile shuttle runs and the lakes open for boats.",
+    "now": " The Park Service’s shuttle to Devils Postpile typically runs in summer.",
+    "why": "No source says the lakes “open for boats”; the shuttle season is from the Park Service directions page."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "agree within about 1 °C on seasonal highs and lows",
+    "now": "agree within about 1.5 °C on seasonal highs and lows (the station’s summer nights are about 1.4 °C milder)",
+    "why": "Station JJA low 7.9 °C against the sheet’s 6.5 °C, and DJF high 5.1 against 6.2: the gap exceeds 1 °C."
+   },
+   {
+    "field": "profile.citations[USDA].note",
+    "was": "Town shaded 6a at its boundary with 5b on the higher ground to the west.",
+    "now": "The town point lies in 6a, with 5b on the Long Valley Caldera floor immediately to the north and east.",
+    "why": "Reading the map, the 5b shading around the town is the caldera floor to the north and east, not higher ground to the west."
+   },
+   {
+    "field": "profile.deepSections[caldera].paragraphs[0]",
+    "was": "Wikipedia puts the material it released at about 500 times that of Mount St. Helens in 1980.",
+    "now": "By Wikipedia’s figures it released about 500 times as much material as Mount St. Helens in 1980.",
+    "why": "Wikipedia gives the two volumes (600 and 1.2 cubic kilometres), not the ratio; the ratio is now shown as derived."
+   },
+   {
+    "field": "profile.deepSections[caldera].paragraphs[2]",
+    "was": "and the Forest Service keeps Hot Creek’s waters closed to entry.",
+    "now": "and a Forest Service order in force through 2026 bars entry to a stretch of Hot Creek and its hot springs.",
+    "why": "The order covers a half-mile stretch and is dated."
+   },
+   {
+    "field": "profile.deepSections[snow].paragraphs[1]",
+    "was": "The Town’s after-action report describes record snowfalls of up to about 1,800 cm in 2022–23 and a local emergency proclaimed by the Town Manager, and the following spring the Inyo National Forest ran a flood response as the snowpack melted.",
+    "now": "That winter shows the other side. The Town’s after-action report describes record snowfalls of up to 715 inches, about 1,800 cm, in 2022–23 and a local emergency proclaimed by the Town Manager on 3 March 2023, and as the snow melted that spring and summer the Inyo National Forest ran a flood response and closed storm-damaged roads. EPA, meanwhile, reports that California’s snowpack has declined since the 1950s and warns that thinner snow can shorten ski seasons.",
+    "why": "Added the date and source unit; the flood response ran into July 2023, so “the following spring” was narrowed."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Heavy snow in 1879 and 1880, the mining company’s closure in early 1880 and a fire that November emptied it.",
+    "now": "Heavy snow in 1879 and 1880 and the mining company’s closure in early 1880 began its decline, a fire that November destroyed almost half the camp, and by 1888 fewer than 10 people remained.",
+    "why": "Wikipedia: the fire destroyed almost half the settlement; fewer than 10 people by 1888."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Dave McCoy, a Los Angeles Department of Water and Power hydrographer who skied to measure snowpack,",
+    "now": "Dave McCoy, a hydrographer for the City of Los Angeles who skied to measure snowpack,",
+    "why": "The utility’s name when he was hired in the mid-1930s is uncertain, so the employer is named generically."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "won a Forest Service permit in 1953",
+    "now": "received a Forest Service permit in 1953, after no one bid for it,",
+    "why": "Wikipedia: no one bid; the Forest Service gave McCoy the permit on condition he develop the area."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "left a layer of welded ash, the Bishop Tuff, that fills the caldera floor and runs south toward Bishop.",
+    "now": "left solidified ash, the Bishop Tuff, across the caldera floor and down the slope southeast toward Bishop.",
+    "why": "Wikipedia: “solidified ash”, 1,500 m thick in the caldera floor, filling the southeastern slope toward Bishop; “welded” and “south” were not in the source."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Lake Mary in the Mammoth Lakes Basin, Mono County, California, ringed by conifers in September 2016",
+    "now": "Lake Mary, south of Mammoth Lakes in Mono County, California, reflecting forest, mountains and clouds on 5 September 2016",
+    "why": "The Commons description is “Lake Mary, Mono County, California.”; categories cover reflections of trees, mountains and clouds and the date 2016-09-05. “Mammoth Lakes Basin” and “ringed by conifers” were not in the description."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.whoMightNot",
+    "claim": "anyone needing specialist medical care, maternity services or a large airport close by",
+    "why": "Current maternity status at Mammoth Hospital could not be confirmed."
+   },
+   {
+    "field": "place.settlementsWithinZone[June Lake].note",
+    "claim": " under the Sierra escarpment",
+    "why": "No source for the setting phrase."
+   },
+   {
+    "field": "profile.deepSections[caldera].paragraphs[2]",
+    "claim": "The gas is the hazard residents meet most directly.",
+    "why": "No source ranks the hazards residents meet."
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "for the town it came as it was growing fast around the ski area",
+    "why": "No source read ties the ruling to the town’s growth at the time."
+   },
+   {
+    "field": "history.seasons.summer",
+    "claim": "The lakes open for fishing and boating",
+    "why": "No source for a lake opening season."
+   }
+  ]
+ }
 }

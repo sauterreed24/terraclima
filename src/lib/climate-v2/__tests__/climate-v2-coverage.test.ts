@@ -73,15 +73,15 @@ describe("Climate Data V2 coverage", () => {
     expect(sequim.periods["wmo-1991-2020"].isWmoStandardNormal).toBe(true);
     expect(sequim.provenance.length).toBeGreaterThan(0);
     expect(sequim.sources["daymet-v4r1"]).toBeTruthy();
-    for (const id of ["hood-river-gorge", "redfield-ny"] as const) {
-      const rec = byId[id]!;
-      expect(Math.abs(rec.elevationDeltaM)).toBeGreaterThan(250);
-      expect(rec.anchor.overrideReason).toBeTruthy();
-    }
-    // Redfield's plateau has no representative station: still a documented exception.
-    expect(byId["redfield-ny"]!.validation.status).toBe("reviewed-exception");
-    // The gorge pixel sits ~340 m up the wall; river-level stations now correct it.
+    // Redfield's plateau has no representative station: still a documented elevation exception.
+    const redfield = byId["redfield-ny"]!;
+    expect(Math.abs(redfield.elevationDeltaM)).toBeGreaterThan(250);
+    expect(redfield.anchor.overrideReason).toBeTruthy();
+    expect(redfield.validation.status).toBe("reviewed-exception");
+    // The east-Gorge entry was a hillside point ~340 m up the wall; since round 23 it sits in Lyle,
+    // Washington (108 m), within 100 m of its grid cell, corrected to Dallesport airport.
     const gorge = byId["hood-river-gorge"]!;
+    expect(Math.abs(gorge.elevationDeltaM)).toBeLessThan(100);
     expect(gorge.validation.status).toBe("validated");
     expect(gorge.validation.stations[0]!.stationId).toBe("USW00024219");
   });

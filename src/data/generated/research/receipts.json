@@ -39769,8 +39769,8 @@
     },
     {
       "placeId": "eureka-ca",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "eureka-ca-src-daymet-v4r1",
@@ -39778,7 +39778,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=40.8021 lon=-124.1637 placeId=eureka-ca",
@@ -39791,7 +39791,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for eureka-ca",
@@ -39803,7 +39803,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Eureka (Humboldt Bay) · California · 40.8021,-124.1637",
           "geography": "municipality"
         },
@@ -39813,7 +39813,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 40.8021,-124.1637",
           "geography": "point"
         },
@@ -39823,54 +39823,392 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "California National Risk Index context for eureka-ca",
           "geography": "county"
         },
         {
           "id": "eureka-ca-src-cite-0",
-          "title": "NOAA — Eureka/Woodley Island",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Eureka WFO Woodley Island station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Eureka WFO Woodley Island, CA (USW00024213), monthly normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00024213&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL&includeStationName=true",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "August normal maximum 64.0 °F (17.8 °C), December normal minimum 40.0 °F (4.4 °C), annual precipitation 40.40 in (about 1,026 mm), snowfall normal 0.0; about 7.7 nights a year at or below 0 °C (annual normals).",
           "geography": "region"
         },
         {
           "id": "eureka-ca-src-cite-2",
-          "title": "NOAA NCEI 1991-2020 U.S. Climate Normals",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+          "title": "Wikipedia — Eureka, California (history, NOAA climate table with extremes since 1886, 2020 census)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Eureka,_California",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Record high 87 °F (30.6 °C); record low 20 °F (−6.7 °C) in January 1888; about 55% of possible sunshine (1961–1990).",
           "geography": "region"
         },
         {
-          "id": "eureka-ca-src-lived-0",
-          "title": "Niche — Eureka CA reviews",
-          "publisher": "Lived indicator source",
-          "url": "https://www.niche.com/places-to-live/eureka-humboldt-ca/reviews/",
+          "id": "eureka-ca-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Northern California",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Read from the map image: Eureka shaded 9b, with a small patch of 10a on the coast to the south.",
+          "geography": "region"
         },
         {
-          "id": "eureka-ca-src-lived-1",
-          "title": "TravelSafe Abroad — Pros & Cons of Living in Eureka, CA 2026",
-          "publisher": "Lived indicator source",
-          "url": "https://www.travelsafe-abroad.com/pros-and-cons-of-living-in-eureka-ca/",
+          "id": "eureka-ca-src-cite-4",
+          "title": "Wikipedia — California Current (upwelling; July sea temperature at Eureka)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/California_Current",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "eureka-ca-src-lived-2",
-          "title": "Home & Money — Pros & Cons of Living in Eureka, CA",
-          "publisher": "Lived indicator source",
-          "url": "https://homeandmoney.com/blog/moving-to-eureka-c/",
+          "id": "eureka-ca-src-cite-5",
+          "title": "Limm, Simonin and Dawson — Foliar uptake of fog in the coast redwood ecosystem (USDA Forest Service PSW-GTR-238)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.fs.usda.gov/psw/publications/documents/psw_gtr238/psw_gtr238_273.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-6",
+          "title": "EPA — What Climate Change Means for California (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-7",
+          "title": "UC Berkeley News — summer fog decline in the redwood region; fog records from the Arcata and Monterey airports; summer inversion (2010, search result)",
+          "publisher": "ACADEMIC",
+          "url": "https://news.berkeley.edu/2010/02/16/fog_redwoods/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-8",
+          "title": "Scientific American — fog that nourishes California redwoods is declining (2010, search result)",
+          "publisher": "OTHER",
+          "url": "https://www.scientificamerican.com/article/fog-that-nourishes-california-redwoods-declining/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-9",
+          "title": "OEHHA — Indicators of Climate Change in California, sea level rise (search result)",
+          "publisher": "OTHER",
+          "url": "https://oehha.ca.gov/sites/default/files/media/2026-09/03_SeaLevelRise.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-10",
+          "title": "California Fish and Wildlife Journal — sea-level rise vulnerability of wildlife areas around Humboldt Bay (2022, search result)",
+          "publisher": "ACADEMIC",
+          "url": "https://journal.wildlife.ca.gov/2022/11/22/sea-level-rise-vulnerability-assessment-for-state-wildlife-areas-surrounding-humboldt-bay-northern-california/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-11",
+          "title": "Wikipedia — Humboldt Bay",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Humboldt_Bay",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-12",
+          "title": "Wikipedia — Tuluwat Island",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tuluwat_Island",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-13",
+          "title": "Wikipedia — 1860 Wiyot massacre",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/1860_Wiyot_massacre",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-14",
+          "title": "Wikipedia — Josiah Gregg",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Josiah_Gregg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-15",
+          "title": "Wikipedia — Fort Humboldt State Historic Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fort_Humboldt_State_Historic_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-16",
+          "title": "National Park Service — Grant searches for a civilian career",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/articles/000/grant-searches-for-a-civilian-career.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-17",
+          "title": "Wikipedia — Carson Mansion",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Carson_Mansion",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-18",
+          "title": "Wikipedia — Willow Creek, California (NOAA 1981–2010 normals table)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Willow_Creek,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-19",
+          "title": "Wikipedia — Kneeland Airport",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kneeland_Airport",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-20",
+          "title": "U.S. Fish and Wildlife Service — Humboldt Bay National Wildlife Refuge",
+          "publisher": "OTHER",
+          "url": "https://www.fws.gov/refuge/humboldt-bay",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-21",
+          "title": "USDA NRCS — Official Series Description, Arcata (search result)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/A/ARCATA.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-22",
+          "title": "USDA NRCS — Official Series Description, Hookton (search result)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HOOKTON.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-23",
+          "title": "UC Master Gardeners of Humboldt and Del Norte Counties — edible gardens (search result)",
+          "publisher": "OTHER",
+          "url": "https://ucanr.edu/site/uc-master-gardeners-humboldt-del-norte-counties/edible-gardens",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-24",
+          "title": "UC Master Gardeners of Humboldt and Del Norte Counties — pome fruit (search result)",
+          "publisher": "OTHER",
+          "url": "https://ucanr.edu/sites/hdnmastergardeners/Resources_for_Home_Gardeners/Fruit_Trees_Berries_and_Grapes/Pomes/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-25",
+          "title": "Lost Coast Outpost — air quality alert, hazardous for Hoopa and Willow Creek, 30 September 2020 (search result)",
+          "publisher": "OTHER",
+          "url": "https://lostcoastoutpost.com/2020/sep/30/smoke-report-air-will-be-hazardous-health-hoopa-an",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-26",
+          "title": "Caltrans News — storm crews and December 2025 flooding on US 101 (search result)",
+          "publisher": "OTHER",
+          "url": "https://dot.ca.gov/ctnews/archive/2026-03/news/90-crew",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-27",
+          "title": "Wikipedia — Christmas flood of 1964 (search result)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Christmas_flood_of_1964",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-28",
+          "title": "Wikipedia — Arcata, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Arcata,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-29",
+          "title": "Wikipedia — McKinleyville, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/McKinleyville,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-30",
+          "title": "Wikipedia — Fortuna, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fortuna,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-31",
+          "title": "Wikipedia — Ferndale, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ferndale,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-32",
+          "title": "Wikipedia — Samoa, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Samoa,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-33",
+          "title": "Wikimedia Commons — File:Samoa Beach near Eureka, California.jpg (CC BY-SA 4.0, Frank Schulenburg)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Samoa_Beach_near_Eureka,_California.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-34",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Eureka WFO Woodley Island, annual normals (snowfall, nights at or below freezing)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00024213&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMIN-AVGNDS-LSTH032,ANN-TMAX-NORMAL&includeStationName=true",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Annual precipitation 40.40 in (about 1,026 mm); snowfall 0.0; 7.7 days with a minimum at or below 0 °C.",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-35",
+          "title": "California Geological Survey — new tsunami maps for the North Coast (March 2021, search result)",
+          "publisher": "OTHER",
+          "url": "https://www.conservation.ca.gov/index/Pages/News/CGS-Issues-New-Tsunami-Maps-North-Coast.aspx",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Surges up to 30 ft (about 9 m) high along the outer coast of Humboldt Bay and the Eureka area.",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-36",
+          "title": "California Geological Survey — tsunami maps for Humboldt County (August 2020, search result)",
+          "publisher": "OTHER",
+          "url": "https://conservation.ca.gov/index/Pages/News/CGS-Issues-New-Tsunami-Maps-for-Humboldt-County.aspx",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-37",
+          "title": "North Coast Unified Air Quality Management District — advisory for 29 September 2020 (search result)",
+          "publisher": "OTHER",
+          "url": "https://p.northcoastjournal.com/media/pdf/ncuaqmd_advisory_for_9-29-20.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-38",
+          "title": "Wikipedia — Last Chance Grade",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Last_Chance_Grade",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-39",
+          "title": "Caltrans District 1 — tunnel alternative selected for Last Chance Grade (June 2024, search result)",
+          "publisher": "OTHER",
+          "url": "https://dot.ca.gov/caltrans-near-me/district-1/d1-news/d1-news-release-2024-06-13",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-40",
+          "title": "Kinetic Grand Championship — spectators’ guide (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.kineticgrandchampionship.com/spectators",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-ca-src-cite-41",
+          "title": "PlantMaps — Eureka, California climate data (USDA zone 9b; search result)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/california/eureka/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -39889,7 +40227,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -39904,7 +40242,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -39923,7 +40261,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -39936,7 +40274,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -39952,7 +40290,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "eureka-ca-claim-risks",
@@ -39972,7 +40310,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "eureka-ca-claim-lived",
@@ -39982,14 +40320,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "eureka-ca-src-gnis-or-census",
-            "eureka-ca-src-lived-0",
-            "eureka-ca-src-lived-1",
-            "eureka-ca-src-lived-2"
+            "eureka-ca-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -40007,7 +40342,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -40017,13 +40352,11 @@
           ],
           "sourceIds": [
             "eureka-ca-src-gnis-or-census",
-            "eureka-ca-src-daymet-v4r1",
-            "eureka-ca-src-lived-0",
-            "eureka-ca-src-lived-1"
+            "eureka-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -40033,13 +40366,11 @@
           ],
           "sourceIds": [
             "eureka-ca-src-gnis-or-census",
-            "eureka-ca-src-daymet-v4r1",
-            "eureka-ca-src-lived-0",
-            "eureka-ca-src-lived-1"
+            "eureka-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -40049,13 +40380,11 @@
           ],
           "sourceIds": [
             "eureka-ca-src-gnis-or-census",
-            "eureka-ca-src-daymet-v4r1",
-            "eureka-ca-src-lived-0",
-            "eureka-ca-src-lived-1"
+            "eureka-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -40065,13 +40394,11 @@
           ],
           "sourceIds": [
             "eureka-ca-src-gnis-or-census",
-            "eureka-ca-src-daymet-v4r1",
-            "eureka-ca-src-lived-0",
-            "eureka-ca-src-lived-1"
+            "eureka-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -40081,13 +40408,11 @@
           ],
           "sourceIds": [
             "eureka-ca-src-gnis-or-census",
-            "eureka-ca-src-daymet-v4r1",
-            "eureka-ca-src-lived-0",
-            "eureka-ca-src-lived-1"
+            "eureka-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -40097,13 +40422,11 @@
           ],
           "sourceIds": [
             "eureka-ca-src-gnis-or-census",
-            "eureka-ca-src-daymet-v4r1",
-            "eureka-ca-src-lived-0",
-            "eureka-ca-src-lived-1"
+            "eureka-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -40113,13 +40436,11 @@
           ],
           "sourceIds": [
             "eureka-ca-src-gnis-or-census",
-            "eureka-ca-src-daymet-v4r1",
-            "eureka-ca-src-lived-0",
-            "eureka-ca-src-lived-1"
+            "eureka-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -40129,13 +40450,11 @@
           ],
           "sourceIds": [
             "eureka-ca-src-gnis-or-census",
-            "eureka-ca-src-daymet-v4r1",
-            "eureka-ca-src-lived-0",
-            "eureka-ca-src-lived-1"
+            "eureka-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -40145,13 +40464,11 @@
           ],
           "sourceIds": [
             "eureka-ca-src-gnis-or-census",
-            "eureka-ca-src-daymet-v4r1",
-            "eureka-ca-src-lived-0",
-            "eureka-ca-src-lived-1"
+            "eureka-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -40161,13 +40478,11 @@
           ],
           "sourceIds": [
             "eureka-ca-src-gnis-or-census",
-            "eureka-ca-src-daymet-v4r1",
-            "eureka-ca-src-lived-0",
-            "eureka-ca-src-lived-1"
+            "eureka-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -40177,13 +40492,11 @@
           ],
           "sourceIds": [
             "eureka-ca-src-gnis-or-census",
-            "eureka-ca-src-daymet-v4r1",
-            "eureka-ca-src-lived-0",
-            "eureka-ca-src-lived-1"
+            "eureka-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -40193,13 +40506,11 @@
           ],
           "sourceIds": [
             "eureka-ca-src-gnis-or-census",
-            "eureka-ca-src-daymet-v4r1",
-            "eureka-ca-src-lived-0",
-            "eureka-ca-src-lived-1"
+            "eureka-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -40209,13 +40520,11 @@
           ],
           "sourceIds": [
             "eureka-ca-src-gnis-or-census",
-            "eureka-ca-src-daymet-v4r1",
-            "eureka-ca-src-lived-0",
-            "eureka-ca-src-lived-1"
+            "eureka-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -40225,13 +40534,11 @@
           ],
           "sourceIds": [
             "eureka-ca-src-gnis-or-census",
-            "eureka-ca-src-daymet-v4r1",
-            "eureka-ca-src-lived-0",
-            "eureka-ca-src-lived-1"
+            "eureka-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "eureka-ca-claim-deep-eureka-redwood-fog-drip",
@@ -40240,13 +40547,11 @@
           ],
           "sourceIds": [
             "eureka-ca-src-gnis-or-census",
-            "eureka-ca-src-daymet-v4r1",
-            "eureka-ca-src-lived-0",
-            "eureka-ca-src-lived-1"
+            "eureka-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "eureka-ca-claim-deep-eureka-humboldt-bay-slr",
@@ -40255,13 +40560,11 @@
           ],
           "sourceIds": [
             "eureka-ca-src-gnis-or-census",
-            "eureka-ca-src-daymet-v4r1",
-            "eureka-ca-src-lived-0",
-            "eureka-ca-src-lived-1"
+            "eureka-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -54982,8 +55285,8 @@
     },
     {
       "placeId": "hood-river-gorge",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "hood-river-gorge-src-daymet-v4r1",
@@ -54991,10 +55294,10 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
-          "locator": "pixel lat=45.6950 lon=-121.2380 placeId=hood-river-gorge",
+          "locator": "pixel lat=45.6956 lon=-121.2806 placeId=hood-river-gorge",
           "geography": "point",
           "licenseOrTerms": "ORNL DAAC data-use policy"
         },
@@ -55004,7 +55307,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for hood-river-gorge",
@@ -55012,12 +55315,12 @@
         },
         {
           "id": "hood-river-gorge-src-gnis-or-census",
-          "title": "U.S. place identity — Hood River (Gorge East), Oregon",
+          "title": "U.S. place identity — Lyle, Washington",
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "locator": "Columbia Gorge Gap Corridor · Oregon · 45.6950,-121.2380",
+          "accessedOn": "2026-12-10",
+          "locator": "Lyle & the Rowena Gap · Washington · 45.6956,-121.2806",
           "geography": "municipality"
         },
         {
@@ -55026,8 +55329,8 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
-          "locator": "SSURGO context near 45.6950,-121.2380",
+          "accessedOn": "2026-12-10",
+          "locator": "SSURGO context near 45.6956,-121.2806",
           "geography": "point"
         },
         {
@@ -55036,54 +55339,254 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
-          "locator": "Oregon National Risk Index context for hood-river-gorge",
+          "accessedOn": "2026-12-10",
+          "locator": "Washington National Risk Index context for hood-river-gorge",
           "geography": "county"
         },
         {
           "id": "hood-river-gorge-src-cite-0",
-          "title": "NOAA — The Dalles 1991–2020",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid at Lyle, 1996–2025 means, temperature corrected to the Dallesport airport station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
           "id": "hood-river-gorge-src-cite-1",
-          "title": "USGS Gorge Climate Transect",
-          "publisher": "USGS",
-          "url": "https://www.usgs.gov/",
+          "title": "NWS Pendleton — June 2021 Month in Review (Dallesport 118 °F, about 48 °C, on 28 June 2021, tying the Washington record)",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/pdt/June%202021_MIR.pdf",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
-          "id": "hood-river-gorge-src-lived-0",
-          "title": "City of Hood River — housing & community development",
-          "publisher": "Lived indicator source",
-          "url": "https://www.hoodriver.or.us/community/page/housing",
+          "id": "hood-river-gorge-src-cite-2",
+          "title": "US EPA — What Climate Change Means for Washington (EPA 430-F-16-049, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "hood-river-gorge-src-lived-1",
-          "title": "USFS — Eagle Creek Fire recovery",
-          "publisher": "Lived indicator source",
-          "url": "https://www.fs.usda.gov/detail/columbiariver/home/?cid=fseprd555444",
+          "id": "hood-river-gorge-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Editor’s reading of the state map colours: 8a along the river at Lyle, 7b on the hills east of town. Legend: 7b −15 to −12.2 °C; 8a −12.2 to −9.4 °C.",
+          "geography": "region"
         },
         {
-          "id": "hood-river-gorge-src-lived-2",
-          "title": "Mid-Columbia Medical Center",
-          "publisher": "Lived indicator source",
-          "url": "https://www.mcmc.net/",
+          "id": "hood-river-gorge-src-cite-4",
+          "title": "US Fish and Wildlife Service — Salmon fishing in the Klickitat River (Yakama dip-net fishery)",
+          "publisher": "OTHER",
+          "url": "https://www.fws.gov/media/salmon-fishing-rushing-waters-klickitat-river",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-5",
+          "title": "Wikipedia — Columbia Gorge AVA (rain gradient from the 2004 federal rule)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Columbia_Gorge_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-6",
+          "title": "Wikipedia — Lyle, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lyle,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-7",
+          "title": "Wikipedia — Rowena Fire",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Rowena_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-8",
+          "title": "Wikipedia — Burdoin Fire",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Burdoin_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-9",
+          "title": "Wikipedia — The Dalles, Oregon (climate and Columbia Gorge Regional Airport normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/The_Dalles,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Columbia Gorge Regional Airport (Dallesport) 1991–2020 normals: July mean high 31.3 °C; annual precipitation about 347 mm; record low −22 °C.",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-10",
+          "title": "Wikipedia — Columbia River Gorge",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Columbia_River_Gorge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-11",
+          "title": "Wikipedia — Klickitat people",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Klickitat_people",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-12",
+          "title": "Wikipedia — Missoula floods",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Missoula_floods",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-13",
+          "title": "Wikipedia — Columbia Hills Historical State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Columbia_Hills_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-14",
+          "title": "Wikimedia Commons — Lyle, Washington seen from Rowena Crest (hero photo, CC BY-SA 4.0, Joe Mabel)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Lyle,_Washington_seen_across_the_Columbia_River_from_Rowena_Crest,_Oregon_01.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-15",
+          "title": "Wikipedia — Rowena, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Rowena,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-16",
+          "title": "Wikipedia — Mosier, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mosier,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-17",
+          "title": "Wikipedia — Dallesport, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Dallesport,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-18",
+          "title": "US Forest Service — Klickitat Trail",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/visit/destination/klickitat-trail",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-19",
+          "title": "Friends of the Columbia Gorge — Lyle Cherry Orchard hike",
+          "publisher": "OTHER",
+          "url": "https://gorgefriends.org/find-a-hike/lyle-cherry-orchard/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-20",
+          "title": "Friends of the Columbia Gorge — preserve closed by wildfire (July 2021)",
+          "publisher": "OTHER",
+          "url": "https://gorgefriends.org/newsroom/blog/2021-07-13/friends-closes-lyle-cherry-orchard-preserve-due-to-wild.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-21",
+          "title": "OPB — Evacuation orders for wildfire in Lyle (28 June 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.opb.org/article/2026/06/28/wildfire-lyle-wash-prompts-evacuation-order/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-22",
+          "title": "KPTV — Lyle Hill Fire 60% contained (30 June 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.kptv.com/2026/06/30/lyle-hill-fire-60-contained-burns-233-acres-klickitat-county/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-23",
+          "title": "Willamette Week — Lyle Cherry Orchard closed indefinitely (20 July 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.wweek.com/news/environment/2026/07/20/lyle-cherry-orchard-closed-indefinitely-following-june-wildfire/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-24",
+          "title": "WSDOT — SR 14 west of Chamberlain Lake rest area, unstable slope",
+          "publisher": "OTHER",
+          "url": "https://wsdot.wa.gov/construction-planning/search-projects/sr-14-07-02-miles-w-chamberlain-lake-rest-area-unstable-slope",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-25",
+          "title": "Plantmaps — Lyle, Washington climate data (USDA zone 8a)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/washington/lyle/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hood-river-gorge-src-cite-26",
+          "title": "KATU — Lyle Hill Fire burns 233 acres; investigators ask for pictures (2026)",
+          "publisher": "OTHER",
+          "url": "https://katu.com/news/wildfire-season/lyle-hill-fire-prompts-level-2-and-level-3-evacuations-shelter-opens-in-white-salmon-klickitat-county-washington-columbia-river-gorge-nwcc-northwest-interagency-coordination-center",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -55102,7 +55605,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -55117,7 +55620,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -55136,7 +55639,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -55149,7 +55652,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -55165,7 +55668,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "hood-river-gorge-claim-risks",
@@ -55185,7 +55688,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "hood-river-gorge-claim-lived",
@@ -55195,14 +55698,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "hood-river-gorge-src-gnis-or-census",
-            "hood-river-gorge-src-lived-0",
-            "hood-river-gorge-src-lived-1",
-            "hood-river-gorge-src-lived-2"
+            "hood-river-gorge-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -55220,7 +55720,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -55230,13 +55730,11 @@
           ],
           "sourceIds": [
             "hood-river-gorge-src-gnis-or-census",
-            "hood-river-gorge-src-daymet-v4r1",
-            "hood-river-gorge-src-lived-0",
-            "hood-river-gorge-src-lived-1"
+            "hood-river-gorge-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -55246,13 +55744,11 @@
           ],
           "sourceIds": [
             "hood-river-gorge-src-gnis-or-census",
-            "hood-river-gorge-src-daymet-v4r1",
-            "hood-river-gorge-src-lived-0",
-            "hood-river-gorge-src-lived-1"
+            "hood-river-gorge-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -55262,13 +55758,11 @@
           ],
           "sourceIds": [
             "hood-river-gorge-src-gnis-or-census",
-            "hood-river-gorge-src-daymet-v4r1",
-            "hood-river-gorge-src-lived-0",
-            "hood-river-gorge-src-lived-1"
+            "hood-river-gorge-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -55278,13 +55772,11 @@
           ],
           "sourceIds": [
             "hood-river-gorge-src-gnis-or-census",
-            "hood-river-gorge-src-daymet-v4r1",
-            "hood-river-gorge-src-lived-0",
-            "hood-river-gorge-src-lived-1"
+            "hood-river-gorge-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -55294,13 +55786,11 @@
           ],
           "sourceIds": [
             "hood-river-gorge-src-gnis-or-census",
-            "hood-river-gorge-src-daymet-v4r1",
-            "hood-river-gorge-src-lived-0",
-            "hood-river-gorge-src-lived-1"
+            "hood-river-gorge-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -55310,13 +55800,11 @@
           ],
           "sourceIds": [
             "hood-river-gorge-src-gnis-or-census",
-            "hood-river-gorge-src-daymet-v4r1",
-            "hood-river-gorge-src-lived-0",
-            "hood-river-gorge-src-lived-1"
+            "hood-river-gorge-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -55326,13 +55814,11 @@
           ],
           "sourceIds": [
             "hood-river-gorge-src-gnis-or-census",
-            "hood-river-gorge-src-daymet-v4r1",
-            "hood-river-gorge-src-lived-0",
-            "hood-river-gorge-src-lived-1"
+            "hood-river-gorge-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -55342,13 +55828,11 @@
           ],
           "sourceIds": [
             "hood-river-gorge-src-gnis-or-census",
-            "hood-river-gorge-src-daymet-v4r1",
-            "hood-river-gorge-src-lived-0",
-            "hood-river-gorge-src-lived-1"
+            "hood-river-gorge-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -55358,13 +55842,11 @@
           ],
           "sourceIds": [
             "hood-river-gorge-src-gnis-or-census",
-            "hood-river-gorge-src-daymet-v4r1",
-            "hood-river-gorge-src-lived-0",
-            "hood-river-gorge-src-lived-1"
+            "hood-river-gorge-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -55374,13 +55856,11 @@
           ],
           "sourceIds": [
             "hood-river-gorge-src-gnis-or-census",
-            "hood-river-gorge-src-daymet-v4r1",
-            "hood-river-gorge-src-lived-0",
-            "hood-river-gorge-src-lived-1"
+            "hood-river-gorge-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -55390,13 +55870,11 @@
           ],
           "sourceIds": [
             "hood-river-gorge-src-gnis-or-census",
-            "hood-river-gorge-src-daymet-v4r1",
-            "hood-river-gorge-src-lived-0",
-            "hood-river-gorge-src-lived-1"
+            "hood-river-gorge-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -55406,13 +55884,11 @@
           ],
           "sourceIds": [
             "hood-river-gorge-src-gnis-or-census",
-            "hood-river-gorge-src-daymet-v4r1",
-            "hood-river-gorge-src-lived-0",
-            "hood-river-gorge-src-lived-1"
+            "hood-river-gorge-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -55422,14 +55898,64 @@
           ],
           "sourceIds": [
             "hood-river-gorge-src-gnis-or-census",
-            "hood-river-gorge-src-daymet-v4r1",
-            "hood-river-gorge-src-lived-0",
-            "hood-river-gorge-src-lived-1"
+            "hood-river-gorge-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hood-river-gorge-claim-deep-where-the-rain-runs-out",
+          "fieldPaths": [
+            "deepSections.where-the-rain-runs-out"
+          ],
+          "sourceIds": [
+            "hood-river-gorge-src-gnis-or-census",
+            "hood-river-gorge-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "hood-river-gorge-claim-deep-three-fires-in-about-a-year",
+          "fieldPaths": [
+            "deepSections.three-fires-in-about-a-year"
+          ],
+          "sourceIds": [
+            "hood-river-gorge-src-gnis-or-census",
+            "hood-river-gorge-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "hood-river-gorge-claim-deep-heat-on-the-hill-ice-in-the-gap",
+          "fieldPaths": [
+            "deepSections.heat-on-the-hill-ice-in-the-gap"
+          ],
+          "sourceIds": [
+            "hood-river-gorge-src-gnis-or-census",
+            "hood-river-gorge-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "hood-river-gorge-claim-deep-grapes-and-cherries-at-the-dry-edge",
+          "fieldPaths": [
+            "deepSections.grapes-and-cherries-at-the-dry-edge"
+          ],
+          "sourceIds": [
+            "hood-river-gorge-src-gnis-or-census",
+            "hood-river-gorge-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -74564,8 +75090,8 @@
     },
     {
       "placeId": "mammoth-lakes-ca",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "mammoth-lakes-ca-src-daymet-v4r1",
@@ -74573,7 +75099,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=37.6485 lon=-118.9721 placeId=mammoth-lakes-ca",
@@ -74586,7 +75112,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for mammoth-lakes-ca",
@@ -74598,7 +75124,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Mammoth Lakes (Eastern Sierra) · California · 37.6485,-118.9721",
           "geography": "municipality"
         },
@@ -74608,7 +75134,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 37.6485,-118.9721",
           "geography": "point"
         },
@@ -74618,45 +75144,319 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "California National Risk Index context for mammoth-lakes-ca",
           "geography": "county"
         },
         {
           "id": "mammoth-lakes-ca-src-cite-0",
-          "title": "NOAA — Mammoth Lakes Ranger Station",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Grid-only; station validation pending.",
           "geography": "region"
         },
         {
           "id": "mammoth-lakes-ca-src-cite-1",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Mammoth Lakes RS (USC00045280), seasonal normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00045280&format=csv&dataTypes=ANN-PRCP-NORMAL,DJF-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMAX-NORMAL,JJA-TMIN-NORMAL&includeStationName=true&includeStationLocation=1",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Station at an elevation of 2,379 m about 1 km east of the atlas point: Dec–Feb highs 5.1 °C and lows −8.3 °C, Jun–Aug highs 24.0 °C and lows 7.9 °C, annual precipitation about 602 mm.",
           "geography": "region"
         },
         {
-          "id": "mammoth-lakes-ca-src-lived-0",
-          "title": "Town of Mammoth Lakes — housing",
-          "publisher": "Lived indicator source",
-          "url": "https://www.townofmammothlakes.ca.gov/departments/housing",
+          "id": "mammoth-lakes-ca-src-cite-2",
+          "title": "Wikipedia — Mammoth Lakes, California (climate table, NWS snowfall 2006–2020; 2020 census; history)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Station snowfall about 430 cm a year (2006–2020); records 1993–2021 of 33 °C and −27 °C.",
+          "geography": "region"
         },
         {
-          "id": "mammoth-lakes-ca-src-lived-1",
-          "title": "Mammoth Hospital",
-          "publisher": "Lived indicator source",
-          "url": "https://www.mammothhospital.org/",
+          "id": "mammoth-lakes-ca-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Northern California",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "The town point lies in 6a, with 5b on the Long Valley Caldera floor immediately to the north and east.",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-4",
+          "title": "USGS — Long Valley Caldera",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/volcanoes/long-valley-caldera",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-5",
+          "title": "USGS — Mammoth Mountain",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/volcanoes/mammoth-mountain",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-6",
+          "title": "National Park Service — American Indians of the Middle Fork Valley (Devils Postpile)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/depo/learn/historyculture/american-indians-of-the-middle-fork-valley.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-7",
+          "title": "National Park Service — Devils Postpile directions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/depo/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-8",
+          "title": "USDA Forest Service — Long Valley Caldera region, Inyo National Forest",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r05/inyo/recreation/long-valley-caldera-region",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-9",
+          "title": "EPA — What Climate Change Means for California (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-10",
+          "title": "Wikipedia — Long Valley Caldera",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Long_Valley_Caldera",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-11",
+          "title": "Wikipedia — Mammoth Mountain",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mammoth_Mountain",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-12",
+          "title": "Wikipedia — Dave McCoy",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Dave_McCoy",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-13",
+          "title": "Wikipedia — 1980 Mammoth Lakes earthquakes",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/1980_Mammoth_Lakes_earthquakes",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-14",
+          "title": "Wikipedia — Devils Postpile National Monument",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Devils_Postpile_National_Monument",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-15",
+          "title": "Wikipedia — Mono people",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mono_people",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-16",
+          "title": "Wikipedia — June Lake, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/June_Lake,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-17",
+          "title": "Wikipedia — Crowley Lake, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Crowley_Lake,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-18",
+          "title": "Wikipedia — Lee Vining, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lee_Vining,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-19",
+          "title": "USDA Forest Service — Inyo Craters trailhead",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r05/inyo/recreation/inyo-craters-trailhead",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-20",
+          "title": "USDA Forest Service — Hot Creek closure order",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r05/inyo/alerts/hot-creek-closure-order",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-21",
+          "title": "USDA Forest Service — Inyo National Forest winter sports",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r05/inyo/recreation/opportunities/winter-sports",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-22",
+          "title": "CAL FIRE — Pack Fire incident",
+          "publisher": "OTHER",
+          "url": "https://www.fire.ca.gov/incidents/2025/11/13/pack-fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-23",
+          "title": "Town of Mammoth Lakes — 2022/23 Winter Storms After Action Report",
+          "publisher": "OTHER",
+          "url": "https://townofmammothlakes.ca.gov/1306/202223-Winter-Storms-After-Action-Report",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-24",
+          "title": "InciWeb — Inyo National Forest flood response, road update of 13 July 2023",
+          "publisher": "OTHER",
+          "url": "https://inciweb.wildfire.gov/incident-publication/cainf-inyo-national-forestflood-response/road-openings-and-closures-update-on-inyo-national-forestjuly-13",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-25",
+          "title": "Great Basin Unified APCD — wildfire smoke exceptional event demonstration, Mammoth Lakes, Sept–Oct 2020",
+          "publisher": "OTHER",
+          "url": "https://www.gbuapcd.org/District/AirQualityPlans/MammothLakes/20230914_EE_DemonstrationMammothLakesSeptOct2020FINAL.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-26",
+          "title": "NPR — Mammoth Mountain wraps up its second-longest ski season (2023)",
+          "publisher": "OTHER",
+          "url": "https://www.npr.org/2023/08/08/1192634111/mammoth-mountain-wraps-up-its-second-longest-ski-season-in-history",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-27",
+          "title": "AMA FREIDA — Mammoth Hospital",
+          "publisher": "OTHER",
+          "url": "https://freida.ama-assn.org/institution/050248",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-28",
+          "title": "Mono County EMS — receiving hospitals",
+          "publisher": "OTHER",
+          "url": "https://monocounty.ca.gov/ems/page/receiving-hospitals",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-29",
+          "title": "Northern Inyo Healthcare District — childbirth services with Mammoth Hospital (2022)",
+          "publisher": "OTHER",
+          "url": "https://nih.org/nihd-news/2022/march/nihd-and-mammoth-hospital-collaborate-on-childbi",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-30",
+          "title": "UC Master Gardeners of Inyo and Mono Counties — annuals",
+          "publisher": "OTHER",
+          "url": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/annuals",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-31",
+          "title": "UC Master Gardeners of Inyo and Mono Counties — getting started",
+          "publisher": "OTHER",
+          "url": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/getting-started",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-32",
+          "title": "Plantmaps — Mammoth Lakes climate data (hardiness zone)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/california/mammoth-lakes/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-lakes-ca-src-cite-33",
+          "title": "Wikimedia Commons — Lake Mary Mammoth September 2016.jpg",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Lake_Mary_Mammoth_September_2016.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -74675,7 +75475,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -74690,7 +75490,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -74709,7 +75509,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -74722,7 +75522,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -74738,7 +75538,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "mammoth-lakes-ca-claim-risks",
@@ -74758,7 +75558,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "mammoth-lakes-ca-claim-lived",
@@ -74768,13 +75568,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "mammoth-lakes-ca-src-gnis-or-census",
-            "mammoth-lakes-ca-src-lived-0",
-            "mammoth-lakes-ca-src-lived-1"
+            "mammoth-lakes-ca-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -74792,7 +75590,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -74802,13 +75600,11 @@
           ],
           "sourceIds": [
             "mammoth-lakes-ca-src-gnis-or-census",
-            "mammoth-lakes-ca-src-daymet-v4r1",
-            "mammoth-lakes-ca-src-lived-0",
-            "mammoth-lakes-ca-src-lived-1"
+            "mammoth-lakes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -74818,13 +75614,11 @@
           ],
           "sourceIds": [
             "mammoth-lakes-ca-src-gnis-or-census",
-            "mammoth-lakes-ca-src-daymet-v4r1",
-            "mammoth-lakes-ca-src-lived-0",
-            "mammoth-lakes-ca-src-lived-1"
+            "mammoth-lakes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -74834,13 +75628,11 @@
           ],
           "sourceIds": [
             "mammoth-lakes-ca-src-gnis-or-census",
-            "mammoth-lakes-ca-src-daymet-v4r1",
-            "mammoth-lakes-ca-src-lived-0",
-            "mammoth-lakes-ca-src-lived-1"
+            "mammoth-lakes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -74850,13 +75642,11 @@
           ],
           "sourceIds": [
             "mammoth-lakes-ca-src-gnis-or-census",
-            "mammoth-lakes-ca-src-daymet-v4r1",
-            "mammoth-lakes-ca-src-lived-0",
-            "mammoth-lakes-ca-src-lived-1"
+            "mammoth-lakes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -74866,13 +75656,11 @@
           ],
           "sourceIds": [
             "mammoth-lakes-ca-src-gnis-or-census",
-            "mammoth-lakes-ca-src-daymet-v4r1",
-            "mammoth-lakes-ca-src-lived-0",
-            "mammoth-lakes-ca-src-lived-1"
+            "mammoth-lakes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -74882,13 +75670,11 @@
           ],
           "sourceIds": [
             "mammoth-lakes-ca-src-gnis-or-census",
-            "mammoth-lakes-ca-src-daymet-v4r1",
-            "mammoth-lakes-ca-src-lived-0",
-            "mammoth-lakes-ca-src-lived-1"
+            "mammoth-lakes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -74898,13 +75684,11 @@
           ],
           "sourceIds": [
             "mammoth-lakes-ca-src-gnis-or-census",
-            "mammoth-lakes-ca-src-daymet-v4r1",
-            "mammoth-lakes-ca-src-lived-0",
-            "mammoth-lakes-ca-src-lived-1"
+            "mammoth-lakes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -74914,13 +75698,11 @@
           ],
           "sourceIds": [
             "mammoth-lakes-ca-src-gnis-or-census",
-            "mammoth-lakes-ca-src-daymet-v4r1",
-            "mammoth-lakes-ca-src-lived-0",
-            "mammoth-lakes-ca-src-lived-1"
+            "mammoth-lakes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -74930,13 +75712,11 @@
           ],
           "sourceIds": [
             "mammoth-lakes-ca-src-gnis-or-census",
-            "mammoth-lakes-ca-src-daymet-v4r1",
-            "mammoth-lakes-ca-src-lived-0",
-            "mammoth-lakes-ca-src-lived-1"
+            "mammoth-lakes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -74946,13 +75726,11 @@
           ],
           "sourceIds": [
             "mammoth-lakes-ca-src-gnis-or-census",
-            "mammoth-lakes-ca-src-daymet-v4r1",
-            "mammoth-lakes-ca-src-lived-0",
-            "mammoth-lakes-ca-src-lived-1"
+            "mammoth-lakes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -74962,13 +75740,11 @@
           ],
           "sourceIds": [
             "mammoth-lakes-ca-src-gnis-or-census",
-            "mammoth-lakes-ca-src-daymet-v4r1",
-            "mammoth-lakes-ca-src-lived-0",
-            "mammoth-lakes-ca-src-lived-1"
+            "mammoth-lakes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -74978,13 +75754,11 @@
           ],
           "sourceIds": [
             "mammoth-lakes-ca-src-gnis-or-census",
-            "mammoth-lakes-ca-src-daymet-v4r1",
-            "mammoth-lakes-ca-src-lived-0",
-            "mammoth-lakes-ca-src-lived-1"
+            "mammoth-lakes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -74994,14 +75768,51 @@
           ],
           "sourceIds": [
             "mammoth-lakes-ca-src-gnis-or-census",
-            "mammoth-lakes-ca-src-daymet-v4r1",
-            "mammoth-lakes-ca-src-lived-0",
-            "mammoth-lakes-ca-src-lived-1"
+            "mammoth-lakes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mammoth-lakes-ca-claim-deep-low-gap-in-the-crest",
+          "fieldPaths": [
+            "deepSections.low-gap-in-the-crest"
+          ],
+          "sourceIds": [
+            "mammoth-lakes-ca-src-gnis-or-census",
+            "mammoth-lakes-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "mammoth-lakes-ca-claim-deep-living-on-a-restless-caldera",
+          "fieldPaths": [
+            "deepSections.living-on-a-restless-caldera"
+          ],
+          "sourceIds": [
+            "mammoth-lakes-ca-src-gnis-or-census",
+            "mammoth-lakes-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "mammoth-lakes-ca-claim-deep-snow-as-living-and-hazard",
+          "fieldPaths": [
+            "deepSections.snow-as-living-and-hazard"
+          ],
+          "sourceIds": [
+            "mammoth-lakes-ca-src-gnis-or-census",
+            "mammoth-lakes-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -100705,8 +101516,8 @@
     },
     {
       "placeId": "point-reyes-ca",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "point-reyes-ca-src-daymet-v4r1",
@@ -100714,7 +101525,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=38.0697 lon=-122.8069 placeId=point-reyes-ca",
@@ -100727,7 +101538,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for point-reyes-ca",
@@ -100739,7 +101550,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Point Reyes Peninsula · California · 38.0697,-122.8069",
           "geography": "municipality"
         },
@@ -100749,7 +101560,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 38.0697,-122.8069",
           "geography": "point"
         },
@@ -100759,45 +101570,316 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "California National Risk Index context for point-reyes-ca",
           "geography": "county"
         },
         {
           "id": "point-reyes-ca-src-cite-0",
-          "title": "NOAA — Pt Reyes lighthouse",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Grid-only for this place; station validation pending.",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-1",
+          "title": "NPS — Point Reyes weather (fog, wind, rainfall by side of Inverness Ridge)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/pore/learn/nature/weather.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
           "id": "point-reyes-ca-src-cite-2",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NPS — Visit the Point Reyes Lighthouse",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/pore/planyourvisit/lighthouse.htm",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
-          "id": "point-reyes-ca-src-lived-0",
-          "title": "NPS — Point Reyes weather & climate",
-          "publisher": "Lived indicator source",
-          "url": "https://www.nps.gov/pore/learn/nature/weather.htm",
+          "id": "point-reyes-ca-src-cite-3",
+          "title": "NPS — Woodward Fire, August 2020",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/pore/learn/nature/wildlandfire_woodwardfire.htm",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "point-reyes-ca-src-lived-1",
-          "title": "NPS — Point Reyes climate brief PDF",
-          "publisher": "Lived indicator source",
-          "url": "https://www.nps.gov/pore/learn/upload/sitebulletin_climate.pdf",
+          "id": "point-reyes-ca-src-cite-4",
+          "title": "NPS — Vision Fire, October 1995: what happened",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/pore/learn/nature/wildlandfire_visionfire_whathappened_19951014.htm",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-5",
+          "title": "NPS — Ranching history at Point Reyes",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/pore/learn/historyculture/stories_ranching.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-6",
+          "title": "NPS — Tule elk at Point Reyes",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/pore/learn/nature/tule_elk.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-7",
+          "title": "NPS — Coast Miwok at Point Reyes",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/pore/learn/historyculture/people_coastmiwok.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-8",
+          "title": "NPS — Adapting Drakes Beach visitor facilities to sea-level rise",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/pore/getinvolved/planning_drakesbeach_adaptation.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-9",
+          "title": "NPS — Geodiversity atlas, Point Reyes National Seashore",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-point-reyes-national-seashore-california.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-10",
+          "title": "USGS — Landslides, floods and marine effects of the storm of January 3–5, 1982",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/landslides-floods-and-marine-effects-storm-january-3-5-1982-san-francisco-bay-region",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-11",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Northern California",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-12",
+          "title": "EPA — What Climate Change Means for California (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-13",
+          "title": "Wikipedia — Point Reyes Station, California (2020 census, location, history)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Point_Reyes_Station,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-14",
+          "title": "Wikipedia — Point Reyes National Seashore",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-15",
+          "title": "Wikipedia — Point Reyes Lighthouse (coordinates, first lit 1870, Coast Guard description)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Point_Reyes_Lighthouse",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-16",
+          "title": "Wikipedia — Point Reyes (1906 offset, Cermeño, Vizcaíno)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Point_Reyes",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-17",
+          "title": "Wikipedia — Nova Albion (Drake landing, porcelain evidence)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Nova_Albion",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-18",
+          "title": "Wikipedia — Drake’s Plate of Brass",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Drake%27s_Plate_of_Brass",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-19",
+          "title": "Wikipedia — Mount Vision Fire",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Vision_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-20",
+          "title": "Wikipedia — Orange Skies Day",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Orange_Skies_Day",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-21",
+          "title": "Wikipedia — Point Reyes Light (newspaper)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Point_Reyes_Light_(newspaper)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-22",
+          "title": "Wikipedia — Tomales Bay",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tomales_Bay",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-23",
+          "title": "Wikipedia — Inverness, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Inverness,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-24",
+          "title": "Wikipedia — Olema, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Olema,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-25",
+          "title": "Wikipedia — Marshall, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Marshall,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-26",
+          "title": "Wikipedia — Bolinas, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bolinas,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-27",
+          "title": "County of Marin — Storm update, 11 December 2014",
+          "publisher": "OTHER",
+          "url": "https://www.marincounty.org/main/county-press-releases/press-releases/2014/storm-update-1-121114",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-28",
+          "title": "USDA NRCS — Official series description, Inverness series (read via search result)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/I/INVERNESS.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-29",
+          "title": "USDA NRCS — Ecological site group F004BM100CA (read via search result)",
+          "publisher": "USDA",
+          "url": "https://edit.jornada.nmsu.edu/catalogs/esg/004B/F004BM100CA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-30",
+          "title": "UC Marin Master Gardeners — Fruit trees",
+          "publisher": "ACADEMIC",
+          "url": "https://www.ucanr.edu/site/uc-marin-master-gardeners/fruit-trees",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-31",
+          "title": "UC Marin Master Gardeners — Fog and flora: gardening Marin’s microclimates",
+          "publisher": "ACADEMIC",
+          "url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/fog-and-flora-gardening-marins-microclimates",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-32",
+          "title": "UC Marin Master Gardeners — Tomatoes",
+          "publisher": "ACADEMIC",
+          "url": "https://ucanr.edu/site/uc-marin-master-gardeners/documents/tomato",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "point-reyes-ca-src-cite-33",
+          "title": "PlantMaps — Point Reyes Station climate data (2023 hardiness zone, read via search result)",
+          "publisher": "OTHER",
+          "url": "https://plantmaps.com/en/clim/f/us/california/point-reyes-station/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -100816,7 +101898,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -100831,7 +101913,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -100850,7 +101932,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -100863,7 +101945,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -100879,7 +101961,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "point-reyes-ca-claim-risks",
@@ -100899,7 +101981,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "point-reyes-ca-claim-lived",
@@ -100909,13 +101991,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "point-reyes-ca-src-gnis-or-census",
-            "point-reyes-ca-src-lived-0",
-            "point-reyes-ca-src-lived-1"
+            "point-reyes-ca-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -100933,7 +102013,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -100943,13 +102023,11 @@
           ],
           "sourceIds": [
             "point-reyes-ca-src-gnis-or-census",
-            "point-reyes-ca-src-daymet-v4r1",
-            "point-reyes-ca-src-lived-0",
-            "point-reyes-ca-src-lived-1"
+            "point-reyes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -100959,13 +102037,11 @@
           ],
           "sourceIds": [
             "point-reyes-ca-src-gnis-or-census",
-            "point-reyes-ca-src-daymet-v4r1",
-            "point-reyes-ca-src-lived-0",
-            "point-reyes-ca-src-lived-1"
+            "point-reyes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -100975,13 +102051,11 @@
           ],
           "sourceIds": [
             "point-reyes-ca-src-gnis-or-census",
-            "point-reyes-ca-src-daymet-v4r1",
-            "point-reyes-ca-src-lived-0",
-            "point-reyes-ca-src-lived-1"
+            "point-reyes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -100991,13 +102065,11 @@
           ],
           "sourceIds": [
             "point-reyes-ca-src-gnis-or-census",
-            "point-reyes-ca-src-daymet-v4r1",
-            "point-reyes-ca-src-lived-0",
-            "point-reyes-ca-src-lived-1"
+            "point-reyes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -101007,13 +102079,11 @@
           ],
           "sourceIds": [
             "point-reyes-ca-src-gnis-or-census",
-            "point-reyes-ca-src-daymet-v4r1",
-            "point-reyes-ca-src-lived-0",
-            "point-reyes-ca-src-lived-1"
+            "point-reyes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -101023,13 +102093,11 @@
           ],
           "sourceIds": [
             "point-reyes-ca-src-gnis-or-census",
-            "point-reyes-ca-src-daymet-v4r1",
-            "point-reyes-ca-src-lived-0",
-            "point-reyes-ca-src-lived-1"
+            "point-reyes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -101039,13 +102107,11 @@
           ],
           "sourceIds": [
             "point-reyes-ca-src-gnis-or-census",
-            "point-reyes-ca-src-daymet-v4r1",
-            "point-reyes-ca-src-lived-0",
-            "point-reyes-ca-src-lived-1"
+            "point-reyes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -101055,13 +102121,11 @@
           ],
           "sourceIds": [
             "point-reyes-ca-src-gnis-or-census",
-            "point-reyes-ca-src-daymet-v4r1",
-            "point-reyes-ca-src-lived-0",
-            "point-reyes-ca-src-lived-1"
+            "point-reyes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -101071,13 +102135,11 @@
           ],
           "sourceIds": [
             "point-reyes-ca-src-gnis-or-census",
-            "point-reyes-ca-src-daymet-v4r1",
-            "point-reyes-ca-src-lived-0",
-            "point-reyes-ca-src-lived-1"
+            "point-reyes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -101087,13 +102149,11 @@
           ],
           "sourceIds": [
             "point-reyes-ca-src-gnis-or-census",
-            "point-reyes-ca-src-daymet-v4r1",
-            "point-reyes-ca-src-lived-0",
-            "point-reyes-ca-src-lived-1"
+            "point-reyes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -101103,13 +102163,11 @@
           ],
           "sourceIds": [
             "point-reyes-ca-src-gnis-or-census",
-            "point-reyes-ca-src-daymet-v4r1",
-            "point-reyes-ca-src-lived-0",
-            "point-reyes-ca-src-lived-1"
+            "point-reyes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -101119,13 +102177,11 @@
           ],
           "sourceIds": [
             "point-reyes-ca-src-gnis-or-census",
-            "point-reyes-ca-src-daymet-v4r1",
-            "point-reyes-ca-src-lived-0",
-            "point-reyes-ca-src-lived-1"
+            "point-reyes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -101135,14 +102191,51 @@
           ],
           "sourceIds": [
             "point-reyes-ca-src-gnis-or-census",
-            "point-reyes-ca-src-daymet-v4r1",
-            "point-reyes-ca-src-lived-0",
-            "point-reyes-ca-src-lived-1"
+            "point-reyes-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "point-reyes-ca-claim-deep-two-sides-of-the-ridge",
+          "fieldPaths": [
+            "deepSections.two-sides-of-the-ridge"
+          ],
+          "sourceIds": [
+            "point-reyes-ca-src-gnis-or-census",
+            "point-reyes-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "point-reyes-ca-claim-deep-wind-and-fog-at-the-lighthouse",
+          "fieldPaths": [
+            "deepSections.wind-and-fog-at-the-lighthouse"
+          ],
+          "sourceIds": [
+            "point-reyes-ca-src-gnis-or-census",
+            "point-reyes-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "point-reyes-ca-claim-deep-granite-block-on-the-fault",
+          "fieldPaths": [
+            "deepSections.granite-block-on-the-fault"
+          ],
+          "sourceIds": [
+            "point-reyes-ca-src-gnis-or-census",
+            "point-reyes-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -101632,8 +102725,8 @@
     },
     {
       "placeId": "port-townsend-wa",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "port-townsend-wa-src-daymet-v4r1",
@@ -101641,7 +102734,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=48.1170 lon=-122.7604 placeId=port-townsend-wa",
@@ -101654,7 +102747,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for port-townsend-wa",
@@ -101666,7 +102759,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Port Townsend · Washington · 48.1170,-122.7604",
           "geography": "municipality"
         },
@@ -101676,7 +102769,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 48.1170,-122.7604",
           "geography": "point"
         },
@@ -101686,36 +102779,386 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Washington National Risk Index context for port-townsend-wa",
           "geography": "county"
         },
         {
           "id": "port-townsend-wa-src-cite-0",
-          "title": "NOAA — Port Townsend coop 1991–2020",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Port Townsend station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Corrected to GHCN-Daily USC00456678 (Port Townsend, 0.2 km, 14 overlapping years); Coupeville and Sequim agree.",
           "geography": "region"
         },
         {
           "id": "port-townsend-wa-src-cite-1",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "Wikipedia — Port Townsend, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Elevation 154 ft (about 47 m) from GNIS; 2020 population 10,148; NOAA 1991–2020 station normal of 19.04 in (about 484 mm); history, transport and culture.",
           "geography": "region"
         },
         {
-          "id": "port-townsend-wa-src-lived-0",
-          "title": "Niche — Port Townsend WA",
-          "publisher": "Lived indicator source",
-          "url": "https://www.niche.com/places-to-live/port-townsend-jefferson-wa/",
+          "id": "port-townsend-wa-src-cite-2",
+          "title": "Wikipedia — Climate of Seattle",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Climate_of_Seattle",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Seattle–Tacoma airport 1991–2020 normals (about 999 mm a year); Olympic rain shadow, Hoh Rain Forest about 3,600 mm, Sequim about 410 mm.",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "The Quimper Peninsula is shaded 8b.",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-4",
+          "title": "EPA — What Climate Change Means for Washington (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Snowpack, streamflow, sea level, wildfire and ocean acidity.",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-5",
+          "title": "Wikipedia — Fort Worden",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fort_Worden",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-6",
+          "title": "Wikipedia — Port Townsend Historic District",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Port_Townsend_Historic_District",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-7",
+          "title": "Wikipedia — Chetzemoka",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chetzemoka",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-8",
+          "title": "Wikipedia — Strait of Juan de Fuca",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Strait_of_Juan_de_Fuca",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-9",
+          "title": "Wikipedia — Port Hadlock-Irondale, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Port_Hadlock-Irondale,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-10",
+          "title": "Wikipedia — Port Ludlow, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Port_Ludlow,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-11",
+          "title": "Wikipedia — Coupeville, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Coupeville,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-12",
+          "title": "Wikimedia Commons — Adventuress Schooner Port Townsend Marina (hero photo, CC BY-SA 4.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Adventuress_Schooner_Port_Townsend_Marina_,_Washington_State.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-13",
+          "title": "Wikipedia — Klallam",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Klallam",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-14",
+          "title": "Peninsula Daily News — lack of water could temporarily shut down port townsend paper corp mill",
+          "publisher": "OTHER",
+          "url": "https://www.peninsuladailynews.com/news/lack-of-water-could-temporarily-shut-down-port-townsend-paper-corp-mill",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-15",
+          "title": "Washington State Department of Health — Port Townsend water system (2015)",
+          "publisher": "OTHER",
+          "url": "https://doh.wa.gov/Portals/1/Documents/Pubs/331-562-PortTownsend.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-16",
+          "title": "KPTZ local news (May 2025) — mill water",
+          "publisher": "OTHER",
+          "url": "https://cdn.kptz.org/2025/05/0528News-Perkins.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-17",
+          "title": "City of Port Townsend — Water supply mill agreement",
+          "publisher": "OTHER",
+          "url": "https://cityofpt.us/engagept/page/water-supply-mill-agreement",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-18",
+          "title": "Peninsula Daily News — update some 10000 without power in east jefferson county most clallam county outages on east side of county",
+          "publisher": "OTHER",
+          "url": "https://www.peninsuladailynews.com/news/update-some-10000-without-power-in-east-jefferson-county-most-clallam-county-outages-on-east-side-of-county",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-19",
+          "title": "Peninsula Daily News — port townsend coupeville ferry sailings canceled for high winds",
+          "publisher": "OTHER",
+          "url": "https://www.peninsuladailynews.com/news/port-townsend-coupeville-ferry-sailings-canceled-for-high-winds",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-20",
+          "title": "Peninsula Daily News — eastern washington fires blanket peninsula in smoke",
+          "publisher": "OTHER",
+          "url": "https://www.peninsuladailynews.com/news/eastern-washington-fires-blanket-peninsula-in-smoke/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-21",
+          "title": "Port Townsend Leader — smoke from forest fires creating unhealthy very unhealthy air quality",
+          "publisher": "OTHER",
+          "url": "https://ptleader.com/stories/smoke-from-forest-fires-creating-unhealthy-very-unhealthy-air-quality,71221",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-22",
+          "title": "Peninsula Daily News — port townsend warning stay clear of shaky bluff",
+          "publisher": "OTHER",
+          "url": "https://www.peninsuladailynews.com/news/port-townsend-warning-stay-clear-of-shaky-bluff/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-23",
+          "title": "Quimper Geology — North Beach bluff guide (2021)",
+          "publisher": "OTHER",
+          "url": "https://quimpergeology.org/wp-content/uploads/2021/06/2021-NB-bluff-guide-final.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-24",
+          "title": "Port Townsend Leader — is it weather or climate",
+          "publisher": "OTHER",
+          "url": "https://ptleader.com/stories/is-it-weather-or-climate,67579",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-25",
+          "title": "Peninsula Daily News — coastal hazards specialist tells of ways to adapt to sea level rise on north olympic peninsula",
+          "publisher": "OTHER",
+          "url": "https://peninsuladailynews.com/news/coastal-hazards-specialist-tells-of-ways-to-adapt-to-sea-level-rise-on-north-olympic-peninsula",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-26",
+          "title": "Historical Marker Database — Port Townsend marker",
+          "publisher": "OTHER",
+          "url": "https://www.hmdb.org/m.asp?m=179731",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-27",
+          "title": "Port Townsend Leader — take a walk into history on the chetzemoka trail",
+          "publisher": "OTHER",
+          "url": "https://ptleader.com/stories/take-a-walk-into-history-on-the-chetzemoka-trail,80327",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-28",
+          "title": "Wikipedia — Port Townsend Wooden Boat Festival",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Port_Townsend_Wooden_Boat_Festival",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-29",
+          "title": "Washington State Parks — Canoe Journey press release",
+          "publisher": "OTHER",
+          "url": "https://parks.wa.gov/node/3750",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-30",
+          "title": "Port Townsend Leader — marrowstone couple fosters garry oak seedlings",
+          "publisher": "OTHER",
+          "url": "https://www.ptleader.com/stories/marrowstone-couple-fosters-garry-oak-seedlings,69017",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-31",
+          "title": "Historical Marker Database — Port Townsend marker",
+          "publisher": "OTHER",
+          "url": "https://www.hmdb.org/m.asp?m=179762",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-32",
+          "title": "Washington Native Plant Society (archived) — ecosystems",
+          "publisher": "OTHER",
+          "url": "https://webarchive.library.unt.edu/eot2008/20090116081805/http://www.wnps.org/ecosystems/eco_system_home.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-33",
+          "title": "University of Washington — Pacific Northwest weather course notes",
+          "publisher": "OTHER",
+          "url": "https://atmos.uw.edu/academics/classes/2011Q1/101/PNW_weather_2.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-34",
+          "title": "USDA NRCS Official Series Description — Townsend",
+          "publisher": "OTHER",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TOWNSEND.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-35",
+          "title": "USDA NRCS Official Series Description — Swantown",
+          "publisher": "OTHER",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SWANTOWN.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-36",
+          "title": "Finnriver Farm & Cidery — mission",
+          "publisher": "OTHER",
+          "url": "https://finnriver.com/mission",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-37",
+          "title": "Plant guide — Port Townsend, WA zone listing",
+          "publisher": "OTHER",
+          "url": "https://plant-guide-online-frontend-eha9hneubkd8aqcs.eastus-01.azurewebsites.net/states/WA/4023",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-38",
+          "title": "Wikipedia — Mount Olympus (Washington)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Olympus_(Washington)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Mount Olympus, the range’s highest summit, about 2,430 m (7,980 ft).",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-39",
+          "title": "Wikipedia — Hood Canal Bridge",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hood_Canal_Bridge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Bridge opened 12 August 1961.",
+          "geography": "region"
+        },
+        {
+          "id": "port-townsend-wa-src-cite-40",
+          "title": "Washington Department of Ecology — Port Townsend paper mill penalty, September 2026",
+          "publisher": "OTHER",
+          "url": "https://ecology.wa.gov/about-us/who-we-are/news/2026/september-16-734-000-fine-issued-to-port-townsend-paper-mill",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "The mill was operating with about 300 employees in September 2026 (search result).",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -101734,7 +103177,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -101749,7 +103192,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -101768,7 +103211,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -101781,7 +103224,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -101797,7 +103240,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "port-townsend-wa-claim-risks",
@@ -101817,7 +103260,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "port-townsend-wa-claim-lived",
@@ -101827,12 +103270,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "port-townsend-wa-src-gnis-or-census",
-            "port-townsend-wa-src-lived-0"
+            "port-townsend-wa-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -101850,7 +103292,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -101860,12 +103302,11 @@
           ],
           "sourceIds": [
             "port-townsend-wa-src-gnis-or-census",
-            "port-townsend-wa-src-daymet-v4r1",
-            "port-townsend-wa-src-lived-0"
+            "port-townsend-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -101875,12 +103316,11 @@
           ],
           "sourceIds": [
             "port-townsend-wa-src-gnis-or-census",
-            "port-townsend-wa-src-daymet-v4r1",
-            "port-townsend-wa-src-lived-0"
+            "port-townsend-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -101890,12 +103330,11 @@
           ],
           "sourceIds": [
             "port-townsend-wa-src-gnis-or-census",
-            "port-townsend-wa-src-daymet-v4r1",
-            "port-townsend-wa-src-lived-0"
+            "port-townsend-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -101905,12 +103344,11 @@
           ],
           "sourceIds": [
             "port-townsend-wa-src-gnis-or-census",
-            "port-townsend-wa-src-daymet-v4r1",
-            "port-townsend-wa-src-lived-0"
+            "port-townsend-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -101920,12 +103358,11 @@
           ],
           "sourceIds": [
             "port-townsend-wa-src-gnis-or-census",
-            "port-townsend-wa-src-daymet-v4r1",
-            "port-townsend-wa-src-lived-0"
+            "port-townsend-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -101935,12 +103372,11 @@
           ],
           "sourceIds": [
             "port-townsend-wa-src-gnis-or-census",
-            "port-townsend-wa-src-daymet-v4r1",
-            "port-townsend-wa-src-lived-0"
+            "port-townsend-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -101950,12 +103386,11 @@
           ],
           "sourceIds": [
             "port-townsend-wa-src-gnis-or-census",
-            "port-townsend-wa-src-daymet-v4r1",
-            "port-townsend-wa-src-lived-0"
+            "port-townsend-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -101965,12 +103400,11 @@
           ],
           "sourceIds": [
             "port-townsend-wa-src-gnis-or-census",
-            "port-townsend-wa-src-daymet-v4r1",
-            "port-townsend-wa-src-lived-0"
+            "port-townsend-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -101980,12 +103414,11 @@
           ],
           "sourceIds": [
             "port-townsend-wa-src-gnis-or-census",
-            "port-townsend-wa-src-daymet-v4r1",
-            "port-townsend-wa-src-lived-0"
+            "port-townsend-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -101995,12 +103428,11 @@
           ],
           "sourceIds": [
             "port-townsend-wa-src-gnis-or-census",
-            "port-townsend-wa-src-daymet-v4r1",
-            "port-townsend-wa-src-lived-0"
+            "port-townsend-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -102010,12 +103442,11 @@
           ],
           "sourceIds": [
             "port-townsend-wa-src-gnis-or-census",
-            "port-townsend-wa-src-daymet-v4r1",
-            "port-townsend-wa-src-lived-0"
+            "port-townsend-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -102025,12 +103456,11 @@
           ],
           "sourceIds": [
             "port-townsend-wa-src-gnis-or-census",
-            "port-townsend-wa-src-daymet-v4r1",
-            "port-townsend-wa-src-lived-0"
+            "port-townsend-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -102040,13 +103470,64 @@
           ],
           "sourceIds": [
             "port-townsend-wa-src-gnis-or-census",
-            "port-townsend-wa-src-daymet-v4r1",
-            "port-townsend-wa-src-lived-0"
+            "port-townsend-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "port-townsend-wa-claim-deep-half-of-seattles-rain",
+          "fieldPaths": [
+            "deepSections.half-of-seattles-rain"
+          ],
+          "sourceIds": [
+            "port-townsend-wa-src-gnis-or-census",
+            "port-townsend-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "port-townsend-wa-claim-deep-wind-at-the-end-of-the-strait",
+          "fieldPaths": [
+            "deepSections.wind-at-the-end-of-the-strait"
+          ],
+          "sourceIds": [
+            "port-townsend-wa-src-gnis-or-census",
+            "port-townsend-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "port-townsend-wa-claim-deep-water-from-the-quilcene",
+          "fieldPaths": [
+            "deepSections.water-from-the-quilcene"
+          ],
+          "sourceIds": [
+            "port-townsend-wa-src-gnis-or-census",
+            "port-townsend-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "port-townsend-wa-claim-deep-prairie-oak-and-fire",
+          "fieldPaths": [
+            "deepSections.prairie-oak-and-fire"
+          ],
+          "sourceIds": [
+            "port-townsend-wa-src-gnis-or-census",
+            "port-townsend-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -130579,8 +132060,8 @@
     },
     {
       "placeId": "truckee-ca",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "truckee-ca-src-daymet-v4r1",
@@ -130588,7 +132069,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=39.3280 lon=-120.1833 placeId=truckee-ca",
@@ -130601,7 +132082,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for truckee-ca",
@@ -130613,7 +132094,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Truckee (Tahoe Basin) · California · 39.3280,-120.1833",
           "geography": "municipality"
         },
@@ -130623,7 +132104,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 39.3280,-120.1833",
           "geography": "point"
         },
@@ -130633,45 +132114,362 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "California National Risk Index context for truckee-ca",
           "geography": "county"
         },
         {
           "id": "truckee-ca-src-cite-0",
-          "title": "NOAA — Truckee Ranger Station",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Truckee ranger station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
           "id": "truckee-ca-src-cite-1",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Truckee RS (USC00049043) and Boca (USC00040931), annual normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00049043,USC00040931&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,DJF-TMIN-NORMAL,JJA-TMAX-NORMAL",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Truckee: precipitation about 776 mm, snowfall about 525 cm a year. Boca: about 573 mm and about 250 cm.",
           "geography": "region"
         },
         {
-          "id": "truckee-ca-src-lived-0",
-          "title": "Town of Truckee — housing",
-          "publisher": "Lived indicator source",
-          "url": "https://www.truckee.ca.gov/departments/community-development/housing",
+          "id": "truckee-ca-src-cite-2",
+          "title": "Wikipedia — Truckee, California (elevation, history, station normals and extremes, 2020 census, transport)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Truckee,_California",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "truckee-ca-src-lived-1",
-          "title": "Tahoe Forest Health System",
-          "publisher": "Lived indicator source",
-          "url": "https://www.tfhd.com/",
+          "id": "truckee-ca-src-cite-3",
+          "title": "Wikipedia — Boca, California (ice and brewing history; California’s record low)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Boca,_California",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-4",
+          "title": "Wikipedia — Donner Pass (elevation, Summit Tunnel, 1952 train, precipitation and snowfall)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Donner_Pass",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-5",
+          "title": "Wikipedia — Tahoe City, California (1991–2020 normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tahoe_City,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-6",
+          "title": "Wikipedia — Reno, Nevada (elevation, 1991–2020 normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Reno,_Nevada",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-7",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Northern California",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read by the editor: the country around Truckee is shaded in a mix of 6a and 6b; the town is read as 6a.",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-8",
+          "title": "EPA — What Climate Change Means for California (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-9",
+          "title": "Wikipedia — Caldor Fire (2021)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Caldor_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-10",
+          "title": "Wikipedia — Lake Tahoe (Washoe homeland, outlet, never freezes)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lake_Tahoe",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-11",
+          "title": "Wikipedia — Washoe people",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Washoe_people",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-12",
+          "title": "Wikipedia — Truckee River (names, outlet, water rights, rafting)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Truckee_River",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-13",
+          "title": "Wikipedia — Donner Memorial State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Donner_Memorial_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-14",
+          "title": "Wikipedia — Tahoe National Forest (vegetation zones)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tahoe_National_Forest",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-15",
+          "title": "Wikipedia — Kings Beach, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kings_Beach,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-16",
+          "title": "Wikipedia — Olympic Valley, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Olympic_Valley,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-17",
+          "title": "Wikipedia — Palisades Tahoe",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Palisades_Tahoe",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-18",
+          "title": "Wikipedia — Donner Party",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Donner_Party",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-19",
+          "title": "Wikipedia — The Gold Rush (1925 film)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/The_Gold_Rush",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-20",
+          "title": "Wikipedia — City of San Francisco (train)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/City_of_San_Francisco_(train)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-21",
+          "title": "Wikipedia — Charles Fayette McGlashan",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Charles_Fayette_McGlashan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-22",
+          "title": "Wikipedia — Iceland, California (ice harvesting)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Iceland,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-23",
+          "title": "Sierra Sun — Truckee’s ice industry kept the West cool",
+          "publisher": "OTHER",
+          "url": "https://www.sierrasun.com/news/history-truckees-ice-industry-kept-the-west-cool/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-24",
+          "title": "Town of Truckee — Fire Hazard Severity Zone Update (Ordinance 2025-04)",
+          "publisher": "OTHER",
+          "url": "https://townoftruckee.com/679/Fire-Hazard-Severity-Zone-Update",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-25",
+          "title": "The Mountain Messenger — Cal Fire maps bring state rules to local doorsteps",
+          "publisher": "OTHER",
+          "url": "https://themountainmessenger.org/article/cal-fire-maps-bring-state-rules-to-local-doorsteps",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-26",
+          "title": "UC Master Gardeners of the Lake Tahoe Basin — Growing food in the Lake Tahoe Basin",
+          "publisher": "ACADEMIC",
+          "url": "https://ucanr.edu/site/uc-master-gardeners-lake-tahoe-basin/article/growing-food-lake-tahoe-basin-site-soil-and",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-27",
+          "title": "UC Master Gardeners of the Lake Tahoe Basin — Chard growing instructions",
+          "publisher": "ACADEMIC",
+          "url": "https://ucanr.edu/site/uc-master-gardeners-lake-tahoe-basin/article/central-sierra-chard-growing-instructions",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-28",
+          "title": "USDA NRCS — Official series description, Martis",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MARTIS.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-29",
+          "title": "Plantmaps — Truckee, California hardiness zone (second source for 6a)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/california/truckee/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-30",
+          "title": "USGS Fact Sheet 1998-093 — January 1997 floods (rain on snow)",
+          "publisher": "USGS",
+          "url": "https://pubs.usgs.gov/fs/1998/0093/report.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-31",
+          "title": "USGS Fact Sheet 037-97 — Flood-control effects of Truckee River Basin reservoirs, 1996–97",
+          "publisher": "USGS",
+          "url": "https://pubs.usgs.gov/fs/1997/0037/report.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-32",
+          "title": "Nevada Bureau of Mines and Geology newsletter — 1997 floods",
+          "publisher": "ACADEMIC",
+          "url": "https://nbmg.unr.edu/_docs/Newsletters/nl33.htm",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-33",
+          "title": "CBS Sacramento — I-80 reopens after the March 2024 blizzard",
+          "publisher": "OTHER",
+          "url": "https://www.cbsnews.com/amp/sacramento/live-updates/first-alert-action-day-bracing-for-blizzards-in-the-sierra",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-34",
+          "title": "NOAA Weather Prediction Center — Storm summary, March 2024",
+          "publisher": "NOAA",
+          "url": "https://www.wpc.ncep.noaa.gov/storm_summaries/2024/storm9/stormsum_6.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-35",
+          "title": "KQED — Palisades Tahoe reopens after deadly avalanche (January 2024)",
+          "publisher": "OTHER",
+          "url": "https://www.kqed.org/news/11972320/palisades-tahoe-ski-resort-reopens-in-wake-of-deadly-avalanche",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-36",
+          "title": "Dettinger, AGU Fall Meeting 2015, GC13J-01 — cold-air pools and regional warming",
+          "publisher": "ACADEMIC",
+          "url": "https://agu.confex.com/agu/fm15/webprogram/Paper59689.html",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-37",
+          "title": "UC Davis TERC — Tahoe: State of the Lake Report 2016",
+          "publisher": "ACADEMIC",
+          "url": "https://tahoe.ucdavis.edu/sites/g/files/dgvnsk4286/files/inline-files/2016sotl_v3-sm.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "truckee-ca-src-cite-38",
+          "title": "UC Davis TERC — State of the Lake, meteorology chapter",
+          "publisher": "ACADEMIC",
+          "url": "https://tahoe.ucdavis.edu/sites/g/files/dgvnsk4286/files/inline-files/7_meteorology_0.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -130690,7 +132488,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -130705,7 +132503,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -130724,7 +132522,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -130737,7 +132535,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -130753,7 +132551,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "truckee-ca-claim-risks",
@@ -130773,7 +132571,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "truckee-ca-claim-lived",
@@ -130783,13 +132581,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "truckee-ca-src-gnis-or-census",
-            "truckee-ca-src-lived-0",
-            "truckee-ca-src-lived-1"
+            "truckee-ca-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -130807,7 +132603,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -130817,13 +132613,11 @@
           ],
           "sourceIds": [
             "truckee-ca-src-gnis-or-census",
-            "truckee-ca-src-daymet-v4r1",
-            "truckee-ca-src-lived-0",
-            "truckee-ca-src-lived-1"
+            "truckee-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -130833,13 +132627,11 @@
           ],
           "sourceIds": [
             "truckee-ca-src-gnis-or-census",
-            "truckee-ca-src-daymet-v4r1",
-            "truckee-ca-src-lived-0",
-            "truckee-ca-src-lived-1"
+            "truckee-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -130849,13 +132641,11 @@
           ],
           "sourceIds": [
             "truckee-ca-src-gnis-or-census",
-            "truckee-ca-src-daymet-v4r1",
-            "truckee-ca-src-lived-0",
-            "truckee-ca-src-lived-1"
+            "truckee-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -130865,13 +132655,11 @@
           ],
           "sourceIds": [
             "truckee-ca-src-gnis-or-census",
-            "truckee-ca-src-daymet-v4r1",
-            "truckee-ca-src-lived-0",
-            "truckee-ca-src-lived-1"
+            "truckee-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -130881,13 +132669,11 @@
           ],
           "sourceIds": [
             "truckee-ca-src-gnis-or-census",
-            "truckee-ca-src-daymet-v4r1",
-            "truckee-ca-src-lived-0",
-            "truckee-ca-src-lived-1"
+            "truckee-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -130897,13 +132683,11 @@
           ],
           "sourceIds": [
             "truckee-ca-src-gnis-or-census",
-            "truckee-ca-src-daymet-v4r1",
-            "truckee-ca-src-lived-0",
-            "truckee-ca-src-lived-1"
+            "truckee-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -130913,13 +132697,11 @@
           ],
           "sourceIds": [
             "truckee-ca-src-gnis-or-census",
-            "truckee-ca-src-daymet-v4r1",
-            "truckee-ca-src-lived-0",
-            "truckee-ca-src-lived-1"
+            "truckee-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -130929,13 +132711,11 @@
           ],
           "sourceIds": [
             "truckee-ca-src-gnis-or-census",
-            "truckee-ca-src-daymet-v4r1",
-            "truckee-ca-src-lived-0",
-            "truckee-ca-src-lived-1"
+            "truckee-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -130945,13 +132725,11 @@
           ],
           "sourceIds": [
             "truckee-ca-src-gnis-or-census",
-            "truckee-ca-src-daymet-v4r1",
-            "truckee-ca-src-lived-0",
-            "truckee-ca-src-lived-1"
+            "truckee-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -130961,13 +132739,11 @@
           ],
           "sourceIds": [
             "truckee-ca-src-gnis-or-census",
-            "truckee-ca-src-daymet-v4r1",
-            "truckee-ca-src-lived-0",
-            "truckee-ca-src-lived-1"
+            "truckee-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -130977,13 +132753,11 @@
           ],
           "sourceIds": [
             "truckee-ca-src-gnis-or-census",
-            "truckee-ca-src-daymet-v4r1",
-            "truckee-ca-src-lived-0",
-            "truckee-ca-src-lived-1"
+            "truckee-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -130993,13 +132767,11 @@
           ],
           "sourceIds": [
             "truckee-ca-src-gnis-or-census",
-            "truckee-ca-src-daymet-v4r1",
-            "truckee-ca-src-lived-0",
-            "truckee-ca-src-lived-1"
+            "truckee-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -131009,14 +132781,51 @@
           ],
           "sourceIds": [
             "truckee-ca-src-gnis-or-census",
-            "truckee-ca-src-daymet-v4r1",
-            "truckee-ca-src-lived-0",
-            "truckee-ca-src-lived-1"
+            "truckee-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "truckee-ca-claim-deep-cold-nights-on-the-flats",
+          "fieldPaths": [
+            "deepSections.cold-nights-on-the-flats"
+          ],
+          "sourceIds": [
+            "truckee-ca-src-gnis-or-census",
+            "truckee-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "truckee-ca-claim-deep-snow-from-the-crest",
+          "fieldPaths": [
+            "deepSections.snow-from-the-crest"
+          ],
+          "sourceIds": [
+            "truckee-ca-src-gnis-or-census",
+            "truckee-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "truckee-ca-claim-deep-fire-season-in-a-snow-town",
+          "fieldPaths": [
+            "deepSections.fire-season-in-a-snow-town"
+          ],
+          "sourceIds": [
+            "truckee-ca-src-gnis-or-census",
+            "truckee-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []

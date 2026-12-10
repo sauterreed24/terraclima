@@ -11,7 +11,7 @@
   "lat": 48.117,
   "lon": -122.7604,
   "elevationM": 47,
-  "reliefContext": "Port Townsend sits on the Quimper Peninsula at the northeast tip of the Olympic Peninsula, where the Strait of Juan de Fuca meets Admiralty Inlet, the entrance to Puget Sound. The downtown waterfront lies below a bluff; Fort Worden State Park covers the bluff and beaches that run north to Point Wilson, about 3 km north of the town centre. Summits of the Olympic Mountains, at an elevation of nearly 2,400 m, rise to the southwest.",
+  "reliefContext": "Port Townsend sits on the Quimper Peninsula at the northeast tip of the Olympic Peninsula, where the Strait of Juan de Fuca meets Admiralty Inlet, the entrance to Puget Sound. The downtown waterfront lies below a bluff; Fort Worden State Park covers the bluff and beaches that run north to Point Wilson, about 3 km north of the town centre. The Olympic Mountains rise to the southwest and west; their highest summit, Mount Olympus, stands at an elevation of about 2,430 m.",
   "biome": "Douglas-fir forest of the Olympic rain shadow, with remnants of Garry oak and camas prairie once kept open by Native burning",
   "koppen": "Csb",
   "archetypes": [
@@ -246,7 +246,7 @@
     "name": "Port Ludlow",
     "role": "village",
     "population": "2,959 (2020)",
-    "note": "About 25 km south-southeast; a sawmill community from the 1850s that became a site of resorts and planned communities after the Hood Canal Bridge opened in 1960."
+    "note": "About 25 km south-southeast; a sawmill community from the 1850s that became a site of resorts and planned communities after the Hood Canal Bridge opened in 1961."
    },
    {
     "name": "Coupeville",
@@ -508,6 +508,24 @@
     "label": "Plant guide — Port Townsend, WA zone listing",
     "kind": "other",
     "url": "https://plant-guide-online-frontend-eha9hneubkd8aqcs.eastus-01.azurewebsites.net/states/WA/4023"
+   },
+   {
+    "label": "Wikipedia — Mount Olympus (Washington)",
+    "kind": "other",
+    "note": "Mount Olympus, the range’s highest summit, about 2,430 m (7,980 ft).",
+    "url": "https://en.wikipedia.org/wiki/Mount_Olympus_(Washington)"
+   },
+   {
+    "label": "Wikipedia — Hood Canal Bridge",
+    "kind": "other",
+    "note": "Bridge opened 12 August 1961.",
+    "url": "https://en.wikipedia.org/wiki/Hood_Canal_Bridge"
+   },
+   {
+    "label": "Washington Department of Ecology — Port Townsend paper mill penalty, September 2026",
+    "kind": "other",
+    "note": "The mill was operating with about 300 employees in September 2026 (search result).",
+    "url": "https://ecology.wa.gov/about-us/who-we-are/news/2026/september-16-734-000-fine-issued-to-port-townsend-paper-mill"
    }
   ],
   "confidenceNotes": "Climate figures are a Daymet V4 R1 1 km grid estimate for 1996–2025, with precipitation corrected to the Port Townsend co-op station (GHCN-Daily USC00456678, 0.2 km away, 14 overlapping years), which is drier than the raw grid; Coupeville and Sequim agree. The station’s 1991–2020 NOAA normal, about 484 mm, is close to the corrected 470 mm. Sunshine is not measured here, and no local wind or fog records were used. The hardiness zone is read from the colours of the 2023 USDA state map, where 8b and 9a are hard to tell apart; one third-party site gives 9a, and the grid’s coldest night of an average year, about −6.5 °C, sits at the 8b/9a boundary; the soil pH range is an editor’s estimate; risk levels and scores are editorial. Several hazard and history facts rest on search results rather than opened pages.",
@@ -548,7 +566,7 @@
     "id": "half-of-seattles-rain",
     "title": "Half of Seattle’s rain",
     "paragraphs": [
-     "The Olympic Mountains, whose summits reach an elevation of nearly 2,400 m, stand across the path of storms arriving from the Pacific. Air forced up the windward side drops its moisture there, and the Hoh Rain Forest averages roughly 3,600 mm a year. Descending the lee slopes, the air warms and dries, and the shadow it casts reaches east along the strait to Sequim, at about 410 mm, and on to Port Townsend.",
+     "The Olympic Mountains, whose highest summit, Mount Olympus, stands at an elevation of about 2,430 m, stand across the path of storms arriving from the Pacific. Air forced up the windward side drops its moisture there, and the Hoh Rain Forest averages roughly 3,600 mm a year. Descending the lee slopes, the air warms and dries, and the shadow it casts reaches east along the strait to Sequim, where a commonly cited figure is about 410 mm, and on to Port Townsend.",
      "The grid record, corrected to the town’s own station, gives Port Townsend about 470 mm a year, and the station’s 1991–2020 NOAA normal is about 484 mm. Seattle–Tacoma airport, only partly sheltered by the range, averages about 999 mm over the same normal period. More than two-thirds of Port Townsend’s rain falls from October to March; July and August average only about 11–13 mm each, and the longest dry spell of an average year lasts about five weeks.",
      "That dry summer puts the town in the warm-summer Mediterranean class (Csb), the same class given to Coupeville across Admiralty Inlet. It is not a desert dryness. Cool breezes and fog from the strait keep the air humid, the grid gives mean relative humidity near 74% in July and August, and the place is not as dry as its yearly total suggests."
     ]
@@ -590,8 +608,8 @@
   "deepTitle": "City of Dreams",
   "deep": [
    "číčməhán travelled to San Francisco in the early 1850s, where he befriended James G. Swan, and in 1854 the Superintendent of Indian Affairs recognised him as S’Klallam chief. In the story settlers later told of the war of 1855–56, S’Klallam leaders debated for nine days whether to attack Port Townsend while he signalled ‘danger’ from a rock each day, until the tenth day’s signal said the danger had passed. He died in 1888 and was buried in Laurel Grove cemetery; a park bears his name, and the Chetzemoka Trail, made in partnership with the Jamestown S’Klallam Tribe, marks S’Klallam sites around town.",
-   "Fort Worden was one corner of a ‘Triangle of Fire’ with Fort Flagler on Marrowstone Island and Fort Casey on Whidbey Island, built to keep hostile fleets out of Puget Sound. Building began in 1897; all the cement for its batteries came from Belgium around Cape Horn, and 200 men spent almost three years on excavation and concrete. Several of its batteries mounted guns on disappearing carriages, but aircraft and new warships soon made fixed artillery obsolete, and during the First World War 36 of its 41 pieces were shipped away. The state bought the post in 1957 as a youth treatment centre before it became a park.",
-   "The boom reached the head of the bay too. At Irondale the first iron-producing blast furnace in Washington Territory was completed in 1881, smelting ore from the Chimacum Valley; over 400 men worked there before it failed in 1889. At Port Hadlock, Samuel Hadlock’s sawmill shipped lumber to San Francisco, Hawaii and Australia, and an alcohol plant built there in 1910 to make wood alcohol from sawdust shut about 1913 and is now an inn and marina. Of the Washington Mill Company’s surviving buildings, one houses the Northwest School of Wooden Boat Building and Samuel Hadlock’s house is the Ajax Cafe.",
+   "Fort Worden was one corner of a ‘Triangle of Fire’ with Fort Flagler on Marrowstone Island and Fort Casey on Whidbey Island, built to keep hostile fleets out of Puget Sound. Building began in 1897; all the cement for its batteries came from Belgium around Cape Horn, and 200 men spent almost three years on excavation and concrete. Several of its batteries mounted guns on disappearing carriages, but aircraft and new warships soon made fixed artillery obsolete, and during the First World War 36 of its 41 pieces were shipped away. The Port of Port Townsend bought most of the post in 1956 and sold it to the state in 1957 for a juvenile detention facility before it became a park.",
+   "The boom reached the south end of the bay too. At Irondale the first iron-producing blast furnace in Washington Territory was completed in 1881, smelting ore from the Chimacum Valley; over 400 men worked there before it failed in 1889. At Port Hadlock, Samuel Hadlock’s sawmill shipped lumber to San Francisco, Hawaii and Australia, and an alcohol plant completed there in 1910 to make wood alcohol from sawdust shut about 1913 and was later made into a resort with an inn and marina. Of the Washington Mill Company’s surviving buildings, one houses the Northwest School of Wooden Boat Building and Samuel Hadlock’s house is the Ajax Cafe.",
    "In late October and November 1981 Fort Worden was the main filming location for An Officer and a Gentleman, released in 1982; Snow Falling on Cedars and The Ring later used the town. Centrum, Copper Canyon Press and the Port Townsend School of Woodworking work from the fort’s old buildings, Northwind Art occupies the 1885 Waterman & Katz Building downtown, and the town has held an international film festival each September since 1999."
   ]
  },
@@ -884,7 +902,7 @@
    },
    {
     "field": "place.whyDistinct",
-    "claim": "Hoh Rain Forest about 3,600 mm; Sequim about 410 mm; Olympics nearly 2,400 m",
+    "claim": "Hoh Rain Forest roughly 3,600 mm a year; Sequim about 410 mm (commonly cited figure)",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Seattle",
     "quote": "the Hoh Rainforest on the western flank of the range averages roughly 142 inches (3,600 mm) annually",
@@ -924,7 +942,7 @@
    },
    {
     "field": "place.settlementsWithinZone",
-    "claim": "Port Ludlow 2,959 (2020); resorts after Hood Canal Bridge 1960",
+    "claim": "Port Ludlow 2,959 (2020); site of resorts and planned communities after the Hood Canal Bridge was completed",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Port_Ludlow,_Washington",
     "quote": "Following the completion of the nearby Hood Canal Bridge in 1960, Port Ludlow became the site of resorts and planned communities",
@@ -1193,6 +1211,70 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
     "quote": "Coordinates 48.11528; -122.76194 (compared with each place’s Wikipedia coordinates by check-bearings)",
     "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Olympus, highest summit of the Olympic Mountains, about 2,430 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Olympus_(Washington)",
+    "quote": "Mount Olympus, at 7,980 feet (2,430 m), is the tallest and most prominent mountain in the Olympic Mountains",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Hood Canal Bridge opened in 1961",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hood_Canal_Bridge",
+    "quote": "Opened August 12, 1961",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Army post 1902–1953; Port bought it 1956, state 1957 for a juvenile detention facility; 41 guns, 36 shipped in WWI",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Worden",
+    "quote": "purchased by the Port of Port Townsend in 1956 and sold to the State of Washington in 1957 to house a juvenile detention facility",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Alcohol plant completed 1910, suspended about 1913, renovated into a resort with inn and marina; Hadlock’s mill shipped lumber to San Francisco, Hawaii, Australia",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Hadlock-Irondale,_Washington",
+    "quote": "The alcohol plant was renovated into a resort, which included an inn, restaurant, marina and art gallery.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Swan friendship in San Francisco; recognised chief 1854; nine days of signals; died 1888, buried at Laurel Grove; park bears his name",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetzemoka",
+    "quote": "The S'Klallam deliberated for nine days, during which Cheech-Ma-Ham sent a daily signal of “danger.”",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "International film festival each September since 1999",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "Since 1999, Port Townsend has held its annual international film festival in September.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Commercial buildings two to four storeys",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend_Historic_District",
+    "quote": "Commercial buildings are two to four stor[ies]",
+    "via": "page"
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "Paper mill still operating in 2026 with about 300 employees",
+    "verdict": "supported",
+    "sourceUrl": "https://ecology.wa.gov/about-us/who-we-are/news/2026/september-16-734-000-fine-issued-to-port-townsend-paper-mill",
+    "quote": "The mill and its 300 employees make about 1,000 tons of unbleached paper, containerboard, and pulp each day.",
+    "via": "search-snippet"
    }
   ],
   "corrected": [
@@ -1375,6 +1457,42 @@
     "was": "The schooner Adventuress in the Port Townsend marina, Washington, photographed in November 2020",
     "now": "The schooner Adventuress at the Port Townsend marina, Washington State",
     "why": "The Commons description names the schooner and marina; the November 2020 date is only in camera metadata."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "Summits of the Olympic Mountains, at an elevation of nearly 2,400 m, rise to the southwest.",
+    "now": "The Olympic Mountains rise to the southwest and west; their highest summit, Mount Olympus, stands at an elevation of about 2,430 m.",
+    "why": "Mount Olympus, the range’s highest summit, is 2,430 m (7,980 ft), so ‘nearly 2,400 m’ understated it. Mount Olympus itself lies west-southwest of town."
+   },
+   {
+    "field": "profile.deepSections[half-of-seattles-rain].paragraphs[0]",
+    "was": "The Olympic Mountains, whose summits reach an elevation of nearly 2,400 m, … to Sequim, at about 410 mm, and on to Port Townsend.",
+    "now": "The Olympic Mountains, whose highest summit, Mount Olympus, stands at an elevation of about 2,430 m, … to Sequim, where a commonly cited figure is about 410 mm, and on to Port Townsend.",
+    "why": "Mount Olympus, the range’s highest summit, is 2,430 m (7,980 ft), so ‘nearly 2,400 m’ understated it. The 410 mm Sequim figure is a cited round number, not the atlas record (about 425 mm), so it is now attributed as such."
+   },
+   {
+    "field": "place.settlementsWithinZone[Port Ludlow].note",
+    "was": "after the Hood Canal Bridge opened in 1960",
+    "now": "after the Hood Canal Bridge opened in 1961",
+    "why": "The Hood Canal Bridge opened on 12 August 1961 (Wikipedia, Hood Canal Bridge); the Port Ludlow article’s 1960 is a completion-date slip."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "The state bought the post in 1957 as a youth treatment centre before it became a park.",
+    "now": "The Port of Port Townsend bought most of the post in 1956 and sold it to the state in 1957 for a juvenile detention facility before it became a park.",
+    "why": "Fort Worden article: purchased by the Port in 1956 and sold to the state in 1957 to house a juvenile detention facility."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "The boom reached the head of the bay too.",
+    "now": "The boom reached the south end of the bay too.",
+    "why": "Match the Port Hadlock-Irondale article’s wording (‘the south end of Port Townsend Bay’) used elsewhere in the entry."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "an alcohol plant built there in 1910 to make wood alcohol from sawdust shut about 1913 and is now an inn and marina",
+    "now": "an alcohol plant completed there in 1910 to make wood alcohol from sawdust shut about 1913 and was later made into a resort with an inn and marina",
+    "why": "The article says construction started in 1909 and was completed in 1910, and the plant was renovated into a resort with an inn, restaurant and marina."
    }
   ],
   "removed": [
