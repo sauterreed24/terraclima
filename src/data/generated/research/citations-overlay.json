@@ -1235,6 +1235,195 @@
         "url": "https://www.in.gov/towns/beverlyshores/"
       }
     ],
+    "big-meadows-va": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=38.5222 lon=−78.4369 placeId=big-meadows-va · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Shenandoah National Park (Madison and Page counties), Virginia",
+        "kind": "usgs",
+        "note": "Big Meadows (Shenandoah) · Virginia · 38.5222,−78.4369",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 38.5222,−78.4369",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Virginia National Risk Index context for big-meadows-va",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Big Meadows station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Big Meadows, VA (USC00440720), monthly maximum temperature",
+        "kind": "noaa",
+        "note": "July normal high about 23.8 °C; station at an elevation of 1,079 m.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00440720&format=csv&dataTypes=MLY-TMAX-NORMAL"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Luray 5 E, VA (USC00445096), monthly maximum temperature",
+        "kind": "noaa",
+        "note": "July normal high about 29.7 °C; station at an elevation of about 427 m.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00445096&format=csv&dataTypes=MLY-TMAX-NORMAL"
+      },
+      {
+        "label": "NPS — Shenandoah National Park weather (Big Meadows temperatures, precipitation and snow)",
+        "kind": "other",
+        "url": "https://www.nps.gov/shen/learn/nature/weather.htm"
+      },
+      {
+        "label": "NPS — Winter in Shenandoah (road closures, ice, valley contrast)",
+        "kind": "other",
+        "url": "https://www.nps.gov/shen/planyourvisit/winter.htm"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Virginia",
+        "kind": "usda",
+        "note": "The crest near Big Meadows reads mostly zone 6b, with small 6a patches.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/VA300_HS.png"
+      },
+      {
+        "label": "USGS — Debris-flow hazards in areas affected by the June 27, 1995, storm in Madison County, Virginia",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/publications/debris-flow-hazards-areas-affected-june-27-1995-storm-madison-county-virginia"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Virginia (August 2016)",
+        "kind": "epa",
+        "url": "https://archive.epa.gov/epa/production/files/2016-08/documents/climate-change-va.pdf"
+      },
+      {
+        "label": "NPS — Big Meadows Cultural Landscape",
+        "kind": "other",
+        "url": "https://www.nps.gov/articles/big-meadows-300117.htm"
+      },
+      {
+        "label": "NPS — Wetlands, marshes and swamps of Shenandoah (Big Meadows mafic fens)",
+        "kind": "other",
+        "url": "https://www.nps.gov/shen/learn/nature/wetlands.htm"
+      },
+      {
+        "label": "NPS — Quaker Run Fire information (November 2023)",
+        "kind": "other",
+        "url": "https://www.nps.gov/shen/planyourvisit/quaker-run-fire-information.htm"
+      },
+      {
+        "label": "Wikipedia — Big Meadows (station records and snowstorms)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Big_Meadows"
+      },
+      {
+        "label": "NPS — Shenandoah frequently asked questions (dense fog possible any day)",
+        "kind": "other",
+        "url": "https://www.nps.gov/shen/faqs.htm"
+      },
+      {
+        "label": "NPS — Big Meadows (exact reasons for the meadow remain unclear; stargazing)",
+        "kind": "other",
+        "url": "https://www.nps.gov/places/big-meadows.htm"
+      },
+      {
+        "label": "NPS — Shenandoah plans prescribed burn in Big Meadows (17 November 2025)",
+        "kind": "other",
+        "url": "https://www.nps.gov/shen/learn/news/shenandoah-national-park-plans-prescribed-burn-in-big-meadows.htm"
+      },
+      {
+        "label": "NPS — Operating dates and hours (only public road, seasonal facilities, one gas station)",
+        "kind": "other",
+        "url": "https://www.nps.gov/shen/planyourvisit/hours.htm"
+      },
+      {
+        "label": "NPS — Shenandoah lodging (concessionaire, Big Meadows Lodge)",
+        "kind": "other",
+        "url": "https://www.nps.gov/shen/planyourvisit/lodging.htm"
+      },
+      {
+        "label": "NPS — Shenandoah soils",
+        "kind": "other",
+        "url": "https://www.nps.gov/shen/learn/nature/soils.htm"
+      },
+      {
+        "label": "NPS — Shenandoah air quality (monitoring station near Big Meadows)",
+        "kind": "other",
+        "url": "https://www.nps.gov/shen/learn/nature/airquality.htm"
+      },
+      {
+        "label": "NPS — People of Shenandoah (9,000 years; settlers; orchards)",
+        "kind": "other",
+        "url": "https://www.nps.gov/shen/learn/historyculture/people.htm"
+      },
+      {
+        "label": "NPS — Native Americans in the Shenandoah Valley (Iroquois; 1722 Treaty of Albany)",
+        "kind": "other",
+        "url": "https://www.nps.gov/articles/000/native-americans-in-the-shenandoah-valley.htm"
+      },
+      {
+        "label": "NWS Middle Atlantic River Forecast Center — Flood event of 27–30 June 1995",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/media/marfc/Flood_Events_2016/1995/Jun27-30%2C1995.pdf"
+      },
+      {
+        "label": "Wikipedia — Shenandoah National Park (history, trails, Küchler vegetation, Köppen)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Shenandoah_National_Park"
+      },
+      {
+        "label": "Wikipedia — Hawksbill Mountain",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hawksbill_Mountain"
+      },
+      {
+        "label": "Wikipedia — Luray, Virginia (2020 census; Luray 5 E normals)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Luray,_Virginia"
+      },
+      {
+        "label": "Wikipedia — Stanley, Virginia (2020 census)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Stanley,_Virginia"
+      },
+      {
+        "label": "Wikipedia — Skyland Resort",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Skyland_Resort"
+      },
+      {
+        "label": "Wikipedia — Rapidan Camp",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Rapidan_Camp"
+      },
+      {
+        "label": "USGS — US National Vegetation Classification, Northern Blue Ridge Mafic Fen (Big Meadows; Catoctin metabasalt; acidic soils)",
+        "kind": "usgs",
+        "url": "https://www1.usgs.gov/csas/nvcs/unitDetails/738585"
+      },
+      {
+        "label": "Virginia Cooperative Extension — Fall Vegetable Gardening (426-334)",
+        "kind": "academic",
+        "url": "https://pubs.ext.vt.edu/426/426-334/426-334.html"
+      },
+      {
+        "label": "Visit Skyline Drive — Fog ocean (orographic and valley fog)",
+        "kind": "other",
+        "url": "https://visitskylinedrive.org/discover-skyline-drive/top-10/fog-ocean/"
+      },
+      {
+        "label": "Wikimedia Commons — View southeast across Big Meadows (Famartin, CC BY-SA 4.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:2016-10-25_10_31_25_View_southeast_across_Big_Meadows_from_Shenandoah_National_Park%27s_Skyline_Drive_in_Madison_County,_Virginia.jpg"
+      }
+    ],
     "big-sur-ca": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -7694,6 +7883,181 @@
         "url": "https://www.oregon.gov/deq/"
       }
     ],
+    "kula-hi": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=20.7922 lon=−156.3269 placeId=kula-hi · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Maui County (unincorporated; Hawaiʻi has no town governments below the county), Hawaii",
+        "kind": "usgs",
+        "note": "Kula (Upcountry Maui) · Hawaii · 20.7922,−156.3269",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 20.7922,−156.3269",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Hawaii National Risk Index context for kula-hi",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid estimate, not checked against a station; the grid cell lies at an elevation of 687 m, about 30 m below Kula’s published elevation.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Kula Branch Station (USC00515000)",
+        "kind": "noaa",
+        "note": "Station at an elevation of 945 m, 3.8 km south of Kula; annual precipitation normal about 584 mm.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00515000&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,DJF-PRCP-NORMAL,JJA-PRCP-NORMAL&includeStationName=true&includeStationLocation=1"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Kula Hospital (USC00515004)",
+        "kind": "noaa",
+        "note": "Station at an elevation of 924 m, about 11 km south-southwest; annual precipitation normal about 787 mm.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00515004&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,DJF-PRCP-NORMAL,JJA-PRCP-NORMAL&includeStationName=true&includeStationLocation=1"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Hawaii",
+        "kind": "usda",
+        "note": "Kula’s coordinates fall in zone 12a, close to the 11b boundary upslope.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/HI300_HS.png"
+      },
+      {
+        "label": "Wikipedia — Kula, Hawaii",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Kula,_Hawaii"
+      },
+      {
+        "label": "Wikipedia — Climate of Hawaii (trade-wind inversion, Kula winds, Kona storms)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Climate_of_Hawaii"
+      },
+      {
+        "label": "Wikipedia — 2023 Hawaii wildfires (Kula fire)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2023_Hawaii_wildfires"
+      },
+      {
+        "label": "Wikipedia — Haleakalā (rift zones, last eruption)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Haleakal%C4%81"
+      },
+      {
+        "label": "NPS — Haleakalā National Park, directions",
+        "kind": "other",
+        "url": "https://www.nps.gov/hale/planyourvisit/directions.htm"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Hawaii (August 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-hi.pdf"
+      },
+      {
+        "label": "Longman, Diaz and Giambelluca — Sustained increases in lower-tropospheric subsidence drive a decline in high-elevation rainfall in Hawaii (Journal of Climate, 2015; read through search results)",
+        "kind": "academic",
+        "url": "https://repository.library.noaa.gov/view/noaa/14575"
+      },
+      {
+        "label": "USDA NRCS official series description — Kula (read through search results)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KULA.html"
+      },
+      {
+        "label": "University of Hawaiʻi CTAHR — Maui soils: Andisols (read through search results)",
+        "kind": "academic",
+        "url": "https://www.ctahr.hawaii.edu/MauiSoil/b_andisol.aspx"
+      },
+      {
+        "label": "Maui Now — Upcountry Maui enters Stage 3 water shortage (October 2025)",
+        "kind": "other",
+        "url": "https://mauinow.com/2025/10/17/upcountry-maui-enters-stage-3-water-shortage-mandatory-restrictions-in-place/"
+      },
+      {
+        "label": "The Maui News — Upcountry water-meter waitlist (October 2025)",
+        "kind": "other",
+        "url": "https://www.mauinews.com/news/local-news/2025/10/relief-in-the-works-for-applicants-on-upcountry-water-meter-waitlist/"
+      },
+      {
+        "label": "Journal of Field Archaeology — household labour in the Kula dryland field system (2023; read through search results)",
+        "kind": "academic",
+        "url": "https://doi.org/10.1080/00934690.2023.2263698"
+      },
+      {
+        "label": "Wikipedia — Holy Ghost Catholic Church (Kula, Hawaii)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Holy_Ghost_Catholic_Church_(Kula,_Hawaii)"
+      },
+      {
+        "label": "Wikipedia — Polipoli Spring State Recreation Area",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Polipoli_Spring_State_Recreation_Area"
+      },
+      {
+        "label": "Wikimedia Commons — aerial view from Lower Kula (Forest & Kim Starr)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Starr-180305-2104-Prosopis_pallida-aerial_view_toward_Makena_Molokini_and_Kahoolawe-Lower_Kula-Maui_(26364989247).jpg"
+      },
+      {
+        "label": "Maui Now — fruit flies hit Kula persimmons (November 2026; read through search results)",
+        "kind": "other",
+        "url": "https://mauinow.com/?p=544600"
+      },
+      {
+        "label": "Maui Now — Stage 1 water shortage now in effect for Upcountry Maui (April 2025; read through search results)",
+        "kind": "other",
+        "url": "https://mauinow.com/2025/04/14/stage-1-water-shortage-now-in-effect-for-upcountry-maui/"
+      },
+      {
+        "label": "Maui downgrades Upcountry water shortage from Stage 3 to Stage 2 (October 2025; read through search results)",
+        "kind": "other",
+        "url": "https://www.yahoo.com/news/articles/maui-downgrades-upcountry-water-shortage-160900835.html"
+      },
+      {
+        "label": "Maui Now — DWS to stop accepting new requests for Upcountry water meters (read through search results)",
+        "kind": "other",
+        "url": "https://mauinow.com/?p=86997"
+      },
+      {
+        "label": "The Maui News — Maui vegetable farmers fighting Mother Nature (April 2018; read through search results)",
+        "kind": "other",
+        "url": "https://www.mauinews.com/news/local-news/2018/04/maui-vegetable-farmers-fighting-mother-nature/"
+      },
+      {
+        "label": "Hawaiʻi Tourism Authority — Aliʻi Kula Lavender (read through search results)",
+        "kind": "other",
+        "url": "https://www.gohawaii.com/alii-kula-lavender"
+      },
+      {
+        "label": "Wikipedia — Makawao, Hawaii",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Makawao,_Hawaii"
+      },
+      {
+        "label": "Wikipedia — Pukalani, Hawaii",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pukalani,_Hawaii"
+      },
+      {
+        "label": "Wikipedia — Kihei, Hawaii",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Kihei,_Hawaii"
+      },
+      {
+        "label": "Images of Old Hawaiʻi — Makawao (“forest beginning”; read through search results)",
+        "kind": "other",
+        "url": "https://imagesofoldhawaii.com/makawao"
+      }
+    ],
     "la-paz-mx": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -8233,6 +8597,196 @@
         "label": "PRISM Climate Group — gridded 1991–2020 normals",
         "kind": "prism",
         "url": "https://prism.oregonstate.edu/"
+      }
+    ],
+    "lewiston-id": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=46.4100 lon=−117.0200 placeId=lewiston-id · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Lewiston, Idaho",
+        "kind": "usgs",
+        "note": "Lewiston · Idaho · 46.4100,−117.0200",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 46.4100,−117.0200",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Idaho National Risk Index context for lewiston-id",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid estimate, not checked against a station; the grid cell is 8 m below the site.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Lewiston Nez Perce Co AP (USW00024149)",
+        "kind": "noaa",
+        "note": "Station on the plateau about 3.9 km south of town and about 210 m above it; annual precipitation 12.87 in (about 327 mm), snowfall 12.7 in (about 32 cm), June–August mean maximum 86.6 °F (about 30 °C), December–February mean minimum 30.5 °F (about −1 °C).",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00024149&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,DJF-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMAX-NORMAL,JJA-TMIN-NORMAL&includeStationName=true&includeStationLocation=1"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Idaho",
+        "kind": "usda",
+        "note": "State map image; Lewiston’s 7b is confirmed here only through secondary sources (Wikipedia, Plantmaps), since the image could not be read directly.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/ID300_HS.png"
+      },
+      {
+        "label": "Wikipedia — Lewiston, Idaho",
+        "kind": "other",
+        "note": "Geography, history, 2020 census, economy, station climate table and extremes.",
+        "url": "https://en.wikipedia.org/wiki/Lewiston,_Idaho"
+      },
+      {
+        "label": "Wikipedia — Lewis-Clark Valley AVA (summarising the TTB final rule and petition)",
+        "kind": "other",
+        "note": "Elevation limit of about 600 m, Blue Mountains rain shadow, cold-air pooling, soils, the “banana belt” nickname and wine history.",
+        "url": "https://en.wikipedia.org/wiki/Lewis-Clark_Valley_AVA"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Idaho (EPA 430-F-16-014, August 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf"
+      },
+      {
+        "label": "Idaho DEQ — Lewiston Regional Office, air quality",
+        "kind": "other",
+        "note": "Air quality typically good; burning, emissions, woodstove smoke and smoke from fires can affect it (read via search summary).",
+        "url": "https://www.deq.idaho.gov/?p=953"
+      },
+      {
+        "label": "Wikipedia — Lewiston Hill",
+        "kind": "other",
+        "note": "Escarpment from about 226 m at the river to about 840 m at the Palouse; Spiral Highway history.",
+        "url": "https://en.wikipedia.org/wiki/Lewiston_Hill"
+      },
+      {
+        "label": "NPS — Nez Perce National Historical Park, The Spalding Site",
+        "kind": "other",
+        "url": "https://www.nps.gov/nepe/learn/historyculture/the-spalding-site.htm"
+      },
+      {
+        "label": "NPS — Tammany Bar flood deposits (Ice Age Floods)",
+        "kind": "other",
+        "note": "Bonneville Flood gravel terraces south of Lewiston, capped by Missoula Flood sediments.",
+        "url": "https://www.nps.gov/places/tammany-bar-flood-deposits.htm"
+      },
+      {
+        "label": "Wikipedia — Hells Gate State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hells_Gate_State_Park"
+      },
+      {
+        "label": "Wikipedia — Hells Canyon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hells_Canyon"
+      },
+      {
+        "label": "Wikipedia — Nez Perce",
+        "kind": "other",
+        "note": "Nimíipuu name, the Siminekempu band and the village Simiinekem at the confluence.",
+        "url": "https://en.wikipedia.org/wiki/Nez_Perce"
+      },
+      {
+        "label": "Wikimedia Commons — Lewiston, Clarkston, Snake River, Clearwater River pano 01 (Joe Mabel, CC BY-SA 3.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Lewiston,_Clarkston,_Snake_River,_Clearwater_River_pano_01.jpg"
+      },
+      {
+        "label": "Wikipedia — Clarkston, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Clarkston,_Washington"
+      },
+      {
+        "label": "Wikipedia — Asotin, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Asotin,_Washington"
+      },
+      {
+        "label": "Wikipedia — Lapwai, Idaho",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lapwai,_Idaho"
+      },
+      {
+        "label": "Wikipedia — Lower Granite Lock and Dam",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lower_Granite_Lock_and_Dam"
+      },
+      {
+        "label": "NPS — Nez Perce National Historical Park to Celebrate New Exhibits",
+        "kind": "other",
+        "url": "https://www.nps.gov/nepe/learn/news/nez-perce-national-historical-park-to-celebrate-new-exhibits.htm"
+      },
+      {
+        "label": "NPS — Nez Perce National Historical Park, Directions",
+        "kind": "other",
+        "url": "https://www.nps.gov/nepe/planyourvisit/directions.htm"
+      },
+      {
+        "label": "Idaho Geological Survey — Digital Web Map 9 (Lewiston basin; read via search summary)",
+        "kind": "other",
+        "url": "https://idahogeology.org/pub/Digital_Data/Digital_Web_Maps/DWM-9-M.pdf"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Tammany (read via search summary)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TAMMANY.html"
+      },
+      {
+        "label": "University of Idaho Extension — Tree Fruits (read via search summary)",
+        "kind": "other",
+        "url": "https://uidaho.edu/extension/landscapes/edible/tree-fruit"
+      },
+      {
+        "label": "University of Idaho Extension — BUL 867, Growing Tree Fruits in Short-Season Gardens (read via search summary)",
+        "kind": "other",
+        "url": "https://www.uidaho.edu/extension/publications/publication-detail?id=bul0867"
+      },
+      {
+        "label": "Journal of the American Pomological Society — review of peach breeding in North America (read via search summary)",
+        "kind": "other",
+        "url": "https://journal.americanpomological.org/index.php/jofaps/article/download/1554/1558/3467"
+      },
+      {
+        "label": "KREM — Express Fire near Lewiston, July 2022 (read via search summary)",
+        "kind": "other",
+        "url": "https://krem.com/article/news/local/wildfire/wildfire-lewiston-express-fire/293-1a0f83d0-e4b1-4cc5-8f4a-9fec9c489ec9"
+      },
+      {
+        "label": "Idaho Department of Lands — Wildfire Alert: Hatwai Fire, 31 May 2025 (read via search summary)",
+        "kind": "other",
+        "url": "https://content.govdelivery.com/accounts/IDLANDS/bulletins/3e3062a"
+      },
+      {
+        "label": "Idaho Legislature — Snake River dam update, 25 October 2023 (read via search summary)",
+        "kind": "other",
+        "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2023/interim/231025_cof_07_JOHNSON_snakeriverdamupdate.pdf"
+      },
+      {
+        "label": "U.S. Army Corps of Engineers — Lower Snake River Dredged Material Management Plan (archived; read via search summary)",
+        "kind": "other",
+        "url": "https://webarchive.library.unt.edu/eot2008/20090109013827/http://www.nww.usace.army.mil/dmmp/mainrpt.pdf"
+      },
+      {
+        "label": "Boise State Public Radio — Barges running aground at Lewiston as dredging controversy drags on, 25 November 2014 (read via search summary)",
+        "kind": "other",
+        "url": "https://www.boisestatepublicradio.org/environment/2014-11-25/barges-running-aground-at-lewiston-as-dredging-controversy-drags-on"
+      },
+      {
+        "label": "Plantmaps — Lewiston, Idaho climate data (2023 hardiness zone; read via search summary)",
+        "kind": "other",
+        "url": "https://plantmaps.com/en/clim/f/us/idaho/lewiston/climate-data"
       }
     ],
     "loess-hills-ia": [
@@ -11383,6 +11937,142 @@
         "url": "https://prism.oregonstate.edu/"
       }
     ],
+    "paradise-wa": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=46.7858 lon=−121.7376 placeId=paradise-wa · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Mount Rainier National Park (unincorporated Pierce County, on the Lewis County line), Washington",
+        "kind": "usgs",
+        "note": "Paradise (Mount Rainier) · Washington · 46.7858,−121.7376",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 46.7858,−121.7376",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Washington National Risk Index context for paradise-wa",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Paradise station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, RAINIER PARADISE RS (USC00456898), annual normals",
+        "kind": "noaa",
+        "note": "Station at an elevation of 1,654 m; annual precipitation normal 116.44 in (about 2,960 mm); no 1991–2020 snowfall normal published.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00456898&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
+      },
+      {
+        "label": "NPS — Paradise, Mount Rainier National Park",
+        "kind": "other",
+        "note": "Average snowfall 640 in (about 1,620 cm) a year; facilities, seasons and trails.",
+        "url": "https://www.nps.gov/mora/planyourvisit/paradise.htm"
+      },
+      {
+        "label": "NPS — Weather, Mount Rainier National Park",
+        "kind": "other",
+        "url": "https://www.nps.gov/mora/planyourvisit/weather.htm"
+      },
+      {
+        "label": "NPS — Mount Rainier History",
+        "kind": "other",
+        "note": "Including the November 2006 flood: nearly 18 in (about 460 mm) of rain at Paradise.",
+        "url": "https://www.nps.gov/mora/learn/historyculture/mount-rainier-history.htm"
+      },
+      {
+        "label": "NPS — Associated Tribes of Mount Rainier",
+        "kind": "other",
+        "url": "https://www.nps.gov/mora/learn/historyculture/associated-tribes-of-mount-rainier.htm"
+      },
+      {
+        "label": "NPS — Plants of Mount Rainier (forest zones and subalpine parkland)",
+        "kind": "other",
+        "url": "https://www.nps.gov/mora/learn/nature/plants.htm"
+      },
+      {
+        "label": "NPS Geodiversity Atlas — Mount Rainier National Park",
+        "kind": "other",
+        "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-mount-rainier-national-park-washington.htm"
+      },
+      {
+        "label": "NPS — Glaciers of Mount Rainier (debris flows)",
+        "kind": "other",
+        "url": "https://www.nps.gov/mora/learn/nature/glaciers.htm"
+      },
+      {
+        "label": "NPS — Wildland Fire Smoke at Mount Rainier",
+        "kind": "other",
+        "url": "https://www.nps.gov/mora/learn/nature/wildland-fire-smoke.htm"
+      },
+      {
+        "label": "NPS — Wildland Fire Information, Mount Rainier (2026 Wonderland Complex)",
+        "kind": "other",
+        "note": "Garda Falls Fire about 308 acres (about 125 ha).",
+        "url": "https://www.nps.gov/mora/learn/news/fire.htm"
+      },
+      {
+        "label": "USGS — Mount Rainier volcano",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/volcanoes/mount-rainier"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+        "kind": "usda",
+        "note": "Read at the Paradise location on the state map: zone 7a, with 7b close by.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Washington (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf"
+      },
+      {
+        "label": "Wikipedia — Paradise, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Paradise,_Washington"
+      },
+      {
+        "label": "Wikipedia — Longmire, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Longmire,_Washington"
+      },
+      {
+        "label": "Wikipedia — Ashford, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ashford,_Washington"
+      },
+      {
+        "label": "Wikipedia — Packwood, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Packwood,_Washington"
+      },
+      {
+        "label": "NRCS official series description — Meany series (search-result summary)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MEANY.html"
+      },
+      {
+        "label": "NRCS official series description — Chenuis series (search-result summary)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CHENUIS.html"
+      },
+      {
+        "label": "Wikimedia Commons — File:Paradise River 8217.JPG (Walter Siegmund, CC BY-SA 3.0 / GFDL)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Paradise_River_8217.JPG"
+      }
+    ],
     "parras-de-la-fuente-mx": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -11672,6 +12362,167 @@
         "label": "ECCC — Canadian Climate Normals",
         "kind": "other",
         "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+      }
+    ],
+    "phantom-ranch-az": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=36.1061 lon=−112.0947 placeId=phantom-ranch-az · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Grand Canyon National Park, Coconino County, Arizona",
+        "kind": "usgs",
+        "note": "Phantom Ranch (Grand Canyon) · Arizona · 36.1061,−112.0947",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 36.1061,−112.0947",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Arizona National Risk Index context for phantom-ranch-az",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Phantom Ranch station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Phantom Ranch, AZ (USC00026471), annual normals",
+        "kind": "noaa",
+        "note": "Station at an elevation of 771 m; annual precipitation normal 9.63 in (about 245 mm), annual mean high about 27 °C and mean low about 12 °C.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00026471&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
+      },
+      {
+        "label": "USDA ARS — 2023 USDA Plant Hardiness Zone Map, Arizona",
+        "kind": "usda",
+        "note": "At state-map scale the inner gorge near the ranch reads as zone 9a. The atlas record’s coldest night of an average year (about −5 °C) is also 9a, while the Phantom Ranch station’s 1991–2020 mean annual minimum (about −3 °C) falls in 9b; the editor gives 9a/9b.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png"
+      },
+      {
+        "label": "NPS Grand Canyon — Key Hiking Messages: closures, water and inner-canyon weather",
+        "kind": "other",
+        "note": "Lists Phantom Ranch, Bright Angel Campground, the North Kaibab Trail and both river bridges as closed after the 29 August flood; gives 5.5 °F of warming per 1,000 ft of descent (about 1 °C per 100 m) and summer highs about 17 °C above the rims.",
+        "url": "https://www.nps.gov/grca/planyourvisit/key-messages.htm"
+      },
+      {
+        "label": "NPS — Significant Flash Flooding Closes Phantom Ranch and North Kaibab Trail (30 August 2026)",
+        "kind": "other",
+        "url": "https://www.nps.gov/grca/learn/news/significant-flash-flooding-closes-phantom-ranch-and-north-kaibab-trail.htm"
+      },
+      {
+        "label": "NPS — Grand Canyon National Park Expands Inner Canyon Closures Following August 29 Flash Flood",
+        "kind": "other",
+        "url": "https://www.nps.gov/grca/learn/news/grand-canyon-national-park-expands-inner-canyon-closures-following-august-29-flash-flood.htm"
+      },
+      {
+        "label": "NPS — Phantom Ranch and Bright Angel Campground reopen 1 November 2025 after Dragon Bravo Fire closures",
+        "kind": "other",
+        "url": "https://www.nps.gov/grca/learn/news/pr-bacg-reopen-1-november-2025.htm"
+      },
+      {
+        "label": "NPS Grand Canyon — Summer Hiking: Hike Smart",
+        "kind": "other",
+        "note": "Inner-canyon summer temperatures can exceed 110 °F (about 43 °C); monsoon season mid-July to early September.",
+        "url": "https://www.nps.gov/grca/planyourvisit/hike-smart.htm"
+      },
+      {
+        "label": "NPS Grand Canyon — Soils",
+        "kind": "other",
+        "url": "https://www.nps.gov/grca/learn/nature/soils.htm"
+      },
+      {
+        "label": "NPS Grand Canyon — Scrublands",
+        "kind": "other",
+        "url": "https://www.nps.gov/grca/learn/nature/scrublands.htm"
+      },
+      {
+        "label": "NPS Grand Canyon — Riparian Plants",
+        "kind": "other",
+        "url": "https://www.nps.gov/grca/learn/nature/riparian-plants.htm"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Arizona (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf"
+      },
+      {
+        "label": "Wikipedia — Phantom Ranch (history, access, station climate table)",
+        "kind": "other",
+        "note": "History, access, the station climate table (1991–2020 normals, mean annual minimum −2.6 °C) and under 2.5 cm of snow a year at the ranch.",
+        "url": "https://en.wikipedia.org/wiki/Phantom_Ranch"
+      },
+      {
+        "label": "Wikipedia — Dragon Bravo Fire (2025)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Dragon_Bravo_Fire"
+      },
+      {
+        "label": "NPS Grand Canyon — Backcountry Trail Distances (trail lengths and trailhead elevations)",
+        "kind": "other",
+        "url": "https://www.nps.gov/grca/planyourvisit/trail-distances.htm"
+      },
+      {
+        "label": "NPS Grand Canyon — Bright Angel Pueblo Archeology Exhibits",
+        "kind": "other",
+        "url": "https://www.nps.gov/grca/learn/historyculture/ba-pueblo.htm"
+      },
+      {
+        "label": "NPS Grand Canyon — Associated Tribes",
+        "kind": "other",
+        "url": "https://www.nps.gov/grca/learn/historyculture/associated-tribes.htm"
+      },
+      {
+        "label": "NPS Grand Canyon — Forests",
+        "kind": "other",
+        "url": "https://www.nps.gov/grca/learn/nature/forests.htm"
+      },
+      {
+        "label": "Wikipedia — Grand Canyon Village, Arizona (population, elevation, 1991–2020 Grand Canyon NP 2 normals)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Grand_Canyon_Village,_Arizona"
+      },
+      {
+        "label": "Wikipedia — Black Suspension Bridge (Kaibab Trail Suspension Bridge)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Kaibab_Suspension_Bridge"
+      },
+      {
+        "label": "Wikipedia — North Kaibab Trail",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/North_Kaibab_Trail"
+      },
+      {
+        "label": "Wikipedia — South Kaibab Trail",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/South_Kaibab_Trail"
+      },
+      {
+        "label": "Wikipedia — Bright Angel Trail",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bright_Angel_Trail"
+      },
+      {
+        "label": "Wikipedia — Bright Angel Creek",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bright_Angel_Creek"
+      },
+      {
+        "label": "Wikimedia Commons — Fall Colors at Phantom Ranch (cottonwoods along Bright Angel Creek, October 2020)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Fall_Colors_at_Phantom_Ranch_(50438182146).jpg"
+      },
+      {
+        "label": "Wikimedia Commons — Phantom Ranch as seen from Tonto Trail (hero photo)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_National_Park,_Phantom_Ranch_As_Seen_From_Tonto_Trail_3225_-_Flickr_-_Grand_Canyon_NPS.jpg"
       }
     ],
     "pincher-creek-ab": [

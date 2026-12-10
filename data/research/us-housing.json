@@ -157,6 +157,20 @@
    "homeValueToIncome": 5.1,
    "rentersPaying30PctOrMore": null
   },
+  "big-meadows-va": {
+   "geoId": "0500000US51139",
+   "geography": "Page County, Virginia",
+   "level": "county",
+   "population": 23727,
+   "medianHomeValueUsd": 233200,
+   "medianHomeValueMoeUsd": 12014,
+   "medianHouseholdIncomeUsd": 57037,
+   "medianHouseholdIncomeMoeUsd": 5201,
+   "medianGrossRentUsd": 879,
+   "medianGrossRentMoeUsd": 40,
+   "homeValueToIncome": 4.1,
+   "rentersPaying30PctOrMore": 39.5
+  },
   "big-sur-ca": {
    "geoId": "0600000US0605390235",
    "geography": "Big Sur CCD, Monterey County, California",
@@ -1207,6 +1221,20 @@
    "homeValueToIncome": 6.1,
    "rentersPaying30PctOrMore": 58.6
   },
+  "kula-hi": {
+   "geoId": "1600000US1541600",
+   "geography": "Kula CDP, Hawaii",
+   "level": "place",
+   "population": 6791,
+   "medianHomeValueUsd": 1127700,
+   "medianHomeValueMoeUsd": 71879,
+   "medianHouseholdIncomeUsd": 100433,
+   "medianHouseholdIncomeMoeUsd": 16425,
+   "medianGrossRentUsd": 2240,
+   "medianGrossRentMoeUsd": 396,
+   "homeValueToIncome": 11.2,
+   "rentersPaying30PctOrMore": 48.3
+  },
   "lake-placid-ny": {
    "geoId": "1600000US3640761",
    "geography": "Lake Placid village, New York",
@@ -1276,6 +1304,20 @@
    "medianGrossRentMoeUsd": 242,
    "homeValueToIncome": 8.6,
    "rentersPaying30PctOrMore": 76.9
+  },
+  "lewiston-id": {
+   "geoId": "1600000US1646540",
+   "geography": "Lewiston city, Idaho",
+   "level": "place",
+   "population": 34651,
+   "medianHomeValueUsd": 333700,
+   "medianHomeValueMoeUsd": 10544,
+   "medianHouseholdIncomeUsd": 72197,
+   "medianHouseholdIncomeMoeUsd": 6698,
+   "medianGrossRentUsd": 1027,
+   "medianGrossRentMoeUsd": 64,
+   "homeValueToIncome": 4.6,
+   "rentersPaying30PctOrMore": 45
   },
   "loess-hills-ia": {
    "geoId": "1600000US1952860",
@@ -1795,6 +1837,20 @@
    "homeValueToIncome": 8.3,
    "rentersPaying30PctOrMore": 64
   },
+  "paradise-wa": {
+   "geoId": "0500000US53053",
+   "geography": "Pierce County, Washington",
+   "level": "county",
+   "population": 930319,
+   "medianHomeValueUsd": 526600,
+   "medianHomeValueMoeUsd": 5524,
+   "medianHouseholdIncomeUsd": 99564,
+   "medianHouseholdIncomeMoeUsd": 1209,
+   "medianGrossRentUsd": 1806,
+   "medianGrossRentMoeUsd": 18,
+   "homeValueToIncome": 5.3,
+   "rentersPaying30PctOrMore": 53
+  },
   "paso-robles-ca": {
    "geoId": "1600000US0622300",
    "geography": "El Paso de Robles (Paso Robles) city, California",
@@ -1808,6 +1864,20 @@
    "medianGrossRentMoeUsd": 163,
    "homeValueToIncome": 7.5,
    "rentersPaying30PctOrMore": 60.1
+  },
+  "phantom-ranch-az": {
+   "geoId": "0500000US04005",
+   "geography": "Coconino County, Arizona",
+   "level": "county",
+   "population": 144508,
+   "medianHomeValueUsd": 448000,
+   "medianHomeValueMoeUsd": 17022,
+   "medianHouseholdIncomeUsd": 72966,
+   "medianHouseholdIncomeMoeUsd": 2339,
+   "medianGrossRentUsd": 1473,
+   "medianGrossRentMoeUsd": 62,
+   "homeValueToIncome": 6.1,
+   "rentersPaying30PctOrMore": 51.6
   },
   "pittsfield-ma": {
    "geoId": "1600000US2553960",

@@ -25,7 +25,7 @@
   ],
   "summaryShort": "A lodge and campground on a creek delta at the Grand Canyon’s floor, roughly 1,400 m below the snowy South Rim, where summer afternoons average near 40 °C.",
   "summaryImmersive": "Cottonwoods shade a creek that runs clear over cobbles, and stone cabins sit under walls of dark schist. Phantom Ranch, the lodge at the bottom of the Grand Canyon, is reached only on foot, by mule or by river. The descent to it is a climate journey: the park reckons temperature rises about 1 °C for every 100 m of descent, so the ranch sits in Mohavean desert scrub while the forested rims hold snow. Winter afternoons here run near 15 °C and nights near 3 °C, with frost on about 18 nights a year; summer afternoons average near 40 °C and nights stay near 23 °C. About 235 mm of rain falls in a year; July and August, the thunderstorm months, are the wettest. The same creek that makes the oasis also floods: a flash flood on 29 August 2026 destroyed nearly every footbridge over Bright Angel Creek, and the ranch has been closed since.",
-  "whyDistinct": "Depth, not latitude, makes this climate. The ranch sits roughly 1,300–1,450 m below the South Rim trailheads; the park gives about 1 °C of warming per 100 m of descent and says summer highs here average about 17 °C above those on the rims. Grand Canyon Village, about 8 km southwest on the rim, averages about 110 cm of snowfall a year (1991–2020 normals); the ranch gets under 2.5 cm. St. George, Utah, at a similar elevation, records about 49 frost days a year in the atlas against about 18 here. Why the canyon floor stays milder at night has not been measured; sheltering walls and the creek are a plausible inference, not a finding.",
+  "whyDistinct": "Depth, not latitude, makes this climate. The ranch sits roughly 1,300–1,450 m below the South Rim trailheads; the park gives about 1 °C of warming for every 100 m of descent and says summer highs here average about 17 °C above those on the rims. Grand Canyon Village, about 8 km southwest on the rim, averages about 110 cm of snowfall a year (1991–2020 normals); the ranch gets under 2.5 cm. St. George, Utah, at a similar elevation, records about 49 frost days a year in the atlas against about 18 here. Why the canyon floor stays milder at night has not been measured; sheltering walls and the creek are a plausible inference, not a finding.",
   "climate": {
    "tempHighC": [
     14.5,
@@ -499,7 +499,7 @@
    "Living at the bottom has always meant hauling. The ranch has no official mail service, but concessionaires have long carried letters and postcards out by mule. A sewage plant replaced overloaded 1930s septic tanks in 1981, and by 2020 it needed critical rehabilitation that cut overnight numbers; visitation had run well above what it was designed for.",
    "The South and North Kaibab trails that meet at the ranch are part of the Arizona Trail from Mexico to Utah, and the two river bridges are the only crossings in hundreds of kilometres of river. When those bridges closed after the August 2026 flood, the bottom of the trail became, for now, a place most hikers can see only from the south bank."
   ],
-  "why": "Phantom Ranch is warm because it is deep. It sits on a creek delta roughly 1,400 m below the South Rim, and the park’s rule of about 1 °C of warming per 100 m of descent helps explain why its summer afternoons average near 40 °C while the rim above is pine forest. Winter is the gift of that depth: afternoons near 15 °C and nights near 3 °C, about 8 km in a straight line from a village that averages about 110 cm of snowfall. The creek adds water and shade, but it also brings the flash floods that have closed the ranch."
+  "why": "Phantom Ranch is warm because it is deep. It sits on a creek delta roughly 1,400 m below the South Rim, and the park’s rule of about 1 °C of warming for every 100 m of descent helps explain why its summer afternoons average near 40 °C while the rim above is pine forest. Winter is the gift of that depth: afternoons near 15 °C and nights near 3 °C, about 8 km in a straight line from a village that averages about 110 cm of snowfall. The creek adds water and shade, but it also brings the flash floods that have closed the ranch."
  },
  "hero": {
   "file": "Grand Canyon National Park, Phantom Ranch As Seen From Tonto Trail 3225 - Flickr - Grand Canyon NPS.jpg",
@@ -1231,6 +1231,18 @@
     "was": "roughly 1,350–1,750 m above the ranch",
     "now": "roughly 1,300–1,750 m above the ranch",
     "why": "Owner decision (round 16): the park's own trail table gives Phantom Ranch at 2,546 ft (776 m), matching the NOAA station (771 m) and the terrain sample (775 m); Wikipedia's 2,460 ft (750 m) is not used. Rim differences recomputed: 2,093 − 776 ≈ 1,317 m, 2,213 − 776 ≈ 1,437 m, 2,512 − 776 ≈ 1,736 m."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "per 100 m of descent",
+    "now": "for every 100 m of descent",
+    "why": "Reworded so imperial display converts the figure (unit check)."
+   },
+   {
+    "field": "history.why",
+    "was": "per 100 m of descent",
+    "now": "for every 100 m of descent",
+    "why": "Reworded so imperial display converts the figure (unit check)."
    }
   ],
   "removed": [

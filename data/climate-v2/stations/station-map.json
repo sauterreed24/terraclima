@@ -446,6 +446,27 @@
         "annualTempMaeC": 0.5
       },
       "notes": "Daymet grid checked against GHCN-Daily USC00082944 (FERNANDINA BEACH, 11 km, 22 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 1 %. No correction needed; grid values shown."
+    },
+    "paradise-wa": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00456898",
+          "name": "RAINIER PARADISE RS",
+          "lat": 46.7864,
+          "lon": -121.7422,
+          "elevationM": 1650.5,
+          "distanceKm": 0.4,
+          "elevationDeltaM": -3,
+          "usableYears": 27,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.3
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00456898 (RAINIER PARADISE RS, 0.4 km, 27 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 7 %. No correction needed; grid values shown."
     }
   }
 }

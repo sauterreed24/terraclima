@@ -22,8 +22,8 @@
    "elevation-lapse-rate"
   ],
   "summaryShort": "A ski town in the valley east of Mount Mansfield, where a National Weather Service study found westerly upslope storms can favour towns just east of the Green Mountain spine.",
-  "summaryImmersive": "From the Long Trail on Mount Mansfield’s ridge, the view east-southeast drops over the ski trails toward the valley where Stowe lies. The village sits where the Little River meets its West Branch, at the foot of Vermont’s highest mountain, with the Worcester Range across the valley. Winter afternoons stay below freezing, nights average about −12 °C, and snow lies on the ground on about 175 days in the grid estimate. Snow here owes much to the mountains: when moist northwest winds are forced up the Green Mountains, a National Weather Service study found, the heaviest snow can fall on the spine and the towns just east of it, Stowe among them. Summer afternoons reach about 24 °C with cool nights, and July is both the warmest and the wettest month. On the ridge above, about 81 ha of alpine tundra has survived since the Ice Age. The costs are a long, cold winter, river floods and a resort housing market.",
-  "whyDistinct": "Within about 24 km the ground rises from an elevation of about 90 m at Burlington’s airport to nearly 1,340 m on Mount Mansfield, a north–south wall across the westerly winds. A National Weather Service study of 25 northwest-flow snow events from 2007 to 2012 found that when the air flows freely over that wall, the heaviest snow falls on the spine and the towns immediately east of it, naming Waterbury and Stowe; when the flow is blocked, it backs up onto the western slopes around Underhill and Jericho instead. Stowe’s grid record is wetter than Burlington’s, and the village’s own rain gauge has caught more than the Morrisville–Stowe airport farther from the spine. How much more snow falls in Stowe than in the next valley east has not been measured in the sources used here; the gradient is inferred from the study and the terrain.",
+  "summaryImmersive": "From the Long Trail on Mount Mansfield’s ridge, the view east-southeast looks down on the ski resort on the mountain’s eastern flank, above the valley where Stowe lies. The village sits where the Little River meets its West Branch, at the foot of Vermont’s highest mountain, with the Worcester Range across the valley. Winter afternoons stay below freezing, nights average about −12 °C, and snow lies on the ground on about 175 days in the grid estimate. Snow here owes much to the mountains: when moist northwest winds are forced up the Green Mountains, a National Weather Service study found, the heaviest snow can fall on the spine and the towns just east of it, Stowe among them. Summer afternoons reach about 24 °C with cool nights, and July is both the warmest and the wettest month. On the ridge above, Vermont’s largest patch of alpine tundra has survived since the Ice Age. The costs are a long, cold winter, river floods and a resort housing market.",
+  "whyDistinct": "The National Weather Service notes that within about 24 km the ground rises from an elevation of about 90 m at Burlington’s airport to nearly 1,340 m on Mount Mansfield, a north–south wall across the westerly winds. Its study of 25 northwest-flow snow events from 2007 to 2012 found that when the air flows freely over that wall, the heaviest snow falls on the spine and the towns immediately east of it, naming Waterbury and Stowe; when the flow is blocked, it backs up onto the western slopes around Underhill and Jericho instead. Stowe’s grid record is wetter than Burlington’s, and the village’s own rain gauge has caught more than the Morrisville–Stowe airport farther from the spine. How much more snow falls in Stowe than in the next valley east has not been measured in the sources used here; the gradient is inferred from the study and the terrain.",
   "climate": {
    "tempHighC": [
     -3.6,
@@ -82,7 +82,7 @@
     6.0
    ],
    "waterHolding": "moderate",
-   "notes": "Soils on Mount Mansfield are mapped mostly as Londonderry, Lyman, Peru and Tunbridge, stony podzols on glacial till. NRCS describes Peru as moderately well drained, Tunbridge, Vermont’s state soil, as moderately deep and well drained, and Lyman as shallow; poorly drained Cabot soils lie in hollows below. The pH range is an editor’s estimate: the Tunbridge example pedon is strongly acid (pH 5.4) and the related Stowe series ranges from very strongly acid to neutral. Valley-floor and river soils were not checked."
+   "notes": "Soils on Mount Mansfield are mapped mostly as Londonderry, Lyman, Peru and Tunbridge series, stony podzols on glacial till with rock outcrop near the summit. NRCS describes Tunbridge, Vermont’s state soil, as moderately deep and well drained. The pH range is an editor’s estimate for acid upland till; the official Stowe series description (a series named for the town but established in Orange County) ranges from very strongly acid to neutral. Valley-floor and river soils were not checked."
   },
   "growability": {
    "score": 36,
@@ -102,11 +102,11 @@
     "Eggplant",
     "Muskmelons",
     "Okra",
-    "Tomatoes, which ripen late before the first frost",
+    "Tomatoes, whose outdoor season is short",
     "Apples on non-hardy rootstocks at cold sites"
    ],
-   "orchard": "Vermont’s orchards still specialise in McIntosh and its offspring, Cortland, Empire and Macoun. UVM advises planting cold sites to hardy varieties on hardy rootstocks such as the Budagovsky series; the 2023 map shades ground just south of the town point a half zone colder.",
-   "homeGarden": "About 149 frost-free days and roughly 1,060 growing degree days (base 10 °C) favour the peas, potatoes, kale, carrots and lettuce that UVM lists for soil of 4–10 °C. Peppers, eggplant and melons wait for soil of about 16–21 °C, and Vermont tomatoes ripen mainly in August and part of September."
+   "orchard": "Vermont’s orchards still specialise in McIntosh and its offspring, Cortland, Empire and Macoun. UVM advises planting cold sites to hardy varieties on hardy rootstocks such as the Budagovsky series; on the 2023 map the slope at the town point is shaded 5a, but the valley floor around the village is a half zone colder, 4b.",
+   "homeGarden": "About 149 frost-free days and roughly 1,060 growing degree days (base 10 °C) favour the peas, potatoes, kale, carrots and lettuce that UVM lists for soil of at least 4–10 °C. Peppers, eggplant and melons wait for soil of about 16–21 °C, and UVM notes that Vermont’s outdoor tomato season runs mainly through August and part of September."
   },
   "risks": {
    "wildfire": {
@@ -117,7 +117,7 @@
    "flood": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "The Little River and its West Branch meet in the village. In the July 2023 flood, NWS reported 48-hour totals of about 100–200 mm commonly along the Green Mountain spine and the Lamoille at Johnson reached its second-highest crest; EPA expects winter and spring flooding to worsen."
+    "note": "The Little River and its West Branch meet in the village. In the July 2023 flood, NWS reported 48-hour totals of about 100–200 mm commonly along the Green Mountain spine, and the Winooski at Waterbury, which the Little River joins, reached its second-highest crest; EPA expects winter and spring flooding to worsen."
    },
    "drought": {
     "level": "low",
@@ -132,7 +132,7 @@
    "extremeCold": {
     "level": "elevated",
     "trend": "improving",
-    "note": "The coldest night of an average year is about −29 °C in the grid estimate; Wikipedia’s PRISM-based summary gives the village a low of −37.3 °C on 27 January 1994, and the 2023 USDA map puts the town on the 5a/4b edge."
+    "note": "The coldest night of an average year is about −29 °C in the grid estimate; Wikipedia’s PRISM-based summary gives the village a low of −37.3 °C on 27 January 1994, and the 2023 USDA map shades the town point 5a but the village valley floor 4b."
    },
    "smoke": {
     "level": "low",
@@ -209,7 +209,7 @@
     "label": "Drive the Mount Mansfield toll road and walk the ridge",
     "kind": "vista",
     "season": "summer",
-    "note": "A steep, mostly unpaved toll road of about 7.2 km climbs from the Stowe base lodge to the Nose; from there the Long Trail follows the ridge to the Chin across the alpine tundra, where hikers are asked to keep to rock."
+    "note": "A steep, mostly unpaved toll road of about 7.2 km climbs from the Stowe base lodge to the Nose; from there the Long Trail follows the ridge to the Chin across the alpine tundra, where the Green Mountain Club asks hikers to walk on rock and stay on the trail."
    },
    {
     "label": "Ski Stowe Mountain Resort",
@@ -245,7 +245,7 @@
     "label": "Visit the Vermont Ski and Snowboard Museum",
     "kind": "culture",
     "season": "year-round",
-    "note": "Founded in 1988 and moved to Stowe in 2000, with artefacts from the history of skiing and snowboarding in Vermont."
+    "note": "Founded in 1988 in Brandon as the Vermont Ski Museum, it moved to Stowe in 2000 and opened in the old town hall building on Main Street in 2002; snowboarding joined its name in 2011."
    }
   ],
   "liveSignals": {
@@ -281,7 +281,7 @@
    "mountain biking"
   ],
   "whoWouldLove": "Skiers, hikers and cross-country skiers who want reliable winter snow, a ridge of alpine tundra above town, and village trails and paths that work in every season.",
-  "whoMightNot": "Anyone who dislikes five months of snow on the ground, nights far below freezing, flood-prone river lowlands, resort-level housing costs or a short, cool vegetable season.",
+  "whoMightNot": "Anyone who dislikes nearly six months of snow on the ground, nights far below freezing, flood-prone river lowlands, resort-level housing costs or a short, cool vegetable season.",
   "confidence": "moderate"
  },
  "experience": {
@@ -293,7 +293,7 @@
    "autumn": "Peak colour usually comes in late September in both the village and on the mountain, while September afternoons still average about 21 °C. October is wet, at about 130 mm, and by November nights average about −3 °C, with the long snow season close behind."
   },
   "travelerFit": "Visitors come for skiing on Mount Mansfield and Spruce Peak, the toll road and ridge walk to the tundra, the recreation path, cross-country trails at the von Trapp lodge, and autumn colour in Smugglers’ Notch.",
-  "residentFit": "It suits people who build a life around snow and trails and accept long winters, resort prices, a short growing season and a drive to Morrisville for hospital care.",
+  "residentFit": "It suits people who build a life around snow and trails and accept long winters, resort prices, a short growing season and a drive of about 14 km by road to Morrisville for hospital care.",
   "texture": "The mountains that bring the snow also bring the water. Rain wrung from the same westerly flow feeds the Little River, which floods its lowlands, and EPA warns that warmer winters may bring more rain and less snow to a town that lives on skiing."
  },
  "profile": {
@@ -301,7 +301,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "Grid estimate, not station-corrected; checked against the Morrisville–Stowe State Airport record and the village CoCoRaHS gauge.",
+    "note": "Grid estimate, not station-corrected; compared with NCEI daily data for Morrisville–Stowe State Airport (USW00054771) and the village CoCoRaHS gauge (US1VTLM0001).",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -360,7 +360,7 @@
    {
     "label": "Wikipedia — Smugglers’ Notch Resort (Notch road and smuggling history)",
     "kind": "other",
-    "url": "https://en.wikipedia.org/wiki/Smugglers%27_Notch"
+    "url": "https://en.wikipedia.org/wiki/Smugglers%27_Notch_Resort"
    },
    {
     "label": "Wikipedia — Waterbury, Vermont (2020 census, Waterbury Dam, Irene)",
@@ -383,19 +383,19 @@
     "url": "https://en.wikipedia.org/wiki/Stowe_(CDP),_Vermont"
    },
    {
-    "label": "USDA NRCS — Official soil series descriptions: Tunbridge, Peru, Stowe",
+    "label": "USDA NRCS — Official soil series description: Tunbridge",
     "kind": "usda",
-    "note": "Read as search results; the site could not be opened from here.",
+    "note": "Read as a search result; the site could not be opened from here.",
     "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TUNBRIDGE.html"
    },
    {
-    "label": "University of Vermont — 2004 Mount Mansfield photomonitoring report (Forest Ecosystem Monitoring Cooperative)",
+    "label": "Green Mountain Club / UVM FEMC — 2004 Mount Mansfield alpine photomonitoring report",
     "kind": "academic",
     "note": "Read as a search result.",
     "url": "https://www.uvm.edu/femc/attachments/project/1231/2004_Photomonitoring_Full_Final_Report_Low_Resolution.pdf"
    },
    {
-    "label": "Vermont Fish and Wildlife — Alpine Meadow natural community fact sheet",
+    "label": "Vermont Fish and Wildlife — Alpine Meadow natural community fact sheet (Bigelow’s sedge)",
     "kind": "other",
     "note": "Read as a search result.",
     "url": "https://www.vtfishandwildlife.com/conserve/conservation-planning/natural-community-fact-sheets/alpine-meadow"
@@ -407,10 +407,80 @@
     "url": "https://www.uvm.edu/d10-files/documents/2024-06/Site-Selection-and-Preparation-in-Vermont-Apple-Orchards.pdf"
    },
    {
-    "label": "UVM Extension Master Gardener — Planting the Garden",
+    "label": "UVM Extension Master Gardener — Getting Started with Vegetable Gardening (soil temperatures for planting)",
     "kind": "academic",
     "note": "Read as a search result.",
-    "url": "https://www.uvm.edu/d10-files/documents/2024-10/Planting_the_Garden.pdf"
+    "url": "https://www.uvm.edu/d10-files/documents/2024-10/GettingStartedVeg.pdf"
+   },
+   {
+    "label": "NCEI daily summaries — Stowe 0.2 SW CoCoRaHS gauge US1VTLM0001, precipitation 2011–2025",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=US1VTLM0001&dataTypes=PRCP&startDate=2011-01-01&endDate=2025-12-31&units=metric&format=csv",
+    "note": "Complete years 2011–2025 average about 1,245 mm."
+   },
+   {
+    "label": "NCEI daily summaries — Morrisville–Stowe State Airport USW00054771, precipitation 2011–2025",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00054771&dataTypes=PRCP&startDate=2011-01-01&endDate=2025-12-31&units=metric&format=csv",
+    "note": "Years 2011–2025 average about 900 mm."
+   },
+   {
+    "label": "Wikipedia — Moscow, Vermont",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Moscow,_Vermont"
+   },
+   {
+    "label": "Wikipedia — Vermont Ski and Snowboard Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Vermont_Ski_and_Snowboard_Museum"
+   },
+   {
+    "label": "Green Mountain Club — Vermont’s alpine zones",
+    "kind": "other",
+    "url": "https://www.greenmountainclub.org/conservation/vermonts-alpine-zones/",
+    "note": "Read as a search result: about 45 ha of tundra on Mansfield."
+   },
+   {
+    "label": "VTDigger — Mansfield summit is a last refuge for rare Vermont species, but it’s fragile (20 August 2023)",
+    "kind": "other",
+    "url": "https://vtdigger.org/2023/08/20/mansfield-summit-is-a-last-refuge-for-rare-vermont-species-but-its-fragile/",
+    "note": "Read as a search result."
+   },
+   {
+    "label": "UVM — Measuring Mansfield’s alpine plants, one square meter at a time",
+    "kind": "academic",
+    "url": "https://www.uvm.edu/news/ovpr/measuring-mansfields-alpine-plants-one-square-meter-time",
+    "note": "Read as a search result."
+   },
+   {
+    "label": "VTDigger — Widespread flooding déjà vu for Lamoille County (22 December 2023)",
+    "kind": "other",
+    "url": "https://vtdigger.org/2023/12/22/widespread-flooding-deja-vu-for-lamoille-county",
+    "note": "Read as a search result."
+   },
+   {
+    "label": "Plantmaps — Stowe, Vermont climate data (2023 hardiness zone 4b)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/vermont/stowe/climate-data",
+    "note": "Third-party lookup, read as a search result."
+   },
+   {
+    "label": "USDA NRCS — Official soil series description: Stowe",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/STOWE.html",
+    "note": "Read as a search result."
+   },
+   {
+    "label": "UVM Apple Program — Orchard primer introduction (Vermont varieties)",
+    "kind": "academic",
+    "url": "https://www.uvm.edu/~orchard/fruit/treefruit/tf_horticulture/AppleHortBasics/OrchardPrimerIntro.html",
+    "note": "Read as a search result."
+   },
+   {
+    "label": "UVM Food Feed — posts tagged tomatoes (Vermont field tomato season)",
+    "kind": "academic",
+    "url": "https://learn.uvm.edu/foodsystemsblog/tag/tomatoes",
+    "note": "Read as a search result."
    },
    {
     "label": "Wikimedia Commons — View east-southeast towards Stowe Ski Resort from the Long Trail on Mount Mansfield (CC BY-SA 4.0)",
@@ -418,7 +488,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:2017-09-11_13_10_01_View_east-southeast_towards_Stowe_Ski_Resort_from_the_Long_Trail_between_the_Nose_and_the_Chin_of_Mount_Mansfield_within_Mount_Mansfield_State_Forest_in_Stowe,_Lamoille_County,_Vermont.jpg"
    }
   ],
-  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, not station-corrected. The grid cell sits at about 381 m, above the town’s published elevation of 272 m; against Morrisville–Stowe State Airport (USW00054771, 8.9 km away, 224 m, 1996–2025) grid afternoons run about 0.5–1 °C cooler and nights within about 0.5 °C, and the village CoCoRaHS gauge (US1VTLM0001, 223 m) averaged about 1,245 mm a year over 2011–2025 against the grid’s 1,354 mm. Snow on the ground is the grid’s snowpack, not measured snowfall. The upslope-snow mechanism rests on an NWS study of 25 events; no measured snowfall gradient across the valley was found. Record temperatures quoted from Wikipedia come from PRISM, a different gridded dataset. The hardiness zone was read from the USDA state map. Hazard levels, scores and the soil pH range are editorial estimates.",
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, not station-corrected. The grid cell sits at about 381 m, above the town’s published elevation of 272 m; against Morrisville–Stowe State Airport (USW00054771, 8.9 km away, 224 m, 1996–2025) grid afternoons run about 1 °C (0.8–1.3 °C) cooler and nights within about 0.5 °C; the village CoCoRaHS gauge (US1VTLM0001, 223 m) averaged about 1,245 mm a year over 2011–2025 and the airport about 900 mm, against the grid’s 1,354 mm, and a PRISM-based village table on Wikipedia gives about 1,086 mm for 1981–2010. Snow on the ground is the grid’s snowpack, not measured snowfall. The upslope-snow mechanism rests on an NWS study of 25 events; no measured snowfall gradient across the valley was found. Record temperatures quoted from Wikipedia come from PRISM, a different gridded dataset. The hardiness zone was read from the USDA 2023 state map: the town point, on the slope above the valley, is shaded 5a, while the village and the Little River valley floor are 4b, and a third-party ZIP lookup gives Stowe 4b. Hazard levels, scores and the soil pH range are editorial estimates.",
   "climateChange": {
    "outlook2050": "EPA reports that Vermont has warmed by more than 1 °C in the last century, almost twice as much as the rest of the contiguous United States, and that precipitation from extremely heavy storms in the Northeast rose 70% from 1958. It expects more winter and spring precipitation and more frequent heavy downpours. The generated record already shows January nights about 0.5 °C milder than the 1991–2020 average.",
    "outlook2100": "Later in the century EPA expects flooding to be worse in winter and spring and droughts worse in summer and autumn. Warmer winters may bring more rain and less snow, shortening the season with snow on the ground that skiing depends on, and the suitable habitat for sugar maples is likely to shift north toward Canada.",
@@ -444,7 +514,7 @@
      "note": "EPA: earlier snowmelt and more evaporation are likely to dry soils in summer and autumn."
     }
    ],
-   "resilienceNote": "In the editor’s reading, the lift that wrings precipitation from westerly air depends on the mountains, not on a particular temperature, so storms should keep favouring the spine and the towns beside it. What is less certain is how often that precipitation will fall as snow rather than rain at the town’s elevation."
+   "resilienceNote": "In the editor’s reading, the lift that wrings precipitation from westerly air depends on the mountains, not on a particular temperature, so storms should keep favouring the spine and the towns just east of it. What is less certain is how often that precipitation will fall as snow rather than rain at the town’s elevation."
   },
   "deepSections": [
    {
@@ -453,16 +523,16 @@
     "paragraphs": [
      "The Green Mountains run north to south across the path of Vermont’s westerly winds, and near Burlington the climb is abrupt: within about 24 km the ground rises from an elevation of about 90 m at the airport to nearly 1,340 m on Mount Mansfield. When cool, moist air arrives on northwest winds behind a departing storm, it is forced up that wall and wrings out snow, sometimes only a few centimetres on the peaks, sometimes a highway-closing fall of 30–90 cm.",
      "Where the heaviest snow lands depends on whether the air can get over. A National Weather Service study of 25 northwest-flow events from 2007 to 2012 used the Froude number to separate the cases. When the flow was unblocked, the spine and the towns immediately east of it, Waterbury and Stowe, were favoured for the greatest snowfall. When it was blocked, snow backed up onto the western slopes around Underhill and Jericho, and only in strongly blocked cases did it reach the Champlain Valley.",
-     "That pattern fits the rain gauges. The village’s volunteer gauge averaged about 1,245 mm a year over 2011–2025, while the Morrisville–Stowe airport, farther east of the spine, averaged about 950 mm. No measured snowfall series for the village was found, so how much more snow Stowe gets than its eastern neighbours remains an inference from the study, the gauges and the terrain."
+     "That pattern fits the rain gauges, though it does not prove it. The village’s volunteer CoCoRaHS gauge averaged about 1,245 mm a year over 2011–2025, while the automated gauge at the Morrisville–Stowe airport, farther east of the spine, averaged about 900 mm over the same years; the two gauges are of different kinds, so part of the gap may be instrumental. No measured snowfall series for the village was found, so how much more snow Stowe gets than its eastern neighbours remains an inference from the study, the gauges and the terrain."
     ]
    },
    {
     "id": "tundra-on-the-ridge",
     "title": "An Ice Age garden on the ridge",
     "paragraphs": [
-     "Mount Mansfield is one of three places in Vermont where true alpine tundra has survived since the Ice Ages. Camel’s Hump and Mount Abraham, to the south, hold only small patches; Mansfield’s ridge holds about 81 ha. The Mount Mansfield Natural Area was designated a National Natural Landmark in 1980, and most of the ridgeline belongs to the University of Vermont.",
-     "The plants are mostly low sedges and cushion plants. Bigelow’s sedge forms meadows that visitors mistake for lawn, and diapensia, listed as endangered in Vermont, survives in small barrens that a University of Vermont report reads as marking where wind is fiercest and winter snow cover thinnest; it and black sedge grow nowhere else in the state. Trampling has damaged the vegetation, and caretakers ask hikers to keep to bare rock.",
-     "The summit record shows why the tundra persists. Wikipedia’s summary of it gives more than 2,000 mm of precipitation a year, about 6 m of snowfall, snow in every month of the year and about 198 nights at or below freezing. A University of Vermont study has reported less snow cover on the mountain since 1991, a change that matters for plants sheltered under winter snow."
+     "Mount Mansfield is one of three places in Vermont where true alpine tundra has survived since the Ice Ages. Camel’s Hump and Mount Abraham, to the south, hold only small patches; Mansfield’s ridge holds by far the most, about 45 ha by the Green Mountain Club’s count and about 81 ha in other accounts. The Mount Mansfield Natural Area was designated a National Natural Landmark in 1980, and most of the ridgeline belongs to the University of Vermont.",
+     "The plants are mostly low sedges, cushion plants and dwarf shrubs. Bigelow’s sedge dominates the alpine meadows, and diapensia, one of several summit species reported as endangered in Vermont, survives in small barrens that a 2004 monitoring report reads as marking where wind is fiercest and winter snow cover thinnest. A few footsteps can kill these shallow-rooted plants, and the Green Mountain Club asks hikers to walk on rock and stay on the trail.",
+     "The summit record shows why the tundra persists. Wikipedia’s summary of it gives more than 2,000 mm of precipitation a year, about 6 m of snowfall, snow in every month of the year and about 198 nights at or below freezing. A University of Vermont graduate study has reported less snow cover on the summit since 1991, after about 200 days of cover a year through the 1990s, a change that matters for plants sheltered under winter snow."
     ]
    },
    {
@@ -477,9 +547,9 @@
  },
  "history": {
   "history": [
-   "The land around Stowe was Abenaki country. The Abenaki knew the mountain as Mozôdebiwajok, Moosehead Mountain, and saw a moose in its profile where later settlers saw a human face. Stowe was chartered on 8 June 1763 by Benning Wentworth, royal governor of New Hampshire, but settlers came only in 1793, two years after Vermont became a state; by 1800 the town had 316 people. The neighbouring town of Mansfield, surveyed and found to be mostly mountainside, was dissolved, and its eastern part joined Stowe in 1848, so the Nose lies in Stowe and the Chin in Underhill.",
+   "The land around Stowe was Abenaki country. The Abenaki knew the mountain as Mozôdebiwajok, Moosehead Mountain, and describe its outline as a moose; from east or west others see a long human profile. Stowe was chartered on 8 June 1763 by Benning Wentworth, royal governor of New Hampshire, and more settlers arrived in 1793, two years after Vermont became a state; by 1800 the town had 316 people. The neighbouring town of Mansfield, surveyed and found to be mostly mountainside, was dissolved, and its eastern part joined Stowe in 1848, so the Nose lies in Stowe and the Chin in Underhill.",
    "Farming and timber came first. More than three-quarters of the land was cleared, and up to 8,000 sheep grazed the hills before farms turned to dairy, more than 100 of them in Stowe alone; as dairying gave way, about three-quarters of the cleared land returned to forest. Mountain scenery made Stowe a summer resort by the mid-nineteenth century. A Summit House stood on Mansfield before the Civil War, a toll road reached it by 1870, and from 1897 to 1932 the Mt. Mansfield Electric Railway carried passengers and freight between Waterbury and Stowe.",
-   "Winter followed summer. Stowe held its first Winter Carnival in 1921; in 1933 the Civilian Conservation Corps cut the first ski trails on Mansfield, the Mount Mansfield Ski Patrol of 1934 became the model for the National Ski Patrol, and a single chairlift opened in 1940. In 1942 the von Trapp family, who had left Austria in 1938, settled in Vermont; their lodge in Stowe is still run by the family. The town counted 5,223 people in 2020."
+   "Winter followed summer. Stowe held its first Winter Carnival in 1921; in 1933 the Civilian Conservation Corps cut the first ski trails on Mansfield, the Mount Mansfield Ski Patrol of 1934 became the model for the National Ski Patrol, and a single chairlift opened in 1940. In 1942 the von Trapp family, who had left Austria in 1938, settled in Vermont; their lodge in Stowe is still owned by the family. The town counted 5,223 people in 2020."
   ],
   "deepTitle": "From sheep to skis",
   "deep": [
@@ -488,437 +558,567 @@
    "Not everything was tourism. The Tubbs snowshoe factory made snowshoes in Stowe until it closed in 2009 and moved production overseas. The Stowe Land Trust, founded in 1987, has conserved 35 properties covering more than 18 km², including Wiessner Woods in 1992 and Cady Hill Forest in 2012.",
    "Smugglers’ Notch carries an older trade in its name. In the early nineteenth century smugglers used its forest and caves to move embargoed goods across the Canadian border, and the caves probably served bootleggers during Prohibition. The pass road between Mansfield and Spruce Peak still closes to cars each winter."
   ],
-  "why": "Stowe lies just east of the highest wall in the Green Mountains. When moist northwest winds are forced up that wall, a National Weather Service study found, the heaviest snow often falls on the spine and on the towns immediately east of it, Stowe and Waterbury by name. The grid record gives the town about 1,350 mm of precipitation a year and snow on the ground on about 175 days, and the village’s own gauge has caught more than the airport farther east. Above the town, Mount Mansfield’s ridge keeps about 81 ha of alpine tundra, the largest of Vermont’s three remnants."
+  "why": "Stowe lies just east of the highest wall in the Green Mountains. When moist northwest winds flow freely over that wall, a National Weather Service study of 25 storms found, the greatest snowfall favours the spine and the towns immediately east of it, naming Waterbury and Stowe. The grid record gives the town about 1,350 mm of precipitation a year and snow on the ground on about 175 days, and the village’s own gauge has caught more than the airport farther east. Above the town, Mount Mansfield’s ridge keeps the largest of Vermont’s three remnants of alpine tundra."
  },
  "hero": {
   "file": "2017-09-11 13 10 01 View east-southeast towards Stowe Ski Resort from the Long Trail between the Nose and the Chin of Mount Mansfield within Mount Mansfield State Forest in Stowe, Lamoille County, Vermont.jpg",
   "alt": "View east-southeast towards Stowe Ski Resort from the Long Trail between the Nose and the Chin of Mount Mansfield, in Mount Mansfield State Forest, Stowe, Vermont"
  },
- "draftSources": [
-  {
-   "field": "place.municipality",
-   "claim": "Stowe is a town in Lamoille County, Vermont",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "elevation 272 m; broad valley between Mount Mansfield and the Green Mountains to the west and the Worcester Range to the east; Little River flows south into Waterbury Reservoir",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Mount Mansfield is the highest mountain in Vermont, elevation 1,339 m; summit 44.5439 N, 72.8143 W (about 9 km west-northwest of 44.5006 N, 72.7183 W by great-circle calculation)",
-   "url": "https://en.wikipedia.org/wiki/Mount_Mansfield"
-  },
-  {
-   "field": "place.biome",
-   "claim": "Kuchler potential vegetation: Stowe village Northern Hardwoods/Spruce; Mount Mansfield Northeast Spruce/Fir",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "place.biome",
-   "claim": "Alpine meadows on Mount Mansfield and Camel’s Hump; Bigelow’s sedge among the herbs (read as a search result)",
-   "url": "https://www.vtfishandwildlife.com/conserve/conservation-planning/natural-community-fact-sheets/alpine-meadow"
-  },
-  {
-   "field": "place.archetypes",
-   "claim": "Mount Mansfield’s summit holds about 81 ha of true alpine tundra; the ridgeline extends into the town of Stowe and the Nose lies in Stowe",
-   "url": "https://en.wikipedia.org/wiki/Mount_Mansfield"
-  },
-  {
-   "field": "place.drivers",
-   "claim": "Upslope (orographic) snow: in unblocked westerly flow the spine and the towns immediately east of it (Waterbury and Stowe) are favoured for the greatest snowfall",
-   "url": "https://www.weather.gov/media/erh/ta/ta2015-05.pdf"
-  },
-  {
-   "field": "place.summaryShort",
-   "claim": "In unblocked cases the spine of the Green Mountains and the towns immediately east of the spine (Waterbury and Stowe) are favored for the greatest snowfall",
-   "url": "https://www.weather.gov/media/erh/ta/ta2015-05.pdf"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Commons photograph: view east-southeast towards Stowe Ski Resort from the Long Trail between the Nose and the Chin of Mount Mansfield",
-   "url": "https://commons.wikimedia.org/wiki/File:2017-09-11_13_10_01_View_east-southeast_towards_Stowe_Ski_Resort_from_the_Long_Trail_between_the_Nose_and_the_Chin_of_Mount_Mansfield_within_Mount_Mansfield_State_Forest_in_Stowe,_Lamoille_County,_Vermont.jpg"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "village of Stowe sits along the Little River where it is joined by its West Branch; Worcester Range to the east",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Mount Mansfield’s summit still holds about 81 ha of true alpine tundra that survives from the Ice Ages",
-   "url": "https://en.wikipedia.org/wiki/Mount_Mansfield"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "within about 24 km, elevations rise from about 90 m at Burlington (KBTV) to nearly 1,340 m on Mount Mansfield; mountains aligned north to south act as a barrier for westerly flow",
-   "url": "https://www.weather.gov/btv/froude"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "Twenty-five observed northwest flow orographic snowfall cases from 2007 to 2012; Froude number above 1.0 the majority falls along the mountains and downwind (towns immediately east: Waterbury and Stowe); blocked flow favours western slope communities such as Underhill, Jericho, Richmond, Bolton",
-   "url": "https://www.weather.gov/media/erh/ta/ta2015-05.pdf"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "Village CoCoRaHS gauge US1VTLM0001 about 1,245 mm a year (2011–2025) against about 950 mm at Morrisville–Stowe State Airport (owner check recorded in the draft climate basis)",
-   "url": "https://daymet.ornl.gov/single-pixel/"
-  },
-  {
-   "field": "place.climate.hardinessZone",
-   "claim": "2023 USDA map, Vermont: the town point (44.5006 N, 72.7183 W, located by fitting the map to six city dots) falls in 5a; 4b begins about 1–2 km to the south and southeast",
-   "url": "https://planthardiness.ars.usda.gov/system/files/VT300_HS.png"
-  },
-  {
-   "field": "place.soil.texture",
-   "claim": "soils mostly podzol, stony, fine-earth fractions fine sandy loam, loam and silt loam; mapped mostly as Londonderry, Lyman, Peru and Tunbridge with rock outcrop around the summit",
-   "url": "https://en.wikipedia.org/wiki/Mount_Mansfield"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Peru: moderately well drained, loamy lodgment till; Cabot: poorly drained; Lyman: shallow, somewhat excessively drained (read as search results)",
-   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PERU.html"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Tunbridge: moderately deep, well drained, official State Soil of Vermont; example pedon strongly acid (pH 5.4) (read as a search result)",
-   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TUNBRIDGE.html"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Stowe series: reaction very strongly acid to neutral throughout (read as a search result)",
-   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/STOWE.html"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Vermont wholesale apple industry specializes in McIntosh and its offspring Cortland, Empire and Macoun, plus Honeycrisp (read as a search result)",
-   "url": "https://www.uvm.edu/~orchard/fruit/treefruit/tf_horticulture/AppleHortBasics/OrchardPrimerIntro.html"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Trapp Family Lodge, a working farm in Stowe, produces its own maple syrup and grows vegetables",
-   "url": "https://en.wikipedia.org/wiki/Trapp_Family_Lodge"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "UVM Master Gardener chart: soil of about 4–10 °C for peas, radish, carrots, beets, chard, potatoes, onions, kale, lettuce, spinach; about 16–21 °C for snap beans, eggplants, peppers, muskmelons, pumpkins, squash, okra (read as a search result)",
-   "url": "https://www.uvm.edu/d10-files/documents/2024-10/Planting_the_Garden.pdf"
-  },
-  {
-   "field": "place.growability.tricky",
-   "claim": "Vermont tomato season pretty short, typically during August and part of September, until the first frost (read as a search result)",
-   "url": "https://learn.uvm.edu/foodsystemsblog/tag/tomatoes"
-  },
-  {
-   "field": "place.growability.orchard",
-   "claim": "cold sites should be planted to hardy varieties grafted onto hardy rootstocks including the Budagovsky series, MM.11, and seedling stock (read as a search result)",
-   "url": "https://www.uvm.edu/d10-files/documents/2024-06/Site-Selection-and-Preparation-in-Vermont-Apple-Orchards.pdf"
-  },
-  {
-   "field": "place.risks.flood.note",
-   "claim": "rainfall reports of about 100–200 mm commonplace along the spine of the Green Mountains over 48 hours, 10–11 July 2023; Lamoille at Johnson second highest crest on record",
-   "url": "https://www.weather.gov/btv/The-Great-Vermont-Flood-of-10-11-July-2023-Preliminary-Meteorological-Summary"
-  },
-  {
-   "field": "place.risks.flood.note",
-   "claim": "flooding likely to be worse during winter and spring, and droughts worse during summer and fall",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-vt.pdf"
-  },
-  {
-   "field": "place.risks.flood.note",
-   "claim": "Little River joined by its West Branch at the village",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "place.risks.extremeHeat.note",
-   "claim": "Stowe village: highest air temperature since 1981 was 34.8 °C on 9 July 1988 (PRISM)",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "place.risks.extremeCold.note",
-   "claim": "Stowe village: coldest air temperature since 1981 was −37.3 °C on 27 January 1994 (PRISM)",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "place.risks.smoke.note",
-   "claim": "BOSTON (June 29, 2023): areas forecast to exceed the Federal 24-hour particle standard on 30 June: Connecticut, central and western Massachusetts, and Vermont; wildfires in Quebec and Northern Ontario",
-   "url": "https://www.epa.gov/newsreleases/new-england-continues-experience-poor-air-quality-due-smoke-canadian-wildfires-friday"
-  },
-  {
-   "field": "place.risks.storm.note",
-   "claim": "Ice storms and large snowstorms depositing 30 cm or more of snow occur once or twice per winter; wettest calendar day 118 mm on 28 August 2011",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "place.risks.storm.note",
-   "claim": "Tropical Storm Irene, 27–28 August 2011",
-   "url": "https://www.weather.gov/btv/The-Great-Vermont-Flood-of-10-11-July-2023-Preliminary-Meteorological-Summary"
-  },
-  {
-   "field": "place.risks.landslide.note",
-   "claim": "occurrence of land and mudslides resulted in significant property losses, July 2023",
-   "url": "https://www.weather.gov/btv/The-Great-Vermont-Flood-of-10-11-July-2023-Preliminary-Meteorological-Summary"
-  },
-  {
-   "field": "place.nearbyContrasts[0]",
-   "claim": "Burlington 44.4759 N, 73.2121 W: about 39 km west of the place coordinates (great-circle calculation)",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "place.nearbyContrasts[0]",
-   "claim": "With Froude numbers less than 0.5 (strongly blocked), precipitation affects the Champlain Valley and the Burlington metropolitan area",
-   "url": "https://www.weather.gov/media/erh/ta/ta2015-05.pdf"
-  },
-  {
-   "field": "place.nearbyContrasts[1]",
-   "claim": "Chin is in Underhill and the Nose in Stowe",
-   "url": "https://en.wikipedia.org/wiki/Mount_Mansfield"
-  },
-  {
-   "field": "place.nearbyContrasts[1]",
-   "claim": "blocked flow (Froude 0.5–1.0): western slope communities such as Underhill, Jericho, Richmond, Bolton and South Lincoln are favored for heavy snowfall",
-   "url": "https://www.weather.gov/media/erh/ta/ta2015-05.pdf"
-  },
-  {
-   "field": "place.settlementsWithinZone[0]",
-   "claim": "population 5,223 at the 2020 census; home to Stowe Mountain Resort; VT 108 has its southern terminus in Stowe village",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "place.settlementsWithinZone[1]",
-   "claim": "Moscow is an unincorporated community in the town of Stowe; 44.44139 N, 72.71528 W (about 7 km south by great-circle calculation)",
-   "url": "https://en.wikipedia.org/wiki/Moscow,_Vermont"
-  },
-  {
-   "field": "place.settlementsWithinZone[1]",
-   "claim": "Little River flows southward past the village of Moscow and into Waterbury Reservoir",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "place.settlementsWithinZone[2]",
-   "claim": "Morrisville village population 2,086 (2020); hospital and airport; 44.55833 N, 72.59333 W (about 12 km east-northeast)",
-   "url": "https://en.wikipedia.org/wiki/Morrisville,_Vermont"
-  },
-  {
-   "field": "place.settlementsWithinZone[2]",
-   "claim": "Morristown is the county’s largest town and main commercial center",
-   "url": "https://en.wikipedia.org/wiki/Lamoille_County,_Vermont"
-  },
-  {
-   "field": "place.settlementsWithinZone[3]",
-   "claim": "Waterbury population 5,331 (2020); 1938 Waterbury Dam built on the Little River by the Army Corps of Engineers; 44.38528 N, 72.75556 W (about 13 km south-southwest)",
-   "url": "https://en.wikipedia.org/wiki/Waterbury,_Vermont"
-  },
-  {
-   "field": "place.settlementsWithinZone[3]",
-   "claim": "VT 100 leads south 16 km to Waterbury and Interstate 89",
-   "url": "https://en.wikipedia.org/wiki/Stowe_(CDP),_Vermont"
-  },
-  {
-   "field": "place.thingsToDo[0]",
-   "claim": "drive the 7.2 km toll road, steep, mostly unpaved, from the Stowe Base Lodge to the Nose, then hike the ridge to the Chin; Long Trail traverses the main ridgeline",
-   "url": "https://en.wikipedia.org/wiki/Mount_Mansfield"
-  },
-  {
-   "field": "place.thingsToDo[0]",
-   "claim": "caretakers ask hikers to stay on rock surfaces (read as a search result)",
-   "url": "https://www.vtfishandwildlife.com/conserve/conservation-planning/natural-community-fact-sheets/alpine-meadow"
-  },
-  {
-   "field": "place.thingsToDo[1]",
-   "claim": "some 116 trails on Spruce Peak and Mount Mansfield; lift-served vertical drop 719 m; CCC cut first trails on Mount Mansfield in 1933; Over Easy gondola connects both areas",
-   "url": "https://en.wikipedia.org/wiki/Stowe_Mountain_Resort"
-  },
-  {
-   "field": "place.thingsToDo[2]",
-   "claim": "Stowe Recreation Path runs 8.5 km, completed in 1989, from the village downtown to the TopNotch Lodge",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "place.thingsToDo[3]",
-   "claim": "cross-country trails begun winter of 1968–69; as of 2008, 67 km groomed and 100 km ungroomed; von Trapp Brewing; produces its own maple syrup",
-   "url": "https://en.wikipedia.org/wiki/Trapp_Family_Lodge"
-  },
-  {
-   "field": "place.thingsToDo[4]",
-   "claim": "Smugglers’ Notch between Sterling Mountain/Spruce Peak ridgeline and Mount Mansfield; VT 108 winds through switchbacks; road closed to cars from November to April; caves used by smugglers",
-   "url": "https://en.wikipedia.org/wiki/Smugglers%27_Notch"
-  },
-  {
-   "field": "place.thingsToDo[4]",
-   "claim": "honeycomb network of talus caves at the base of the cliffs on the Notch Road",
-   "url": "https://en.wikipedia.org/wiki/Mount_Mansfield"
-  },
-  {
-   "field": "place.thingsToDo[5]",
-   "claim": "Cady Hill Forest conserved by Stowe Land Trust in 2012; more than 18 km of hiking and mountain bike trails; access off Route 108 (Mountain Road)",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "place.thingsToDo[6]",
-   "claim": "Vermont Ski Museum founded 1988, relocated to Stowe in 2000",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "13,878 housing units, of which 20.8% were vacant (2020 census, Lamoille County)",
-   "url": "https://en.wikipedia.org/wiki/Lamoille_County,_Vermont"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "VT 100 leads south 16 km to Waterbury and Interstate 89",
-   "url": "https://en.wikipedia.org/wiki/Stowe_(CDP),_Vermont"
-  },
-  {
-   "field": "experience.seasons.spring",
-   "claim": "Stowe village peak spring bloom early May; Mount Mansfield late May; peak fall color late September (Kuchler/PRISM-based summary)",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "experience.seasons.summer",
-   "claim": "July is the peak month for thunderstorm activity (Stowe village)",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "experience.seasons.winter",
-   "claim": "Notch road closed to cars from November to April",
-   "url": "https://en.wikipedia.org/wiki/Smugglers%27_Notch"
-  },
-  {
-   "field": "experience.texture",
-   "claim": "Warmer winters may bring more rain and less snow to Vermont, harming skiing, snowboarding and snowmobiling",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-vt.pdf"
-  },
-  {
-   "field": "experience.residentFit",
-   "claim": "Morrisville has a hospital",
-   "url": "https://en.wikipedia.org/wiki/Morrisville,_Vermont"
-  },
-  {
-   "field": "profile.climateChange.outlook2050",
-   "claim": "Vermont has warmed by more than two degrees (F) in the last century; warmed almost twice as much as the rest of the contiguous 48 states; precipitation from extremely heavy storms has increased 70 percent since 1958",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-vt.pdf"
-  },
-  {
-   "field": "profile.climateChange.outlook2100",
-   "claim": "suitable habitat for sugar maples shifts farther north into Canada; warmer winters may bring more rain and less snow",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-vt.pdf"
-  },
-  {
-   "field": "profile.deepSections[0]",
-   "claim": "Depending on the details, impacts range from a few centimetres along the peaks to a highway-closing snowstorm of about 30–90 cm; cool moist air forced up the mountain slopes on northerly to westerly winds",
-   "url": "https://www.weather.gov/btv/froude"
-  },
-  {
-   "field": "profile.deepSections[1]",
-   "claim": "one of three locations in Vermont with true alpine tundra; a few acres on Camel’s Hump and Mount Abraham; about 81 ha on Mansfield; National Natural Landmark 1980; majority of ridgeline owned by UVM",
-   "url": "https://en.wikipedia.org/wiki/Mount_Mansfield"
-  },
-  {
-   "field": "profile.deepSections[1]",
-   "claim": "Bigelow’s sedge meadows mistaken for lawn grass; diapensia endangered in Vermont; diapensia barrens indicate where winds are most extreme and snowcover lacking; black sedge and diapensia found nowhere else in the state (read as search results)",
-   "url": "https://www.uvm.edu/femc/attachments/project/1231/2004_Photomonitoring_Full_Final_Report_Low_Resolution.pdf"
-  },
-  {
-   "field": "profile.deepSections[1]",
-   "claim": "visitor trampling has damaged vegetation; caretakers ask hikers to stay on rock surfaces (read as a search result)",
-   "url": "https://www.vtfishandwildlife.com/conserve/conservation-planning/natural-community-fact-sheets/alpine-meadow"
-  },
-  {
-   "field": "profile.deepSections[1]",
-   "claim": "more than about 2,030 mm of precipitation; snowfall averaging about 6.0 m; snowfall recorded every month; 197.7 nights at or below 0 °C",
-   "url": "https://en.wikipedia.org/wiki/Mount_Mansfield"
-  },
-  {
-   "field": "profile.deepSections[1]",
-   "claim": "since 1991 Mount Mansfield has experienced a drop in snow coverage (read as a search result)",
-   "url": "https://www.uvm.edu/news/ovpr/measuring-mansfields-alpine-plants-one-square-meter-time"
-  },
-  {
-   "field": "profile.deepSections[2]",
-   "claim": "1927 flood devastated Waterbury; 1938 Waterbury Dam built on the Little River by the Army Corps of Engineers",
-   "url": "https://en.wikipedia.org/wiki/Waterbury,_Vermont"
-  },
-  {
-   "field": "profile.deepSections[2]",
-   "claim": "Waterbury Reservoir extends north into the Stowe town limits; Little River a tributary of the Winooski",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "profile.deepSections[2]",
-   "claim": "Winooski River at Waterbury recorded its second highest crest; Lamoille at Johnson second highest crest",
-   "url": "https://www.weather.gov/btv/The-Great-Vermont-Flood-of-10-11-July-2023-Preliminary-Meteorological-Summary"
-  },
-  {
-   "field": "profile.deepSections[2]",
-   "claim": "December 2023: Stowe spared serious damage as Little River and West Branch mostly stayed within their banks, although village lowlands saw some flooding (read as a search result)",
-   "url": "https://vtdigger.org/2023/12/22/widespread-flooding-deja-vu-for-lamoille-county"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "indigenous people primarily Abenaki",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "Abenaki name Mozôdebiwajok, Moosehead Mountain; Abenaki describe the mountain as having the appearance of a moose; human profile; town of Mansfield surveyed and found mostly mountainside; eastern portion to Stowe in 1848; Chin in Underhill, Nose in Stowe",
-   "url": "https://en.wikipedia.org/wiki/Mount_Mansfield"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "chartered June 8, 1763, by Royal Governor Benning Wentworth of New Hampshire; Vermont a state 1791, settlers arrived two years later; population 316 by 1800",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "history.history[1]",
-   "claim": "over 75 percent of land cleared; up to 8000 sheep; dairy, more than 100 farms; 75 percent reforested; summer resort by mid-nineteenth century; Summit House before Civil War; Toll Road by 1870; Mt. Mansfield Electric Railway 1897–1932 between Waterbury and Stowe",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "history.history[2]",
-   "claim": "Winter Carnival 1921; CCC camps cleared ski tracks; single chair 1940",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "history.history[2]",
-   "claim": "CCC cut the first trails on Mount Mansfield in 1933; Mount Mansfield Ski Patrol founded 1934, basis of the National Ski Patrol",
-   "url": "https://en.wikipedia.org/wiki/Stowe_Mountain_Resort"
-  },
-  {
-   "field": "history.history[2]",
-   "claim": "von Trapps left Austria shortly after annexation in 1938 and settled in Vermont in 1942",
-   "url": "https://en.wikipedia.org/wiki/Trapp_Family_Lodge"
-  },
-  {
-   "field": "history.deep[0]",
-   "claim": "owned since 1949 by C.V. Starr; AIG primary owner 1988; sold ski operations to Vail Resorts 21 February 2017; 10 chairlifts and the Over Easy gondola",
-   "url": "https://en.wikipedia.org/wiki/Stowe_Mountain_Resort"
-  },
-  {
-   "field": "history.deep[0]",
-   "claim": "single chair in service until 1986, replaced with high-speed detachable quad",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "history.deep[1]",
-   "claim": "fire 20 December 1980; new Austrian-style lodge opened December 1983; trails idea 1968–69 by Johannes von Trapp; brewing from 2010; Scottish Highland cattle, maple syrup",
-   "url": "https://en.wikipedia.org/wiki/Trapp_Family_Lodge"
-  },
-  {
-   "field": "history.deep[2]",
-   "claim": "Tubbs Snowshoe factory closed in 2009 and moved manufacturing overseas; Stowe Land Trust founded 1987, 35 properties, over 18 km²; Wiessner Woods 1992; Cady Hill Forest 2012",
-   "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont"
-  },
-  {
-   "field": "history.deep[3]",
-   "claim": "smugglers of the early nineteenth century used the forest and caves to transport embargoed goods across the Canada–US border; likely bootlegging during Prohibition; road closed to cars November–April",
-   "url": "https://en.wikipedia.org/wiki/Smugglers%27_Notch"
-  },
-  {
-   "field": "hero.file",
-   "claim": "CC BY-SA 4.0, author Famartin, 11 September 2017; description names Stowe, Lamoille County, Vermont",
-   "url": "https://commons.wikimedia.org/wiki/File:2017-09-11_13_10_01_View_east-southeast_towards_Stowe_Ski_Resort_from_the_Long_Trail_between_the_Nose_and_the_Chin_of_Mount_Mansfield_within_Mount_Mansfield_State_Forest_in_Stowe,_Lamoille_County,_Vermont.jpg"
-  }
- ]
+ "verification": {
+  "checkedOn": "2026-12-09",
+  "claims": [
+   {
+    "field": "place.municipality",
+    "claim": "Stowe is a town in Lamoille County, Vermont",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stowe,_Vermont",
+    "quote": "Stowe is a town in Lamoille County, Vermont, United States.",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM / reliefContext",
+    "claim": "Town elevation 272 m (GNIS) at 44.50056 N, 72.71833 W",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stowe,_Vermont",
+    "quote": "elevation [272 m] (GNIS); coordinates 44°30′02″N 72°43′06″W",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Broad valley between Mount Mansfield and Green Mountain peaks to the west and the Worcester Range to the east; Little River drains south into Waterbury Reservoir",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stowe,_Vermont",
+    "quote": "lying in a broad, fertile valley between Mount Mansfield and other peaks of the Green Mountains to the west, and the Worcester Range to the east",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Mansfield, Vermont’s highest mountain, 1,339 m, about 9 km west-northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mansfield",
+    "quote": "Mount Mansfield is the highest mountain in Vermont, reaching an elevation of [1,339 m]; coordinates 44.5439 N, 72.8143 W",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Northern hardwoods/spruce in the village, spruce–fir on Mansfield",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stowe,_Vermont",
+    "quote": "Stowe village has a dominant vegetation type of Northern Hardwoods/Spruce; Mount Mansfield ... Northeast Spruce/Fir",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb: five months with mean above 10 °C, coldest month mean about −8.6 °C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC/lowC: May 18.3/5.9 … Sep 20.6/8.9; Jan −3.6/−13.6; July high 25.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryShort / whyDistinct / history.why",
+    "claim": "NWS study of 25 northwest-flow events 2007–2012: unblocked flow favours the spine and the towns immediately east, Waterbury and Stowe",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/erh/ta/ta2015-05.pdf",
+    "quote": "the towns immediately east of the spine (Waterbury and Stowe), and the higher terrain of northeastern Vermont are favored for the greatest snowfall",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct / nearbyContrasts[1]",
+    "claim": "Blocked flow favours western-slope towns such as Underhill and Jericho; strongly blocked flow reaches the Champlain Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/erh/ta/ta2015-05.pdf",
+    "quote": "western slope communities such as Underhill, Jericho, Richmond, Bolton, and South Lincoln are favored for heavy snowfall",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct / deepSections[0]",
+    "claim": "Within about 24 km elevations rise from about 90 m at Burlington to nearly 1,340 m on Mansfield; 30–90 cm highway-closing snowstorms; surface low exiting the region",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/btv/froude",
+    "quote": "within only [about 24 km], the elevations rise from around [90 m] in Burlington (KBTV) to nearly [1,340 m] on Mount Mansfield",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive / experience.seasons.winter",
+    "claim": "Winter afternoons below freezing near −2 °C, nights about −12 °C; snow on the ground about 175 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC −1.9, meanLowC −11.8; Dec high −0.4; snowpackDays 175.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 24 °C, nights near 13 °C; July warmest (about 25 °C) and wettest (about 155 mm)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 24.2, meanLowC 12.6; July high 25.3; July precip 153.3, highest month",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring / autumn",
+    "claim": "April afternoons about 11 °C, nights just below freezing; September about 21 °C; October about 130 mm; November nights about −3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Apr high 10.7 low −0.9; Sep high 20.6; Oct precip 131.9; Nov low −3",
+    "via": "datasheet"
+   },
+   {
+    "field": "growability.homeGarden",
+    "claim": "About 149 frost-free days and 1,060 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 149; growingDegreeDaysBase10C 1059",
+    "via": "datasheet"
+   },
+   {
+    "field": "risks / nearbyContrasts",
+    "claim": "Annual precipitation about 1,355 mm; coldest night of an average year about −29 °C; no days above 35 °C; longest dry spell about 12 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm 1354.3; coldestNightOfAnAverageYearC −28.6; daysAbove35C 0; longestDrySpellDays 12.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "nearbyContrasts[0] / [2]",
+    "claim": "Burlington about 1,025 mm and 125 snow-cover days; Mount Washington about 2,125 mm and 345 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "burlington-vt precipMm 1026.9, snowpackDays 124.8; mount-washington-nh precipMm 2123.1, snowpackDays 345.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "January nights about 0.5 °C milder than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: janLowDeltaC 0.5 °C (January nights milder)",
+    "via": "datasheet"
+   },
+   {
+    "field": "deepSections[0] / confidenceNotes",
+    "claim": "Village CoCoRaHS gauge about 1,245 mm a year 2011–2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=US1VTLM0001&dataTypes=PRCP&startDate=2011-01-01&endDate=2025-12-31&units=metric&format=csv",
+    "quote": "US1VTLM0001, STOWE 0.2 SW, VT US, 44.46399, −72.69071, 223.1 m; 15 complete years summing to a mean of 1,245 mm",
+    "via": "page"
+   },
+   {
+    "field": "deepSections[0] / confidenceNotes",
+    "claim": "Morrisville–Stowe airport about 900 mm a year 2011–2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00054771&dataTypes=PRCP&startDate=2011-01-01&endDate=2025-12-31&units=metric&format=csv",
+    "quote": "USW00054771 daily PRCP 2011–2025, 353–365 days a year, mean annual total 902 mm",
+    "via": "page"
+   },
+   {
+    "field": "risks.extremeHeat / extremeCold / storm",
+    "claim": "PRISM village summary: 34.8 °C on 9 July 1988; −37.3 °C on 27 January 1994; 118 mm on 28 August 2011; 30 cm snowstorms once or twice per winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stowe,_Vermont",
+    "quote": "Since 1981, the wettest calendar day was [118 mm] on 08/28/2011 … large snowstorms depositing ≥ [30 cm] of snow occur once or twice per winter",
+    "via": "page"
+   },
+   {
+    "field": "risks.storm / deepSections[2]",
+    "claim": "Tropical Storm Irene on 28 August 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/btv/The-Great-Vermont-Flood-of-10-11-July-2023-Preliminary-Meteorological-Summary",
+    "quote": "previous record of [about 134 mm] set with Tropical Storm Irene on 28 August 2011",
+    "via": "page"
+   },
+   {
+    "field": "risks.flood / deepSections[2]",
+    "claim": "July 2023: about 100–200 mm in 48 hours along the spine; Winooski at Waterbury second-highest crest; Lamoille at Johnson second-highest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/btv/The-Great-Vermont-Flood-of-10-11-July-2023-Preliminary-Meteorological-Summary",
+    "quote": "rainfall reports of [about 100–200 mm] were commonplace along the spine of the Green Mountains … Winooski River at Waterbury … recorded their second … highest crests",
+    "via": "page"
+   },
+   {
+    "field": "risks.landslide",
+    "claim": "Land and mudslides in Vermont, July 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/btv/The-Great-Vermont-Flood-of-10-11-July-2023-Preliminary-Meteorological-Summary",
+    "quote": "even the occurrence of land and mudslides resulted in significant property losses",
+    "via": "page"
+   },
+   {
+    "field": "risks.flood / drought / climateChange",
+    "claim": "EPA: flooding worse in winter and spring, droughts worse in summer and fall; heavy-storm precipitation up 70% since 1958; Vermont warmed more than about 1.1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-vt.pdf",
+    "quote": "So flooding is likely to be worse during winter and spring, and droughts worse during summer and fall.",
+    "via": "page"
+   },
+   {
+    "field": "climateChange.outlook2100 / experience.texture",
+    "claim": "Warmer winters may bring more rain and less snow, harming skiing; sugar maple habitat shifts north into Canada",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-vt.pdf",
+    "quote": "Warmer winters may bring more rain and less snow to Vermont. A decline in snowfall would shorten the season during which the ground is covered with snow",
+    "via": "page"
+   },
+   {
+    "field": "risks.smoke",
+    "claim": "EPA forecast fine-particle levels above the federal 24-hour standard in Vermont from Quebec and Ontario fires, 29 June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/newsreleases/new-england-continues-experience-poor-air-quality-due-smoke-canadian-wildfires-friday",
+    "quote": "elevated concentrations of fine particle air pollution due to wildfires in Quebec and Northern Ontario … Vermont",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[0] / history",
+    "claim": "Population 5,223 (2020); home to Stowe Mountain Resort; VT 108 southern terminus in the village",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stowe,_Vermont",
+    "quote": "The population was 5,223 at the 2020 census. … Vermont Route 108 has its southern terminus in Stowe village",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[1]",
+    "claim": "Moscow is an unincorporated community in the town of Stowe, about 7 km south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moscow,_Vermont",
+    "quote": "Moscow is an unincorporated community in the town of Stowe in Lamoille County, Vermont; 44.44139 N, 72.71528 W",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[2]",
+    "claim": "Morrisville village 2,086 (2020), hospital and airport, about 12 km east-northeast; Morristown the county’s main commercial centre",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morrisville,_Vermont",
+    "quote": "As of the 2020 census, the village population was 2,086. Morrisville has two country clubs, a hospital … and an airport.",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[3] / deepSections[2]",
+    "claim": "Waterbury 5,331 (2020); 1927 flood; Waterbury Dam on the Little River built 1938 by the Army Corps",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Waterbury,_Vermont",
+    "quote": "in 1938 the Waterbury Dam was built on the Little River by the Army Corps of Engineers to control future flooding",
+    "via": "page"
+   },
+   {
+    "field": "liveSignals.note / residentFit",
+    "claim": "VT 100: about 16 km by road to Waterbury and I-89, about 14 km to Morrisville",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stowe_(CDP),_Vermont",
+    "quote": "leading north [14 km] to Morrisville and south [16 km] to Waterbury and Interstate 89",
+    "via": "page"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "Lamoille County 2020: 20.8% of housing units vacant, rental vacancy 8.2%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lamoille_County,_Vermont",
+    "quote": "There were 13,878 housing units, of which 20.8% were vacant. … the rental vacancy rate was 8.2%.",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[0]",
+    "claim": "7.2 km steep, mostly unpaved toll road from the Stowe Base Lodge to the Nose; Long Trail along the ridge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mansfield",
+    "quote": "drive the [7.2 km] toll road, a steep, mostly unpaved road with several hairpin turns, from the Stowe Base Lodge to “The Nose”",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[1] / history",
+    "claim": "116 trails, 719 m vertical on Mansfield, CCC trails 1933, ski patrol 1934, single chair 1940, Starr 1949, AIG 1988, Vail 2017, 10 chairlifts and the Over Easy gondola",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stowe_Mountain_Resort",
+    "quote": "Alpine skiing came to Vermont when the Civilian Conservation Corps (CCC) cut the first trails on Mount Mansfield in 1933.",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[2] / [5] / history.deep[2]",
+    "claim": "Recreation Path 8.5 km completed 1989; Cady Hill Forest 2012, more than 18 km of trails; Land Trust 1987, 35 properties; Tubbs closed 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stowe,_Vermont",
+    "quote": "Stowe Recreation Path – a recreation trail that runs 8.5 kilometres, and was completed in 1989",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[3] / history.deep[1]",
+    "claim": "Trails begun 1968–69; 67 km groomed and 100 km ungroomed as of 2008; fire 1980; new lodge 1983; brewing from 2010; maple syrup; family-owned",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Trapp_Family_Lodge",
+    "quote": "As of 2008, there were 67 kilometres (42 mi) of groomed trails and 100 kilometres (62 mi) of un-groomed trails",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[4] / history.deep[3]",
+    "claim": "VT 108 through Smugglers’ Notch closed to cars November to April; early-19th-century smugglers used its caves; likely Prohibition bootlegging",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Smugglers%27_Notch_Resort",
+    "quote": "The road is closed to cars from November to April, but open to snowmobilers",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[6]",
+    "claim": "Museum founded 1988 in Brandon as the Vermont Ski Museum, moved to Stowe 2000, opened 2002; snowboarding added 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Vermont_Ski_and_Snowboard_Museum",
+    "quote": "It was founded in 1988 in Brandon, Vermont as The Vermont Ski Museum. In 2000, the museum moved to Stowe",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring / autumn",
+    "claim": "Peak spring bloom early May in the village, late May on Mansfield; peak fall colour late September",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stowe,_Vermont",
+    "quote": "The peak spring bloom typically occurs in early-May and peak fall color usually occurs in late-September.",
+    "via": "page"
+   },
+   {
+    "field": "deepSections[1]",
+    "claim": "One of three Vermont tundra sites; about 81 ha on Mansfield; National Natural Landmark 1980; most of the ridgeline owned by UVM",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mansfield",
+    "quote": "Mount Mansfield is one of three locations in Vermont where true alpine tundra survives from the Ice Ages.",
+    "via": "page"
+   },
+   {
+    "field": "deepSections[1]",
+    "claim": "Summit: more than 2,000 mm precipitation, about 6 m snowfall, snow every month, 197.7 nights at or below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mansfield",
+    "quote": "annual snowfall averaging [6.0 m] … Mount Mansfield averages 197.7 nights at or below [0 °C] annually",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Abenaki name Mozôdebiwajok (Moosehead Mountain); Mansfield’s eastern part joined Stowe in 1848; Chin in Underhill, Nose in Stowe",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mansfield",
+    "quote": "the eastern portion to Stowe in 1848 after a vote of the citizenry … thus, the Chin is in Underhill and the Nose in Stowe",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0] / [1] / [2]",
+    "claim": "Chartered 8 June 1763 by Benning Wentworth; 316 people by 1800; up to 8,000 sheep; Summit House; toll road by 1870; railway to 1932; Winter Carnival 1921",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stowe,_Vermont",
+    "quote": "Stowe was chartered on June 8, 1763, by Royal Governor Benning Wentworth of the Province of New Hampshire.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Von Trapps left Austria after the 1938 annexation and settled in Vermont in 1942",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Trapp_Family_Lodge",
+    "quote": "had left Austria shortly after its annexation by Nazi Germany in 1938 and settled with their family in Vermont in 1942",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file, CC BY-SA 4.0, description names Stowe, Lamoille County, Vermont",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-09-11_13_10_01_View_east-southeast_towards_Stowe_Ski_Resort_from_the_Long_Trail_between_the_Nose_and_the_Chin_of_Mount_Mansfield_within_Mount_Mansfield_State_Forest_in_Stowe,_Lamoille_County,_Vermont.jpg",
+    "quote": "View east-southeast towards Stowe Ski Resort from the Long Trail between the Nose and the Chin of Mount Mansfield … in Stowe, Lamoille County, Vermont",
+    "via": "page"
+   },
+   {
+    "field": "growability.hardinessZone",
+    "claim": "2023 USDA map shades the town point 5a and the village valley floor 4b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/VT300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Vermont; 4b −31.7 to −28.9; 5a −28.9 to −26.1",
+    "via": "page"
+   },
+   {
+    "field": "soil.texture / notes",
+    "claim": "Mansfield soils mostly podzol, stony, fine sandy loam to silt loam; Londonderry, Lyman, Peru and Tunbridge with rock outcrop",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mansfield",
+    "quote": "The soils, mostly podzol, are stony with fine-earth fractions grading through textures of fine sandy loam, loam and silt loam",
+    "via": "page"
+   },
+   {
+    "field": "soil.notes",
+    "claim": "Tunbridge is moderately deep, well drained, the official State Soil of Vermont",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TUNBRIDGE.html",
+    "quote": "The Tunbridge series consists of moderately deep, well drained soils on glaciated uplands. … Tunbridge is the official State Soil of Vermont.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "soil.notes",
+    "claim": "Stowe series reaction very strongly acid to neutral; established in Orange County",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/STOWE.html",
+    "quote": "reaction ranges from very strongly acid to neutral throughout the soil; established in Orange County, Vermont, 1975",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability.orchard",
+    "claim": "Vermont industry specialises in McIntosh and offspring Cortland, Empire, Macoun; cold sites to hardy rootstocks incl. Budagovsky",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uvm.edu/d10-files/documents/2024-06/Site-Selection-and-Preparation-in-Vermont-Apple-Orchards.pdf",
+    "quote": "cold sites should be planted to hardy varieties grafted onto hardy rootstocks including the Budagovsky series, MM.11, and seedling stock",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability.homeGarden",
+    "claim": "Soil of about 4–10 °C for peas, potatoes, kale, carrots, lettuce; about 16–21 °C for peppers, eggplant, muskmelons",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uvm.edu/d10-files/documents/2024-10/GettingStartedVeg.pdf",
+    "quote": "[about 4–10 °C]: peas, radish, carrots, beets, swiss chard, potatoes, onions, kale, lettuce, spinach; [about 16–21 °C]: snap beans, eggplants, peppers, musk melons",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability.homeGarden / tricky",
+    "claim": "Vermont outdoor tomato season mainly August and part of September",
+    "verdict": "supported",
+    "sourceUrl": "https://learn.uvm.edu/foodsystemsblog/tag/tomatoes",
+    "quote": "pretty short, typically during August and part of September, until the first frost",
+    "via": "search-snippet"
+   },
+   {
+    "field": "deepSections[1]",
+    "claim": "Diapensia barrens mark the strongest wind and least winter snow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uvm.edu/femc/attachments/project/1231/2004_Photomonitoring_Full_Final_Report_Low_Resolution.pdf",
+    "quote": "diapensia barrens mark the spots with the strongest wind and the least winter snow cover",
+    "via": "search-snippet"
+   },
+   {
+    "field": "deepSections[1] / thingsToDo[0]",
+    "claim": "About 45 ha of tundra on Mansfield; hikers asked to walk on rocks and stay on the trail",
+    "verdict": "supported",
+    "sourceUrl": "https://www.greenmountainclub.org/conservation/vermonts-alpine-zones/",
+    "quote": "roughly [45 ha] on Mansfield, about [4 ha] on Camel’s Hump, and less than [0.4 ha] on Mt. Abraham",
+    "via": "search-snippet"
+   },
+   {
+    "field": "deepSections[1]",
+    "claim": "Diapensia among endangered summit species",
+    "verdict": "supported",
+    "sourceUrl": "https://vtdigger.org/2023/08/20/mansfield-summit-is-a-last-refuge-for-rare-vermont-species-but-its-fragile/",
+    "quote": "many of the species on Mansfield's summit are already endangered, including the white flowered diapensia",
+    "via": "search-snippet"
+   },
+   {
+    "field": "deepSections[1]",
+    "claim": "Snow cover on Mansfield has dropped since 1991 after about 200 days a year in the 1990s",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uvm.edu/news/ovpr/measuring-mansfields-alpine-plants-one-square-meter-time",
+    "quote": "since 1991, Mount Mansfield has experienced a drop in snow coverage. Throughout the 90’s, Mansfield experienced a steady 200 days of snow coverage",
+    "via": "search-snippet"
+   },
+   {
+    "field": "deepSections[2]",
+    "claim": "December 2023: Little River and West Branch mostly stayed in their banks; village lowlands flooded",
+    "verdict": "supported",
+    "sourceUrl": "https://vtdigger.org/2023/12/22/widespread-flooding-deja-vu-for-lamoille-county",
+    "quote": "Stowe was spared serious damage as the waters of the Little River and West Branch mostly stayed within their banks, although village lowlands saw some flooding",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "profile.deepSections[0]",
+    "was": "Morrisville–Stowe airport averaged about 950 mm",
+    "now": "about 900 mm over 2011–2025, with a note that the gauges differ in kind",
+    "why": "NCEI daily data for USW00054771 average 902 mm over 2011–2025 (about 910 mm over 1999–2025)"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "grid afternoons run about 0.5–1 °C cooler",
+    "now": "about 1 °C (0.8–1.3 °C) cooler",
+    "why": "station-bias diagnostics for USW00054771 give monthly Tmax differences of 0.8–1.3 °C"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "the Lamoille at Johnson reached its second-highest crest",
+    "now": "the Winooski at Waterbury, which the Little River joins, reached its second-highest crest",
+    "why": "Stowe drains to the Winooski, not the Lamoille; the NWS summary gives the Waterbury crest"
+   },
+   {
+    "field": "history.history[0]",
+    "was": "settlers came only in 1793",
+    "now": "more settlers arrived in 1793",
+    "why": "Wikipedia: “Two years later more settlers arrived in Stowe”"
+   },
+   {
+    "field": "history.history[0]",
+    "was": "saw a moose in its profile where later settlers saw a human face",
+    "now": "describe its outline as a moose; from east or west others see a long human profile",
+    "why": "the source does not attribute the human-face reading to settlers"
+   },
+   {
+    "field": "history.history[2]",
+    "was": "still run by the family",
+    "now": "still owned by the family",
+    "why": "Wikipedia infobox gives owner “Trapp Family”; management not stated"
+   },
+   {
+    "field": "history.why",
+    "was": "the heaviest snow often falls on the spine and on the towns immediately east",
+    "now": "in free-flowing (unblocked) cases the greatest snowfall favours the spine and the towns immediately east",
+    "why": "the study ties the pattern to unblocked flow, not to how often it happens; tundra area figure removed (sources disagree)"
+   },
+   {
+    "field": "profile.deepSections[1] / place.summaryImmersive",
+    "was": "about 81 ha of alpine tundra",
+    "now": "Vermont’s largest patch; 45 ha (Green Mountain Club) to 81 ha (other accounts)",
+    "why": "Green Mountain Club gives about 45 ha on Mansfield; Wikipedia gives about 81 ha"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "was": "Founded in 1988 and moved to Stowe in 2000",
+    "now": "Founded 1988 in Brandon as the Vermont Ski Museum, moved to Stowe 2000, opened on Main Street 2002, snowboarding added 2011",
+    "why": "the institution had a different name at founding (Wikipedia, Vermont Ski and Snowboard Museum)"
+   },
+   {
+    "field": "place.growability.orchard / risks.extremeCold / confidenceNotes",
+    "was": "2023 map shades ground just south of the town point a half zone colder; town on the 5a/4b edge",
+    "now": "town point on the slope 5a, village valley floor 4b",
+    "why": "checked on the USDA 2023 Vermont map georeferenced to city dots; a third-party ZIP lookup gives Stowe 4b"
+   },
+   {
+    "field": "profile.citations",
+    "was": "UVM Master Gardener — Planting the Garden (soil temperature chart)",
+    "now": "UVM Master Gardener — Getting Started with Vegetable Gardening",
+    "why": "the soil-temperature chart is in the getting-started handout, not Planting the Garden"
+   },
+   {
+    "field": "profile.citations",
+    "was": "https://en.wikipedia.org/wiki/Smugglers%27_Notch",
+    "now": "https://en.wikipedia.org/wiki/Smugglers%27_Notch_Resort",
+    "why": "the old link redirects to the resort article, which is the page that holds the facts"
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "five months of snow on the ground",
+    "now": "nearly six months",
+    "why": "datasheet snowpackDays 175.5"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "the towns beside it",
+    "now": "the towns just east of it",
+    "why": "relational wording: the towns are east of the spine, not beside it"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "the view east-southeast drops over the ski trails toward the valley where Stowe lies",
+    "now": "looks down on the ski resort on the mountain’s eastern flank, above the valley where Stowe lies",
+    "why": "the photo description names the ski resort; the village lies south-east, not east-south-east, of the ridge"
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Bigelow’s sedge forms meadows that visitors mistake for lawn; diapensia and black sedge grow nowhere else in the state",
+    "why": "not found in any source after two targeted searches"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Peru moderately well drained, Lyman shallow, Cabot poorly drained in hollows; Tunbridge example pedon pH 5.4; Stowe series “related”",
+    "why": "no source text found for these descriptors; the Stowe series was established in Orange County and is not shown to be related"
+   }
+  ]
+ }
 }

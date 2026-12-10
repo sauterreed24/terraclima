@@ -1,0 +1,1338 @@
+{
+ "id": "lewiston-id",
+ "group": "usa-7",
+ "place": {
+  "id": "lewiston-id",
+  "tier": "A",
+  "country": "USA",
+  "region": "Idaho",
+  "municipality": "Lewiston",
+  "name": "Lewiston",
+  "lat": 46.41,
+  "lon": -117.02,
+  "elevationM": 227,
+  "reliefContext": "Lewiston lies at the confluence of the Snake and Clearwater rivers, where Lower Granite Lake typically stands at an elevation of about 226 m, the lowest ground in Idaho. North of the confluence Lewiston Hill rises about 610 m to the Palouse, at an elevation of about 840 m, and the city’s southern half, the Orchards, sits on a bench at about 425 m.",
+  "biome": "Canyon grassland of low shrubs and perennial grasses on the Snake and Clearwater breaks, below the Palouse prairie, now mostly wheat, to the north and conifer forest on the mountains to the east, south and west.",
+  "koppen": "BSk",
+  "archetypes": [
+   "canyon-sheltered",
+   "rain-shadow-sanctuary",
+   "orchard-valley"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "rain-shadow"
+  ],
+  "summaryShort": "Lewiston holds Idaho’s lowest point, where the Snake meets the Clearwater about 610 m below the Palouse rim; these warm, low canyons earned the valley its “banana belt” nickname.",
+  "summaryImmersive": "In July barely 8 mm of rain falls on Lewiston and afternoons average about 34 °C. The city sits where the Clearwater runs into the Snake, at the bottom of a basin of folded basalt: Lewiston Hill rises about 610 m to the wheat country of the Palouse, and Hells Canyon opens to the south. Down here the season is longer and drier than on the uplands around it. Frost comes on about 70 nights a year, snow lies on the ground on only about 6 days, and roughly 320 mm of precipitation falls, most of it between October and June. The same low ground brings about 32 days a year above 35 °C, and smoke from regional fires can dull summer skies. It is a working river town, with a grain port, a pulp mill and a college, not a resort, and the gateway for jet boats heading up the canyon.",
+  "whyDistinct": "Height does most of the work. The valley floor lies about 610 m below the Palouse rim, and the federal rule creating the Lewis-Clark Valley wine region says that, owing to its lower elevations, the valley is generally warmer than the regions around it; in the editor’s reading that same depth also makes the season longer and drier than on the plateaus. Wine-region sources add a rain shadow from the Blue Mountains, and the rule notes that these canyons have almost no broad floodplains where cold air could pool. No local study measures those effects in town, and the long-record weather station sits on the plateau, about 210 m above downtown.",
+  "climate": {
+   "tempHighC": [
+    6.2,
+    8.6,
+    13.5,
+    17.8,
+    23.2,
+    27.6,
+    34.3,
+    33.6,
+    27.5,
+    18.4,
+    10.3,
+    5.6
+   ],
+   "tempLowC": [
+    -1.2,
+    -0.5,
+    2,
+    4.5,
+    8.5,
+    11.9,
+    14.7,
+    14.4,
+    10.4,
+    5.2,
+    1.5,
+    -1.3
+   ],
+   "precipMm": [
+    30.2,
+    29.1,
+    32.5,
+    33,
+    38.3,
+    28.5,
+    7.5,
+    10.1,
+    17,
+    27.7,
+    34.3,
+    33.5
+   ],
+   "annualPrecipMm": 321.7,
+   "frostFreeDays": 198,
+   "gdd10": 1793,
+   "hardinessZone": "7b",
+   "diurnalSummerC": 18.2,
+   "diurnalWinterC": 7.8
+  },
+  "soil": {
+   "texture": "Silt loams in wind-blown loess on benches and slopes (mostly Mollisols), with very deep, well-drained soils formed in alluvium on the dissected river terraces (Tammany series)",
+   "drainage": "good",
+   "phRange": [
+    7.2,
+    8
+   ],
+   "waterHolding": "moderate",
+   "notes": "Wine-region sources describe nutrient-rich loess soils built up under native grasses. The Tammany series, whose type location is about 1.6 km north of Lewiston, is very deep and well drained on dissected terraces; a search summary of its official description gives a moderately alkaline typical profile (pH 8.0). The pH range here is an editor’s estimate, not a published range, and water holding is an editor’s estimate for silt loams."
+  },
+  "growability": {
+   "score": 80,
+   "hardinessZone": "7b",
+   "growsWell": [
+    "Cabernet Sauvignon and Merlot wine grapes, which the Lewis-Clark Valley wine-region rule names among the varieties its warm canyons suit",
+    "Chardonnay and Cabernet Franc grapes on sites below about 600 m",
+    "Apricots, which University of Idaho Extension says survive in most of Idaho",
+    "Backyard fruit trees in the Orchards neighbourhood, named for the orchards that once covered it",
+    "Dogwoods, common enough to give the spring Dogwood Festival its name"
+   ],
+   "tricky": [
+    "Wine grapes above about 600 m, where the petition says ripening is unreliable and winter freezes can kill dormant vines",
+    "Figs, which University of Idaho Extension says survive only in Idaho’s warmest zones; choose cold-hardy, quick-ripening varieties",
+    "Peaches, which a review of North American peach breeding calls the least cold-hardy of the commercial stone fruits",
+    "Apricot crops in years with late spring frost, since Extension notes they do best without late frosts"
+   ],
+   "orchard": "Fruit has deep roots here: European wine grapes were planted in the valley in 1872 and the Orchards bench is named for its old orchards. Extension guidance says apples, apricots, cherries, pears and plums can be grown even in Idaho’s short-season areas, so the valley’s longer season gives a margin; every tree needs summer irrigation.",
+   "homeGarden": "The 2023 USDA map puts Lewiston in zone 7b, and Wikipedia notes some pockets of 8a. With about 198 frost-free days and under 20 mm of rain in July and August combined, heat-loving vegetables do well under irrigation in the editor’s reading, but young plants need shade and mulch through spells above 35 °C."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Grass fires reach the city’s edges: in July 2022 the Express Fire near the Clearwater River Casino east of town burned roughly 500–800 ha by news reports and forced overnight evacuations, and on 31 May 2025 the Hatwai Fire northeast of Lewiston, about 100 ha, burned one structure. EPA notes that nearly 1% of Idaho has burned each year since 1984."
+   },
+   "flood": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "Downtown sits only slightly above the river, behind about 13 km of Army Corps levees credited in a 2023 state briefing with avoiding substantial flood damage; sediment settling in Lower Granite reservoir has long required dredging to keep the levees’ flow capacity."
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "About 320 mm falls in a year and the longest dry spell averages about 45 days; EPA says earlier snowmelt may cut summer flow in some Idaho streams by half by mid-century and leave less water for irrigation."
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The grid record gives about 32 days a year above 35 °C. At the airport station, about 210 m higher, the 1991–2020 normals give 38 °C on about 8 afternoons a year; the threaded Lewiston record since 1881 peaks at 47 °C, on 27 July 1939."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −14 °C in the grid record; the threaded Lewiston record since 1881 has a lowest reading of −31 °C, on 13 December 1919."
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Idaho DEQ says air in the Lewiston region is typically good, but seasonal burning, vehicle and industrial emissions, woodstove smoke and smoke from fires can affect it; in the editor’s reading summer fire seasons are the main exposure."
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Tornadoes are very rare: three have been reported in Nez Perce County since 1950, the only significant one an F2 at Lapwai on 8 May 1962."
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Steep basalt slopes rise above the valley, but the sources checked record no damaging slide in the city; in the editor’s reading, hillside lots still deserve a site check."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland; no coastal exposure, although barges reach the Pacific from the Port of Lewiston through dams and locks."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "joseph-or",
+    "label": "Joseph, OR",
+    "note": "About 118 km south, at an elevation of about 1,290 m below the Wallowa Mountains: the atlas record gives an average January low of about −6 °C, 142 frost-free days and snow on the ground on about 71 days, against about −1 °C, 198 days and 6 days in Lewiston."
+   },
+   {
+    "placeId": "spokane-wa",
+    "label": "Spokane, WA",
+    "note": "About 142 km north-northwest, at an elevation of about 560 m: the atlas record gives about 170 frost-free days, snow on the ground on about 37 days and about 11 days a year above 35 °C, against 198, 6 and 32 in Lewiston."
+   },
+   {
+    "label": "Lewiston-Nez Perce County Airport",
+    "note": "About 4 km south on the Orchards plateau, at an elevation of about 438 m: its 1991–2020 normals give summer afternoons near 30 °C, winter nights near −1 °C and about 32 cm of snowfall a year, against summer afternoons near 32 °C in the valley-floor grid record for 1996–2025."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 52,
+   "microclimateUniqueness": 76,
+   "comfort": 62,
+   "resilience": 50,
+   "growability": 80,
+   "tradeoff": 46
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Lewiston",
+    "role": "hub",
+    "population": "34,203 (2020)",
+    "note": "County seat of Nez Perce County and hub of the Lewis-Clark Valley, at the Snake–Clearwater confluence; home of Lewis–Clark State College and the Port of Lewiston."
+   },
+   {
+    "name": "Lewiston Orchards",
+    "role": "town",
+    "note": "Lewiston’s southern half, on a bench at an elevation of about 425 m; named for the fruit orchards that once covered it and annexed to the city in late 1969."
+   },
+   {
+    "name": "Clarkston",
+    "role": "town",
+    "population": "7,161 (2020)",
+    "note": "Across the Snake River in Washington, about 2.4 km west-northwest; named for William Clark and first settled in 1862."
+   },
+   {
+    "name": "Asotin",
+    "role": "town",
+    "population": "1,204 (2020)",
+    "note": "About 8 km south-southwest on the Snake; county seat of Asotin County, its name from a Nez Perce term meaning “eel creek.”"
+   },
+   {
+    "name": "Lapwai",
+    "role": "tribal",
+    "population": "1,169 (2020)",
+    "note": "About 16 km east; seat of government of the Nez Perce Reservation, its name said to mean “place of the butterflies.”"
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Hike and camp at Hells Gate State Park",
+    "kind": "nature",
+    "season": "spring and autumn",
+    "note": "On Lewiston’s southern edge at the Snake River’s downstream entrance to Hells Canyon; the park’s 390 ha offer trails for hiking, mountain biking and riding, and at an elevation of 223 m it is the lowest of Idaho’s state parks."
+   },
+   {
+    "label": "Take a jet boat into Hells Canyon",
+    "kind": "water",
+    "season": "year-round",
+    "note": "Jet boat trips run from Hells Gate State Park up the Snake into North America’s deepest river gorge; tours operate year-round, while whitewater trips peak in summer."
+   },
+   {
+    "label": "Nez Perce National Historical Park visitor center at Spalding",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The park’s headquarters and visitor center stand above the Spalding site east of Lewiston, where Henry Spalding’s mission began in 1838 and the Nez Perce Agency stood from 1861 to 1904; the remodelled exhibits had their grand opening on 31 May 2024."
+   },
+   {
+    "label": "Drive the Old Spiral Highway up Lewiston Hill",
+    "kind": "vista",
+    "season": "spring and autumn",
+    "note": "Opened in 1917 with 64 curves, the former US 95 climbs about 610 m above the river to the Palouse rim; it was the main route north until 1977."
+   },
+   {
+    "label": "Dogwood Festival",
+    "kind": "seasonal",
+    "season": "spring",
+    "note": "Named for the dogwoods that bloom across town in spring, with a classic car show among its events."
+   },
+   {
+    "label": "Lewiston Roundup",
+    "kind": "culture",
+    "season": "September",
+    "note": "A rodeo in the Big 4 with Pendleton, Walla Walla and Ellensburg, and a top-50 PRCA event."
+   },
+   {
+    "label": "Taste Lewis-Clark Valley wines",
+    "kind": "food-drink",
+    "season": "summer and autumn",
+    "note": "The Lewis-Clark Valley AVA, recognised in 2016, had four wineries and about 40 ha of vines in 2025, reviving grape growing that began here in 1872."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 45,
+   "accessFriction": 42,
+   "note": "At the 2020 census Lewiston’s homeowner vacancy rate was 0.7% and its rental vacancy rate 5.0%, a tight market for buyers; the city is reached by US 12 and US 95 and by Delta Connection flights to Salt Lake City and Seattle–Tacoma, and the NPS names Spokane as the nearest Amtrak station.",
+   "sources": [
+    {
+     "label": "Wikipedia — Lewiston, Idaho (2020 census housing; transport)",
+     "url": "https://en.wikipedia.org/wiki/Lewiston,_Idaho"
+    },
+    {
+     "label": "NPS — Nez Perce National Historical Park, Directions (air, rail and bus access)",
+     "url": "https://www.nps.gov/nepe/planyourvisit/directions.htm"
+    }
+   ]
+  },
+  "relocationFit": [
+   "long growing season",
+   "mild-winter seekers",
+   "river recreation",
+   "regional hub services"
+  ],
+  "travelFit": [
+   "Hells Canyon jet boats",
+   "wine tasting",
+   "Nez Perce history",
+   "spring festivals",
+   "canyon trails"
+  ],
+  "whoWouldLove": "Gardeners and wine growers who want a long, hot season, people who like winters with little lasting snow, anglers and jet-boaters bound for Hells Canyon, and anyone wanting a regional hub’s health care, college and airport at small-city scale.",
+  "whoMightNot": "Anyone who wilts in heat, since the grid record gives about 32 days a year above 35 °C; people sensitive to wildfire smoke; and those who want green, rain-fed summers, mountain snow at the door or a large city close by.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Dry heat in summer, short mild winters and long, gentle springs and autumns between them. July afternoons average about 34 °C with barely 8 mm of rain in the month, while January nights dip only just below freezing and snow seldom lasts.",
+  "seasons": {
+   "winter": "Afternoons near 7 °C and nights near −1 °C from December to February, and snow lies on the ground on only about 6 days a year; winters here are mostly influenced by mild Pacific air. The airport station’s 1991–2020 normal is about 32 cm of snowfall a year.",
+   "spring": "Afternoons climb from about 14 °C in March to 23 °C in May, and spring is the wettest season, with about 105 mm; May is the wettest month. Dogwoods bloom across town for the Dogwood Festival, when their pink petals drift through yards and streets.",
+   "summer": "Hot and very dry: afternoons near 32 °C on average and about 34 °C in July, nights near 14 °C, and under 20 mm of rain in July and August combined. Smoke from regional wildfires can drift in, which Idaho DEQ names among the things that affect the region’s air.",
+   "autumn": "Afternoons fall from about 28 °C in September to 10 °C in November as rain returns, about 80 mm across the season. Cottonwoods release clouds of cotton-like seed through the streets, and the Lewiston Roundup rodeo is held in September."
+  },
+  "travelerFit": "Best in spring and autumn for Hells Gate trails, wine tasting, the Spalding visitor center and the Spiral Highway; summer suits jet-boat trips and river time for visitors who can handle afternoons above 30 °C.",
+  "residentFit": "Suits people who want mild winters, a long irrigated growing season and a regional hub for health care, retail and a college, and who can live with summer heat, wildfire smoke and an airport with two nonstop routes.",
+  "texture": "The low canyon that brings the long season also brings the heat: about 32 days a year top 35 °C and summer smoke drifts in from regional fires; in the editor’s reading the enclosed valley floor can also hold stale air in still winter weather. Leaving means a long drive or a Delta Connection flight to Salt Lake City or Seattle."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid estimate, not checked against a station; the grid cell is 8 m below the site.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Lewiston Nez Perce Co AP (USW00024149)",
+    "kind": "noaa",
+    "note": "Station on the plateau about 3.9 km south of town and about 210 m above it; annual precipitation 12.87 in (about 327 mm), snowfall 12.7 in (about 32 cm), June–August mean maximum 86.6 °F (about 30 °C), December–February mean minimum 30.5 °F (about −1 °C).",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00024149&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,DJF-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMAX-NORMAL,JJA-TMIN-NORMAL&includeStationName=true&includeStationLocation=1"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Idaho",
+    "kind": "usda",
+    "note": "State map image; Lewiston’s 7b is confirmed here only through secondary sources (Wikipedia, Plantmaps), since the image could not be read directly.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/ID300_HS.png"
+   },
+   {
+    "label": "Wikipedia — Lewiston, Idaho",
+    "kind": "other",
+    "note": "Geography, history, 2020 census, economy, station climate table and extremes.",
+    "url": "https://en.wikipedia.org/wiki/Lewiston,_Idaho"
+   },
+   {
+    "label": "Wikipedia — Lewis-Clark Valley AVA (summarising the TTB final rule and petition)",
+    "kind": "other",
+    "note": "Elevation limit of about 600 m, Blue Mountains rain shadow, cold-air pooling, soils, the “banana belt” nickname and wine history.",
+    "url": "https://en.wikipedia.org/wiki/Lewis-Clark_Valley_AVA"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Idaho (EPA 430-F-16-014, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf"
+   },
+   {
+    "label": "Idaho DEQ — Lewiston Regional Office, air quality",
+    "kind": "other",
+    "note": "Air quality typically good; burning, emissions, woodstove smoke and smoke from fires can affect it (read via search summary).",
+    "url": "https://www.deq.idaho.gov/?p=953"
+   },
+   {
+    "label": "Wikipedia — Lewiston Hill",
+    "kind": "other",
+    "note": "Escarpment from about 226 m at the river to about 840 m at the Palouse; Spiral Highway history.",
+    "url": "https://en.wikipedia.org/wiki/Lewiston_Hill"
+   },
+   {
+    "label": "NPS — Nez Perce National Historical Park, The Spalding Site",
+    "kind": "other",
+    "url": "https://www.nps.gov/nepe/learn/historyculture/the-spalding-site.htm"
+   },
+   {
+    "label": "NPS — Tammany Bar flood deposits (Ice Age Floods)",
+    "kind": "other",
+    "note": "Bonneville Flood gravel terraces south of Lewiston, capped by Missoula Flood sediments.",
+    "url": "https://www.nps.gov/places/tammany-bar-flood-deposits.htm"
+   },
+   {
+    "label": "Wikipedia — Hells Gate State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hells_Gate_State_Park"
+   },
+   {
+    "label": "Wikipedia — Hells Canyon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hells_Canyon"
+   },
+   {
+    "label": "Wikipedia — Nez Perce",
+    "kind": "other",
+    "note": "Nimíipuu name, the Siminekempu band and the village Simiinekem at the confluence.",
+    "url": "https://en.wikipedia.org/wiki/Nez_Perce"
+   },
+   {
+    "label": "Wikimedia Commons — Lewiston, Clarkston, Snake River, Clearwater River pano 01 (Joe Mabel, CC BY-SA 3.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Lewiston,_Clarkston,_Snake_River,_Clearwater_River_pano_01.jpg"
+   },
+   {
+    "label": "Wikipedia — Clarkston, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clarkston,_Washington"
+   },
+   {
+    "label": "Wikipedia — Asotin, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Asotin,_Washington"
+   },
+   {
+    "label": "Wikipedia — Lapwai, Idaho",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lapwai,_Idaho"
+   },
+   {
+    "label": "Wikipedia — Lower Granite Lock and Dam",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lower_Granite_Lock_and_Dam"
+   },
+   {
+    "label": "NPS — Nez Perce National Historical Park to Celebrate New Exhibits",
+    "kind": "other",
+    "url": "https://www.nps.gov/nepe/learn/news/nez-perce-national-historical-park-to-celebrate-new-exhibits.htm"
+   },
+   {
+    "label": "NPS — Nez Perce National Historical Park, Directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/nepe/planyourvisit/directions.htm"
+   },
+   {
+    "label": "Idaho Geological Survey — Digital Web Map 9 (Lewiston basin; read via search summary)",
+    "kind": "other",
+    "url": "https://idahogeology.org/pub/Digital_Data/Digital_Web_Maps/DWM-9-M.pdf"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Tammany (read via search summary)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TAMMANY.html"
+   },
+   {
+    "label": "University of Idaho Extension — Tree Fruits (read via search summary)",
+    "kind": "other",
+    "url": "https://uidaho.edu/extension/landscapes/edible/tree-fruit"
+   },
+   {
+    "label": "University of Idaho Extension — BUL 867, Growing Tree Fruits in Short-Season Gardens (read via search summary)",
+    "kind": "other",
+    "url": "https://www.uidaho.edu/extension/publications/publication-detail?id=bul0867"
+   },
+   {
+    "label": "Journal of the American Pomological Society — review of peach breeding in North America (read via search summary)",
+    "kind": "other",
+    "url": "https://journal.americanpomological.org/index.php/jofaps/article/download/1554/1558/3467"
+   },
+   {
+    "label": "KREM — Express Fire near Lewiston, July 2022 (read via search summary)",
+    "kind": "other",
+    "url": "https://krem.com/article/news/local/wildfire/wildfire-lewiston-express-fire/293-1a0f83d0-e4b1-4cc5-8f4a-9fec9c489ec9"
+   },
+   {
+    "label": "Idaho Department of Lands — Wildfire Alert: Hatwai Fire, 31 May 2025 (read via search summary)",
+    "kind": "other",
+    "url": "https://content.govdelivery.com/accounts/IDLANDS/bulletins/3e3062a"
+   },
+   {
+    "label": "Idaho Legislature — Snake River dam update, 25 October 2023 (read via search summary)",
+    "kind": "other",
+    "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2023/interim/231025_cof_07_JOHNSON_snakeriverdamupdate.pdf"
+   },
+   {
+    "label": "U.S. Army Corps of Engineers — Lower Snake River Dredged Material Management Plan (archived; read via search summary)",
+    "kind": "other",
+    "url": "https://webarchive.library.unt.edu/eot2008/20090109013827/http://www.nww.usace.army.mil/dmmp/mainrpt.pdf"
+   },
+   {
+    "label": "Boise State Public Radio — Barges running aground at Lewiston as dredging controversy drags on, 25 November 2014 (read via search summary)",
+    "kind": "other",
+    "url": "https://www.boisestatepublicradio.org/environment/2014-11-25/barges-running-aground-at-lewiston-as-dredging-controversy-drags-on"
+   },
+   {
+    "label": "Plantmaps — Lewiston, Idaho climate data (2023 hardiness zone; read via search summary)",
+    "kind": "other",
+    "url": "https://plantmaps.com/en/clim/f/us/idaho/lewiston/climate-data"
+   }
+  ],
+  "confidenceNotes": "Climate figures are a Daymet V4 R1 1 km grid estimate for 1996–2025, not checked against a station: no long-record station lies within 15 km and 100 m of Lewiston’s elevation, and the grid cell is 8 m below the site. The airport station (USW00024149), about 4 km south, sits on the plateau about 210 m above the town, so it cannot check the valley-floor grid. The hardiness zone is 7b on the 2023 USDA map by two secondary sources; Wikipedia notes pockets of 8a. The mechanism behind the valley’s warmth is partly inferred from terrain; soil pH, water holding, risk levels and scores are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA reports that most of Idaho has warmed about 0.5–1 °C over the past century, with snowpack melting earlier and summer stream flow declining. By mid-century it expects warmer streams, more wildfire and less water for irrigation; summer flow in some streams may be half of today’s. The valley’s grid record already has summer afternoons about 0.5 °C warmer for 1996–2025 than for 1991–2020.",
+   "outlook2100": "Later in the century EPA expects the area burned by Northwest forest fires in an average year to more than double, which in the editor’s reading would mean more smoky summers in the valley. Warmer, lower rivers would threaten salmon and steelhead, central to the Nez Perce Tribe’s fisheries. No downscaled projection for Lewiston is included here.",
+   "keyShifts": [
+    {
+     "variable": "Summer heat",
+     "direction": "up",
+     "note": "Most of Idaho warmed about 0.5–1 °C in the last century; the grid’s summer afternoons are about 0.5 °C warmer than in 1991–2020."
+    },
+    {
+     "variable": "Area burned and smoke",
+     "direction": "up",
+     "note": "EPA expects the average area burned by Northwest forest fires to more than double by the end of the century."
+    },
+    {
+     "variable": "Summer river flow",
+     "direction": "down",
+     "note": "Earlier snowmelt lowers summer flow; some Idaho streams may carry half as much by mid-century."
+    },
+    {
+     "variable": "River temperature",
+     "direction": "up",
+     "note": "Warmer water and lower flows would threaten salmon, steelhead and trout."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading, the valley’s warmth comes from its depth below the plateaus, which warming cannot remove, so the long season should persist; the costs grow instead through heat, smoke and stress on the rivers’ fish."
+  },
+  "deepSections": [
+   {
+    "id": "lowest-ground-in-idaho",
+    "title": "Lowest ground in Idaho",
+    "paragraphs": [
+     "The lowest point in Idaho lies on the Snake River in Lewiston, where the Clearwater joins it and the combined river turns west into Washington. Since Lower Granite Dam was completed downstream in 1975, its reservoir has reached the city and typically stands at an elevation of about 226 m, about 9 m higher than the free-flowing river once ran. Downtown sits only a little above the water, behind levees.",
+     "Around that low point the ground climbs fast. North of the confluence Lewiston Hill, also called the Clearwater Escarpment, rises about 610 m to the edge of the Palouse wheat country. South of downtown the city climbs onto the Orchards bench at about 425 m, where the airport stands. The Idaho Geological Survey describes the setting as the Lewiston basin, a crustal depression in which Columbia River basalt flows were folded and faulted.",
+     "The floor of the basin was shaped by floods. South of Lewiston, at Tammany Bar, coarse gravel terraces were laid down by the Bonneville Flood roughly 18,500–17,400 years ago and are capped by rhythmic layers of sand and silt from the Missoula Floods. Private quarries now work the gravel, and well-drained terrace soils such as the Tammany series formed in river alluvium."
+    ]
+   },
+   {
+    "id": "why-the-valley-runs-warm",
+    "title": "Why the valley runs warm",
+    "paragraphs": [
+     "The clearest description of the valley’s climate comes from wine growers. Their petition for the Lewis-Clark Valley viticultural area, recognised in 2016, argued that land below about 600 m in these canyons is warm enough to ripen European wine grapes, while the plateaus and mountains around it are generally too cold and can suffer winter freezes hard enough to kill dormant vines. The same warmth gave the region its nickname, the banana belt of the Pacific Northwest.",
+     "The wine-region sources give three reasons: the canyons are low, which the federal rule says makes them generally warmer than the surrounding regions; they lie in the rain shadow of the Blue Mountains, a point Wikipedia credits to the regional wine alliance; and they have almost no broad floodplains where cold air would pool on clear nights. None of these effects has been measured at Lewiston itself, and in the editor’s reading the low floor may still hold cold, still air on some winter nights.",
+     "The nearest long record, at the airport on the Orchards plateau about 4 km south and about 210 m higher, gives 1991–2020 normals of summer afternoons near 30 °C and winter nights near −1 °C, against about 32 °C and −1 °C in the grid record for the valley floor for 1996–2025. The periods and sites differ, so the comparison is suggestive only: a hotter floor in summer with similar winter nights fits the canyon’s depth, and in the editor’s reading may also reflect cold air settling on winter nights."
+    ]
+   },
+   {
+    "id": "idahos-only-seaport",
+    "title": "Idaho’s only seaport",
+    "paragraphs": [
+     "Dams and locks on the Snake and Columbia let barges reach Lewiston from the Pacific, and the Port of Lewiston, Idaho’s only seaport, is the farthest inland port linked to the ocean. The first barge left for Portland loaded with wheat on 9 August 1975, the year Lower Granite Dam was finished. About a tenth of United States wheat exports pass through the port, along with legumes, fuel, paper and lumber.",
+     "The reservoir that made the port also collects sediment. Material carried down the Snake and Clearwater settles in Lower Granite reservoir at Lewiston, and the Army Corps of Engineers has relied on dredging to restore flow capacity at the city’s levees. Dredging remains contested: the Corps and port officials have called it urgent, while critics argue it harms salmon and other fish, and some would rather see the lower Snake dams breached."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "history": [
+   "The confluence lies in the homeland of the Nimíipuu, the people known in English as the Nez Perce; their name means “we, the people.” A band called the Siminekempu had its village, Shimínĕkĕm, “the confluence,” where Lewiston now stands, and other bands fished and camped along the Snake and Clearwater, among them the Hasotino at Asotin Creek. Meriwether Lewis camped at the site in October 1805, and the expedition passed back through in early May 1806.",
+   "In August 1860 Elias D. Pierce found gold on the Nez Perce reservation, and thousands of prospectors trespassed after him. Lewiston began in 1861 as an illegal camp on Nez Perce land, supplied by steamboats of the Oregon Steam Navigation Company. Washington Territory annexed the area that December, and an 1863 treaty, called the “Thief Treaty” among the Nimíipuu, cut them off from most of their horticultural sites on the Camas Prairie. Lewiston became the first capital of Idaho Territory in March 1863, until the legislature voted in December 1864 to move it to Boise.",
+   "Lewiston had 34,203 people in 2020 and anchors a two-state metropolitan area with Clarkston, across the Snake in Washington. The Nez Perce Tribe governs its reservation from Lapwai, east of the city, and runs salmon hatchery programmes, a casino east of Lewiston and other enterprises; it reports more than 3,500 members. Lewis–Clark State College, the Lewiston Morning Tribune, founded in 1892, and the ammunition makers CCI and Speer give the city an economy beyond its mill."
+  ],
+  "deepTitle": "Gold, grain, grapes",
+  "deep": [
+   "Grapes came early. European wine grapes were first grown in the Northwest here in 1872, and by 1908 valley growers cultivated about 40 varieties, including Petit Verdot and Cabernet Franc. Two years later Lewiston ratified a local ban on alcohol; most of the wine became vinegar and viticulture all but vanished, leaving abandoned vineyards across the region. Replanting began in the early 2000s, and the Lewis-Clark Valley AVA was established on 20 April 2016.",
+   "The bench south of downtown took its name from fruit. The Lewiston Orchards farming development covered about 3,600 ha and stayed outside the city until its annexation in late 1969, which nearly doubled Lewiston’s population and area. Little of the land is orchard today, though fruit trees grow in many backyards.",
+   "Industry followed the rivers. A pulp and paper mill, reported as PFI’s when it started production at the end of 1950, is now run by Clearwater Paper, the largest manufacturing employer. The Lewis-Clark Broncs played professional baseball here from 1952 to 1974, and Reggie Jackson played twelve games for them in 1966; Lewis–Clark State College’s Harris Field now hosts the NAIA World Series each May.",
+   "Getting out of the canyon shaped the town. The Spiral Highway opened in 1917 with 64 curves up Lewiston Hill and was the main route north for sixty years; its singer-songwriter later said the 1950s song “Hot Rod Lincoln” was inspired by a race on that hill. A straighter multi-lane grade replaced it in 1977."
+  ],
+  "why": "Lewiston grew where two large rivers meet on the lowest, warmest ground in the region. It began in 1861 as an illegal camp on sovereign Nez Perce territory, reached by steamboats carrying prospectors toward gold found near Pierce. The confluence made it a river town, briefly a territorial capital, and later a grain port once dams turned the lower Snake into a chain of reservoirs. The mild climate of the low canyons drew fruit growers and, from 1872, wine grapes, and the Orchards bench above town is named for them. The same low ground now gathers summer heat and, at times, smoke."
+ },
+ "hero": {
+  "file": "Lewiston, Clarkston, Snake River, Clearwater River pano 01.jpg",
+  "alt": "Panoramic view of Lewiston, Idaho, Clarkston, Washington, and the Snake and Clearwater rivers from a viewpoint on U.S. Route 95 north of Lewiston, September 2014"
+ },
+ "verification": {
+  "checkedOn": "2026-12-09",
+  "claims": [
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 7 °C, nights near −1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal winter meanHighC 6.8, meanLowC −1 (Daymet V4 R1, 1996–2025)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 32 °C, July about 34 °C, nights near 14 °C, under 20 mm in July–August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 31.8, meanLowC 13.7; July high 34.3; July 7.5 mm, August 10.1 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Spring highs 14 °C (March) to 23 °C (May); about 105 mm; May wettest",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "March high 13.5, May high 23.2; spring precipMm 103.8; May 38.3 mm is the wettest month",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Highs fall from about 28 °C in September to 10 °C in November; about 80 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "September high 27.5, November high 10.3; autumn precipMm 79",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 70 frost nights, snow on the ground about 6 days, roughly 320 mm, 32 days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 70.9; snowpackDays 6.1; annual precipMm 321.7; daysAbove35C 32.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BSk",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual 321.7 mm below dry threshold about 387 mm for mean about 12.4 °C; above half of it; mean under 18 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Coldest night of an average year fits zone 7b",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC −13.9, within zone 7b’s −15 to −12.2 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Longest dry spell averages about 45 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longestDrySpellDays 44.5 (Daymet 1996–2025 mean)",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer afternoons about 0.5 °C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC is 0.5 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Lewiston is in USDA zone 7b with some pockets of 8a",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "The plant hardiness zone of Lewiston is 7b with some pockets of 8a.",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Lewiston is 7b on the 2023 map (second source)",
+    "verdict": "supported",
+    "sourceUrl": "https://plantmaps.com/en/clim/f/us/idaho/lewiston/climate-data",
+    "quote": "Lewiston is located in USDA Plant Hardiness Zone 7b (5°F to 10°F) [2023 map]",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Airport 1991–2020: summer afternoons near 30 °C, winter nights near −1 °C, about 32 cm snowfall; about 438 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00024149&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,DJF-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMAX-NORMAL,JJA-TMIN-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "LEWISTON NEZ PERCE CO AP … 437.7 … ANN-SNOW 12.7, DJF-TMIN 30.5, JJA-TMAX 86.6 (°F, in)",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 227 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "Elevation 745 ft (227 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Lowest point in Idaho at the Snake–Clearwater confluence in Lewiston",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "The lowest point in the state of Idaho is located on the Snake River in Lewiston, where it meets the Clearwater",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "The Orchards sit at about 425 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "The heavily residential southern half of the city is referred to as “The Orchards” … at about 1,400 ft (425 m)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "River about 226 m, 9 m lower before Lower Granite Dam",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "the river, about 741 ft (226 m), which was thirty feet (9 m) lower prior to the completion of the Lower Granite Dam",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 34,203 (2020); county seat of Nez Perce County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "Lewiston is a city in and the county seat of Nez Perce County … As of the 2020 census … 34,203",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Orchards annexed in late 1969; 9,000-acre development; fruit trees in backyards",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "annexed in late 1969, which nearly doubled the city's population … The original farming development took up 9,000 acres",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Homeowner vacancy 0.7%, rental vacancy 5.0% (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "The homeowner vacancy rate was 0.7% and the rental vacancy rate was 5.0%.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "US 12 and US 95 serve the city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "Lewiston is bisected by U.S. Route 12 … An interchange with U.S. Route 95 in northeastern Lewiston",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Delta Connection to Salt Lake City and Seattle–Tacoma",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "Nonstop scheduled passenger airline service to Salt Lake City and Seattle–Tacoma is provided by Delta Connection",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winters mostly influenced by mild Pacific air",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "semi-arid climate (Köppen BSk) with occasionally cold, but short winters, mostly influenced by mild Pacific air",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "38 °C on about 8 afternoons; record 47 °C on 27 July 1939 (extremes 1881–present)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "the temperature reaches 100 °F (38 °C) on 7.7 afternoons … 117 °F (47 °C) on July 27, 1939",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Record low −31 °C on 13 December 1919",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "Extreme temperatures range from −23 °F (−31 °C) on December 13, 1919",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Three tornadoes since 1950; F2 at Lapwai on 8 May 1962",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "only three tornadoes being reported in Nez Perce County since 1950, and the only significant tornado was an F2 in Lapwai on May 8, 1962",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Idaho’s only seaport, farthest inland port linked to the Pacific",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "The Port of Lewiston is Idaho's only seaport, and is the farthest inland port linked to the Pacific Ocean.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "First wheat barge to Portland on 9 August 1975; about a tenth of US wheat exports",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "About ten percent of the United States' wheat exports transits through the port. The first barge went to Portland … August 9, 1975.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Pierce found gold August 1860; illegal camp 1861; OSN Company steamboats",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "In August 1860, Elias D. Pierce snuck onto the Nez Perce reservation … the illegal white encampment of Lewiston was founded in 1861",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Washington Territory annexed in December 1861; first capital March 1863; move voted 7 December 1864",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "a resolution to move the capital south to Boise was passed by the Idaho Territorial Legislature on December 7, 1864",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Meriwether Lewis camped at the site in October 1805",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "named after Meriwether Lewis, who camped at the site in October 1805",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Morning Tribune founded 1892; CCI and Speer headquartered in Lewiston",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "It was founded in 1892 … Ammunition makers CCI and Speer Bullet … are headquartered in Lewiston.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Clearwater Paper largest manufacturing employer; mill began in late 1950 (PFI)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "Clearwater Paper is the largest employer in the manufacturing sector; its pulp and paper mill began operations in late 1950.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Broncs 1952–1974; Reggie Jackson twelve games in 1966; NAIA World Series at Harris Field",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "Mr. October played twelve games for Lewiston at age 20 in 1966",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Dogwood Festival named for dogwoods; pink blossoms; collectible car show",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "named for the abundant dogwood trees … these pink blossoms blow through yards and streets … a show and shine for collectible cars",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Lewiston Round Up in September; Big 4 with Pendleton, Walla Walla, Ellensburg; top 50 PRCA",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "the Lewiston Round Up rodeo in September. The Lewiston Round Up is a member of the Big 4 … and a top 50 PRCA rodeo",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Cottonwoods release clouds of cotton-like seed in autumn",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+    "quote": "During the fall, a number of cottonwood trees release cotton-like clouds of seeds that blow through the air and streets",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Nickname “banana belt” for the Lewis-Clark Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewis-Clark_Valley_AVA",
+    "quote": "The warm temperatures of the AVA have earned the region the nickname “banana belt of the Pacific Northwest.”",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Lower elevations make the valley generally warmer; rain shadow of Blue Mountains; almost no broad floodplains",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewis-Clark_Valley_AVA",
+    "quote": "Due to its lower elevations, the climate of the Lewis-Clark Valley is generally warmer than that of the surrounding regions",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Above about 600 m too cold for reliable ripening; freezes can kill dormant vines",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewis-Clark_Valley_AVA",
+    "quote": "elevations above 1,969 feet (600 m) are generally too cold to support reliable ripening … winter freezes can be hard enough to kill dormant vines",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Vinifera from 1872; 40 varieties by 1908; ban two years later; AVA 20 April 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewis-Clark_Valley_AVA",
+    "quote": "In 1872, vinifera growing in the Northwest originated in the Lewis-Clark Valley. By 1908, 40 varieties of grapes were being cultivated",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Four wineries and about 40 ha of vines in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewis-Clark_Valley_AVA",
+    "quote": "as of 2025, includes four wineries, eight grape growers and 100 acres of wine grapes",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Low shrubs and perennial grasses; Palouse mostly wheat; conifers east, south and west",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewis-Clark_Valley_AVA",
+    "quote": "Low shrubs and perennial grasses that have deep masses of fine roots constitute the native vegetation of the Lewis-Clark Valley.",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Loess, Mollisols formed under native grasses",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewis-Clark_Valley_AVA",
+    "quote": "loess, wind-deposited, nutrient-rich silt, mollisols",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Lewiston Hill rises about 610 m from 226 m to about 840 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston_Hill",
+    "quote": "approximate elevation of 2,756 feet (840 m) … typical surface elevation is 741 feet (226 m), yielding a vertical drop of 2,015 feet (614 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Spiral Highway opened 1917, 64 curves, climbs about 610 m, main route north until 1977",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston_Hill",
+    "quote": "climbs two thousand feet (610 m) … (64 curves) that was opened in 1917. It was the primary route north for sixty years",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "“Hot Rod Lincoln” inspired by Lewiston Hill race; new grade built 1975–1977",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston_Hill",
+    "quote": "Ryan claimed at later performances that he was inspired by Lewiston Hill. … Constructed from 1975 to 1977",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Hells Gate SP on southern edge; 390 ha; lowest Idaho state park at 223 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hells_Gate_State_Park",
+    "quote": "The park's 960 acres (390 ha) offer trails … lowest elevation of any Idaho state park, at 733 feet (223 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Hells Canyon North America’s deepest river gorge; tours year-round, whitewater peaks in summer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hells_Canyon",
+    "quote": "Hells Canyon offers tours year round, while most of the whitewater activities peak in summer months.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Nimíipuu “we, the people”; Siminekempu village Shimínĕkĕm at Lewiston; Hasotino at Asotin Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nez_Perce",
+    "quote": "the Siminekempu (Shimínĕkĕmpu) Band (their village Shimínĕkĕm – “confluence”, was located in the area of present-day Lewiston)",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1863 “Thief Treaty” cut the Nez Perce off from Camas Prairie horticultural sites",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nez_Perce",
+    "quote": "Cut off from most of their horticultural sites throughout the Camas Prairie by an 1863 treaty (subsequently known as the “Thief Treaty”",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Tribe governs from Lapwai; casino east of Lewiston; more than 3,500 members",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nez_Perce",
+    "quote": "The Tribe owns and operates two casinos along the Clearwater River (in Kamiah and east of Lewiston) … more than 3,500 members in 2021",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Clarkston 7,161 (2020), named for William Clark, settled 1862; 2.4 km west-northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clarkston,_Washington",
+    "quote": "The population was 7,161 at the 2020 census … Clarkston was first settled in 1862 … a reference to William Clark",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "The expedition returned in early May 1806",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clarkston,_Washington",
+    "quote": "Eastbound, they returned to the area in early May 1806.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Asotin 1,204 (2020), county seat, “eel creek”; 8 km south-southwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asotin,_Washington",
+    "quote": "county seat of Asotin County … 1,204 at the 2020 census … a Nez Perce language term meaning “eel creek.”",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Lapwai 1,169 (2020), seat of Nez Perce Reservation government, “place of the butterflies”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lapwai,_Idaho",
+    "quote": "As of the 2020 census, Lapwai had a population of 1,169. It is the seat of government of the Nez Perce Indian Reservation.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "Lower Granite Dam completed 1975; lake reaches Lewiston",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lower_Granite_Lock_and_Dam",
+    "quote": "the main structure and three generators were completed in 1975 … Lower Granite Lake extends 39 miles (63 km) east to the confluence",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Spalding mission 1838; Agency 1861–1904; site below the visitor center",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/nepe/learn/historyculture/the-spalding-site.htm",
+    "quote": "Beginning in 1838, the Rev. Henry Spalding established his mission here … The Nez Perce Indian Agency moved to this location in 1861 and remained until 1904.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Grand opening of remodelled exhibits 31 May 2024; visitor center east of Lewiston",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/nepe/learn/news/nez-perce-national-historical-park-to-celebrate-new-exhibits.htm",
+    "quote": "grand opening of its newly remodeled Spalding Visitor Center on Friday May 31, 2024 … located 12 miles east of Lewiston",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Nearest Amtrak station in Spokane",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/nepe/planyourvisit/directions.htm",
+    "quote": "There is no direct rail service to any of the park's sites. The closest Amtrak rail stations are in Spokane, Washington",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "claim": "Tammany Bar Bonneville Flood gravels 18,500–17,400 years ago, capped by Missoula Flood rhythmites; quarries",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/tammany-bar-flood-deposits.htm",
+    "quote": "private gravel quarries in coarse gravel terraces, which were formed by the Bonneville Flood … Capping the gravels are rhythmites of sand and silt",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Most of Idaho warmed 0.5–1 °C; summer flow may be half by mid-century; less irrigation water",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf",
+    "quote": "most of the state has warmed one to two degrees (F) … flow of water during summer may be 50 percent less by mid-century",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Nearly 1% of Idaho burned per year since 1984",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf",
+    "quote": "On average, nearly 1 percent of the land in Idaho has burned per year since 1984",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Area burned by Northwest forest fires likely to more than double; salmon and steelhead threatened",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf",
+    "quote": "likely to more than double the area in the Northwest burned by forest fires during an average year by the end of the 21st century",
+    "via": "page"
+   },
+   {
+    "field": "hero.file",
+    "claim": "Panorama of Lewiston, Clarkston and both rivers from US 95 north of Lewiston, 22 September 2014; CC BY-SA 3.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lewiston,_Clarkston,_Snake_River,_Clearwater_River_pano_01.jpg",
+    "quote": "Panoramic view of Lewiston, Idaho, Clarkston, Washington, Snake River, & Clearwater River seen from viewpoint on U.S. Route 95 north of Lewiston",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Express Fire near Clearwater River Casino, July 2022, 1,200–2,000 acres, evacuations",
+    "verdict": "supported",
+    "sourceUrl": "https://krem.com/article/news/local/wildfire/wildfire-lewiston-express-fire/293-1a0f83d0-e4b1-4cc5-8f4a-9fec9c489ec9",
+    "quote": "the fire has burned at least 1,200 acres … about 2,000 acres; casino and residential areas evacuated",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Hatwai Fire 31 May 2025, about 250 acres, one structure burned",
+    "verdict": "supported",
+    "sourceUrl": "https://content.govdelivery.com/accounts/IDLANDS/bulletins/3e3062a",
+    "quote": "Wildfire Alert: Hatwai Fire – Current as of 8:45 PM PT on 5/31/2025 … one structure has burned",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "About 8 miles of Lewiston levee credited with avoided flood damage",
+    "verdict": "supported",
+    "sourceUrl": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2023/interim/231025_cof_07_JOHNSON_snakeriverdamupdate.pdf",
+    "quote": "about 8 miles of levee that prevented roughly $39.3 million in flood damage",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Dredging restores flow capacity at Lewiston levees",
+    "verdict": "supported",
+    "sourceUrl": "https://webarchive.library.unt.edu/eot2008/20090109013827/http://www.nww.usace.army.mil/dmmp/mainrpt.pdf",
+    "quote": "dredging is the preferred method for restoring flow capacity",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Corps and port call dredging urgent; critics cite fish harm, some want dams breached",
+    "verdict": "supported",
+    "sourceUrl": "https://www.boisestatepublicradio.org/environment/2014-11-25/barges-running-aground-at-lewiston-as-dredging-controversy-drags-on",
+    "quote": "The Army Corps and port officials describe dredging as urgent … Some critics want the dams breached.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Lewiston region air typically good; burning, emissions, woodstove and fire smoke can affect it",
+    "verdict": "supported",
+    "sourceUrl": "https://www.deq.idaho.gov/?p=953",
+    "quote": "Air quality in the Lewiston region is typically good, although seasonal burning activities, vehicle emissions, industrial emissions, woodstove smoke, and smoke from fires can impact air quality.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Lewiston basin a crustal depression with deformed Columbia River basalt",
+    "verdict": "supported",
+    "sourceUrl": "https://idahogeology.org/pub/Digital_Data/Digital_Web_Maps/DWM-9-M.pdf",
+    "quote": "dominated by the Lewiston basin, a crustal depression between the Northern Rocky Mountains, the Blue Mountains, and the Palouse",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Tammany: very deep, well drained, dissected terraces, alluvium; type location 1 mile north of Lewiston; pH 8.0",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TAMMANY.html",
+    "quote": "very deep and well drained … dissected terraces … about 1 mile north of Lewiston … moderately alkaline (pH 8.0)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Apricots survive most places in Idaho and do best without late frosts; figs only in warmest zones",
+    "verdict": "supported",
+    "sourceUrl": "https://uidaho.edu/extension/landscapes/edible/tree-fruit",
+    "quote": "Apricots can survive most places in Idaho … will only survive in the warmest zones of Idaho",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Apples, apricots, cherries, pears and plums can be grown in short-season zones",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uidaho.edu/extension/publications/publication-detail?id=bul0867",
+    "quote": "many varieties of these five fruits that can be grown successfully in short-season zones",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "claim": "Peach the least cold-hardy commercial stone fruit",
+    "verdict": "supported",
+    "sourceUrl": "https://journal.americanpomological.org/index.php/jofaps/article/download/1554/1558/3467",
+    "quote": "the peach is the least cold hardy of the stone fruits grown commercially in North America",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.biome",
+    "was": "low shrubs and perennial bunchgrasses",
+    "now": "low shrubs and perennial grasses",
+    "why": "AVA source describes “low shrubs and perennial grasses”; bunchgrass not stated"
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "the valley’s warmth earned it the nickname “banana belt.”",
+    "now": "Lewiston holds Idaho’s lowest point, where the Snake meets the Clearwater about 610 m below the Palouse rim; these warm, low canyons earned the valley its “banana belt” nickname.",
+    "why": "The nickname belongs to the Lewis-Clark Valley wine region, not the town alone"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "summer wildfire smoke and winter inversions that the state’s air agency watches",
+    "now": "smoke from regional fires can dull summer skies",
+    "why": "Idaho DEQ’s Lewiston page names smoke from fires among things affecting air quality but does not mention inversions there"
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "The petition … adds a rain shadow …; the town’s own weather stations closed in the 1950s",
+    "now": "Wine-region sources add a rain shadow …; the long-record weather station sits on the plateau, about 210 m above downtown",
+    "why": "Wikipedia attributes the rain-shadow claim to the Lewis Clark Valley Wine Alliance, not the petition; the 1950s station closure could not be confirmed; the warmth-from-elevation statement is the rule’s own, so it is now attributed"
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "very deep loamy alluvium over granitic gravel on the dissected river terraces",
+    "now": "very deep, well-drained soils formed in alluvium on the dissected river terraces",
+    "why": "Granitic gravel substratum not confirmed from a readable source"
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "type location … at elevations of about 230–365 m; typical profile reads pH 7.2 and 8.0",
+    "now": "type location about 1.6 km north of Lewiston; moderately alkaline typical profile (pH 8.0); range and water holding are editor’s estimates",
+    "why": "Elevation range and the pH 7.2 reading were not confirmed"
+   },
+   {
+    "field": "place.growability.growsWell[0]",
+    "was": "which the Lewis-Clark Valley petition names among the varieties the warm canyons ripen",
+    "now": "which the Lewis-Clark Valley wine-region rule names among the varieties its warm canyons suit",
+    "why": "Source attributes this to the final rule’s climate section"
+   },
+   {
+    "field": "place.growability.growsWell[1]",
+    "was": "on bench sites below about 600 m",
+    "now": "on sites below about 600 m",
+    "why": "“Bench sites” is not in the source"
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "was": "among the least cold-hardy stone fruits in extension guidance",
+    "now": "which a review of North American peach breeding calls the least cold-hardy of the commercial stone fruits",
+    "why": "Source found is a pomology journal review, not extension guidance"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "zone 7b, the warmest zone on Idaho’s state map",
+    "now": "zone 7b, and Wikipedia notes some pockets of 8a",
+    "why": "Wikipedia reports pockets of 8a and the AVA page a 6b–8a range, so “warmest zone on the state map” is not supported"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "burned about 800 ha and forced evacuations; in late May 2025 the Hatwai Fire … destroyed a structure",
+    "now": "burned roughly 500–800 ha by news reports and forced overnight evacuations; on 31 May 2025 the Hatwai Fire, about 100 ha, burned one structure",
+    "why": "News reports gave 1,200–2,000 acres for the Express Fire; IDL gave about 250 acres and one structure for the Hatwai Fire"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "EPA expects earlier snowmelt to cut summer flow, by as much as half",
+    "now": "EPA says earlier snowmelt may cut summer flow in some Idaho streams by half",
+    "why": "EPA wording is “may be 50 percent less”"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "In the station record, from the airport about 210 m higher, … record high 47 °C",
+    "now": "airport normals give 38 °C on about 8 afternoons; the threaded Lewiston record since 1881 peaks at 47 °C",
+    "why": "The extremes are a threaded record from 1881, not airport readings alone"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "the station record’s lowest reading",
+    "now": "the threaded Lewiston record since 1881 has a lowest reading",
+    "why": "Same reason as extremeHeat"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Idaho DEQ says the Lewiston region gets wildfire smoke and ozone in summer and temperature inversions in winter",
+    "now": "Idaho DEQ says air in the Lewiston region is typically good, but … smoke from fires can affect it",
+    "why": "DEQ’s inversion/ozone wording names other regions, not Lewiston"
+   },
+   {
+    "field": "place.nearbyContrasts[2].label",
+    "was": "Lewiston–Nez Perce County Airport",
+    "now": "Lewiston-Nez Perce County Airport",
+    "why": "With the en dash the bearing checker read the label as Lewiston itself (0 km); the hyphenated form resolves to the airport article (3.9 km at 175°)"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "about 390 ha of trails",
+    "now": "the park’s 390 ha offer trails",
+    "why": "The 390 ha is the park’s area, not trail area"
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "headquarters and museum …; the remodelled visitor center reopened on 31 May 2024",
+    "now": "headquarters and visitor center …; the remodelled exhibits had their grand opening on 31 May 2024",
+    "why": "NPS describes a grand opening of new exhibits, not a reopening; it calls the building a visitor center"
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "people sensitive to wildfire smoke or winter inversions",
+    "now": "people sensitive to wildfire smoke",
+    "why": "No source found for winter inversions at Lewiston"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Idaho’s air agency notes that summer also brings ozone and drifting wildfire smoke to the region.",
+    "now": "Smoke from regional wildfires can drift in, which Idaho DEQ names among the things that affect the region’s air.",
+    "why": "DEQ’s summer ozone statement names other regions"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "fills a September weekend",
+    "now": "is held in September",
+    "why": "Source gives the month only"
+   },
+   {
+    "field": "experience.residentFit / experience.texture",
+    "was": "winter inversions (as a stated fact)",
+    "now": "removed from residentFit; stated as the editor’s reading in texture",
+    "why": "No source ties winter inversions to Lewiston"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The town’s own stations closed in the 1950s; hardiness zone read from the 2023 USDA Idaho map",
+    "now": "closure claim dropped; zone 7b by two secondary sources with pockets of 8a",
+    "why": "Station closure unconfirmed; the USDA map image could not be read directly"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "Those terraces carry the well-drained Tammany soils and today’s gravel quarries.",
+    "now": "Private quarries now work the gravel, and well-drained terrace soils such as the Tammany series formed in river alluvium.",
+    "why": "No source places Tammany series soils on the Tammany Bar flood terraces specifically"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "The petition gives three reasons …; Idaho’s air agency notes that winter inversions do settle over the region.",
+    "now": "The wine-region sources give three reasons … (rain shadow credited to the wine alliance); winter cold-air holding stated as the editor’s reading",
+    "why": "Attribution corrected; DEQ inversion statement not found for Lewiston"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "rather than raising them, as residents asked …; critics favour breaching the lower Snake dams to help salmon",
+    "now": "relied on dredging to restore flow capacity …; critics argue it harms salmon and other fish, and some would rather see the dams breached",
+    "why": "Residents’ request about levees not confirmed; critics’ position restated as reported"
+   },
+   {
+    "field": "history.history[0]",
+    "was": "Simiinekem",
+    "now": "Shimínĕkĕm",
+    "why": "The Nez Perce article gives the Siminekempu band’s village as Shimínĕkĕm"
+   },
+   {
+    "field": "place.drivers",
+    "was": "elevation-lapse-rate, rain-shadow, inversion",
+    "now": "elevation-lapse-rate, rain-shadow",
+    "why": "Owner decision on the checker's flag (round 16): no source ties winter inversions to Lewiston, and the wine-region rule says the canyons have almost no floodplains where cold air could pool; the prose already calls cold air on the valley floor the editor's reading."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "The Corps did not raise the levees “as residents asked”",
+    "why": "No readable source confirms residents asked; one search summary says levee raising remains among the Corps’ tools"
+   },
+   {
+    "field": "growability.homeGarden",
+    "claim": "7b is the warmest zone on Idaho’s state map",
+    "why": "Wikipedia reports pockets of 8a in Lewiston"
+   },
+   {
+    "field": "whyDistinct / confidenceNotes",
+    "claim": "The town’s own weather stations closed in the 1950s",
+    "why": "No source found"
+   },
+   {
+    "field": "risks.smoke / seasons.summer / summaryImmersive",
+    "claim": "Idaho DEQ notes summer ozone and winter inversions in the Lewiston region",
+    "why": "DEQ’s wording on inversions and ozone names other regions; its Lewiston page does not"
+   }
+  ]
+ }
+}

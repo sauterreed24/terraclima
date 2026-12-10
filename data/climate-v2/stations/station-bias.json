@@ -2415,6 +2415,92 @@
     1.2
    ],
    "precipRatio": 1.23
+  },
+  "phantom-ranch-az": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "USC00026471",
+    "name": "PHANTOM RCH",
+    "lat": 36.1067,
+    "lon": -112.0947,
+    "elevationM": 771.1,
+    "distanceKm": 0.1,
+    "elevationDeltaM": -4,
+    "usableYears": 33
+   },
+   "reason": "Phantom Ranch's own cooperative station, 0.1 km away at the same elevation with 33 overlapping years. The grid cell averages about 195 m higher on the canyon walls, so the grid runs 1.5–3 °C cool and about 16% wet against the station; temperature and precipitation are both corrected (rain ×0.86 on matched days; the station's complete years since 1996 average about 225 mm) (round 16 owner check).",
+   "tmaxDeltaC": [
+    1.7,
+    1.8,
+    1.9,
+    2.1,
+    2,
+    2,
+    1.8,
+    1.7,
+    1.7,
+    1.7,
+    1.6,
+    1.5
+   ],
+   "tminDeltaC": [
+    2.5,
+    2.6,
+    2.6,
+    3.1,
+    3.1,
+    3,
+    2.5,
+    2.1,
+    2.4,
+    2.5,
+    2.5,
+    2.4
+   ],
+   "precipRatio": 0.86
+  },
+  "big-meadows-va": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "USC00440720",
+    "name": "BIG MEADOWS",
+    "lat": 38.5217,
+    "lon": -78.4356,
+    "elevationM": 1079,
+    "distanceKm": 0.1,
+    "elevationDeltaM": 3,
+    "usableYears": 11
+   },
+   "reason": "The Big Meadows cooperative station at the anchor (0.1 km, same elevation), with 11 overlapping years, below the usual 15 (recorded exception): summer afternoons there run about 1 °C cooler than the grid; rain agrees within 3% (round 15 station audit).",
+   "tmaxDeltaC": [
+    -0.3,
+    -0.8,
+    -0.6,
+    -1,
+    -1,
+    -1.1,
+    -0.9,
+    -0.5,
+    -0.4,
+    -0.4,
+    -0.2,
+    0
+   ],
+   "tminDeltaC": [
+    0.2,
+    0.1,
+    -0.1,
+    0,
+    -0.1,
+    0,
+    0,
+    0,
+    0,
+    0.2,
+    0.4,
+    0.4
+   ],
+   "precipRatio": 0.97
   }
  }
 }
