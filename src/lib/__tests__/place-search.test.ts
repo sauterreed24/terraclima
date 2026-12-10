@@ -328,7 +328,8 @@ describe("typo tolerance", () => {
     expect(rankedIds("ashvile")[0]).toBe("asheville-nc");
     // Two edits that are not dropped letters stay out at this length.
     expect(rankedIds("houston")).toEqual([]);
-    expect(rankedIds("sequoia")).toEqual([]);
+    // "sequoia" is two non-drop edits from "sequim"; Eureka matches it exactly (Sequoia Park) since round 23.
+    expect(rankedIds("sequoia")).not.toContain("sequim-wa");
   });
 
   it("is only a fallback: an exact hit is never widened by near-miss names", () => {
