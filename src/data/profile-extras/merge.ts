@@ -26,7 +26,17 @@ export function applyPlaceNotes(place: Place, notes: PlaceNotes | undefined): Pl
     out.risks = risks;
   }
   if (notes.soil !== undefined) out.soil = { ...place.soil, notes: notes.soil };
-  if (notes.homeGarden !== undefined) out.growability = { ...place.growability, homeGarden: notes.homeGarden };
+  if (notes.homeGarden !== undefined || notes.growsWell !== undefined || notes.tricky !== undefined || notes.orchard !== undefined) {
+    // The lists answer for themselves once back, so the build-time clues are dropped with them.
+    const { clues: _clues, ...growability } = place.growability;
+    out.growability = {
+      ...growability,
+      ...(notes.growsWell !== undefined ? { growsWell: notes.growsWell } : {}),
+      ...(notes.tricky !== undefined ? { tricky: notes.tricky } : {}),
+      ...(notes.orchard !== undefined ? { orchard: notes.orchard } : {}),
+      ...(notes.homeGarden !== undefined ? { homeGarden: notes.homeGarden } : {}),
+    };
+  }
   if (notes.liveSources !== undefined && place.liveSignals) out.liveSignals = { ...place.liveSignals, sources: notes.liveSources };
   if (notes.settlementNotes && place.settlementsWithinZone) {
     out.settlementsWithinZone = place.settlementsWithinZone.map((s, i) => {
@@ -56,6 +66,9 @@ export function placeNotesOf(place: Place): PlaceNotes | undefined {
   if (Object.keys(risks).length) notes.risks = risks;
   if (place.soil?.notes !== undefined) notes.soil = place.soil.notes;
   if (place.growability?.homeGarden !== undefined) notes.homeGarden = place.growability.homeGarden;
+  if (place.growability?.growsWell !== undefined) notes.growsWell = place.growability.growsWell;
+  if (place.growability?.tricky !== undefined) notes.tricky = place.growability.tricky;
+  if (place.growability?.orchard !== undefined) notes.orchard = place.growability.orchard;
   if (place.liveSignals?.sources !== undefined) notes.liveSources = place.liveSignals.sources;
   if (place.settlementsWithinZone?.some(s => s.note !== undefined)) notes.settlementNotes = place.settlementsWithinZone.map(s => s.note ?? null);
   if (place.thingsToDo?.some(a => a.note !== undefined)) notes.activityNotes = place.thingsToDo.map(a => a.note ?? null);

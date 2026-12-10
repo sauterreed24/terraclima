@@ -10,24 +10,23 @@
   "name": "Fort Davis & the Davis Mountains",
   "lat": 30.5882,
   "lon": -103.8955,
-  "elevationM": 1478,
-  "reliefContext": "Davis Mountains volcanic sky island — the highest range between the Rockies and the Sierra Madre Oriental at this latitude.",
-  "biome": "Madrean pine-oak / juniper-oak savanna",
+  "elevationM": 1512,
+  "reliefContext": "Fort Davis lies at an elevation of 1,512 m at the southeastern foot of the Davis Mountains, a volcanic range about 50 km across whose highest summit, Mount Livermore, rises to an elevation of 2,555 m. It is the highest county seat in Texas.",
+  "biome": "Montane desert grassland with juniper, oak and pinyon woodland on the slopes; ponderosa and southwestern white pine survive only in moist canyons higher in the range.",
   "koppen": "BSk",
   "archetypes": [
    "sky-island-refuge",
    "high-desert-escape",
-   "monsoon-edge",
-   "volcanic-upland"
+   "monsoon-edge"
   ],
   "drivers": [
    "elevation-lapse-rate",
    "monsoon-lift",
-   "rain-shadow"
+   "aspect-slope"
   ],
-  "summaryShort": "West Texas's cool island in the sky — a volcanic range with oak forest, McDonald Observatory, and summer afternoons near 32°C at 1500 m.",
-  "summaryImmersive": "Fort Davis sits in a volcanic massif that rises 800 m above the Chihuahuan Desert floor, carrying pine-oak forest and genuine winter into a region where 43°C days are the lowland norm. McDonald Observatory, perched on nearby Mount Locke, chose the site for exceptional dark skies — among the darkest in the continental US. Summer afternoon highs stay near 30°C rather than the desert's 40°C; nights drop to 12°C. The North American monsoon reaches here reliably, producing dramatic August thunderstorms.",
-  "whyDistinct": "Volcanic uplift lifts the Davis Mountains into a cooler, moister microclimate; the range is effectively a Madrean archipelago island; exceptional atmospheric transparency enables world-class astronomy.",
+  "summaryShort": "The highest county seat in Texas, at the foot of the volcanic Davis Mountains, where summer storms bring most of the rain and a university observatory works the dark skies.",
+  "summaryImmersive": "Fort Davis sits at an elevation of 1,512 m on Limpia Creek at the southeastern foot of the Davis Mountains, under rhyolite cliffs whose columnar joints look like a palisade. The range behind town is a volcanic sky island about 50 km across, rising to an elevation of 2,555 m on Mount Livermore, with grassland, oak and pinyon woodland and, in moist canyons, pine rising above the Chihuahuan Desert. Summer here is warm rather than brutal: June afternoons average about 33 °C, some 6 °C cooler than at Presidio on the Rio Grande, and storms from June to September bring about two-thirds of the year’s roughly 370 mm of rain. Winters are dry, with afternoons near 16 °C and frost on about 53 nights. About 15 km northwest, the University of Texas runs McDonald Observatory on Mount Locke. The costs are distance, water and fire: in April 2011 the Rockhouse fire destroyed about two dozen homes and buildings near town.",
+  "whyDistinct": "Height does most of the work. In the Davis Mountains temperature falls and precipitation rises with elevation, which is why woodland and relict pine and aspen groves survive above the surrounding desert; the Mount Locke station, at an elevation of 2,070 m, records about 483 mm a year against about 394 mm at the Fort Davis station. Summer moisture arrives as storms, so June to September brings about two-thirds of the town’s rain. Fort Davis nights also run about 2–3 °C milder than on the open Marfa plateau in the atlas record; the editor’s reading is that cold air drains past the town’s canyon-mouth site, but no local measurement of that was found.",
   "climate": {
    "tempHighC": [
     14.9,
@@ -101,79 +100,94 @@
    ],
    "annualPrecipMm": 462,
    "frostFreeDays": 200,
-   "hardinessZone": "7b",
+   "hardinessZone": "8a",
    "diurnalSummerC": 15
   },
   "soil": {
-   "texture": "Volcanic loam",
+   "texture": "Loamy to clayey valley soils and gravelly mountain soils weathered from rhyolite, trachyte and other volcanic rock",
    "drainage": "good",
    "phRange": [
-    6.8,
-    7.8
+    6.5,
+    8.4
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Jeff Davis County’s soils formed mostly from volcanic rock. The Musquiz series, whose type location is about 5 km south of Fort Davis, is described by USDA as very deep, well drained and moderately alkaline. The 1998 petition for the Texas Davis Mountains AVA describes gravelly, volcanic slope soils with excellent drainage. No published pH range for Fort Davis was read: the range shown is an editor’s estimate."
   },
   "growability": {
    "score": 54,
-   "hardinessZone": "7b",
+   "hardinessZone": "8a",
    "growsWell": [
-    "Drought-tolerant stone fruit",
-    "Agave cultivars",
-    "Xeric perennials"
+    "Wine grapes such as Cabernet Sauvignon, grown in the Texas Davis Mountains AVA",
+    "Native shrubs of the local woodland: Apache plume, agarita, evergreen and fragrant sumac",
+    "Agaves, yuccas and other desert-grassland plants",
+    "Summer crops timed to the June–September rains"
    ],
    "tricky": [
-    "Water-demanding crops"
-   ]
+    "Lawns and thirsty plants through the dry spring, when March to May brings only about 39 mm of rain",
+    "Fruit that blooms early and can be caught by spring frost",
+    "Anything needing humid air or deep, uniform soil"
+   ],
+   "orchard": "The best local precedent is the vine. The first commercial vinifera vineyard in Texas opened in the Blue Mountain area near Fort Davis in April 1977, later succumbed to disease, and was replanted to Cabernet Sauvignon around 2018; the petition for the wine region credited altitude and described slope soils with excellent drainage. In the editor’s reading, fruit plantings here need irrigation through the dry spring and close watch for disease.",
+   "homeGarden": "The 2023 USDA map shades Fort Davis zone 8a, with 7b patches on the higher mountains. Frost comes on about 53 nights a year and the frost-free season runs about 229 days in the atlas record. Spring is the driest stretch, so in the editor’s reading gardens depend on watering until the summer storms arrive in June."
   },
   "risks": {
    "wildfire": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "The Rockhouse fire began west of Marfa on 9 April 2011 during exceptional drought, burned more than 1,270 km² across Presidio and Jeff Davis counties and destroyed about two dozen homes and buildings near Fort Davis; EPA expects drought and heat to make fires more frequent and severe."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening",
-    "note": "Flash flooding in canyons."
+    "trend": "mixed",
+    "note": "In summer 2021 five downpours of 25 mm or more each sent a flash flood down the creek through Fort Davis National Historic Site, and the Park Service lists flash floods in Hospital Canyon as a hazard."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In April 2011 the Davis Mountains were in exceptional (D4) drought; the longest dry spell averages about 76 days a year here, and EPA expects the longest rainless period to lengthen by at least three days."
    },
    "extremeHeat": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The atlas record averages about 23 days a year above 35 °C and the Fort Davis station’s record high is 42 °C; EPA expects Texas to see three or four times as many days above 38 °C within seventy years."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −10 °C in the atlas record, and the Fort Davis station’s lowest reading since 1902 is −18 °C."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "During the spring 2011 wildfires, satellite images showed smoke plumes from west Texas fires driven south by northerly winds; EPA notes that wildfire smoke raises medical visits for breathing and heart problems."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "mixed",
+    "note": "June to August brings about half the year’s rain in the atlas record, and the Fort Davis station averages about 11 days with rain in July; in summer 2021 five downpours each flash-flooded the creek through the historic site. EPA says it is not known how tornadoes will change."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The Park Service warns that rockfalls may occur from the rhyolite cliffs of Sleeping Lion Mountain and North Ridge above the historic site."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland on a high plateau, with no coastal exposure of any kind."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 35,
-    "summerHighDeltaC": -1,
-    "note": "vs. the Marfa plains — much the same high-desert climate, with a little more shade and cloud off the Davis Mountains."
+    "radiusKm": 33,
+    "summerHighDeltaC": 0,
+    "winterLowDeltaC": 3,
+    "note": "vs. Marfa on the open plateau, about 33 km south-southwest: the atlas record gives the two towns about the same summer afternoons, while Marfa’s winter nights run colder by about 3 °C."
    },
    {
-    "radiusKm": 100,
-    "summerHighDeltaC": -8,
-    "note": "vs. the Chihuahuan Desert floor along the Rio Grande at Presidio, where summer afternoons run near 40°C."
+    "radiusKm": 123,
+    "summerHighDeltaC": -6,
+    "note": "vs. Presidio on the Rio Grande, about 123 km south-southwest, where the town’s 1927–2013 station record puts the June–August mean high about 6 °C above Fort Davis’s in the atlas record."
    }
   ],
   "scores": {
@@ -187,158 +201,1071 @@
   "liveSignals": {
    "costPressure": 34,
    "accessFriction": 72,
-   "note": "Fort Davis has an exceptional sky-island climate, but it is a very small service base: groceries, specialists, airport access, water, and wildfire planning require patience.",
+   "note": "Fort Davis had 1,024 people in 2020 and all of Jeff Davis County 1,996, with a median age of 58.4 and 36.1% of housing units counted vacant. The Big Bend area’s hospital, the 25-bed Big Bend Regional Medical Center, and the nearest Amtrak stop, served by the Sunset Limited three times a week, are in Alpine, 37 km by road.",
    "sources": [
     {
-     "label": "Jeff Davis County - local government context",
-     "url": "https://www.jeffdaviscounty.texas.gov/"
+     "label": "Wikipedia — Fort Davis, Texas (2020 population; road distances)",
+     "url": "https://en.wikipedia.org/wiki/Fort_Davis,_Texas"
     },
     {
-     "label": "Texas Parks and Wildlife - Davis Mountains State Park",
-     "url": "https://tpwd.texas.gov/state-parks/davis-mountains"
+     "label": "Wikipedia — Jeff Davis County, Texas (2020 census age and housing)",
+     "url": "https://en.wikipedia.org/wiki/Jeff_Davis_County,_Texas"
+    },
+    {
+     "label": "Wikipedia — Alpine, Texas (hospital, Amtrak, Sul Ross State University)",
+     "url": "https://en.wikipedia.org/wiki/Alpine,_Texas"
     }
    ]
   },
   "settlementsWithinZone": [
    {
     "name": "Fort Davis",
-    "role": "village",
-    "population": "~1,000",
-    "note": "The small service and dark-sky anchor inside the mountains."
+    "role": "hub",
+    "population": "1,024 (2020)",
+    "note": "Unincorporated county seat of Jeff Davis County, down from 1,201 people in 2010; State Highways 17 and 118 meet in the centre of town."
    },
    {
     "name": "Alpine",
     "role": "town",
-    "population": "~6,000",
-    "note": "Regional errands, college, hospital, and rail access about a half-hour away."
+    "population": "6,035 (2020)",
+    "note": "Brewster County seat, 37 km by road to the southeast, with Sul Ross State University, a 25-bed hospital and an Amtrak stop."
    },
    {
     "name": "Marfa",
     "role": "town",
-    "note": "High-plains contrast with more art tourism, less mountain shelter, and similar remoteness."
+    "population": "1,788 (2020)",
+    "note": "Presidio County seat, 34 km by road to the south-southwest on the open plateau, known for minimalist art at the Chinati and Judd foundations."
+   },
+   {
+    "name": "Valentine",
+    "role": "village",
+    "population": "73 (2020)",
+    "note": "The county’s only incorporated municipality, about 58 km west of Fort Davis, founded by a railroad crew on 14 February 1882 and shaken by Texas’s largest recorded earthquake in 1931."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Davis Mountains Scenic Loop",
-    "kind": "vista",
-    "season": "spring and fall",
-    "note": "The best quick read on elevation, aspect, monsoon clouds, and road remoteness."
-   },
-   {
-    "label": "McDonald Observatory night check",
-    "kind": "stargazing",
-    "season": "clear dry season",
-    "note": "Dark-sky quality is the climate asset made visible."
-   },
-   {
-    "label": "Fort Davis town errand loop",
-    "kind": "urban",
+    "label": "Walk the restored post at Fort Davis National Historic Site",
+    "kind": "historic",
     "season": "year-round",
-    "note": "A practical check on how small the service base feels day to day."
+    "note": "Run by the National Park Service: 24 restored buildings and more than 100 ruins and foundations, five of them furnished as in the 1880s, on a self-guided tour from the visitor center. Check the Park Service site for this year’s hours."
    },
    {
-    "label": "Monsoon canyon watch",
-    "kind": "seasonal",
-    "season": "July to September",
-    "note": "Thunderstorm runoff and road exposure show why flash flooding matters even in dry country."
+    "label": "Star party at McDonald Observatory",
+    "kind": "stargazing",
+    "season": "autumn to spring",
+    "note": "The University of Texas runs public programs at the observatory’s Frank N. Bash Visitors Center, about 15 km northwest; Spur 78 up the mountain is the highest state-maintained road in Texas. Winter months average only about three rain days each at the Fort Davis station, against about 11 in July."
+   },
+   {
+    "label": "Drive Skyline Drive in Davis Mountains State Park",
+    "kind": "vista",
+    "season": "spring and autumn",
+    "note": "About 8 km of switchbacks built by the Civilian Conservation Corps in the 1930s, leading to trails and overlooks; the park’s pueblo-style Indian Lodge reopened in May 2025 after renovation."
+   },
+   {
+    "label": "Hike from the state park to the fort",
+    "kind": "trail",
+    "season": "autumn to spring",
+    "note": "About 6 km of trail links Davis Mountains State Park with Fort Davis National Historic Site, which sit next to each other."
+   },
+   {
+    "label": "Bird the state park blind",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "More than 277 bird species have been recorded at Davis Mountains State Park; Montezuma quail are regularly seen, and the range hosts ten species of hummingbirds."
+   },
+   {
+    "label": "Drive the Davis Mountains scenic loop",
+    "kind": "vista",
+    "season": "summer to autumn",
+    "note": "A loop of about 117 km through the mountains, past Château Wright winery in the Texas Davis Mountains AVA; most land along it is private ranch, so the road is the view."
+   },
+   {
+    "label": "Chihuahuan Desert Nature Center and Botanical Gardens",
+    "kind": "nature",
+    "season": "spring",
+    "note": "Run by the Chihuahuan Desert Research Institute, whose arboretum dates from 1974: a place to see Chihuahuan Desert plants up close."
    }
   ],
   "relocationFit": [
-   "astronomers",
+   "retirees",
+   "remote workers",
    "dark-sky devotees",
-   "heat-averse West Texans"
+   "heat-averse Texans"
   ],
   "travelFit": [
-   "McDonald Observatory",
-   "Big Bend access"
+   "McDonald Observatory star parties",
+   "Fort Davis National Historic Site",
+   "Davis Mountains State Park",
+   "birding",
+   "scenic drives"
   ],
-  "whoWouldLove": "Anyone who values sky and silence above almost anything else.",
-  "whoMightNot": "People needing services or summer humidity.",
-  "confidence": "high"
+  "whoWouldLove": "Stargazers, birders, readers of frontier history and Texans escaping lowland heat who are content with a town of about a thousand people, long drives and summer afternoons near 32 °C.",
+  "whoMightNot": "Anyone who needs a hospital, a large grocery or an airport close at hand, wants a green lawn without watering, or is uneasy living in grassland where a 2011 fire destroyed about two dozen homes and buildings near town.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "placeId": "marfa-tx",
+    "label": "Marfa, TX",
+    "note": "About 33 km south-southwest on the open plateau. The atlas record gives Marfa about the same summer afternoons, winter nights colder by about 3 °C, and frost on about 93 nights a year against 53."
+   },
+   {
+    "label": "Mount Locke (McDonald Observatory)",
+    "note": "About 15 km northwest, at an elevation of 2,070 m. Its 1991–2020 station normals give July highs about 3 °C lower than the Fort Davis station’s and about 483 mm of precipitation a year, against about 394 mm at Fort Davis: the rise of rain with height, measured."
+   },
+   {
+    "placeId": "chisos-basin-tx",
+    "label": "Chisos Basin, Big Bend",
+    "note": "About 158 km south-southeast in the Chisos Mountains of Big Bend National Park. The atlas record makes it cooler by about 3 °C on summer afternoons and milder by about 3–4 °C on winter nights, with frost on only about 20 nights a year."
+   },
+   {
+    "label": "Presidio, TX",
+    "note": "About 123 km south-southwest on the Rio Grande, at an elevation of 786 m; its 1927–2013 station record puts the June mean high about 6 °C above Fort Davis’s in the atlas record."
+   }
+  ]
  },
  "experience": {
-  "feel": "Fort Davis feels like West Texas with the heat turned down and the stars turned up. The volcanic Davis Mountains lift the town nearly a kilometre above the Chihuahuan floor, so summer afternoons hold near 29°C instead of the desert's 40s, and the dark skies drew an observatory to the ridge above.",
+  "feel": "Dry, high and open. At an elevation of 1,512 m, summer afternoons settle near 32 °C, about 6 °C cooler than on the Rio Grande at Presidio, and day and night differ by about 15–17 °C through the year.",
   "seasons": {
-   "winter": "Sunny and sharply diurnal — afternoons near 15°C, frosty nights near −1°C, and the rare dusting of snow under brilliant, transparent high-desert skies.",
-   "spring": "Dry, bright, and windy — afternoons climbing through the 20s, the grasslands waiting on the monsoon, and the fire-watch season at its peak.",
-   "summer": "Mild for West Texas — afternoons near 32°C rather than the basin's 40s, with the North American monsoon building dramatic August thunderstorms against the range and cooling the nights.",
-   "autumn": "Golden and calm — warm days, crisp nights, the monsoon fading, and some of the year's clearest skies over McDonald Observatory."
+   "winter": "Dry and cool: afternoons near 16 °C and nights near 0 °C, with frost on about 53 nights a year and snow on the ground on only about 2 days. The Fort Davis station’s normal snowfall is about 6 cm a year.",
+   "spring": "Afternoons climb from about 22 °C in March to 30 °C in May while only about 39 mm of rain falls from March to May. This is fire season: the Rockhouse fire of April 2011 ran through the grassland in exceptional drought.",
+   "summer": "Afternoons near 32–33 °C and nights near 18 °C, with about 23 days a year above 35 °C. July and August bring about 137 mm of rain between them, mostly in storms; in summer 2021 five downpours each flash-flooded the creek through the historic site.",
+   "autumn": "September stays wet, at about 57 mm, then the storms fade: afternoons ease from about 29 °C in September to 20 °C in November, and nights from about 15 °C to 4 °C."
   },
-  "travelerFit": "Visitors come for McDonald Observatory's star parties, the Davis Mountains scenic loop, and Big Bend country access.",
-  "residentFit": "It rewards astronomers, dark-sky devotees, and heat-averse West Texans who want sky, silence, and a mountain island above the desert.",
-  "texture": "A remote, sky-first life: the main things to weigh are a very small service base, wildfire in the grasslands, and water in dry country."
+  "travelerFit": "Visitors come for star parties at McDonald Observatory, the restored post at Fort Davis National Historic Site, birding and Skyline Drive in Davis Mountains State Park, and the scenic loop through the mountains.",
+  "residentFit": "It suits retirees, remote workers and people tied to ranching or astronomy who want mild summers and a very small town; the county’s median age was 58.4 in 2020, and the area’s hospital is in Alpine.",
+  "texture": "A sky-first, far-from-everything life. The trade is a service base of about a thousand people, wildfire in the grassland that wraps the town, and water that rides on summer storms and groundwater."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Fort Davis coop",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Reviewed exception awaiting a station mapping; grid cell at an elevation of 1,493 m.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "McDonald Observatory climate notes",
-    "kind": "academic"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Fort Davis, TX (USC00413262), annual normals",
+    "kind": "noaa",
+    "note": "Annual precipitation about 394 mm; mean maximum 25.4 °C, mean minimum 8.7 °C.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00413262&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL"
    },
    {
-    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "label": "Wikipedia — Fort Davis, Texas (GNIS elevation, 2020 population, station climate table 1991–2020)",
+    "kind": "other",
+    "note": "Elevation 1,512 m; snowfall normal about 6 cm; record high 42 °C, record low −18 °C.",
+    "url": "https://en.wikipedia.org/wiki/Fort_Davis,_Texas"
+   },
+   {
+    "label": "Wikipedia — Davis Mountains (sky island, vegetation zones, Mount Locke normals)",
+    "kind": "other",
+    "note": "Mount Locke 1991–2020: about 483 mm of precipitation, July mean high 29.4 °C.",
+    "url": "https://en.wikipedia.org/wiki/Davis_Mountains"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, West Texas",
+    "kind": "usda",
+    "note": "Fort Davis area shaded 8a; higher Davis Mountains 7b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/TX_W300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Texas (EPA 430-F-16-045, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf"
+   },
+   {
+    "label": "NWS Midland/Odessa — Summary of Area Wildfire Impacts, Spring 2011",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "url": "https://www.weather.gov/maf/2011_02_27_WildFires"
+   },
+   {
+    "label": "NPS — Climate and Groundwater Monitoring at Fort Davis National Historic Site (WY2021)",
+    "kind": "other",
+    "url": "https://www.nps.gov/articles/000/foda-climate-water-monitoring-wy2021.htm"
+   },
+   {
+    "label": "NPS — Geodiversity Atlas, Fort Davis National Historic Site",
+    "kind": "usgs",
+    "note": "Rhyolite cliffs, columnar jointing, rockfall and flash-flood geohazards.",
+    "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-fort-davis-national-historic-site-texas.htm"
+   },
+   {
+    "label": "Wikipedia — 2011 Texas wildfires (Rock House Fire)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2011_Texas_wildfires"
+   },
+   {
+    "label": "Wikipedia — Fort Davis National Historic Site",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Davis_National_Historic_Site"
+   },
+   {
+    "label": "Wikipedia — McDonald Observatory",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/McDonald_Observatory"
+   },
+   {
+    "label": "Wikipedia — Texas Davis Mountains AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Texas_Davis_Mountains_AVA"
+   },
+   {
+    "label": "Wikipedia — Jeff Davis County, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jeff_Davis_County,_Texas"
+   },
+   {
+    "label": "Wikipedia — Davis Mountains State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Davis_Mountains_State_Park"
+   },
+   {
+    "label": "Wikipedia — Presidio, Texas (climate table, 1927–2013)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Presidio,_Texas"
+   },
+   {
+    "label": "Wikipedia — Henry Ossian Flipper",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Henry_Ossian_Flipper"
+   },
+   {
+    "label": "Wikipedia — United States Camel Corps",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/United_States_Camel_Corps"
+   },
+   {
+    "label": "Wikipedia — Victorio",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Victorio"
+   },
+   {
+    "label": "Wikipedia — Marfa, Texas (2020 population, county seat, art foundations)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Marfa,_Texas"
+   },
+   {
+    "label": "Wikipedia — Alpine, Texas (hospital, Amtrak, 2020 population)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alpine,_Texas"
+   },
+   {
+    "label": "Wikipedia — Valentine, Texas (2020 population, founding, 1931 earthquake)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Valentine,_Texas"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Musquiz series",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MUSQUIZ.html"
+   },
+   {
+    "label": "Wikimedia Commons — A scenic view from outside Fort Davis, Texas (USDA NRCS Texas, 2009)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:A_scenic_view_from_outside_Fort_Davis,_Texas._(24745840379).jpg"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the grid cell lies at an elevation of 1,493 m, close to the town’s published elevation of 1,512 m. The record is a reviewed exception still awaiting a station mapping, so confidence is moderate; Fort Davis and Mount Locke station normals for 1991–2020 are quoted separately and differ in period. The cold-air explanation for nights milder than Marfa’s, the hazard levels and the outlook are editorial.",
   "climateChange": {
-   "outlook2050": "Warmer; fire risk rising in pine-oak.",
-   "outlook2100": "Potential conversion of higher elevations to desert scrub if drought persists.",
+   "outlook2050": "EPA notes that western Texas warmed about twice as much as the east over the last century and expects summers to grow increasingly hot and dry, with soils drying as evaporation rises. Little change shows here yet: 1996–2025 summer afternoons are only about 0.2 °C warmer than the 1991–2020 mean. No downscaled projection for Fort Davis is used.",
+   "outlook2100": "EPA expects Texas to see three or four times as many days a year above 38 °C within seventy years, and writes that a warmer, drier climate would generally extend the Chihuahuan Desert to higher elevations, with fire or grazing able to hasten the change from grassland to desert.",
    "keyShifts": [
     {
-     "variable": "Fire risk",
-     "direction": "up"
+     "variable": "Days above 38 °C",
+     "direction": "up",
+     "note": "EPA: three or four times as many across Texas within seventy years."
     },
     {
-     "variable": "Monsoon reliability",
-     "direction": "mixed"
+     "variable": "Wildfire",
+     "direction": "up",
+     "note": "EPA expects heat and drought to raise the severity, frequency and extent of fires; the 2011 drought fed a fire behind McDonald Observatory."
+    },
+    {
+     "variable": "Longest rainless spell",
+     "direction": "up",
+     "note": "EPA: at least three days longer each year within seventy years; it already averages about 76 days here."
+    },
+    {
+     "variable": "Chihuahuan Desert upslope",
+     "direction": "up",
+     "note": "EPA expects a warmer, drier climate to push desert to higher elevations, though native vegetation may delay it."
     }
    ],
-   "resilienceNote": "Elevation provides real protection; aquifer health is the long-term concern."
+   "resilienceNote": "In the editor’s reading, height should keep buying about 6 °C of summer relief over the Rio Grande lowlands as both warm. Water and fire are the weak points: the rain depends on summer storms, and the grassland around town burns in dry springs."
   },
   "deepSections": [
    {
     "id": "fort-davis-sky-island",
-    "title": "Volcanic sky-island lift above the Chihuahuan floor",
+    "title": "A sky island above the desert grassland",
     "paragraphs": [
-     "The Davis Mountains are a true elevation island: volcanic uplands rise from hot desert basins into oak, juniper, and pine-oak pockets. That lift is enough to turn West Texas summer from a survival problem into a dry, breezy highland climate with cool nights and monsoon cloud towers.",
-     "The same isolation makes the range ecologically important. Species track slope, aspect, and drainage, so a north-facing canyon and a sun-baked bajada can feel like different counties even when they sit minutes apart."
+     "The Davis Mountains are not one ridge but a jumble of peaks and ridges, about 50 km on a side, built of lavas and ash flows from the Trans-Pecos volcanic field roughly 35 million years ago. Fort Davis sits at their southeastern foot, under cliffs of the Sleeping Lion Formation, a glassy rhyolite that erupted about 36.5 million years ago west of town and flowed east down old valleys. Its columnar joints give the cliffs above the fort their palisade look.",
+     "From the town the range climbs to an elevation of 2,555 m on Mount Livermore. Montane grassland covers most of it; juniper, oak and pinyon woodlands take the steeper slopes, and ponderosa and southwestern white pine grow in moist canyons, with two small aspen groves below the summit cliffs, relicts of cooler, wetter ice-age climates. South-facing slopes are visibly sparser than north-facing ones, because they take more sun and dry out faster.",
+     "Height explains the climate. The Mount Locke station, at an elevation of 2,070 m, averages about 483 mm of precipitation a year, with July highs about 3 °C lower than at the Fort Davis station, which gets about 394 mm; Presidio on the Rio Grande runs about 6 °C hotter in June. The atlas record adds a twist: Fort Davis winter nights are about 3 °C milder than Marfa’s. No study of why was found; the editor’s guess is cold air draining off past the canyon mouth."
     ]
    },
    {
-    "id": "fort-davis-dark-sky-water",
-    "title": "Dark skies, transparency, and the water tradeoff",
+    "id": "fort-davis-storms-drought-fire",
+    "title": "Summer storms, dry springs and fire",
     "paragraphs": [
-     "McDonald Observatory is not here by accident: thin dry air, sparse settlement, and low aerosol load give the Davis Mountains some of the best optical seeing in the country. Clear sky is a climate asset as much as a scenery asset.",
-     "The constraint is water. High elevation softens heat but does not create a large watershed; ranching, tourism, and gardening all depend on careful groundwater use and drought-tolerant expectations."
+     "The year turns on the summer rains. From June to September Fort Davis gets about two-thirds of its roughly 370 mm of rain in the atlas record, mostly in storms; the station averages about 11 rain days in July against about three a month in winter. Downpours can be sharp: in summer 2021 five days brought 25 mm or more, each sending a flash flood down the creek through the historic site, and the Park Service also flags Hospital Canyon for flash floods.",
+     "Spring is the dangerous season. From March to May only about 39 mm of rain falls while afternoons warm toward 30 °C, and the longest dry spell of an average year runs about 76 days. In April 2011, with the Davis Mountains in exceptional drought, the Rockhouse fire started west of Marfa and burned more than 1,270 km² across two counties, destroying about two dozen homes and buildings near Fort Davis; Davis Mountains State Park closed and became a firefighters’ camp.",
+     "Water underground moves with the weather too. Of two wells the Texas Water Development Board monitors near the fort, one follows rainfall, its water level rising and falling through a range about 3.5 m high since 1967, while one near Limpia Creek has stayed shallow and steady. EPA expects longer dry spells and a warmer climate that would push the Chihuahuan Desert to higher elevations, which in the editor’s reading makes water, not heat, the long-term constraint."
+    ]
+   },
+   {
+    "id": "fort-davis-dark-sky-small-town",
+    "title": "Dark skies and a very small town",
+    "paragraphs": [
+     "Jeff Davis County’s history credits high elevation and exceptionally dark skies for the decision to build McDonald Observatory on Mount Locke, about 15 km northwest of town. Its Otto Struve Telescope, with a mirror about 2.1 m across, was the second largest in the world when it was dedicated in 1939; the Hobby–Eberly Telescope on neighbouring Mount Fowlkes, about 10 m across, followed in 1997. Its Frank N. Bash Visitors Center, between Mount Locke and Mount Fowlkes, hosts public star parties.",
+     "The town that hosts them is tiny. Fort Davis counted 1,024 people in 2020, down from 1,201 in 2010, and the whole county 1,996, with a median age of 58.4 and more than a third of housing units vacant. The Big Bend area’s hospital is the 25-bed Big Bend Regional Medical Center in Alpine, 37 km by road, and the nearest passenger train is the Sunset Limited, which stops in Alpine three times a week.",
+     "Most of the Davis Mountains are private ranch land. Since 1996 the Nature Conservancy has acquired about 13,000 ha in the range and holds conservation easements on about 28,000 ha more, and its Davis Mountains Preserve opens to the public at set times. For most visitors the public mountain is the state park, the historic site and the scenic loop, and in the editor’s reading the dark that the observatory depends on is kept by sparse settlement across a county of about 5,870 km²."
     ]
    }
   ]
  },
  "history": {
-  "why": "The Davis Mountains are a volcanic pile lifted hundreds of metres above the Chihuahuan floor, so pine-oak and cooler nights appear where the basins still bake. Elevation near 1478 m is the first control; monsoon moisture lifting over the massif is the second, yielding August storms the desert flats miss. Atmospheric transparency on this isolated range is why astronomers claimed Mount Locke. The sky island is therefore a temperature and humidity island, not a metaphor, with a dry grassland sea around it.",
-  "immersive": "Evening on the scenic loop smells of juniper and warm basalt after a monsoon cell dies over Mount Livermore. The desert floor to the south still holds the day's heat, but in town the air has already slipped toward sweater weather. Stars come on hard because the range sits far from city light and above much of the basin dust. That is volcanic uplift plus isolation: a Madrean woodland perched in West Texas, with McDonald Observatory's domes as the obvious monuments to the same clear, dry column of air. Ranch gates along the loop still outnumber hotels, which is the point of the isolation.",
+  "why": "Fort Davis exists because of water and height. Limpia Creek and a spring gave the army water in 1854, nearby volcanic rock gave building stone, and a canyon under sheer cliffs offered shelter from winter northers. The same height keeps summer afternoons near 32 °C, about 6 °C cooler than the Rio Grande lowlands, and summer storms bring most of the year’s rain. Elevation and dark skies later drew the University of Texas to build its observatory on Mount Locke, and the town still lives on history, sky and mountain air.",
   "history": [
-   "In 1880 a second lieutenant named Henry Ossian Flipper reported for duty at Fort Davis. Born into slavery in Georgia, he had just become the first Black graduate of West Point, and he was the only Black officer in a post whose enlisted ranks were full of Black cavalrymen. He served well — he engineered a drainage ditch that kept malaria at bay at another fort — but in 1881 he was accused of embezzling commissary funds, acquitted of the charge, and dismissed from the army anyway for conduct unbecoming an officer. He spent the rest of his life as a surveyor and engineer, trying to clear his name. In 1999, nearly sixty years after his death, President Clinton granted him a full pardon.",
-   "The fort he served at was built in 1854 to guard the road from San Antonio to El Paso, where the springs of Limpia Creek offered water, grass and timber in a land controlled by Mescalero Apache and Comanche raiders. It was named for the Secretary of War, Jefferson Davis, who would later lead the Confederacy. In 1859 the army even tested camels in these mountains, marching a caravan through the Trans-Pecos to see if they could replace mules in the desert; they could, but the Civil War ended the experiment. Abandoned during that war, the post was rebuilt in stone after 1867 and garrisoned by the Black regiments known as Buffalo Soldiers until the raiding ended and the army closed it in 1891.",
-   "In 1926 a reclusive banker from Paris, Texas, named William Johnson McDonald left most of his fortune to the University of Texas to build an astronomical observatory. His relatives sued, arguing that a man who left his money to stargazing must have been insane; the university won. Astronomers chose the summit of Mount Locke above Fort Davis for its dark, dry, steady air, and in 1939 the McDonald Observatory dedicated what was then the second-largest telescope in the world. The ruined fort became a national historic site in 1961, and today the tiny town lives on stargazers, birders, and travellers on the scenic loop through the highest mountains in Texas outside the Guadalupes."
+   "People camped and painted in Limpia Canyon long before the army came: the Whiting and Smith expedition of 1849 found pictographs at a site it called Painted Comanche Camp. There, in October 1854, Persifor Smith founded Fort Davis, named for Secretary of War Jefferson Davis, tucking it into a canyon walled by cliffs to shelter it from winter northers. The post guarded the San Antonio–El Paso Road and the Chihuahua Trail and watched the southern branches of the Comanche and Mescalero Apache war trails. Abandoned in 1861 and briefly held by Confederates, it was reoccupied in 1867 and rebuilt of limestone and adobe outside the canyon, and the army stayed until 1891.",
+   "Cattle ranchers moved in during the 1880s. Texas created Jeff Davis County in 1887 with Fort Davis as its seat, and Valentine and Chispa grew as ranch supply centres and railroad stops. In 1933, with the Depression crushing the local economy, landowners donated about 230 ha for a state park, and the Civilian Conservation Corps built its roads and the pueblo-style Indian Lodge. McDonald Observatory followed in 1939, the national historic site in 1961, and a vineyard opened in 1977 led to the Texas Davis Mountains wine region, recognised in 1998. Most of the range is still private ranch land.",
+   "When the army arrived, this was the range of Mescalero Apache and Comanche, whose war trails the fort was built to watch. In August 1861 Mescalero Apaches under Chief Nicolás drove off the post’s livestock and killed almost all of a pursuing patrol, and in 1880 soldiers from the region chased the Chihenne Apache leader Victorio. After 1867 the post’s garrisons included the Black regiments known as buffalo soldiers: the 9th and 10th Cavalry and the 24th and 25th Infantry. In November 1880 Henry O. Flipper, born into slavery and in 1877 the first Black graduate of West Point, became the post’s quartermaster; court-martialled in 1881, he was acquitted of embezzlement but dismissed, and was pardoned in 1999."
   ],
   "deepTitle": "Camels and stars",
   "deep": [
-   "The Buffalo Soldiers of the 9th and 10th Cavalry and the 24th and 25th Infantry spent much of their time at Fort Davis building, scouting and escorting mail and wagons. In 1880 they played a central role in the campaign against the Apache leader Victorio, guarding the water holes of the Trans-Pecos so that his band could not survive in Texas; Victorio was driven back into Mexico and killed there that October. Their barracks, officers' row and hospital, rebuilt by the National Park Service, now form one of the best-preserved frontier forts in the Southwest.",
-   "The camel experiment was the brainchild of Jefferson Davis himself, who believed the animals could carry supplies across the deserts of the new Southwest. The army imported them from the Mediterranean in 1856 and tested them in Texas and California; one 1859 expedition passed through Fort Davis on its way to the Rio Grande, where the camels outlasted the mules on long dry marches. After the war the herd was sold off or turned loose, and feral camels were reportedly sighted in the desert for decades.",
-   "McDonald Observatory grew from that disputed bequest into one of the world's major research sites. The 82-inch Otto Struve telescope of 1939 was followed by larger instruments, including the Hobby-Eberly Telescope, one of the largest optical telescopes in the world. To protect the dark that makes all this possible, the surrounding counties adopted lighting ordinances, and the observatory's public star parties now draw tens of thousands of visitors a year to a town of about a thousand people.",
-   "The Davis Mountains are an old volcanic range lifted high enough to catch summer storms and support oaks and pines above the desert. In the 1930s the Civilian Conservation Corps built Indian Lodge, a pueblo-style hotel in Davis Mountains State Park that still takes guests. Most of the mountains remain private ranch land, which is one reason the night sky is so dark — and why the scenic loop drive, rather than hiking trails, is how most visitors see them."
+   "Jefferson Davis, as Secretary of War, backed an experiment with army camels. The first 34 landed at Indianola, Texas, in May 1856 and were marched to Camp Verde. In 1860 Robert E. Lee, then acting commander of the Department of Texas, sent Lieutenant William Echols on a reconnaissance between Camp Hudson and Fort Davis with 20 camels and 25 mules; through very dry country the camels again outperformed the mules. The Civil War interrupted the trial, and in 1866 the government sold off 66 camels it rounded up.",
+   "Victorio’s war ran from September 1879 to October 1880. In July 1880 soldiers fought his band at Tinaja de las Palmas, and in August buffalo soldiers ambushed it at Rattlesnake Springs; Flipper served as a scout in the campaign before his posting to Fort Davis. Victorio withdrew into Chihuahua, where Mexican troops under Joaquín Terrazas surrounded his band at Tres Castillos on 14 October 1880. Contemporary reports credit a Tarahumara scout with killing him; Apache accounts say he took his own life rather than be captured.",
+   "The observatory grew from a disputed will. William Johnson McDonald, a Texas banker who died in 1926, left the bulk of his fortune to the University of Texas for an astronomical observatory; his relatives challenged the bequest, and after a long legal fight the university received a reduced sum. Edwin Hockaday Fowlkes donated land on Mount Locke, the University of Chicago ran the observatory until the 1960s, and the Otto Struve Telescope, dedicated on 5 May 1939, now shares the summit with larger instruments.",
+   "Indian Lodge was built by hand. CCC companies 879 and 881 arrived in June 1933 and camped at a site named for Washington Seawell, the fort’s first commander; they made the lodge’s adobe bricks on site, about 46 cm thick, and carved much of its furniture. Its first 16 rooms were finished in 1939, the state added 24 more in 1967, and after a renovation that closed it in January 2023 the lodge reopened in May 2025."
   ]
  },
  "hero": {
   "file": "A scenic view from outside Fort Davis, Texas. (24745840379).jpg",
-  "alt": "High-desert cottonwoods and volcanic hills outside Fort Davis in the Davis Mountains"
+  "alt": "A scenic view from outside Fort Davis, Texas, photographed by USDA NRCS Texas in May 2009"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Fort Davis elevation 1,512 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Davis,_Texas",
+    "quote": "Elevation 4,961 ft (1,512 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Place point within about 2 km of Wikipedia town coordinates",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Davis,_Texas",
+    "quote": "Infobox coordinates read 30.59667; -103.88083",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Highest county seat in Texas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Davis,_Texas",
+    "quote": "Fort Davis has the highest elevation above sea level of any county seat in Texas",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Fort Davis at the southeastern foot of the Davis Mountains",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Davis,_Texas",
+    "quote": "Fort Davis is located in southeastern Jeff Davis County at the southeastern foot of the Davis Mountains.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Range about 50 km across, volcanic, Mount Livermore 2,555 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Davis_Mountains",
+    "quote": "The mountains occupy a rough square about 50 km (31 mi) on each side. The mountains are of volcanic origin",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Montane grassland; juniper, oak, pinyon woodland; ponderosa and southwestern white pine in moist canyons; aspen groves",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Davis_Mountains",
+    "quote": "Indicator species are ponderosa pine and southwestern white pine, plus two small groves of quaking aspen",
+    "via": "page"
+   },
+   {
+    "field": "place.archetypes",
+    "claim": "Davis Mountains are a sky island",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Davis_Mountains",
+    "quote": "The Davis Mountains are a sky island, an isolated mountain range surrounded by desert.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Temperature falls and precipitation rises with elevation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Davis_Mountains",
+    "quote": "As the elevation increases, average temperatures decline and precipitation increases",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Mount Locke station 2,070 m, 483 mm, July mean high 29.4 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Davis_Mountains",
+    "quote": "Average precipitation inches (mm) ... 18.98 (483); elevation 6,790 ft (2,070 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Fort Davis station 1991–2020 annual precipitation about 394 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00413262&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL",
+    "quote": "STATION USC00413262, ANN-PRCP-NORMAL 15.51 inches (about 394 mm)",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BSk",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Davis,_Texas",
+    "quote": "Fort Davis experiences a semiarid climate (Köppen BSk) with cool, dry winters and hot, wet summers.",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BSk from datasheet: 367.5 mm, 75% in Apr–Sep, annual mean near 17 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm 367.5; seasonal summer 189 mm, autumn 107.5 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "USDA 2023 zone 8a at Fort Davis, 7b patches in high mountains",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/TX_W300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map West Texas ... 8a -12.2 to -9.4",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Fort Davis zone 8a (2023 map)",
+    "verdict": "supported",
+    "sourceUrl": "https://plantmaps.com/en/clim/f/us/texas/fort-davis/climate-data",
+    "quote": "Fort Davis, Texas (ZIP 79734) in USDA Plant Hardiness Zone 8a",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "June afternoons about 33 °C; frost on about 53 nights; winter afternoons near 16 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Jun 33.3; frostDays 52.8; winter meanHighC 16.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "June–September brings about two-thirds of about 370 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm 51.7, 65.3, 72, 56.5 of annual 367.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Presidio June mean high 39.2 °C, 1927–2013",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Presidio,_Texas",
+    "quote": "Climate data for Presidio, Texas (Oct 1, 1927–Mar 6, 2013) Mean daily maximum ... 102.6 (39.2)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Columnar joints make the cliffs look like a palisade",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/nps-geodiversity-atlas-fort-davis-national-historic-site-texas.htm",
+    "quote": "Columnar jointing in the Sleeping Lion Formation ... make the cliffs above Fort Davis to appear like a palisades.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "McDonald Observatory on Mount Locke, University of Texas; about 15 km northwest by coordinates",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/McDonald_Observatory",
+    "quote": "The facility is located on Mount Locke ... Coordinates 30.6714°N 104.022°W",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Rockhouse fire destroyed about two dozen structures near Fort Davis, April 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/maf/2011_02_27_WildFires",
+    "quote": "the Rockhouse wildfire in Jeff Davis county claimed approximately 23 structures near Fort Davis",
+    "via": "page"
+   },
+   {
+    "field": "place.localContrast",
+    "claim": "Marfa about 3 °C colder winter nights, 93 frost nights, same summer highs",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "marfa-tx winter meanLowC −2.7, summer meanHighC 32.2, frostDays 92.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.localContrast",
+    "claim": "Marfa coordinates give 33 km south-southwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marfa,_Texas",
+    "quote": "Infobox coordinates read 30.31056; -104.02556",
+    "via": "page"
+   },
+   {
+    "field": "place.localContrast",
+    "claim": "Presidio coordinates give 123 km south-southwest; elevation 786 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Presidio,_Texas",
+    "quote": "Coordinates: 29.56139; -104.36639 ... Elevation 2,579 ft (786 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Chisos Basin summer highs 29.6 °C, winter lows 3.9 °C, 20 frost days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "chisos-basin-tx summer meanHighC 29.6, winter meanLowC 3.9, frostDays 20.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Musquiz series type location about 3 miles south of Fort Davis; very deep, well drained; moderately alkaline",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MUSQUIZ.html",
+    "quote": "very deep, well drained ... effervescent; moderately alkaline ... about 3 miles south of Fort Davis",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "AVA petition: soils granitic, porphyritic, volcanic; excellent drainage",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Texas_Davis_Mountains_AVA",
+    "quote": "The high porosity of these rock types ... provides excellent drainage",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "First commercial vinifera vineyard in Texas opened April 1977 at Blue Mountain; succumbed to disease; replanted to Cabernet Sauvignon after 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Texas_Davis_Mountains_AVA",
+    "quote": "Glasscock Vineyards in the Fort Davis Blue Mountain region which officially opened in April 1977",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Apache plume, agarita, evergreen and fragrant sumac in the state park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Davis_Mountains_State_Park",
+    "quote": "evergreen sumac (Rhus virens), fragrant sumac (Rhus aromatica), Apache plume (Fallugia paradoxa) ... and agarita",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Frost about 53 nights, frost-free season about 229 days; spring 39 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 52.8; frostFreeDays 229; spring precipMm 39.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Rock House Fire began 9 April west of Marfa, more than 1,270 km² across Presidio and Jeff Davis counties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2011_Texas_wildfires",
+    "quote": "The Rock House Fire began on April 9 west of Marfa ... burned more than 314,444 acres (1,272.51 km2)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Davis Mountains in Exceptional (D4) drought, April 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/maf/2011_02_27_WildFires",
+    "quote": "the Davis Mountains, and the Marfa Plateau have been included in the most significant drought category – Exceptional (D4).",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Longest dry spell about 76 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longestDrySpellDays: 75.8 days",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "EPA: longest rainless period at least three days longer in 70 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+    "quote": "Seventy years from now, the longest period without rain each year is likely to be at least three days longer",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Five extreme rain days (≥25 mm) in WY2021 each caused flash flooding in the creek through the park",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/000/foda-climate-water-monitoring-wy2021.htm",
+    "quote": "Park staff reported that these five events all caused flash flooding events in the ephemeral creek that flows from west to east through the park",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Flash floods in Hospital Canyon; rockfall on Sleeping Lion Mountain and North Ridge",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/nps-geodiversity-atlas-fort-davis-national-historic-site-texas.htm",
+    "quote": "Mass wasting (including rockfalls) may occur on the rhyolite cliffs ... Flash floods may occur in Hospital Canyon",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 23 days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual daysAbove35C: 22.7 days a year",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Station record high 42 °C; record low −18 °C (extremes 1902–present)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Davis,_Texas",
+    "quote": "Record high °F (°C) ... 107 (42) ... Record low ... 0 (−18)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "EPA: three or four times as many days above 100 °F (38 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+    "quote": "Texas is likely to have three or four times as many days per year above 100°F as it has today.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC: −9.6 °C (1991–2020)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Northerly winds pushed smoke plumes south, April 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/maf/2011_02_27_WildFires",
+    "quote": "Gusty northerly winds behind a cold front pushed the smoke plumes well to the south of the wildfire locations.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "EPA: smoke increases medical visits",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+    "quote": "Wildfire smoke pollutes the air and can increase medical visits for respiratory and heart problems.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Station averages 10.9 precipitation days in July; about three a month in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Davis,_Texas",
+    "quote": "Average precipitation days (≥ 0.01 in) 3.1 | 2.4 ... 10.9 ... 3.4",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "EPA: unknown how tornadoes will change",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+    "quote": "Scientists do not know how the frequency and severity of tornadoes will change.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Fort Davis 1,024 (2020), 1,201 (2010); Alpine 37 km by road; Marfa 34 km by road",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Davis,_Texas",
+    "quote": "Its population was 1,024 at the 2020 census, down from 1,201 ... southwest 21 miles (34 km) to Marfa ... 23 miles (37 km) to Alpine",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "County 1,996 (2020), median age 58.4, 36.1% of housing units vacant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jeff_Davis_County,_Texas",
+    "quote": "The median age was 58.4 years ... 1,510 housing units, of which 36.1% were vacant.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "25-bed Big Bend Regional Medical Center; Sunset Limited three times a week; Alpine 6,035 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alpine,_Texas",
+    "quote": "Big Bend Regional Medical Center is a 25-bed facility ... Sunset Limited long-distance train stops three times a week at the Alpine station",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Marfa 1,788 (2020), Presidio County seat, Chinati and Judd foundations",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marfa,_Texas",
+    "quote": "is the county seat of Presidio County ... its population was 1,788 ... the Chinati Foundation, the Judd Foundation",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Valentine 73 (2020), only incorporated municipality, founded 14 Feb 1882, 1931 largest Texas earthquake; 58 km west by coordinates",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valentine,_Texas",
+    "quote": "the only incorporated municipality in Jeff Davis County ... magnitude 5.8 earthquake—the largest ever recorded in Texas",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Highways 17 and 118 meet in the centre of Fort Davis",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Davis,_Texas",
+    "quote": "Texas State Highway 118 joins Highway 17 through the center of Fort Davis",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "24 restored buildings, over 100 ruins, five refurbished to the 1880s, self-guided tour",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Davis_National_Historic_Site",
+    "quote": "24 restored historic buildings and over 100 ruins and foundations ... Five of the historic buildings have been refurbished to the 1880s",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Frank N. Bash Visitors Center hosts star parties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/McDonald_Observatory",
+    "quote": "It also hosts evening star parties",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Spur 78 highest state-maintained road in Texas; 10 hummingbird species; 277 bird species",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Davis_Mountains",
+    "quote": "Spur 78 is the highest state maintained road in Texas ... Over 277 species of birds ... including 10 species of hummingbirds",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Skyline Drive five miles by the CCC; park next to the NHS with four miles of trails; Indian Lodge reopened May 2025; Montezuma quail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Davis_Mountains_State_Park",
+    "quote": "The park is next to the Fort Davis National Historic Site and the two are connected by four miles of hiking trails.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "73-mile loop; Château Wright on the scenic loop",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Texas_Davis_Mountains_AVA",
+    "quote": "driving the 73-mile loop around the Davis Mountains ... Château Wright Winery and Vineyard is located within the AVA on the Fort Davis scenic loop.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Chihuahuan Desert Nature Center at CDRI; arboretum established 1974",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jeff_Davis_County,_Texas",
+    "quote": "The Chihuahuan Desert Research Institute arboretum was established in 1974.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "West Texas warmed twice as much as the east; summers increasingly hot and dry; desert extends upslope; fire behind McDonald Observatory in 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+    "quote": "A warmer and drier climate would generally extend the Chihuahuan desert to higher elevations",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "1996–2025 summer highs 0.2 °C above 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.2 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Sleeping Lion Formation erupted about 36.5 million years ago west of town and flowed east",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/nps-geodiversity-atlas-fort-davis-national-historic-site-texas.htm",
+    "quote": "It was erupted about 36.5 million years ago west of Fort Davis and flowed down paleovalleys towards the east.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "South-facing slopes sparser than north-facing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Davis_Mountains",
+    "quote": "the vegetation on the southern slopes of the mountains is noticeably sparser than on the northern slopes",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Two TWDB wells; one varied 3.46 m; one near Limpia Creek stable and shallow; record from 1967",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/000/foda-climate-water-monitoring-wy2021.htm",
+    "quote": "Water level in well 52-25-309 appears to be driven by precipitation and has varied 11.36 ft (3.46 m) over the monitoring record",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "State park closed and used as firefighter staging",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2011_Texas_wildfires",
+    "quote": "The park was used as a staging and camping area for firefighters for the duration of the fire.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Observatory sited for high elevation and dark skies",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jeff_Davis_County,_Texas",
+    "quote": "due to its high elevation and exceptionally dark skies",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Otto Struve 2.1 m, dedicated 1939, second largest; HET 10 m on Mt. Fowlkes 1997",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/McDonald_Observatory",
+    "quote": "dedicated on May 5, 1939, and at that time was the second largest telescope in the world",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Nature Conservancy since 1996: 33,000 acres plus 70,000 acres of easements; preserve open at specified times",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Davis_Mountains",
+    "quote": "since 1996, the Nature Conservancy has acquired 33,000 acres (130 km2) ... conservation easements on 70,000 adjoining acres",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "County area 5,870 km²",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jeff_Davis_County,_Texas",
+    "quote": "the county has a total area of 2,265 square miles (5,870 km2)",
+    "via": "page"
+   },
+   {
+    "field": "history.why",
+    "claim": "Fort placed near Limpia Creek and a spring with building stone nearby",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/nps-geodiversity-atlas-fort-davis-national-historic-site-texas.htm",
+    "quote": "It was located near water sources (Limpia Creek and a spring) and in an area where natural resources such as wood and building stone were available.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Fort founded October 1854 by Persifor Smith in a canyon to shelter from northers; reoccupied 1867; limestone and adobe; 1854–1891",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Davis_National_Historic_Site",
+    "quote": "Hoping to protect the garrison from winter northers, Smith tucked the fort into a canyon flanked on three sides by sheer rock walls.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "August 1861 raid; all but one of a 13-man patrol killed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Davis_National_Historic_Site",
+    "quote": "Lt. Reuben E. Mays and all but one of his 13-man patrol were killed in an ambush.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Whiting and Smith 1849; county 1887; ranchers 1880s; Valentine and Chispa; NHS 1961; Chief Nicolas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jeff_Davis_County,_Texas",
+    "quote": "The Texas Legislature established Jeff Davis County on March 15, 1887.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "1933 landowners donated 560 acres; CCC companies 879 and 881; Indian Lodge; 18-inch bricks; 16 rooms 1939; 24 rooms 1967; closed Jan 2023, reopened May 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Davis_Mountains_State_Park",
+    "quote": "By 1933, the Great Depression had so devastated the local economy that landowners agreed to donate 560 acres for the park.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "AVA established 1998",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Texas_Davis_Mountains_AVA",
+    "quote": "established as the nation's 132nd and the state's seventh AVA on March 11, 1998",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Flipper: born into slavery, first Black West Point graduate 1877, Fort Davis quartermaster Nov 1880, acquitted of embezzlement, dismissed, pardoned 1999",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Henry_Ossian_Flipper",
+    "quote": "In November 1880, Flipper was transferred to Fort Davis in West Texas and assigned as the post quartermaster and commissary officer.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "34 camels landed at Indianola May 1856; Lee ordered Echols 1860 with 20 camels and 25 mules; 66 camels sold 1866",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/United_States_Camel_Corps",
+    "quote": "The train consisted of 20 camels, of which only one was a male, and 25 mules.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Victorio’s War Sept 1879–Oct 1880; Tres Castillos; Terrazas; Tarahumara scout; Apache account of suicide",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Victorio",
+    "quote": "The Apache version states that Victorio actually committed suicide with a knife rather than face capture",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "McDonald bequest contested; Fowlkes donated land; University of Chicago ran it until the 1960s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/McDonald_Observatory",
+    "quote": "The provision of the will was challenged by McDonald's relatives, but after a long legal fight, the university received about $800,000",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Public domain/CC BY 2.0, USDA NRCS Texas, 19 May 2009, description names Fort Davis",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_scenic_view_from_outside_Fort_Davis,_Texas._(24745840379).jpg",
+    "quote": "A scenic view from outside Fort Davis, Texas. ... Author USDA NRCS Texas ... 19 May 2009",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 16.5/0.4 °C; spring Mar 21.9 to May 30.3 °C, 39 mm; summer 32.5/17.7 °C; Jul+Aug 137 mm; Sep 56.5 mm; snow on ground 1.9 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 16.5, meanLowC 0.4; summer meanHighC 32.5, meanLowC 17.7; snowpackDays 1.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Station snowfall normal about 6 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Davis,_Texas",
+    "quote": "Average snowfall inches (cm) ... 2.5 (6.35)",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive / thingsToDo / nearbyContrasts / deepSections",
+    "was": "McDonald Observatory and Mount Locke about 18 km northwest",
+    "now": "about 15 km northwest",
+    "why": "Straight-line distance from the place point to the observatory’s Wikipedia coordinates (30.6714, −104.022) is 15 km at 307°."
+   },
+   {
+    "field": "place.settlementsWithinZone (Marfa)",
+    "was": "34 km by road to the southwest",
+    "now": "34 km by road to the south-southwest",
+    "why": "Bearing to Marfa is 202°, south-southwest on the 16-point compass."
+   },
+   {
+    "field": "place.settlementsWithinZone (Valentine)",
+    "was": "about 57 km west",
+    "now": "about 58 km west",
+    "why": "Coordinates give 57.7 km."
+   },
+   {
+    "field": "place.risks.storm / deepSections / thingsToDo",
+    "was": "two or three rain days a month in winter",
+    "now": "about three a month",
+    "why": "Station Dec–Feb precipitation days are 3.4, 3.1 and 2.4."
+   },
+   {
+    "field": "place.growability.orchard / history.history",
+    "was": "vineyard planted in 1977; growers credit cooler summers",
+    "now": "vineyard opened in April 1977; the AVA petition credits altitude and drainage",
+    "why": "Source says the vineyard officially opened in April 1977; credit statement attributed to the petition."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Musquiz formed in alluvium from trachyte and rhyolite; Liv soils slightly acid",
+    "now": "Musquiz very deep, well drained, moderately alkaline; type location about 5 km south of Fort Davis",
+    "why": "Only the type location, drainage and alkalinity were confirmed (search snippet of the USDA series description); parent material and Liv series unconfirmed."
+   },
+   {
+    "field": "history.history",
+    "was": "Valentine and Chispa grew as railroad supply points; garrisons largely Black regiments",
+    "now": "ranch supply centres and railroad stops; garrisons included the Black regiments",
+    "why": "Jeff Davis County page: supply centers for ranchers, later railroad stops; NHS page says the regiments were stationed there, not that they were the majority."
+   },
+   {
+    "field": "history.why",
+    "was": "the mountains behind town catch summer storms",
+    "now": "summer storms bring most of the year’s rain",
+    "why": "No source for orographic capture by the range at Fort Davis; the rainfall share is from the datasheet."
+   },
+   {
+    "field": "history.deep",
+    "was": "The Civil War ended the trial",
+    "now": "The Civil War interrupted the trial",
+    "why": "Camel Corps page: experiment lasted to 1866, with camels held by Confederates in 1861–65."
+   },
+   {
+    "field": "place.deepSections / liveSignals / residentFit",
+    "was": "the nearest hospital",
+    "now": "the Big Bend area’s hospital",
+    "why": "Alpine page names the hospital as part of what makes Alpine the centre of the Big Bend area; ‘nearest’ was not checked against a source."
+   },
+   {
+    "field": "several Presidio, Marfa, Chisos and Mount Locke comparisons",
+    "was": "absolute season temperatures for other places (near 39 °C, near −3 °C, near 30 °C, near 29 °C)",
+    "now": "differences from Fort Davis",
+    "why": "Keeps every season figure in prose consistent with this place’s datasheet."
+   },
+   {
+    "field": "profile.citations (NOAA)",
+    "was": "15.51 in",
+    "now": "about 394 mm",
+    "why": "Imperial figures converted to metric."
+   },
+   {
+    "field": "profile.deepSections",
+    "was": "one beside Limpia Creek",
+    "now": "one near Limpia Creek",
+    "why": "NPS says proximity to the creek, not touching."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.storm",
+    "claim": "The Park Service photographed a tornado near Fort Davis in 2007",
+    "why": "The NPS page shows a tornado image with a 2007 file name but no caption locating it; unsupported."
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "In 2019 the University of Texas said the observatory welcomes as many as 80,000 visitors a year",
+    "why": "The 2019 UT release found in search does not give 80,000; replaced with the Visitors Center’s star parties."
+   },
+   {
+    "field": "place.whoMightNot",
+    "claim": "grassland that burned up to the edge of town in 2011",
+    "why": "No source places the fire at the town edge; replaced with the NWS count of structures lost near town."
+   }
+  ]
  }
 }

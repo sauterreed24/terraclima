@@ -11,12 +11,11 @@
   "lat": 36.4072,
   "lon": -105.5734,
   "elevationM": 2124,
-  "reliefContext": "Taos Plateau at the southern Sangre de Cristos; Rio Grande gorge nearby.",
-  "biome": "Pinyon-juniper / sage steppe",
-  "koppen": "BSk / Dfb margin",
+  "reliefContext": "Taos lies at an elevation of 2,124 m between the Sangre de Cristo Mountains and the Rio Grande Gorge, where the river runs in a canyon whose walls rise up to about 240 m above it through basalt flows of the Taos Plateau volcanic field. Wheeler Peak, the highest point in New Mexico at an elevation of 4,011 m, stands in the range above town.",
+  "biome": "Open rangeland on the valley floor, dry conifer forest on the lower mountain slopes and subalpine forest higher up",
+  "koppen": "Dfb",
   "archetypes": [
    "high-desert-escape",
-   "volcanic-upland",
    "monsoon-edge"
   ],
   "drivers": [
@@ -24,9 +23,9 @@
    "monsoon-lift",
    "continentality"
   ],
-  "summaryShort": "High-desert artist town at 2100 m — crystalline air, genuine four-season character, strong monsoon.",
-  "summaryImmersive": "Taos sits at 2124 m on a high plateau between the Sangre de Cristo Mountains and the gorge of the Rio Grande. The air is thin, dry and very clear. Summer afternoons reach about 28°C and nights fall to about 9°C. Winter is sunny and cold, with afternoons near 7°C, nights near −9°C and about 120 cm of snow in town. Thunderstorms in July and August bring the largest share of the year's 360 mm of precipitation. Painters have come for the light since 1898, and Taos Pueblo has been lived in for about a thousand years. Wildfire, smoke and drought are the main risks.",
-  "whyDistinct": "High-desert plateau elevation, low humidity, and clear skies combine for an almost alpine sensory signature at temperate latitude.",
+  "summaryShort": "A Pueblo, Hispano and art-colony town at an elevation of 2,124 m below the Sangre de Cristo Mountains: sunny, dry, with cold winter nights and July–August thunderstorms.",
+  "summaryImmersive": "Days on the plaza warm quickly in the thin air at an elevation of 2,124 m, and the warmth drains away fast after dark. Taos sits between the Sangre de Cristo Mountains and the Rio Grande, which runs in a basalt gorge west of town. The grid record gives winter afternoons near 7 °C and nights near −9 °C, summer afternoons near 28 °C and nights near 9 °C, and about 356 mm of precipitation a year, the largest share in July and August thunderstorms. Snow lies on the ground on about 104 days a year. Taos Pueblo, on the town’s northern boundary, is thought to have been built between about 1000 and 1450; the Spanish plaza came later, and painters arrived in 1898. Wildfire, smoke and drought are the main hazards, and water from mountain snow sets the limits on growth and gardens.",
+  "whyDistinct": "Height and dry air do most of the work. At an elevation of 2,124 m, with June humidity near 34% in the grid record, summer days and nights differ by about 19.5 °C and winter ones by about 16 °C. Summer moisture arrives with the North American monsoon, which the National Weather Service says turns winds from westerly to southerly over the Southwest as a high-pressure ridge builds over northern Mexico and shifts north; storms build over the mountains, and July and August bring about 30% of the year’s precipitation. The 2023 hardiness map shades the town zone 5b and the foothill slopes to the east 6a; the editor reads this as cold air settling on the valley floor on calm nights, an inference that no local measurement confirms.",
   "climate": {
    "tempHighC": [
     5.7,
@@ -117,72 +116,94 @@
    "hardinessZone": "5b"
   },
   "soil": {
-   "texture": "Sandy loam over basalt",
+   "texture": "Deep, well-drained silt loams formed in alluvial and wind-laid sediments, with a calcic layer below",
    "drainage": "good",
    "phRange": [
-    6.6,
-    7.8
+    7.0,
+    8.4
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The USDA series description for Fernando silt loam, typified in Taos County, describes deep, well-drained soils of high intermountain valleys formed in alluvial and eolian sediments, with a calcic horizon about 64–100 cm down; its typical pedon runs from pH 8.4 near the surface to 7.8 at depth. The silty local soils heave with frost, so dirt roads turn to mud in a thaw. No published range for the town was found: the 7.0–8.4 pH range is an editor’s estimate."
   },
   "growability": {
    "score": 50,
    "hardinessZone": "5b",
    "growsWell": [
-    "Cool-season veg",
-    "Hardy fruit",
-    "Lavender"
+    "Late-blooming apple varieties",
+    "Corn and beans under irrigation, as Taos Pueblo farmers grow",
+    "Cool-season vegetables such as lettuce, peas and greens",
+    "Short-season crops started after the last frost"
    ],
    "tricky": [
-    "Heat crops"
-   ]
+    "Apricots and other early bloomers",
+    "Long-season heat crops such as melons",
+    "Plants rated only for zone 6 or warmer",
+    "Acid-loving plants in alkaline soil"
+   ],
+   "orchard": "NMSU calls late frost the top problem for fruit growing in central and northern New Mexico. Its orchard guide suggests northern gardeners treat apricots as shade trees that fruit only occasionally, and although apples bloom later than most fruit trees, it warns that late frost still often injures them everywhere but southern New Mexico; with about 139 frost-free days in the grid record, a sheltered site that avoids settling cold air matters.",
+   "homeGarden": "The 2023 USDA map shades Taos zone 5b, with 6a on the foothill slopes to the east. The grid gives about 139 frost-free days and roughly 1,110 growing degree days (base 10 °C), so quick cool-season crops and short-season vegetables fit best. With about 356 mm of precipitation a year and a dry spring, plan on drip irrigation and expect alkaline soil."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Tree-ring work published by the USGS found surface fires every 9–29 years (median) in the dry conifer forests of the Taos Valley watersheds until the old fire regime collapsed by 1899; in 2022 the Hermits Peak–Calf Canyon Fire burned about 138,000 ha in San Miguel, Mora and Taos counties."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The National Weather Service warns that monsoon storms over New Mexico’s steep terrain can raise water in normally dry arroyos within minutes, and that most burn scars stay prone to debris flows for at least two years."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid gives about 356 mm of precipitation a year and a longest dry spell of about 42 days; EPA expects rainfall to be more likely to fall than rise while evaporation increases, making New Mexico droughts more severe."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Days above 35 °C average about 0.3 a year in the grid record and no nights stay above 20 °C, though EPA notes that heat waves are becoming more common across the Southwest."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −21 °C in the grid; the Taos station’s mean annual minimum (1981–2010) is −23.1 °C and its record low, in records from 1892, is −33 °C, and frost comes on about 185 days a year."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In spring 2022 the smoke columns of the Hermits Peak–Calf Canyon Fire were visible from Taos; EPA links wildfire smoke to more medical visits for chest pain and for breathing and heart problems."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Monsoon thunderstorms build over the mountains in July and August; the National Weather Service warns that lightning can strike up to about 16 km from a storm’s rain shaft."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town sits on gentle valley ground, but the National Weather Service notes that heavy rain on burned steep slopes can become debris flows, a hazard in the mountain canyons."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland at an elevation of 2,124 m, far from any coast; no coastal exposure."
    }
   },
   "nearbyContrasts": [
    {
-    "label": "Rio Grande Gorge floor",
-    "note": "Below town the gorge runs hotter and drier by day yet pools cold air on calm nights, a sharper swing than the plateau benches."
+    "placeId": "santa-fe-nm",
+    "label": "Santa Fe, NM",
+    "note": "About 86 km south-southwest and at a similar height, Santa Fe’s grid record gives winter nights near −7 °C, about 154 frost-free days and snow on the ground on about 66 days, against −9 °C, 139 days and 104 days at Taos."
    },
    {
-    "label": "Sangre de Cristo crest",
-    "note": "The peaks east of town stay alpine-cold and hold snowpack into early summer while the plateau bakes."
+    "label": "Taos Ski Valley",
+    "note": "About 24 km north-northeast in the mountains; the Taos Powderhorn SNOTEL station above the village, at an elevation of 3,370 m, averaged about 970 mm of precipitation and about 780 cm of snowfall a year in its 2011–2020 normals, nearly three times the town’s precipitation."
+   },
+   {
+    "placeId": "los-alamos-pajarito-plateau-nm",
+    "label": "Los Alamos, NM",
+    "note": "About 87 km southwest across the Rio Grande, on a plateau of similar height, the grid gives winter nights near −6 °C and about 177 frost-free days, milder than the −9 °C and 139 days at Taos."
    }
   ],
   "scores": {
@@ -196,93 +217,1141 @@
   "liveSignals": {
    "costPressure": 64,
    "accessFriction": 58,
-   "note": "Taos art-market housing and short-term-rental pressure sit atop tight high-desert water governance; Holy Cross Medical Center covers basics but Albuquerque handles most specialty care. Smoke from Sangre de Cristo fires is the summer air-quality variable.",
+   "note": "Holy Cross Medical Center is a 25-bed critical access hospital, so major specialist care means travel. Taos Regional Airport lies north of town on US 64; the free Chile Line bus serves the town and, in season, the ski valley, and the Taos Express links the plaza with the Rail Runner and Santa Fe. In 2020 about a quarter of Taos County’s housing units stood vacant while the homeowner vacancy rate was 1.8%.",
    "sources": [
     {
-     "label": "Town of Taos — housing & community development",
-     "url": "https://www.taosgov.com/170/Housing"
+     "label": "Wikipedia — Taos, New Mexico (transport, 2020 census)",
+     "url": "https://en.wikipedia.org/wiki/Taos,_New_Mexico"
     },
     {
-     "label": "Holy Cross Medical Center — Taos",
-     "url": "https://www.holycrossmedicalcenter.org/"
+     "label": "Wikipedia — Taos County, New Mexico (2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Taos_County,_New_Mexico"
+    },
+    {
+     "label": "Holy Cross Medical Center — mission, vision and history",
+     "url": "https://holycrossmedicalcenter.org/about-us/mission-vision-history/"
     }
    ]
   },
   "relocationFit": [
-   "artists",
-   "dry-climate retirees"
+   "artists and writers",
+   "dry-climate living",
+   "four-season mountain life",
+   "skiers"
   ],
   "travelFit": [
    "Taos Pueblo",
-   "skiing"
+   "art museums and galleries",
+   "skiing",
+   "Rio Grande Gorge",
+   "whitewater rafting"
   ],
-  "whoWouldLove": "Those seeking high-desert clarity.",
-  "whoMightNot": "Humidity-loving gardeners.",
-  "confidence": "high"
+  "whoWouldLove": "People who want strong sun, four distinct seasons, cool summer nights, skiing in the mountains above town, and a place where Pueblo, Hispano and art-colony histories are part of daily life.",
+  "whoMightNot": "Anyone who needs mild winter nights, a long growing season, plentiful water or a large hospital close at hand, or who is sensitive to wildfire smoke drifting in from the mountains.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Taos",
+    "role": "hub",
+    "population": "6,474 (2020)",
+    "note": "Seat of Taos County, incorporated in 1934 around the old plaza of Don Fernando de Taos; the median age was 50.4 at the 2020 census."
+   },
+   {
+    "name": "Taos Pueblo",
+    "role": "tribal",
+    "note": "The multistorey adobe pueblo on the town’s northern boundary, a UNESCO World Heritage Site since 1992; about 150 people live in the main buildings year-round, where electricity and running water are not permitted."
+   },
+   {
+    "name": "Ranchos de Taos",
+    "role": "village",
+    "population": "2,707 (2020)",
+    "note": "About 5 km southwest; its plaza holds the San Francisco de Asís Mission Church, begun in 1772 and completed in 1815."
+   },
+   {
+    "name": "Arroyo Seco",
+    "role": "village",
+    "population": "1,979 (2020)",
+    "note": "About 12 km north-northwest, at an elevation of 2,311 m; settled in 1804 on a Spanish land grant of 1745."
+   },
+   {
+    "name": "Taos Ski Valley",
+    "role": "resort",
+    "population": "77 (2020)",
+    "note": "About 24 km north-northeast, at an elevation of 2,841 m; Ernie and Rhoda Blake founded it as a ski area in 1955."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Visit Taos Pueblo",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A living Taos Tiwa community and World Heritage Site that welcomes visitors; check the pueblo’s own announcements before going."
+   },
+   {
+    "label": "Walk across the Rio Grande Gorge Bridge",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The steel bridge on US 64, dedicated in 1965, about 16 km west-northwest; its deck stands about 180 m above the river."
+   },
+   {
+    "label": "Raft, fish or hike in the Rio Grande del Norte National Monument",
+    "kind": "water",
+    "season": "summer",
+    "note": "Run by the Bureau of Land Management, with the Orilla Verde and Wild Rivers recreation areas along the Rio Grande Wild and Scenic River."
+   },
+   {
+    "label": "Ski at Taos Ski Valley",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "One of four ski areas in the Taos area; its Kachina lift climbs to an elevation of 3,804 m."
+   },
+   {
+    "label": "See the Harwood Museum of Art",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Run by the University of New Mexico; with the Taos Art Museum and the Millicent Rogers Museum it shows Pueblo art, the Taos Society of Artists and later painters."
+   },
+   {
+    "label": "Visit the San Francisco de Asís Mission Church",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The adobe church on the Ranchos de Taos Plaza, completed in 1815."
+   },
+   {
+    "label": "Ride or hike the South Boundary Trail",
+    "kind": "trail",
+    "season": "summer and autumn",
+    "note": "A National Recreation Trail east of town in the Carson National Forest, often ranked New Mexico’s best mountain-bike trail."
+   }
+  ]
  },
  "experience": {
-  "feel": "Taos feels like high-desert clarity at 2124 m — crystalline light on a basalt plateau below the southern Sangres, dramatic diurnal swings, sharp winter cold interrupted by bright sun, and monsoon thunderstorms that have drawn painters here for a century.",
+  "feel": "Dry, bright and high: warm sun by day at an elevation of 2,124 m, a fast fall in temperature after dark, and summer thunderstorms that build over the Sangre de Cristos.",
   "seasons": {
-   "winter": "Cold and luminous — afternoons near 6°C, nights near −11°C, Sangre de Cristo snow visible above town, and adobe walls holding warmth through freezing nights.",
-   "spring": "Dry and windy until monsoon — afternoons climbing through the teens, the Rio Grande Gorge opening below town, and water anxiety building until July storms arrive.",
-   "summer": "Monsoon drama — highs near 29°C, afternoon cells building against the peaks, nights cooling into the low teens, and the famous atmosphere-of-air quality at its most vivid.",
-   "autumn": "Golden and crisp — cottonwoods along the Rio Grande, the first hard frosts in October, and art-market season under crystalline high-desert light."
+   "winter": "Afternoons near 7 °C and nights near −9 °C, with snow on the ground on about 104 days a year in the grid record; the Taos station averages about 72 cm of snowfall a year (1991–2020), and the coldest night of an average year reaches about −21 °C.",
+   "spring": "Afternoons climb from about 13 °C in March to 22 °C in May while nights rise from about −5 °C to 3 °C. It is a dry season, with about 74 mm from March to May, and late frosts are the main threat to fruit blossom.",
+   "summer": "Afternoons near 28 °C and nights near 9 °C, a swing of about 19.5 °C. July is the wettest month, about 57 mm, as monsoon thunderstorms build over the mountains, and a day above 35 °C comes only about once in three years.",
+   "autumn": "Afternoons fall from about 25 °C in September to 12 °C in November and nights from about 6 °C to −5 °C. September and October still bring about 70 mm between them, and the frost-free season, about 139 days, comes to an end."
   },
-  "travelerFit": "Visitors come for Taos Pueblo, skiing in the Sangres, the art-market culture, and high-desert light that defined a century of Southwest painting.",
-  "residentFit": "It rewards artists and dry-climate retirees who want four genuine seasons at altitude — if they accept tight water governance and Albuquerque as specialty-care anchor.",
-  "texture": "High-desert artist-town clarity — the main things to weigh are art-market housing pressure, Sangre de Cristo wildfire smoke, and high-plateau water limits."
+  "travelerFit": "Visitors come for Taos Pueblo, the town’s three art museums and more than 80 galleries, skiing at Taos Ski Valley, rafting and hiking in the Rio Grande del Norte National Monument, and the bridge high over the gorge.",
+  "residentFit": "It suits artists, writers, skiers and people who want four distinct seasons in dry air, if they accept cold nights, a short growing season, wildfire smoke, limited water and a 25-bed hospital as the local medical centre.",
+  "texture": "The thin, dry air that gives bright days and cool summer nights also limits water: precipitation averages about 356 mm a year, snowpack in the Sangre de Cristos has declined at EPA’s long-term sites, and fire and smoke are the hazards to plan around."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Taos 1991–2020",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record, grid-only)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/",
-    "note": "Cross-checks the monsoon-weighted summer precipitation and high-plateau aridity."
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Taos, NM (USC00298668), annual normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of 2,123 m; precipitation about 323 mm, snowfall about 72 cm a year.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00298668&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL"
+   },
+   {
+    "label": "Wikipedia — Taos, New Mexico (history, geography, station extremes, 2020 census, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Taos,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Taos Pueblo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Taos_Pueblo"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New Mexico",
+    "kind": "usda",
+    "note": "Taos dot in zone 5b; foothill slopes to the east in 6a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NM300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for New Mexico (EPA 430-F-16-033, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf"
+   },
+   {
+    "label": "NWS Albuquerque — North American Monsoon introduction",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/abq/northamericanmonsoon-intro"
+   },
+   {
+    "label": "NWS Albuquerque — Monsoon flash floods",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/abq/northamericanmonsoon-flashfloods"
+   },
+   {
+    "label": "NWS Albuquerque — Monsoon lightning",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/abq/northamericanmonsoon-lightning"
+   },
+   {
+    "label": "BLM — Río Grande del Norte National Monument",
+    "kind": "other",
+    "url": "https://www.blm.gov/programs/national-conservation-lands/new-mexico/rio-grande-del-norte-national-monument"
+   },
+   {
+    "label": "USGS — Surface fire to crown fire: fire history in the Taos Valley watersheds (2019)",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/publications/surface-fire-crown-fire-fire-history-taos-valley-watersheds-new-mexico-usa"
+   },
+   {
+    "label": "Wikipedia — Calf Canyon/Hermits Peak Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Calf_Canyon/Hermits_Peak_Fire"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description: Fernando (read via search summary)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FERNANDO.html"
+   },
+   {
+    "label": "NMSU Guide H-310 — Fruits and Nuts for New Mexico Orchards (read via search summary)",
+    "kind": "academic",
+    "url": "https://pubs.nmsu.edu/_h/H310/"
+   },
+   {
+    "label": "NMSU Circular 701 — Fruit Tree Freeze and Frost Damage and Its Management (read via search summary)",
+    "kind": "academic",
+    "url": "https://pubs.nmsu.edu/_circulars/CR701/index.html"
+   },
+   {
+    "label": "Wikipedia — Taos Ski Valley, New Mexico (Taos Powderhorn SNOTEL normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Taos_Ski_Valley,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Rio Grande Gorge Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rio_Grande_Gorge_Bridge"
+   },
+   {
+    "label": "Wikipedia — Ernest L. Blumenschein",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ernest_L._Blumenschein"
+   },
+   {
+    "label": "Harwood Museum of Art — Early 20th century and the Taos Society of Artists (read via search summary)",
+    "kind": "other",
+    "url": "https://harwoodmuseum.org/?p=54"
+   },
+   {
+    "label": "Wikipedia — Taos Society of Artists",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Taos_Society_of_Artists"
+   },
+   {
+    "label": "Wikipedia — Taos art colony",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Taos_art_colony"
+   },
+   {
+    "label": "Wikipedia — Mabel Dodge Luhan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mabel_Dodge_Luhan"
+   },
+   {
+    "label": "Wikipedia — D. H. Lawrence Ranch",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/D._H._Lawrence_Ranch"
+   },
+   {
+    "label": "Wikipedia — Pueblo Revolt",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pueblo_Revolt"
+   },
+   {
+    "label": "Wikipedia — Ranchos de Taos, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ranchos_de_Taos,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Arroyo Seco, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Arroyo_Seco,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Taos County, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Taos_County,_New_Mexico"
+   },
+   {
+    "label": "Holy Cross Medical Center — mission, vision and history (read via search summary)",
+    "kind": "other",
+    "url": "https://holycrossmedicalcenter.org/about-us/mission-vision-history/"
+   },
+   {
+    "label": "Wikimedia Commons — File:Taos plaza la fonda.jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Taos_plaza_la_fonda.jpg"
+   },
+   {
+    "label": "NOAA NCEI — Taos, NM (USC00298668) station location and elevation",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00298668&format=csv&dataTypes=ANN-PRCP-NORMAL&includeStationLocation=1&includeStationName=1"
+   },
+   {
+    "label": "Plantmaps — Taos, New Mexico hardiness zone (read via search summary)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/new-mexico/taos/climate-data"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the record is grid-only, with station validation pending and low data confidence, though the grid cell lies within 3 m of the town’s elevation. Snowfall, precipitation and the record low come from the Taos cooperative station (1991–2020 normals; extremes from 1892; mean annual minimum 1981–2010). The sheet puts Taos in Dfb, close to the BSk line. The colder valley floor is read from the 2023 hardiness map and terrain, not measured. Hazard levels, scores, soil texture and the pH range are editorial estimates.",
   "climateChange": {
-   "outlook2050": "Warmer, drier.",
-   "outlook2100": "Snowpack-based water stress.",
+   "outlook2050": "EPA reports that most of New Mexico has warmed by at least about 0.6 °C in the past century and expects earlier snowmelt, less water in the Rio Grande and more frequent, intense wildfires. In Taos’s grid record, 1996–2025 summer highs run about 0.2 °C above 1991–2020 and annual precipitation about 4% lower; the periods overlap, so the changes are small.",
+   "outlook2100": "EPA expects rainfall to be more likely to fall than rise while evaporation increases, so soils dry and droughts grow more severe, and it notes that shrinking snowpack in northern New Mexico will shorten the ski season. The editor’s reading is that water and fire will matter more here than heat.",
    "keyShifts": [
     {
-     "variable": "Snowpack",
-     "direction": "down"
+     "variable": "Sangre de Cristo snowpack",
+     "direction": "down",
+     "note": "EPA: snowpack has declined at all long-term monitoring sites in the Sangre de Cristo range."
     },
     {
-     "variable": "Fire risk",
-     "direction": "up"
+     "variable": "Wildfire severity and extent",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of wildfires."
+    },
+    {
+     "variable": "Drought and soil dryness",
+     "direction": "up",
+     "note": "EPA: rainfall is more likely to decrease than increase, so dry periods lengthen and droughts become more severe."
+    },
+    {
+     "variable": "Ski season length",
+     "direction": "down",
+     "note": "EPA: diminishing snowpack in northern New Mexico will shorten the season for skiing and other winter recreation."
     }
    ],
-   "resilienceNote": "Elevation helps; water tight."
-  }
+   "resilienceNote": "Altitude keeps summer heat moderate, but the town, the pueblo’s fields and the ski valley all depend on mountain snow, which EPA reports has been declining."
+  },
+  "deepSections": [
+   {
+    "id": "warm-afternoons-cold-nights",
+    "title": "Warm afternoons, cold nights",
+    "paragraphs": [
+     "At an elevation of 2,124 m the air above Taos is thin and dry, and the grid record shows what that does to a day. Summer afternoons average about 28 °C and nights about 9 °C, a swing of about 19.5 °C; in winter the swing is about 16 °C, from near 7 °C in the afternoon to near −9 °C before dawn. A day above 35 °C comes about once in three years, and no night stays above 20 °C.",
+     "Winter cold runs deeper than the averages suggest. The coldest night of an average year is about −21 °C in the grid, and the Taos cooperative station, at an elevation of 2,123 m in town, gives a mean annual minimum of −23.1 °C (1981–2010) and a record low of −33 °C. Snow lies on the ground on about 104 days a year in the grid, against about 66 in Santa Fe, although the station averages only about 72 cm of snowfall a year.",
+     "The 2023 USDA hardiness map adds a clue. It shades the town and the valley floor around it zone 5b, while the lower foothill slopes to the east are a zone warmer, 6a. The editor’s reading is that on clear, calm nights cold air drains off the mountains and settles on the low ground, as it does in many mountain valleys; no local measurement of that pooling was found, so it remains an inference from the map and the terrain."
+    ]
+   },
+   {
+    "id": "monsoon-and-dry-months",
+    "title": "The monsoon and the dry months",
+    "paragraphs": [
+     "Most of the year Taos is dry. The grid gives about 356 mm of precipitation a year, and the Taos station’s 1991–2020 normal is about 323 mm. Late spring is the hardest stretch: April, May and June each bring only about 22–26 mm while afternoons climb from about 17 °C to 28 °C, and the longest dry spell of an average year runs about 42 days.",
+     "The change comes with the North American monsoon. The National Weather Service in Albuquerque explains that a high builds over northern Mexico in June and moves north, turning winds from westerly to southerly or southeasterly and drawing moisture from the Pacific and the Gulf of California. Onset averages around 3 July in southwest New Mexico and 9 July at Albuquerque; in Taos July is the wettest month, at about 57 mm, and August follows with about 47 mm.",
+     "The rains are uneven. The Weather Service describes wet bursts and dry breaks within a season and notes that dry winters are often followed by wetter monsoons; the record-wet monsoon of 2006 came after an exceptionally dry winter. Storms over steep ground can also send water down arroyos that saw no rain, and lightning, which the agency says can strike up to about 16 km from a storm’s rain shaft, is the hazard most visitors meet."
+    ]
+   },
+   {
+    "id": "fire-smoke-mountain-water",
+    "title": "Fire, smoke and mountain water",
+    "paragraphs": [
+     "Tree rings show how fire once moved through the Taos Valley watersheds. A study published by the USGS found that low-severity surface fires burned the south-facing dry conifer forests at median intervals of 9–29 years, while high-severity fire, with burned patches larger than 640 ha, swept subalpine forest in what is now the Village of Taos Ski Valley. Fires burned in all three watersheds in drought years such as 1664, 1715 and 1842.",
+     "That pattern ended by 1899, and the sampled sites had gone at least 119 years without fire when the study was done. Large modern fires show what is at stake: in 2022 the Hermits Peak–Calf Canyon Fire burned about 138,000 ha in San Miguel, Mora and Taos counties, the largest in New Mexico’s recorded history, and its smoke columns could be seen from Taos and Santa Fe. EPA links such smoke to more medical visits for chest pain and for breathing and heart problems.",
+     "Water comes from the same mountains. EPA reports that snowpack has declined at all long-term monitoring sites in the Sangre de Cristo range and expects less flow in the Rio Grande. The Taos Powderhorn SNOTEL station, at an elevation of 3,370 m near Kachina Peak, averaged about 970 mm of precipitation a year in its 2011–2020 normals, nearly three times the town’s, and Blue Lake, sacred to Taos Pueblo, is the main water supply for the pueblo’s fields."
+    ]
+   },
+   {
+    "id": "gorge-on-the-plateau",
+    "title": "The gorge on the plateau",
+    "paragraphs": [
+     "West of town the land opens into the Taos Plateau, and the Rio Grande runs out of sight in a gorge. The Bureau of Land Management describes plains at an average elevation of about 2,130 m dotted with volcanic cones and cut by a canyon whose walls rise up to about 240 m above the river, through layers of basalt and ash between sand and gravel washed from the mountains.",
+     "The Río Grande del Norte National Monument protects much of this country, including about 119 km of the Rio Grande Wild and Scenic River, and the BLM notes it is important winter range and a corridor for wildlife moving between the mountain ranges on either side. The Rio Grande Gorge Bridge, dedicated in September 1965, carries US 64 across the gorge about 16 km west-northwest, its deck about 180 m above the water."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Taos sits on a basalt plateau at 2124 m beneath the southern Sangre de Cristo range, with the Rio Grande gorge cut nearby. Elevation and dry air make huge day-to-night swings; monsoon moisture hitting the mountains yields the dramatic afternoon storms. Winter is genuine at this height, then erased by intense sun. The famous light is thin, dry atmosphere over pale adobe and sage, not a gallery invention. Continentality plus altitude is the mechanism; the gorge and peaks are the local modifiers.",
-  "seasons": {
-   "summer": "Hot sun and cool nights — afternoons near 28°C in thin, dry air, then a plunge to around 9°C after dark, a swing of nearly 20°C that makes evenings jacket weather even in July. Monsoon storms build over the Sangre de Cristos most afternoons from July, sending lightning and short, drenching downpours across the sage plateau, and the smell of wet sage drifts through the plaza."
-  },
+  "why": "Taos lies where the Sangre de Cristo Mountains meet the open plateau of the upper Rio Grande, and that edge explains both its climate and its history. Height and dry air give strong sun and cold nights; summer moisture from the monsoon builds storms over the peaks; and the streams that leave the mountains water the valley floor. Those streams let Taos Pueblo farm here for centuries, let Spanish settlers build a plaza nearby, and let the town grow into a county seat whose light, adobe and Pueblo culture later drew painters and writers.",
   "history": [
-   "In 1898 two young painters heading from Denver to Mexico, Ernest Blumenschein and Bert Phillips, broke a wagon wheel on a mountain road north of Taos. They flipped a coin to decide who would ride into town to get it fixed; Blumenschein lost and made the ride, and the light, the mountains and Taos Pueblo so overwhelmed him that the two never left — or at least kept coming back. By 1915 they and their friends had formed the Taos Society of Artists, and their paintings of adobe, cottonwoods and Pueblo people helped sell the American Southwest to the rest of the country.",
-   "Taos Pueblo was already ancient by then. Its multistorey adobe houses, home to the Northern Tiwa people, have stood beside the stream from Blue Lake for many centuries, and the pueblo held trade fairs where Comanche, Apache and Spanish traders met long before the United States existed. It was at Taos that the leader Po'pay planned much of the Pueblo Revolt of 1680. In January 1847, soon after the American conquest, Pueblo and Hispano rebels killed the new territorial governor, Charles Bent, in his house in Taos; American troops answered by shelling the pueblo's church, where many had taken refuge, and killed more than a hundred and fifty people. Kit Carson's house stands a short walk from Bent's.",
-   "In 1917 the New York heiress and salon hostess Mabel Dodge arrived, married a man from the pueblo named Tony Lujan, and drew a stream of famous guests: D.H. Lawrence, Georgia O'Keeffe, Ansel Adams, Willa Cather. Decades later, after filming scenes of Easy Rider nearby, Dennis Hopper bought her house. The pueblo, meanwhile, fought for sixty years to recover Blue Lake, its most sacred site, which the government had absorbed into a national forest in 1906; in 1970 President Nixon signed a law returning it. In 1992 the pueblo became a UNESCO World Heritage Site, and it is still a living town with no electricity or running water inside its historic walls."
+   "Taos Pueblo, the northernmost of the New Mexico pueblos, is thought to have been built between about 1000 and 1450 on both banks of the Rio Pueblo de Taos, also called Red Willow Creek; the town’s name comes from the Taos language and means ‘place of red willows’. The pueblo held a trade fair each autumn after harvest, where Rio Grande peoples traded with their Plains neighbours. Members of Coronado’s expedition arrived in 1540, and the Spanish settlement of Don Fernando de Taos, begun about 1615, was occupied only off and on as conflict recurred: a revolt in 1640, the Pueblo Revolt of 1680, which Po’pay organised from Taos Pueblo, and armed resistance that lasted until 1696.",
+   "Comanche raids from the plains struck Taos repeatedly in the 1770s, and in 1796–1797 the Don Fernando de Taos land grant gave land to 63 Spanish families, who built a fortified adobe plaza that is still the centre of town. Beaver trappers made Taos home in the early 1800s. Early in the 20th century about 19,000 ha of the pueblo’s mountain land, including sacred Blue Lake, was taken into what became the Carson National Forest; it was returned in 1970, when President Nixon signed Public Law 91-550. The town was incorporated in 1934, and Ernie and Rhoda Blake founded Taos Ski Valley in 1955.",
+   "After American forces took New Mexico in 1846, Hispano and Pueblo rebels killed the new territorial governor, Charles Bent, at his house north of the plaza on 19 January 1847. Painters arrived from 1898, the Taos Society of Artists formed in 1915, and Mabel Dodge, who came in 1917 and in 1923 married Tony Lujan of Taos Pueblo, drew writers and artists including D. H. Lawrence, Georgia O’Keeffe, Ansel Adams and Willa Cather. The pueblo became a UNESCO World Heritage Site in 1992. At the 2020 census the town had 6,474 people with a median age of 50.4; 44% were Hispanic or Latino and 5% American Indian."
   ],
   "deepTitle": "Pueblo and painters",
   "deep": [
-   "Blumenschein and Phillips arrived at a town that was already a crossroads of cultures: the Tiwa pueblo three kilometres to the north, the Hispano plaza of Don Fernando de Taos, and a scattering of Anglo traders and mountain men. Kit Carson had made Taos his home base for decades, marrying into a local Hispano family; his house is now a museum. The painters' Taos was romantic and often staged — they posed Pueblo models in costumes and invented scenes — but it made the town an art colony that still has dozens of galleries.",
-   "D.H. Lawrence lived on a ranch in the mountains north of Taos in the mid-1920s, a gift from Mabel Dodge to his wife Frieda, and wrote there about the light and the pueblo. He died in France in 1930. Years later Frieda had his ashes brought to the ranch and, by the most persistent local story, mixed them into the cement of the small memorial shrine on the hillside so that nobody could steal them. The ranch now belongs to the University of New Mexico.",
-   "The return of Blue Lake was a landmark. For decades Taos leaders petitioned Washington, insisting the lake was the source of their life and religion and could not be paid for with money. The 1970 law returned some 19,000 hectares of mountain watershed to the pueblo — the first time the federal government returned a large area of land to a tribe for religious reasons — and it became a turning point for Native rights across the country.",
-   "Since then Taos has grown in layers. Ernie Blake, a German-Swiss immigrant who scouted the mountains from a small plane, opened Taos Ski Valley in 1955. Michael Reynolds began building off-grid Earthships from tyres and bottles on the mesa west of town in the 1970s, and the Rio Grande Gorge Bridge, opened in 1965, carries traffic about 200 m above the river. Through it all the pueblo keeps its own calendar, closing to visitors for ceremonies, and its people still farm with water carried in the old acequias."
+   "Ernest Blumenschein and Bert Phillips were on a sketching trip from Denver toward Mexico in 1898 when a wagon wheel broke on the rough road in northern New Mexico. A coin toss sent Blumenschein to take the wheel into Taos for repair; he came back three days later, and the two went on to Taos, sold their horse and wagon and began to paint. Phillips stayed, while Blumenschein spent summers there for years and settled for good in 1919.",
+   "The painters often used people from the pueblo as models, and several of their houses and studios, among them the Blumenschein House and the Couse–Sharp studios, are on the National Register of Historic Places. The Taos Society of Artists disbanded in 1927, but the colony went on: later painters such as R. C. Gorman and Agnes Martin worked here, and the town now has more than 80 galleries and three art museums.",
+   "D. H. Lawrence and his wife Frieda arrived in September 1922 as Mabel Dodge’s guests. In 1924 she gave Frieda the Kiowa Ranch, about 20 km north in the mountains, where the couple lived for about two years. Lawrence died in France in 1930; in 1935 his body was exhumed and cremated, and his ashes are generally agreed to have been brought to the ranch and mixed into the concrete of its memorial stone. Frieda left the ranch to the University of New Mexico when she died in 1956.",
+   "The revolt of 1847 ended at the pueblo. On 3 February Colonel Sterling Price’s troops shelled the church where the rebels and others had taken refuge, then broke through its wall the next day; more than 150 people were killed. During the Civil War, Union officer Kit Carson had the American flag flown day and night on the plaza to stop Confederate sympathisers taking it down, and it still flies around the clock. Much later Dennis Hopper, who noticed Mabel Dodge’s house while filming Easy Rider, bought it."
   ]
  },
  "hero": {
-  "file": "Taos_Pueblo.jpg",
-  "alt": "Multi-story adobe buildings at Taos Pueblo beneath the Sangre de Cristo"
+  "file": "Taos plaza la fonda.jpg",
+  "alt": "Taos Plaza and the Hotel La Fonda, photographed in June 2007"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons near 7 °C, nights near −9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal winter meanHighC 7.1, meanLowC −9 (Daymet 1996–2025)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons near 28 °C, nights near 9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal summer meanHighC 28.5, meanLowC 9 (Daymet 1996–2025)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 356 mm of precipitation a year; July–August about 30%",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 356.2; July 57.4 mm, August 47.4 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Snow on the ground on about 104 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual snowpackDays 104.3 (snow on the ground)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "June humidity near 34%; day–night swing 19.5 °C summer, 16 °C winter",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "humidityPct June 33.8; summerDayNightSwingC 19.5; winterDayNightSwingC 16.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Spring: March 13 °C to May 22 °C highs, −5 °C to 3 °C lows, about 74 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 13.1, May 22.4; lowC Mar −4.6, May 2.7; spring precipMm 73.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Autumn: September 25 °C to November 12 °C, lows 6 °C to −5 °C, Sept–Oct about 70 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 25.1, Nov 12.1; lowC Sep 5.7, Nov −5.1; precip Sep 36.3, Oct 33.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 139 frost-free days, about 1,110 growing degree days, 185 frost days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 139; growingDegreeDaysBase10C 1113; frostDays 185",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "Day above 35 °C about 0.3 a year, no nights above 20 °C, coldest night about −21 °C, longest dry spell about 42 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 0.3; nightsAbove20C 0; coldestNightOfAnAverageYearC −21; longestDrySpellDays 41.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "April–June each about 22–26 mm; afternoons 17 °C in April to 28 °C in June",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Apr 25.8, May 23.1, Jun 21.8; highC Apr 17.4, Jun 28.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer highs +0.2 °C and precipitation about 4% lower than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.2, annualPrecipDeltaPct −3.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Santa Fe winter nights near −7 °C, 154 frost-free days, 66 snow days; Los Alamos −6 °C and 177 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "santa-fe-nm DJF low −6.8, frostFreeDays 154, snowpackDays 66; los-alamos DJF low −6.0, frostFreeDays 177",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb, close to the BSk line",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "classifyKoppen on the sheet: Dfb; 356 mm against an aridity threshold of 318 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Taos is Dfb bordering on BSk",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "Taos has a warm-summer humid continental climate ( Köppen Dfb ), though it borders on a semi-arid climate ( BSk )",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 2,124 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "The elevation of the town is 6,969 feet (2,124 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Wheeler Peak 4,011 m, highest point in New Mexico",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "Just north of Taos is Wheeler Peak , at 13,161 feet (4,011 m) , the highest point in New Mexico.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Gorge cuts basalt flows of the Taos Plateau volcanic field west of town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "Just to the west of Taos is the Rio Grande Gorge , cutting through the basalt flows of the Taos Plateau volcanic field",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Plains averaging about 2,130 m with volcanic cones; gorge up to about 240 m deep through basalt and ash",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/programs/national-conservation-lands/new-mexico/rio-grande-del-norte-national-monument",
+    "quote": "plains at an average elevation of 7,000 feet, dotted by volcanic cones ... a narrow gorge up to 800 feet in depth through layers of volcanic basalt flows",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "About 119 km of the Rio Grande Wild and Scenic River in the monument",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/programs/national-conservation-lands/new-mexico/rio-grande-del-norte-national-monument",
+    "quote": "includes 74 miles of the river as it passes through the 800-foot deep Rio Grande Gorge",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Important winter range and wildlife corridor",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/programs/national-conservation-lands/new-mexico/rio-grande-del-norte-national-monument",
+    "quote": "The monument is an important area for wintering animals, and provides a corridor by which wildlife move between the two mountain ranges.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Orilla Verde and Wild Rivers recreation areas along the Wild and Scenic River",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/programs/national-conservation-lands/new-mexico/rio-grande-del-norte-national-monument",
+    "quote": "The Orilla Verde Recreation Area is located within the Río Grande Del Norte National Monument and along the Río Grande Wild and Scenic River.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Gorge Bridge dedicated September 1965 on US 64, about 180 m above the river",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rio_Grande_Gorge_Bridge",
+    "quote": "The bridge was dedicated September 10, 1965 ... The bridge is a part of U.S. Route 64",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Gorge Bridge about 16 km west-northwest (coordinates 16.1 km at 298°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rio_Grande_Gorge_Bridge",
+    "quote": "Roughly 600 feet (180 m) above the Rio Grande; coordinates 36.47611, −105.73222",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Dry conifer forest on lower slopes, subalpine forest higher",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/surface-fire-crown-fire-fire-history-taos-valley-watersheds-new-mexico-usa",
+    "quote": "high-elevation subalpine plots in today’s Village of Taos Ski Valley ... nearby lower elevation dry conifer forests",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Surface fires at 9–29-year median intervals; patches >640 ha; 1664, 1715, 1842; collapse by 1899; at least 119 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/surface-fire-crown-fire-fire-history-taos-valley-watersheds-new-mexico-usa",
+    "quote": "Historical fire regimes collapsed across the three watersheds by 1899, leaving all sites without fire for at least 119 years.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Low-severity surface fires every 9–29 years (median) on south aspects",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/surface-fire-crown-fire-fire-history-taos-valley-watersheds-new-mexico-usa",
+    "quote": "Low-severity, frequent (9–29-year median interval) surface fires burned on the south aspects in nearby lower elevation dry conifer forests",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Hermits Peak–Calf Canyon Fire about 138,000 ha in San Miguel, Mora and Taos counties, largest in NM history",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Calf_Canyon/Hermits_Peak_Fire",
+    "quote": "burned 341,471 acres (138,188 hectares) ... in San Miguel , Mora , and Taos counties",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Smoke columns visible from Taos",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Calf_Canyon/Hermits_Peak_Fire",
+    "quote": "The smoke columns were highly visible for long distances, including in Santa Fe, Taos , Moriarty , and Albuquerque",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "EPA links wildfire smoke to medical visits",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+    "quote": "Wildfire smoke can reduce air quality and increase medical visits for chest pains, respiratory problems, and heart problems.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Most of NM warmed at least 1 °F (about 0.6 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+    "quote": "Most of the state has warmed at least one degree (F) in the last century.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Sangre de Cristo snowpack declined at all long-term sites",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+    "quote": "Ski areas like Taos Ski Valley ... depend on seasonal snowpack, which has declined at all long-term monitoring sites in the Sangre de Cristo range.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Rainfall more likely to decrease; droughts more severe",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+    "quote": "Annual rainfall is more likely to decrease than increase. So soils are likely to be drier ... making droughts more severe.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Wildfire severity, frequency and extent up; shorter ski season",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+    "quote": "Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Heat waves becoming more common in the Southwest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+    "quote": "Throughout the southwestern United States, heat waves are becoming more common",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Monsoon high over northern Mexico in June, winds turn south or southeasterly, moisture from Pacific and Gulf of California",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/abq/northamericanmonsoon-intro",
+    "quote": "the prevailing winds change from westerly to south or southeasterly over much of Mexico and the southwest U.S.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Onset around 3 July in SW New Mexico and 9 July at Albuquerque",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/abq/northamericanmonsoon-intro",
+    "quote": "average onset occurs around July 3 for the southwest corner of the state and around July 9 for the central Rio Grande valley, including Albuquerque",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Bursts and breaks; dry winters followed by wetter monsoons; 2006",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/abq/northamericanmonsoon-intro",
+    "quote": "our recent record wettest monsoon (summer of 2006) followed an exceptionally dry winter.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Flash floods within minutes; water reaches places with no rain; burn scars prone to debris flows at least 2 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/abq/northamericanmonsoon-flashfloods",
+    "quote": "Most burn areas are prone to debris flows for at least 2 years, and sometimes as many as 4 or 5 years.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Water channelled to arroyos that saw no rain",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/abq/northamericanmonsoon-flashfloods",
+    "quote": "The variable terrain of New Mexico can often channel water to locations that have not even received recent rainfall.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Lightning up to about 16 km from the rain shaft",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/abq/northamericanmonsoon-lightning",
+    "quote": "Lightning can strike from up to 10 miles away from the rain shaft of a thunderstorm.",
+    "via": "page"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Taos station normals: 323 mm precipitation, about 72 cm snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00298668&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL",
+    "quote": "USC00298668, ANN-PRCP-NORMAL 12.70, ANN-SNOW-NORMAL 28.4 (inches)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Taos station at an elevation of 2,123 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00298668&format=csv&dataTypes=ANN-PRCP-NORMAL&includeStationLocation=1&includeStationName=1",
+    "quote": "USC00298668, TAOS, NM US, 36.3906, -105.5864, ELEVATION 2122.9",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Station mean annual minimum −23.1 °C (1981–2010) and record low −33 °C, extremes from 1892",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "Mean minimum °F (°C) ... −9.6 (−23.1); Record low −27 (−33); extremes 1892–2016; XMACIS2 (mean maxima/minima ... 1981–2010)",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 map: Taos dot in zone 5b, slopes to the east 6a",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NM300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map, New Mexico: Taos dot in the light-blue 5b band; green 6a on slopes east",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Taos zone 5b (second source)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/new-mexico/taos/climate-data",
+    "quote": "The current Taos page shows zone 5b, with a range of -15°F to -10°F.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Fernando: deep, well-drained, alluvial and eolian, high intermountain valleys, type location Taos County, calcic at 25–40 in",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FERNANDO.html",
+    "quote": "deep, well drained soils that formed in alluvial and eolian sediments ... Depth to the calcic horizon is 25 to 40 inches.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Typical pedon pH 8.4 at surface to 7.8 deepest",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FERNANDO.html",
+    "quote": "The surface horizon is listed at pH 8.4 ... The C2ca horizon ... is described as slightly alkaline (pH 7.8).",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Silty soil, frost heave, mud season",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "area soil is heavy with silt , which makes it vulnerable to frost heaving",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Late frost is the top problem for fruit in central and northern NM",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.nmsu.edu/_circulars/CR701/index.html",
+    "quote": "Late frosts are the number one issue challenging fruit production in central and northern New Mexico.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Apricots as shade trees; apples bloom later but still get frost",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.nmsu.edu/_h/H310/",
+    "quote": "Home gardeners in northern New Mexico can consider apricots as shade trees that produce fruit only occasionally.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Blue Lake water supports Pueblo corn, fruit and beans",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos_Pueblo",
+    "quote": "providing the main water supply that supports their agricultural activities, including corn cultivation, fruit growing, bean production",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Pueblo built about 1000–1450; borders north boundary of town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "The Taos Pueblo , which borders the north boundary of the town of Taos ... built between 1000 and 1450 AD",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Pueblo on both banks of Rio Pueblo de Taos, also called Red Willow Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos_Pueblo",
+    "quote": "The settlement was built on either side of Rio Pueblo de Taos , also called Rio Pueblo and Red Willow Creek",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Name from the Taos language meaning place of red willows",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "the town's name derives from the native Taos language meaning “(place of) red willows”",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Autumn trade fair; Coronado expedition 1540",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos_Pueblo",
+    "quote": "Taos Pueblo hosted a trade fair each fall after the agricultural harvest.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Don Fernando de Taos c.1615; revolt 1640; resistance until 1696",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "Taos Pueblo continued armed resistance to the Spanish until 1696, when Governor Diego de Vargas defeated the Indians at Taos Canyon.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Po’pay organised the 1680 revolt from Taos Pueblo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pueblo_Revolt",
+    "quote": "Popé took up residence in Taos Pueblo ... and spent the next five years seeking support for a revolt",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Comanche raids 1770s; 1796–1797 grant to 63 families; fortified plaza; beaver trappers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "Between 1796 and 1797, the Don Fernando de Taos land grant gave land to 63 Spanish families in the Taos valley.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "About 19,000 ha taken into Carson NF; returned 1970 under Public Law 91-550",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos_Pueblo",
+    "quote": "The Pueblo's 48,000 acres (19,000 ha) of mountain land ... returned in 1970 ... Richard Nixon signed ... Public Law 91-550.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "US control after Battle of Santa Fe, August 1846",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos_Pueblo",
+    "quote": "New Mexico came under United States control after the Battle of Santa Fe in August 1846.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Bent killed 19 January 1847 at home north of the plaza",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "Located just north of the Taos Plaza, this street was the location of Governor Charles Bent's home ... killed ... on January 19, 1847.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Taos Society of Artists 1915–1927",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos_Society_of_Artists",
+    "quote": "Established in 1915, it was disbanded in 1927.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Mabel Dodge came 1917, married Tony Lujan 1923, hosted Adams, Cather, O’Keeffe",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mabel_Dodge_Luhan",
+    "quote": "In 1917, Dodge, her husband Maurice Sterne, and Elsie Clews Parsons moved to Taos ... Tony Lujan, a Native American whom she would marry in 1923",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "2020: 6,474 people, median age 50.4, 44.1% Hispanic, 5.0% American Indian",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "As of the 2020 census , Taos had a population of 6,474. The median age was 50.4 years.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Incorporated 1934; Blakes founded Taos Ski Valley 1955",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos_Ski_Valley,_New_Mexico",
+    "quote": "In 1955, Ernie and Rhoda Blake founded the area as a ski mountain.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Wagon wheel broke; Blumenschein back three days later; sold horse and wagon; settled 1919",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ernest_L._Blumenschein",
+    "quote": "When Blumenschein returned three days later with the repaired wheel, they continued to Taos, where they sold their horse and equipage",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Coin toss decided who took the wheel; Phillips stayed",
+    "verdict": "supported",
+    "sourceUrl": "https://harwoodmuseum.org/?p=54",
+    "quote": "search summary of accounts including the Harwood page: the two men flipped a coin to decide who would carry it to town",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Lawrence arrived early September 1922 as Mabel Dodge’s guest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mabel_Dodge_Luhan",
+    "quote": "arriving with his wife, Frieda , in early September 1922.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Kiowa Ranch given to Frieda 1924; Lawrence died 1930; ashes in memorial stone; left to UNM 1956",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/D._H._Lawrence_Ranch",
+    "quote": "it generally is agreed that they were brought to New Mexico and then mixed with concrete to form part of the large memorial stone",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Price shelled the church 3 February; wall broken next day; more than 150 killed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos_Pueblo",
+    "quote": "Price bombarded the town and the church ... on February 3. The next day, a hole was broken in the wall ... More than 150 people were killed",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Kit Carson flag flown day and night; still continuous",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "the American flag is displayed continuously at Taos Plaza (both day and night) ... Kit Carson ... fly the flag 24 hours a day.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Dennis Hopper bought Mabel Dodge’s house after noticing it while filming Easy Rider",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mabel_Dodge_Luhan",
+    "quote": "Mabel Dodge Luhan House, which Dennis Hopper bought after having noticed it while filming Easy Rider .",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Three art museums and more than 80 galleries",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "There are three art museums in Taos: Harwood Museum of Art , Taos Art Museum , and Millicent Rogers Museum ... more than 80 art galleries",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Pueblo UNESCO 1992; about 150 live in main buildings year-round",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "About 150 people live within the main pueblo buildings year-round. [ 9 ] The Taos Pueblo was added as a UNESCO World Heritage Site in 1992.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "No electricity or running water in the pueblo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos_Pueblo",
+    "quote": "In the pueblo, electricity, running water , and indoor plumbing are prohibited.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Ranchos de Taos 2,707 (2020); church begun 1772, completed 1815",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ranchos_de_Taos,_New_Mexico",
+    "quote": "In 1772 a mission church was begun ... In 1815 the San Francisco de Asis Mission Church was completed.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Arroyo Seco 1,979 (2020); GNIS elevation 7,582 ft (2,311 m); settled 1804 on 1745 grant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arroyo_Seco,_New_Mexico",
+    "quote": "Arroyo Seco was settled in 1804, on a Spanish land grant made on October 7, 1745.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Taos Ski Valley 77 (2020) at 2,841 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos_Ski_Valley,_New_Mexico",
+    "quote": "As of the 2020 census , Taos Ski Valley had a population of 77 ... sited at an elevation of 9,321 feet (2,841 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Taos Powderhorn SNOTEL 3,370 m; about 970 mm precipitation, about 780 cm snowfall (2011–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos_Ski_Valley,_New_Mexico",
+    "quote": "Taos Powderhorn is a SNOTEL weather station ... near Kachina peak, at an elevation of 11,057 feet (3,370 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Four ski areas; Kachina lift top 3,804 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "The Taos area has four ski areas – Taos Ski Valley , Red River ski area, Sipapu and Angel Fire ski area",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "All Souls’ Day closure of the pueblo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos_Pueblo",
+    "quote": "on All Souls' Day , the Taos Pueblo spend a day with their families and close their village to any non-Indian.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "South Boundary National Recreation Trail east of town, ranked best in NM",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "The South Boundary National Recreation Trail, east of town in Carson National Forest, is consistently ranked the best mountain bike trail in New Mexico",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Harwood Museum run by UNM",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "University of New Mexico (UNM) operates a community campus in Taos ... such as the UNM Harwood Museum of Art",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Holy Cross is a 25-bed critical access hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://holycrossmedicalcenter.org/about-us/mission-vision-history/",
+    "quote": "It describes itself as a not-for-profit, 25-bed critical access community hospital",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Airport north on US 64; free Chile Line incl. seasonal ski valley; Taos Express to Rail Runner",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "It provides fare-free in-town service as well as seasonal service up to Taos Ski Valley.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "County 2020: 24.7% of housing vacant, homeowner vacancy 1.8%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos_County,_New_Mexico",
+    "quote": "There were 20,904 housing units, of which 24.7% were vacant ... The homeowner vacancy rate was 1.8%",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone + thingsToDo",
+    "claim": "Distances and bearings: Ranchos 5.3 km at 218°, Arroyo Seco 12.3 km at 345°, Ski Valley 23.7 km at 31°, Lawrence Ranch 19.5 km at 355°",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+    "quote": "Coordinates from Wikipedia geo tags compared with the place coordinate 36.4072, −105.5734; check-bearings reports 0 disagreements",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons description names Taos Plaza and Hotel La Fonda, June 2007; GFDL, CC BY-SA 3.0, CC BY 2.5",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taos_plaza_la_fonda.jpg",
+    "quote": "Taos Plaza and Hotel La Fonda taken in June 2007",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "Adobe walls on the plaza warm quickly in thin air at an elevation of 2,124 m, then lose that warmth fast after dark.",
+    "now": "Days on the plaza warm quickly in the thin air at an elevation of 2,124 m, and the warmth drains away fast after dark.",
+    "why": "No source says adobe walls lose heat fast; adobe’s thermal mass releases heat slowly. Kept only the sourced day–night swing."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "turns winds southerly over the Southwest as a high builds to the north in July",
+    "now": "turns winds from westerly to southerly over the Southwest as a high-pressure ridge builds over northern Mexico and shifts north",
+    "why": "NWS: the monsoon high builds over northern Mexico in June and shifts north; the draft placed the high ‘to the north’."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "with a calcic horizon about 64–100 cm down and a lower horizon near pH 7.8.",
+    "now": "with a calcic horizon about 64–100 cm down; its typical pedon runs from pH 8.4 near the surface to 7.8 at depth.",
+    "why": "The series description gives pH 8.4 at the surface down to 7.8 in the deepest horizon; the draft named only the 7.8 horizon."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "and late-blooming apples have a better chance of a crop;",
+    "now": "and although apples bloom later than most fruit trees, it warns that late frost still often injures them everywhere but southern New Mexico;",
+    "why": "NMSU H-310 says apples flower later but late spring frost injury is still frequent outside southern New Mexico; ‘better chance of a crop’ was not stated."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "and that burn scars stay prone to flash floods and debris flows for at least two years.",
+    "now": "and that most burn scars stay prone to debris flows for at least two years.",
+    "why": "NWS: ‘Most burn areas are prone to debris flows for at least 2 years’ — not all burn scars, and the figure is for debris flows."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "the Taos station’s 1991–2020 mean annual minimum is −23.1 °C and its record low −33 °C,",
+    "now": "the Taos station’s mean annual minimum (1981–2010) is −23.1 °C and its record low, in records from 1892, is −33 °C,",
+    "why": "The station table credits mean maxima and minima to xmACIS2 for 1981–2010, not to the 1991–2020 normals."
+   },
+   {
+    "field": "place.settlementsWithinZone[Arroyo Seco].note",
+    "was": "About 13 km north-northwest",
+    "now": "About 12 km north-northwest",
+    "why": "Straight-line distance from the place coordinate to Wikipedia’s Arroyo Seco coordinate is 12.3 km at 345°."
+   },
+   {
+    "field": "profile.deepSections[warm-afternoons-cold-nights]",
+    "was": "gives a 1991–2020 mean annual minimum of −23.1 °C and a record low of −33 °C.",
+    "now": "gives a mean annual minimum of −23.1 °C (1981–2010) and a record low of −33 °C.",
+    "why": "The mean minimum is from xmACIS2 for 1981–2010, not the 1991–2020 normals."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Snowfall and the record low come from the Taos cooperative station (1991–2020 normals; extremes from 1892).",
+    "now": "Snowfall, precipitation and the record low come from the Taos cooperative station (1991–2020 normals; extremes from 1892; mean annual minimum 1981–2010).",
+    "why": "Period of the station’s mean annual minimum corrected to 1981–2010."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "beside the Rio Pueblo de Taos",
+    "now": "on both banks of the Rio Pueblo de Taos",
+    "why": "Wikipedia: the pueblo was built on either side of the stream, which flows through the middle of the compound."
+   }
+  ],
+  "removed": []
  }
 }

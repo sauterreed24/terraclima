@@ -9,6 +9,10 @@ export interface PlaceNotes {
   risks?: Partial<Record<keyof Place["risks"], string>>;
   soil?: string;
   homeGarden?: string;
+  /** The grows-well and tricky lists and the orchard note (round 24; first load keeps `growability.clues`). */
+  growsWell?: string[];
+  tricky?: string[];
+  orchard?: string;
   liveSources?: NonNullable<LivedSignals["sources"]>;
   /**
    * The one-line notes of the zone's settlements, things to do and nearby contrasts, index by index

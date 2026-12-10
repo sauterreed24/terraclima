@@ -225,8 +225,8 @@ export function buildDerivedDeepSections(place: Place): PlaceDeepSection[] {
   if (!existing.has("appendix-ground-garden")) {
     const g = place.growability;
     const s = place.soil;
-    const grows = g.growsWell.length ? g.growsWell.slice(0, 5).join(", ") : "—";
-    const tricky = g.tricky.length ? g.tricky.slice(0, 4).join(", ") : "—";
+    const grows = g.growsWell?.length ? g.growsWell.slice(0, 5).join(", ") : "—";
+    const tricky = g.tricky?.length ? g.tricky.slice(0, 4).join(", ") : "—";
     const ph = `${s.phRange[0]}–${s.phRange[1]}`;
     const groundParas = [
       `${withPeriod(s.texture)} Drainage is ${s.drainage} and soil pH runs about ${ph}. The garden score is ${g.score}/100. Grows well: ${grows}. Needs extra care: ${tricky}.`,

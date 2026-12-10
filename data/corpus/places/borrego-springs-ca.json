@@ -11,20 +11,20 @@
   "lat": 33.2559,
   "lon": -116.3748,
   "elevationM": 180,
-  "reliefContext": "Sunken desert valley within California's largest state park; walled by the Santa Rosa and Vallecito ranges.",
-  "biome": "Sonoran Desert (Colorado subdivision)",
+  "reliefContext": "Borrego Springs lies on the floor of the Borrego Valley at an elevation of 180 m, ringed by Anza-Borrego Desert State Park. The Santa Rosa Mountains, topped by Toro Peak at an elevation of 2,657 m, rise to the north and the Vallecito Mountains to the south.",
+  "biome": "Colorado Desert, the western part of the Sonoran Desert: creosote bush and bur sage on the bajadas, palo verde, cacti and ocotillo, smoke tree, mesquite and catclaw in the washes, and California fan palm oases in the canyons",
   "koppen": "BWh",
   "archetypes": [
    "desert-oasis",
-   "humidity-refuge"
+   "rain-shadow-sanctuary"
   ],
   "drivers": [
    "rain-shadow",
    "continentality"
   ],
-  "summaryShort": "California's first International Dark-Sky Community — a deep desert valley with brutal summers and perfect winters.",
-  "summaryImmersive": "Borrego Springs lies in a desert valley about 180 m above sea level, walled in by the Santa Rosa and Vallecito mountains inside Anza-Borrego Desert State Park. The mountains block Pacific storms, and only about 150 mm of rain falls in a year, most of it in winter. Winter is the season to be here, with afternoons near 21°C, nights near 7°C and one clear day after another. Summer afternoons average about 39°C and July reaches about 41°C, so daily life moves to the early morning and after dark. The town keeps its lights low and is a certified dark-sky community. Water comes from a declining aquifer.",
-  "whyDistinct": "Deep basin rain shadow produces extreme aridity; isolation from urban areas preserves exceptional night-sky quality.",
+  "summaryShort": "A village on the Borrego Valley floor, wholly surrounded by Anza-Borrego Desert State Park: winter afternoons near 21°C, summer afternoons near 39°C, and California’s first International Dark Sky Community.",
+  "summaryImmersive": "Borrego Springs spreads across a flat valley floor at an elevation of 180 m, with the Santa Rosa Mountains to the north, the Vallecito Mountains to the south, and the largest state park in California on every side. Winter is the reason most people come: afternoons near 21°C, nights near 7°C and frost on less than one night in an average year. The grid record gives about 146 mm of rain a year, about 70% of it from December to March, and after a wet winter the desert floor fills with wildflowers. Summer is the other half of the bargain. Afternoons average about 39°C, about 125 days a year pass 35°C, and July nights stay near 24°C. The town has no traffic lights and keeps its outdoor lighting low for the stars. Every tap draws on one aquifer, and by the mid-2000s the valley was using about four times as much water as nature puts back.",
+  "whyDistinct": "The valley floor sits on the dry side of the Peninsular Ranges. Julian, about 28 km southwest at an elevation of 1,288 m, averages about 622 mm of precipitation a year (1991–2020); the Borrego Desert Park station averages about 132 mm over the same years. That this is a rain shadow is the editor’s inference from terrain and these two stations, not a measured study of the valley. Low elevation and dry air then let the floor heat hard by day and cool fast at night, a summer day–night swing of about 17°C.",
   "climate": {
    "tempHighC": [
     20.1,
@@ -70,7 +70,7 @@
    ],
    "annualPrecipMm": 125,
    "frostFreeDays": 330,
-   "hardinessZone": "9b",
+   "hardinessZone": "10a",
    "humidity": [
     40,
     36,
@@ -101,63 +101,77 @@
    ]
   },
   "soil": {
-   "texture": "Desert sandy loam over alluvium",
+   "texture": "Sandy and gravelly alluvium on fans and the valley floor; not confirmed from a soil survey of the valley",
    "drainage": "excessive",
    "phRange": [
-    7.2,
+    7.8,
     8.4
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "No soil survey of the Borrego Valley was opened for this entry, so the texture and the pH range are an editor’s estimate for desert alluvium, not published figures. USGS found total dissolved solids and nitrate above water-quality thresholds in the upper aquifer in the north of the valley, which matters for irrigation."
   },
   "growability": {
    "score": 40,
-   "hardinessZone": "9b",
+   "hardinessZone": "10a",
    "growsWell": [
-    "Date palms",
-    "Citrus (with water)",
-    "Desert-adapted natives"
+    "Citrus, the main farm crop in the north of the valley",
+    "Cool-season vegetables sown from September",
+    "Native desert plants such as ocotillo, palo verde and desert ironwood",
+    "California fan palm, native to the park’s canyons"
    ],
    "tricky": [
-    "Anything not desert-adapted"
-   ]
+    "Thirsty lawns and orchards, as pumping allocations shrink",
+    "Tomatoes and other warm-season crops through the summer heat",
+    "Fruit that needs winter chill, with frost on less than one night a year"
+   ],
+   "orchard": "Irrigated farming began after the first successful modern well in 1926, and citrus became the main crop; a 2016 local estimate put about 800 ha of citrus in the north of the valley. Under the 2021 groundwater judgment pumping allocations fall by about three-quarters by 2040, and groves are being fallowed, so a new orchard depends on securing water.",
+   "homeGarden": "The UC Master Gardener planting table for the desert valleys puts lettuce from September to December, cabbage and kale from September to November, and tomatoes from December to March, so the garden year runs opposite to most of the country. The 2023 USDA map shades the valley floor zone 10a, with 9b on the slopes around it."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In the editor’s reading the sparse valley-floor scrub carries little fire, but the 2012 Banner Fire burned to the edge of Shelter Valley, about 21 km south-southwest, and the Vallecito Lightning Complex threatened Ranchita the same year; EPA expects hotter, drier conditions to make California wildfires more frequent and severe."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening",
-    "note": "Flash flooding in arroyos."
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "Rain is rare but can arrive all at once: the Borrego Desert Park station’s wettest day was 69 mm on 17 August 1977, and in August 2023 Tropical Storm Hilary sent San Felipe Wash over its banks, flooding ground along and north of State Route 78, and closed the Yaqui Pass road (County Route S3)."
    },
    "drought": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 146 mm of rain falls in an average year, with dry spells of about five months; groundwater is effectively the only supply, and by the mid-2000s the valley used about four times its natural recharge (USGS)."
    },
    "extremeHeat": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid record averages about 125 days a year above 35°C and 99 nights above 20°C; the Borrego Desert Park station reached 50°C on 25 June 1990 and again on 20 June 2016."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about 0°C on the grid; the station’s record low is −7°C, on 5 January 1971, and about 17 cm of snow fell there in December 1967."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Blowing dust is the commoner problem: wind advisories for Borrego Springs have warned of west winds gusting near 90 km/h and reduced visibility. EPA notes that wildfire smoke can reduce air quality."
    },
    "storm": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Wind advisories bring gusts near 90 km/h across the desert, and on 20 August 2023 the state park headquarters in town recorded about 53 mm of rain from Tropical Storm Hilary, as floods closed roads into the valley."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town sits on a flat valley floor; the exposure is on the mountain roads, where Hilary’s August 2023 rain washed out State Route 78 at Yaqui Pass and closed County Route S22 for days."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland, about 95 km northeast of San Diego at an elevation of 180 m; no coastal exposure."
    }
   },
   "scores": {
@@ -171,125 +185,1049 @@
   "liveSignals": {
    "costPressure": 48,
    "accessFriction": 76,
-   "note": "International Dark-Sky status and winter perfection come with summer heat stress, groundwater limits, and a long drive to El Centro or San Diego for specialty care. Borrego Valley's unincorporated service base keeps daily errands simple but narrow.",
+   "note": "Borrego Springs is unincorporated and small, 3,073 people in 2020, with tourism its main industry. The town’s health centre is a community clinic without an emergency department, and a 2022 local report named a hospital in Brawley as the closest for ground ambulance transport. The 2021 groundwater judgment cuts every pumper’s allocation year by year, which bears on the supply and cost of water for any property.",
    "sources": [
     {
-     "label": "International Dark-Sky Association — Borrego Springs",
-     "url": "https://darksky.org/places/borrego-springs-dark-sky-community/"
+     "label": "Wikipedia — Borrego Springs, California (population, economy, lighting)",
+     "url": "https://en.wikipedia.org/wiki/Borrego_Springs,_California"
     },
     {
-     "label": "San Diego County — Borrego Springs community plan",
-     "url": "https://www.sandiegocounty.gov/content/sdc/pds/borrego-springs.html"
+     "label": "Wikipedia — Anza-Borrego Desert State Park (setting, visitors)",
+     "url": "https://en.wikipedia.org/wiki/Anza-Borrego_Desert_State_Park"
+    },
+    {
+     "label": "USGS — Borrego Valley groundwater conditions",
+     "url": "https://www.usgs.gov/centers/california-water-science-center/science/borrego-valley-groundwater-conditions"
+    },
+    {
+     "label": "HCAI facility profile — Borrego Medical Clinic (community clinic)",
+     "url": "https://oshpd.ca.gov/facility/borrego-medical-clinic/"
+    },
+    {
+     "label": "Borrego Sun (Feb 2022) — webinar notes on ground ambulance transport to Brawley",
+     "url": "https://borregosun.com/story/2022/02/01/news/abdnha-webinar-highlights-issues-updates/6891.html"
     }
    ]
   },
   "relocationFit": [
-   "winter-only retirees",
-   "astronomers"
+   "winter residents (snowbirds)",
+   "retirees with a summer home elsewhere",
+   "amateur astronomers",
+   "desert naturalists"
   ],
   "travelFit": [
-   "wildflower blooms",
-   "night sky"
+   "spring wildflowers",
+   "dark-sky stargazing",
+   "palm-oasis hikes",
+   "badlands viewpoints",
+   "Anza expedition history",
+   "outdoor sculpture"
   ],
-  "whoWouldLove": "People who want dry winter perfection and can escape summer.",
-  "whoMightNot": "Year-round heat-sensitive.",
-  "confidence": "high"
+  "whoWouldLove": "Winter residents who want months of mild, dry days, amateur astronomers, desert hikers and wildflower watchers, and people content with a small village where the state park begins at the edge of town.",
+  "whoMightNot": "Anyone who must stay through summer without reliable air conditioning, who needs a hospital close by, or who wants a lush garden, since the valley’s only water supply is being cut back sharply.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Borrego Springs",
+    "role": "hub",
+    "population": "3,073 (2020)",
+    "note": "An unincorporated census-designated place and the state park’s headquarters town; Christmas Circle, a roundabout between the airport and downtown, is its landmark, and tourism is its main industry."
+   },
+   {
+    "name": "Ranchita",
+    "role": "hamlet",
+    "note": "About 14 km west-southwest, up in the mountains on Montezuma Valley Road at an elevation of 1,239 m; a post office opened in 1917, but many of the new residents left within a decade for lack of water."
+   },
+   {
+    "name": "Shelter Valley",
+    "role": "hamlet",
+    "note": "About 21 km south-southwest at an elevation of 707 m along County Route S2; like Borrego Springs it is entirely surrounded by the state park, and the 2012 Banner Fire reached its edge without destroying any buildings."
+   },
+   {
+    "name": "Ocotillo Wells",
+    "role": "waypoint",
+    "note": "About 26 km east-southeast on State Route 78 at an elevation of 50 m, near the Ocotillo Wells State Vehicular Recreation Area; it shares Borrego Springs’ ZIP code, and the name became official in 1962."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Hike to Hellhole Palms",
+    "kind": "trail",
+    "season": "winter to early spring",
+    "note": "A grove of California fan palms, the only palm native to the western United States, in Hellhole Canyon near Maidenhair Falls; a popular hike from near the park visitor center."
+   },
+   {
+    "label": "Look over the Borrego Badlands from Font’s Point",
+    "kind": "vista",
+    "season": "autumn to spring",
+    "note": "A viewpoint east of town, reached by a dirt road that runs south from County Route S22, looking out over the Borrego Badlands; the Park Service names it as a vantage over the path of Anza’s 1775 expedition, and most of the park’s mammoth sites lie in the Borrego Badlands."
+   },
+   {
+    "label": "Find Ricardo Breceda’s metal sculptures",
+    "kind": "culture",
+    "season": "autumn to spring, in the cool hours",
+    "note": "More than 130 large rusted-steel animals at Galleta Meadows, many modelled on creatures from the valley’s fossil record, along with a long serpent whose head and body rise out of the sand."
+   },
+   {
+    "label": "Stargaze from the village",
+    "kind": "stargazing",
+    "season": "year-round",
+    "note": "Borrego Springs became an International Dark Sky Community in 2009, the first in California, and the surrounding park was named an International Dark Sky Park in 2018."
+   },
+   {
+    "label": "Follow Anza’s route into Coyote Canyon",
+    "kind": "historic",
+    "season": "winter",
+    "note": "The 1775 expedition camped at El Vado on Coyote Creek, about 10 km north of town, then at Santa Catarina at Lower Willows; both camps carry California Historical Landmark plaques, and the canyon is closed to through-driving at Middle Willows."
+   },
+   {
+    "label": "Watch for spring wildflowers",
+    "kind": "seasonal",
+    "season": "spring, after a wet winter",
+    "note": "The park holds about 600 native plant species; in peak superbloom years the visitors have been estimated at around 200,000, many times the town’s population."
+   },
+   {
+    "label": "Add a rock at the Peg Leg Smith monument",
+    "kind": "historic",
+    "season": "winter",
+    "note": "A rock pile and California Historical Landmark honouring the trapper who sold maps to a lost gold mine; the yearly Pegleg Smith Liars Contest keeps his tall tales going."
+   },
+   {
+    "label": "Watch aerobatic pilots over the airport",
+    "kind": "culture",
+    "season": "spring and autumn",
+    "note": "A practice and competition area north of Borrego Valley Airport, first designated in 1976; the San Diego Aerobatic Club holds two competitions there each year, and visitors may watch from the airport."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "placeId": "palm-springs-ca",
+    "label": "Palm Springs, CA",
+    "note": "About 66 km north-northwest in the Coachella Valley, at an elevation of 146 m. Its atlas record is a little hotter, with summer afternoons near 41°C and nights near 25°C against about 39°C and 23°C here, and a city’s lights in place of a dark-sky village."
+   },
+   {
+    "placeId": "idyllwild-ca",
+    "label": "Idyllwild, CA",
+    "note": "About 63 km north-northwest at an elevation of 1,650 m in the San Jacinto Mountains: the atlas record gives summer afternoons near 30°C, winter nights near 0°C and about 341 mm of precipitation in winter alone, roughly four times Borrego’s winter total."
+   },
+   {
+    "label": "Julian, CA",
+    "note": "About 28 km southwest at an elevation of 1,288 m: its station averages about 622 mm of precipitation and about 16 cm of snowfall a year (1991–2020), and it became California’s second International Dark Sky Community in 2021."
+   }
+  ]
  },
  "experience": {
-  "feel": "Borrego Springs feels like a sunken desert bowl under perfect stars — ringed by 2000 m peaks that cast a deep rain shadow, with glorious 22°C winter afternoons and apocalyptic 42°C summers where the only reasonable activity is waiting for dark.",
+  "feel": "Dry, bright and wide open. Winter afternoons near 21°C give way to nights near 7°C under a sky kept dark on purpose; in summer the valley floor reaches about 39°C by afternoon, and daily life moves to early morning and after dark.",
   "seasons": {
-   "winter": "The payoff season — afternoons near 20°C, nights near 6°C, clear sky after clear sky, and the International Dark-Sky Community designation earning its name every night.",
-   "spring": "Wildflower explosion — the Anza-Borrego superbloom when winter rains cooperate, afternoons climbing through the mid-20s, and heat building toward summer.",
-   "summer": "Survival mode — highs near 42°C, dew points often below 10%, and any outdoor activity confined to dawn and dusk until the stars return.",
-   "autumn": "Relief arriving — highs easing back through the 30s, the first comfortable evenings in October, and dark-sky season ramping back up."
+   "winter": "Afternoons near 21°C and nights near 7°C, with frost on less than one night in an average year. December to February brings about 82 mm, more than half the year’s rain, in a few storms between long dry spells.",
+   "spring": "Afternoons climb from about 25°C in March to about 33°C in May, nights from about 10°C to 16°C. After a wet winter the desert floor and bajadas bloom and the town fills with visitors; by May the heat is building.",
+   "summer": "Afternoons near 39°C and nights near 23°C, with July averaging about 40.5°C by afternoon. About 125 days a year pass 35°C and relative humidity averages about 25–30%, though a rare tropical storm can still flood the washes.",
+   "autumn": "Afternoons ease from about 37°C in September to 25°C in November, nights from about 21°C to 10–11°C. October is the turning month, and the winter season of visitors and part-year residents begins again."
   },
-  "travelerFit": "Visitors come for wildflower superblooms, night-sky astronomy, and California's first International Dark-Sky Community in a deep desert valley.",
-  "residentFit": "It rewards winter-only retirees and astronomers who can escape summer heat — not year-round residents who cannot tolerate brutal July and August.",
-  "texture": "Remarkable winter climate with increasingly marginal summers — the main things to weigh are groundwater limits, summer heat stress, and long drives to El Centro or San Diego for care."
+  "travelerFit": "Visitors come from autumn to spring for palm-oasis hikes, badlands viewpoints, Anza expedition sites, Breceda’s metal sculptures, wildflowers after wet winters, and the stars over a dark-sky village.",
+  "residentFit": "It suits retirees and winter residents with somewhere cooler to go in summer, astronomers and naturalists; year-round residents need dependable air conditioning, tolerance for long drives to a hospital and large stores, and patience with water cuts.",
+  "texture": "The same dry, low basin that gives the winters their clarity makes the summers dangerous and the water finite. By the mid-2000s the valley drew about four times more groundwater than nature replaced, and a 2021 judgment cuts pumping by about three-quarters by 2040, so farms are being retired and the town is working out what it will be without them."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Borrego Desert Park",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid-only; station validation pending.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Borrego Desert Park (USC00040983)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "note": "Annual precipitation about 132 mm; June–August afternoons about 40.9°C; December–February afternoons about 21.2°C and nights about 7.8°C; about 177 days a year at or above 32°C.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00040983&format=csv"
    },
    {
-    "label": "IDA Dark-Sky designation",
-    "kind": "other"
-   },
-   {
-    "label": "Anza-Borrego Desert State Park — California State Parks",
+    "label": "Wikipedia — Borrego Springs, California (station records, population, dark-sky status)",
     "kind": "other",
-    "url": "https://www.parks.ca.gov/?page_id=638"
+    "url": "https://en.wikipedia.org/wiki/Borrego_Springs,_California"
+   },
+   {
+    "label": "Wikipedia — Anza-Borrego Desert State Park (geology, fossils, plants, peoples)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Anza-Borrego_Desert_State_Park"
+   },
+   {
+    "label": "USGS California Water Science Center — Borrego Valley groundwater conditions",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/centers/california-water-science-center/science/borrego-valley-groundwater-conditions"
+   },
+   {
+    "label": "USGS — Groundwater study assists crucial sustainable water management in Borrego Valley",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/news/state-news-release/groundwater-study-assists-crucial-sustainable-water-management-borrego"
+   },
+   {
+    "label": "National Park Service — Anza Trail historic sites in California",
+    "kind": "other",
+    "url": "https://www.nps.gov/juba/learn/historyculture/california-anza-trail-sites.htm"
+   },
+   {
+    "label": "National Park Service — Anza-Borrego Desert State Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/places/anza-borrego-desert-state-park.htm"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
+    "kind": "usda",
+    "note": "Borrego Valley floor shaded 10a; surrounding slopes 9b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+   },
+   {
+    "label": "EPA — What climate change means for California (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+   },
+   {
+    "label": "Wikipedia — Julian, California (station normals, dark-sky status)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Julian,_California"
+   },
+   {
+    "label": "Wikipedia — Shelter Valley, California (2011–2012 wildfires)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shelter_Valley,_California"
+   },
+   {
+    "label": "Wikipedia — Pegleg Smith",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pegleg_Smith"
+   },
+   {
+    "label": "Wikipedia — Ricardo Breceda",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ricardo_Breceda"
+   },
+   {
+    "label": "Wikipedia — Santa Rosa Mountains (California)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Rosa_Mountains_(California)"
+   },
+   {
+    "label": "Wikipedia — Juan Bautista de Anza National Historic Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Juan_Bautista_de_Anza_National_Historic_Trail"
+   },
+   {
+    "label": "HCAI — Borrego Medical Clinic facility profile",
+    "kind": "other",
+    "url": "https://oshpd.ca.gov/facility/borrego-medical-clinic/"
+   },
+   {
+    "label": "Borrego Sun (2022) — closest hospital for ground transport",
+    "kind": "other",
+    "url": "https://borregosun.com/story/2022/02/01/news/abdnha-webinar-highlights-issues-updates/6891.html"
+   },
+   {
+    "label": "Borrego Sun (2021) — stipulated judgment and 75% pumping cut by 2040",
+    "kind": "other",
+    "url": "https://borregosun.com/story/2021/04/01/news/significant-ruling-for-borrego-springs-sub-basin/6284.html?m=false"
+   },
+   {
+    "label": "San Diego County — Borrego Valley groundwater basin (judgment approved 8 April 2021)",
+    "kind": "other",
+    "url": "https://www.sandiegocounty.gov/content/sdc/pds/SGMA/borrego-valley.html"
+   },
+   {
+    "label": "Borrego Sun (2016) — about 2,000 acres of citrus in the north valley",
+    "kind": "other",
+    "url": "https://borregosun.com/story/2016/01/13/news/borrego-springs-water-part-ii/1676.html?m=false"
+   },
+   {
+    "label": "San Diego County — land fallowing presentation",
+    "kind": "other",
+    "url": "https://www.sandiegocounty.gov/content/dam/sdc/pds/SGMA/Land-Fallowing-Presentation.pdf"
+   },
+   {
+    "label": "UC Master Gardener Program — time of planting (desert valleys)",
+    "kind": "other",
+    "url": "https://ucanr.edu/program/uc-master-gardener-program/time-planting"
+   },
+   {
+    "label": "NWS San Diego — Hilary impact narratives (2023)",
+    "kind": "noaa",
+    "url": "https://weather.gov/media/sgx/TropicalEventSummary/PSHSGX_2023EP09_Hilary_ImpactNarratives.pdf"
+   },
+   {
+    "label": "Borrego Sun (Sept 2023) — Hilary brings the rain and wind",
+    "kind": "other",
+    "url": "https://borregosun.com/story/2023/09/01/news/hilary-brings-the-rain-wind/8048.html"
+   },
+   {
+    "label": "The Weather Network — wind advisory listing for Borrego Springs",
+    "kind": "other",
+    "url": "https://www.theweathernetwork.com/en/city/us/california/borrego-springs/alerts"
+   },
+   {
+    "label": "California Office of Historic Preservation — Peg Leg Smith Monument, landmark No. 750",
+    "kind": "other",
+    "url": "https://ohp.parks.ca.gov/ListedResources/Detail/750"
+   },
+   {
+    "label": "Anza-Borrego Foundation — Fonts Point",
+    "kind": "other",
+    "url": "https://www.abdnha.org/pages/06_exploring/north/roads/022/fontspoint.htm"
+   },
+   {
+    "label": "DesertUSA — Anza-Borrego Desert State Park timeline (1957 consolidation)",
+    "kind": "other",
+    "url": "https://www.desertusa.com/anza_borrego/du_abp_desc.html"
+   },
+   {
+    "label": "DesertUSA — the serpent sculpture in Borrego Springs",
+    "kind": "other",
+    "url": "https://www.desertusa.com/dusablog/a-350-foot-serpent-rises-from-the-sand-in-borrego-springs-ca/"
+   },
+   {
+    "label": "Borrego Dark Sky Coalition — how Borrego Springs became a Dark Sky Community (2015)",
+    "kind": "other",
+    "url": "https://abdnha.org/wp-content/uploads/2026/05/UPDATED-How-did-Borrego-Springs-become-an-International-Dark-Sky-Community-Oct-2015-by-Maris-Brancheau.pdf"
+   },
+   {
+    "label": "East County Magazine (2009) — one of only two Dark Sky Communities worldwide",
+    "kind": "other",
+    "url": "https://www.eastcountymagazine.org/node/1723"
+   },
+   {
+    "label": "Plantmaps — Borrego Springs hardiness zone",
+    "kind": "other",
+    "url": "https://plantmaps.com/en/clim/f/us/california/borrego-springs/climate-data"
+   },
+   {
+    "label": "Wikimedia Commons — hero photo file page",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Borrego_Springs,_California_as_seen_from_County_Route_S2.jpg"
+   },
+   {
+    "label": "Wikipedia — Ranchita, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ranchita,_California"
+   },
+   {
+    "label": "Wikipedia — Ocotillo Wells, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ocotillo_Wells,_California"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the datasheet marks this place grid-only, with station validation pending and low confidence. The NOAA Borrego Desert Park station (1991–2020) runs a little warmer in summer, about 41°C against 39°C for June–August afternoons, and gives about 132 mm of rain a year against the grid’s 146 mm. The rain-shadow explanation is the editor’s inference from terrain and station totals, the soil pH range is an editor’s estimate, and risk levels are editorial.",
   "climateChange": {
-   "outlook2050": "Intensifying extreme heat; deeper drought pressure.",
-   "outlook2100": "Habitability constraint in summer.",
+   "outlook2050": "EPA reports that southern California has warmed about 1.7°C in the last century, that heat waves are becoming more common and that less rain is falling in the south of the state; it expects longer dry periods and more severe droughts. In the editor’s reading that means more of the long run of days above 35°C. No downscaled projection for the valley is included here.",
+   "outlook2100": "The sources read give no valley-specific figures for late century. EPA expects a warmer, drier climate to expand the Sonoran and Mojave deserts; in the editor’s reading the town’s limits will be set less by winter, which stays mild, than by summer heat and by how much groundwater the 2021 judgment leaves.",
    "keyShifts": [
     {
      "variable": "Summer heat",
-     "direction": "up"
+     "direction": "up",
+     "note": "EPA reports heat waves becoming more common in California; the grid already averages about 125 days a year above 35°C here."
     },
     {
-     "variable": "Aquifer",
-     "direction": "down"
+     "variable": "Rainfall",
+     "direction": "down",
+     "note": "EPA notes less rain falling in southern California; the datasheet’s 1996–2025 annual mean is about 19% below its 1991–2020 mean."
+    },
+    {
+     "variable": "Groundwater",
+     "direction": "down",
+     "note": "USGS found groundwater levels down more than 30 m in parts of the basin; the 2021 judgment cuts pumping allocations by about three-quarters by 2040."
     }
    ],
-   "resilienceNote": "Remarkable winter climate, increasingly marginal summers."
+   "resilienceNote": "In the editor’s reading the mild winters that make the town are the most secure part of its climate; summer heat and the size of the aquifer are its limits, and both are moving against it."
   },
   "deepSections": [
    {
-    "id": "borrego-springs-anza-borrego-basin-and-sonoran-heat",
-    "title": "A closed desert valley and its summer heat",
+    "id": "borrego-springs-valley-in-the-lee",
+    "title": "A valley in the lee of the mountains",
     "paragraphs": [
-     "Borrego Springs lies on the floor of a desert valley with mountains on three sides. The ranges block Pacific storms and sea air, and the low valley floor heats quickly. Summer afternoons average about 39°C and July about 41°C, and heat waves go well beyond that. Nights in July and August stay near 24°C.",
-     "Height is the way out of the heat. The road up Montezuma Grade climbs about 1000 m to Ranchita, where afternoons are several degrees cooler and nights fall into the mid-teens. In winter the pattern reverses: the valley floor is sunny and mild while the mountains above it can have snow."
+     "Storms from the Pacific reach Borrego Springs only after crossing the Peninsular Ranges, and the difference shows in the station records. Julian, about 28 km southwest at an elevation of 1,288 m, averages about 622 mm of precipitation and about 16 cm of snowfall a year (1991–2020). The NOAA station at Borrego Desert Park averages about 132 mm over the same years, and the grid record for the town gives about 146 mm for 1996–2025.",
+     "No study opened for this entry measures the rain shadow directly; it is the editor’s reading of the terrain and these station totals. What the record does show is how the low floor behaves: summer afternoons near 39°C, nights near 23°C and a summer day–night swing of about 17°C. Relative humidity averages about 25% in June, and the wettest five days of an average year bring only about 49 mm."
     ]
    },
    {
-    "id": "borrego-springs-tourism-water-and-summer-isolation",
-    "title": "Water, summer and distance",
+    "id": "borrego-springs-one-aquifer",
+    "title": "One aquifer, and a court-ordered cut",
     "paragraphs": [
-     "The town lives on winter and spring visitors, and many businesses close or cut their hours from July to September. A local clinic handles basic care. The nearest hospitals and large shops are more than an hour's drive away over mountain roads.",
-     "Water is the long-term limit. The valley's only supply is an aquifer that has been pumped faster than it refills for decades, and a court-approved settlement now requires large cuts in pumping over the coming years. Summer heat is the other constraint: air conditioning is a necessity and electricity bills are high. Ask about the water provider and the summer cooling costs for any property."
+     "Groundwater is effectively the valley’s only water supply. Natural recharge comes mainly from streams leaving the mountains along the valley’s western and northern edges, and USGS age-dating suggests very little recharge happens under today’s climate. Since the early 1950s pumping for farms, golf courses, homes and businesses has exceeded that recharge, and by the mid-2000s these uses and the state park together took about four times as much.",
+     "Water levels in northern wells fell by up to about 60 cm a year between 1945 and 2010, and the mesquite on the valley floor lost its reach to the water table. California’s 2014 groundwater law led to a stipulated judgment, approved in April 2021, that cuts every pumper’s allocation year by year, by about three-quarters in all by 2040. Citrus groves are being fallowed, and anyone buying property should ask what water allocation comes with it."
+    ]
+   },
+   {
+    "id": "borrego-springs-winter-town",
+    "title": "A winter town with a summer gap",
+    "paragraphs": [
+     "Tourism is the main industry, and the calendar follows the weather. The town is a destination for snowbirds, with four public golf courses and a tennis center, and in a peak wildflower year visitors have been estimated at around 200,000. Ricardo Breceda’s metal sculptures, set on land owned by Dennis Avery, who first paid him for a single piece, now bring their own stream of visitors to the open desert around town.",
+     "Summer is quiet and hard. The grid averages about 125 days a year above 35°C, and the station has reached 50°C twice. The local health centre is a community clinic, not an emergency department, and a 2022 local report named a hospital in Brawley as the closest for ground ambulance transport. Residents who stay through summer need reliable cooling and a plan for the hottest weeks."
     ]
    }
   ]
  },
  "history": {
-  "why": "Borrego sits in a down-dropped desert bowl walled by the Santa Rosa and Vallecito mountains, so Pacific storms are wrung out before they arrive. The Colorado Desert subdivision of the Sonoran is already dry; basin geometry makes it drier and, in summer, a heat sink. Winters are clear because subsiding air and distance from the coast suppress cloud. Isolation from urban light is why the night sky is a civic asset. The same walls that create the rain shadow also trap summer heat and make the valley a seasonal town in practice.",
-  "immersive": "Noon in July turns the valley floor into a vibrating sheet; the only reasonable motion is toward shade, then toward darkness when the Santa Rosas go indigo. Winter afternoons reverse the script: sharp shadows on ocotillo, a wind you can walk in, and a horizon that holds every star later. That seasonal split is basin rain shadow plus low elevation, not a spa slogan. Surrounding peaks near two kilometres high wring storms dry, then radiate heat back onto the playa. People who stay through summer are negotiating with a furnace; people who come in February are using the same geometry as a gift.",
-  "seasons": {
-   "summer": "A furnace — afternoons near 40°C and higher, nights that only fall to about 23°C, and a dry heat that drives most winter residents away until October. Life shifts to dawn and after dark, when the Milky Way blazes over an almost lightless valley. Once in a while a monsoon surge pushes in humid air, distant lightning, and a flash flood down the washes."
-  },
-  "contrasts": [
-   {
-    "label": "Julian (≈30 km W, in the mountains)",
-    "note": "Up in the oaks and pines at about 1,300 m, Julian gets several times Borrego's rain, occasional winter snow, and summer afternoons about 10°C cooler."
-   },
-   {
-    "label": "Palm Springs (≈90 km N)",
-    "note": "Another low-desert furnace in the lee of the San Jacinto range, but with a city's worth of lights — Borrego keeps the dark sky."
-   }
-  ],
+  "why": "Borrego Springs exists because of water in a dry place. Springs and creeks at the mountain fronts sustained Cahuilla, Cupeño and Kumeyaay people long before Spanish travellers came, and Anza’s 1775 expedition followed Coyote Creek out of the valley. Cattlemen homesteaded from about 1875, and the first successful modern well, dug in 1926, turned the valley to irrigated farming. A state park established in 1933 grew up around the settlement, wartime roads and electricity opened it to developers, and its clear, mild winters made it a resort. The aquifer that built the town is now rationed by court judgment.",
   "history": [
-   "On Christmas Eve 1775, in a cold canyon at the northern end of Borrego Valley, a woman named María Gertrudis Rivas, wife of the soldier Ignacio Linares, gave birth to a son. She was one of about 240 colonists Juan Bautista de Anza was leading from Sonora to found the Spanish settlement at San Francisco, and the baby, Salvador Ignacio Linares, is often counted among the first children of European descent born in Alta California. Anza had scouted the route through Coyote Canyon the year before. The canyon's springs had long been known to the Cahuilla and Kumeyaay peoples, who moved between desert palm oases in winter and mountain oak groves in summer.",
-   "After the Spanish passed through, the valley stayed remote. The Butterfield Overland Mail ran stagecoaches across the desert to the south in the late 1850s, and a trapper and horse thief named Thomas Peg Leg Smith told a story about finding black-crusted gold nuggets on a desert butte — a lost mine that prospectors have been hunting ever since. Homesteaders and cattlemen trickled into Borrego Valley in the early twentieth century, and in 1933 California created a desert state park around them; merged with a neighbouring park in 1957, Anza-Borrego became the largest state park in California, with the town as a private island in the middle.",
-   "After the Second World War, Borrego Springs grew into a winter resort of golf courses, citrus groves and retirees, all drinking from an aquifer with almost no natural recharge. In 2009 it became California's first International Dark Sky Community, and its unlit streets now draw astronomers. Since 2008 an artist named Ricardo Breceda has filled the surrounding desert with giant rusted-steel sculptures of mammoths, sloths and a sea serpent that seems to swim through the sand. The town's future hangs on water: state law now requires pumping from the overdrawn aquifer to fall by around three-quarters, which will retire most of the farms."
+   "USGS notes that Native Americans lived in the valley and drew on springs and streams from the surrounding mountains; the Cahuilla, Cupeño and Kumeyaay (Diegueño) made this country their homeland for thousands of years and left rock art and bedrock mortars. In December 1775 Juan Bautista de Anza led about 240 soldiers, friars and settlers, with hundreds of horses, mules and cattle, through the Borrego Sink and up Coyote Canyon, where they met Cahuilla people they called the Danzantes, on the way to found the presidio at San Francisco.",
+   "Cattlemen began homesteading about 1875, and after the first successful modern well in 1926 the valley turned to irrigated farming, with a post office, a store and a gas station at Borrego Springs. The state park around it was established in 1933, and Borrego State Park and Anza Desert State Park were combined in 1957. During the Second World War the Army and Navy trained in the valley, including the Borrego Valley Maneuver Area east of town, and brought the first paved roads and electricity; afterwards developers subdivided the land for a resort.",
+   "The town grew as a winter resort of golf courses, citrus groves and retirees; in 2010 a third of its residents were 65 or older, and by 2020 it had 3,073 people. In 2009 it became the second International Dark Sky Community in the world and the first in California. Ricardo Breceda, a self-taught metalworker from Durango, Mexico, filled Galleta Meadows with more than 130 sculptures, and the town now faces a court-ordered cut of about three-quarters in groundwater pumping."
   ],
-  "deepTitle": "Desert inholding",
+  "deepTitle": "Wells, wars, stars",
   "deep": [
-   "Anza's 1775–76 expedition was one of the great overland migrations of the Spanish empire: families, soldiers, priests and around a thousand head of livestock walking more than 1,600 km from Sonora to the Pacific. Coyote Canyon, with its running water and willows, was a welcome stop after the dry crossing of the Colorado Desert, and the expedition spent several days there in a winter storm. The route is now a state historic trail, and the canyon is one of the few places in the desert where water flows above ground all year.",
-   "Peg Leg Smith's lost gold has inspired a peculiar local tradition. Since 1975 Borrego Springs has hosted the Peg Leg Smith Liars Contest, in which contestants compete to tell the most outrageous tall tale about the lost mine, preferably around a campfire and within a strict time limit. A stone pile at the edge of the park marks the spot where hopeful prospectors are invited to add a rock for luck.",
-   "The park's badlands record millions of years of climate change. Fossil beds in the Borrego Badlands and Vallecito Creek have yielded mammoths, camels, horses, giant ground sloths and sabre-toothed cats from a time when the region was wetter and grassy — which is partly why Breceda's sculptures depict those animals. After wet winters the desert floor erupts in wildflower superblooms that draw hundreds of thousands of visitors.",
-   "The groundwater reckoning is the most important story in town. For decades farms, golf courses and homes pumped far more water than seeped back in, and the water table dropped many metres. Under California's Sustainable Groundwater Management Act, the valley must bring its pumping into balance, and most of the citrus groves that once lined the road into town are being fallowed. Residents now debate what kind of town a dark-sky desert village can be without its farms."
+   "The Anza expedition’s hardest days here came just after the desert crossing. On 20 December 1775 Anza wrote that the night had been so cold that three saddle animals and five cattle froze to death and almost no one slept. The colonists rested at El Vado on Coyote Creek, about 10 km north of today’s town, then climbed the canyon. On Christmas Eve, at a camp the Park Service places at Fig Tree Spring, Salvador Ygnacio Linares was born; the Park Service calls him the first non-Native child born in present-day California.",
+   "Thomas “Pegleg” Smith, a fur trapper and horse thief, claimed that in 1829 he had found small, dark, heavy stones on low black buttes in the desert, later assayed as gold under desert varnish, and he sold maps and shares in the lost mine until his death in 1866. Nobody has found it. A rock pile in the park, California Historical Landmark No. 750, honours him, and the yearly Pegleg Smith Liars Contest rewards the best invented story.",
+   "The badlands east of town are the eroded fill of the Salton Trough, the northern end of an active rift. Six million years ago the ancestral Gulf of California reached past the site of Palm Springs; the Colorado River delta later filled it, and streams from the rising Santa Rosa Mountains laid down a fossil record that runs almost unbroken to half a million years ago. Mammoth remains have turned up at 46 sites in the park, most in the Borrego Badlands, alongside giant ground sloths and sabre-toothed cats.",
+   "The dark-sky status took two tries. Local volunteers first applied to the International Dark-Sky Association in May 2008, were turned down, and resubmitted in January 2009; the association announced the designation on 31 July 2009. Borrego Springs has no traffic lights and keeps outdoor lighting to a minimum, and in 2018 the state park around it was recognized as an International Dark Sky Park."
   ]
  },
  "hero": {
-  "file": "Ansicht der Carrizo Badlands.jpg",
-  "alt": "Carrizo Badlands in Anza-Borrego near Borrego Springs"
+  "file": "Borrego Springs, California as seen from County Route S2.jpg",
+  "alt": "Borrego Springs seen from a county road on a hot, windy day in May 2022, with a dust storm in the air"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryShort",
+    "claim": "Winter afternoons near 21°C, summer afternoons near 39°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet: winter meanHighC 20.8, summer meanHighC 39.4 (Daymet 1996–2025)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter nights near 7°C; frost on less than one night a year; about 82 mm Dec–Feb",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet: winter meanLowC 7.3, precipMm 82.4; annual frostDays 0.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer nights near 23°C; July about 40.5°C; about 125 days above 35°C; RH about 25–30%",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet: summer meanLowC 22.8; July high 40.5; daysAbove35C 125.1; humidity Jun–Aug 24.7, 28.2, 29.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 146 mm of rain a year, about 70% from December to March; July nights near 24°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet: annual precipMm 145.6; Dec–Mar 20.2+28.8+33.4+19.5 mm; July lowC 24.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March about 25°C to May about 33°C; nights about 10°C to 16°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet: highC March 24.9, May 32.5; lowC March 10.2, May 16.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September about 37°C to November 25°C; nights about 21°C to 10–11°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet: highC Sept 37, Nov 24.8; lowC Sept 21.1, Nov 10.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 99 nights a year above 20°C; coldest night of an average year about 0°C; summer day–night swing about 17°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet: nightsAbove20C 99.4; coldestNightOfAnAverageYearC 0.2; summerDayNightSwingC 16.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Wettest five days about 49 mm; longest dry spell about five months; 1996–2025 rain about 19% below 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet: wettest5DayMm 49.3; longestDrySpellDays 157.3; annualPrecipDeltaPct −18.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Palm Springs atlas record: summer afternoons near 41°C, nights near 25°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet palm-springs-ca: summer meanHighC 41.4, meanLowC 25.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Idyllwild: summer afternoons near 30°C, winter nights near 0°C, about 341 mm in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet idyllwild-ca: summer meanHighC 29.5, winter meanLowC 0.3, winter precipMm 341.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BWh: annual mean about 22°C and 146 mm, far below the arid threshold",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet monthly means give annual mean near 22.3°C; Wikipedia lists the station as Köppen BWhs",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.citations[1]",
+    "claim": "Borrego Desert Park 1991–2020: about 132 mm a year; DJF highs 21.2°C, lows 7.8°C; JJA highs 40.9°C; about 177 days ≥32°C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00040983&format=csv",
+    "quote": "ANN-PRCP-NORMAL 5.21; DJF-TMAX-NORMAL 70.1; DJF-TMIN-NORMAL 46.0; JJA-TMAX-NORMAL 105.7; ANN-TMAX-AVGNDS-GRTH090 176.6",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Station record 50°C on 25 June 1990 and 20 June 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Borrego_Springs,_California",
+    "quote": "The record high temperature was 122 °F (50 °C) on June 25, 1990 and June 20, 2016.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record low −7°C on 5 January 1971; about 17 cm of snow in December 1967",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Borrego_Springs,_California",
+    "quote": "The record low temperature was 20 °F (−7 °C) on January 5, 1971 … 6.5 inches fell in December 1967.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Wettest day 69 mm on 17 August 1977",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Borrego_Springs,_California",
+    "quote": "The most rainfall in 24 hours was 2.73 inches (69 mm) on August 17, 1977.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Unincorporated CDP of 3,073 (2020), surrounded by the state park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Borrego_Springs,_California",
+    "quote": "Borrego Springs is a census-designated place (CDP) … The population was 3,073 at the 2020 census. Borrego Springs is surrounded by Anza-Borrego Desert State Park.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Christmas Circle roundabout between airport and downtown; tourism the main industry",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Borrego_Springs,_California",
+    "quote": "A local landmark is the traffic roundabout between the airport and downtown, Christmas Circle … Tourism is Borrego Springs's primary industry.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "No traffic lights; outdoor lighting kept low; California’s first Dark Sky Community",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Borrego_Springs,_California",
+    "quote": "Borrego Springs has no stoplights, and nighttime lighting is kept to a minimum … California's first International Dark-Sky Community.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7]",
+    "claim": "Aerobatic area north of the airport, designated 1976; two competitions a year; visitors may watch",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Borrego_Springs,_California",
+    "quote": "practice and competition area adjacent to and directly north of the Borrego Valley Airport. The area was first designated in 1976 … two annual competition events",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "More than 130 metal sculptures by Ricardo Breceda at Galleta Meadows",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Borrego_Springs,_California",
+    "quote": "More than 130 large metal statues of animals by sculptor Ricardo Breceda can be found in Galleta Meadows Estate.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Four public golf courses, a tennis center, a destination for snowbirds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Borrego_Springs,_California",
+    "quote": "There are four public golf courses, a tennis center, and horseback riding, and it is a destination for snowbirds.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "In 2010 a third of residents were 65 or older",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Borrego_Springs,_California",
+    "quote": "1,151 people (33.6%) who were 65 years of age or older.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Borrego Valley Maneuver Area east of town in the Second World War",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Borrego_Springs,_California",
+    "quote": "The area east of town was the site of a vast World War II US Navy training center, the Borrego Valley Maneuver Area",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "California fan palm is the only palm native to the western United States",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Borrego_Springs,_California",
+    "quote": "the California Fan Palm, Washingtonia filifera … the only palm native to the western United States.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Largest state park in California; park headquarters in Borrego Springs",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anza-Borrego_Desert_State_Park",
+    "quote": "it is the largest state park in California … Borrego Springs, which is home to the park's headquarters, and Shelter Valley.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Vallecito Mountains to the south and Santa Rosa Mountains to the north",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anza-Borrego_Desert_State_Park",
+    "quote": "with the Vallecito Mountains to the south and the highest Santa Rosa Mountains to the north",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Creosote–bur sage, palo verde, cacti, ocotillo, smoke tree, mesquite and catclaw",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anza-Borrego_Desert_State_Park",
+    "quote": "creosote bush-bur sage … palo verde tree … cacti, and ocotillo … smoke tree … velvet mesquite … and catclaw",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Hellhole Palms near Maidenhair Falls, a popular hike near the visitor center",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anza-Borrego_Desert_State_Park",
+    "quote": "A popular site to hike to near the visitor center is Hellhole Palms, a grove of California fan palms in Hellhole Canyon near Maidenhair Falls.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Park designated an International Dark Sky Park in 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anza-Borrego_Desert_State_Park",
+    "quote": "The park was designated an International Dark Sky Park by the International Dark-Sky Association in 2018.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "About 600 native plant species; about 200,000 visitors in peak superbloom",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anza-Borrego_Desert_State_Park",
+    "quote": "The park has about 600 species of native plants … around 3400 long-term residents to around 200,000 tourists.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Mammoth remains at 46 sites, most in the Borrego Badlands",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anza-Borrego_Desert_State_Park",
+    "quote": "Mammuthus remains … have been uncovered at 46 different archeological sites. Most of these sites are located in the Borrego Badlands.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Ancestral Gulf of California past Palm Springs six million years ago; record to half a million years",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anza-Borrego_Desert_State_Park",
+    "quote": "Six million years ago, the ancestral Gulf of California filled the Salton Trough, extending northward past what would become the city of Palm Springs.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Cahuilla, Cupeño and Kumeyaay homeland; rock art and bedrock mortars",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anza-Borrego_Desert_State_Park",
+    "quote": "include the Cahuilla, Cupeño, and Kumeyaay (Diegueño) Native American tribes. It was the homeland of these peoples for thousands of years",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Toro Peak, highest in the Santa Rosa Mountains, 2,657 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Rosa_Mountains_(California)",
+    "quote": "The highest peak in the range is Toro Peak (elevation 8,716 feet (2,657 m))",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Groundwater effectively the only supply; about four times natural recharge by the mid-2000s",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/centers/california-water-science-center/science/borrego-valley-groundwater-conditions",
+    "quote": "Groundwater is effectively the sole source of water supply … required about four times more water than is available through natural recharge.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Homesteading about 1875; first successful well 1926; park 1933; Army and Navy brought paved roads and electricity",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/centers/california-water-science-center/science/borrego-valley-groundwater-conditions",
+    "quote": "Cattlemen began homesteading … in about 1875. The first successful modern well was dug in 1926 … established in 1933 … brought the first paved roads and electricity",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Northern wells fell up to about 60 cm a year 1945–2010; mesquite lost reach of the water table",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/centers/california-water-science-center/science/borrego-valley-groundwater-conditions",
+    "quote": "Groundwater-level declines during 1945-2010 were as much as 2 feet per year in wells in the northern part of the valley",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Recharge mainly from streams along western and northern edges; very little under today’s climate",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/centers/california-water-science-center/science/borrego-valley-groundwater-conditions",
+    "quote": "The primary source of natural recharge … ephemeral streams and washes emanating along the western and northern boundaries … very little groundwater recharge is occurring",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "TDS and nitrate above thresholds in the upper aquifer, highest in the north",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/centers/california-water-science-center/science/borrego-valley-groundwater-conditions",
+    "quote": "TDS and nitrate concentrations were generally highest in the upper aquifer and in the northern portion of the Borrego Valley",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2]",
+    "claim": "Groundwater levels down more than 30 m in parts of the basin",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/news/state-news-release/groundwater-study-assists-crucial-sustainable-water-management-borrego",
+    "quote": "groundwater withdrawals have caused groundwater levels to decline more than 100 feet in some parts of the basin.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "20 December 1775: three saddle animals and five cattle froze; camp at El Vado; Fig Tree Spring birth of Linares",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/juba/learn/historyculture/california-anza-trail-sites.htm",
+    "quote": "three saddle animals and five head of cattle were frozen to death … A marker commemorates the birth of Salvador Ygnacio Linares on that night.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "El Vado and Santa Catarina at Lower Willows carry landmark plaques; closed at Middle Willows",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/juba/learn/historyculture/california-anza-trail-sites.htm",
+    "quote": "Santa Catarina, situated at Lower Willows … both marked with California Historic Landmark plaques … closed at Middle Willows, so there is no through-driving.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "El Vado about 10 km north of town (from the NPS coordinates 33° 20.6′N, 116° 23.6′W)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/juba/learn/historyculture/california-anza-trail-sites.htm",
+    "quote": "Camp #52 was made along the Coyote Creek at El Vado (The Ford) … (33° 20.6´N, 116° 23.6´W)",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Expedition passed the Borrego Sink and Coyote Canyon and met Cahuilla called the Danzantes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/juba/learn/historyculture/california-anza-trail-sites.htm",
+    "quote": "They opened wells at the Borrego Sink … Following the Coyote Creek … met the natives of the Cahuilla tribe whom they called the Danzantes",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "About 240 friars, soldiers and colonists with hundreds of horses, mules and cattle",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juan_Bautista_de_Anza_National_Historic_Trail",
+    "quote": "240 friars, soldiers and colonists with their families. They took 695 horses and mules, 385 Texas Longhorn bulls and cows",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Julian 1,288 m, about 622 mm and 16 cm snowfall (1991–2020); second Dark Sky Community in California, 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Julian,_California",
+    "quote": "Average yearly snowfall from 1991 to 2020 has been 6.4 inches (16 cm) … named an International Dark Sky Community … in May 2021 … the second in California",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Shelter Valley 707 m on S2, surrounded by the park; Banner Fire reached its edge, no structures lost",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shelter_Valley,_California",
+    "quote": "The Banner Fire exited state park lands and entered the edge of the community … no structures were lost.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Ranchita 1,239 m; post office 1917; new residents left for lack of water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ranchita,_California",
+    "quote": "The Verruga Post Office was founded in Ranchita on September 22, 1917 … Many of the new residents of the town left within a decade due to a lack of water.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Ocotillo Wells on SR 78 at 50 m; shares ZIP 92004; name official 1962",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ocotillo_Wells,_California",
+    "quote": "on California State Route 78 at an elevation of 163 feet (50 m). The name became official in 1962 … The ZIP Code is 92004",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Pegleg Smith, trapper and horse thief; 1829 dark stones assayed as gold; sold maps until death in 1866; Liars Contest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pegleg_Smith",
+    "quote": "small, dark, heavy stones atop three “low black buttes” … in 1829 … sold maps and shares in a fictitious mine … until his death … in 1866",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Breceda, self-taught, from Durango; sculptures based on fossil creatures",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ricardo_Breceda",
+    "quote": "He was born in the town of Villa Unión in the state of Durango … based on beasts found in a book that depicts now-fossilized creatures",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Southern California warmed about 1.7°C (3°F) in a century; heat waves more common; less rain in the south",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Southern California has warmed about three degrees (F) in the last century … Heat waves are becoming more common … less rain is falling",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Hotter, drier conditions expected to make wildfires more frequent and severe",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA map shades the Borrego Valley floor 10a, slopes 9b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map, Southern California: valley floor in 10a colour (30 to 35 °F), surrounding slopes 9b",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Second source: Borrego Springs in zone 10a",
+    "verdict": "supported",
+    "sourceUrl": "https://plantmaps.com/en/clim/f/us/california/borrego-springs/climate-data",
+    "quote": "Borrego Springs is located in USDA Plant Hardiness Zone 10a.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file names Borrego Springs; CC BY-SA 4.0; 29 May 2022 dust storm",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Borrego_Springs,_California_as_seen_from_County_Route_S2.jpg",
+    "quote": "Borrego Springs, California as seen from County Route S2. There was a massive dust storm … along with strong winds and 90 degree heat.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Second International Dark Sky Community in the world, 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://www.eastcountymagazine.org/node/1723",
+    "quote": "Borrego Springs named International Dark Sky Community—one of only two worldwide",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "First application May 2008 denied, resubmitted January 2009, announced 31 July 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://abdnha.org/wp-content/uploads/2026/05/UPDATED-How-did-Borrego-Springs-become-an-International-Dark-Sky-Community-Oct-2015-by-Maris-Brancheau.pdf",
+    "quote": "The first application was submitted on May 14, 2008 … denied … resubmission submitted in January 2009 … announced on July 31, 2009",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Stipulated judgment approved April 2021; pumping cut about 75% by 2040",
+    "verdict": "supported",
+    "sourceUrl": "https://borregosun.com/story/2021/04/01/news/significant-ruling-for-borrego-springs-sub-basin/6284.html?m=false",
+    "quote": "reduction in pumping by approximately 75% by 2040 … allocation reduced by 5% every year from 2020-30 and 2.5% per year from 2031-2040",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "About 800 ha (2,000 acres) of citrus in the north valley in 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://borregosun.com/story/2016/01/13/news/borrego-springs-water-part-ii/1676.html?m=false",
+    "quote": "about 2,000 acres of citrus trees in northern Borrego Valley, which used about 43 percent of the valley's groundwater",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Farmland being fallowed under the groundwater plan",
+    "verdict": "supported",
+    "sourceUrl": "https://www.sandiegocounty.gov/content/dam/sdc/pds/SGMA/Land-Fallowing-Presentation.pdf",
+    "quote": "Permanent fallowing of agriculture is required to achieve sustainability",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Desert valleys: lettuce Sept–Dec, cabbage and kale Sept–Nov, tomatoes Dec–March",
+    "verdict": "supported",
+    "sourceUrl": "https://ucanr.edu/program/uc-master-gardener-program/time-planting",
+    "quote": "Desert Valleys: lettuce September to December; kale and cabbage September to November; tomatoes December to March",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Community clinic without an emergency department",
+    "verdict": "supported",
+    "sourceUrl": "https://oshpd.ca.gov/facility/borrego-medical-clinic/",
+    "quote": "Borrego Medical Clinic … community clinic … Emergency Room Service Level: Not Specified",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "2022 report named Pioneer Hospital in Brawley as closest for ground transport",
+    "verdict": "supported",
+    "sourceUrl": "https://borregosun.com/story/2022/02/01/news/abdnha-webinar-highlights-issues-updates/6891.html",
+    "quote": "the closest hospital for ground transport is Pioneer Hospital in Brawley",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Hilary: San Felipe Wash overflowed along and north of SR 78; Yaqui Pass S3 closed",
+    "verdict": "supported",
+    "sourceUrl": "https://weather.gov/media/sgx/TropicalEventSummary/PSHSGX_2023EP09_Hilary_ImpactNarratives.pdf",
+    "quote": "the San Felipe Wash overflowed and led to flooding along and north of SR 78 in Borrego … Yaqui Pass S3 road into Borrego Springs was closed",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "About 53 mm at park headquarters on 20 August 2023; S22 closed for days",
+    "verdict": "supported",
+    "sourceUrl": "https://borregosun.com/story/2023/09/01/news/hilary-brings-the-rain-wind/8048.html",
+    "quote": "2.07 inches of rainfall recorded at Anza-Borrego Desert State Park headquarters on August 20, 2023 … the S-22 was closed for a few days",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Wind advisories for Borrego Springs: west winds gusting to about 90 km/h (55 mph), blowing dust",
+    "verdict": "supported",
+    "sourceUrl": "https://www.theweathernetwork.com/en/city/us/california/borrego-springs/alerts",
+    "quote": "20 to 30 mph west winds with gusts to 55 mph … visibility can be locally reduced in blowing dust",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Peg Leg Smith Monument is California Historical Landmark No. 750; visitors add rocks",
+    "verdict": "supported",
+    "sourceUrl": "https://ohp.parks.ca.gov/ListedResources/Detail/750",
+    "quote": "PEG LEG SMITH MONUMENT … No. 750 … Let those who seek Peg Leg's gold add ten rocks to this pile",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Font’s Point east of Borrego Springs, a dirt road south from S22, overlooking the badlands",
+    "verdict": "supported",
+    "sourceUrl": "https://www.abdnha.org/pages/06_exploring/north/roads/022/fontspoint.htm",
+    "quote": "East of Borrego Springs, a 4-mile dirt road … diverges south from County Rte S22 out to Fonts Point",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Borrego State Park and Anza Desert State Park consolidated in 1957",
+    "verdict": "supported",
+    "sourceUrl": "https://www.desertusa.com/anza_borrego/du_abp_desc.html",
+    "quote": "Borrego State Park and Anza Desert State Park were consolidated to form Anza-Borrego Desert State Park: 1957",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Serpent sculpture whose head and body rise out of the sand",
+    "verdict": "supported",
+    "sourceUrl": "https://www.desertusa.com/dusablog/a-350-foot-serpent-rises-from-the-sand-in-borrego-springs-ca/",
+    "quote": "A 350-foot serpent rises from the sand in Borrego Springs … its head and body pop out of the sand",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "Since the early 1950s farms, golf courses, homes and the state park have pumped more than that recharge, and by the mid-2000s they used about four times as much.",
+    "now": "Since the early 1950s pumping for farms, golf courses, homes and businesses has exceeded that recharge, and by the mid-2000s these uses and the state park together took about four times as much.",
+    "why": "USGS lists agriculture, golf courses and residential and commercial uses as the pumping since the early 1950s; the state park appears only in the mid-2000s four-times figure."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "Ricardo Breceda’s metal sculptures, begun after the landowner Dennis Avery commissioned them in 2007, now bring",
+    "now": "Ricardo Breceda’s metal sculptures, set on land owned by Dennis Avery, who first paid him for a single piece, now bring",
+    "why": "Wikipedia: Avery paid Breceda to construct one piece, then allowed him to build more on his property; no 2007 date found."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "California Historical Landmark No. 452",
+    "now": "California Historical Landmark No. 750",
+    "why": "The state Office of Historic Preservation lists the Peg Leg Smith Monument as landmark No. 750; the 452 in Wikipedia’s text contradicts its own infobox (750)."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "A peak northwest of the Borrego Valley airport, reached off County Route S22",
+    "now": "A viewpoint east of town, reached by a dirt road that runs south from County Route S22",
+    "why": "Font’s Point lies east of Borrego Springs off S22 (about 4 miles of dirt road south of the highway); the NPS page’s “northwest of the airport” does not match its location in the badlands east of the airport."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "and Tropical Storm Hilary dropped about 51 mm of rain on Borrego Springs in August 2023, flooding and closing roads into the valley.",
+    "now": "and on 20 August 2023 the state park headquarters in town recorded about 53 mm of rain from Tropical Storm Hilary, as floods closed roads into the valley.",
+    "why": "No source found for 51 mm at Borrego Springs; the Borrego Sun cites 2.07 inches (about 53 mm) at park headquarters on 20 August 2023."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "sent San Felipe Wash over its banks north of State Route 78 and closed",
+    "now": "sent San Felipe Wash over its banks, flooding ground along and north of State Route 78, and closed",
+    "why": "NWS impact summary (via search result): the wash overflowed, flooding along and north of SR 78."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "where Hilary’s August 2023 rain brought flash flooding and debris flows to San Diego County’s mountain and desert communities.",
+    "now": "where Hilary’s August 2023 rain washed out State Route 78 at Yaqui Pass and closed County Route S22 for days.",
+    "why": "No source read mentions debris flows; the NWS summary and Borrego Sun report the SR 78 washout at Yaqui Pass and the S22 closure."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "EPA notes that wildfire smoke can reduce air quality across California.",
+    "now": "EPA notes that wildfire smoke can reduce air quality.",
+    "why": "EPA says wildfire smoke can reduce air quality; “across California” is not in the source."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "many homesteaders left",
+    "now": "many of the new residents left",
+    "why": "Wikipedia: “Many of the new residents of the town left within a decade due to a lack of water”, not homesteaders specifically."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Borrego Springs spread across the valley floor below the mountains, seen from a county road on a hot, windy day in May 2022 with dust in the air",
+    "now": "Borrego Springs seen from a county road on a hot, windy day in May 2022, with a dust storm in the air",
+    "why": "The Commons description mentions the county road, a massive dust storm, strong winds and heat, not the valley floor or mountains."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Dennis Avery commissioned Breceda’s sculptures in 2007",
+    "why": "No source found for 2007; Wikipedia gives no year and other accounts date the first installations to 2008. Kept that Avery first paid him for one piece."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "USDA descriptions of Rositas and Carrizo soils give a moderately alkaline reaction near pH 8.0",
+    "why": "The soil-series pages could not be opened and no search result gave those pH values; Rositas is a dune-sand series, not shown to occur on the valley floor."
+   }
+  ]
  }
 }

@@ -208,3 +208,37 @@ describe("settlement, activity and contrast notes load with the profile (round 1
     expect(a, word).toEqual(b);
   });
 });
+
+describe("growing lists and the orchard note load with the profile (round 24)", () => {
+  it("atlas places carry only the build-time clues; the full list carries the corpus files' lists and no clues", async () => {
+    const { growabilityCluesFrom } = await import("../growability-clues");
+    let foodClues = 0, vibeClues = 0;
+    PLACES.forEach((p, i) => {
+      const full = PLACES_FULL[i]!;
+      const src = JSON.parse(readFileSync(`data/corpus/places/${p.id}.json`, "utf8")).place;
+      expect(p.growability.growsWell, p.id).toBeUndefined();
+      expect(p.growability.tricky, p.id).toBeUndefined();
+      expect(p.growability.orchard, p.id).toBeUndefined();
+      expect(p.growability.clues, p.id).toEqual(growabilityCluesFrom(src.growability));
+      expect(full.growability.growsWell, p.id).toEqual(src.growability.growsWell);
+      expect(full.growability.tricky, p.id).toEqual(src.growability.tricky);
+      expect(full.growability.orchard, p.id).toBe(src.growability.orchard);
+      expect(full.growability.clues, p.id).toBeUndefined();
+      expect(withProfileExtras(p).growability, p.id).toEqual(full.growability);
+      if (p.growability.clues?.food) foodClues++;
+      if (p.growability.clues?.vibeFood) vibeClues++;
+    });
+    // Both clues are live for a real share of the atlas, so the identity checks below exercise them.
+    expect(foodClues).toBeGreaterThan(50);
+    expect(vibeClues).toBeGreaterThan(20);
+  });
+
+  it("practical activities and the trip vibe are the same from the clues as from the lists", async () => {
+    const { buildPracticalActivities } = await import("../practical-read");
+    PLACES.forEach((p, i) => {
+      const full = PLACES_FULL[i]!;
+      expect(buildPracticalActivities(p).map(a => a.label), p.id).toEqual(buildPracticalActivities(full).map(a => a.label));
+      expect(getClimateTourismProfile(p).vibe.label, p.id).toBe(getClimateTourismProfile(full).vibe.label);
+    });
+  });
+});

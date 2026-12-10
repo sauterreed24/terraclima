@@ -4,6 +4,7 @@ import { getBestMonths, pickVisitWindow } from "./best-months";
 import { inlineDriverLabel, listJoin } from "./place-appendix-sections";
 import { buildGeospatialAnalysis } from "./geospatial-analysis";
 import { gddForUnit } from "./units";
+import { FOOD_CLUE_RE, growabilityClues } from "./growability-clues";
 
 export type PracticalReadId = "agriculture" | "spatial" | "housing" | "nearby";
 export type PracticalReadTone = "sage" | "ice" | "ember" | "aurora";
@@ -144,8 +145,8 @@ export function buildPracticalReadCards(place: Place): PracticalReadCard[] {
       body:
         `Read the growing signal as climate plus ground truth: ${place.growability.score}/100 growability on ${place.soil.texture}, ${place.soil.drainage} drainage, pH ${soilPh}, and ${place.soil.waterHolding} water holding. ${trimSentence(place.growability.homeGarden ?? place.growability.orchard, "Use the crop list as a climate fit screen, then verify irrigation, frost pockets, and soil depth locally.")}`,
       bullets: [
-        `Best fits: ${cleanList(place.growability.growsWell, 5)}`,
-        `Needs care: ${cleanList(place.growability.tricky, 4)}`,
+        `Best fits: ${cleanList(place.growability.growsWell ?? [], 5)}`,
+        `Needs care: ${cleanList(place.growability.tricky ?? [], 4)}`,
         `Season to verify: ${frost}; ${gdd}`,
       ],
     },
@@ -252,12 +253,13 @@ export function buildPracticalActivities(place: Place): PracticalActivity[] {
       note: "Breezes, fog, lake moderation, floodplain position, and shoreline exposure can flip comfort over short distances.",
     });
   }
-  if (/orchard|wine|vineyard|fruit|garden|coffee|citrus/i.test(`${place.name} ${place.growability.growsWell.join(" ")} ${place.growability.orchard ?? ""}`)) {
+  // Name, grows-well list and orchard note; the last two through their build-time clue on first load.
+  if (FOOD_CLUE_RE.test(place.name) || growabilityClues(place.growability).food) {
     add({
       label: "Follow the local food and orchard clues",
       kind: "food-drink",
       season: "harvest window",
-      note: `Crops and perennial plantings are field evidence for the climate niche: ${cleanList(place.growability.growsWell, 4)}.`,
+      note: `Crops and perennial plantings are field evidence for the climate niche: ${cleanList(place.growability.growsWell ?? [], 4)}.`,
     });
   }
 

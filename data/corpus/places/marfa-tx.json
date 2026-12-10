@@ -10,23 +10,22 @@
   "name": "Marfa",
   "lat": 30.3094,
   "lon": -104.0205,
-  "elevationM": 1470,
-  "reliefContext": "High Chihuahuan grassland plain between the Davis and Chinati Mountains.",
-  "biome": "Chihuahuan high-desert grassland",
+  "elevationM": 1432,
+  "reliefContext": "Marfa stands at an elevation of 1,432 m on the Marfa Plateau, a rolling grassland of clay and sandy loam between the Davis Mountains to the north and the Chinati Mountains to the southwest. Presidio, on the Rio Grande about 90 km south-southwest, lies about 650 m lower, and no permanent stream crosses the county: Alamito Creek, which runs through town, flows only after heavy rain.",
+  "biome": "Chihuahuan Desert grassland: grama grasses on the open plateau, with desert shrubs and cacti on the volcanic ranges around it",
   "koppen": "BSk",
   "archetypes": [
    "high-desert-escape",
-   "badland-steppe",
    "monsoon-edge"
   ],
   "drivers": [
+   "elevation-lapse-rate",
    "continentality",
-   "monsoon-lift",
-   "elevation-lapse-rate"
+   "monsoon-lift"
   ],
-  "summaryShort": "High-desert grassland plain at 1470 m — cool nights, explosive monsoon skies, and mysteriously flat distances.",
-  "summaryImmersive": "Marfa sits on a high grassland at 1470 m, some 650 m above the Rio Grande at Presidio. The altitude tempers what would otherwise be desert heat; summer afternoons peak near 33°C while nights drop to around 17°C. Winter brings occasional snow and freezing fog. The Mystery Lights aside, the climate's signature is the sky itself — the biggest of the West Texas big skies, with monsoon-season thunderstorms that climb 15 km high.",
-  "whyDistinct": "High-plain elevation in deep continental latitude produces strong diurnal swings, cool nights, monsoon convection.",
+  "summaryShort": "A ranching and minimalist-art town on the Marfa Plateau, at an elevation of 1,432 m, with hot summer afternoons, nights that cool quickly in the dry air, and summer thunderstorms.",
+  "summaryImmersive": "The domed courthouse rises over a grid of brick, adobe and old army buildings on an open grassland, with the Davis Mountains to the north and the Chinati Mountains to the southwest. At an elevation of 1,432 m Marfa sits about 650 m above Presidio on the Rio Grande, and the height shows on the thermometer: June afternoons average about 33 °C, yet the dry air sheds heat fast and summer nights fall to about 16 °C. Winter days are mild and bright, winter nights below freezing. More than half of the year’s 370 mm of rain falls from June to August, much of it in thunderstorms. The town began as a railroad water stop in 1883, ran cattle on the grama grass, housed soldiers and pilots through two world wars, and since the 1970s has drawn artists in Donald Judd’s wake. The tradeoffs are distance, thin services and water pumped from a single minor aquifer.",
+  "whyDistinct": "Height and dry air set Marfa’s climate. At an elevation of 1,432 m the plateau stays cooler than the Rio Grande lowlands about 90 km south-southwest, where the county’s summer heat is most extreme. With spring humidity near a third, the ground loses heat quickly after dark, so afternoon and night differ by about 16 °C in summer and 19 °C in winter. Summer moisture feeds thunderstorms over the plateau and mountains, bringing more than half the year’s rain from June to August. The Marfa station records nights 2–4 °C colder than the regional grid suggests, so the figures here are corrected to it.",
   "climate": {
    "tempHighC": [
     14.7,
@@ -103,71 +102,94 @@
    "hardinessZone": "7b"
   },
   "soil": {
-   "texture": "Sandy loam over caliche",
+   "texture": "Very deep clay loam with more than 35% clay in the subsoil on valley floors and terraces (Marfa series); clay and sandy loam across the wider Marfa Plateau",
    "drainage": "good",
    "phRange": [
-    7.2,
-    8.2
+    7.4,
+    8.4
    ],
-   "waterHolding": "low"
+   "waterHolding": "moderate",
+   "notes": "The Marfa series, whose type location is about 0.5 km north of town, is a very deep, well-drained clay loam formed in loamy and clayey alluvium on valley floors and stream terraces, with more than 35% clay in the subsoil and 5–15% lime. The range shown is the editor’s reading of the series description’s “slightly to moderately alkaline” reaction, not a measured range for the town; test before planting."
   },
   "growability": {
    "score": 46,
    "hardinessZone": "7b",
    "growsWell": [
-    "Native grasses",
-    "Xeric natives"
+    "Grama grasses, the native range of the Marfa Plateau",
+    "Native Chihuahuan Desert plants of the kind covered in the Big Bend Gardener’s Guide",
+    "Warm-season vegetables, with irrigation",
+    "Fruit trees given irrigation and shelter from the wind"
    ],
    "tricky": [
-    "Most garden crops"
-   ]
+    "Fruit blossom in spring, when frost can follow warm days",
+    "Plants rated only for zone 8a or warmer, given the 7b patch on the plateau",
+    "Unwatered beds from November to April, when each month averages under 17 mm of rain",
+    "Seedlings set out early, when April nights still average about 6 °C"
+   ],
+   "orchard": "Fruit trees do grow in town gardens: one account of a Marfa garden describes its trees bearing fruit in the first summer after the owners moved in. In the editor’s reading, frost that can follow warm spring days and a dry spring argue for late-blooming varieties, drip irrigation and a sheltered spot behind a wall or windbreak.",
+   "homeGarden": "About 196 frost-free days and roughly 2,500 growing degree days (base 10 °C) give a long warm season, but every month from November to April averages under 17 mm of rain and April nights still fall to about 6 °C. Town water is pumped from the Igneous Aquifer, and the Native Plant Society of Texas’s Big Bend chapter publishes a gardener’s guide to the region’s native plants."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The Rock House Fire of April 2011 started near Marfa and ran north to Fort Davis, destroying dozens of homes, most of them in and around Fort Davis (counts differ by source and date); EPA expects heat and drought to make Texas wildfires more severe, frequent and extensive."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On the night of 28 June 2021 Alamito Creek flash-flooded in Marfa and submerged low-water crossings; a motorist who tried to cross was carried several kilometres downstream and died. EPA reports that rainstorms in Texas are becoming more intense."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Parts of Presidio County reached exceptional drought, the Drought Monitor’s highest category, in summer 2020, and county commissioners discussed help for ranchers in another exceptional drought in May 2025; the longest dry spell averages about 79 days a year."
    },
    "extremeHeat": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "About 18 days a year pass 35 °C in the station-corrected record, and the Marfa #2 station has reached 41 °C in June; EPA expects Texas to see three or four times as many days above 38 °C within about 70 years."
    },
    "extremeCold": {
-    "level": "low",
-    "trend": "improving"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Frost comes on about 93 nights a year and the coldest night of an average year is about −12 °C; the Marfa #2 station’s record low is −19 °C, set in January."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Park Service reports that haze in Big Bend National Park, south-southeast of Marfa, peaks from April to June, when sulfate and carbon particles, including those from fires, dominate; EPA expects Texas wildfires to grow more severe and frequent, and notes that their smoke pollutes the air."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "On 14 October 2006 a thunderstorm gust estimated at about 93 km/h tore the roof off a new mobile home in Marfa, with hail up to about 25 mm across reported in town (NWS Storm Data)."
    },
    "landslide": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "The town lies on a nearly level plain and no local landslide record was found; the 1931 Valentine earthquake, the largest recorded in Texas, set off landslides across the region."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "An inland town at an elevation of 1,432 m on the Marfa Plateau, with no coast, tidal river or lake shore nearby."
    }
   },
   "nearbyContrasts": [
    {
-    "label": "Chihuahuan basin floor",
-    "note": "Off the high plateau the surrounding basins run hotter with weaker overnight cooling and a shorter cold season."
+    "placeId": "fort-davis-tx",
+    "label": "Fort Davis & the Davis Mountains",
+    "note": "About 34 km north-northeast, at an elevation of about 1,512 m at the foot of the Davis Mountains. The atlas record there averages 0.4 °C for December–February nights against −2.7 °C here, though Marfa’s figures are corrected to a station that runs colder than the regional grid."
    },
    {
-    "label": "Davis Mountains crest",
-    "note": "The Davis high country just north is cooler and noticeably wetter, catching orographic storms the grassland misses."
+    "placeId": "chisos-basin-tx",
+    "label": "Chisos Basin (Big Bend)",
+    "note": "About 135 km south-southeast, a mountain basin in Big Bend National Park whose atlas record is milder at both ends of the year: December–February nights average 3.9 °C against −2.7 °C here, and June–August afternoons 29.6 °C against 32.2 °C."
+   },
+   {
+    "label": "Presidio and the Rio Grande",
+    "note": "About 90 km south-southwest and about 650 m lower, at an elevation of 786 m. The county’s Rio Grande lowlands are dry, with often extreme summer daytime heat, and winter snowfall there is unusual."
    }
   ],
   "scores": {
@@ -181,15 +203,19 @@
   "liveSignals": {
    "costPressure": 72,
    "accessFriction": 66,
-   "note": "The sky, art scene, and cool nights are exceptional; housing cost, long drives, limited services, and water limits are the real live-here filter.",
+   "note": "Marfa had 1,077 housing units in 2020, 22.2% of them vacant, and a median age of 47.8. The nearest hospital and Amtrak stop are in Alpine, about 35 km east-northeast, and the nearest airports with airline service, Midland and El Paso, are about 250 and 280 km away in a straight line. The city’s two supply wells draw on the Igneous Aquifer.",
    "sources": [
     {
-     "label": "City of Marfa - local government",
-     "url": "https://www.cityofmarfa.com/"
+     "label": "Wikipedia — Marfa, Texas (2020 census housing and age; transportation)",
+     "url": "https://en.wikipedia.org/wiki/Marfa,_Texas"
     },
     {
-     "label": "Presidio County - services context",
-     "url": "https://www.co.presidio.tx.us/"
+     "label": "Wikipedia — Alpine, Texas (hospital, university, 2020 population)",
+     "url": "https://en.wikipedia.org/wiki/Alpine,_Texas"
+    },
+    {
+     "label": "Big Bend Sentinel — El Cosmico expansion raises questions of groundwater conservation (2023)",
+     "url": "https://bigbendsentinel.com/2023/04/12/el-cosmico-expansion-raises-questions-of-groundwater-conservation/"
     }
    ]
   },
@@ -197,143 +223,1040 @@
    {
     "name": "Marfa",
     "role": "town",
-    "population": "~1,700",
-    "note": "The cultural anchor on the high grassland plain, with the strongest identity and the highest housing pressure."
+    "population": "1,788 (2020)",
+    "note": "Presidio County seat since 1885, founded in 1883 as a railroad water stop; home of the Chinati Foundation, the Judd Foundation and Ballroom Marfa."
    },
    {
     "name": "Alpine",
     "role": "hub",
-    "population": "~6,000",
-    "note": "The nearby service fallback for groceries, college energy, clinics, and broader housing stock."
+    "population": "6,035 (2020)",
+    "note": "Brewster County seat about 35 km east-northeast, with Sul Ross State University, the area’s hospital and the nearest Amtrak stop; at an elevation of 1,360 m."
    },
    {
     "name": "Fort Davis",
     "role": "village",
-    "population": "~1,000",
-    "note": "Higher Davis Mountains contrast with cooler nights, observatory access, and a more sheltered mountain-valley feel."
+    "population": "1,024 (2020)",
+    "note": "Unincorporated Jeff Davis County seat about 34 km north-northeast, at the foot of the Davis Mountains; base for the McDonald Observatory and the state park."
+   },
+   {
+    "name": "Presidio",
+    "role": "town",
+    "population": "3,264 (2020)",
+    "note": "Border city on the Rio Grande about 90 km south-southwest, at an elevation of 786 m, opposite Ojinaga, Chihuahua."
+   },
+   {
+    "name": "Valentine",
+    "role": "hamlet",
+    "population": "73 (2020)",
+    "note": "Jeff Davis County’s only incorporated town, about 55 km northwest on US 90; struck by the 1931 earthquake, Texas’s largest recorded."
+   },
+   {
+    "name": "Shafter",
+    "role": "ghost-town",
+    "note": "Former silver-mining town in the Chinati Mountains about 61 km south-southwest; its mine produced silver from 1883 until 1942."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Chinati Foundation light check",
+    "label": "Chinati Foundation",
     "kind": "culture",
     "season": "year-round",
-    "note": "Minimalist art and desert light make Marfa's clear-sky climate visible indoors and out."
+    "note": "Museum founded by Donald Judd on about 140 ha of the former Fort D. A. Russell, with permanent installations by Judd, Dan Flavin, John Chamberlain and others, and Robert Irwin’s untitled (dawn to dusk), opened in 2016 in the fort’s rebuilt hospital."
    },
    {
-    "label": "Davis Mountains day trip",
-    "kind": "vista",
-    "season": "spring and fall",
-    "note": "A fast altitude contrast for checking cooler pockets, tree cover, and observatory-grade sky clarity."
-   },
-   {
-    "label": "Monsoon sky watch",
-    "kind": "seasonal",
-    "season": "late summer",
-    "note": "Thunderheads over the grassland are the seasonal drama behind the otherwise dry score."
-   },
-   {
-    "label": "Night-sky drive",
+    "label": "Marfa lights viewing area",
     "kind": "stargazing",
-    "season": "dry season",
-    "note": "Sparse settlement and clean air are part of the place's livability identity, not just a tourist asset."
+    "season": "year-round, on clear nights",
+    "note": "Presidio County’s viewing station on US 90 about 14 km east of town by road, at the site of the old Marfa Army Air Field; the lights are watched toward the Chinati Mountains."
+   },
+   {
+    "label": "Blackwell School National Historic Site",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Adobe schoolhouse where Marfa’s Hispanic children were taught apart from 1909 to 1965; the Park Service took it over in 2024."
+   },
+   {
+    "label": "Courthouse and Hotel Paisano",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Alfred Giles’s 1886 Second Empire courthouse is visible from almost anywhere in town; the Trost & Trost Hotel Paisano, opened in 1930, housed the cast and crew of Giant in 1955."
+   },
+   {
+    "label": "Prada Marfa",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Elmgreen & Dragset’s 2005 sculpture of a Prada shop beside US 90 near Valentine, about 58 km northwest in Jeff Davis County."
+   },
+   {
+    "label": "McDonald Observatory",
+    "kind": "stargazing",
+    "season": "year-round",
+    "note": "The University of Texas at Austin’s observatory on Mount Locke in the Davis Mountains, about 40 km north; the road to the summit is the highest point on Texas highways."
+   },
+   {
+    "label": "Davis Mountains State Park",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "A sky-island park about 33 km north-northeast at an elevation of 1,500–1,800 m, cooler and wetter than the plain, with the CCC-built Indian Lodge."
+   },
+   {
+    "label": "Big Bend Ranch State Park",
+    "kind": "nature",
+    "season": "autumn to spring",
+    "note": "Texas’s largest state park, about 126,000 ha of rugged country on the Rio Grande in Presidio and Brewster counties, run by Texas Parks and Wildlife."
    }
   ],
   "relocationFit": [
-   "artists",
-   "high-desert romantics"
+   "artists and writers",
+   "dark-sky enthusiasts",
+   "people seeking space and quiet",
+   "remote ranch life"
   ],
   "travelFit": [
-   "art pilgrimages",
-   "dark sky"
+   "minimalist art",
+   "Marfa lights",
+   "dark skies",
+   "summer storm watching",
+   "base for the Davis Mountains and Big Bend"
   ],
-  "whoWouldLove": "Writers, artists, and big-sky people.",
-  "whoMightNot": "Services/infrastructure-dependent.",
+  "whoWouldLove": "Artists, writers and anyone who wants open grassland, bright dry days, cold clear nights and a small town built around permanent art installations.",
+  "whoMightNot": "Anyone who needs a hospital, an airport or a wide choice of shops and jobs close by, or who dislikes wind, dry springs and summer heat.",
   "confidence": "high"
  },
  "experience": {
-  "feel": "Marfa feels like altitude on a grassland stage — 1470 m of Chihuahuan high desert where summer afternoons peak near 33°C but nights drop to around 17°C, monsoon towers climb 15 km, and the Chinati light is the real attraction.",
+  "feel": "Dry, bright and high. June afternoons average about 33 °C, yet the thin, dry air lets the plain cool by about 16 °C overnight, and in winter mild afternoons give way to nights below freezing.",
   "seasons": {
-   "winter": "Bright and cold — highs near 15°C, nights that dip below freezing, occasional snow, and the big-sky clarity that draws artists and stargazers.",
-   "spring": "Wind and bloom — highs in the low 20s, desert wildflowers after sparse winter rains, and dust that can turn the horizon apricot before a front.",
-   "summer": "Monsoon drama — highs near 30°C, afternoon towers building over the Davis Mountains, nights that recover into the mid-teens, and dry air that makes heat feel manageable.",
-   "autumn": "Golden grassland — highs retreat into the high teens, first cold fronts, and the light that made minimalism famous."
+   "winter": "Afternoons near 16 °C under mostly clear skies and nights near −3 °C, with January the coldest month. Frost comes on about 93 nights a year, but snow lies on the ground on only about two days, and the old Marfa #2 station averages only a few centimetres of snowfall a year.",
+   "spring": "The least humid stretch of the year. April afternoons reach about 26 °C and nights about 6 °C, humidity falls to about a third, and March and April each average under 10 mm of rain, so spring is nearly as dry as winter.",
+   "summer": "Afternoons near 32 °C and nights near 16 °C, with June the hottest month. The summer rains build through June and peak in July and August as thunderstorms over the plateau and mountains; June to August brings about 200 mm, more than half the year’s rain.",
+   "autumn": "September stays wet, at about 56 mm, and is the most humid month of the year. October afternoons ease to about 25 °C and nights to about 7 °C, and by November nights average about 1 °C and frost becomes common."
   },
-  "travelerFit": "Visitors come for Chinati Foundation, Mystery Lights lore, and some of the darkest night skies in Texas.",
-  "residentFit": "It rewards artists and solitude-seekers who accept housing pressure, long drives to Alpine for services, and water limits on the grassland.",
-  "texture": "It is an easy place to settle into for the right person — but cost pressure and access friction are the lived filter behind the climate score."
+  "travelerFit": "Visitors come for the Chinati Foundation’s permanent installations on the old fort, the Judd Foundation and Ballroom Marfa in town, the Marfa lights viewing area east of town and the Blackwell School National Historic Site, and use the town as a base for the McDonald Observatory and the Big Bend parks.",
+  "residentFit": "It suits artists, writers and people who want space and dark skies, and who accept a town of under 1,800 people with limited services, a hospital and train station about 35 km away in Alpine, airports hours off and water pumped from a single minor aquifer.",
+  "texture": "The emptiness is both the draw and the cost. More than a fifth of the town’s homes stood vacant in 2020; drought years thin the ranch grass; and the Igneous Aquifer that supplies the city’s wells is pumped at about its sustainable level today, while the future use the groundwater district plans for is about twice that, by one hydrogeologist’s estimate."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Marfa 1991–2020",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Marfa 3W station (generated climate record)",
+    "kind": "daymet",
+    "note": "Validated against GHCN-Daily USC00415596 (Marfa 3W, 5 km, 11 overlapping years); high-desert nights 2–4 °C colder than the raw grid.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/",
-    "note": "Cross-checks the high-desert aridity and the late-summer monsoon pulse."
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Marfa 3W, TX (USC00415596), monthly normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of 1,460 m; January normal high about 15.2 °C and low about −4.2 °C, July high about 32.0 °C and low about 15.9 °C.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00415596&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL,MLY-SNOW-NORMAL"
+   },
+   {
+    "label": "Wikipedia — Marfa, Texas (GNIS elevation, history, 2020 census, Western Regional Climate Center summary for Marfa #2)",
+    "kind": "other",
+    "note": "Marfa #2 station records: 41 °C in June, −19 °C in January; snowfall a few centimetres a year.",
+    "url": "https://en.wikipedia.org/wiki/Marfa,_Texas"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, West Texas",
+    "kind": "usda",
+    "note": "Marfa sits on the edge of a small 7b patch on the plateau, inside the 8a that covers most of the region; a third-party lookup (PlantMaps) lists the town as 8a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/TX_W300_HS.png"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Marfa series",
+    "kind": "usda",
+    "note": "Fine, mixed, superactive, thermic Pachic Argiustolls; type location about 0.5 km north of Marfa; very deep, well drained; slightly to moderately alkaline (read through search excerpts; page not reachable from here).",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MARFA.html"
+   },
+   {
+    "label": "NWS Midland — June 26–30, 2021 high-impact flooding write-up",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/maf/events/2021/June2021FloodWriteup.pdf"
+   },
+   {
+    "label": "NWS Midland — Storm Data, October 2006",
+    "kind": "noaa",
+    "note": "14 October 2006: an estimated gust of about 93 km/h blew the roof off a mobile home, and hail up to about 25 mm fell in Marfa.",
+    "url": "https://www.weather.gov/media/maf/stormdata/2006/October_2006.pdf"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Texas (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf"
+   },
+   {
+    "label": "NASA Earth Observatory — Rockhouse Fire, Texas (2011)",
+    "kind": "other",
+    "url": "https://earthobservatory.nasa.gov/images/50431/rockhouse-fire-texas",
+    "note": "At least 26 homes and 2 businesses destroyed, citing local news (search excerpt)."
+   },
+   {
+    "label": "NPS — Air Quality in Big Bend National Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/bibe/learn/nature/airquality.htm"
+   },
+   {
+    "label": "NPS — The BRAVO Study (Big Bend haze sources and seasons)",
+    "kind": "other",
+    "url": "https://www.nps.gov/bibe/learn/nature/aq_bravo.htm"
+   },
+   {
+    "label": "Big Bend Sentinel — Exceptional drought hits hard during typical monsoon season (2020)",
+    "kind": "other",
+    "url": "https://bigbendsentinel.com/2020/09/02/exceptional-drought-hits-hard-during-typical-monsoon-season/"
+   },
+   {
+    "label": "Big Bend Sentinel — Commissioners talk support for ranchers during exceptional drought (2025)",
+    "kind": "other",
+    "url": "https://bigbendsentinel.com/2025/05/14/commissioners-talk-support-for-ranchers-during-exceptional-drought/"
+   },
+   {
+    "label": "Big Bend Sentinel — El Cosmico expansion raises questions of groundwater conservation (2023)",
+    "kind": "other",
+    "url": "https://bigbendsentinel.com/2023/04/12/el-cosmico-expansion-raises-questions-of-groundwater-conservation/"
+   },
+   {
+    "label": "Wikipedia — Presidio County, Texas (history, Marfa Plateau, climate zones)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Presidio_County,_Texas"
+   },
+   {
+    "label": "Wikipedia — Marfa lights",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Marfa_lights"
+   },
+   {
+    "label": "Wikipedia — Fort D. A. Russell (Texas)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_D._A._Russell_(Texas)"
+   },
+   {
+    "label": "Wikipedia — Chinati Foundation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chinati_Foundation"
+   },
+   {
+    "label": "Wikipedia — Blackwell School",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Blackwell_School"
+   },
+   {
+    "label": "Wikipedia — Hotel Paisano",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hotel_Paisano"
+   },
+   {
+    "label": "Wikipedia — Prada Marfa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prada_Marfa"
+   },
+   {
+    "label": "Wikipedia — Presidio County Courthouse",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Presidio_County_Courthouse"
+   },
+   {
+    "label": "Native Plant Society of Texas — Big Bend Gardener’s Guide, 2nd edition",
+    "kind": "other",
+    "url": "https://npsot.org/wp-content/uploads/2023/02/gardenersguide-2nd_edition.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — The Chinati Foundation La Fundación Chinati, Marfa, Texas 06.JPG (CC BY-SA 3.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Chinati_Foundation_La_Fundaci%C3%B3n_Chinati,_Marfa,_Texas_06.JPG"
+   },
+   {
+    "label": "Wikipedia — Presidio, Texas (elevation, 2020 population)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Presidio,_Texas"
+   },
+   {
+    "label": "Wikipedia — Alpine, Texas (elevation, hospital, Sul Ross, 2020 population)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alpine,_Texas"
+   },
+   {
+    "label": "Wikipedia — Fort Davis, Texas (elevation, 2020 population)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Davis,_Texas"
+   },
+   {
+    "label": "Wikipedia — Valentine, Texas (1931 earthquake, 2020 population)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Valentine,_Texas"
+   },
+   {
+    "label": "Wikipedia — Shafter, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shafter,_Texas"
+   },
+   {
+    "label": "Wikipedia — McDonald Observatory",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/McDonald_Observatory"
+   },
+   {
+    "label": "Wikipedia — Davis Mountains State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Davis_Mountains_State_Park"
+   },
+   {
+    "label": "Wikipedia — Big Bend Ranch State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Big_Bend_Ranch_State_Park"
+   },
+   {
+    "label": "NWS Midland — Drought statement, 7 June 2025 (all of Presidio County in exceptional drought)",
+    "kind": "other",
+    "url": "https://www.weather.gov/media/maf/DGT/DGT_MAF_06072025.txt"
+   },
+   {
+    "label": "Texas Water Development Board — Igneous Aquifer (silica and fluoride; Alpine, Fort Davis and Marfa supply)",
+    "kind": "other",
+    "url": "https://www.twdb.texas.gov/groundwater/aquifer/minors/igneous.asp"
+   },
+   {
+    "label": "Garden Design — A garden in Marfa, Texas",
+    "kind": "other",
+    "url": "https://www.gardendesign.com/texas/marfa.html"
+   },
+   {
+    "label": "Marfa Public Radio — Rock House Fire one-year anniversary (2012)",
+    "kind": "other",
+    "url": "https://www.marfapublicradio.org/2012-04-09/rock-house-fire-one-year-anniversary"
+   },
+   {
+    "label": "Marfa Public Radio — Native Plant Society guide is a companion for cultivating a high-desert garden (2019)",
+    "kind": "other",
+    "url": "https://www.marfapublicradio.org/show/nature-notes/2019-09-05/native-plant-society-guide-is-a-companion-for-cultivating-a-high-desert-garden"
+   },
+   {
+    "label": "PlantMaps — Marfa, Texas climate data (hardiness zone 8a, 2012 map 7b)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/texas/marfa/climate-data"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025 with temperature corrected to the Marfa 3W station (GHCN-Daily USC00415596, 5 km away, 11 overlapping years), because the station’s nights run 2–4 °C colder than the raw grid; record highs, lows and snowfall come from the older Marfa #2 station summary. The hardiness zone is the editor’s reading of the 2023 USDA map, on which the town sits at the edge of a 7b patch (a third-party lookup gives 8a), and the soil pH range is the editor’s translation of the series description’s alkaline reaction class. Hazard levels, scores and the orchard advice are editorial estimates.",
   "climateChange": {
-   "outlook2050": "Warmer, drier.",
-   "outlook2100": "Grassland stress.",
+   "outlook2050": "EPA reports that western Texas has warmed about twice as much as the east over the past century and expects hotter, drier summers, less rain in winter, spring and summer, and soils that keep drying. Marfa’s own record has barely moved so far: from 1991–2020 to 1996–2025 summer afternoons rose 0.2 °C and annual rain fell about 1%.",
+   "outlook2100": "Within about 70 years EPA expects Texas to have three or four times as many days above 38 °C and a longest dry spell at least three days longer each year. It also expects a warmer, drier climate to push the Chihuahuan Desert to higher elevations, with fire or grazing able to speed the change from grassland to desert; in the editor’s reading, the Marfa Plateau’s grama grassland is the kind of landscape at stake.",
    "keyShifts": [
     {
-     "variable": "Heat waves",
-     "direction": "up"
+     "variable": "Days above 38 °C",
+     "direction": "up",
+     "note": "EPA: three or four times as many in Texas within about 70 years."
     },
     {
-     "variable": "Monsoon variability",
-     "direction": "up"
+     "variable": "Longest dry spell",
+     "direction": "up",
+     "note": "EPA: likely at least three days longer each year within about 70 years."
+    },
+    {
+     "variable": "Wildfire",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to raise the severity, frequency and extent of Texas wildfires."
+    },
+    {
+     "variable": "Grassland giving way to desert",
+     "direction": "up",
+     "note": "EPA: a warmer, drier climate would generally extend the Chihuahuan Desert to higher elevations."
+    },
+    {
+     "variable": "Groundwater in the Igneous Aquifer",
+     "direction": "down",
+     "note": "A hydrogeologist quoted by the Big Bend Sentinel put current pumping near the sustainable level and the future use the groundwater district plans for at about twice that."
     }
    ],
-   "resilienceNote": "Elevation buys time; water is the long-term issue."
+   "resilienceNote": "Altitude should keep Marfa cooler than the Rio Grande lowlands as the region warms, but in the editor’s reading the binding limits are water and grass: a town on wells from one minor aquifer, ranges that depend on summer rain, and fire that can run across the open plain."
   },
   "deepSections": [
    {
-    "id": "marfa-sky-and-distance",
-    "title": "Sky, distance, and the high-grassland feel",
+    "id": "marfa-thin-air-wide-swings",
+    "title": "Thin air and wide swings",
     "paragraphs": [
-     "Marfa is on an open grassland plateau at about 1470 m, with the Davis Mountains to the north and the Chinati Mountains to the southwest. Height brings cool nights: after a 32°C July afternoon the temperature falls to about 17°C. The plain has few trees, and wind and glare are constant.",
-     "The air is dry and clear, which is why the McDonald Observatory was built in the Davis Mountains nearby. Winter nights average −4 to −3°C under the same clear sky. There is little shade in town and a great deal of empty country around it."
+     "Marfa’s days and nights are far apart. In the station-corrected record June afternoons average about 33 °C and its nights about 16 °C; in January afternoons reach about 15 °C and nights fall to about −4 °C. Across the year the gap averages about 16 °C in summer and 19 °C in winter, because dry, clear air over the plateau lets the ground radiate its heat to space soon after sunset.",
+     "The NOAA 1991–2020 normals for the Marfa 3W station, at an elevation of 1,460 m about 5 km west of town, tell the same story: a January normal low of about −4.2 °C and a July normal high of about 32.0 °C. The older Marfa #2 station has recorded 41 °C in June and −19 °C in January. The raw 1 km grid ran 2–4 °C too warm at night against the station, so the figures in this atlas are corrected to it."
     ]
    },
    {
-    "id": "marfa-services-water-and-cost",
-    "title": "Services, water and cost",
+    "id": "marfa-summer-storms-dry-spring",
+    "title": "Summer storms and a long dry spring",
     "paragraphs": [
-     "Marfa has about 1,800 people. The nearest hospital is in Alpine, about 40 km east. The nearest airports with regular flights are at Midland–Odessa and El Paso, each about three hours' drive. Many repairs and most specialist appointments mean a day on the road.",
-     "The art world that followed Donald Judd to Marfa in the 1970s has pushed house prices far above local wages. Water comes from wells. The year's rain is about 370 mm, most of it from thunderstorms between June and September. Weigh the house prices, the water supply and the drive to a doctor against the evenings."
+     "Rain on the plateau comes almost all at once. From November to April each month averages under 17 mm, and the longest dry spell of an average year lasts about 79 days. Then the summer rains build: July and August each bring about 70–77 mm, June to August about 200 mm, more than half of the annual 370 mm. Presidio County’s rainy season runs from May to October.",
+     "The storms can do damage. On 14 October 2006 a thunderstorm gust estimated at about 93 km/h tore the roof off a new mobile home in Marfa, and hail up to about 25 mm fell in town. On the night of 28 June 2021 heavy rain over the Davis Mountains and the Marfa Plateau sent Alamito Creek through Marfa in flood; a motorist who tried to cross was swept away and died. In dry years the rains fail instead, and parts of the county were in exceptional drought in 2020 and again in 2025, when the Drought Monitor put the county in its most severe category."
+    ]
+   },
+   {
+    "id": "marfa-water-services-distance",
+    "title": "Water, services and distance",
+    "paragraphs": [
+     "The city draws its water from two supply wells in the Igneous Aquifer, a minor aquifer that also serves Alpine and Fort Davis. State measurements since the 1970s show one of the two wells declining since about 2010 while the other has held steady. Some wells in the aquifer carry elevated silica and fluoride from the volcanic rock. Groundwater is managed locally by the Presidio County Underground Water Conservation District.",
+     "Daily life runs on long drives. The nearest hospital, university and Amtrak stop are in Alpine, about 35 km east-northeast; Marfa’s own airport, about 5 km north, has no airline service, and the airports at Midland and El Paso are about 250 and 280 km away in a straight line. In 2020 the town had 1,788 people, a median age of 47.8, and 22.2% of its 1,077 homes vacant."
+    ]
+   },
+   {
+    "id": "marfa-grass-fire-desert",
+    "title": "Grass, fire and a shifting desert",
+    "paragraphs": [
+     "The plateau’s clay and sandy loams carry grama grasses that made the Highland Herefords of the Marfa Plateau well known, and ranching is still the backdrop to the town. The first barbed-wire fence in Presidio County went up in 1888, and fencing brought better breeds, better-managed ranges and new ways of using scarce water. Grass is also fuel: the Rock House Fire of April 2011 started near Marfa and ran north through Fort Davis, destroying between 26 and 40 homes by different counts.",
+     "EPA expects a warmer, drier Texas to see more severe and more frequent fires, and notes that fire or grazing can speed the conversion of grassland to desert as the Chihuahuan Desert extends to higher elevations. In the editor’s reading, that makes the condition of the range, not just the temperature, the thing to watch on the Marfa Plateau over the coming decades."
     ]
    }
   ]
  },
  "history": {
-  "why": "Marfa occupies a high Chihuahuan plain between the Davis and Chinati mountains, some 650 m above the Rio Grande. Elevation takes the edge off basin heat; nights radiate hard through dry air, so diurnal swings are large. Summer monsoon cells build into anvils you can watch from the courthouse lawn because the horizon is empty. Continentality, not a marine layer, sets the climate. The famous sky is a function of altitude, aridity, and sparse light — the same ingredients that draw astronomers a half hour north to Fort Davis.",
-  "immersive": "Marfa sits on a high grassland at 1470 m, some 650 m above the Rio Grande at Presidio. The altitude tempers what would otherwise be desert heat; summer afternoons peak near 33°C while nights drop to around 17°C as dry air radiates through a sky with almost no lid. Winter brings occasional snow and freezing fog. From the courthouse lawn you can watch monsoon cells build into anvils because the horizon is empty. That sky is altitude, aridity, and sparse light — the same ingredients that draw astronomers a half hour north to Fort Davis — with thunderstorms that can climb 15 km. Continentality, not a marine layer, sets the year. Water on the high plain is limited; Alpine remains the grocery-and-hospital fallback.",
-  "seasons": {
-   "winter": "Sunny days and freezing nights — afternoons near 17°C under a sky with hardly a cloud, then a plunge toward 0°C after dark as the dry air lets the day's warmth escape. Now and then a blue norther or a rare dusting of snow sweeps across the grassland; wind and dust are the more common nuisances.",
-   "summer": "Hot, dry June days near 34°C give way in July to the monsoon: anvil clouds tower over the Chinati and Davis mountains by afternoon, curtains of rain sweep across the grassland where you can watch them for kilometres, and evenings cool to about 18°C under a sky scrubbed clean."
-  },
+  "why": "Marfa’s weather is the weather of a high, dry plain. The town stands at an elevation of 1,432 m, about 650 m above the Rio Grande at Presidio, so its summer afternoons run cooler than the river lowlands, where heat is often extreme. The air is dry, and after sunset the grassland loses its heat quickly: in winter, afternoons near 16 °C fall to nights below freezing. Summer moisture changes the pattern from June, when thunderstorms build over the plateau and the Davis and Chinati mountains and deliver more than half the year’s rain in three months.",
   "history": [
-   "In 1883 a cowhand named Robert Reed Ellison, driving cattle across the grassland east of town, saw lights flickering on the horizon toward the Chinati Mountains and assumed they were Apache campfires. When he rode out to look, there was nothing there. The Marfa Lights have been reported ever since — glowing orbs that bob, split, and vanish — and explained by everything from ghosts to swamp gas to car headlights on a distant highway refracted through layers of cold and warm air. The town built them a viewing area on the highway, and on any clear night there is someone parked there, waiting.",
-   "Marfa itself began that same year as a water stop on the railroad being pushed across West Texas, in Apache and Comanche country that Spanish and Mexican ranchers had never managed to hold. A railroad executive's wife chose the name from a novel she was reading — local legend says The Brothers Karamazov, though later researchers think it was a Jules Verne adventure. The town became the county seat, built a grand domed courthouse, and grew around ranching and the army post of Fort D.A. Russell, which housed cavalry during the Mexican Revolution and became a training post and prisoner-of-war camp in the Second World War. In 1955 Hollywood arrived: Elizabeth Taylor, Rock Hudson and James Dean stayed at the Hotel Paisano while filming Giant.",
-   "When the army left in 1946, Marfa shrank. Then in the 1970s the minimalist sculptor Donald Judd, fed up with New York's galleries, came looking for space and light. He bought ranch land, an old bank and much of the abandoned fort, and filled its artillery sheds with a hundred gleaming aluminium boxes and its fields with giant concrete ones, all aligned with the horizon. The Chinati Foundation opened in 1986, Judd died in 1994, and the art pilgrims kept coming. Today a town of under two thousand people has galleries, a famous radio station and food trucks — and a short drive northwest, a fake Prada boutique sits alone in the desert as an art installation."
+   "Long before the railroad, the Trans-Pecos was home to peoples whose names survive mostly in Spanish records: the Jumano, Chisos, Conchos, Suma, Toboso and others, many of whom did not survive the eighteenth century, while the Suma-Jumano later merged with the Apache. Spanish slave raids reached the farming pueblos at La Junta de los Ríos, near today’s Presidio, and in 1683–84 an expedition from El Paso founded missions there. In 1883 a young cowhand, Robert Reed Ellison, saw a flickering light near Paisano Pass and wondered whether it was an Apache campfire.",
+   "That same year Marfa was founded as a water stop on the railroad that had reached the county in 1882. The name came, at the suggestion of a railroad executive’s wife, from Marfa Strogoff in Jules Verne’s Michael Strogoff, though a story crediting Dostoevsky persists. The county seat moved here from Fort Davis in 1885, and Alfred Giles’s domed courthouse of 1886 was opened with a grand ball on 1 January 1887. Ranchers fenced the plateau’s grama grass, the first barbed wire going up in 1888, and Shafter’s silver mine in the Chinati Mountains ran from 1883 to 1942.",
+   "The Mexican Revolution brought refugees and soldiers. Camp Albert, founded in 1911, became Camp Marfa and in 1930 Fort D. A. Russell, and in the Second World War Marfa Army Air Field trained several thousand pilots. Hispanic children were taught apart at the Blackwell School from 1909 to 1965. After the war the fort closed and drought hurt the ranches. Donald Judd first came in 1971, acquired the fort with help from the Dia Art Foundation, and opened the Chinati Foundation in 1986. In 2020 the town had 1,788 people, 59% of them Hispanic or Latino."
   ],
-  "deepTitle": "Lights and boxes",
+  "deepTitle": "Lights, fort, film",
   "deep": [
-   "Scientists have studied the Marfa Lights more seriously than you might expect. Students from the University of Texas set up instruments in 2004 and found that most of the lights they recorded matched the headlights of cars on U.S. 67 many kilometres away, bent and magnified by the sharp temperature layers that form over the grassland on still nights. The explanation has not dented the legend, and nobody has convincingly explained Ellison's sighting, made long before there were cars.",
-   "Fort D.A. Russell began as Camp Marfa during the border troubles of the 1910s, when cavalry patrolled against raids during the Mexican Revolution, and grew into a major post; in the Second World War, the nearby Marfa Army Air Field trained thousands of pilots on the high, clear plain. After both were closed, the buildings sat empty until Judd and the Dia Art Foundation bought them. That accident — a rancher's county inheriting enormous empty military buildings — is why art on Judd's scale could land here at all.",
-   "Giant made Marfa briefly famous. The cast and crew filled the hotel and rented rooms in local homes during the summer of 1955, and townspeople worked as extras. James Dean was killed in a car crash weeks after filming ended, before the movie came out. Later directors returned for the same big, empty landscape: parts of No Country for Old Men and There Will Be Blood were filmed nearby in 2006.",
-   "The Prada Marfa installation, built in 2005 by the artists Elmgreen and Dragset outside the hamlet of Valentine, was meant to slowly decay in the desert as a comment on consumerism. Instead it was broken into within days, repaired, and became one of the most photographed sites in Texas. Back in town, the old Hispanic neighbourhoods south of the tracks, with their adobe houses, are older than the art scene and have felt the rising rents most sharply."
+   "The Marfa lights have drawn more instruments than most legends. In May 2004 students from the Society of Physics Students at the University of Texas at Dallas spent four nights recording lights southwest of the viewing area and traced all of them to car headlights on US 67 between Marfa and Presidio. In May 2008 Texas State University scientists used spectroscopy over 20 nights and explained every light they caught as headlights or small fires, while noting that the rare unexplained sightings still needed study. The skeptic Brian Dunning’s explanation is a mirage formed where cold and warm layers of air meet over the plain.",
+   "The viewing area itself sits on history. It lies on the site of Marfa Army Air Field, where tens of thousands of personnel were stationed between 1942 and 1947. Back in town, the fort that became Chinati had been closed in 1933, reopened in 1935 for the 77th Field Artillery, and in the Second World War also held a Women’s Army Corps unit and German prisoners. Two of them, Hans Jürgen Press and Robert Humpel, painted the murals that still survive in Building 98. Most of the fort’s land was sold to local people in 1949.",
+   "Hollywood came in 1955. George Stevens’s Warner Bros. crew used the Hotel Paisano, designed by Henry Trost and opened in 1930 and in its first decades busy with ranchers and visitors seeking dry desert air, as headquarters for six weeks while filming Giant, released the next year with Elizabeth Taylor, Rock Hudson and James Dean. In August 2006 There Will Be Blood and No Country for Old Men were both partly shot in Marfa.",
+   "Two later landmarks show the town’s two faces. Prada Marfa, Elmgreen & Dragset’s fake shop near Valentine, was broken into and spray-painted the night it opened in October 2005, then repaired with alarms hidden in its window display; Texas transportation officials later reclassified it as a museum to spare it from billboard rules. The Blackwell School, saved from demolition by its alumni in 2006, was authorized as a National Historic Site in 2022 and established in 2024; former students recall that after 1954 speaking Spanish was banned there, and one remembered a mock funeral held for the language."
   ]
  },
  "hero": {
   "file": "The Chinati Foundation La Fundación Chinati, Marfa, Texas 06.JPG",
-  "alt": "Donald Judd concrete works on the high-desert grassland at Chinati in Marfa"
+  "alt": "The Chinati Foundation in Marfa, Texas, photographed in February 2012"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "June afternoons about 33 °C, summer nights about 16 °C, 370 mm of rain, more than half June–August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC Jun 33.2; summer meanLowC 16; annual precipMm 371.5; summer precipMm 198.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Spring humidity near a third; day–night swing 16 °C summer, 19 °C winter",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "humidityPct Mar–May 34.2, 32.2, 34.4; summerDayNightSwingC 16.1; winterDayNightSwingC 18.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Marfa station nights 2–4 °C colder than the grid; figures corrected to it",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Daymet temperature corrected to GHCN-Daily USC00415596 (MARFA 3W, 5 km…): high-desert nights 2–4°C colder than the grid",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 16 °C, nights near −3 °C, January coldest, frost about 93 nights, snow on the ground about two days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 16.2, meanLowC −2.7; Jan lowC −3.7; frostDays 92.6; snowpackDays 1.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Marfa #2 averages a few centimetres of snowfall a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marfa,_Texas",
+    "quote": "Average snowfall inches (cm) … 2.2 (5.6)",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "April afternoons about 26 °C, nights about 6 °C; humidity about a third; March and April under 10 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Apr highC 25.7, lowC 5.6; humidity 32.2; precipMm Mar 8.6, Apr 7.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 32 °C, nights near 16 °C, June hottest; rain peaks July–August; about 200 mm June–August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 32.2, meanLowC 16; Jun highC 33.2; Jul 69.9, Aug 76.7 mm; summer precipMm 198.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September about 56 mm and most humid; October about 25 °C / 7 °C; November nights about 1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep precipMm 56.3, humidity 59.6; Oct 25 / 7.4; Nov lowC 1.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 196 frost-free days, about 2,500 GDD base 10 °C, Nov–Apr each under 17 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 196; growingDegreeDaysBase10C 2497; Nov 16.5 … Apr 7.4 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "About 18 days above 35 °C; coldest night of an average year about −12 °C; longest dry spell about 79 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 18.1; coldestNightOfAnAverageYearC −12.3; longestDrySpellDays 78.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer afternoons rose 0.2 °C, annual rain fell about 1% since 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2; annualPrecipDeltaPct −0.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Fort Davis DJF nights 0.4 °C; Chisos Basin DJF nights 3.9 °C and JJA afternoons 29.6 °C vs 32.2 °C here",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "fort-davis-tx winter meanLowC 0.4; chisos-basin-tx winter meanLowC 3.9, summer meanHighC 29.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BSk",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marfa,_Texas",
+    "quote": "Marfa experiences a semiarid climate (Köppen climate classification BSk) with hot summers and cool winters.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Marfa 3W at 1,460 m, about 5 km west; January normal low −4.2 °C, July normal high 32.0 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00415596&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL,MLY-SNOW-NORMAL",
+    "quote": "MARFA 3W, TX US, 30.3125, -104.0722, 1460.0; 01 … 59.4, 24.4; 07 … 89.6, 60.7 (°F)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat / extremeCold",
+    "claim": "Marfa #2 records 41 °C in June and −19 °C in January",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marfa,_Texas",
+    "quote": "Record high °F (°C) … Jun 106 (41) … Record low … Jan −2 (−19)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Marfa 1,788 (2020); 59% Hispanic; median age 47.8; 1,077 housing units, 22.2% vacant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marfa,_Texas",
+    "quote": "The city had 1,077 housing units, of which 22.2% were vacant.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Elevation 1,432 m (owner-set GNIS figure); Marfa between the Davis Mountains and Big Bend",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marfa,_Texas",
+    "quote": "it lies between the Davis Mountains and Big Bend National Park at an elevation of 4685 feet",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Founded 1883 as a water stop, named for Marfa Strogoff in Verne’s Michael Strogoff; Dostoevsky story persists",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marfa,_Texas",
+    "quote": "Marfa was actually named after Marfa Strogoff, a character in Jules Verne's novel Michael Strogoff.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Judd first came in 1971, acquired the fort with Dia’s help, Chinati opened 1986",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chinati_Foundation",
+    "quote": "Donald Judd first visited Marfa, Texas, in 1971 … The Chinati Foundation opened to the public in 1986",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Marfa Army Air Field trained several thousand pilots",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marfa,_Texas",
+    "quote": "The Marfa Army Air Field served as a training facility for several thousand pilots during World War II",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "There Will Be Blood and No Country for Old Men partly shot in Marfa in August 2006",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marfa,_Texas",
+    "quote": "In August 2006, two films were partially shot in Marfa: There Will Be Blood and No Country for Old Men.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Marfa Municipal Airport about 5 km north; Midland and El Paso airports for airline service; Amtrak at Alpine",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marfa,_Texas",
+    "quote": "Marfa Municipal Airport … 3 miles (5 km) to the north of the city",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Peoples who did not survive the 18th century; Suma-Jumano merged with Apache; slave raids to La Junta; 1683–84 missions",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Presidio_County,_Texas",
+    "quote": "The entrada of Juan Domínguez de Mendoza and Father Nicolás López in 1683–84 set out from El Paso to La Junta, where they established seven missions",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "County seat moved from Fort Davis in 1885; railroad reached the county in 1882; first barbed wire 1888; Shafter mine 1883–1942",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Presidio_County,_Texas",
+    "quote": "Marfa was established in 1883, and the county seat was moved there from Fort Davis in 1885.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext / biome",
+    "claim": "Clay and sandy loam on the Marfa Plateau with grama grasses; volcanic peaks with desert shrubs and cacti; no permanent streams",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Presidio_County,_Texas",
+    "quote": "clay and sandy loam cover the rolling plains known as the Marfa Plateau … No permanent streams exist in the county",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct / nearbyContrasts",
+    "claim": "Rio Grande lowlands dry with often extreme summer heat; winter snowfall unusual; rainy season May–October",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Presidio_County,_Texas",
+    "quote": "the lowlands along the Rio Grande … are dry, with often extreme summer daytime heat and where winter snowfall is unusual",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts / settlements",
+    "claim": "Presidio at 786 m, 3,264 (2020), opposite Ojinaga",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Presidio,_Texas",
+    "quote": "Elevation 2,579 ft (786 m); Population (2020) 3,264",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Alpine 6,035 (2020), 1,360 m, Sul Ross and a hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alpine,_Texas",
+    "quote": "Sul Ross State University, a hospital, library, and retail make Alpine the center of the sprawling … Big Bend area",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Fort Davis 1,024 (2020), 1,512 m, unincorporated Jeff Davis County seat at the foot of the Davis Mountains",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Davis,_Texas",
+    "quote": "Fort Davis is an unincorporated community and census-designated place … at the southeastern foot of the Davis Mountains",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone / risks.landslide",
+    "claim": "Valentine 73 (2020), only incorporated town in Jeff Davis County; 1931 quake largest in Texas, caused landslides",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valentine,_Texas",
+    "quote": "struck by a magnitude 5.8 earthquake—the largest ever recorded in Texas … caused landslides across the region",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Shafter is a ghost town in Presidio County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shafter,_Texas",
+    "quote": "Shafter is a ghost town in Presidio County, Texas, United States",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Chinati on about 140 ha of former Fort D. A. Russell; Irwin’s untitled (dawn to dusk) opened 2016 in the rebuilt hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chinati_Foundation",
+    "quote": "located on 340 acres … of land on the site of former Fort D. A. Russell … Opened in July 2016",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo / history.deep[0]",
+    "claim": "Viewing area on US 90 about 14 km east at the site of Marfa Army Airfield; UTD 2004 and Texas State 2008 studies; Dunning mirage",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marfa_lights",
+    "quote": "a roadside park on the south side of U.S. Route 90 about 9 miles (14 km) east of Marfa, is at the site of Marfa Army Airfield",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "1883: young cowhand Robert Reed Ellison saw a flickering light at Paisano Pass, wondered if an Apache campfire",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marfa_lights",
+    "quote": "a young cowhand, Robert Reed Ellison, saw a flickering light while he was driving cattle through Paisano Pass",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2] / deep[1]",
+    "claim": "Camp Albert 1911, Camp Marfa, Fort D. A. Russell 1930; closed 1933, reopened 1935 for 77th FA; WAC, POWs; murals by Press and Humpel; land sold 1949",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_D._A._Russell_(Texas)",
+    "quote": "On January 2, 1933, the Army closed the post, but reactivated it in 1935 as the home base of the 77th Field Artillery.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo / history.deep[3]",
+    "claim": "Blackwell School 1909–1965; authorized 2022, established 2024; Spanish banned after 1954; alumni alliance 2006",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blackwell_School",
+    "quote": "it was established on July 17, 2024, after the NPS acquired the property from the Marfa Independent School District",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo / history.deep[2]",
+    "claim": "Hotel Paisano by Trost & Trost opened 1930; Giant headquarters six weeks in summer 1955",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hotel_Paisano",
+    "quote": "location headquarters for the cast and crew of the film Giant (1956) for six weeks in the summer of 1955",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo / history.deep[3]",
+    "claim": "Prada Marfa by Elmgreen & Dragset, 2005, near Valentine; vandalized opening night; alarms; reclassified as a museum",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prada_Marfa",
+    "quote": "In September 2014, TxDOT officials announced that the structure would be reclassified as a museum",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo / history.history[1]",
+    "claim": "Alfred Giles 1886 Second Empire courthouse; grand ball 1 January 1887; visible from almost anywhere",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Presidio_County_Courthouse",
+    "quote": "The courthouse can be seen from almost any location in Marfa.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "McDonald Observatory on Mount Locke, part of UT Austin; summit road highest point on Texas highways",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/McDonald_Observatory",
+    "quote": "Locke, accessed by Spur 78, is the highest point on Texas highways",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Davis Mountains State Park a sky island at 1,500–1,800 m, cooler and wetter; CCC-built Indian Lodge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Davis_Mountains_State_Park",
+    "quote": "The park is a \"sky island\" with an elevation between 5,000 and 6,000 ft (1,500 and 1,800 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Big Bend Ranch State Park about 126,000 ha, largest Texas state park, run by TPWD",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Bend_Ranch_State_Park",
+    "quote": "a 311,000-acre (126,000 ha) state park managed by the Texas Parks and Wildlife Department",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "14 Oct 2006: estimated 50 kt gust (about 93 km/h) blew roof off a new mobile home; hail to 25 mm in Marfa",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/maf/stormdata/2006/October_2006.pdf",
+    "quote": "Thunderstorm Wind (EG 50 kt) … the roof on a brand new mobile home was blown off … Hail (1.00 in)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "28 June 2021 Alamito Creek flash flood in Marfa; motorist swept downstream and died",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/maf/events/2021/June2021FloodWriteup.pdf",
+    "quote": "Flash flooding occurred along Alamito Creek in Marfa … a motorist attempted to cross the creek and was swept away",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "West Texas warmed twice as much as the east; rain likely to decrease winter–summer; 3–4× days above 38 °C; dry spell 3+ days longer; desert to higher elevations",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+    "quote": "A warmer and drier climate would generally extend the Chihuahuan desert to higher elevations",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "EPA: higher temperatures and drought increase wildfire severity, frequency and extent",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+    "quote": "Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Big Bend haze peaks April–June when sulfate and carbonaceous particles dominate",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/nature/aq_bravo.htm",
+    "quote": "The haze in Big Bend NP peaks in the spring months (April–June), when both sulfate and carbonaceous particles are the dominant contributors",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Rock House Fire began near Marfa April 2011 and ran to Fort Davis; homes lost mostly around Fort Davis",
+    "verdict": "supported",
+    "sourceUrl": "https://www.marfapublicradio.org/2012-04-09/rock-house-fire-one-year-anniversary",
+    "quote": "within the first two days of the fire, 50 homes were lost, mostly in and around Fort Davis",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Exceptional drought in parts of Presidio County in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://bigbendsentinel.com/2020/09/02/exceptional-drought-hits-hard-during-typical-monsoon-season/",
+    "quote": "large swaths of Presidio and Brewster counties declared to be in \"exceptional drought\"",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "May 2025 commissioners discuss support for ranchers in exceptional drought",
+    "verdict": "supported",
+    "sourceUrl": "https://bigbendsentinel.com/2025/05/14/commissioners-talk-support-for-ranchers-during-exceptional-drought/",
+    "quote": "Presidio County Commissioners Court discussed how best to express support for local farmers and ranchers during the ongoing drought",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "All of Presidio County in exceptional drought in June 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/maf/DGT/DGT_MAF_06072025.txt",
+    "quote": "D4 (Exceptional Drought): All of Jeff Davis, Brewster, and Presidio Counties.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2] / liveSignals",
+    "claim": "Two city supply wells in the minor Igneous Aquifer; one declining since about 2010; PCUWCD manages groundwater",
+    "verdict": "supported",
+    "sourceUrl": "https://bigbendsentinel.com/2023/04/12/el-cosmico-expansion-raises-questions-of-groundwater-conservation/",
+    "quote": "The City of Marfa has two public supply wells … one shows steady declines in water levels since around 2010, the other has remained stable",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.texture / keyShifts",
+    "claim": "Current pumping near sustainable level; planned future use about twice that",
+    "verdict": "supported",
+    "sourceUrl": "https://bigbendsentinel.com/2023/04/12/el-cosmico-expansion-raises-questions-of-groundwater-conservation/",
+    "quote": "Projected use under the desired future condition is about twice that sustainable level",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Silica and fluoride in some Igneous Aquifer wells; aquifer serves Alpine, Fort Davis, Marfa",
+    "verdict": "supported",
+    "sourceUrl": "https://www.twdb.texas.gov/groundwater/aquifer/minors/igneous.asp",
+    "quote": "groundwater from some wells contains elevated levels of silica and fluoride, as a result of weathering of the igneous rock",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Marfa series: very deep, well drained clay loam, >35% clay, type location about 0.5 km north of Marfa, slightly to moderately alkaline",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MARFA.html",
+    "quote": "about 0.3 mile north of Marfa … very deep, well drained … reaction from slightly alkaline to moderately alkaline",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "7b patch on the plateau at the town’s edge on the 2023 map",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/TX_W300_HS.png",
+    "quote": "Map legend: 7b −15 to −12.2 °C; 8a −12.2 to −9.4 °C; light-green 7b patch west of Alpine, town on its edge (map reading)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Second source puts Marfa at 8a (2012: 7b), i.e. on the boundary",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/texas/marfa/climate-data",
+    "quote": "Marfa is located in USDA Plant Hardiness Zone 8a",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Marfa garden’s trees bore fruit in the first summer after the move",
+    "verdict": "supported",
+    "sourceUrl": "https://www.gardendesign.com/texas/marfa.html",
+    "quote": "Last summer, a few months after our move, the trees bore fruit",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Big Bend chapter of the Native Plant Society of Texas publishes the Big Bend Gardener’s Guide",
+    "verdict": "supported",
+    "sourceUrl": "https://www.marfapublicradio.org/show/nature-notes/2019-09-05/native-plant-society-guide-is-a-companion-for-cultivating-a-high-desert-garden",
+    "quote": "Native Plant Society guide is a companion for cultivating a high-desert garden",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file shows the Chinati Foundation, Marfa, 2 February 2012, CC BY-SA 3.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Chinati_Foundation_La_Fundaci%C3%B3n_Chinati,_Marfa,_Texas_06.JPG",
+    "quote": "English: The Chinati Foundation / La Fundación Chinati, Marfa, Texas | Date 2 February 2012",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts / settlements / thingsToDo",
+    "claim": "Distances and bearings (Alpine 35 km ENE, Fort Davis 34 km NNE, Presidio 90 km SSW, Valentine 55 km NW, Shafter 61 km SSW, Prada Marfa 58 km NW, McDonald 40 km N, Chisos 135 km SSE)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marfa,_Texas",
+    "quote": "great-circle from Wikipedia coordinates; check-bearings: 0 disagree",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort",
+    "was": "where dry air brings hot afternoons, cold clear nights and summer thunderstorms.",
+    "now": "with hot summer afternoons, nights that cool quickly in the dry air, and summer thunderstorms.",
+    "why": "Dry air does not bring thunderstorms, and summer nights average about 16 °C, not cold; clear skies are not measured here."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "much of it in afternoon thunderstorms",
+    "now": "much of it in thunderstorms",
+    "why": "No opened source gives the time of day of the storms; the NWS reports cited are evening events."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Summer moisture feeds afternoon thunderstorms",
+    "now": "Summer moisture feeds thunderstorms",
+    "why": "Time of day of storms not sourced."
+   },
+   {
+    "field": "place.soil.phRange",
+    "was": "[6.1, 8.2]",
+    "now": "[7.4, 8.4]",
+    "why": "The NRCS series description, as excerpted in search, gives slightly to moderately alkaline reaction; the slightly acid surface could not be confirmed (the description page is unreachable from here)."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Clay loam over a clayey subsoil on the plain (Marfa series); clay and sandy loam across the wider Marfa Plateau",
+    "now": "Very deep clay loam with more than 35% clay in the subsoil on valley floors and terraces (Marfa series); clay and sandy loam across the wider Marfa Plateau",
+    "why": "NRCS excerpt: very deep, well drained, formed in loamy and clayey alluvium on valley floors and stream terraces, more than 35% clay in the control section."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The Marfa series, whose type location is about 0.5 km north of town, is a very deep, well-drained clay loam formed in alluvium from tuffaceous sandstone, igneous conglomerate and windblown material, with more than 35% clay below the surface. Its type profile runs from slightly acid at the surface to moderately alkaline, pH 8.2, at depth, with threads of lime lower down. The range shown is the editor’s reading of that one profile, not a published range for the town; test before planting.",
+    "now": "The Marfa series, whose type location is about 0.5 km north of town, is a very deep, well-drained clay loam formed in loamy and clayey alluvium on valley floors and stream terraces, with more than 35% clay in the subsoil and 5–15% lime. The range shown is the editor’s reading of the series description’s “slightly to moderately alkaline” reaction, not a measured range for the town; test before planting.",
+    "why": "Parent-material list, lime threads and the slightly acid surface (pH 8.2 at depth) could not be confirmed; rewritten to what the NRCS excerpts state."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Fruit trees do grow in town gardens, and one account of a Marfa garden describes trees bearing within a year of planting, but the plateau has no orchard tradition. An AgriLife Extension program in Marfa framed the local problems as spring frost, April wind and May heat; in the editor’s reading, that argues for late-blooming varieties, drip irrigation and planting in the lee of a wall or windbreak.",
+    "now": "Fruit trees do grow in town gardens: one account of a Marfa garden describes its trees bearing fruit in the first summer after the owners moved in. In the editor’s reading, frost that can follow warm spring days and a dry spring argue for late-blooming varieties, drip irrigation and a sheltered spot behind a wall or windbreak.",
+    "why": "The garden account says the trees bore fruit a few months after the move, not within a year of planting; the AgriLife “spring frost, April wind and May heat” session and “no orchard tradition” could not be confirmed."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "so many gardeners lean on native plants",
+    "now": "and the Big Bend chapter publishes a gardener’s guide to the region’s native plants",
+    "why": "No source says how many gardeners use native plants."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The Rock House Fire of April 2011 started near Marfa and spread north through Fort Davis, destroying between 26 and 40 homes by different counts; EPA expects heat and drought to make Texas fires more frequent and extensive.",
+    "now": "The Rock House Fire of April 2011 started near Marfa and ran north to Fort Davis, destroying dozens of homes, most of them in and around Fort Davis (counts differ by source and date); EPA expects heat and drought to make Texas wildfires more severe, frequent and extensive.",
+    "why": "Home-loss counts range from at least 26 (NASA Earth Observatory) to 41 (NOAA) and about 50 (Marfa Public Radio); “between 26 and 40” understated the range."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "EPA expects heavier downpours.",
+    "now": "EPA reports that rainstorms in Texas are becoming more intense.",
+    "why": "EPA’s Texas sheet says rainstorms are becoming more intense; it does not project heavier downpours for this area."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "The Park Service reports that haze in Big Bend National Park, south of Marfa, peaks from April to June, when sulfate and particles from fires dominate; EPA expects more Texas wildfire smoke as the state dries.",
+    "now": "The Park Service reports that haze in Big Bend National Park, south-southeast of Marfa, peaks from April to June, when sulfate and carbon particles, including those from fires, dominate; EPA expects Texas wildfires to grow more severe and frequent, and notes that their smoke pollutes the air.",
+    "why": "Big Bend NP lies south-southeast; BRAVO names carbonaceous particles (from fires among other sources); EPA does not project smoke directly."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "The driest, windiest stretch. April afternoons reach about 26 °C and nights about 6 °C, humidity falls to about a third, and March and April each average under 10 mm of rain. A Marfa gardening program summed up the season as spring frost, April wind and May heat.",
+    "now": "The least humid stretch of the year. April afternoons reach about 26 °C and nights about 6 °C, humidity falls to about a third, and March and April each average under 10 mm of rain, so spring is nearly as dry as winter.",
+    "why": "Winter (31 mm) is drier than spring (38 mm) on the sheet; spring wind and the AgriLife “spring frost, April wind and May heat” summary could not be sourced."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "as afternoon thunderstorms over the plateau and mountains",
+    "now": "as thunderstorms over the plateau and mountains",
+    "why": "Time of day not sourced."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "and by November nights average about 1 °C, bringing the first frosts.",
+    "now": "and by November nights average about 1 °C and frost becomes common.",
+    "why": "With about 196 frost-free days the first frosts usually come before November."
+   },
+   {
+    "field": "experience.texture",
+    "was": "The emptiness is both the draw and the cost. More than a fifth of the town’s homes stood vacant in 2020; drought years thin the ranch grass; and the Igneous Aquifer that supplies the city’s wells was judged sustainable at today’s pumping but not with all the development the groundwater district anticipates.",
+    "now": "The emptiness is both the draw and the cost. More than a fifth of the town’s homes stood vacant in 2020; drought years thin the ranch grass; and the Igneous Aquifer that supplies the city’s wells is pumped at about its sustainable level today, while the future use the groundwater district plans for is about twice that, by one hydrogeologist’s estimate.",
+    "why": "The Big Bend Sentinel reports a hydrogeologist found current pumping roughly at the sustainable level and planned use about twice it; the 2070 framing was not found."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[Groundwater]",
+    "was": "One assessment reported by the Big Bend Sentinel found pumping sustainable today but on an unsustainable path by 2070 if anticipated development occurs.",
+    "now": "A hydrogeologist quoted by the Big Bend Sentinel put current pumping near the sustainable level and the future use the groundwater district plans for at about twice that.",
+    "why": "“Unsustainable path by 2070” not confirmed; restated as the article’s comparison."
+   },
+   {
+    "field": "profile.deepSections[marfa-summer-storms-dry-spring]",
+    "was": "exceptional drought in 2020 and again in 2025",
+    "now": "… and again in 2025, when the Drought Monitor put the county in its most severe category",
+    "why": "Clarified the 2025 source (Sentinel; NWS Midland drought statement of June 2025)."
+   },
+   {
+    "field": "history.why",
+    "was": "The air is dry and the sky mostly clear … afternoon thunderstorms",
+    "now": "The air is dry … thunderstorms",
+    "why": "Cloud cover and storm timing are not measured or sourced."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "opened in 1930 for ranchers and visitors seeking dry desert air",
+    "now": "opened in 1930 and in its first decades busy with ranchers and visitors seeking dry desert air",
+    "why": "Wikipedia describes the 1930s–40s customers, not the purpose of the opening."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "became a National Historic Site in 2024",
+    "now": "was authorized as a National Historic Site in 2022 and established in 2024",
+    "why": "Designated by law 17 October 2022; NPS established the site 17 July 2024 (Wikipedia, Blackwell School)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.whyDistinct",
+    "claim": "With spring humidity near a third and few clouds, the ground",
+    "why": "Cloud cover is not measured in the sheet or any opened source."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "okra as a Marfa crop",
+    "why": "Only a restaurant menu mentioning local okra was found; not evidence of how it grows."
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Young plants exposed to April wind",
+    "why": "The AgriLife program titled “Spring Frost, April Wind, and May Heat” could not be found; spring wind is not measured in the sheet."
+   },
+   {
+    "field": "profile.deepSections[marfa-water-services-distance]",
+    "claim": "the district approves well permits",
+    "why": "Not stated by any opened source; the Sentinel says only that it manages groundwater."
+   }
+  ]
  }
 }

@@ -10,22 +10,22 @@
   "name": "Cloudcroft (Sacramento Mountains)",
   "lat": 32.9548,
   "lon": -105.742,
-  "elevationM": 2667,
-  "reliefContext": "Sacramento Mountains sky island above the Tularosa Basin white sands.",
-  "biome": "Mixed conifer / aspen",
-  "koppen": "Dfb / Dfc",
+  "elevationM": 2644,
+  "reliefContext": "Cloudcroft sits near the crest of the Sacramento Mountains, a wide limestone fault block tilted to the east, whose western edge breaks into steep escarpments above the Tularosa Basin. Alamogordo, about 24 km west-southwest on the basin floor, lies at an elevation of 1,320 m; Cathey Peak, the range’s highest named point, reaches an elevation of 2,940 m. East of the crest the mountains slope gently down toward the Pecos valley.",
+  "biome": "Mixed conifer forest of fir, spruce and pine on the high Sacramento Mountains, above the Chihuahuan Desert of the Tularosa Basin",
+  "koppen": "Cfb",
   "archetypes": [
    "sky-island-refuge",
-   "monsoon-edge",
-   "alpine-tundra"
+   "monsoon-edge"
   ],
   "drivers": [
    "elevation-lapse-rate",
+   "orographic-lift",
    "monsoon-lift"
   ],
-  "summaryShort": "Cool pine-aspen forest at 2700 m above White Sands — the biggest elevation-driven climate contrast in New Mexico.",
-  "summaryImmersive": "Drive from Alamogordo to Cloudcroft — 25 km on the map, over 1800 vertical meters on the ground, and 15°C cooler at the top. The Sacramento Mountains rise abruptly from the Tularosa Basin desert, carrying mixed-conifer forest, aspen, and real winter into a region where gypsum dunes bake below. Summer afternoons stay at 20–24°C; monsoon thunderstorms build over the range daily in July and August; winter brings reliable, skiable snow.",
-  "whyDistinct": "Sharp elevation gradient from desert floor to forested ridge; classic Madrean sky-island behavior with abundant monsoon moisture.",
+  "summaryShort": "A railroad-built village at an elevation of 2,644 m in the Sacramento Mountains, where fir and pine forest and summer thunderstorms sit about 1,320 m above Alamogordo’s desert floor.",
+  "summaryImmersive": "US 82 leaves Alamogordo on the floor of the Tularosa Basin, climbs Mexican Canyon past old timber trestles, passes through the only road tunnel in use in New Mexico, and tops out in a village of shops and restaurants among fir, spruce and pine. Cloudcroft lies at an elevation of 2,644 m, about 1,320 m above Alamogordo, and the difference is felt at once: the atlas record gives summer afternoons near 22 °C, roughly 11 °C cooler than the Alamogordo station’s normals. July and August are the wet months, with about 250 mm of rain between them as afternoon thunderstorms build, and winter brings real cold, with frost on about 148 nights a year and snow on the ground on about 63 days. The village began in 1899 as a railroad resort for summer visitors from El Paso, and the forest that drew them now carries the place’s chief hazard: fire.",
+  "whyDistinct": "Height does most of the work. The western wall of the Sacramento Mountains rises abruptly from the Tularosa Basin, and air cools as it rises, so the crest around Cloudcroft runs roughly 11 °C cooler in summer than the Alamogordo station on the basin floor. The atlas record also gives Cloudcroft about 640 mm of precipitation a year, against about 270 mm at Alamogordo, most of it from summer thunderstorms. In the editor’s reading, the steep wall helps set those storms off by forcing moist monsoon air upward; no local study of that lift was found. The result is a sky island: an isolated forested range standing above desert.",
   "climate": {
    "tempHighC": [
     4.2,
@@ -113,64 +113,80 @@
    ],
    "annualPrecipMm": 660,
    "frostFreeDays": 120,
-   "hardinessZone": "6a"
+   "hardinessZone": "6b"
   },
   "soil": {
-   "texture": "Forest loam over limestone/sandstone",
+   "texture": "Forest soils formed over limestone; texture and depth at the village not confirmed from a soil survey",
    "drainage": "good",
    "phRange": [
     6.2,
     7.2
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The Sacramento Mountains are almost entirely limestone, and Otero County soil series on limestone mountains, such as Gaines, formed in material weathered from that rock up to an elevation of about 2,560 m, a little below the village. No published pH for Cloudcroft’s soils was found; the range given is an editor’s estimate for forest soils over limestone."
   },
   "growability": {
    "score": 40,
-   "hardinessZone": "6a",
+   "hardinessZone": "6b",
    "growsWell": [
-    "Short-season greens",
-    "Alpine flowers"
+    "Frost-tolerant cool-season vegetables such as lettuce, spinach, broccoli and onions, which NMSU groups as tolerating frost or light freezes",
+    "Long-season crops started indoors as transplants, which NMSU says is essential where the season is short",
+    "Apples and cherries, grown in orchards around High Rolls and Mountain Park on the slope below the village"
    ],
    "tricky": [
-    "Heat crops"
-   ]
+    "Tomatoes, chile and squash, warm-season crops that NMSU lists as damaged by frost",
+    "Warm-season crops that need more summer heat than about 760 growing degree days (base 10 °C) a year provide",
+    "Fruit bloom on sites where cold air settles, the main frost risk in NMSU’s orchard guidance",
+    "Plants rated only for zone 7a or warmer"
+   ],
+   "orchard": "Fruit is grown lower on the mountain: around High Rolls and Mountain Park, about 8 km west-southwest and about 580 m lower, orchards have grown apples and cherries since the early 1900s. At Cloudcroft’s height, with frost on about 148 nights a year, NMSU’s frost guide points growers to sloping sites where cold air drains away.",
+   "homeGarden": "NMSU advises gardeners where the season is short to start long-season crops indoors as transplants and to warm early plantings with row covers or hot caps. The atlas record gives about 158 frost-free days, but July nights stay near 10 °C, so heat-loving crops ripen slowly."
   },
   "risks": {
    "wildfire": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "The Moser Fire, which started about 6 km east of the village in May 2024, forced evacuations of homes along US 82, and the South Fork Fire near Ruidoso destroyed at least 1,400 structures that June; EPA expects wildfires in New Mexico to grow more severe, frequent and extensive."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Monsoon storms bring about 250 mm in July and August; the Weather Service warns that steep drainages and burn scars flood fastest, and burn-scar flooding in Ruidoso killed three people on 8 July 2025."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "April and May average only about 21–22 mm of rain each and the longest dry spell of an average year runs about 49 days; EPA expects longer rainless periods and more severe droughts in New Mexico."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The atlas record has no days above 35 °C, and the Cloudcroft station’s highest reading since 1987 is 31 °C."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −17 °C in the atlas record, frost comes on about 148 nights, and the Cloudcroft station has recorded −29 °C."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Large fires burn in the region’s forests, including the 2024 South Fork Fire near Ruidoso, about 44 km north, and EPA notes that wildfire smoke reduces air quality and increases medical visits."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Summer thunderstorms bring lightning, which started the South Fork Fire, and winter storms can be heavy: about 48 cm of snow fell in 24 hours in late December 2015, according to the Albuquerque Journal."
    },
    "landslide": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Rockslides closed US 82 on the climb between Alamogordo and Cloudcroft in January and again in August 2023, and the Weather Service warns that most burn areas are prone to debris flows for at least two years."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland mountain village far from any coast; no coastal or storm-surge exposure."
    }
   },
   "scores": {
@@ -184,99 +200,1057 @@
   "liveSignals": {
    "costPressure": 46,
    "accessFriction": 68,
-   "note": "The Sacramento Mountains sky island is a dramatic climate escape, but Cloudcroft's year-round population is tiny and Alamogordo handles groceries, clinics, and major errands. Monsoon flash flooding on the mountain highway is a seasonal access check.",
+   "note": "The 2020 census counted 750 people in 348 households but 851 housing units, and the median age was 53; in the editor’s reading many of the other units are cabins and second homes. The hospital, Gerald Champion Regional Medical Center, and larger shops are in Alamogordo, about 26 km by road down US 82, a highway that rockslides closed twice in 2023.",
    "sources": [
     {
-     "label": "Village of Cloudcroft — community profile",
-     "url": "https://www.villageofcloudcroft.com/"
+     "label": "Wikipedia — Cloudcroft, New Mexico (2020 census households, housing units, median age)",
+     "url": "https://en.wikipedia.org/wiki/Cloudcroft,_New_Mexico"
     },
     {
-     "label": "Gerald Champion Regional Medical Center — Alamogordo",
-     "url": "https://www.gcrmc.org/"
+     "label": "Wikipedia — Alamogordo, New Mexico (Gerald Champion Regional Medical Center)",
+     "url": "https://en.wikipedia.org/wiki/Alamogordo,_New_Mexico"
+    },
+    {
+     "label": "Wikipedia — U.S. Route 82 in New Mexico (mileage from Alamogordo to Cloudcroft)",
+     "url": "https://en.wikipedia.org/wiki/U.S._Route_82_in_New_Mexico"
+    },
+    {
+     "label": "KOB — rockslide closes US 82 near Alamogordo, August 2023",
+     "url": "https://www.kob.com/new-mexico/rockslide-closes-portion-of-us-highway-82/"
     }
    ]
   },
   "relocationFit": [
-   "summer-climate refugees"
+   "summer heat escape",
+   "small mountain village",
+   "forest living",
+   "second home"
   ],
   "travelFit": [
-   "skiing",
-   "cool escape"
+   "cool summer escape",
+   "rail-trail hiking",
+   "railroad history",
+   "small-hill skiing",
+   "White Sands day trip"
   ],
-  "whoWouldLove": "High-elevation forest seekers.",
-  "whoMightNot": "Service-dependent.",
-  "confidence": "high"
+  "whoWouldLove": "People who want summer afternoons near 22 °C in the desert Southwest, forest and rail-trail walking from the edge of a small village, a real winter with snow, and the Lincoln National Forest on every side.",
+  "whoMightNot": "Anyone who needs a hospital, large shops or a wide choice of work close by (they are in Alamogordo, down a mountain highway), dislikes icy roads and nights well below freezing, or will not live with wildfire risk and evacuation plans in a forest that has burned near the village.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Cloudcroft",
+    "role": "hub",
+    "population": "750 (2020)",
+    "note": "Village at an elevation of 2,644 m and headquarters of the Cloudcroft Municipal Schools, which also serve Timberon and Sunspot."
+   },
+   {
+    "name": "High Rolls",
+    "role": "village",
+    "population": "862 (2020)",
+    "note": "Census-designated place on US 82 about 8 km west-southwest, at an elevation of 2,060 m; its post office moved there from Fresnal (Wooten) in 1901."
+   },
+   {
+    "name": "Mayhill",
+    "role": "hamlet",
+    "population": "96 (2020)",
+    "note": "On the eastern slope at the confluence of James Canyon and the Rio Penasco, about 24 km east-southeast, at an elevation of 2,000 m."
+   },
+   {
+    "name": "Weed",
+    "role": "hamlet",
+    "population": "67 (2020)",
+    "note": "On the southeastern slopes along State Road 24, about 26 km southeast, at an elevation of 2,199 m; it has had a post office since 1885."
+   },
+   {
+    "name": "Timberon",
+    "role": "resort",
+    "population": "345 (2020)",
+    "note": "Retirement and resort community in Sacramento Canyon about 36 km south, with a nine-hole golf course, a lodge and an airstrip."
+   },
+   {
+    "name": "Sunspot",
+    "role": "waypoint",
+    "note": "Observatory community about 20 km south-southwest at an elevation of 2,800 m, home to the Sunspot Solar Observatory and Apache Point Observatory."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Mexican Canyon Trestle overlook",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A Forest Service pull-off on US 82 looks across to the curved 1899 timber trestle, one of the last large trestles standing on the old railroad, about 1 km north-northwest of the village."
+   },
+   {
+    "label": "Walk the Cloud-Climbing Trestle Trail",
+    "kind": "trail",
+    "season": "summer and autumn",
+    "note": "A rail trail of about 2 km on the old railroad grade, partly paved, reached from the Forest Service’s Trestle Recreation Area at the west end of the village."
+   },
+   {
+    "label": "Hike the Osha Trail",
+    "kind": "trail",
+    "season": "summer",
+    "note": "A Forest Service loop just west of the village, described by the Forest Service as family-friendly, with views over the Tularosa Basin; listings give its length as about 3.5–4 km."
+   },
+   {
+    "label": "Drive the Sunspot Scenic Byway (NM 6563)",
+    "kind": "vista",
+    "season": "summer and autumn",
+    "note": "The road south along the crest to Sunspot is named for hydrogen’s brightest emission line and has signposts placing the planets at scale distances; the Sunspot Solar Observatory has been closed to the public since February 2026."
+   },
+   {
+    "label": "Ski Cloudcroft",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "A small ski area about 3 km east, founded in 1963, with a double chairlift and slopes that rise about 210 m; it operates only when snow allows."
+   },
+   {
+    "label": "White Sands National Park",
+    "kind": "nature",
+    "season": "autumn",
+    "note": "On the basin floor about 45 km west-southwest, the world’s largest gypsum dunefield, covering about 710 km², built from gypsum washed down from the surrounding mountains."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Alamogordo, NM",
+    "note": "About 24 km west-southwest, at an elevation of 1,320 m on the Tularosa Basin floor. Its station’s 1991–2020 normals put June–August highs about 11 °C above the Cloudcroft record and give about 270 mm of precipitation a year, well under half of Cloudcroft’s."
+   },
+   {
+    "placeId": "roswell-nm",
+    "label": "Roswell, NM",
+    "note": "About 124 km east-northeast on the plains beyond the range’s gentle eastern slope. The atlas record gives it summer highs about 13 °C warmer and about 310 mm of precipitation a year; precipitation on the Sacramento high country provides most of the groundwater recharge of the Roswell Artesian Basin."
+   },
+   {
+    "label": "Ruidoso, NM",
+    "note": "About 44 km north, at an elevation of 2,054 m, a larger mountain village of 7,679 (2020) beside the Lincoln National Forest; the 2024 South Fork Fire and the burn-scar floods that followed struck it hard."
+   }
+  ]
  },
  "experience": {
-  "feel": "Cloudcroft feels like a sky island above White Sands — 2700 m of pine-aspen forest where a 26 km drive from Alamogordo climbs some 1,300 vertical metres and drops about 13°C, and July thunderstorms build over the Sacramento crest every afternoon.",
+  "feel": "Cool, resinous and high: summer afternoons near 22 °C under building thunderheads, nights well below freezing in winter, and the pale floor of the Tularosa Basin spread out far below the crest.",
   "seasons": {
-   "winter": "Snowy and crisp — highs near 7°C, nights near −5°C, reliable ski snow on the ridge, and the Tularosa Basin baking visible below.",
-   "spring": "Melt and green-up — highs climb through the low teens, aspen leaf-out, and the first hikers arrive before monsoon season.",
-   "summer": "Monsoon paradise — highs near 23°C, daily afternoon storms, cool nights in the mid-teens, and an escape from basin heat that can exceed 38°C.",
-   "autumn": "Golden aspen — highs retreat into the mid-teens, first snow on the peaks, and the highway down to the desert closing briefly after heavy storms."
+   "winter": "Afternoons near 6 °C and nights near −5 °C, with snow on the ground on about 63 days in the atlas record; the Cloudcroft station’s 1991–2020 normal is about 170 cm of snowfall a year. Storms can be heavy, and the small ski hill opens only when snow allows.",
+   "spring": "Afternoons climb from about 10 °C in March to 19 °C in May, nights from about −3 °C to 4 °C. It is the driest stretch of the year, with April and May at about 21–22 mm of rain each, and the forest is at its most flammable before the monsoon.",
+   "summer": "Afternoons near 22 °C and nights near 10 °C, with no days above 35 °C in the record. July and August bring about 250 mm of rain between them as afternoon thunderstorms build over the crest, so mornings are the time for long walks.",
+   "autumn": "Afternoons ease from about 20 °C in September to 10 °C in November, and nights drop below freezing by November. September still brings about 77 mm of rain as the monsoon fades, and the station’s normals show snowfall beginning in October."
   },
-  "travelerFit": "Visitors come for summer cool escape, skiing, and the shock of forest above gypsum dunes.",
-  "residentFit": "It rewards summer-climate refugees who accept a tiny year-round population and Alamogordo for groceries and clinics.",
-  "texture": "It asks for a few compromises: wildfire and smoke on drought cycles, monsoon flash flooding on the mountain highway, and access friction."
+  "travelerFit": "Visitors come for cool summer days, the Mexican Canyon Trestle and the rail trails on the old railroad grade, the Sunspot Scenic Byway along the crest, winter snow when it comes, and White Sands National Park on the basin floor below.",
+  "residentFit": "It suits people who want a small mountain village with its own school district, forest on every side and mild summers, and who accept a drive down to Alamogordo for the hospital, larger shops and most work.",
+  "texture": "The forest that makes summer pleasant also carries fire: the Moser Fire forced evacuations east of the village in May 2024, and the South Fork Fire destroyed at least 1,400 structures around Ruidoso that June. US 82 is the main way down, and rockslides closed it twice in 2023."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Cloudcroft coop",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record, grid-only)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Cloudcroft, NM (USC00291931), annual normals",
+    "kind": "noaa",
+    "note": "Annual precipitation normal about 723 mm; annual snowfall normal about 170 cm; mean annual extreme minimum −18.7 °C (Wikipedia climate table from the same normals).",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00291931&format=csv"
+   },
+   {
+    "label": "Wikipedia — Cloudcroft, New Mexico (history, GNIS elevation, station climate table, 2020 census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cloudcroft,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Alamogordo and Sacramento Mountain Railway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alamogordo_and_Sacramento_Mountain_Railway"
+   },
+   {
+    "label": "Wikipedia — Mexican Canyon Trestle",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexican_Canyon_Trestle"
+   },
+   {
+    "label": "Wikipedia — Sacramento Mountains (New Mexico): geology, recharge, endemic plants",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sacramento_Mountains_(New_Mexico)"
+   },
+   {
+    "label": "Wikipedia — Alamogordo, New Mexico (station normals 1991–2020)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alamogordo,_New_Mexico"
+   },
+   {
+    "label": "USDA Forest Service, Lincoln National Forest — Discover History",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r03/lincoln/recreation/discover-history"
+   },
+   {
+    "label": "USDA Forest Service, Lincoln National Forest — Trestle Vista Observation Site",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r03/lincoln/recreation/trestle-vista-observation-site"
+   },
+   {
+    "label": "National Weather Service Albuquerque — monsoon and flash floods",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/abq/northamericanmonsoon-flashfloods"
+   },
+   {
+    "label": "EPA — What Climate Change Means for New Mexico (EPA 430-F-16-033, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New Mexico",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NM300_HS.png"
+   },
+   {
+    "label": "Wikipedia — South Fork Fire (New Mexico)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Fork_Fire_(New_Mexico)"
+   },
+   {
+    "label": "Wikipedia — Sunspot Solar Observatory",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sunspot_Solar_Observatory"
+   },
+   {
+    "label": "Wikipedia — Sunspot, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sunspot,_New_Mexico"
+   },
+   {
+    "label": "National Park Service — White Sands National Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/whsa/index.htm"
+   },
+   {
+    "label": "Wikipedia — Mescalero",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mescalero"
+   },
+   {
+    "label": "Wikipedia — High Rolls, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/High_Rolls,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Mayhill, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mayhill,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Weed, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Weed,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Timberon, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Timberon,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Ruidoso, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ruidoso,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Ski Cloudcroft",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ski_Cloudcroft"
+   },
+   {
+    "label": "Wikipedia — U.S. Route 82 in New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/U.S._Route_82_in_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — White Sands National Park (gypsum source, closed basin)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/White_Sands_National_Park"
+   },
+   {
+    "label": "USDA Forest Service — Trestle Recreation Area",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r03/lincoln/recreation/trestle-recreation-area"
+   },
+   {
+    "label": "USDA Forest Service — Lincoln National Forest hiking (Osha Trail)",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r03/lincoln/recreation/opportunities/hiking"
+   },
+   {
+    "label": "Wikimedia Commons — Cloudcroft NM 07-04-05.jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Cloudcroft_NM_07-04-05.jpg"
+   },
+   {
+    "label": "Plantmaps — Cloudcroft climate data (zone 6b)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/new-mexico/cloudcroft/climate-data"
+   },
+   {
+    "label": "Village of Ruidoso — Three Lives Lost in Historic Ruidoso Flash Flooding",
+    "kind": "other",
+    "url": "https://www.ruidoso-nm.gov/news-info/8egamy65xdhr8ly9ptyepyn8xsenle"
+   },
+   {
+    "label": "NM Fire Info — Moser Fire update, 25 May 2024",
+    "kind": "other",
+    "url": "https://nmfireinfo.com/2024/05/25/moser-fire-update-may-25-2024/"
+   },
+   {
+    "label": "NM Fire Info — Gail Fire final update, 21 March 2025",
+    "kind": "other",
+    "url": "https://nmfireinfo.com/2025/03/21/wildfire-update-final-gail/"
+   },
+   {
+    "label": "KOB — rockslide closes US 82, August 2023",
+    "kind": "other",
+    "url": "https://www.kob.com/new-mexico/rockslide-closes-portion-of-us-highway-82/"
+   },
+   {
+    "label": "Albuquerque Journal, 28 December 2015 (PressReader)",
+    "kind": "other",
+    "url": "https://www.pressreader.com/usa/albuquerque-journal/20151228/281479275383922"
+   },
+   {
+    "label": "Rails-to-Trails Conservancy — Cloud-Climbing Trestle Trail",
+    "kind": "other",
+    "url": "https://www.railstotrails.org/trailblog/2021/july/26/southern-new-mexico-s-cloud-climbing-trestle-trail-preserves-unique-piece-of-railroad-history"
+   },
+   {
+    "label": "TableAgent — Rebecca’s Restaurant at the Lodge",
+    "kind": "other",
+    "url": "https://tableagent.com/las-cruces/rebeccas-restaurant-at-the-lodge/"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Gaines",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GAINES.html"
+   },
+   {
+    "label": "NMSU Circular 457 — home vegetable gardening",
+    "kind": "other",
+    "url": "https://pubs.nmsu.edu/_circulars/CR457/"
+   },
+   {
+    "label": "NMSU Circular 701 — fruit tree freeze and frost damage",
+    "kind": "other",
+    "url": "https://pubs.nmsu.edu/_circulars/CR701/index.html"
+   },
+   {
+    "label": "Orange Pippin — Cadwallader Mountain Farms",
+    "kind": "other",
+    "url": "https://www.orangepippin.com/orchards/united-states/new-mexico/cadwallader-mountain-farms"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the record is grid-only, with station validation pending, and the atlas rates its confidence low. Comparisons with Alamogordo and the Cloudcroft station use NOAA 1991–2020 normals, a different period and method. The Köppen class Cfb rests on a coldest-month mean of exactly 0 °C in the grid (the station table gives Dfb). The hardiness zone 6b was read from the 2023 USDA map image and matches the station’s mean annual extreme minimum of −18.7 °C, although the grid’s coldest night of an average year (−17.1 °C) sits at the 7a line; the monsoon-lift mechanism is editorial inference, and risk levels are editorial.",
   "climateChange": {
-   "outlook2050": "Warmer; fire pressure rising in drought cycles.",
-   "outlook2100": "Conifer stress possible.",
+   "outlook2050": "EPA reports that New Mexico has warmed and heat waves are becoming more common across the Southwest, and expects soils to be drier, rainless periods longer and droughts more severe, and wildfires more severe, frequent and extensive. The atlas record shows little change yet at Cloudcroft: 1996–2025 summer highs run 0.1 °C above the 1991–2020 means.",
+   "outlook2100": "No downscaled projection for Cloudcroft is held in the atlas. EPA’s statewide outlook is that a warmer, drier climate would generally extend the Chihuahuan Desert to higher elevations and that some forests may change to desert or grassland; in the editor’s reading, the mixed conifer on this crest is among the stands to watch.",
    "keyShifts": [
     {
-     "variable": "Fire risk",
-     "direction": "up"
+     "variable": "Wildfire",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of New Mexico’s wildfires."
+    },
+    {
+     "variable": "Drought and dry spells",
+     "direction": "up",
+     "note": "EPA: soils likely drier and periods without rain likely longer, making droughts more severe."
+    },
+    {
+     "variable": "Desert edge",
+     "direction": "up",
+     "note": "EPA: a warmer, drier climate would generally extend the Chihuahuan Desert to higher elevations."
+    },
+    {
+     "variable": "Bark beetle pressure",
+     "direction": "up",
+     "note": "EPA: drought weakens trees’ defences, and beetles have already infested about 81,000 ha in New Mexico."
     }
    ],
-   "resilienceNote": "Elevation helps; water and fire are concerns."
-  }
- },
- "history": {
-  "why": "The Sacramento Mountains rise in one steep pitch from the Tularosa Basin, so Cloudcroft's mixed conifer and aspen sit more than 1300 vertical metres above the Tularosa floor. Elevation lapse rate does most of the work: summer afternoons stay mild while Alamogordo bakes. The range also lifts monsoon moisture, stacking thunderstorms on the crest that the gypsum basin below barely receives. It is classic Madrean sky-island behavior — a forest island over a desert sea — which is why El Paso once rode a train uphill for blankets in July.",
-  "immersive": "Switchbacks off Alamogordo trade creosote for ponderosa in half an hour, and the air in the village smells of resin and woodsmoke even in July. Clouds snag on the Sacramento crest the way the railroad's name promised. Afternoon monsoon turrets build over the ridge while the Tularosa Basin stays a white glare far below. That contrast is the whole place: a 2667 m forest balcony over gypsum desert. Winter actually snows here. People come up from the basin for that reversal, then discover how thin the grocery shelves are when the highway ices.",
-  "seasons": {
-   "winter": "Real mountain winter above the desert — afternoons near 6°C, nights near −5°C, and snow that piles up in the pines and lingers on north-facing slopes, with the little ski hill open when the storms cooperate. Between storms the sky is the hard blue of high altitude; down on the basin floor, Alamogordo stays bare and sunny.",
-   "summer": "The great escape from desert heat — afternoons near 22°C while the basin below tops 35°C, nights near 10°C, and almost daily monsoon thunderstorms from July that soak the meadows; summer brings close to half of the year's rain. Mornings are clear and pine-scented; by afternoon, carry a raincoat."
+   "resilienceNote": "Height buys a wide margin against heat, and the record has no days above 35 °C. In the editor’s reading it buys little against fire, drought or the loss of the single main highway, and those will shape the village’s resilience more than temperature."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Alamogordo (≈25 km W, ≈1,300 m lower)",
-    "note": "On the Tularosa Basin floor, summer afternoons run about 13°C hotter and the year brings roughly half of Cloudcroft's rain."
+    "id": "forest-island-over-the-basin",
+    "title": "A forest island over the Tularosa Basin",
+    "paragraphs": [
+     "The Sacramento Mountains are a wide fault block made almost entirely of limestone and tilted to the east. Their western edge breaks into a series of steep escarpments above the Tularosa Basin, a basin with no outlet to the sea, while the eastern side slopes gently toward the Pecos valley. Cloudcroft sits near the top of that wall, at an elevation of 2,644 m, about 1,320 m above Alamogordo on the basin floor.",
+     "Climb that far and the air cools. The atlas record for Cloudcroft, a 1 km Daymet grid for 1996–2025, gives June–August afternoons near 22.5 °C and no days above 35 °C, while the Alamogordo station’s 1991–2020 normals put the same months’ highs about 11 °C higher and give only about 270 mm of precipitation a year, against about 640 mm in the Cloudcroft grid. The periods and methods differ, so the gap is a guide rather than an exact measurement.",
+     "Height changes what grows, too. The range carries fir, spruce and pine and two plants found nowhere else, the endangered Sacramento prickly poppy and the threatened Sacramento Mountains thistle. Gypsum washed from these mountains feeds the dunes of White Sands, about 45 km west-southwest, and precipitation on the high ground provides most of the groundwater recharge of the Roswell Artesian Basin far to the east."
+    ]
    },
    {
-    "label": "White Sands (basin floor)",
-    "note": "A sea of gypsum dunes glaring in the heat, seen from the village overlooks as a pale band far below the pines."
+    "id": "monsoon-storms-on-the-crest",
+    "title": "Monsoon storms on the crest",
+    "paragraphs": [
+     "Cloudcroft’s year is lopsided. In the atlas record about 300 mm of the roughly 640 mm annual total falls in June–August, July and August alone bring about 250 mm, and April and May get only about 21–22 mm each. The National Weather Service dates New Mexico’s monsoon from 15 June to 30 September, when summer thunderstorms can drop more rain in a short time than the ground can absorb. In the editor’s reading, the steep western wall helps set the storms off by forcing moist air upward.",
+     "The same storms make the canyons dangerous. The Weather Service warns that New Mexico’s terrain channels storm water to places that saw no rain, that steep, narrow drainages run fastest, and that burned slopes can flood and send out debris flows for at least two years. Ruidoso, about 44 km north, learned this after the 2024 South Fork Fire: on 8 July 2025 heavy rain on the burn scars of the South Fork and Salt fires sent a historic flash flood down the Rio Ruidoso, and three people died. The wettest five days of an average year in the Cloudcroft record total about 80 mm."
+    ]
+   },
+   {
+    "id": "fire-in-the-mixed-conifer",
+    "title": "Fire in the mixed conifer",
+    "paragraphs": [
+     "Dry springs and an unbroken forest make fire the hazard residents plan for. On 20 May 2024 the Moser Fire started about 6 km east of the village and ran uphill through mixed conifer, throwing spot fires ahead of it in gusty wind; evacuations were ordered, then lifted the next evening, and later mapping put the burned area at about 39 ha. In March 2025 the Gail Fire burned along US 82 near Mayhill, on the eastern slope, before remapping cut its size to about 44 ha.",
+     "The larger warning came from the north. The South Fork Fire, started by lightning near Ruidoso on 17 June 2024, burned about 7,110 ha, destroyed at least 1,400 houses and other structures and killed two people, and all of Ruidoso was ordered to evacuate. EPA expects higher temperatures and drought to make New Mexico’s wildfires more severe, frequent and extensive, and notes that bark beetles, helped by drought, have already infested about 81,000 ha of the state’s forests."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Cloudcroft exists because of a difference in height. In 1898 the Eddy brothers, building the El Paso and Northeastern Railroad through the new town of Alamogordo, needed a steady supply of timber, and the fir and spruce forests it wanted grew on the crest of the Sacramento Mountains, more than 1,300 m above the basin. Their survey crew reported that a line up the escarpment was possible and that the cool summit could also draw visitors. So the railroad that brought logs down carried summer tourists up, and a resort village grew at the summit. The same height still sets its climate, its forest and its fire risk.",
   "history": [
-   "In 1898 the railroad builder Charles Eddy needed timber for his line across the desert from El Paso, and the nearest big trees grew on the crest of the Sacramento Mountains, more than 1,300 m above the Tularosa Basin. So he built a railroad straight up the mountain. The Alamogordo and Sacramento Mountain Railway climbed grades as steep as six per cent, doubled back on itself through a switchback and crossed some fifty-eight wooden trestles to reach the top in 1900, where a survey party had camped in the clouds and named the spot Cloudcroft — a croft being a clearing. Locals called it the Cloud-Climbing Railroad.",
-   "The mountains were the homeland of the Mescalero Apache, a high refuge above the desert where families hunted deer and elk and gathered piñon and the agave they roasted in pits; their reservation still covers much of the range to the north. Eddy, however, saw a second business in the cool air. Alongside the log trains he ran excursions for El Paso families escaping the summer heat, and built a grand resort hotel, The Lodge, on the summit. It burned in 1909 and was rebuilt, and in the 1930s it was owned for a time by Conrad Hilton. Beside it lies one of the highest golf courses in the country.",
-   "Trucks replaced the trains, and the last run down the mountain came in 1947. Cloudcroft settled into life as a summer village of cabins and a small ski hill, with Lincoln National Forest all around. In 1947 the government also began studying the sun from nearby Sacramento Peak, where the clear air made a solar observatory possible. In September 2018 that observatory, at the village of Sunspot, was suddenly evacuated and closed for eleven days with FBI agents on site, setting off a worldwide frenzy of alien conspiracy theories; the real reason turned out to be a criminal investigation into a janitor. Fire is the mountain's more serious threat, and the winding highway down to the basin is the only easy way out."
+   "In the 1890s the brothers Charles Bishop Eddy and John Arthur Eddy brought the El Paso and Northeastern Railroad to Alamogordo, founded in 1898, intending to push the line north. In 1898 they sent a survey crew into the Sacramento Mountains, which judged that a line to the summit was feasible and that the area could attract visitors; the name Cloudcroft, “a pasture for the clouds”, was suggested. A pavilion with 40 tents on wooden platforms opened at the summit in June 1899, and the rails reached the village in early 1900.",
+   "The Alamogordo and Sacramento Mountain Railway climbed grades as steep as 6.4 percent on trestles and a switchback, and in summer ran as many as five daily excursion trains from El Paso, while logging branches fed the Alamogordo Lumber Company. Cloudcroft was laid out in several sections so that tourists need not mix too closely with loggers and railway workers. Automobiles undid the line: summer excursions ended in 1930, passenger and mail service in 1938, and the last freight train ran in 1947. Most of the range around the village is now Lincoln National Forest.",
+   "Long before the railroad these mountains were Apache country. The Mescalero call themselves Shis-Inday, “People of the Mountain Forest”, and the Spanish name refers to the mescal agave that women gathered and processed as a staple food. After internment at Bosque Redondo alongside the Navajo in the 1860s, the Mescalero received a reservation by executive order in 1873; it covers the northern part of the range and the sacred peak Sierra Blanca. Cloudcroft itself counted 750 people in 2020, with a median age of 53."
   ],
   "deepTitle": "Rails to the clouds",
   "deep": [
-   "The Mexican Canyon trestle, a curving timber span about 100 m long, is the best-preserved piece of the old railroad and can be seen from an overlook beside the highway. The line was a feat of mountain engineering built in about a year, with gangs of workers hand-laying track on grades that would have been impossible for most railroads. Logging trains brought timber down; excursion trains brought people up, and passengers sometimes got off on the steepest grades to walk alongside.",
-   "The Lodge has a resident ghost. According to the hotel's story, a red-haired chambermaid named Rebecca vanished in the 1930s after her lumberjack lover found her with another man, and she has been seen and heard in the building ever since; the hotel restaurant is named after her. The story is told with relish, and nobody has ever been able to identify the real Rebecca.",
-   "The Mescalero Apache Nation's lands to the north of the village hold Sierra Blanca, a sacred mountain whose summit rises above 3,600 m, and the tribe runs its own ski area and resort. In the nineteenth century the Mescalero were confined to a reservation at Bosque Redondo with the Navajo in the 1860s, escaped, and won a reservation in their own mountains in 1873. Their history of the range is far longer than the railroad's.",
-   "The road up from Alamogordo passes through the only highway tunnel in New Mexico, and in thirty minutes climbs from creosote and dunes to pine and aspen — one of the most dramatic climate transects in the Southwest. That same road is the village's lifeline. Ice, snow and fire can close it, and when the forest burns on the slopes below, smoke climbs straight up into the village from the basin."
+   "The line needed 58 trestles over its 51 km, and the Mexican Canyon Trestle, about 1 km north-northwest of the village, still stands almost intact. Built in 1899, the curved timber span is 98 m long and rises 16 m above the canyon floor; its rails were lifted in 1948, and it was listed on the National Register of Historic Places in 1979. The Forest Service keeps an overlook beside US 82, and stretches of the old grade are now trails.",
+   "Resort hotels followed the rails. The Lodge burned in 1909 and was rebuilt on its present site in 1911, and in the 1930s it was managed by Conrad Hilton. Its best-known resident is a story: Rebecca, a young chambermaid whose ghost the hotel’s legend keeps alive and whose name its restaurant carries.",
+   "Along the crest about 20 km south-southwest, the Air Force went looking for clear skies to watch the Sun. A 1947 survey by Walter Orr Roberts and Donald Menzel picked Sacramento Peak, and the observatory established there in 1950 later became one site of the National Solar Observatory. In September 2018 the site was evacuated for eleven days, setting off theories about aliens and secret operations; court records later tied the closure to threats by a janitor at the neighbouring Apache Point Observatory. In February 2026 the National Science Foundation closed the observatory to the public indefinitely after mercury was found in the Dunn Solar Telescope’s main bearing.",
+   "US 82 begins at Alamogordo and climbs Mexican Canyon past the old trestles and through the only road tunnel in use in New Mexico before reaching High Rolls and Cloudcroft, about 26 km by road from the highway’s start. It remains the village’s lifeline, and it closes: rockslides shut part of the climb in January and again in August 2023, and winter storms can be heavy: about 48 cm of snow fell at Cloudcroft in 24 hours in late December 2015."
   ]
  },
  "hero": {
-  "file": "Mexican Canyon Trestle from the lookout (5032007085).jpg",
-  "alt": "The timber Mexican Canyon Trestle in the mountain forest just outside Cloudcroft, New Mexico"
+  "file": "Cloudcroft NM 07-04-05.jpg",
+  "alt": "Downtown Cloudcroft, New Mexico, looking east along Burro Avenue on 4 July 2005"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Cloudcroft elevation 2,644 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cloudcroft,_New_Mexico",
+    "quote": "Its high elevation of 8,676 feet (2,644 m) allows for a mild summer",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Village of Cloudcroft, Otero County, population 750 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cloudcroft,_New_Mexico",
+    "quote": "Cloudcroft is a village in Otero County, New Mexico ... The population was 750 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "348 households, 851 housing units, median age 53",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cloudcroft,_New_Mexico",
+    "quote": "The 2020 United States census counted 750 people, 348 households ... There were 851 housing units ... The median age was 53.2 years.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Eddy brothers, 1898 survey crew, “a pasture for the clouds”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cloudcroft,_New_Mexico",
+    "quote": "In 1898 the Eddy brothers sent a survey crew into the Sacramento Mountains ... The name of Cloudcroft – a pasture for the clouds – was suggested",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Pavilion with 40 tents opened June 1899; rails reached village early 1900",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cloudcroft,_New_Mexico",
+    "quote": "40 tents set on wooden platforms ... in June 1899, \"The Pavilion\" was formally opened ... The rail line arrived in Cloudcroft in early 1900",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Lodge burned 1909, rebuilt 1911, managed by Conrad Hilton in the 1930s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cloudcroft,_New_Mexico",
+    "quote": "In 1909, The Lodge burned down; it was rebuilt at its present location in 1911 ... in the 1930s, was managed by Conrad Hilton.",
+    "via": "page"
+   },
+   {
+    "field": "risks.extremeHeat / extremeCold",
+    "claim": "Station record high 31 °C, record low −29 °C (extremes 1987–present)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cloudcroft,_New_Mexico",
+    "quote": "Climate data for Cloudcroft, New Mexico, 1991–2020 normals, extremes 1987–present ... Record high 88 (31) ... Record low −20 (−29)",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Station annual snowfall normal about 170 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cloudcroft,_New_Mexico",
+    "quote": "Average snowfall inches (cm) ... 66.8 (169.75)",
+    "via": "page"
+   },
+   {
+    "field": "place.hardinessZone",
+    "claim": "Zone 6b: station mean annual extreme minimum −18.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cloudcroft,_New_Mexico",
+    "quote": "Mean minimum °F (°C) ... −1.6 (−18.7)",
+    "via": "page"
+   },
+   {
+    "field": "place.hardinessZone",
+    "claim": "USDA 2023 map shows the Sacramento crest near Cloudcroft in 6b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NM300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map New Mexico ... 6b -5 to 0 -20.6 to -17.8 (colour sampled at Cloudcroft matches 6b)",
+    "via": "page"
+   },
+   {
+    "field": "place.hardinessZone",
+    "claim": "Second source: Cloudcroft in zone 6b",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/new-mexico/cloudcroft/climate-data",
+    "quote": "Cloudcroft is located in USDA Plant Hardiness Zone 6b.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "East-dipping limestone fault block; western escarpments; Cathey Peak 2,940 m; slopes to Pecos Slope",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sacramento_Mountains_(New_Mexico)",
+    "quote": "The western edge ... forms a series of dramatic escarpments ... Cathey Peak, 9,645 feet (2,940 m). From this ridge the mountains slope gently down to the east",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Range almost entirely limestone; gypsum feeds White Sands",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sacramento_Mountains_(New_Mexico)",
+    "quote": "The range is a wide east-dipping fault block, made up almost entirely of limestone. Gypsum deposits washed from the range are a main source of the gypsum sand",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Endemic Sacramento prickly poppy (endangered) and Sacramento Mountains thistle (threatened)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sacramento_Mountains_(New_Mexico)",
+    "quote": "The mountains are the only home of the Sacramento prickly poppy ... endangered ... and the Sacramento Mountains thistle ... a threatened species.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Roswell]",
+    "claim": "High-country precipitation provides most recharge of the Roswell Artesian Basin",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sacramento_Mountains_(New_Mexico)",
+    "quote": "Precipitation (mostly in winter) on the high elevations of the mountains provide most of the groundwater recharge in the Roswell Artesian Basin.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Northern part of range in Mescalero Apache reservation; most in Lincoln National Forest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sacramento_Mountains_(New_Mexico)",
+    "quote": "Most of the main section ... are part of the Lincoln National Forest, though the northern part of the range is included in the Mescalero Apache Indian Reservation.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Alamogordo elevation 1,320 m, founded 1898",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamogordo,_New_Mexico",
+    "quote": "Elevation 4,330 ft (1,320 m) ... The present settlement, established in 1898 to support the construction of the El Paso and Northeastern Railroad",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct / nearbyContrasts",
+    "claim": "Alamogordo 1991–2020 normals: June–August highs 34.4/33.7/32.8 °C, 270 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamogordo,_New_Mexico",
+    "quote": "(1991–2020 normals) ... Mean daily maximum ... 94.0 (34.4) 92.6 (33.7) 91.1 (32.8) ... Average precipitation ... 10.63 (270)",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Gerald Champion Regional Medical Center in Alamogordo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamogordo,_New_Mexico",
+    "quote": "The largest non-government employer in the city is the Gerald Champion Regional Medical Center",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note / history.deep",
+    "claim": "US 82 reaches Cloudcroft about 26 km from Alamogordo; tunnel; Mexican Canyon trestles",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/U.S._Route_82_in_New_Mexico",
+    "quote": "While climbing the steep Mexican Canyon, the highway passes the abandoned railroad trestles ... passes through the only currently used road tunnel in New Mexico ... Cloudcroft 16.209 26.086",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "6.4 percent grades; five daily excursion trains from El Paso; excursions ended 1930, passenger 1938, freight 1947",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamogordo_and_Sacramento_Mountain_Railway",
+    "quote": "grades as steep as 6.4% ... five daily excursion trains from El Paso ... discontinued in 1930 ... service ended in 1938. Freight service ended in 1947",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Cloudcroft laid out in several villages to separate tourists from loggers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamogordo_and_Sacramento_Mountain_Railway",
+    "quote": "Cloudcroft was laid out in several villages so tourists might avoid associating too closely with loggers and railway workers.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Railway built to reach the Sacramento Mountain fir and spruce forests",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamogordo_and_Sacramento_Mountain_Railway",
+    "quote": "Construction began from the EP&NE connection at Alamogordo, New Mexico, in 1898 to reach the Sacramento Mountain fir and spruce forests to the east.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Mexican Canyon Trestle: 1899, curved, 98 m long, 16 m high, rails removed 1948, NRHP 1979, one of 58 trestles on 51 km route",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mexican_Canyon_Trestle",
+    "quote": "Built in 1899, the curved trestle has an overall length of 323 feet and rises 52 feet ... one of 58 trestles",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Trestle overlook]",
+    "claim": "Forest Service observation site on US 82; one of the last large trestles standing",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r03/lincoln/recreation/trestle-vista-observation-site",
+    "quote": "The Mexican Canyon Trestle observation site offers a stunning view of one of the last standing large trestles along the route.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Trestle Trail]",
+    "claim": "Trestle Recreation Area at west end of village with trail access",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r03/lincoln/recreation/trestle-recreation-area",
+    "quote": "Located at the west end of the Village of Cloudcroft, the Trestle Recreation Area offers a day-use picnicking site with access to popular area trails.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Trestle Trail]",
+    "claim": "Cloud-Climbing Trestle Trail about 2 km, first part paved",
+    "verdict": "supported",
+    "sourceUrl": "https://www.railstotrails.org/trailblog/2021/july/26/southern-new-mexico-s-cloud-climbing-trestle-trail-preserves-unique-piece-of-railroad-history",
+    "quote": "The first half-mile of the 1.3-mile Cloud-Climbing Trestle Trail is paved",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[Osha Trail]",
+    "claim": "Osha Trail family-friendly loop",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r03/lincoln/recreation/opportunities/hiking",
+    "quote": "Osha Trail- A family-friendly loop with lush forest scenery and a great introduction to the area.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Mescalero self-name Shis-Inday; mescal agave gathered and processed by women",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r03/lincoln/recreation/discover-history",
+    "quote": "Their name for themselves is ‘Shis-Inday’ meaning “People of the Mountain Forest. ... Groups of women would gather and process the plant",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Reservation by executive order 1873; Bosque Redondo with the Navajo; Sierra Blanca sacred",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mescalero",
+    "quote": "Originally established on May 27, 1873, by executive order ... incarcerated at Bosque Redondo, New Mexico with the Mescalero Apache ... Sierra Blanca Peak ... is sacred ground",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[High Rolls]",
+    "claim": "High Rolls 862 (2020), 2,060 m, post office moved from Fresnal (Wooten) 1901; Mountain Park orchards",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/High_Rolls,_New_Mexico",
+    "quote": "As of the 2020 census, High Rolls had a population of 862 ... post office was moved from Fresnal (Wooten) to High Rolls ... orchards produced apples, cherries",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Mayhill]",
+    "claim": "Mayhill 96 (2020), 2,000 m, James Canyon and Rio Penasco",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mayhill,_New_Mexico",
+    "quote": "As of the 2020 census, Mayhill had a population of 96 ... at the confluence of James Canyon and Rio Penasco",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Weed]",
+    "claim": "Weed 67 (2020), 2,199 m, NM 24, post office since 1885",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Weed,_New_Mexico",
+    "quote": "It lies alongside New Mexico State Road 24 on the southeastern slopes ... It has had a Post Office since 1885.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Timberon]",
+    "claim": "Timberon 345 (2020), Sacramento Canyon, golf course, lodge, airstrip, retirement and resort",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Timberon,_New_Mexico",
+    "quote": "Timberon has a nine-hole golf course, as well as a lodge, a pool, a church, an airstrip ... a retirement and resort community.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Sunspot] / thingsToDo",
+    "claim": "Sunspot 2,800 m; NM 6563 named for H-alpha; planet signposts; zoned to Cloudcroft schools",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sunspot,_New_Mexico",
+    "quote": "New Mexico State Road 6563, named for the brightest wavelength of hydrogen emission, H-alpha. This scenic byway features signposts marking the relative locations of the planets",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "2018 evacuation, 6–17 September; threats by Apache Point Observatory janitor",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sunspot,_New_Mexico",
+    "quote": "On September 6, 2018, AURA voluntarily evacuated the site ... court documents reported that the closure was due to threats from the Apache Point Observatory janitor",
+    "via": "page"
+   },
+   {
+    "field": "history.deep / thingsToDo",
+    "claim": "Closed to public Feb 2026 after mercury found in Dunn Solar Telescope main bearing; USAF 1950; 1947 Roberts–Menzel survey",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sunspot_Solar_Observatory",
+    "quote": "In February 2026, the U.S. National Science Foundation announced that the Sunspot Solar Observatory closed to the public indefinitely following the discovery of a mercury leak",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Ski Cloudcroft]",
+    "claim": "Founded 1963; double chairlift; vertical 210 m; operates sporadically",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ski_Cloudcroft",
+    "quote": "Ski Cloudcroft was founded in 1963 ... Vertical Rise: 700 feet (210 m) ... the area operates only sporadically.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[White Sands]",
+    "claim": "World’s largest gypsum dunefield, 275 sq mi (about 710 km²)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/whsa/index.htm",
+    "quote": "Great wave-like dunes of gypsum sand have engulfed 275 square miles of desert, creating the world's largest gypsum dunefield.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Tularosa Basin has no outlet to the sea",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/White_Sands_National_Park",
+    "quote": "rivers carried it to the Tularosa Basin, which has no outlet to the sea.",
+    "via": "page"
+   },
+   {
+    "field": "risks.wildfire / deepSections[2]",
+    "claim": "South Fork Fire 17 June 2024, lightning, 7,110 ha, ≥1,400 structures, 2 deaths, Ruidoso evacuated",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Fork_Fire_(New_Mexico)",
+    "quote": "burned 17,569 acres (7,110 ha) ... destroying at least 1400 houses and structures ... a lightning strike caused the fire",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Ruidoso]",
+    "claim": "Ruidoso 7,679 (2020), 2,054 m, adjacent to Lincoln National Forest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ruidoso,_New_Mexico",
+    "quote": "a village in Lincoln County, New Mexico, United States, adjacent to the Lincoln National Forest. The population was 7,679 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "risks.flood / deepSections[1]",
+    "claim": "Monsoon 15 June–30 September; steep narrow drainages; burn scars prone to debris flows for at least 2 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/abq/northamericanmonsoon-flashfloods",
+    "quote": "steep and narrow drainage basins being especially prone to fast flows ... Most burn areas are prone to debris flows for at least 2 years",
+    "via": "page"
+   },
+   {
+    "field": "risks.flood",
+    "claim": "Ruidoso flash flood 8 July 2025 killed three on South Fork and Salt burn scars",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ruidoso-nm.gov/news-info/8egamy65xdhr8ly9ptyepyn8xsenle",
+    "quote": "Three Lives Lost in Historic Ruidoso Flash Flooding",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.wildfire / deepSections[2]",
+    "claim": "Moser Fire 20 May 2024 four miles east, uphill in mixed conifer, spot fires; final 96 acres",
+    "verdict": "supported",
+    "sourceUrl": "https://nmfireinfo.com/2024/05/25/moser-fire-update-may-25-2024/",
+    "quote": "began moving uphill in mixed conifer forest, and gusty winds created several spot fires ... remains at 96 acres",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Gail Fire March 2025 two miles east of Mayhill, remapped to 108 acres",
+    "verdict": "supported",
+    "sourceUrl": "https://nmfireinfo.com/2025/03/21/wildfire-update-final-gail/",
+    "quote": "more accurate mapping reduced the fire's size to 108 acres",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.landslide",
+    "claim": "Rockslide closed US 82 between mileposts 1 and 7, August 2023; second that year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.kob.com/new-mexico/rockslide-closes-portion-of-us-highway-82/",
+    "quote": "A rockslide overnight on Wednesday, Aug. 23 closed portions of U.S. 82",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.storm",
+    "claim": "About 48 cm (19 in) of snow in 24 hours, late December 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://www.pressreader.com/usa/albuquerque-journal/20151228/281479275383922",
+    "quote": "Cloudcroft was hammered by 19 inches of snowfall in 24 hours",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Rebecca, the Lodge’s resident ghost, gives her name to its restaurant",
+    "verdict": "supported",
+    "sourceUrl": "https://tableagent.com/las-cruces/rebeccas-restaurant-at-the-lodge/",
+    "quote": "named after The Lodge's resident ghost, Rebecca, whose pictures can be found hanging on walls throughout the inn",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Gaines series: limestone hills and mountains, Otero County, up to 8,400 ft (about 2,560 m)",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GAINES.html",
+    "quote": "ridge tops, crests and saddles of limestone hills and mountains ... 6,800 to 8,400 feet",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "NMSU: squash, tomatoes, chile damaged by frost; broccoli, spinach, lettuce, onions tolerate frost; transplants, row covers, hot caps",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.nmsu.edu/_circulars/CR457/",
+    "quote": "Warm-season crops include squash, tomatoes, eggplant ... chile ... cool-season vegetables tolerate, or are improved by, frost",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "NMSU CR-701: choose sloping orchard sites with air drainage to avoid late frost",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.nmsu.edu/_circulars/CR701/index.html",
+    "quote": "at least 50 feet above the bottom of the valley, on a 6- to 8-degree slope for good air drainage",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "Cadwallader Mountain Farms, Mountain Park, grows cherries and apples",
+    "verdict": "supported",
+    "sourceUrl": "https://www.orangepippin.com/orchards/united-states/new-mexico/cadwallader-mountain-farms",
+    "quote": "Cadwallader Mountain Farms ... Mountain Park, NM 88325",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks / climateChange",
+    "claim": "EPA: wildfire severity, frequency, extent up; drier soils, longer dry periods; Chihuahuan Desert to higher elevations; beetles 200,000 acres (about 81,000 ha); smoke",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+    "quote": "Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file: Downtown Cloudcroft, Burro Avenue looking east, 4 July 2005, public domain",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cloudcroft_NM_07-04-05.jpg",
+    "quote": "Downtown Cloudcroft, New Mexico, USA; taken on Burro Avenue looking east. Date 4 July 2005",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext / settlements / thingsToDo",
+    "claim": "All stated straight-line distances and bearings (Alamogordo 24 km WSW, High Rolls 8 km WSW, Mayhill 24 km ESE, Weed 26 km SE, Timberon 36 km S, Sunspot 20 km SSW, Ruidoso 44 km N, White Sands 45 km WSW, ski area 3 km E, trestle 1 km NNW, Roswell 124 km ENE)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cloudcroft,_New_Mexico",
+    "quote": "Coordinates: 32°57′11″N 105°43′57″W (bearings computed by check-bearings from each page’s coordinates)",
+    "via": "page"
+   },
+   {
+    "field": "climate (all prose figures)",
+    "claim": "Summer highs 22.5 °C, lows 9.5 °C; winter highs 6.5 °C, lows −5.3 °C; 641.6 mm/yr; Jul+Aug 250 mm; Apr 20.6, May 22.4 mm; Sep 76.6 mm; 148 frost days; 158 frost-free days; 62.6 snowpack days; −17.1 °C; 0 days >35 °C; GDD 763; Rx5 79.5 mm; dry spell 49 days; JJA +0.1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "datasheet cloudcroft-nm: summer meanHighC 22.5, meanLowC 9.5; winter meanHighC 6.5, meanLowC -5.3; annual precipMm 641.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfb: coldest month (Jan) mean 0.0 °C, warmest month mean 16.3 °C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC Jan 5.9 lowC Jan -5.9; Jul high 22.5 low 10.1; precip Mar 29.1 vs Jul 128.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[Roswell]",
+    "claim": "Roswell summer highs about 13 °C warmer, about 310 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "datasheet roswell-nm: summer meanHighC 35.2; annual precipMm 311.7",
+    "via": "datasheet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "a village of cabins and shops among",
+    "now": "a village of shops and restaurants among",
+    "why": "No source describes the village as cabins; Wikipedia lists shops, restaurants, a chapel and a museum."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Stony forest soils over limestone",
+    "now": "Forest soils formed over limestone",
+    "why": "No source found describing the soils as stony; the Gaines official series description calls them deep and well drained."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "at elevations up to about 2,560 m, a little below the village",
+    "now": "up to an elevation of about 2,560 m, a little below the village",
+    "why": "House units rule: metre figure needs a cue word the app converts."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Fast-maturing cool-season vegetables such as lettuce, spinach, chard, kale, beets and radishes, which NMSU recommends where the season is short | Broccoli, carrots and onions, also on NMSU’s cool-season list | Apples, grown in orchards at High Rolls on the slope below the village",
+    "now": "Frost-tolerant cool-season vegetables such as lettuce, spinach, broccoli and onions, which NMSU groups as tolerating frost or light freezes | Long-season crops started indoors as transplants, which NMSU says is essential where the season is short | Apples and cherries, grown in orchards around High Rolls and Mountain Park on the slope below the village",
+    "why": "NMSU Circular 457 groups broccoli, spinach, lettuce and onions as frost-tolerant; the ‘fast-maturing’ list with chard, kale, beets, radishes and carrots could not be found. Mountain Park orchards grew apples and cherries (Wikipedia; Cadwallader Mountain Farms)."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "Tomatoes, chile and squash, which NMSU warns late spring frosts can wipe out",
+    "now": "Tomatoes, chile and squash, warm-season crops that NMSU lists as damaged by frost",
+    "why": "NMSU wording is that frost damages these warm-season crops; ‘late spring frosts can wipe out’ was not found."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Fruit is grown lower on the mountain: High Rolls, about 8 km west-southwest and about 580 m lower, has apple orchards. At Cloudcroft’s height, with frost on about 148 nights a year, NMSU’s frost guide points growers to sites where cold air drains away and to protecting bloom from late freezes.",
+    "now": "Fruit is grown lower on the mountain: around High Rolls and Mountain Park, about 8 km west-southwest and about 580 m lower, orchards have grown apples and cherries since the early 1900s. At Cloudcroft’s height, with frost on about 148 nights a year, NMSU’s frost guide points growers to sloping sites where cold air drains away.",
+    "why": "High Rolls page places the orchards at Mountain Park (from 1903) and lists apples and cherries; NMSU CR-701 stresses slope and air drainage rather than bloom protection."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "NMSU advises gardeners where the season is short to grow fast-maturing cool-season crops and to stretch the season with row covers, cold frames and hoop houses. The atlas record gives about 158 frost-free days, but July nights stay near 10 °C, so heat-loving crops ripen slowly.",
+    "now": "NMSU advises gardeners where the season is short to start long-season crops indoors as transplants and to warm early plantings with row covers or hot caps. The atlas record gives about 158 frost-free days, but July nights stay near 10 °C, so heat-loving crops ripen slowly.",
+    "why": "NMSU sources found mention transplants, row covers and hot caps; cold frames and hoop houses were not found."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The Moser Fire forced evacuations about 6 km east of the village in May 2024, and the South Fork Fire near Ruidoso destroyed at least 1,400 structures that June; EPA expects wildfires in New Mexico to grow more severe, frequent and extensive.",
+    "now": "The Moser Fire, which started about 6 km east of the village in May 2024, forced evacuations of homes along US 82, and the South Fork Fire near Ruidoso destroyed at least 1,400 structures that June; EPA expects wildfires in New Mexico to grow more severe, frequent and extensive.",
+    "why": "Evacuations covered homes along US 82 (mileposts 21–23), not a point 6 km east; the 6 km is where the fire started."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Large fires burn in the surrounding forests, including the 2024 South Fork Fire about 44 km north, and EPA notes that wildfire smoke reduces air quality and increases medical visits.",
+    "now": "Large fires burn in the region’s forests, including the 2024 South Fork Fire near Ruidoso, about 44 km north, and EPA notes that wildfire smoke reduces air quality and increases medical visits.",
+    "why": "44 km is the distance to Ruidoso, not to the fire, which burned near Ruidoso and the Mescalero reservation, outside the Sacramento Mountains proper."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Rockslides closed US 82 on the climb between Alamogordo and Cloudcroft in August 2023, and the Weather Service warns that burn scars can produce debris flows for at least two years.",
+    "now": "Rockslides closed US 82 on the climb between Alamogordo and Cloudcroft in January and again in August 2023, and the Weather Service warns that most burn areas are prone to debris flows for at least two years.",
+    "why": "KOB reported the August 2023 slide as the second that year on the same stretch, after one in January."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "a highway that snow and rockslides have closed",
+    "now": "a highway that rockslides closed twice in 2023",
+    "why": "No source confirmed a snow closure of the Cloudcroft stretch; the two 2023 rockslide closures are reported by KOB."
+   },
+   {
+    "field": "place.settlementsWithinZone[Mayhill].note",
+    "was": "about 26 km east-southeast",
+    "now": "about 24 km east-southeast",
+    "why": "Straight-line distance from the place coordinates to Mayhill’s Wikipedia coordinates is 23.9 km at a bearing of 107°."
+   },
+   {
+    "field": "place.thingsToDo[Osha Trail].note",
+    "was": "A Forest Service loop of about 3.5 km near the village, rated moderate, with views over the Tularosa Basin.",
+    "now": "A Forest Service loop just west of the village, described by the Forest Service as family-friendly, with views over the Tularosa Basin; listings give its length as about 3.5–4 km.",
+    "why": "The Forest Service calls it family-friendly; ‘moderate’ is one third-party rating among several, and listed lengths range from about 2.1 to 2.5 miles."
+   },
+   {
+    "field": "place.nearbyContrasts[Roswell].note",
+    "was": "rain and snow on the Sacramento high country recharge most of the Roswell Artesian Basin",
+    "now": "precipitation on the Sacramento high country provides most of the groundwater recharge of the Roswell Artesian Basin",
+    "why": "Source says the high country provides most of the basin’s recharge, not that it recharges most of the basin."
+   },
+   {
+    "field": "experience.texture",
+    "was": "rockslides and heavy snow have closed it",
+    "now": "rockslides closed it twice in 2023",
+    "why": "No source confirmed a snow closure of the Cloudcroft stretch."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "the station’s normals show the first snow in October",
+    "now": "the station’s normals show snowfall beginning in October",
+    "why": "Normals give average snowfall by month (none in September, about 8 cm in October); they do not date a first snow."
+   },
+   {
+    "field": "profile.citations[NCEI].note",
+    "was": "28.45 in … 66.8 in",
+    "now": "about 723 mm … about 170 cm",
+    "why": "House rule: imperial figures converted to metric in citation notes."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "The crest carries … two plants found nowhere else; rain and snow … recharge most of the Roswell Artesian Basin",
+    "now": "The range carries …; precipitation … provides most of the groundwater recharge of the Roswell Artesian Basin",
+    "why": "Wikipedia: the mountains are the only home of the two plants, and high-elevation precipitation provides most of the basin’s recharge."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "on 8 July 2025 a storm over the burn scar sent the Rio Ruidoso to a record level and three people died",
+    "now": "heavy rain on the burn scars of the South Fork and Salt fires sent a historic flash flood down the Rio Ruidoso, and three people died",
+    "why": "Village of Ruidoso calls it ‘historic’ flash flooding; no official record gauge level was found."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "evacuations were ordered, then lifted the next evening after it had burned about 59 ha. In March 2025 the Gail Fire burned about 95 ha east of Cloudcroft along US 82, with no threat to the village reported.",
+    "now": "…later mapping put the burned area at about 39 ha. In March 2025 the Gail Fire burned along US 82 near Mayhill…about 44 ha.",
+    "why": "59 ha (145 acres) was an interim estimate; NM Fire Info gave 96 acres. The Gail Fire was about two miles east of Mayhill, not near Cloudcroft, and was remapped to 108 acres."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "EPA expects New Mexico to keep warming, with heat waves more common across the Southwest, soils drier",
+    "now": "EPA reports that New Mexico has warmed and heat waves are becoming more common across the Southwest, and expects soils to be drier",
+    "why": "EPA states heat waves are becoming more common (an observation, not a projection)."
+   },
+   {
+    "field": "history.why",
+    "was": "the nearest large forests of fir and spruce grew on the crest of the Sacramento Mountains",
+    "now": "the fir and spruce forests it wanted grew on the crest of the Sacramento Mountains",
+    "why": "No source says these were the nearest large forests."
+   },
+   {
+    "field": "history.why",
+    "was": "and a resort village grew where the line topped out.",
+    "now": "and a resort village grew at the summit.",
+    "why": "The line continued beyond Cloudcroft to Russia (2,766 m), so it did not top out at the village."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "The railroad also built the resort … Rebecca, a red-haired chambermaid",
+    "now": "Resort hotels followed the rails … Rebecca, a young chambermaid",
+    "why": "Sources say the Pavilion was opened by John Eddy and the Lodge built as an upscale alternative, not that the railroad built ‘the resort’; ‘red-haired’ was not found."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.storm.note",
+    "claim": "and US 82 was closed (December 2015)",
+    "why": "The Albuquerque Journal report does not clearly say the Cloudcroft stretch of US 82 was closed; the closure it lists is near Artesia."
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "the highway was closed (December 2015 snow)",
+    "why": "Closure of the Cloudcroft stretch in that storm not confirmed by the source."
+   }
+  ]
  }
 }

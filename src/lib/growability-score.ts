@@ -31,8 +31,8 @@ function textSignals(place: Place): string {
     place.soil.notes,
     place.growability.orchard,
     place.growability.homeGarden,
-    ...place.growability.growsWell,
-    ...place.growability.tricky,
+    ...(place.growability.growsWell ?? []),
+    ...(place.growability.tricky ?? []),
   ].filter(Boolean).join(" ").toLowerCase();
 }
 
@@ -87,8 +87,8 @@ function buildSeasonLine(place: Place): string {
 }
 
 function buildCropFitLine(place: Place): string {
-  const well = compactList(place.growability.growsWell, 3);
-  const tricky = compactList(place.growability.tricky, 2);
+  const well = compactList(place.growability.growsWell ?? [], 3);
+  const tricky = compactList(place.growability.tricky ?? [], 2);
   return `Crop fit keeps it practical: best fits include ${well}; trickier choices include ${tricky}.`;
 }
 

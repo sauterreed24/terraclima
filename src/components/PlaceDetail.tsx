@@ -1604,18 +1604,23 @@ function DetailBody({
               <div className="text-[10px] uppercase tracking-wider text-stone">Growability</div>
               <div className="font-mono-num text-lg text-[color:var(--color-sage-700)]">{place.growability.score}<span className="text-sm text-stone">/100</span></div>
             </div>
-            <div className="mb-3">
-              <div className="text-xs text-stone mb-1">Grows well</div>
-              <div className="flex flex-wrap gap-1">
-                {place.growability.growsWell.map(g => <span key={g} className="chip max-w-full !whitespace-normal text-left leading-tight" data-tone="sage">{prose(g)}</span>)}
+            {/* The lists arrive with the profile fields; if that download failed, the headings stay out. */}
+            {place.growability.growsWell && (
+              <div className="mb-3">
+                <div className="text-xs text-stone mb-1">Grows well</div>
+                <div className="flex flex-wrap gap-1">
+                  {place.growability.growsWell.map(g => <span key={g} className="chip max-w-full !whitespace-normal text-left leading-tight" data-tone="sage">{prose(g)}</span>)}
+                </div>
               </div>
-            </div>
-            <div className="mb-3">
-              <div className="text-xs text-stone mb-1">Tricky</div>
-              <div className="flex flex-wrap gap-1">
-                {place.growability.tricky.map(g => <span key={g} className="chip max-w-full !whitespace-normal text-left leading-tight" data-tone="ember">{prose(g)}</span>)}
+            )}
+            {place.growability.tricky && (
+              <div className="mb-3">
+                <div className="text-xs text-stone mb-1">Tricky</div>
+                <div className="flex flex-wrap gap-1">
+                  {place.growability.tricky.map(g => <span key={g} className="chip max-w-full !whitespace-normal text-left leading-tight" data-tone="ember">{prose(g)}</span>)}
+                </div>
               </div>
-            </div>
+            )}
             <div className="mt-3 rounded-lg border border-[rgba(61,143,85,0.18)] bg-[color:var(--tc-surface-muted)] px-3 py-2.5">
               <div className="text-[10px] uppercase tracking-wider text-stone-readable mb-1">Why this score?</div>
               <div className="space-y-1.5 text-[12px] leading-snug text-frost">
