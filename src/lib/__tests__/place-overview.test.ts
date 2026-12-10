@@ -91,7 +91,8 @@ describe("composePlaceExperience", () => {
     const forks = PLACES_BY_ID["forks-wa"];
     const exp = composePlaceExperience({ ...forks, experience: undefined });
     const summer = exp.seasons.find(s => s.key === "summer")!;
-    expect(summer.detail).toContain("Olympic Peninsula west slope");
+    // Data-driven: the place's own relief sentence (upgrades rewrite it).
+    expect(summer.detail).toContain(forks.reliefContext.slice(0, 40));
     expect(summer.authored).toBe(false);
   });
 
@@ -141,7 +142,8 @@ describe("composePlaceExperience", () => {
 
   it("strips generated immersive padding and keeps the authored portrait", () => {
     const astoria = composePlaceExperience(PLACES_BY_ID["astoria-or"]);
-    expect(astoria.immersive).toMatch(/working port/i);
+    // The authored portrait leads (its first sentence, whatever an upgrade made it).
+    expect(astoria.immersive).toContain(PLACES_BY_ID["astoria-or"].summaryImmersive.split(". ")[0]);
     expect(astoria.immersive).not.toMatch(/doing quiet work behind the numbers|The rhythm holds most years|risk lines worth checking/);
   });
 
