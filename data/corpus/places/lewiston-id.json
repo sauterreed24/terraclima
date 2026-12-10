@@ -527,7 +527,7 @@
   ],
   "deepTitle": "Gold, grain, grapes",
   "deep": [
-   "Grapes came early. European wine grapes were first grown in the Northwest here in 1872, and by 1908 valley growers cultivated about 40 varieties, including Petit Verdot and Cabernet Franc. Two years later Lewiston ratified a local ban on alcohol; most of the wine became vinegar and viticulture all but vanished, leaving abandoned vineyards across the region. Replanting began in the early 2000s, and the Lewis-Clark Valley AVA was established on 20 April 2016.",
+   "Grapes came early. European wine grapes were first grown in the Northwest here in 1872, and by 1908 valley growers cultivated about 40 varieties, including Petit Verdot and Cabernet Franc. Two years later Lewiston ratified a local ban on alcohol; most of the wine became vinegar and viticulture all but vanished, leaving abandoned vineyards across the region. Replanting began in the early 2000s, and the Lewis-Clark Valley AVA was established by a federal rule published on 20 April 2016 that took effect on 20 May 2016.",
    "The bench south of downtown took its name from fruit. The Lewiston Orchards farming development covered about 3,600 ha and stayed outside the city until its annexation in late 1969, which nearly doubled Lewiston’s population and area. Little of the land is orchard today, though fruit trees grow in many backyards.",
    "Industry followed the rivers. A pulp and paper mill, reported as PFI’s when it started production at the end of 1950, is now run by Clearwater Paper, the largest manufacturing employer. The Lewis-Clark Broncs played professional baseball here from 1952 to 1974, and Reggie Jackson played twelve games for them in 1966; Lewis–Clark State College’s Harris Field now hosts the NAIA World Series each May.",
    "Getting out of the canyon shaped the town. The Spiral Highway opened in 1917 with 64 curves up Lewiston Hill and was the main route north for sixty years; its singer-songwriter later said the 1950s song “Hot Rod Lincoln” was inspired by a race on that hill. A straighter multi-lane grade replaced it in 1977."
@@ -1310,6 +1310,12 @@
     "was": "elevation-lapse-rate, rain-shadow, inversion",
     "now": "elevation-lapse-rate, rain-shadow",
     "why": "Owner decision on the checker's flag (round 16): no source ties winter inversions to Lewiston, and the wine-region rule says the canyons have almost no floodplains where cold air could pool; the prose already calls cold air on the valley floor the editor's reading."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "the Lewis-Clark Valley AVA was established on 20 April 2016.",
+    "now": "the Lewis-Clark Valley AVA was established by a federal rule published on 20 April 2016 that took effect on 20 May 2016.",
+    "why": "Third pass (round 16): 20 April 2016 is the Federal Register publication date of T.D. TTB-136; the rule took effect on 20 May 2016."
    }
   ],
   "removed": [

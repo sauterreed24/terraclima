@@ -10,7 +10,7 @@ All notable changes to Terraclima are tracked here.
 - **Phantom Ranch’s rain follows its own weather station,** 0.1 km away: about 235 mm a year, not the 274 mm the climate grid gave from the canyon walls above. Its elevation is the park’s figure, 776 m.
 - **Housing** for the three national-park places uses the county the Census reports (Pierce, Coconino and Page counties); Kula and Lewiston use their own town figures.
 - **Not added yet:** Stowe, Vermont. Its map point sits 4.5 km up the Mountain Road, about 160 m above the village most people live in, so its figures describe the slope rather than the town. It waits until it is moved to the village and checked again.
-- **THIRD_PASS_PLACEHOLDER**
+- **Checked a third time:** a separate pass re-verified 30 randomly chosen statements from scratch and found 3 worded too loosely (only three of the thirteen Rapidan Camp buildings survive; Lewiston’s wine region was established by a rule published in April and in force in May 2016; the park targets tamarisk around Phantom Ranch rather than recruiting volunteers there). All are corrected.
 - **Start-up:** the app loads about 27 KB less JavaScript (each place no longer carries its own copy of the climate figures that the generated climate record replaces). Every place shows exactly the same figures as before; a test compares all of them.
 
 ### Six more places: Juneau, Kailua-Kona, Yosemite Valley, Alta, Chisos Basin, Cumberland Island

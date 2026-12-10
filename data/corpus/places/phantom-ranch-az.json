@@ -98,7 +98,7 @@
     "Creosote bush, brittlebush and ocotillo in the surrounding desert scrub"
    ],
    "tricky": [
-    "Tamarisk (salt cedar), a non-native the park invites volunteers to remove from the ranch’s riparian zone",
+    "Tamarisk (salt cedar), a non-native the park targets for removal along the canyon’s creeks, including in the Phantom Ranch area",
     "Creek-bank trees, which the 1966 flood uprooted in numbers",
     "Anything away from creek water: about 235 mm of rain a year and a typical dry spell of about two months",
     "Cool-season vegetables through summer, with about 115 days a year above 35 °C"
@@ -1243,6 +1243,12 @@
     "was": "per 100 m of descent",
     "now": "for every 100 m of descent",
     "why": "Reworded so imperial display converts the figure (unit check)."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "a non-native the park invites volunteers to remove from the ranch’s riparian zone",
+    "now": "a non-native the park targets for removal along the canyon’s creeks, including in the Phantom Ranch area",
+    "why": "Third pass (round 16): NPS lists tamarisk as a priority invasive in the Phantom Ranch area; no page invites volunteers to remove it from the ranch's riparian zone specifically."
    }
   ],
   "removed": [
