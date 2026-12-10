@@ -10,24 +10,21 @@
   "name": "Wenatchee",
   "lat": 47.4235,
   "lon": -120.3103,
-  "elevationM": 230,
-  "reliefContext": "At the confluence of the Columbia and Wenatchee rivers, deep in the Cascade rain shadow along the range's eastern foot.",
-  "biome": "Shrub-steppe / Ponderosa pine transition",
-  "koppen": "BSk / Dfb margin",
+  "elevationM": 218,
+  "reliefContext": "On the west bank of the Columbia River where the Wenatchee River joins it, at an elevation of 218 m at the dry eastern foot of the Cascade Range; East Wenatchee faces it across the Columbia in Douglas County.",
+  "biome": "Columbia Basin shrub-steppe, much of it on the valley benches now irrigated orchard and city",
+  "koppen": "Dsa",
   "archetypes": [
    "rain-shadow-sanctuary",
-   "orchard-valley",
-   "river-valley-moderation",
-   "gap-wind-corridor"
+   "orchard-valley"
   ],
   "drivers": [
    "rain-shadow",
-   "river-moderation",
-   "gap-winds"
+   "continentality"
   ],
-  "summaryShort": "The apple capital of America — a sunny, dry, river-moderated valley in the deep Cascade rain shadow.",
-  "summaryImmersive": "Fifty miles downwind of the Cascade crest — but in climate terms a different continent. Wenatchee sees around 240 mm of annual precipitation where Stevens Pass, 80 km upwind, gets over 2500 mm. The Columbia and Wenatchee rivers converge here in a broad valley whose thermal mass moderates the worst extremes while the surrounding terraces gather every bit of sunshine the Pacific Northwest can spare. The result is one of the continent's great tree-fruit regions: apples, cherries, pears, and increasingly wine grapes thrive where Seattle's weather cannot.",
-  "whyDistinct": "Cascade rain shadow suppresses precipitation by ~90%; Columbia River moderates temperature; clear skies maximize radiative cooling at night, producing the diurnal swings that set fruit sugars.",
+  "summaryShort": "An orchard city at the Columbia–Wenatchee confluence, deep in the Cascade rain shadow: about 263 mm of precipitation a year, hot dry summers, and apples watered from the rivers.",
+  "summaryImmersive": "Orchard rows fill the terraces above the Columbia River, and the hills behind them are dry shrub-steppe. Wenatchee lies at an elevation of 218 m where the Wenatchee River leaves the Cascade foothills, and the mountains to the west strip most of the water from Pacific storms before they arrive. The Stevens Pass snow station, about 69 km west-northwest, averages about 2,300 mm of precipitation a year; the town gets about 263 mm, nearly half of it from November to January. July brings about 4 mm of rain and an average daily high of about 33 °C. Canals carry river water onto the benches, which is how a near-desert became the self-styled Apple Capital of the World. The costs are summer smoke when forests burn, hillsides that can catch fire, and an irrigation supply that rests on mountain snow.",
+  "whyDistinct": "Moist Pacific air rises over the Cascades and drops its water on the western slopes and crest; sinking down the eastern side toward the Columbia, it warms and dries. Stevens Pass averages about 2,300 mm a year, Wenatchee about 263 mm, close enough to the semi-arid line that Wikipedia classes the town station’s 1991–2020 normals as steppe (BSk) while the 1996–2025 grid record falls just on the other side (Dsa). Dry, clear summer air lets afternoons heat and nights cool, a summer day–night swing of about 16 °C, and irrigation, not rain, keeps the orchards alive.",
   "climate": {
    "tempHighC": [
     1.6,
@@ -115,91 +112,107 @@
    ],
    "annualPrecipMm": 240,
    "frostFreeDays": 180,
-   "hardinessZone": "6b",
+   "hardinessZone": "7a",
    "chillHours": 1400,
    "diurnalSummerC": 16
   },
   "soil": {
-   "texture": "Deep loess over glaciofluvial gravels",
+   "texture": "Old alluvium mixed with loess and a little volcanic ash, on terraces and fans",
    "drainage": "good",
    "phRange": [
     6.4,
     7.8
    ],
    "waterHolding": "moderate",
-   "notes": "Iconic 'Wenatchee Heights' orchard soils."
+   "notes": "The Wenatchee soil series, whose type location is an irrigated pear orchard near Cashmere, formed in old alluvium mixed with loess and small amounts of volcanic ash on terraces and fans at elevations of about 210–350 m (USDA soil series description, read through a search result). No published pH range was read, so the range shown is an editor’s estimate."
   },
   "growability": {
    "score": 88,
-   "hardinessZone": "6b",
+   "hardinessZone": "7a",
    "growsWell": [
-    "Apples (all major cultivars)",
-    "Cherries",
-    "Pears",
-    "Wine grapes",
-    "Stone fruit"
+    "Apples",
+    "Pears, including Bartlett and d’Anjou",
+    "Sweet cherries",
+    "Tomatoes and other warm-season vegetables, with irrigation"
    ],
    "tricky": [
-    "Humidity-dependent crops"
+    "Anything left to rainfall alone",
+    "Fruit exposed to sunburn in July and August heat",
+    "Tender plants set out before mid-May"
    ],
-   "orchard": "The historic heart of Washington's apple belt — the state grows about 60% of US apples."
+   "orchard": "About two-thirds of the nation’s apples come from Washington, most of them grown east of the Cascades where the dry climate requires irrigation (EPA). WSU tree-fruit research finds that evaporative cooling and shade netting cut apple sunburn on hot days, though netting can delay red colour.",
+   "homeGarden": "WSU Extension puts the usual last frost in the Wenatchee Valley at 1–10 May, with Mother’s Day as the safe planting date, and expects frost by mid-October; its zone guidance places the valley near the river in zone 7b, while the 2023 USDA state map shows 7a over most of the surrounding benches. Every bed needs water: July and August together bring only about 10 mm of rain."
   },
   "risks": {
    "wildfire": {
-    "level": "elevated",
+    "level": "high",
     "trend": "worsening",
-    "note": "Surrounding foothills burn regularly."
+    "note": "The Sleepy Hollow Fire, which started near Monitor on 28 June 2015, burned about 1,190 ha and destroyed 29 homes on the hillside above central Wenatchee; wind-blown embers set fruit warehouses and a recycling centre alight downtown."
    },
-   "flood": {
-    "level": "moderate",
-    "trend": "mixed"
-   },
-   "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+   "smoke": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "The Chelan-Douglas Health District reported unhealthy air in Wenatchee, Cashmere, Leavenworth and Chelan on 12 August 2021, and Washington Ecology’s review of the 2025 fire season reported air that was unhealthy to hazardous in Wenatchee and Cashmere in mid-October."
    },
    "extremeHeat": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "2021 heat dome brought 43°C."
+    "note": "The atlas record averages about 22 days a year above 35 °C; on 29 June 2021 Wenatchee reached about 46 °C, an all-time record, according to National Weather Service figures reported by KPQ."
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The longest dry spell of an average year runs about 72 days, and EPA notes that streams supply most of Washington’s irrigation water, so shrinking snowpack and lower summer flows would cut what orchards can draw."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "A thunderstorm on 10 August 2019 sent mud and debris flows down Squilchuck, Pitcher and Halverson canyons just southwest of the city, overwhelming a culvert under Squilchuck Road, burying mobile homes nearly to the roof lines and forcing evacuations, according to the Chelan County Sheriff."
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Chelan County says No. 1 Canyon has a long history of heavy runoff with debris and mud flows and has built debris basins there; Washington DNR monitors burned areas for debris flows for years after a wildfire."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
-   },
-   "smoke": {
-    "level": "high",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −14.7 °C in the atlas record, and the Wenatchee station’s record low is about −28 °C, in the 1991–2020 table with extremes since 1931."
    },
    "storm": {
-    "level": "low",
-    "trend": "stable"
-   },
-   "landslide": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "A January 2007 windstorm left more than 18,000 homes and businesses in the Wenatchee area without power, and Chelan County commissioners declared a disaster to deal with the damage."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland, about 150 km east of Seattle and Puget Sound, with no coastal exposure."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 80,
-    "precipDeltaPct": -88,
-    "summerHighDeltaC": 6,
-    "note": "vs. Stevens Pass at Cascade crest"
+    "radiusKm": 69,
+    "precipDeltaPct": -89,
+    "summerHighDeltaC": 13,
+    "note": "vs. the Stevens Pass SNOTEL station (1,204 m), 1991–2020 normals: about 2,299 mm a year and June–August highs averaging about 18 °C"
    }
   ],
   "nearbyContrasts": [
    {
-    "label": "Leavenworth (35 km W)",
-    "note": "Transitional — wetter, colder, alpine character."
+    "placeId": "leavenworth-wa",
+    "label": "Leavenworth, WA",
+    "note": "About 33 km northwest, up the Wenatchee River at an elevation of about 350 m: the atlas record gives about 653 mm of precipitation a year, two and a half times Wenatchee’s, and snow on the ground on about 54 days rather than 28."
    },
    {
-    "label": "Ellensburg (50 km S)",
-    "note": "Windier rain-shadow analog on Kittitas side."
+    "placeId": "ellensburg-wa",
+    "label": "Ellensburg, WA",
+    "note": "About 51 km south-southwest across the hills, at an elevation of about 470 m in the Kittitas Valley: almost the same yearly precipitation (about 268 mm), but a summer mean high of 28.4 °C against Wenatchee’s 30.7 °C and snow on the ground on about 40 days."
+   },
+   {
+    "placeId": "chelan-wa",
+    "label": "Chelan, WA",
+    "note": "About 51 km north-northeast at the foot of Lake Chelan: about 332 mm of precipitation a year in the atlas record, a frost-free season of about 188 days against Wenatchee’s 196, and about 15 days above 35 °C rather than 22."
    }
   ],
   "scores": {
@@ -213,127 +226,1050 @@
   "liveSignals": {
    "costPressure": 52,
    "accessFriction": 38,
-   "note": "Apple-belt housing has climbed with Seattle spillover; Confluence Health's Wenatchee hospital and Pangborn Airport cover daily needs, but wildfire smoke inversions and irrigation/water-right stress are seasonal relocation realities.",
+   "note": "Amtrak’s Empire Builder stops at Columbia Station, Pangborn Memorial Airport in East Wenatchee has Alaska Airlines flights to Seattle, and Link Transit buses have been fare-free since 2021. Confluence Health’s Wenatchee hospital (formerly Central Washington Hospital) holds a state Level III trauma designation. Census estimates for 2020–2024 put the city’s median home value at about 5.9 times its median household income, and about 43% of renters spend 30% or more of income on rent.",
    "sources": [
     {
-     "label": "City of Wenatchee — municipal services",
-     "url": "https://www.wenatcheewa.gov/"
+     "label": "Wikipedia — Wenatchee, Washington (transport)",
+     "url": "https://en.wikipedia.org/wiki/Wenatchee,_Washington"
     },
     {
-     "label": "Chelan-Douglas Health District — regional health context",
-     "url": "https://www.cdhd.wa.gov/"
+     "label": "Washington State Department of Health — trauma designations",
+     "url": "https://www.doh.wa.gov/sites/default/files/2024-07/530190.pdf"
     },
     {
-     "label": "Wenatchee Valley College — community profile",
-     "url": "https://www.wvc.edu/"
+     "label": "U.S. Census Bureau — American Community Survey 5-year estimates, 2020–2024 (atlas housing extract)",
+     "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/"
     }
    ]
   },
   "relocationFit": [
-   "orchardists",
+   "orchardists and fruit gardeners",
    "dry-climate seekers",
-   "outdoor families"
+   "river-trail cyclists and walkers",
+   "skiers"
   ],
   "travelFit": [
-   "orchard tours",
-   "Lake Chelan access",
-   "wine trail"
+   "Apple Blossom Festival",
+   "Apple Capital Loop Trail",
+   "Ohme Gardens",
+   "Mission Ridge skiing",
+   "aviation history"
   ],
-  "whoWouldLove": "People who want sun, dry air, four real seasons, and fruit trees in their backyard.",
-  "whoMightNot": "Anyone needing mild winters or cool summers.",
-  "confidence": "high"
+  "whoWouldLove": "People who want hot, dry summers, short winters with little snow lying in town, a long season for fruit and vegetables, and a paved river trail close to home.",
+  "whoMightNot": "Anyone sensitive to wildfire smoke or summer heat, anyone who wants green hills and gardens that live on rain alone, or anyone who would rather not weigh fire risk when buying on the slopes.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Wenatchee",
+    "role": "hub",
+    "population": "35,508 (2020)",
+    "note": "Chelan County seat on the west bank at the confluence; Amtrak’s Empire Builder stops at Columbia Station."
+   },
+   {
+    "name": "East Wenatchee",
+    "role": "town",
+    "population": "14,158 (2020)",
+    "note": "Across the Columbia in Douglas County, incorporated in 1935; Pangborn Memorial Airport and the 1931 Miss Veedol landing site are on its side of the river."
+   },
+   {
+    "name": "Cashmere",
+    "role": "town",
+    "population": "3,248 (2020)",
+    "note": "About 16 km northwest up the Wenatchee River; renamed in 1903 after the Vale of Kashmir, a pear and apple town and home of Aplets & Cotlets."
+   },
+   {
+    "name": "Rock Island",
+    "role": "town",
+    "population": "1,279 (2020)",
+    "note": "About 15 km east-southeast on the Douglas County shore, near Rock Island Dam, the first dam to span the Columbia."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Apple Capital Recreation Loop Trail",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "A paved loop of about 16 km along both banks of the Columbia, linked by the old pipeline bridge and the Richard Odabashian Bridge and passing through Wenatchee Confluence State Park; an extension of about 8 km runs north to Lincoln Rock State Park, and skiers and snowshoers use it in winter."
+   },
+   {
+    "label": "Washington State Apple Blossom Festival",
+    "kind": "seasonal",
+    "season": "spring",
+    "note": "From the last weekend of April to the first weekend of May: founded in 1919 as Blossom Days and first held in 1920, now eleven days with a youth parade, a grand parade and a carnival."
+   },
+   {
+    "label": "Ohme Gardens",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "Alpine-style gardens built on a rocky bluff by Herman and Ruth Ohme on land bought in 1929, now a Chelan County park open roughly mid-April to mid-October."
+   },
+   {
+    "label": "Wenatchee Valley Museum & Cultural Center",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Shows Miss Veedol’s bent propeller, the only part of the plane known to survive from the first nonstop flight across the Pacific in 1931."
+   },
+   {
+    "label": "Skiing at Mission Ridge",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "A ski area about 30 minutes’ drive from town; sledding at Squilchuck State Park and Nordic skiing near Leavenworth are also close."
+   },
+   {
+    "label": "Pangborn-Herndon Memorial Site",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A basalt column northeast of East Wenatchee near the 1931 landing site, with views over the Columbia and the Wenatchee and East Wenatchee valleys."
+   },
+   {
+    "label": "Rafting the Wenatchee River",
+    "kind": "water",
+    "season": "summer",
+    "note": "Whitewater rafting and tubing are common on the Wenatchee River, while kayakers, windsurfers and water-skiers use the Columbia."
+   }
+  ]
  },
  "experience": {
-  "feel": "Wenatchee feels like the dry side of the Cascades distilled into an orchard. Fifty miles downwind of the crest it banks sun and warmth where Seattle banks rain — the apple capital of America, with the Columbia and Wenatchee rivers moderating the extremes.",
+  "feel": "Dry, bright and continental. Summer afternoons run near 31 °C with almost no rain, winter afternoons sit a few degrees above freezing, and the whole year brings about 263 mm of precipitation, less than a single wet month at Stevens Pass.",
   "seasons": {
-   "winter": "Cold and often gray in the valley fog — afternoons near 2°C, frosty nights, and modest snow, with the surrounding ridges far whiter than the river bottom.",
-   "spring": "Blossom season: the orchards flower as afternoons climb through the teens into the 20s, the sun returns hard, and the rivers run high with snowmelt.",
-   "summer": "Hot, dry, and brilliant — afternoons near 31°C with low humidity and big diurnal cooling that sweetens the fruit. Wildfire smoke is the season's recurring intruder.",
-   "autumn": "Harvest and color — warm golden days easing through the 20s into the teens, cool nights setting the apples, and dry skies holding into October."
+   "winter": "Afternoons near 4 °C and nights near −3 °C, with frost on about 104 nights a year and snow on the ground on only about 28 days. December is the wettest month, at about 50 mm, and the Wenatchee station averages about 42 cm of snowfall a year (1991–2020).",
+   "spring": "Afternoons climb from about 13 °C in March to 23 °C in May. WSU Extension puts the usual last frost at 1–10 May, and the Apple Blossom Festival fills late April and early May as the orchards come into flower.",
+   "summer": "Hot and nearly rainless: afternoons near 31 °C, July highs near 33 °C, nights near 15 °C, and about 22 days a year above 35 °C. The longest dry spell of an average year lasts about 72 days, and wildfire smoke can fill the valley.",
+   "autumn": "Afternoons fall from about 26 °C in September to 8 °C in November while the harvest comes in. WSU Extension expects the first frost by mid-October, and precipitation returns in November, about 38 mm in that month."
   },
-  "travelerFit": "Visitors come for orchard and wine country, Lake Chelan, and a sunny basecamp on the dry side of the Cascades.",
-  "residentFit": "It rewards orchardists, dry-climate seekers, and outdoor families who want four real seasons with far more sun than the coast.",
-  "texture": "A sunny, four-season life with caveats: the main things to weigh are hot summers and wildfire smoke, winter valley inversions, and irrigation-dependent water."
+  "travelerFit": "Visitors come for the Apple Blossom Festival, the riverside loop trail, Ohme Gardens, the Miss Veedol story at the valley museum, skiing at Mission Ridge, and a base for Leavenworth and Lake Chelan.",
+  "residentFit": "It suits gardeners and fruit growers, cyclists and walkers who want a paved river trail, and skiers, provided they accept smoke seasons, summer heat, fire risk on the slopes and dependence on irrigation water.",
+  "texture": "The rain shadow that gives Wenatchee its sun also leaves its hills dry enough to burn: the 2015 Sleepy Hollow Fire destroyed 29 homes on the slope above downtown, and smoke from distant fires can settle over the valley in summer."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Wenatchee 1991–2020 normals",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Source of the place’s own temperature, precipitation, frost, heat-day and snow-on-the-ground figures."
    },
    {
-    "label": "PRISM 30-year precipitation",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "Wikipedia — Wenatchee, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+    "note": "2020 census, GNIS elevation 218 m, NOAA 1991–2020 normals for the Wenatchee station (USC00459074: about 229 mm a year, 42 cm of snowfall, record low about −28 °C), history, transport, recreation."
    },
    {
-    "label": "WSU Tree Fruit Research",
-    "kind": "academic"
+    "label": "Wikipedia — Stevens Pass (SNOTEL 1991–2020 normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Stevens_Pass",
+    "note": "About 2,299 mm a year at 1,204 m; June–August highs about 14–20 °C."
+   },
+   {
+    "label": "Wikipedia — Wenatchi",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wenatchi"
+   },
+   {
+    "label": "Wikipedia — Confederated Tribes of the Colville Reservation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Confederated_Tribes_of_the_Colville_Reservation"
+   },
+   {
+    "label": "Wikipedia — Miss Veedol",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Miss_Veedol"
+   },
+   {
+    "label": "Wikipedia — Clyde Pangborn",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clyde_Pangborn"
+   },
+   {
+    "label": "Wikipedia — Rock Island Dam",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rock_Island_Dam"
+   },
+   {
+    "label": "Wikipedia — East Wenatchee, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/East_Wenatchee,_Washington"
+   },
+   {
+    "label": "Wikipedia — Cashmere, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cashmere,_Washington"
+   },
+   {
+    "label": "Wikipedia — Rock Island, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rock_Island,_Washington"
+   },
+   {
+    "label": "Wikipedia — Washington State Apple Blossom Festival",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Washington_State_Apple_Blossom_Festival"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Washington (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+    "note": "Snowpack down 20% since 1950, melt likely three to four weeks earlier by 2050, streams supply most irrigation water, two-thirds of US apples, Northwest burned area likely to more than double by 2100."
+   },
+   {
+    "label": "WSU Tree Fruit — Sunburn in apple and strategies to mitigate it",
+    "kind": "academic",
+    "url": "https://treefruit.wsu.edu/sunburn-in-apple-and-strategies-to-mitigate-it/",
+    "note": "Read through a search result."
+   },
+   {
+    "label": "WSU Extension Chelan-Douglas — gardening (frost dates, hardiness zones)",
+    "kind": "academic",
+    "url": "https://extension.wsu.edu/chelan-douglas/?p=11210",
+    "note": "Read through a search result."
+   },
+   {
+    "label": "Chelan-Douglas Health District — unhealthy air quality, August 2021",
+    "kind": "other",
+    "url": "https://www.cdhd.wa.gov/press-releases/2021-49-unhealthy-air-quality",
+    "note": "Read through a search result."
+   },
+   {
+    "label": "Spokesman-Review — Sleepy Hollow Fire, June 2015",
+    "kind": "other",
+    "url": "https://www.spokesman.com/stories/2015/jun/30/fire-scorches-wenatchee-neighborhood-destroys",
+    "note": "Read through search results."
+   },
+   {
+    "label": "KPQ — record temperatures in the June 2021 heat wave",
+    "kind": "other",
+    "url": "https://kpq.com/data-confirms-all-time-record-temperatures-during-summer-heatwave-in-north-central-washington/",
+    "note": "Read through a search result; reports a National Weather Service summary."
+   },
+   {
+    "label": "Chelan County Sheriff — Squilchuck flash flood, August 2019",
+    "kind": "other",
+    "url": "https://co.chelan.wa.us/files/sheriff/archives/2019/August/19C08947 Flash Flood with Property Damage.pdf",
+    "note": "Read through a search result."
+   },
+   {
+    "label": "Spokesman-Review — Wenatchee windstorm, January 2007",
+    "kind": "other",
+    "url": "https://www.spokesman.com/stories/2007/jan/09/wenatchee-hit-hard-by-windstorm",
+    "note": "Read through a search result."
+   },
+   {
+    "label": "USDA NRCS — Wenatchee soil series description",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WENATCHEE.html",
+    "note": "Read through a search result; no pH range was read."
+   },
+   {
+    "label": "Wikimedia Commons — Columbia River 5129.JPG (CC BY-SA 3.0, Walter Siegmund)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Columbia_River_5129.JPG"
+   },
+   {
+    "label": "Wikipedia — 2015 Washington wildfires (Sleepy Hollow Fire)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2015_Washington_wildfires",
+    "note": "2,950 acres (1,190 ha), 29 homes, fruit warehouses and a recycling centre."
+   },
+   {
+    "label": "Washington Ecology — 2025 wildfire season air quality in review",
+    "kind": "other",
+    "url": "https://ecology.wa.gov/blog/october-2025/2025-wildfire-season-air-quality-in-review",
+    "note": "Read through a search result."
+   },
+   {
+    "label": "Washington DNR — Wildfire-associated debris flows",
+    "kind": "other",
+    "url": "https://dnr.wa.gov/node/312",
+    "note": "Read through a search result."
+   },
+   {
+    "label": "Chelan County — No. 1 Canyon debris basins",
+    "kind": "other",
+    "url": "https://co.chelan.wa.us/flood-control-zone-district/pages/no-1-canyon-debris-basins",
+    "note": "Read through a search result."
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png",
+    "note": "Checker read the map colours around Wenatchee: mostly 7a, with thin 7b strips by the Columbia."
+   },
+   {
+    "label": "WSU Extension — Gardening in Central Washington",
+    "kind": "academic",
+    "url": "https://wpnetwork.extension.wsu.edu/gardening/gardening-in-central-washington/",
+    "note": "Read through a search result: Mother’s Day as Wenatchee’s safe planting date."
+   },
+   {
+    "label": "Chelan County — Ohme Gardens",
+    "kind": "other",
+    "url": "https://co.chelan.wa.us/news/article/ohme-gardens-is-setting-of-one-mans-life-story",
+    "note": "Read through a search result."
+   },
+   {
+    "label": "Washington DOH — trauma designated facilities list (July 2024)",
+    "kind": "other",
+    "url": "https://www.doh.wa.gov/sites/default/files/2024-07/530190.pdf",
+    "note": "Read through a search result: Central Washington Hospital, Wenatchee, Level III."
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Temperature, precipitation, frost, heat-day and snow-on-the-ground figures are Daymet 1 km grid means for 1996–2025; the sheet’s station check is still a reviewed exception (moderate confidence), and its grid cell sits at about 191 m against the town’s 218 m. Station figures (229 mm a year, 42 cm of snowfall, records) come from the Wenatchee station’s 1991–2020 NOAA normals as tabulated on Wikipedia, and Stevens Pass from its SNOTEL normals. The grid total of about 263 mm sits just above the Köppen dry threshold of about 226 mm, so the class (Dsa here, BSk from station normals) is marginal. The hardiness zone is given as 7a, the 2023 USDA state map’s colour for most of the Wenatchee area and the safer guide for planting; WSU Extension places the valley near the river in 7b, and the grid’s coldest night (−14.7 °C) sits just on the 7b side of the line. The soil pH range is an editor’s estimate; risk levels and scores are editorial; several hazard, smoke and orchard facts rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer summers with heightened heat events; longer growing season stretching the bloom-frost risk window.",
-   "outlook2100": "Chill-hour decline may force apple-cultivar migration to higher elevations.",
+   "outlook2050": "EPA expects Washington’s snowpack, already down about 20% since 1950, to melt three to four weeks earlier by 2050, leaving less water in streams in summer, when Wenatchee’s orchards need it most. The atlas record shows summer highs about 0.4 °C warmer than the 1991–2020 average. No downscaled projection for Wenatchee is used here.",
+   "outlook2100": "Later in the century EPA expects climate change to more than double the area burned by Northwest forest fires in an average year, and notes that increasing wildfires threaten homes and pollute the air; earlier melt and lower late-summer flows would keep squeezing irrigation water. How far Wenatchee’s own heat and smoke will change is not quantified here.",
    "keyShifts": [
     {
-     "variable": "Summer heat extremes",
-     "direction": "up"
+     "variable": "Snowpack and melt timing",
+     "direction": "down",
+     "note": "EPA: snowpack down about 20% since 1950 and likely to melt three to four weeks earlier by 2050."
     },
     {
-     "variable": "Chill hours",
-     "direction": "down"
+     "variable": "Summer streamflow for irrigation",
+     "direction": "down",
+     "note": "EPA: streams supply most of Washington’s irrigation water, and lower summer flows would reduce it."
     },
     {
-     "variable": "Fire smoke days",
-     "direction": "up"
+     "variable": "Wildfire area",
+     "direction": "up",
+     "note": "EPA: climate change is likely to more than double the area burned by Northwest forest fires in an average year by the end of the century."
+    },
+    {
+     "variable": "Summer highs",
+     "direction": "up",
+     "note": "June–August highs in the atlas record run about 0.4 °C above the 1991–2020 mean."
     }
    ],
-   "resilienceNote": "Irrigation infrastructure and cold-chain storage buffer agricultural vulnerability; fire-smoke air quality is the emerging risk."
+   "resilienceNote": "Dams, canals and pumps already carry the valley through rainless summers, and WSU research shows cooling and netting can cut sunburn on fruit. In the editor’s reading, the weak points are water that depends on mountain snow and dry hillsides that burn close to homes."
   },
   "deepSections": [
    {
     "id": "wenatchee-cascade-shadow",
-    "title": "Deep Cascade lee and the Columbia River moderation wedge",
+    "title": "Seventy kilometres from 2,300 mm to 263 mm",
     "paragraphs": [
-     "Wenatchee sits multiple tens of kilometres east of the crest in one of the continent’s strongest rain shadows — annual precipitation near 240 mm while windward slopes measure ten times that or more. The Columbia River’s thermal mass and valley airflow blunt the most extreme diurnal swings that would otherwise characterize pure steppe.",
-     "Irrigation from Bureau of Reclamation infrastructure and snowmelt-fed tributaries converts climatic dryness into agricultural productivity — the climate story is incomplete without the plumbing."
+     "Pacific storms reach the Cascades loaded with moisture, rise over the range and release most of it on the western slopes and crest. The Stevens Pass SNOTEL station, at an elevation of about 1,200 m and about 69 km west-northwest of Wenatchee, averages about 2,299 mm a year in its 1991–2020 normals, with January and November each above 350 mm. Air that descends the eastern side warms and dries as it sinks.",
+     "By the time it reaches the Columbia, little is left: about 263 mm a year in the 1996–2025 grid record and 229 mm in the town station’s 1991–2020 normals. About three-quarters falls from October to March, and July and August together bring about 10 mm. The total sits so close to the Köppen dry threshold that the station normals read as steppe (BSk) while the grid record falls just past it as a dry-summer continental class (Dsa)."
     ]
    },
    {
-    "id": "wenatchee-fruit-chill",
-    "title": "Chill hours, diurnal swing, and the Washington apple economy",
+    "id": "wenatchee-water-and-fruit",
+    "title": "River water on dry benches",
     "paragraphs": [
-     "Cold nights and hot days during fruit fill raise sugar and color in apples and cherries while winter chill satisfies cultivar requirements — for now. Warming pushes bloom earlier into riskier alignment with spring frosts; breeders and growers track hourly chill models as closely as rainfall."
+     "Rain cannot grow an orchard here, so the valley’s fruit runs on mountain snow delivered by rivers. Irrigation from the Columbia and its tributaries supports the area’s agriculture, and early projects such as the Highline Canal were built to water the valley’s apple orchards. EPA notes that most of Washington’s apples are grown east of the Cascades, where the dry climate requires irrigation, and that streams, not groundwater, supply most of the state’s irrigation water.",
+     "The dry air also shapes the fruit. Summer afternoons near 31 °C give way to nights near 15 °C, a swing of about 16 °C, and frost ends early enough for a frost-free season of about 196 days. Pears thrive up the Wenatchee River around Cashmere, and Stemilt Growers, headquartered in Wenatchee since 1975, became the world’s largest shipper of fresh sweet cherries. Heat is a worry for growers: WSU tree-fruit research finds evaporative cooling and shade netting reduce sunburn on apples."
     ]
    },
    {
-    "id": "wenatchee-smoke-pressure",
-    "title": "Interior smoke corridors and heat domes",
+    "id": "wenatchee-fire-and-smoke",
+    "title": "Dry hills, fire and summer smoke",
     "paragraphs": [
-     "Eastern Washington lies downwind of Cascades fires and interior lightning ignitions; stable summer highs trap smoke in the basin. The 2021 heat dome showed how synoptic blocking can overwhelm local river moderation — a preview of tail risks orchard insurance now prices explicitly."
+     "The same dryness that makes the summers bright leaves the grass and brush on the hills ready to burn. The Sleepy Hollow Fire started near Monitor on 28 June 2015 and the next day swept across the hillside above central Wenatchee, destroying 29 homes. Embers carried into town set a recycling centre and fruit warehouses on fire, showing that the risk reaches past the edge of the hills.",
+     "Smoke travels farther than flame. In August 2021 the Chelan-Douglas Health District reported unhealthy air across Wenatchee, Cashmere, Leavenworth and Chelan, and in October 2025 Washington Ecology reported unhealthy to hazardous air in Wenatchee and Cashmere. Heat arrives with the same weather: the atlas record averages about 22 days a year above 35 °C, and on 29 June 2021 Wenatchee reached about 46 °C, its all-time record."
     ]
    }
   ]
  },
  "history": {
-  "why": "Wenatchee occupies the Columbia–Wenatchee confluence in a deep Cascade rain shadow: summers are hot, dry, and brilliant while the river and irrigation keep orchards alive. Precipitation falls to around 240 mm here where Stevens Pass, 80 km upwind, can take more than 2,500 mm. Clear skies maximize radiative cooling at night, producing the diurnal swings that set fruit sugars. The mountains to the west take the rain. The trench takes the sun. Climate here is a production input, with smoke weeks as the honest addendum.",
+  "why": "Wenatchee lies where the Wenatchee River meets the Columbia at the dry eastern foot of the Cascades. Pacific storms drop most of their water on the mountains, so the town receives about 263 mm a year against about 2,300 mm at Stevens Pass. Hot, nearly rainless summers with cool nights suit apples, but only once canals and pumps brought river water onto the terraces. The confluence drew the Wenatchi to its salmon long before; the railroad, the canals and the Columbia’s dams made it an orchard city. The same dryness now brings summer fire and smoke, and the water still depends on mountain snow.",
   "history": [
-   "On the morning of 5 October 1931, a battered orange monoplane called Miss Veedol came out of the sky over East Wenatchee with no landing gear and skidded to a halt on its belly on a hilltop. The pilots, Clyde Pangborn and Hugh Herndon, had just flown 41 hours non-stop from northern Japan — the first non-stop flight across the Pacific Ocean. Pangborn had grown up in the area, and he chose to land in the dry, open hills he knew. The local airport is named for him, and a piece of Misawa, the Japanese town where the flight began, is a sister city.",
-   "For thousands of years before that, the confluence of the Wenatchee and Columbia rivers was a gathering place. The Wenatchi, or P'squosa, people fished for salmon at the river mouth and at the forks upstream where Icicle Creek joins the Wenatchee, and each spring their neighbours came to share the first salmon and the first roots. The 1855 treaty promised them a small reservation at that upstream fishery; it was never set aside, and most Wenatchi families eventually moved to the Colville Reservation to the north. Their fishing rights on the river remain a matter of law and memory.",
-   "James J. Hill's Great Northern Railway arrived in 1892, irrigation canals soon carried water from the rivers onto the dry benches, and apple trees transformed sagebrush into one of the most famous orchard districts in the world. Wenatchee started calling itself the Apple Capital of the World and has held an Apple Blossom Festival every spring since 1919. In 1933 Rock Island Dam, just downstream, became the first dam to span the Columbia, followed by the great federal dams that remade the river. The orchards still depend on cold winters, warm dry summers and an army of seasonal workers, and in recent decades wildfire — including the 2015 Sleepy Hollow Fire, which burned homes inside the city — has become part of the summer."
+   "The Wenatchi, who call themselves Np̓əšqʷáw̓səxʷ, “people in the between”, lived near the confluence of the Columbia and Wenatchee rivers and ate salmon, camas, biscuitroot, berries and game. Their English name, from a Sahaptin word, came through their Yakama neighbours, and the city took its name from them. During the Yakima War in 1856 the US Army removed Wenatchi people to the Kittitas Valley, though a group stayed behind to fish for the winter. The Wenatchi are now one of the twelve tribes of the Confederated Tribes of the Colville Reservation, which in 2024 bought back about 4.5 hectares along the Wenatchee River near Cashmere.",
+   "Wenatchee was platted in 1888, and the Great Northern Railway arrived in 1892 on its line between St. Paul and Seattle, carrying wheat and apples to distant markets. Irrigation canals turned the sagebrush benches into orchards, and in 1908 the first highway bridge across the Columbia joined the town to the east bank, with two water pipelines along its sides. Rock Island Dam, about 19 km downstream, was built from 1929 to 1933 as the first dam to span the Columbia. By the early 20th century the town was advertising itself as the home of the world’s best apples, and tree fruit has carried the regional economy for a century.",
+   "The orchards drew workers from far away, and not always to a welcome: Filipino workers were targeted with violence and deportation in the late 1920s, and a Ku Klux Klan chapter of the 1920s marched in the Apple Blossom Parade. At the 2020 census 32.6% of the city’s 35,508 residents were Hispanic or Latino, and the school district’s Mariachi Huenachi performed at the US Capitol in 2017. The Apple Blossom Festival, founded in 1919, has grown from a one-day event in Memorial Park into an eleven-day celebration each spring."
   ],
-  "deepTitle": "Apples and the river",
+  "deepTitle": "Rivers and orchards",
   "deep": [
-   "Miss Veedol's flight was a gamble from start to finish. Pangborn and Herndon had been detained and fined in Japan for photographing military areas without permission, and they jettisoned their landing gear after take-off to cut drag so the plane could carry enough fuel to cross the ocean. Fog and cloud closed in over their first choices of landing field, so they turned toward Wenatchee, where Pangborn's mother watched him slide to a stop on the sandy hilltop.",
-   "The Wenatchapam fishery at the mouth of Icicle Creek was promised to the Wenatchi in the 1855 Yakama Treaty and then simply never surveyed. Settlers filed homesteads on the land instead. In the twenty-first century Wenatchi descendants have pressed for the fishing rights the treaty guaranteed, and the river's dams and hatcheries now shape what salmon remain.",
-   "Apple country was a product of engineering. The Highline Canal, finished in the early 1900s, carried water along the hillsides above the valley floor so that gravity could irrigate the benches, and packing houses and cold-storage warehouses rose beside the railroad tracks. Generations of Mexican and Mexican-American families have done much of the picking and packing since the mid-twentieth century, and their communities now make up a large share of the valley's population.",
-   "The valley's geography concentrates both sun and smoke. The Cascades block Pacific storms, so summers are hot and almost rainless, but when fires burn in the forests to the north and west, smoke drains into the river trench and can sit there for days under a lid of warm air. Heat waves stress both pickers and fruit, and growers have begun planting newer apple varieties and installing shade netting to cope."
+   "On 5 October 1931 Clyde Pangborn and Hugh Herndon belly-landed the Bellanca Miss Veedol on Fancher Field, a strip cut from the sagebrush near present-day East Wenatchee, after 41 hours in the air from Sabishiro Beach at Misawa, Japan: the first nonstop flight across the Pacific. Held in Japan on unfounded suspicions of spying, they had modified the plane to carry more fuel and drop its landing gear, which fell away about three hours out. Fog closed Boise, Spokane and Pasco, so they turned for Wenatchee, where Pangborn’s mother and brother were already waiting.",
+   "The 1855 Yakama treaty from the Walla Walla Council named the Wenatchapam Fishery, where Icicle Creek meets the Wenatchee River near Leavenworth, as a reservation, and Army personnel surveyed its bounds. Settlers moved in, and the Great Northern was allowed to build through the reserved land. When a new survey was ordered in 1893, federal agent L. T. Erwin told Yakama leaders the Wenatchi had sold their rights while Chief John Harmelt was away consulting his people, and the Yakama sold their share for $20,000. The site now lies inside the national forest.",
+   "Older still, the Wenatchee reach of the Columbia was shaped by the Missoula floods, the ice-age outbursts that swept across much of eastern Washington. In 1987 farmworkers digging in an East Wenatchee orchard uncovered a cache of Clovis stone and bone tools beneath volcanic ash from a Glacier Peak eruption about 13,400–13,700 years ago, among the earliest known human traces in the area.",
+   "The Wenatchee World still prints “Buckle of the Power Belt of the Great Northwest” on every issue, a nod to Rock Island Dam near the middle of the chain of Columbia River hydro projects. The valley also held one of the last two aluminium smelters in the Northwestern United States, Alcoa’s plant at Malaga, which announced in 2015 that it would close, and Microsoft Azure data centres now stand in the Pangborn area."
   ]
  },
  "hero": {
   "file": "Columbia River 5129.JPG",
-  "alt": "The Columbia River at its confluence with the Wenatchee River below dry hills, Wenatchee, Washington"
+  "alt": "Rock Island Pool of the Columbia River at its confluence with the Wenatchee River, seen from the Apple Capital Loop Trail in Wenatchee Confluence State Park"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryShort",
+    "claim": "About 263 mm of precipitation a year; hot dry summers",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 262.7; summer meanHighC 30.7, precipMm 20.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July about 4 mm and average high about 33 °C; nearly half of the year’s precipitation November–January",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul highC 32.8, precipMm 3.7; Nov 37.5, Dec 50.1, Jan 40.8 of 262.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 4 °C, nights near −3 °C, about 104 frost nights, snow on the ground about 28 days, December about 50 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 3.7, meanLowC −3.4; frostDays 103.9; snowpackDays 27.9; Dec precip 50.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Highs from about 13 °C in March to 23 °C in May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Mar highC 12.9; May highC 23.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 31 °C, July near 33 °C, nights near 15 °C, 22 days above 35 °C, 72-day dry spell",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 30.7, meanLowC 14.6; Jul 32.8; daysAbove35C 22; longestDrySpellDays 72",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Highs from about 26 °C in September to 8 °C in November; November about 38 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep highC 26.4; Nov highC 8.1, precipMm 37.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Summer day–night swing about 16 °C; 263 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summerDayNightSwingC 16.1; precipMm 262.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dsa from the grid record: coldest month mean below 0 °C, July 3.7 mm, warmest month mean about 24 °C, 263 mm above the 20T dry threshold of about 226 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan highC 2.3, lowC −3.9; Jul highC 32.8, lowC 16; precipMm 262.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "About three-quarters of precipitation October–March; July and August together about 10 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Oct–Mar 202 mm of 262.7; Jul 3.7 + Aug 5.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Frost-free season about 196 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frostFreeDays 196 (Daymet grid)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −14.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC −14.7 (Daymet grid)",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3]",
+    "claim": "June–August highs about 0.4 °C above 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020 jjaHighDeltaC 0.4 (Daymet grid)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Leavenworth 653 mm and 54 snow days; Ellensburg 268 mm, summer high 28.4 °C, 40 days; Chelan 332 mm, 188 frost-free days, 15 days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "leavenworth 652.7, 54.1; ellensburg 268.1, 28.4, 39.7; chelan 331.6, 188, 15.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Elevation 218 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+    "quote": "Elevation[3] 715 ft (218 m) … GNIS feature ID 2412212",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "At the confluence on the west bank, across from East Wenatchee in Douglas County, near the eastern Cascade foothills",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+    "quote": "Wenatchee is on the west side of the Columbia River in Chelan County, across from the city of East Wenatchee in Douglas County.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "35,508 (2020); Chelan County seat; Amtrak Empire Builder at Columbia Station",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+    "quote": "county seat of and the most populous city in Chelan County … The population was 35,508 as of the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "profile.citations[1]",
+    "claim": "Wenatchee station 1991–2020: 229 mm, 42 cm snowfall, record low −28 °C, record high 45 °C, Köppen BSk",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+    "quote": "9.00 (229) … Average snowfall (42) … Record low −19 (−28) … semi-arid climate (Köppen BSk)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Apple Capital of the World",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+    "quote": "Wenatchee is referred to as the “Apple Capital of the World” due to the valley's many orchards.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Platted 1888; Great Northern freight of wheat and apples; ‘Home of the World’s Best Apples’; tree fruit backbone for a century",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+    "quote": "Wenatchee was platted in September 1888 … freight service for shipments of wheat, apples … economic backbone for the region for a century",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "1920s Klan chapter marched in the Apple Blossom Parade; Filipino workers targeted late 1920s; 32.6% Hispanic; Mariachi Huenachi at the US Capitol in 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+    "quote": "Filipino immigrant workers were targeted by violence and deportation through the late 1920s … Hispanic or Latino (of any race) 11,571 32.6%",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Missoula floods; 1987 Clovis cache beneath Glacier Peak ash 13,410–13,710 years before present",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+    "quote": "uncovered in 1987 and include stone and bone tools covered in volcanic ash from a Glacier Peak eruption approximately 13,410 to 13,710 years before present",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Buckle of the Power Belt on every World issue; Alcoa Malaga one of two smelters, closing announced 2015; Microsoft Azure data centres in the Pangborn area",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+    "quote": "This saying is printed at the top of every issue … one of only two aluminum smelters remaining … announced in November 2015",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Stemilt Growers headquartered in Wenatchee since 1975, world’s largest fresh sweet cherry shipper",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+    "quote": "In 1975, Stemilt Growers moved its headquarters … largest fresh market sweet cherry shipper in the world",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Loop trail 16 km on both banks, pipeline bridge, Odabashian Bridge, Confluence State Park, 8 km extension north to Lincoln Rock State Park, winter skiers and snowshoers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+    "quote": "The 10-mile (16 km) loop along both banks … extend the eastern segment of the trail 5 miles (8.0 km) north to Lincoln Rock State Park",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Mission Ridge about 30 minutes’ drive; Squilchuck sledding; Nordic skiing at Leavenworth",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+    "quote": "sledding at Squilchuck State Park, as well as skiing and snowboarding at Mission Ridge (30 minutes drive)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Rafting and tubing on the Wenatchee River; kayak, windsurf and water-ski on the Columbia",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+    "quote": "Many kayak, windsurf and water-ski on the Columbia. Whitewater rafting and inner-tubing is frequent on the Wenatchee River.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Link Transit fare-free since 2021; Pangborn airport with Alaska Air to Seattle; Empire Builder",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+    "quote": "In 2021 Link Transit moved to a “fare free” model … commercial flights from Wenatchee to and from Seattle on Alaska Air",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Irrigation from the Columbia and tributaries supports agriculture",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+    "quote": "Irrigation from the Columbia River and its tributaries allows for the large amount of agriculture in Wenatchee",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Festival last weekend of April to first weekend of May; founded 1919 as Blossom Days; first held 1920 in Memorial Park; eleven days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Washington_State_Apple_Blossom_Festival",
+    "quote": "originally called “Blossom Days”, was founded in 1919 … the first festival in 1920, a one-day event in Memorial Park",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "East Wenatchee 14,158 (2020), incorporated 1935",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/East_Wenatchee,_Washington",
+    "quote": "As of the 2020 census, the population increased to 14,158 … incorporated on March 11, 1935",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Great Northern arrived 1892; 1908 first highway bridge across the Columbia with two pipelines; Highline Canal for apple orchards",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/East_Wenatchee,_Washington",
+    "quote": "In 1908, the first highway bridge to span the Columbia River opened … supported two large water pipelines … Great Northern Railway (which arrived in Wenatchee in 1892)",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Shrub-steppe native to the region, irrigated for orchards",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/East_Wenatchee,_Washington",
+    "quote": "fostered the development of intensive agriculture in the shrub-steppe native to the region",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Cashmere 3,248 (2020), renamed 1903 after the Vale of Kashmir, pears (Bartlett, d’Anjou), Aplets & Cotlets",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cashmere,_Washington",
+    "quote": "The population was 3,248 at the 2020 census … renamed after the Vale of Kashmir … Bartlett and D'Anjou varieties well represented",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Rock Island 1,279 (2020), Douglas County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rock_Island,_Washington",
+    "quote": "Rock Island is a city in Douglas County … The population was 1,279 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Rock Island Dam built 1929–1933, first dam to span the Columbia, about 19 km downstream",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rock_Island_Dam",
+    "quote": "Built from 1929 to 1933, it was the first dam to span the Columbia … about 12 miles (19 km) downstream from the city of Wenatchee",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Self-name ‘people in the between’; salmon, camas, biscuitroot, berries; Sahaptin-Yakama origin of name; 2024 land buy-back of 11 acres (about 4.5 ha) near Cashmere",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchi",
+    "quote": "Np̓əšqʷáw̓səxʷ (“People in the between”) … acquired 11 acres of land near Cashmere",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "1856 removal to Kittitas in the Yakima War; a group stayed to fish",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+    "quote": "removing the Wenatchi to Kittitas … A contingent stayed behind to fish at Wenatchapam Fishery",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Wenatchapam Fishery named in the 1855 treaty; Army survey; railway allowed through; 1893 survey; Erwin; Yakama sold share for $20,000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchi",
+    "quote": "the Yakama sold their share for $20,000",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Wenatchi one of twelve Colville tribes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Confederated_Tribes_of_the_Colville_Reservation",
+    "quote": "The Confederate Tribes of the Colville Reservation consist of twelve individual tribes.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "5 October 1931, Fancher Field, 41 hours from Sabishiro Beach; held on spying suspicion; gear jettisoned three hours out",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Miss_Veedol",
+    "quote": "The landing gear was jettisoned as planned, three hours after takeoff",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Fog at Boise, Spokane, Pasco; sagebrush strip; mother and brother waiting",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clyde_Pangborn",
+    "quote": "Due to fog they could not land in Boise, Spokane, or Pasco … Pangborn's mother, brother, and a reporter … were there waiting",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Bent propeller, only part known to exist, at Wenatchee Valley Museum & Cultural Center",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Miss_Veedol",
+    "quote": "The bent propeller, the only part of the plane that is known to exist, is exhibited in the Wenatchee Valley Museum & Cultural Center",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Pangborn-Herndon Memorial Site northeast of East Wenatchee, basalt column, views",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Miss_Veedol",
+    "quote": "The Pangborn-Herndon Memorial Site is northeast of East Wenatchee, Washington; the main feature is a basalt column",
+    "via": "page"
+   },
+   {
+    "field": "place.localContrast",
+    "claim": "Stevens Pass SNOTEL 1,204 m, 2,299 mm a year, Jun–Aug highs averaging about 18 °C, Jan and Nov above 350 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stevens_Pass",
+    "quote": "1991–2020 normals … 3950ft (1204m) … 90.58 (2,299) … Jan 14.14 (359) … Nov 14.89 (378)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Sleepy Hollow Fire 28 June 2015, 2,950 acres, 29 homes, fruit warehouses and recycling centre",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2015_Washington_wildfires",
+    "quote": "Sleepy Hollow Fire on June 28 … It burned 2,950 acres, destroying 29 homes … fruit warehouses and a recycling center",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Started near Monitor; swept the hillside above central Wenatchee",
+    "verdict": "supported",
+    "sourceUrl": "https://www.spokesman.com/stories/2015/jun/30/fire-scorches-wenatchee-neighborhood-destroys",
+    "quote": "began near Monitor late Sunday, then destroyed dozens of homes on a hillside above the center of Wenatchee",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "114 °F (about 46 °C) all-time record on 29 June 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://kpq.com/data-confirms-all-time-record-temperatures-during-summer-heatwave-in-north-central-washington/",
+    "quote": "all-time high temperatures were recorded on June 29th in Wenatchee … 114",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Unhealthy air in Chelan, Leavenworth, Cashmere and Wenatchee on 12 August 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cdhd.wa.gov/press-releases/2021-49-unhealthy-air-quality",
+    "quote": "as of 5:00 p.m. on Thursday, August 12 … unhealthy air quality levels across Chelan, Leavenworth, Cashmere, and Wenatchee",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "October 2025 air unhealthy to hazardous in Wenatchee and Cashmere",
+    "verdict": "supported",
+    "sourceUrl": "https://ecology.wa.gov/blog/october-2025/2025-wildfire-season-air-quality-in-review",
+    "quote": "air quality is currently unhealthy to hazardous in Wenatchee and Cashmere",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "10 August 2019 storm, mud and debris flows in Squilchuck, Pitcher and Halverson canyons southwest of the city, culvert overwhelmed, evacuations",
+    "verdict": "supported",
+    "sourceUrl": "https://co.chelan.wa.us/files/sheriff/archives/2019/August/19C08947 Flash Flood with Property Damage.pdf",
+    "quote": "mud and debris flows in the Squilchuck Canyon, Pitcher Canyon and Halverson Canyon areas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "No. 1 Canyon long history of heavy runoff with debris and mud flows; debris basins built",
+    "verdict": "supported",
+    "sourceUrl": "https://co.chelan.wa.us/flood-control-zone-district/pages/no-1-canyon-debris-basins",
+    "quote": "long history of experiencing occasional heavy runoff – and even debris and mud flows",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "DNR monitors burned areas for debris flows for years after a wildfire",
+    "verdict": "supported",
+    "sourceUrl": "https://dnr.wa.gov/node/312",
+    "quote": "monitors the areas for debris flow activity for years after the wildfire",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "January 2007 windstorm, more than 18,000 homes and businesses without power; commissioners declared a disaster",
+    "verdict": "supported",
+    "sourceUrl": "https://www.spokesman.com/stories/2007/jan/09/wenatchee-hit-hard-by-windstorm",
+    "quote": "Chelan County commissioners declared a disaster … windstorm that left more than 18,000 homes and businesses without power",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Snowpack down 20% since 1950; melt three to four weeks earlier by 2050; streams supply most irrigation water; two-thirds of US apples; burned area likely to more than double",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+    "quote": "Warmer winters have reduced average snowpack in Washington by 20 percent since 1950 … by 2050, it is likely to melt three to four weeks earlier",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Evaporative cooling and shade netting reduce apple sunburn; netting can delay colour",
+    "verdict": "supported",
+    "sourceUrl": "https://treefruit.wsu.edu/sunburn-in-apple-and-strategies-to-mitigate-it/",
+    "quote": "one of the best techniques to lower fruit temperatures and reduce sunburn … had delayed fruit color development",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Last frost 1–10 May in the Wenatchee Valley; 7b near the river; frost expected by mid-October",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.wsu.edu/chelan-douglas/?p=11210",
+    "quote": "Last frost usually occurs May 1-10 in the Wenatchee Valley … Wenatchee: near the river: 7b",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Mother’s Day safe planting date for Wenatchee",
+    "verdict": "supported",
+    "sourceUrl": "https://wpnetwork.extension.wsu.edu/gardening/gardening-in-central-washington/",
+    "quote": "Wenatchee: Average first frost date: Oct. 30 / Safe date for spring planting: Mother's Day",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA map: Wenatchee area mostly 7a with 7b strips by the Columbia; 7a used (owner decision), with WSU’s near-river 7b stated",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png",
+    "quote": "Map colour at Wenatchee matches the 7a swatch (0 to 5 °F); thin 7b-coloured strips along the river",
+    "via": "page"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Wenatchee series: old alluvium with loess and a little volcanic ash, terraces and fans at 700–1,150 ft (about 210–350 m), well drained; type location an irrigated pear orchard",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WENATCHEE.html",
+    "quote": "formed in old alluvium mixed with loess and a small amount of volcanic ash … terraces and fans",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Ohme Gardens on a rocky bluff bought in 1929 by Herman and Ruth Ohme; Chelan County park; open about mid-April to mid-October",
+    "verdict": "supported",
+    "sourceUrl": "https://co.chelan.wa.us/news/article/ohme-gardens-is-setting-of-one-mans-life-story",
+    "quote": "owned and maintained by Chelan County … Herman and Ruth Ohme bought 40 acres for an orchard in 1929",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Wenatchee hospital Level III trauma",
+    "verdict": "supported",
+    "sourceUrl": "https://www.doh.wa.gov/sites/default/files/2024-07/530190.pdf",
+    "quote": "Central Washington Hospital Wenatchee … Level III adult and Level III pediatric",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Home value about 5.9 times household income; 43% of renters spend 30% or more",
+    "verdict": "supported",
+    "sourceUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/",
+    "quote": "ACS 2020–2024 extract (src/data/generated/research/us-housing-by-id.json): ratio 5.9, rentBurdenPct 43.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file: Rock Island Pool at the Wenatchee confluence from the loop trail in Wenatchee Confluence State Park; CC BY-SA 3.0, Walter Siegmund",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Columbia_River_5129.JPG",
+    "quote": "Rock Island Pool of the Columbia River at its confluence with the Wenatchee River. Viewpoint location: Apple Capitol Loop Trail, Wenatchee Confluence State Park",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "and the hills behind them stay tan and bare through most of the year",
+    "now": "and the hills behind them are dry shrub-steppe",
+    "why": "No source describes the hills as bare most of the year; the region’s native cover is shrub-steppe (Wikipedia, East Wenatchee)."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "the town gets about 263 mm, most of it from November to January",
+    "now": "the town gets about 263 mm, nearly half of it from November to January",
+    "why": "Datasheet: November–January bring 128 mm of 263 mm (49%), not most."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Canals and pumps carry river water onto the benches",
+    "now": "Canals carry river water onto the benches",
+    "why": "Sources name canals (Highline Canal, Peshastin Ditch); pumps not sourced."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "close enough to the semi-arid line that the town station’s 1991–2020 normals classify it as steppe (BSk)",
+    "now": "close enough to the semi-arid line that Wikipedia classes the town station’s 1991–2020 normals as steppe (BSk)",
+    "why": "The BSk class is Wikipedia’s reading of the station normals; by the Peel rule the station’s 229 mm sits within a millimetre or two of the threshold."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "…; mixed alluvium over glaciofluvial material on other terraces",
+    "now": "Old alluvium mixed with loess and a little volcanic ash, on terraces and fans",
+    "why": "The Cashmere series description was not read by the checker; only the Wenatchee series is supported."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "; the Cashmere series formed in mixed alluvium over glaciofluvial material. No published pH range was read",
+    "now": " (USDA soil series description, read through a search result). No published pH range was read",
+    "why": "Cashmere series claim unsupported after search; removed."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Washington grew about 69% of US apples in 2024 (USDA NASS) …",
+    "now": "About two-thirds of the nation’s apples come from Washington … (EPA)",
+    "why": "The 69% figure was found only in a secondary article; NASS’s own August 2024 release gave a 68% forecast. EPA’s page states two-thirds."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "its 2023-map guidance places the valley near the river in zone 7b",
+    "now": "its zone guidance places the valley near the river in zone 7b, while the 2023 USDA state map shows 7a over most of the surrounding benches",
+    "why": "Checker read the 2023 USDA Washington map: Wenatchee’s area is coloured 7a, with 7b only in thin strips by the Columbia."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "burned about 1,200 ha and destroyed about two dozen homes",
+    "now": "burned about 1,190 ha and destroyed 29 homes",
+    "why": "Wikipedia (2015 Washington wildfires, citing the InciWeb final update): 2,950 acres, 29 homes."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Washington Ecology described unhealthy conditions as widespread across Wenatchee in the 2025 fire season",
+    "now": "Washington Ecology’s review of the 2025 fire season reported air that was unhealthy to hazardous in Wenatchee and Cashmere in mid-October",
+    "why": "The ‘widespread’ wording is from a September smoke-blog post, not the cited Ecology review; the review itself reports unhealthy-to-hazardous air in Wenatchee and Cashmere."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "set its all-time high, about 45 °C",
+    "now": "on 29 June 2021 Wenatchee reached about 46 °C",
+    "why": "NWS figures (KPQ, Spokesman-Review, weather.com) give 114 °F, about 45.6 °C, on 29 June 2021."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "overwhelming culverts and storm drains",
+    "now": "overwhelming a culvert under Squilchuck Road, burying mobile homes nearly to the roof lines",
+    "why": "The sheriff’s release names one culvert under lower Squilchuck Road; storm drains not mentioned in what the checker read."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Washington DNR notes burned basins can shed debris flows for several years after a fire",
+    "now": "Washington DNR monitors burned areas for debris flows for years after a wildfire",
+    "why": "Matched to DNR’s wildfire-associated debris flow page wording."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Confluence Health’s Wenatchee hospital is a state-designated Level III trauma centre",
+    "now": "Confluence Health’s Wenatchee hospital (formerly Central Washington Hospital) holds a state Level III trauma designation",
+    "why": "DOH lists name the hospital Central Washington Hospital (2024) and Confluence Health Wenatchee (2025)."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "an extension runs about 8 km north to Lincoln Rock State Park",
+    "now": "an extension of about 8 km runs north to Lincoln Rock State Park",
+    "why": "The 8 km is trail length (5 miles), not a straight-line distance."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "built on a rocky, sagebrush bluff",
+    "now": "built on a rocky bluff",
+    "why": "Sources describe a rocky bluff; sagebrush not stated."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "destroying about two dozen homes",
+    "now": "destroying 29 homes",
+    "why": "Wikipedia, 2015 Washington wildfires: 29 homes."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "Ecology described unhealthy conditions as widespread…; about 45 °C",
+    "now": "Ecology reported unhealthy to hazardous air in Wenatchee and Cashmere; about 46 °C on 29 June 2021",
+    "why": "As for risks.smoke and risks.extremeHeat."
+   },
+   {
+    "field": "experience.texture",
+    "was": "destroyed about two dozen homes",
+    "now": "destroyed 29 homes",
+    "why": "Wikipedia, 2015 Washington wildfires: 29 homes."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "…more frequent extreme heat. WSU Extension advises growers to weigh orchard site, cooling systems, cultivar and netting against that heat…",
+    "now": "EPA wildfire-area projection and irrigation pressure; local heat and smoke change not quantified",
+    "why": "The WSU advice and extreme-heat projection were not found in any page or result the checker read; EPA’s page gives the wildfire projection."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2]",
+    "was": "Extreme heat — WSU Extension cites projections of more frequent periods of extreme heat",
+    "now": "Wildfire area — EPA projection",
+    "why": "WSU projection claim unsupported; replaced with a sourced EPA projection."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "WSU research shows cooling and netting can cut heat damage to fruit",
+    "now": "WSU research shows cooling and netting can cut sunburn on fruit",
+    "why": "WSU sources address sunburn specifically."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "was finished in 1933",
+    "now": "was built from 1929 to 1933",
+    "why": "Wikipedia (Rock Island Dam): built 1929–1933, with later expansion to 1953 and a second powerhouse in 1979, so ‘finished’ overstated."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "Microsoft has since built data centres near Pangborn airport",
+    "now": "Microsoft Azure data centres now stand in the Pangborn area",
+    "why": "Wikipedia gives only a photo caption locating the data centres in the Pangborn area, with no date."
+   },
+   {
+    "field": "hero.alt",
+    "was": "…seen from Wenatchee Confluence State Park, Wenatchee, Washington",
+    "now": "…seen from the Apple Capital Loop Trail in Wenatchee Confluence State Park",
+    "why": "Matched to the Commons description’s viewpoint."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "follows WSU Extension’s reading of the 2023 USDA map",
+    "now": "WSU’s near-river 7b against the USDA state map’s 7a",
+    "why": "Checker read the 2023 USDA Washington map."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.soil.notes",
+    "claim": "The Cashmere series formed in mixed alluvium over glaciofluvial material",
+    "why": "Not found in any page or search result the checker could read."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Washington grew about 69% of US apples in 2024 (USDA NASS)",
+    "why": "Found only in a secondary article; NASS’s own release gave a 68% forecast. Replaced with EPA’s ‘two-thirds’."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2]",
+    "claim": "WSU Extension cites projections of more frequent periods of extreme heat",
+    "why": "Not found in any page or search result read."
+   }
+  ]
  }
 }

@@ -190,18 +190,12 @@
       "placeId": "apalachicola-fl",
       "country": "USA",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -214,16 +208,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 23,
+      "sourceCount": 47,
+      "claimCount": 24,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=22"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=52"
     },
     {
       "placeId": "asheville-nc",
@@ -299,18 +291,12 @@
       "placeId": "astoria-or",
       "country": "USA",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -323,16 +309,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 23,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=55"
+      "sourceCount": 45,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=65"
     },
     {
       "placeId": "atlin-lake-bc",
@@ -3002,18 +2986,12 @@
       "placeId": "forks-wa",
       "country": "USA",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -3026,16 +3004,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 21,
+      "sourceCount": 50,
+      "claimCount": 24,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=1"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=28"
     },
     {
       "placeId": "fort-davis-tx",
@@ -3314,18 +3290,12 @@
       "placeId": "grand-marais-mi",
       "country": "USA",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -3338,16 +3308,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
+      "sourceCount": 45,
+      "claimCount": 24,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=0"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=17"
     },
     {
       "placeId": "grand-marais-mn",
@@ -8003,18 +7971,12 @@
       "placeId": "santa-cruz-felton-ca",
       "country": "USA",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8027,16 +7989,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=79"
+      "sourceCount": 35,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=73"
     },
     {
       "placeId": "santa-fe-nm",
@@ -9678,18 +9638,12 @@
       "placeId": "wenatchee-wa",
       "country": "USA",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -9702,16 +9656,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
+      "sourceCount": 36,
       "claimCount": 24,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=61"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=58"
     },
     {
       "placeId": "west-glacier-mt",

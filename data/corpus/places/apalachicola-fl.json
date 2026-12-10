@@ -11,20 +11,20 @@
   "lat": 29.7258,
   "lon": -84.9852,
   "elevationM": 3,
-  "reliefContext": "Florida Panhandle Gulf coast; bay moderation and river-delta proximity.",
-  "biome": "Subtropical coastal pine flatwoods / estuarine",
+  "reliefContext": "Low delta ground at the mouth of the Apalachicola River on the Florida Panhandle, facing a shallow bay enclosed by barrier islands.",
+  "biome": "Humid subtropical coast: pine flatwoods, river swamp and estuarine marsh",
   "koppen": "Cfa",
   "archetypes": [
-   "river-valley-moderation",
-   "mild-winter-foothills"
+   "hurricane-coast"
   ],
   "drivers": [
-   "river-moderation",
-   "marine-layer"
+   "sea-breeze",
+   "hurricane-track",
+   "tropical-convection"
   ],
-  "summaryShort": "Gulf estuary town moderated by bay, bay breezes, and one of the US's great river systems.",
-  "summaryImmersive": "Apalachicola sits where the Apalachicola River enters its bay, behind a chain of barrier islands on the Florida Panhandle. The bay and the Gulf breeze keep summer afternoons near 32°C, a little below the inland Panhandle, though nights stay warm and humid at about 23°C. Winter is mild, with afternoons near 19°C and an occasional frost. Rain is heavy, about 1530 mm a year, and August and September are the wettest months. Tupelo swamps, pine flatwoods and salt marsh surround the town. The serious risk is hurricane storm surge on very low ground: Hurricane Michael came ashore just to the west in 2018.",
-  "whyDistinct": "Bay moderation and river-delta breezes buffer both extreme heat and cold relative to interior panhandle.",
+  "summaryShort": "A low river-mouth town on a shallow Gulf bay behind barrier islands, where winters are mild, summers wet and humid, and hurricane surge is the defining risk.",
+  "summaryImmersive": "Apalachicola sits at the mouth of the Apalachicola River, on a shallow bay that four barrier islands, St. Vincent, Cape St. George, St. George and Dog, close off from the Gulf. River and bay meet at the edge of town, and the air rarely dries out: monthly humidity runs 74–79%. Summer afternoons average about 32–33°C and nights about 23°C, and about 570 mm of rain falls from June to August, the wettest stretch of the year. Winter afternoons are near 19°C and nights near 7°C, with frost on about 11 nights a year. Around the old cotton port spread river swamp, pine flatwoods and marsh, and the bay that later made it an oyster town. The thing to weigh is water rising: Hurricane Michael’s surge flooded downtown in 2018, and much of the town stands only a few metres above the bay.",
+  "whyDistinct": "The town stands on low ground where a large river meets a shallow bay system of about 540 km², sheltered by barrier islands. The surrounding water appears to slow night cooling: in the 1991–2020 airport normals, Apalachicola’s January nights average 6.9°C and the coldest night of a typical year about −3.6°C, against 4.7°C and about −6.6°C at Tallahassee, about 105 km northeast and inland. Gulf sea breezes feed summer thunderstorms, and the same low, open shoreline takes hurricane surge. No local study isolates the bay’s effect; the contrast is read from the two stations.",
   "climate": {
    "tempHighC": [
     17.2,
@@ -98,68 +98,80 @@
    ],
    "annualPrecipMm": 1488,
    "frostFreeDays": 280,
-   "hardinessZone": "9a"
+   "hardinessZone": "9b"
   },
   "soil": {
-   "texture": "Sandy with pockets of organic muck",
+   "texture": "Sandy coastal-plain soils, likely with wetter organic pockets near the river; not confirmed from the county soil survey",
    "drainage": "moderate",
    "phRange": [
-    5,
+    4.5,
     6.5
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "The Apalachicola National Forest to the north has dry, sandy soils under longleaf pine sandhills and pine flatwoods; Leon, a common flatwoods soil of this coast, is a very deep, poorly drained sand. The county soil survey was not opened for this check, so the texture, low water holding and the pH range of 4.5–6.5 are an editor’s estimate, and the drainage rating of moderate is a midpoint between dry sandhills and poorly drained flatwoods that a particular lot may sit at either end of; test before planting."
   },
   "growability": {
    "score": 64,
+   "hardinessZone": "9b",
    "growsWell": [
-    "Citrus (marginal)",
-    "Okra",
-    "Sweet potato",
-    "Southern greens",
-    "Figs"
+    "Satsuma mandarins, which UF/IFAS calls the most cold-hardy commercial citrus and the main new citrus planting in the Panhandle",
+    "Citrus grafted onto cold-hardy trifoliate orange rootstock, which UF/IFAS most often recommends here",
+    "Rabbiteye blueberries, which UF/IFAS recommends for areas north of Ocala, the Panhandle included",
+    "Figs, which UF/IFAS lists among fruits well adapted to the Panhandle"
    ],
    "tricky": [
-    "Cool-climate apples",
-    "Mediterranean drylovers"
-   ]
+    "Fruit that needs a long winter chill, given frost on only about 11 nights a year (editor’s reading)",
+    "Plants on low lots that storm surge can reach with salt water",
+    "Tender tropical plants: the 2023 USDA map puts the town in zone 9b, but the airport station has recorded −13°C"
+   ],
+   "orchard": "UF/IFAS extension in the Panhandle names satsuma as the most cold-hardy commercial citrus and most often recommends trifoliate orange rootstock; figs and rabbiteye blueberries also suit the region. In the editor’s reading, Apalachicola’s milder nights make citrus less risky than inland, but a freeze like that of January 1985, when the station fell to −13°C, can still kill trees.",
+   "homeGarden": "About 296 frost-free days in the grid record and rain in every month allow growing nearly all year, but sandy, acid soils hold little water or nutrients, and May, the driest month, averages about 63 mm. Adding organic matter helps; on low lots, find out whether storm surge has reached the ground before planting."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "stable"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "Pine flatwoods surround the town; in June 2018 a prescribed burn escaped at Eastpoint, about 11 km east-northeast across the bay, burned about 330 ha and destroyed 36 homes."
    },
    "flood": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Much of the town stands only a few metres above the bay; Hurricane Michael’s surge flooded downtown in 2018, and the wettest five days of an average year bring about 190 mm of rain."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Local dry spells reach about a month, but the larger stake is river flow: droughts in 2011 and 2012 lowered the rivers, raised bay salinity and helped collapse the oyster fishery."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 8 days a year pass 35°C in the grid record and about 133 nights stay above 20°C; the airport station’s record is 39°C, on 15 August 1995."
    },
    "extremeCold": {
-    "level": "very-low",
-    "trend": "improving"
+    "level": "low",
+    "trend": "improving",
+    "note": "Frost comes on about 11 nights a year in the grid record; the airport station’s record low is −13°C, set on 21 January 1985."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The Forest Service calls prescribed fire one of its most important tools in Florida’s national forests, including the Apalachicola to the north, so smoke from planned burns and wildfires can drift into town."
    },
    "storm": {
-    "level": "high",
+    "level": "very-high",
     "trend": "worsening",
-    "note": "2018 Michael devastated nearby."
+    "note": "Hurricane Michael made landfall as a Category 5 storm at Mexico Beach, about 48 km west-northwest, on 10 October 2018; the airport anemometer recorded gusts of about 145 km/h before it was blown away."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town lies on flat delta and coastal-plain ground with no steep slopes; this level is read from terrain, not from a local study."
    },
    "coastal": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "NOAA’s Apalachicola tide gauge shows relative sea level rising about 3.1 mm a year from 1967 to 2024, and EPA expects seas along the Florida coast to stand about 0.3–1.2 m higher within a century."
    }
   },
   "scores": {
@@ -173,122 +185,1157 @@
   "liveSignals": {
    "costPressure": 42,
    "accessFriction": 74,
-   "note": "Franklin County's estuary economy still carries Hurricane Michael (2018) recovery stress; Gulf storm surge and insurance friction dominate long-term relocation math. Tallahassee Memorial and Panama City are the practical specialty-care anchors — not Apalachicola itself.",
+   "note": "US 98 is the main road: Panama City is 95 km by road to the northwest and Tallahassee 121 km by road via US 98 and US 319. Franklin County had 12,451 people at the 2020 census, the third-smallest county population in Florida, with a median age of 50.7.",
    "sources": [
     {
-     "label": "Franklin County, FL — emergency management",
-     "url": "https://www.franklincountyflorida.com/departments/emergency-management/"
+     "label": "Wikipedia — Apalachicola, Florida (roads and distances)",
+     "url": "https://en.wikipedia.org/wiki/Apalachicola,_Florida"
     },
     {
-     "label": "NOAA — Hurricane Michael summary",
-     "url": "https://www.ncei.noaa.gov/access/monitoring/monthly-report/hurricane/201810"
+     "label": "Wikipedia — Franklin County, Florida (2020 census)",
+     "url": "https://en.wikipedia.org/wiki/Franklin_County,_Florida"
     }
    ]
   },
   "relocationFit": [
-   "coastal-water lovers"
+   "coastal-water lovers",
+   "small-town history",
+   "boaters and anglers",
+   "mild-winter gardeners"
   ],
   "travelFit": [
-   "oysters",
-   "dark-sky"
+   "seafood",
+   "barrier-island beaches",
+   "maritime history",
+   "birding",
+   "kayaking"
   ],
-  "whoWouldLove": "Estuary romantics.",
-  "whoMightNot": "Storm-averse families.",
-  "confidence": "moderate"
+  "whoWouldLove": "People who want mild winters, salt water at the edge of town, a small historic town and local seafood, and who can live with humid summers and hurricane season.",
+  "whoMightNot": "Anyone who needs dry summer air, wants to avoid storm-surge exposure and evacuation planning, or expects city services closer than Tallahassee, 121 km by road.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "label": "Tallahassee, FL",
+    "note": "About 105 km northeast and inland, Tallahassee’s 1991–2020 airport normals give January nights near 4.7°C, about 35 nights a year at or below freezing and July afternoons near 33.4°C, against 6.9°C and 32.1°C at Apalachicola’s airport."
+   },
+   {
+    "label": "St. George Island, FL",
+    "note": "Across the bay, about 12 km southeast, the barrier island faces the open Gulf; Hurricane Michael deeply inundated sections of it in 2018. Its state park takes up the eastern 14 km of the island."
+   },
+   {
+    "placeId": "mobile-al",
+    "label": "Mobile, AL",
+    "note": "About 313 km west-northwest on its own bay, Mobile’s grid record gives about 1,720 mm of rain a year and frost on about 18 nights, against about 1,530 mm and 11 nights at Apalachicola."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Apalachicola",
+    "role": "hub",
+    "population": "2,341 (2020)",
+    "note": "Franklin County seat at the mouth of the Apalachicola River; US 98 is the main highway through town."
+   },
+   {
+    "name": "Eastpoint",
+    "role": "town",
+    "population": "2,614 (2020)",
+    "note": "Across the bay by the John Gorrie Bridge; the bridge to St. George Island starts here, and a wildfire burned 36 homes here in 2018."
+   },
+   {
+    "name": "St. George Island",
+    "role": "resort",
+    "population": "990 (2020)",
+    "note": "Barrier island 45 km long, reached by a 6.4 km bridge from Eastpoint; beach homes, a public strip and a state park."
+   },
+   {
+    "name": "Carrabelle",
+    "role": "town",
+    "population": "2,606 (2020)",
+    "note": "At the mouth of the Carrabelle River, 35 km by road east on US 98; Camp Gordon Johnston trained amphibious troops nearby from 1942 to 1946."
+   },
+   {
+    "name": "Port St. Joe",
+    "role": "town",
+    "population": "3,357 (2020)",
+    "note": "Gulf County seat, 37 km by road northwest along US 98; it grew near the site of St. Joseph, where Florida’s constitutional convention met in 1838–39."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "John Gorrie Museum State Park",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A state museum a block off US 98 with exhibits on Apalachicola and a three-quarter-scale replica of Gorrie’s ice-making machine; his grave and monument stand in Gorrie Square."
+   },
+   {
+    "label": "Florida Seafood Festival",
+    "kind": "food-drink",
+    "season": "first weekend of November",
+    "note": "The state’s oldest seafood festival, established in 1964 and held in Battery Park, with oyster-shucking and oyster-eating contests, blue crab races and a parade; about 25,000 people attend."
+   },
+   {
+    "label": "St. George Island State Park",
+    "kind": "nature",
+    "season": "spring and autumn",
+    "note": "Covers the eastern 14 km of the barrier island, with trails, boardwalks, observation platforms, camping and birdwatching."
+   },
+   {
+    "label": "St. Vincent National Wildlife Refuge",
+    "kind": "wildlife",
+    "season": "year-round, daylight only",
+    "note": "An undeveloped barrier island of about 5,000 ha, reached only by boat, with no water or facilities; sambar deer live there and endangered red wolves breed there. Closed during hunts and prescribed burns."
+   },
+   {
+    "label": "Boat and kayak trips with the Apalachicola Maritime Museum",
+    "kind": "water",
+    "season": "spring and autumn",
+    "note": "The museum runs historical and eco boat tours, kayaking, sunset cruises, sailing and trips to the barrier islands."
+   },
+   {
+    "label": "Cape St. George Light",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The 23 m brick lighthouse fell into the Gulf in October 2005; island volunteers led its reconstruction in a county park in the middle of St. George Island, lining the tower with salvaged bricks, and it was completed in 2008."
+   },
+   {
+    "label": "Prospect Bluff Historic Sites",
+    "kind": "historic",
+    "season": "winter and spring",
+    "note": "About 23 km north, up the river, the site of the British Post or “Negro Fort”, destroyed in 1816, and Fort Gadsden of 1818; a National Historic Landmark since 1972."
+   },
+   {
+    "label": "Orman House Historic State Park",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A house built in 1838, now a state park at 177 Fifth Street."
+   },
+   {
+    "label": "Dixie Theatre",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Built in 1912 and renovated from 1996, now a professional Equity theatre and live performance venue."
+   }
+  ]
  },
  "experience": {
-  "feel": "Apalachicola feels like a Gulf estuary made habitable — subtropical heat tempered by bay breezes and river-delta air, with oyster reefs and tupelo swamps framing a climate softer than the Deep South interior.",
+  "feel": "Warm, damp and salt-edged. River and bay keep the air humid in every month, summer nights near 23°C bring little relief, and winter is short and mild, with frost on only about 11 nights a year.",
   "seasons": {
-   "winter": "Mild and breezy — highs near 17°C, nights near 7°C, and Gulf fronts that rarely bite as hard as inland Tallahassee.",
-   "spring": "Building warmth — highs climbing from the low 20s toward 30°C, thunderheads returning, and the river swamps humming with the white tupelo bloom.",
-   "summer": "Humid but moderated — highs near 32°C with afternoon Gulf breezes that keep afternoons below the interior inferno; hurricane season is the background hum.",
-   "autumn": "Storm season peak — highs retreating into the high 20s, tropical systems the existential wildcard, and drier, calmer days arriving by late October."
+   "winter": "Afternoons near 19°C and nights near 7°C; January is the coolest month, at about 18°C by day and 6°C by night. Frost touches about 11 nights a year, the grid record shows no days with snow on the ground, and about 320 mm of rain falls over the season.",
+   "spring": "Afternoons climb from about 23°C in March to 30°C in May, nights from 11°C to 18°C, and April and May are the driest months, at about 75 mm and 63 mm. Ogeechee tupelo, the source of tupelo honey, flowers along the river from March to May.",
+   "summer": "Afternoons near 32–33°C and nights near 23°C, with about 133 nights a year above 20°C and about 8 days above 35°C. About 570 mm of rain falls from June to August, the wettest season.",
+   "autumn": "September is the wettest month, at about 209 mm, and still hot, with afternoons near 31°C; by November afternoons ease to about 23°C and nights to 10°C. Hurricane Michael struck on 10 October 2018, a reminder that the storm season reaches deep into autumn."
   },
-  "travelerFit": "Visitors come for oysters, dark-sky Gulf beaches, and estuary kayaking.",
-  "residentFit": "It rewards coastal-water lovers who accept Hurricane Michael-era recovery stress and specialty care an hour away in Tallahassee or Panama City.",
-  "texture": "A real-tradeoff place: coastal and storm exposure rank very high, and insurance friction dominates long-term relocation math."
+  "travelerFit": "Visitors come for the historic district, with 652 historic buildings, the John Gorrie museum, the Florida Seafood Festival in November, boat and kayak trips on the bay, and the beaches of St. George Island and wild St. Vincent Island.",
+  "residentFit": "It suits people who want a small, historic working waterfront with mild winters and water at the door, and who will plan for evacuation, flood insurance and the drive to Tallahassee or Panama City for larger services.",
+  "texture": "The water that softens winter governs everything else here: it makes summer heavy, decided the fate of the oyster trade, and in a hurricane can rise into the streets, as Michael’s surge did in 2018."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Apalachicola",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "City of Apalachicola — municipal context",
+    "label": "Wikipedia — Apalachicola, Florida (airport 1991–2020 normals, records, history, 2020 population)",
     "kind": "other",
-    "url": "https://www.cityofapalachicola.com/"
+    "note": "Station normals quoted from NOAA: annual precipitation about 1,348 mm; January mean minimum 6.9°C; July mean maximum 32.1°C.",
+    "url": "https://en.wikipedia.org/wiki/Apalachicola,_Florida"
+   },
+   {
+    "label": "Wikipedia — Tallahassee, Florida (airport 1991–2020 normals and freeze statistics)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tallahassee,_Florida"
+   },
+   {
+    "label": "NWS Tallahassee — Hurricane Michael, October 10, 2018",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/tae/HurricaneMichael2018"
+   },
+   {
+    "label": "Wikipedia — Hurricane Michael (landfall, Franklin County effects)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Michael"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Florida (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-08/documents/climate-change-fl.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Florida",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/FL300_HS.png"
+   },
+   {
+    "label": "Wikipedia — Apalachicola Bay (bay system, oysters, tri-state water dispute)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Apalachicola_Bay"
+   },
+   {
+    "label": "Wikipedia — Florida v. Georgia (2018; dismissed 2021)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Florida_v._Georgia_(2021)"
+   },
+   {
+    "label": "Wikipedia — Negro Fort",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Negro_Fort"
+   },
+   {
+    "label": "Wikipedia — Prospect Bluff Historic Sites",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prospect_Bluff_Historic_Sites"
+   },
+   {
+    "label": "Wikipedia — John Gorrie",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/John_Gorrie"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — St. Vincent National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/st-vincent"
+   },
+   {
+    "label": "USGS — Native American shell middens along an eroding Apalachicola Bay shoreline",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/media/images/native-american-shell-middens-along-many-coastlines-are-vulnerable-shoreline-erosion"
+   },
+   {
+    "label": "USDA Forest Service — National Forests in Florida, fire management",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r08/florida/fire"
+   },
+   {
+    "label": "Wikipedia — Apalachicola National Forest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Apalachicola_National_Forest"
+   },
+   {
+    "label": "Wikipedia — Nyssa ogeche (Ogeechee tupelo)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nyssa_ogeche"
+   },
+   {
+    "label": "Wikipedia — Apalachicola Province",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Apalachicola_Province"
+   },
+   {
+    "label": "Wikipedia — Florida Seafood Festival",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Florida_Seafood_Festival"
+   },
+   {
+    "label": "Wikipedia — Franklin County, Florida",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Franklin_County,_Florida"
+   },
+   {
+    "label": "Wikipedia — Apalachicola River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Apalachicola_River"
+   },
+   {
+    "label": "Wikipedia — Eastpoint, Florida",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eastpoint,_Florida"
+   },
+   {
+    "label": "Wikipedia — St. George Island, Florida",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/St._George_Island,_Florida"
+   },
+   {
+    "label": "Wikipedia — Carrabelle, Florida",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Carrabelle,_Florida"
+   },
+   {
+    "label": "Wikipedia — Port St. Joe, Florida",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_St._Joe,_Florida"
+   },
+   {
+    "label": "Wikipedia — Mexico Beach, Florida (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexico_Beach,_Florida"
+   },
+   {
+    "label": "Wikipedia — Wewahitchka, Florida (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wewahitchka,_Florida"
+   },
+   {
+    "label": "Wikipedia — Cape St. George Light",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_St._George_Light"
+   },
+   {
+    "label": "Wikipedia — Orman House",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Orman_House"
+   },
+   {
+    "label": "Wikipedia — Apalachicola Historic District",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Apalachicola_Historic_District"
+   },
+   {
+    "label": "Wikipedia — Apalachicola Maritime Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Apalachicola_Maritime_Museum"
+   },
+   {
+    "label": "Wikipedia — John Gorrie Museum State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/John_Gorrie_Museum_State_Park"
+   },
+   {
+    "label": "Wikipedia — Ulee’s Gold",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ulee%27s_Gold"
+   },
+   {
+    "label": "NOAA Tides and Currents — US linear sea level trends (Apalachicola 8728690, 1967–2024; read via search result)",
+    "kind": "noaa",
+    "url": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf"
+   },
+   {
+    "label": "CBS News — Florida wildfire that destroyed 36 homes was sparked by controlled burn (2018; read via search result)",
+    "kind": "other",
+    "url": "https://www.cbsnews.com/news/florida-wildfire-that-destroyed-36-homes-was-sparked-by-controlled-burn-authorities-say-2018-06-27"
+   },
+   {
+    "label": "WFSU — FWC suspends Apalachicola Bay wild oyster harvesting until 2025 (read via search result)",
+    "kind": "other",
+    "url": "https://news.wfsu.org/wfsu-local-news/2020-12-16/fwc-suspends-apalachicola-bay-wild-oyster-harvesting-until-2025"
+   },
+   {
+    "label": "Florida Fish and Wildlife Conservation Commission — Apalachicola Bay oyster season, 31 December 2025 (read via search result)",
+    "kind": "other",
+    "url": "https://myfwc.com/news/all-news/oyster-1231/"
+   },
+   {
+    "label": "UF/IFAS Extension — Satsuma, a new old alternative crop for North Florida (read via search result)",
+    "kind": "academic",
+    "url": "https://nwdistrict.ifas.ufl.edu/phag/2013/02/08/satsuma-a-new-old-alternative-crop-for-north-florida"
+   },
+   {
+    "label": "UF/IFAS Extension Northwest District — figs and blueberries (read via search result)",
+    "kind": "academic",
+    "url": "https://nwdistrict.ifas.ufl.edu/hort/tag/fig"
+   },
+   {
+    "label": "PlantMaps — Apalachicola climate and hardiness zone (read via search result)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/florida/apalachicola/climate-data"
+   },
+   {
+    "label": "USDA NRCS — Leon soil series official description (read via search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LEON.html"
+   },
+   {
+    "label": "Wikimedia Commons — File:Apalachicolastreet1.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Apalachicolastreet1.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the generated record is grid-only, with station validation pending, so its confidence is low. Station comparisons use the 1991–2020 airport normals for Apalachicola and Tallahassee as quoted by Wikipedia, which differ from the grid in period and method: the Apalachicola station’s annual rain is about 1,350 mm against the grid’s 1,530 mm. The bay’s moderating effect is inferred from those two stations, not measured by a local study. The sea-level trend is NOAA’s tide-gauge figure as reported in its trend table. Hazard levels, scores, soil texture, drainage and the pH range are editorial estimates. The sea-level trend, the 2018 Eastpoint fire, the oyster-season details, the UF/IFAS fruit advice and the second hardiness-zone source were confirmed from search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Sea-level rise, stronger hurricanes, warmer summers.",
-   "outlook2100": "Coastal retreat pressure; ecosystem reconfiguration.",
+   "outlook2050": "EPA expects rising temperatures to bring Florida more unpleasantly hot days and fewer freezes, and heavier rainstorms: heavy-rainstorm totals in the Southeast have risen 27% since 1958. At Apalachicola the NOAA tide gauge already shows relative sea level rising about 3 mm a year since 1967.",
+   "outlook2100": "EPA expects seas along the Florida coast to stand about 0.3–1.2 m higher within a century, and hurricane wind speeds and rainfall rates to increase. In the editor’s reading, that would bring more of this low town within reach of ordinary storm tides.",
    "keyShifts": [
     {
      "variable": "Sea level",
-     "direction": "up"
+     "direction": "up",
+     "note": "About 3.1 mm a year at the Apalachicola gauge, 1967–2024; EPA expects about 0.3–1.2 m along the Florida coast within a century."
     },
     {
-     "variable": "Hurricane intensity",
-     "direction": "up"
+     "variable": "Hurricane wind and rain",
+     "direction": "up",
+     "note": "EPA expects hurricane wind speeds and rainfall rates to increase as the climate warms."
+    },
+    {
+     "variable": "Hot days",
+     "direction": "up",
+     "note": "EPA expects more unpleasantly hot days in Florida and a lower risk of freezes."
+    },
+    {
+     "variable": "River flow into the bay",
+     "direction": "mixed",
+     "note": "Extreme events and shifting seasons may change the river’s flow and sediment load, which set the bay’s salinity and its oysters."
     }
    ],
-   "resilienceNote": "Exposure is the primary vulnerability."
+   "resilienceNote": "Little about the setting insulates the town: the bay that softens winter is also the path of surge. Resilience rests on building elevation, evacuation and a river whose flow is shared with Georgia and Alabama."
   },
   "deepSections": [
    {
     "id": "apalachicola-river-delta-and-gulf-maritime",
     "title": "River, bay and Gulf: why the air stays humid",
     "paragraphs": [
-     "Apalachicola stands where its river enters a shallow bay behind St. George and St. Vincent islands. Water lies on three sides of the town, and the air comes off it in every season. Monthly humidity averages 74–79%, and no month is dry.",
-     "The bay breeze keeps summer afternoons a little cooler in town than in the inland Panhandle. The same water keeps nights warm and damp, near 23°C in summer. The barrier islands face the open Gulf and have more wind and more salt spray. The islands and the town also differ in their storm-surge exposure, so check each separately."
+     "Apalachicola stands where the Apalachicola River, 171 km long and formed where the Chattahoochee and Flint meet at the Georgia line, enters a bay system of about 540 km². Four barrier islands, St. Vincent, Cape St. George, St. George and Dog, separate it from the Gulf. River and bay meet at the town’s edge, and the grid record shows monthly humidity of 74–79%, with no dry month.",
+     "The water seems to change the nights more than the days. In the 1991–2020 airport normals, Apalachicola’s July afternoons average 32.1°C and Tallahassee’s 33.4°C; January nights average 6.9°C against 4.7°C, and Tallahassee has about 35 freezing nights a year, where the grid record gives Apalachicola frost on about 11. No study was found that measures the bay’s effect directly, so the difference is an inference from two stations."
     ]
    },
    {
     "id": "apalachicola-fisheries-water-and-storm-read",
-    "title": "Oysters, river water and hurricanes",
+    "title": "Oysters, river water and the courts",
     "paragraphs": [
-     "The town grew up on oysters and shrimp. The oyster beds need fresh water from the Apalachicola, Chattahoochee and Flint rivers to keep the bay's salinity down, and when upstream use and drought cut the flow, the fishery suffered. The bay's wild oyster harvest collapsed in 2012 and the state closed it in 2020 to let the reefs recover.",
-     "Hurricanes are the other fact to weigh. Hurricane Michael came ashore about 60 km to the west in 2018 as a Category 5 storm and pushed a surge into the waterfront. Much of the town is only a few metres above the bay. Look at the elevation and flood zone of a specific lot, and get an insurance quote, before relying on the mild averages."
+     "Apalachicola Bay depends on fresh water from the Apalachicola–Chattahoochee–Flint basin, about 50,500 km² reaching into Georgia and Alabama. Oyster reefs need that inflow to hold the bay’s salinity in balance, and the bay once supplied about 90% of Florida’s oysters and 10% of the national catch. Droughts in 2011 and 2012 lowered the rivers, raised salinity and helped bring the fishery to collapse.",
+     "Florida sued Georgia in 2013 for a larger share of the water. The Supreme Court sent the case back in 2018 and dismissed it in April 2021. Meanwhile the state wildlife commission suspended wild oyster harvest in the bay from 1 August 2020 through 2025. It reopened for a short season from 1 January to 28 February 2026, the first harvest since 2020, with commercial harvest limited to holders of an Apalachicola Bay endorsement and bag limits set reef by reef."
+    ]
+   },
+   {
+    "id": "apalachicola-hurricanes-surge-low-ground",
+    "title": "Hurricanes, surge and low ground",
+    "paragraphs": [
+     "On 10 October 2018 Hurricane Michael came ashore at Mexico Beach, about 48 km west-northwest of Apalachicola, as a Category 5 storm with sustained winds near 260 km/h, the most intense landfall on record for the Panhandle. A surge about 2.7–4.3 m high swept the coast between Tyndall Air Force Base and Port St. Joe, and the Weather Service’s Tallahassee office issued its first-ever Extreme Wind Warning, covering southwestern Franklin County.",
+     "In Apalachicola the surge flooded downtown, although most buildings came through with minor damage; fallen trees and seawater cut US 98 and isolated the town, and the airport anemometer recorded gusts of about 145 km/h before it was blown away. Sections of St. George Island were deeply inundated. For anyone buying, the lesson is lot by lot: elevation, flood zone and insurance matter more than the mild averages."
     ]
    }
   ]
  },
  "history": {
-  "why": "Apalachicola sits where a great alluvial river meets a shallow, marsh-fringed bay: sea breezes knock a few degrees off Gulf heat, while the estuary — not the beach — sets humidity, smell, and storm surge. Bay moderation and river-delta air buffer both extreme heat and cold relative to the interior panhandle. It is maritime Florida without the resort geometry. The town is a working waterfront first. A single Gulf hurricane can still rearrange the whole ledger, which Hurricane Michael already demonstrated next door.",
-  "immersive": "Apalachicola sits where the Apalachicola River meets its eponymous bay — one of the most productive estuaries on the Gulf. The climate is subtropical but the marine moderation and onshore breezes keep summer afternoons below the Deep-South interior inferno. Oyster reefs, tupelo-honey swamps, and pine flatwoods together paint a distinctly regional picture. Humidity is the medium; the bay, not a resort beach, sets the smell and the surge line. A single Gulf hurricane can still rearrange the ledger, as Hurricane Michael already showed next door at Mexico Beach. The town remains a working waterfront first: oysters, shrimp, and a slower main street on a river that Georgia dams still argue over. St. Vincent and St. George islands are the storm buffers and the real-estate temptation.",
-  "seasons": {
-   "winter": "Soft and changeable — afternoons near 19°C, nights near 7°C, and cold fronts that sweep through every few days with a day of rain and a hard north wind that drains the bay down to its oyster bars. Behind them come bright, cool, bugless days; frost is rare but not unknown. Winter has always been the working season on the water.",
-   "summer": "Hot, heavy, and thundery — afternoons near 33°C, nights that barely dip below 23°C, and humidity you can wear. Sea breezes off the Gulf grow into towering afternoon storms most days, so summer rain runs to well over 500 mm and the early morning is the time to be on the water. Hurricane season runs right through it."
-  },
-  "travelerFit": "Visitors come for oysters shucked on the dock, empty barrier-island beaches on St. George and St. Vincent, kayaking the estuary, and an old cotton port that still moves at the pace of the tide.",
-  "contrasts": [
-   {
-    "label": "Tallahassee (≈110 km NE, inland)",
-    "note": "Away from the Gulf, summer afternoons run hotter and winter nights noticeably colder, with far more frost — the bay breeze that softens Apalachicola never reaches it."
-   },
-   {
-    "label": "St. George Island (across the bay)",
-    "note": "The barrier island takes the full Gulf breeze, runs a touch cooler on summer afternoons, and is first in line when a hurricane's surge comes ashore."
-   }
-  ],
+  "why": "Apalachicola feels different because it is surrounded by shallow water. The town sits at the mouth of a large river, on a bay closed off by barrier islands, and that water keeps the air humid all year and winter nights milder than inland: the airport’s January nights average about 7°C, about two degrees warmer than Tallahassee’s. The same position shaped its history. Steamboats brought cotton down the river to ships here, and the bay later fed an oyster industry that depended on the river’s fresh water. It also exposes the town to the Gulf: a hurricane surge can reach downtown streets, as Michael’s did in 2018.",
   "history": [
-   "In the 1840s an Apalachicola doctor named John Gorrie, trying to cool his feverish yellow-fever patients in the stifling Gulf summer, built a machine that compressed air, let it expand and froze water into ice. He patented the first mechanical ice machine in 1851 and died a few years later, ridiculed and broke, never knowing that he had invented the principle behind refrigeration and air conditioning — the technology that would make the modern American South livable. His museum stands a few blocks from the waterfront, in a town that still knows exactly what he was up against.",
-   "Gorrie's Apalachicola was a boomtown. Cotton from the plantations of Georgia and Alabama floated down the Chattahoochee and Apalachicola rivers on steamboats and was loaded onto ocean ships here, and by the 1830s and 1840s the town was one of the largest cotton ports on the Gulf, lined with brick warehouses whose walls still stand. The river had a darker history too. In 1816, upstream at Prospect Bluff, an American gunboat's red-hot cannonball struck the magazine of a fort held by some three hundred formerly enslaved people and their Choctaw allies, killing most of them in a single explosion — the bloodiest single shot in American military history.",
-   "The railroads bypassed the town after the Civil War, and Apalachicola turned to the bay. Sponge divers, lumber schooners and, above all, oyster tongers kept it alive; by the late twentieth century the bay produced most of Florida's oysters and a sizeable share of the nation's. Then the reefs failed. Drought, low river flows held back by upstream dams in Georgia, and disease brought the harvest to collapse in the 2010s, and the state closed the wild fishery entirely in 2020. Florida's long lawsuit against Georgia over the river's water reached the Supreme Court and was lost in 2021, and Hurricane Michael's Category 5 landfall at nearby Mexico Beach in 2018 showed what the Gulf can do."
+   "Shell middens on the bay shore record Native American use of the estuary long before Europeans arrived; the USGS notes that erosion is now scattering some of them into the bay. The town takes its name from the Apalachicola, a province of towns on the lower Chattahoochee whose name combines Hitchiti words read as “people on the other side”. Spanish Florida built missions among the Apalachee to the northeast and the Chatot to the north, but none on the lower river. A British trading post, Cottonton, stood at the river mouth from 1763 to 1783, and the town was incorporated as West Point in 1828 and as Apalachicola in 1831.",
+   "Cotton made the town. Scheduled steamboats ran up the Apalachicola, Chattahoochee and Flint to Columbus and Albany, Georgia, and before railroads reached the region in the later nineteenth century Apalachicola was the third-busiest port on the Gulf, after New Orleans and Mobile. In 1837 a local newspaper boasted of about 610 m of continuous three-storey brick stores along the waterfront. Here the physician John Gorrie, trying to cool fever patients, first made ice mechanically in 1844 and was granted a patent for an ice machine in 1851.",
+   "The steamboat-era port did not last, and Franklin County came to live on commercial timber and fishing. The bay supplied about 90% of Florida’s oysters until drought and low river flow brought the fishery down in the 2010s and the state closed it in 2020. The city had 2,341 people (2020); its historic district, listed on the National Register in 1980, contains 652 historic buildings, and shrimpers and recreational anglers still work from the waterfront."
   ],
-  "deepTitle": "Ice, cotton, oysters",
+  "deepTitle": "Forts, ice, oysters",
   "deep": [
-   "The fort at Prospect Bluff was built by the British during the War of 1812 and left to the Black people and Native allies who had fought with them. To slaveholders in Georgia it was an intolerable beacon of freedom — runaways knew where to go — and General Andrew Jackson ordered it destroyed. After the explosion on 27 July 1816, survivors were returned to slavery. The site, later known as Fort Gadsden, is now marked in the Apalachicola National Forest.",
-   "Gorrie was a physician, postmaster and mayor of Apalachicola who believed, like many in his time, that tropical fevers came from bad air. His machine cooled hospital rooms by blowing air over buckets of ice, and he imagined a future of artificial cold for every home. Investors were scarce and newspapers in the North mocked a crank who thought he could make ice better than God. Florida later chose Gorrie as one of its two statues in the US Capitol, where he has stood since 1914.",
-   "Apalachicola's oysters grew in a rare balance of salt water from the Gulf and fresh water from one of the largest rivers in the Southeast. When too little river water arrived — in droughts, and as Atlanta's growing thirst drew down the reservoirs upstream — the bay grew salty, predators and disease moved in, and the reefs died. Watermen who had tonged oysters from small boats for generations lost their livelihood. Restoration crews are now rebuilding reefs with shell and limestone in the hope of reopening the fishery.",
-   "The river swamps above town produce one of the world's most prized honeys. White tupelo trees bloom for a few weeks each spring, and beekeepers move their hives onto platforms and barges along the river to catch the flow; pure tupelo honey is so high in fructose that it barely crystallises. The 1997 film Ulee's Gold, starring Peter Fonda as a tupelo beekeeper, was set in these swamps and made the trade briefly famous."
+   "About 23 km up the river, at Prospect Bluff, the British built a post in 1814 during the War of 1812 and recruited escaped slaves as Colonial Marines and armed Creek and Seminole allies. After most British forces left in 1815, about 330 people, most of them maroons, held the fort under the British flag. On 27 July 1816 a US force sent on Andrew Jackson’s order attacked; a heated cannonball struck the powder magazine, and the explosion left 334 killed, wounded or captured, women and children among them.",
+   "The commander, Garçon, and a Choctaw chief were among the few survivors; Garçon was executed, and the chief was handed to the Creek allies of the US. Black survivors were returned to slavery, while others from the maroon community moved east to the Suwannee valley, south to Tampa Bay and as far as the Bahamas. The US Army built Fort Gadsden inside the old walls in 1818, and the ruins of both forts became a National Historic Landmark in 1972.",
+   "Gorrie came to Apalachicola in 1833 and served as resident physician at two hospitals, as a council member and as postmaster. Like many of his time he believed fevers came from bad air, and he cooled sickrooms with ice in a basin hung from the ceiling, ice that had to come by boat from northern lakes. He died in 1855. Florida gave his statue to the National Statuary Hall Collection in 1914, and the John Gorrie Bridge carries US 98 across the bay.",
+   "Upriver, the swamps grow Ogeechee tupelo, a tree that flowers from March to May; thousands of hectares of it have been planted in bee farms along the lower Apalachicola River, and its nectar makes tupelo honey. The 1997 film Ulee’s Gold, which won Peter Fonda a Golden Globe, cast him as a tupelo beekeeper in Wewahitchka, a town about 49 km north-northwest. The protected bay region holds what is described as the largest natural stand of tupelo trees in the world."
   ]
  },
  "hero": {
   "file": "Apalachicolastreet1.jpg",
-  "alt": "Brick storefronts and the Dixie Theatre on a downtown street in Apalachicola, Florida"
+  "alt": "A street in Apalachicola, Florida, with the Dixie Theatre, photographed in July 2008"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons about 32–33°C, nights about 23°C; about 570 mm June–August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Summer mean high 32.5 °C, mean low 22.9 °C, precipitation 572.5 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons near 19°C, nights near 7°C; frost on about 11 nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Winter mean high 19.3 °C, mean low 7.1 °C; frostDays 10.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Monthly humidity 74–79%",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "humidityPct ranges 74.3 (March) to 79.3 (August)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "January about 18°C by day and 6°C by night; April and May about 75 mm and 63 mm; September about 209 mm; November about 23°C and 10°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high 18.1, low 5.8; Apr 75.3 mm, May 62.6 mm; Sep 208.6 mm; Nov high 23.1, low 10.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 8 days a year above 35°C and about 133 nights above 20°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 8; nightsAbove20C 132.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Wettest five days of an average year about 190 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Wettest five-day total of an average year: 191.1 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Local dry spells reach about a month",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Longest dry spell of an average year: 31.4 days",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 296 frost-free days; May the driest month at about 63 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 296; May precipitation 62.6 mm, lowest of the year",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Mobile grid record about 1,720 mm of rain and frost on about 18 nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "mobile-al datasheet: annual precipitation 1719.3 mm, frostDays 17.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola,_Florida",
+    "quote": "The climate of Apalachicola is humid subtropical (Köppen Cfa), with short, mild winters and hot, humid summers.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Airport 1991–2020: January mean minimum 6.9°C, mean annual minimum −3.6°C, July mean maximum 32.1°C, annual precipitation about 1,348 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola,_Florida",
+    "quote": "Mean daily minimum °F (°C) 44.4 (6.9) … Mean minimum … 25.6 (−3.6) … Mean daily maximum Jul 89.7 (32.1) … 53.08 (1,348)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Record high 39°C on 15 August 1995; record low −13°C on 21 January 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola,_Florida",
+    "quote": "hottest temperature ever recorded in the city was 103 °F (39 °C) on August 15, 1995 … coldest … 9 °F (−13 °C) on January 21, 1985",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 2,341 (2020); county seat of Franklin County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola,_Florida",
+    "quote": "a city and the county seat of Franklin County … The population was 2,341 at the 2020 US census.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Panama City 95 km by road; Tallahassee 121 km by road via US 98 and US 319",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola,_Florida",
+    "quote": "U.S. 98 … northwest 59 miles (95 km) to Panama City. Tallahassee … is 75 miles (121 km) to the northeast via U.S. 98 and U.S. 319.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Province name from Hitchiti words meaning “people on the other side”; no Spanish missions on lower river; Cottonton 1763–1783; West Point 1828; Apalachicola 1831",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola,_Florida",
+    "quote": "A British trading post called “Cottonton” was founded at this site … incorporated as the “Town of West Point” … renamed … in 1831",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Third-busiest Gulf port; steamboats to Columbus and Albany; 1837 boast of 610 m of three-storey brick stores",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola,_Florida",
+    "quote": "Apalachicola was the third-busiest port on the Gulf of Mexico (behind New Orleans and Mobile)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Dixie Theatre]",
+    "claim": "Built 1912, renovated from 1996, professional Equity theatre and live performance venue",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola,_Florida",
+    "quote": "a professional Equity theater which is also a live performance venue. Built in 1912, the theatre was fully renovated beginning in 1996.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Shrimpers and recreational fishing still work from the waterfront",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola,_Florida",
+    "quote": "still the home port for a variety of seafood workers, including recreational fishing and shrimpers",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Published town elevation (GNIS via infobox) 16 ft, about 4.9 m; stored 3 m kept by owner decision",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola,_Florida",
+    "quote": "Elevation[9] 16 ft (4.9 m) … GNIS ID 2403102",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Bay system about 540 km² closed off by St. Vincent, Cape St. George, St. George and Dog islands",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola_Bay",
+    "quote": "covering an area of about 208 square miles (540 km2). Four islands, St. Vincent Island … Cape St. George Island and St. George Island … and Dog Island",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Bay supplied 90% of Florida’s oysters and 10% of the US catch; reefs depend on salinity",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola_Bay",
+    "quote": "consist of 90% of Florida’s annual oyster consumption and 10% of the oyster catch across the United States",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Largest natural stand of tupelo trees in the world",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola_Bay",
+    "quote": "includes the largest natural stand of tupelo trees in the world",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "River 171 km long, formed at the Florida–Georgia line by the Flint and Chattahoochee; ACF basin about 50,500 km²",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola_River",
+    "quote": "approximately 106 miles (171 km) long … drains an area of approximately 19,500 square miles (50,500 km2)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Droughts in 2011 and 2012 lowered the rivers, raised salinity and collapsed the oyster industry",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Florida_v._Georgia_(2021)",
+    "quote": "In 2011 and 2012, droughts … led to lower water levels in the ACF rivers, increasing the salinity … and caused a collapse of Florida’s oyster industry.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Florida sued in 2013; remanded 2018; dismissed April 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Florida_v._Georgia_(2021)",
+    "quote": "In 2013, Florida filed a motion for leave … remanded … Decided April 1, 2021",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "FWC suspended wild oyster harvest from 1 August 2020 through 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://news.wfsu.org/wfsu-local-news/2020-12-16/fwc-suspends-apalachicola-bay-wild-oyster-harvesting-until-2025",
+    "quote": "suspend all harvest of wild oysters through an Executive Order effective Aug. 1, 2020 … through Dec. 31, 2025",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Bay reopened 1 January–28 February 2026, first harvest since 2020, commercial harvest limited to Apalachicola Bay endorsement holders",
+    "verdict": "supported",
+    "sourceUrl": "https://myfwc.com/news/all-news/oyster-1231/",
+    "quote": "reopens for recreational and commercial oyster harvesting Jan. 1 – Feb. 28 … first harvest opportunity since 2020",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Gorrie first made ice mechanically in 1844; patent granted 1851",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/John_Gorrie",
+    "quote": "He first mechanically produced ice in 1844. … On May 6, 1851, Gorrie was granted Patent No. 8080 for a machine to make ice.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Gorrie came in 1833; physician at two hospitals, council member, postmaster; ice basin from ceiling; ice by boat from northern lakes; died 1855; statue 1914; John Gorrie Bridge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/John_Gorrie",
+    "quote": "In 1833, he moved to Apalachicola … resident physician at two hospitals … council member, postmaster",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[John Gorrie Museum State Park]",
+    "claim": "Grave and monument in Gorrie Square",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/John_Gorrie",
+    "quote": "Gorrie Square is named in his honor. The square contains his grave site, a monument, and the John Gorrie State Museum.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[John Gorrie Museum State Park]",
+    "claim": "A block off US 98; exhibits on Apalachicola; three-quarter-scale replica of the ice machine",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/John_Gorrie_Museum_State_Park",
+    "quote": "located in Apalachicola, a block off U.S. 98 … A three-quarter-scale replica of his ice-making machine is on display.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "British post 1814; about 330 people; hot shot into magazine 27 July 1816; 334 killed, wounded and captured",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Negro_Fort",
+    "quote": "Negro Fort was occupied by about 330 people at the time of the battle. At least 200 were maroons",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Garçon executed, Choctaw chief handed to the Creeks; survivors re-enslaved or moved to Suwannee, Tampa Bay and the Bahamas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Negro_Fort",
+    "quote": "Garçon was executed by firing squad … the Choctaw Chief was handed over to the Creeks",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Prospect Bluff Historic Sites]",
+    "claim": "Ruins of two forts; Fort Gadsden built 1818 within the old walls; NHL 1972",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prospect_Bluff_Historic_Sites",
+    "quote": "The site contains the ruins of two forts. Fort Gadsden was built in 1818 within the former walls of the former Negro Fort.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Prospect Bluff Historic Sites]",
+    "claim": "About 23 km north of town (straight line)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prospect_Bluff_Historic_Sites",
+    "quote": "coordinates 29.933, −85.017; computed 23.2 km at 352° from the place’s coordinates",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Michael landfall at Mexico Beach as Category 5, 260 km/h, most intense Panhandle landfall; surge 2.7–4.3 m between Tyndall AFB and Port St. Joe",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Michael",
+    "quote": "maximum sustained winds were estimated to be 160 mph (260 km/h) … the most intense hurricane landfall on record for the Florida Panhandle",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Surge flooded downtown with generally minor damage; US 98 cut; airport anemometer gusts about 145 km/h before blown away; St. George Island deeply inundated",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Michael",
+    "quote": "While Michael’s storm surge flooded downtown Apalachicola, the city’s buildings weathered the storm with generally minor damage.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Mexico Beach about 48 km west-northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mexico_Beach,_Florida",
+    "quote": "29.93972°N 85.41583°W; computed 47.9 km at 300°",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "NWS Tallahassee issued its first-ever Extreme Wind Warning covering southwestern Franklin County",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/tae/HurricaneMichael2018",
+    "quote": "the NWS office in Tallahassee issued its first ever Extreme Wind Warning … encompassed the entirety of Gulf County, Southern Bay County, and Southwestern Franklin County",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Tallahassee 1991–2020: January mean minimum 4.7°C, July mean maximum 33.4°C, coldest night of a typical year −6.6°C, 34.6 freezing nights",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tallahassee,_Florida",
+    "quote": "There is an average of 34.6 nights with a minimum at or below freezing",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Summer storms form along the afternoon Gulf sea breeze",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tallahassee,_Florida",
+    "quote": "brief intense showers and thunderstorms that form along the afternoon sea breeze from the Gulf of Mexico",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Tallahassee about 105 km northeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tallahassee,_Florida",
+    "quote": "30.44194°N 84.28194°W; computed 104.5 km at 40°",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Franklin County 12,451 (2020), third-least populous, median age 50.7",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Franklin_County,_Florida",
+    "quote": "As of the 2020 census, the population was 12,451, making it the third-least populous county in Florida.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Franklin County has lived on commercial timber and fishing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Franklin_County,_Florida",
+    "quote": "has been home to commercial timber and fishing industry",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Florida Seafood Festival]",
+    "claim": "First weekend of November, Battery Park, about 25,000 attend, established 1964, oldest seafood festival in the state; parade, blue crab races, oyster contests",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Florida_Seafood_Festival",
+    "quote": "held in Apalachicola, Florida on the first weekend of November. The event is held in Battery Park, and around 25,000 people attend",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Ogeechee tupelo flowers March to May; planted in bee farms along the lower river; nectar makes tupelo honey",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nyssa_ogeche",
+    "quote": "Thousands of hectares of Ogeechee tupelo have been planted in bee farms along the lower Apalachicola River",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "St. George Island about 12 km southeast; state park on the eastern 14 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._George_Island,_Florida",
+    "quote": "St. George Island State Park occupies the eastern nine miles (14 km) of the island.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "990 (2020); 45 km long; 6.4 km bridge from Eastpoint; state park, public strip, beach homes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._George_Island,_Florida",
+    "quote": "St. George is a barrier island 28 miles (45 km) long … connected to the mainland at Eastpoint … by the 4-mile (6.4 km) long St. George Island Bridge",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Eastpoint 2,614 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastpoint,_Florida",
+    "quote": "The population was 2,614 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "John Gorrie Bridge connects Apalachicola with Eastpoint",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola,_Florida",
+    "quote": "the John Gorrie Memorial Bridge carries U.S. 98 across Apalachicola Bay to Eastpoint",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "June 2018 prescribed burn escaped at Eastpoint, about 820 acres (about 330 ha), 36 homes destroyed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cbsnews.com/news/florida-wildfire-that-destroyed-36-homes-was-sparked-by-controlled-burn-authorities-say-2018-06-27",
+    "quote": "Florida wildfire that destroyed 36 homes was sparked by controlled burn … burned some 820 acres",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Carrabelle 2,606 (2020); mouth of Carrabelle River; 35 km by road; Camp Gordon Johnston 1942–1946",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Carrabelle,_Florida",
+    "quote": "In 1942, Camp Gordon Johnston was opened for the purpose of training amphibious soldiers … closed in 1946.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Port St. Joe 3,357 (2020); Gulf County seat; 37 km by road; St. Joseph convention 1838–39",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_St._Joe,_Florida",
+    "quote": "US 98 leads … southeast 23 miles (37 km) to Apalachicola … between December 3, 1838 and January 11, 1839",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Cape St. George Light]",
+    "claim": "23 m brick lighthouse fell October 2005; rebuilt in a county park in the middle of the island, completed 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cape_St._George_Light",
+    "quote": "rebuilt the lighthouse in a county park in the middle of St. George Island … In April 2008, the restored lantern room was placed on top.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Orman House Historic State Park]",
+    "claim": "Built 1838; state park at 177 Fifth Street",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Orman_House",
+    "quote": "The Orman House (built in 1838) is a Florida State Park … The Orman house’s address is 177 5th Street.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Historic district listed 1980 with 652 historic buildings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola_Historic_District",
+    "quote": "contains 652 historic buildings. On November 21, 1980, it was added to the U.S. National Register of Historic Places.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Apalachicola Maritime Museum]",
+    "claim": "Boat tours, eco-tours, kayaking, sunset cruises, sailing, barrier-island trips",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola_Maritime_Museum",
+    "quote": "offers historical and recreational boat tours, eco-tours, kayaking, sunset cruises, sailing, and visits to the area’s barrier islands",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Ulee’s Gold (1997): Peter Fonda won a Golden Globe as a beekeeper in Wewahitchka",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ulee%27s_Gold",
+    "quote": "Ulee Jackson is a widower beekeeper in Wewahitchka, Florida. … Fonda won a Golden Globe Award for his performance",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Wewahitchka about 49 km north-northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wewahitchka,_Florida",
+    "quote": "30.12556°N 85.19222°W; computed 48.7 km at 336°",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "National forest sandy soils support longleaf pine sandhills and pine flatwoods",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola_National_Forest",
+    "quote": "Areas of the national forest with dry, sandy soils support Florida longleaf pine sandhills and east Gulf coastal plain near-coast pine flatwoods.",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Leon series is very deep, poorly drained sand",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LEON.html",
+    "quote": "The Leon series consists of very deep, very poorly and poorly drained … soils",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Apalachicola Province towns on the lower Chattahoochee, Hitchiti-speaking",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola_Province",
+    "quote": "a group or association of towns located along the lower part of the Chattahoochee River",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Native American shell middens on an eroding Apalachicola Bay shoreline",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/media/images/native-american-shell-middens-along-many-coastlines-are-vulnerable-shoreline-erosion",
+    "quote": "shell midden that is located along an actively eroding shoreline in Apalachicola Bay",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[St. Vincent National Wildlife Refuge]",
+    "claim": "12,300-acre (about 5,000 ha) island reached only by boat; no facilities or water; sambar deer; red wolves breed; closed during hunts and burns",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/st-vincent",
+    "quote": "a 12,300 acre undeveloped … barrier island accessible only by boat … The refuge is open every day except during hunts or prescribed burns.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Prescribed fire one of the Forest Service’s most important tools in Florida",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r08/florida/fire",
+    "quote": "Here in Florida, one of our most important tools to prevent wildland fires and promote forest restoration is prescribed fire.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "EPA: Florida sea level likely to rise one to four feet (about 0.3–1.2 m) in the next century; hurricane wind and rain rates to increase",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-08/documents/climate-change-fl.pdf",
+    "quote": "sea level along the Florida coast is likely to rise one to four feet in the next century",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Heavy-rainstorm precipitation in the Southeast up 27% since 1958; more hot days, fewer freezes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-08/documents/climate-change-fl.pdf",
+    "quote": "Since 1958, the amount of precipitation during heavy rainstorms has increased by 27 percent in the Southeast",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Apalachicola gauge relative sea level trend about 3.1 mm a year, 1967–2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf",
+    "quote": "Apalachicola … 1967 to 2024 … 3.08 mm per year … ±0.55 mm/year",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "USDA 2023 zone 9b (coastal colour band at the river mouth)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/FL300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Florida: the 9b band (−3.9 to −1.1 °C) covers the Franklin County shore at Apalachicola",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Second source: Apalachicola in zone 9b",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/florida/apalachicola/climate-data",
+    "quote": "Apalachicola is located in USDA Plant Hardiness Zone 9b",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "Satsuma the most cold-hardy commercial citrus and nearly all new Panhandle plantings; trifoliate orange rootstock",
+    "verdict": "supported",
+    "sourceUrl": "https://nwdistrict.ifas.ufl.edu/phag/2013/02/08/satsuma-a-new-old-alternative-crop-for-north-florida",
+    "quote": "Satsumas are the most cold-hardy commercial citrus … trifoliate orange is the most commonly used",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "Rabbiteye blueberries recommended north of Ocala; figs well adapted to northwest Florida",
+    "verdict": "supported",
+    "sourceUrl": "https://nwdistrict.ifas.ufl.edu/hort/tag/fig",
+    "quote": "Rabbiteye blueberries are recommended for areas north of Ocala … figs … a great fruit for northwest Florida",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Public-domain photo; description “A street in Apalachicola showing the Dixie Theatre”, dated 27 July 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apalachicolastreet1.jpg",
+    "quote": "A street in Apalachicola showing the Dixie Theatre, Apalachicola, Florida, USA … release this work into the public domain",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "Water lies on three sides, and the air rarely dries out",
+    "now": "River and bay meet at the edge of town, and the air rarely dries out",
+    "why": "“Water on three sides” is not stated by any source; the town page says only that it lies on the bay at the river mouth."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Leon … is a deep sand described as extremely to slightly acid",
+    "now": "Leon … is a very deep, poorly drained sand",
+    "why": "The Leon reaction range could not be confirmed; the official series description (via search) gives very deep, poorly drained sand. pH stays an editor’s estimate."
+   },
+   {
+    "field": "place.growability.growsWell[1]",
+    "was": "Citrus grafted onto cold-hardy rootstocks such as trifoliate or sour orange, as UF/IFAS advises",
+    "now": "Citrus grafted onto cold-hardy trifoliate orange rootstock, which UF/IFAS most often recommends here",
+    "why": "UF/IFAS sources name trifoliate orange (and trifoliate hybrids); sour orange as a cold-hardy rootstock was not found."
+   },
+   {
+    "field": "place.growability.growsWell[2]",
+    "was": "Rabbiteye blueberries, grown in Panhandle home gardens",
+    "now": "Rabbiteye blueberries, which UF/IFAS recommends for areas north of Ocala, the Panhandle included",
+    "why": "Source says rabbiteye is recommended north of Ocala; restated to match."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "and recommends cold-hardy rootstocks such as trifoliate orange",
+    "now": "and most often recommends trifoliate orange rootstock",
+    "why": "Matched to UF/IFAS wording."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "was": "salt water on three sides",
+    "now": "salt water at the edge of town",
+    "why": "“Three sides” unsupported."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "About 317 km west-northwest",
+    "now": "About 313 km west-northwest",
+    "why": "Straight-line distance between the two places’ coordinates is 313 km at 291°."
+   },
+   {
+    "field": "place.settlementsWithinZone[4].note",
+    "was": "Gulf County seat, 37 km by road west on US 98; site of Florida’s 1838 constitutional convention.",
+    "now": "Gulf County seat, 37 km by road northwest along US 98; it grew near the site of St. Joseph, where Florida’s constitutional convention met in 1838–39.",
+    "why": "The town page gives US 98 running southeast to Apalachicola, so Port St. Joe lies northwest by road; the convention met at the older town of St. Joseph, December 1838 to January 1839, and Port St. Joe was founded near it after 1909."
+   },
+   {
+    "field": "place.thingsToDo[Florida Seafood Festival]",
+    "was": "held in Battery Park since 1964",
+    "now": "established in 1964 and held in Battery Park",
+    "why": "Source dates the festival’s founding to 1964 but does not say it has always been held in Battery Park."
+   },
+   {
+    "field": "place.thingsToDo[Cape St. George Light]",
+    "was": "volunteers rebuilt it with salvaged bricks … finishing in 2008",
+    "now": "island volunteers led its reconstruction … lining the tower with salvaged bricks",
+    "why": "Source: volunteers formed the association and cleaned the bricks, local contractors built it, and salvaged bricks line the interior."
+   },
+   {
+    "field": "place.thingsToDo[Orman House]",
+    "was": " in the historic district",
+    "now": "",
+    "why": "No source places the address inside the historic district boundary."
+   },
+   {
+    "field": "place.thingsToDo[Dixie Theatre]",
+    "was": "a professional Equity theatre and live music venue downtown",
+    "now": "a professional Equity theatre and live performance venue",
+    "why": "Source says “live performance venue”; neither “music” nor “downtown” is stated."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Water on three sides keeps the air humid in every month",
+    "now": "River and bay keep the air humid in every month",
+    "why": "“Three sides” unsupported."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "the historic district’s brick and timber streets",
+    "now": "the historic district, with 652 historic buildings",
+    "why": "“Brick and timber streets” is not in any source; the district’s building count is."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "Water lies on three sides of the town",
+    "now": "River and bay meet at the town’s edge",
+    "why": "“Three sides” unsupported."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "set a reef threshold of 400 bags of legal oysters an acre … a short season for endorsed harvesters was set to open on 1 January 2026",
+    "now": "reopened for a short season from 1 January to 28 February 2026 … bag limits set reef by reef",
+    "why": "The 400-bags-an-acre threshold was not found (the 2020 rule as reported used 300 bags per acre); FWC’s release gives the 2026 season dates and reef-by-reef limits."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "the Weather Service issued its first Extreme Wind Warning",
+    "now": "the Weather Service’s Tallahassee office issued its first-ever Extreme Wind Warning",
+    "why": "NWS page: it was the Tallahassee office’s first, not the Weather Service’s first."
+   },
+   {
+    "field": "hero.alt",
+    "was": "The Dixie Theatre on a downtown street in Apalachicola, Florida, photographed in July 2008",
+    "now": "A street in Apalachicola, Florida, with the Dixie Theatre, photographed in July 2008",
+    "why": "The Commons description says “A street in Apalachicola showing the Dixie Theatre”; “downtown” is not stated."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "FWC set a reef threshold of 400 bags of legal oysters an acre (about 990 a hectare) before harvest could reopen",
+    "why": "Not found in FWC releases or reporting; the 2020 rule as reported used 300 bags per acre, and the 2026 season used reef-by-reef bag limits."
+   },
+   {
+    "field": "place.growability.growsWell[1]",
+    "claim": "Sour orange as a UF/IFAS-advised cold-hardy rootstock",
+    "why": "Not found in UF/IFAS Panhandle guidance, which names trifoliate orange and its hybrids."
+   },
+   {
+    "field": "place.thingsToDo[Dixie Theatre]",
+    "claim": "A live music venue downtown",
+    "why": "Source says only “live performance venue”; location “downtown” not stated."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Leon soil described as extremely to slightly acid",
+    "why": "Reaction range could not be read from the series description."
+   }
+  ]
  }
 }

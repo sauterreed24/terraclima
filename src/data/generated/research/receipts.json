@@ -2826,8 +2826,8 @@
     },
     {
       "placeId": "apalachicola-fl",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "apalachicola-fl-src-daymet-v4r1",
@@ -2835,7 +2835,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=29.7258 lon=-84.9852 placeId=apalachicola-fl",
@@ -2848,7 +2848,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for apalachicola-fl",
@@ -2860,7 +2860,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Apalachicola · Florida · 29.7258,-84.9852",
           "geography": "municipality"
         },
@@ -2870,7 +2870,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 29.7258,-84.9852",
           "geography": "point"
         },
@@ -2880,45 +2880,388 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Florida National Risk Index context for apalachicola-fl",
           "geography": "county"
         },
         {
           "id": "apalachicola-fl-src-cite-0",
-          "title": "NOAA — Apalachicola",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
           "id": "apalachicola-fl-src-cite-1",
-          "title": "City of Apalachicola — municipal context",
+          "title": "Wikipedia — Apalachicola, Florida (airport 1991–2020 normals, records, history, 2020 population)",
           "publisher": "OTHER",
-          "url": "https://www.cityofapalachicola.com/",
+          "url": "https://en.wikipedia.org/wiki/Apalachicola,_Florida",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Station normals quoted from NOAA: annual precipitation about 1,348 mm; January mean minimum 6.9°C; July mean maximum 32.1°C.",
           "geography": "region"
         },
         {
-          "id": "apalachicola-fl-src-lived-0",
-          "title": "Franklin County, FL — emergency management",
-          "publisher": "Lived indicator source",
-          "url": "https://www.franklincountyflorida.com/departments/emergency-management/",
+          "id": "apalachicola-fl-src-cite-2",
+          "title": "Wikipedia — Tallahassee, Florida (airport 1991–2020 normals and freeze statistics)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tallahassee,_Florida",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "apalachicola-fl-src-lived-1",
-          "title": "NOAA — Hurricane Michael summary",
-          "publisher": "Lived indicator source",
-          "url": "https://www.ncei.noaa.gov/access/monitoring/monthly-report/hurricane/201810",
+          "id": "apalachicola-fl-src-cite-3",
+          "title": "NWS Tallahassee — Hurricane Michael, October 10, 2018",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/tae/HurricaneMichael2018",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-4",
+          "title": "Wikipedia — Hurricane Michael (landfall, Franklin County effects)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Michael",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-5",
+          "title": "EPA — What Climate Change Means for Florida (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-08/documents/climate-change-fl.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-6",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Florida",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/FL300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-7",
+          "title": "Wikipedia — Apalachicola Bay (bay system, oysters, tri-state water dispute)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Apalachicola_Bay",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-8",
+          "title": "Wikipedia — Florida v. Georgia (2018; dismissed 2021)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Florida_v._Georgia_(2021)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-9",
+          "title": "Wikipedia — Negro Fort",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Negro_Fort",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-10",
+          "title": "Wikipedia — Prospect Bluff Historic Sites",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Prospect_Bluff_Historic_Sites",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-11",
+          "title": "Wikipedia — John Gorrie",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/John_Gorrie",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-12",
+          "title": "U.S. Fish and Wildlife Service — St. Vincent National Wildlife Refuge",
+          "publisher": "OTHER",
+          "url": "https://www.fws.gov/refuge/st-vincent",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-13",
+          "title": "USGS — Native American shell middens along an eroding Apalachicola Bay shoreline",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/media/images/native-american-shell-middens-along-many-coastlines-are-vulnerable-shoreline-erosion",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-14",
+          "title": "USDA Forest Service — National Forests in Florida, fire management",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r08/florida/fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-15",
+          "title": "Wikipedia — Apalachicola National Forest",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Apalachicola_National_Forest",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-16",
+          "title": "Wikipedia — Nyssa ogeche (Ogeechee tupelo)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Nyssa_ogeche",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-17",
+          "title": "Wikipedia — Apalachicola Province",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Apalachicola_Province",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-18",
+          "title": "Wikipedia — Florida Seafood Festival",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Florida_Seafood_Festival",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-19",
+          "title": "Wikipedia — Franklin County, Florida",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Franklin_County,_Florida",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-20",
+          "title": "Wikipedia — Apalachicola River",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Apalachicola_River",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-21",
+          "title": "Wikipedia — Eastpoint, Florida",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Eastpoint,_Florida",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-22",
+          "title": "Wikipedia — St. George Island, Florida",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/St._George_Island,_Florida",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-23",
+          "title": "Wikipedia — Carrabelle, Florida",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Carrabelle,_Florida",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-24",
+          "title": "Wikipedia — Port St. Joe, Florida",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Port_St._Joe,_Florida",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-25",
+          "title": "Wikipedia — Mexico Beach, Florida (coordinates)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mexico_Beach,_Florida",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-26",
+          "title": "Wikipedia — Wewahitchka, Florida (coordinates)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wewahitchka,_Florida",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-27",
+          "title": "Wikipedia — Cape St. George Light",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cape_St._George_Light",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-28",
+          "title": "Wikipedia — Orman House",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Orman_House",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-29",
+          "title": "Wikipedia — Apalachicola Historic District",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Apalachicola_Historic_District",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-30",
+          "title": "Wikipedia — Apalachicola Maritime Museum",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Apalachicola_Maritime_Museum",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-31",
+          "title": "Wikipedia — John Gorrie Museum State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/John_Gorrie_Museum_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-32",
+          "title": "Wikipedia — Ulee’s Gold",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ulee%27s_Gold",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-33",
+          "title": "NOAA Tides and Currents — US linear sea level trends (Apalachicola 8728690, 1967–2024; read via search result)",
+          "publisher": "NOAA",
+          "url": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-34",
+          "title": "CBS News — Florida wildfire that destroyed 36 homes was sparked by controlled burn (2018; read via search result)",
+          "publisher": "OTHER",
+          "url": "https://www.cbsnews.com/news/florida-wildfire-that-destroyed-36-homes-was-sparked-by-controlled-burn-authorities-say-2018-06-27",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-35",
+          "title": "WFSU — FWC suspends Apalachicola Bay wild oyster harvesting until 2025 (read via search result)",
+          "publisher": "OTHER",
+          "url": "https://news.wfsu.org/wfsu-local-news/2020-12-16/fwc-suspends-apalachicola-bay-wild-oyster-harvesting-until-2025",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-36",
+          "title": "Florida Fish and Wildlife Conservation Commission — Apalachicola Bay oyster season, 31 December 2025 (read via search result)",
+          "publisher": "OTHER",
+          "url": "https://myfwc.com/news/all-news/oyster-1231/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-37",
+          "title": "UF/IFAS Extension — Satsuma, a new old alternative crop for North Florida (read via search result)",
+          "publisher": "ACADEMIC",
+          "url": "https://nwdistrict.ifas.ufl.edu/phag/2013/02/08/satsuma-a-new-old-alternative-crop-for-north-florida",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-38",
+          "title": "UF/IFAS Extension Northwest District — figs and blueberries (read via search result)",
+          "publisher": "ACADEMIC",
+          "url": "https://nwdistrict.ifas.ufl.edu/hort/tag/fig",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-39",
+          "title": "PlantMaps — Apalachicola climate and hardiness zone (read via search result)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/florida/apalachicola/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-40",
+          "title": "USDA NRCS — Leon soil series official description (read via search result)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LEON.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "apalachicola-fl-src-cite-41",
+          "title": "Wikimedia Commons — File:Apalachicolastreet1.jpg (hero photo)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Apalachicolastreet1.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -2937,7 +3280,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -2952,7 +3295,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -2971,7 +3314,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -2984,7 +3327,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -3000,7 +3343,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "apalachicola-fl-claim-risks",
@@ -3020,7 +3363,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "apalachicola-fl-claim-lived",
@@ -3030,13 +3373,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "apalachicola-fl-src-gnis-or-census",
-            "apalachicola-fl-src-lived-0",
-            "apalachicola-fl-src-lived-1"
+            "apalachicola-fl-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -3054,7 +3395,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -3064,13 +3405,11 @@
           ],
           "sourceIds": [
             "apalachicola-fl-src-gnis-or-census",
-            "apalachicola-fl-src-daymet-v4r1",
-            "apalachicola-fl-src-lived-0",
-            "apalachicola-fl-src-lived-1"
+            "apalachicola-fl-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -3080,13 +3419,11 @@
           ],
           "sourceIds": [
             "apalachicola-fl-src-gnis-or-census",
-            "apalachicola-fl-src-daymet-v4r1",
-            "apalachicola-fl-src-lived-0",
-            "apalachicola-fl-src-lived-1"
+            "apalachicola-fl-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -3096,13 +3433,11 @@
           ],
           "sourceIds": [
             "apalachicola-fl-src-gnis-or-census",
-            "apalachicola-fl-src-daymet-v4r1",
-            "apalachicola-fl-src-lived-0",
-            "apalachicola-fl-src-lived-1"
+            "apalachicola-fl-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -3112,13 +3447,11 @@
           ],
           "sourceIds": [
             "apalachicola-fl-src-gnis-or-census",
-            "apalachicola-fl-src-daymet-v4r1",
-            "apalachicola-fl-src-lived-0",
-            "apalachicola-fl-src-lived-1"
+            "apalachicola-fl-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -3128,13 +3461,11 @@
           ],
           "sourceIds": [
             "apalachicola-fl-src-gnis-or-census",
-            "apalachicola-fl-src-daymet-v4r1",
-            "apalachicola-fl-src-lived-0",
-            "apalachicola-fl-src-lived-1"
+            "apalachicola-fl-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -3144,13 +3475,11 @@
           ],
           "sourceIds": [
             "apalachicola-fl-src-gnis-or-census",
-            "apalachicola-fl-src-daymet-v4r1",
-            "apalachicola-fl-src-lived-0",
-            "apalachicola-fl-src-lived-1"
+            "apalachicola-fl-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -3160,13 +3489,11 @@
           ],
           "sourceIds": [
             "apalachicola-fl-src-gnis-or-census",
-            "apalachicola-fl-src-daymet-v4r1",
-            "apalachicola-fl-src-lived-0",
-            "apalachicola-fl-src-lived-1"
+            "apalachicola-fl-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -3176,13 +3503,11 @@
           ],
           "sourceIds": [
             "apalachicola-fl-src-gnis-or-census",
-            "apalachicola-fl-src-daymet-v4r1",
-            "apalachicola-fl-src-lived-0",
-            "apalachicola-fl-src-lived-1"
+            "apalachicola-fl-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -3192,13 +3517,11 @@
           ],
           "sourceIds": [
             "apalachicola-fl-src-gnis-or-census",
-            "apalachicola-fl-src-daymet-v4r1",
-            "apalachicola-fl-src-lived-0",
-            "apalachicola-fl-src-lived-1"
+            "apalachicola-fl-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -3208,13 +3531,11 @@
           ],
           "sourceIds": [
             "apalachicola-fl-src-gnis-or-census",
-            "apalachicola-fl-src-daymet-v4r1",
-            "apalachicola-fl-src-lived-0",
-            "apalachicola-fl-src-lived-1"
+            "apalachicola-fl-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -3224,13 +3545,11 @@
           ],
           "sourceIds": [
             "apalachicola-fl-src-gnis-or-census",
-            "apalachicola-fl-src-daymet-v4r1",
-            "apalachicola-fl-src-lived-0",
-            "apalachicola-fl-src-lived-1"
+            "apalachicola-fl-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -3240,13 +3559,11 @@
           ],
           "sourceIds": [
             "apalachicola-fl-src-gnis-or-census",
-            "apalachicola-fl-src-daymet-v4r1",
-            "apalachicola-fl-src-lived-0",
-            "apalachicola-fl-src-lived-1"
+            "apalachicola-fl-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -3256,13 +3573,11 @@
           ],
           "sourceIds": [
             "apalachicola-fl-src-gnis-or-census",
-            "apalachicola-fl-src-daymet-v4r1",
-            "apalachicola-fl-src-lived-0",
-            "apalachicola-fl-src-lived-1"
+            "apalachicola-fl-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -3272,13 +3587,11 @@
           ],
           "sourceIds": [
             "apalachicola-fl-src-gnis-or-census",
-            "apalachicola-fl-src-daymet-v4r1",
-            "apalachicola-fl-src-lived-0",
-            "apalachicola-fl-src-lived-1"
+            "apalachicola-fl-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "apalachicola-fl-claim-deep-apalachicola-fisheries-water-and-storm-read",
@@ -3287,13 +3600,24 @@
           ],
           "sourceIds": [
             "apalachicola-fl-src-gnis-or-census",
-            "apalachicola-fl-src-daymet-v4r1",
-            "apalachicola-fl-src-lived-0",
-            "apalachicola-fl-src-lived-1"
+            "apalachicola-fl-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "apalachicola-fl-claim-deep-apalachicola-hurricanes-surge-low-ground",
+          "fieldPaths": [
+            "deepSections.apalachicola-hurricanes-surge-low-ground"
+          ],
+          "sourceIds": [
+            "apalachicola-fl-src-gnis-or-census",
+            "apalachicola-fl-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -4546,8 +4870,8 @@
     },
     {
       "placeId": "astoria-or",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "astoria-or-src-daymet-v4r1",
@@ -4555,7 +4879,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=46.1879 lon=-123.8313 placeId=astoria-or",
@@ -4568,7 +4892,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for astoria-or",
@@ -4580,7 +4904,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Astoria (Columbia Mouth) · Oregon · 46.1879,-123.8313",
           "geography": "municipality"
         },
@@ -4590,7 +4914,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 46.1879,-123.8313",
           "geography": "point"
         },
@@ -4600,36 +4924,379 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Oregon National Risk Index context for astoria-or",
           "geography": "county"
         },
         {
           "id": "astoria-or-src-cite-0",
-          "title": "NOAA — Astoria 1991–2020",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Precipitation corrected to GHCN-Daily USW00094224 (Astoria airport, 5.3 km away, 35 overlapping years).",
           "geography": "region"
         },
         {
           "id": "astoria-or-src-cite-1",
-          "title": "City of Astoria — municipal context",
-          "publisher": "OTHER",
-          "url": "https://www.astoriaor.gov/",
+          "title": "NOAA National Weather Service Portland — Climate of Astoria (revised through January 2024)",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Geography, fog, rainfall distribution, snowfall of about 3.6 cm a year, windstorms and record temperatures.",
           "geography": "region"
         },
         {
-          "id": "astoria-or-src-lived-0",
-          "title": "Niche — Astoria OR",
-          "publisher": "Lived indicator source",
-          "url": "https://www.niche.com/places-to-live/astoria-clatsop-or/",
+          "id": "astoria-or-src-cite-2",
+          "title": "Wikipedia — Astoria, Oregon (history, 2020 census, climate table from NOAA 1991–2020 normals, Astoria Regional Airport)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Astoria,_Oregon",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Airport normal precipitation 1,785 mm; measurable precipitation on 191 days; elevation 36 m (GNIS).",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-4",
+          "title": "Chinook Observer — New plant hardiness map shows higher temps (2023)",
+          "publisher": "OTHER",
+          "url": "https://chinookobserver.com/2023/11/28/new-plant-hardiness-map-shows-higher-temps",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Lists Astoria as zone 8b on the 1990, 2012 and 2023 maps (read from a search result); the USDA map colour at Astoria matches 8b.",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-5",
+          "title": "U.S. EPA — What Climate Change Means for Oregon (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-6",
+          "title": "National Park Service — Fort Clatsop",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/lecl/learn/historyculture/fort-clatsop.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-7",
+          "title": "National Park Service — Lewis and Clark NHP, History & Culture: Tribes",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/lewi/learn/historyculture/histcult-people-tribes.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-8",
+          "title": "Wikipedia — Columbia Bar",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Columbia_Bar",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-9",
+          "title": "Wikipedia — Fort Stevens (Oregon)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fort_Stevens_(Oregon)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-10",
+          "title": "Wikipedia — Great Coastal Gale of 2007",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Great_Coastal_Gale_of_2007",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-11",
+          "title": "Wikipedia — Tonquin (1807 ship)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tonquin_(1807_ship)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-12",
+          "title": "Wikipedia — Astoria Column",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Astoria_Column",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-13",
+          "title": "Wikipedia — Astoria–Megler Bridge",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Astoria–Megler_Bridge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-14",
+          "title": "NOAA Tides & Currents — U.S. linear relative sea level trends (Astoria 9439040)",
+          "publisher": "NOAA",
+          "url": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "−0.14 ± 0.29 mm a year, 1925–2024 (read from a search result).",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-15",
+          "title": "DOGAMI — Landslide hazard and risk study, City of Astoria (press release, 2013)",
+          "publisher": "OTHER",
+          "url": "https://pubs.oregon.gov/dogami/nr/press-release-2013-10-16.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "About 55% of the city highly susceptible to shallow landslides (read from a search result).",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-16",
+          "title": "DOGAMI Open-File Report O-22-01 — tsunami evacuation analysis, Astoria",
+          "publisher": "OTHER",
+          "url": "https://pubs.oregon.gov/dogami/ofr/O-22-01/p-O-22-01.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-17",
+          "title": "OSU Extension — The best vegetables to grow in Oregon’s coastal climate",
+          "publisher": "OTHER",
+          "url": "https://extension.oregonstate.edu/gardening/vegetables/best-vegetables-grow-oregons-coastal-climate",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-18",
+          "title": "OSU Extension — How to manage apple scab during Oregon’s wet spring months",
+          "publisher": "OTHER",
+          "url": "https://extension.oregonstate.edu/news/how-manage-apple-scab-during-oregons-wet-spring-months",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-19",
+          "title": "USDA NRCS — Official soil series description, Astoria series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/A/ASTORIA.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result; the page itself could not be opened.",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-20",
+          "title": "Wikipedia — Warrenton, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Warrenton,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-21",
+          "title": "Wikipedia — Seaside, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Seaside,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-22",
+          "title": "Wikipedia — Ilwaco, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ilwaco,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-23",
+          "title": "Wikipedia — Clatsop County, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Clatsop_County,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-24",
+          "title": "Wikipedia — Peter Iredale",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Peter_Iredale",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-25",
+          "title": "Wikipedia — Astoria Riverfront Trolley",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Astoria_Riverfront_Trolley",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-26",
+          "title": "Wikipedia — Columbia River Maritime Museum",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Columbia_River_Maritime_Museum",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-27",
+          "title": "Wikipedia — Clatsop Plains",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Clatsop_Plains",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-28",
+          "title": "Oregon DEQ — Advisory lifted for Oregon coast (September 2020; read from a search result)",
+          "publisher": "OTHER",
+          "url": "https://apps.oregon.gov/oregon-newsroom/OR/DEQ/Posts/Post/air-quality-update--advisory-lifted-for-oregon-coast--smoke-to-remain-elsewhere-next-couple-of-days-71145",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-29",
+          "title": "LRAPA and DEQ — Wildfire smoke brings record poor air quality to Oregon (15 September 2020; read from a search result)",
+          "publisher": "OTHER",
+          "url": "https://www.lrapa-or.gov/download/117/2020/4253/09-15-2020-wildfire-smoke-brings-record-poor-air-quality-to-oregon-new-data-shows",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-30",
+          "title": "City of Astoria — 27th Street and Grand Avenue landslide (read from a search result)",
+          "publisher": "OTHER",
+          "url": "https://astoria.gov/27th_and_Grand_Landslide.aspx",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-31",
+          "title": "Bend Bulletin — Landslide threatens homes in Astoria (January 2024; read from a search result)",
+          "publisher": "OTHER",
+          "url": "https://bendbulletin.com/?p=465215",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-32",
+          "title": "OPB — Supreme Court denies Chinook petition for federal recognition (25 March 2026; read from a search result)",
+          "publisher": "OTHER",
+          "url": "https://www.opb.org/article/2026/03/25/chinook-indian-nation-supreme-court-petition/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-33",
+          "title": "U.S. Congress — Clatsop-Nehalem Restoration Act, H.R. 5215 (2014; read from a search result)",
+          "publisher": "OTHER",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-113hr5215ih/html/BILLS-113hr5215ih.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-34",
+          "title": "OPB — New evacuation models for tsunami on the Oregon coast (2022; read from a search result)",
+          "publisher": "OTHER",
+          "url": "https://opb.org/article/2022/03/18/new-evacuation-models-tsunami-oregon-coast",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-35",
+          "title": "OSU Extension — EC 819, Growing tree fruits and nuts in the home orchard (read from a search result)",
+          "publisher": "OTHER",
+          "url": "https://extension.oregonstate.edu/catalog/pub/ec-819-growing-tree-fruits-nuts-home",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-36",
+          "title": "OSU Extension — Coastal gardening: how to succeed in wind and microclimates (read from a search result)",
+          "publisher": "OTHER",
+          "url": "https://extension.oregonstate.edu/news/coastal-gardening-how-succeed-wind-microclimates",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-37",
+          "title": "USDA NRCS — Official soil series description, Quartzville (competing series note on Astoria soils; read from a search result)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/Q/QUARTZVILLE.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-38",
+          "title": "USDA NRCS — Official soil series descriptions, Knappa and Walluski (read from a search result)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WALLUSKI.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "astoria-or-src-cite-39",
+          "title": "Wikimedia Commons — File:Astoria-Megler Bridge.jpg (CC BY 4.0, Nils Huenerfuerst)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Astoria-Megler_Bridge.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -4648,7 +5315,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -4663,7 +5330,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -4682,7 +5349,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -4695,7 +5362,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -4711,7 +5378,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "astoria-or-claim-risks",
@@ -4731,7 +5398,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "astoria-or-claim-lived",
@@ -4741,12 +5408,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "astoria-or-src-gnis-or-census",
-            "astoria-or-src-lived-0"
+            "astoria-or-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -4764,7 +5430,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -4774,12 +5440,11 @@
           ],
           "sourceIds": [
             "astoria-or-src-gnis-or-census",
-            "astoria-or-src-daymet-v4r1",
-            "astoria-or-src-lived-0"
+            "astoria-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -4789,12 +5454,11 @@
           ],
           "sourceIds": [
             "astoria-or-src-gnis-or-census",
-            "astoria-or-src-daymet-v4r1",
-            "astoria-or-src-lived-0"
+            "astoria-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -4804,12 +5468,11 @@
           ],
           "sourceIds": [
             "astoria-or-src-gnis-or-census",
-            "astoria-or-src-daymet-v4r1",
-            "astoria-or-src-lived-0"
+            "astoria-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -4819,12 +5482,11 @@
           ],
           "sourceIds": [
             "astoria-or-src-gnis-or-census",
-            "astoria-or-src-daymet-v4r1",
-            "astoria-or-src-lived-0"
+            "astoria-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -4834,12 +5496,11 @@
           ],
           "sourceIds": [
             "astoria-or-src-gnis-or-census",
-            "astoria-or-src-daymet-v4r1",
-            "astoria-or-src-lived-0"
+            "astoria-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -4849,12 +5510,11 @@
           ],
           "sourceIds": [
             "astoria-or-src-gnis-or-census",
-            "astoria-or-src-daymet-v4r1",
-            "astoria-or-src-lived-0"
+            "astoria-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -4864,12 +5524,11 @@
           ],
           "sourceIds": [
             "astoria-or-src-gnis-or-census",
-            "astoria-or-src-daymet-v4r1",
-            "astoria-or-src-lived-0"
+            "astoria-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -4879,12 +5538,11 @@
           ],
           "sourceIds": [
             "astoria-or-src-gnis-or-census",
-            "astoria-or-src-daymet-v4r1",
-            "astoria-or-src-lived-0"
+            "astoria-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -4894,12 +5552,11 @@
           ],
           "sourceIds": [
             "astoria-or-src-gnis-or-census",
-            "astoria-or-src-daymet-v4r1",
-            "astoria-or-src-lived-0"
+            "astoria-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -4909,12 +5566,11 @@
           ],
           "sourceIds": [
             "astoria-or-src-gnis-or-census",
-            "astoria-or-src-daymet-v4r1",
-            "astoria-or-src-lived-0"
+            "astoria-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -4924,12 +5580,11 @@
           ],
           "sourceIds": [
             "astoria-or-src-gnis-or-census",
-            "astoria-or-src-daymet-v4r1",
-            "astoria-or-src-lived-0"
+            "astoria-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -4939,12 +5594,11 @@
           ],
           "sourceIds": [
             "astoria-or-src-gnis-or-census",
-            "astoria-or-src-daymet-v4r1",
-            "astoria-or-src-lived-0"
+            "astoria-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -4954,41 +5608,64 @@
           ],
           "sourceIds": [
             "astoria-or-src-gnis-or-census",
-            "astoria-or-src-daymet-v4r1",
-            "astoria-or-src-lived-0"
+            "astoria-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
-          "id": "astoria-or-claim-deep-astoria-columbia-mouth-and-pacific-fog-machine",
+          "id": "astoria-or-claim-deep-astoria-ocean-air-and-the-grey-months",
           "fieldPaths": [
-            "deepSections.astoria-columbia-mouth-and-pacific-fog-machine"
+            "deepSections.astoria-ocean-air-and-the-grey-months"
           ],
           "sourceIds": [
             "astoria-or-src-gnis-or-census",
-            "astoria-or-src-daymet-v4r1",
-            "astoria-or-src-lived-0"
+            "astoria-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "astoria-or-claim-deep-astoria-fishing-port-and-rainy-season-flood",
+          "id": "astoria-or-claim-deep-astoria-low-ground-and-high-ground",
           "fieldPaths": [
-            "deepSections.astoria-fishing-port-and-rainy-season-flood"
+            "deepSections.astoria-low-ground-and-high-ground"
           ],
           "sourceIds": [
             "astoria-or-src-gnis-or-census",
-            "astoria-or-src-daymet-v4r1",
-            "astoria-or-src-lived-0"
+            "astoria-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "astoria-or-claim-deep-astoria-wind-water-and-moving-ground",
+          "fieldPaths": [
+            "deepSections.astoria-wind-water-and-moving-ground"
+          ],
+          "sourceIds": [
+            "astoria-or-src-gnis-or-census",
+            "astoria-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "astoria-or-claim-deep-astoria-gardening-cool-and-wet",
+          "fieldPaths": [
+            "deepSections.astoria-gardening-cool-and-wet"
+          ],
+          "sourceIds": [
+            "astoria-or-src-gnis-or-census",
+            "astoria-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -42334,8 +43011,8 @@
     },
     {
       "placeId": "forks-wa",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "forks-wa-src-daymet-v4r1",
@@ -42343,7 +43020,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=47.9507 lon=-124.3852 placeId=forks-wa",
@@ -42356,7 +43033,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for forks-wa",
@@ -42368,7 +43045,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Forks & the Hoh Rainforest · Washington · 47.9507,-124.3852",
           "geography": "municipality"
         },
@@ -42378,7 +43055,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 47.9507,-124.3852",
           "geography": "point"
         },
@@ -42388,36 +43065,422 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Washington National Risk Index context for forks-wa",
           "geography": "county"
         },
         {
           "id": "forks-wa-src-cite-0",
-          "title": "NOAA — Forks 1A2",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Grid-only record; station validation pending.",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-1",
+          "title": "Wikipedia — Forks, Washington (history, 2020 census, Forks 1 E 1991–2020 normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Forks,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Forks 1 E normal precipitation 119.94 in (about 3,046 mm); Quillayute Airport 101.32 in (about 2,574 mm).",
           "geography": "region"
         },
         {
           "id": "forks-wa-src-cite-2",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NPS — Visiting the Hoh Rain Forest",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/olym/planyourvisit/visiting-the-hoh.htm",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Yearly average about 140 in (about 3,550 mm); trail lengths; visitor center season.",
           "geography": "region"
         },
         {
-          "id": "forks-wa-src-lived-0",
-          "title": "Niche — Forks WA",
-          "publisher": "Lived indicator source",
-          "url": "https://www.niche.com/places-to-live/forks-clallam-wa/",
+          "id": "forks-wa-src-cite-3",
+          "title": "Wikipedia — Hoh Rainforest",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hoh_Rainforest",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Upper Hoh Road washout, December 2024 to May 2025; dominant trees.",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-4",
+          "title": "Wikipedia — Olympic Mountains (climate)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Olympic_Mountains",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Western slopes the wettest in the contiguous states; Sequim rain shadow about 16 in (about 410 mm); glaciers expected largely gone by 2070.",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-5",
+          "title": "Wikipedia — Olympic National Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Olympic_National_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-6",
+          "title": "Wikipedia — Quileute people",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Quileute_people",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-7",
+          "title": "Wikipedia — La Push, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/La_Push,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-8",
+          "title": "Wikipedia — Hoh people",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hoh_people",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-9",
+          "title": "NPS — Olympic Fires 2015–2019 (Paradise Fire)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/olym/learn/management/olympic-fires-2015-2019.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-10",
+          "title": "Wikipedia — 2021 Western North America heat wave",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/2021_Western_North_America_heat_wave",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Quillayute Airport 110 °F (43 °C) on 28 June 2021.",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-11",
+          "title": "Wikipedia — Spruce Production Division",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Spruce_Production_Division",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-12",
+          "title": "EPA — What Climate Change Means for Washington (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-13",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Colour around Forks matches the 8b legend (−9.4 to −6.7 °C).",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-14",
+          "title": "USDA NRCS — Calawah series official description",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CALAWAH.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Reaction 4.5 to 5.5; silt loam and silty clay loam on coastal and till plains with terraces; type location in Olympic National Park, Clallam County.",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-15",
+          "title": "Peninsula Daily News — January 2009 West End floods",
+          "publisher": "OTHER",
+          "url": "https://www.peninsuladailynews.com/news/west-end-melt-off-becomes-floods-that-close-roads-cut-off-residents",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-16",
+          "title": "WSDOT — US 101 slide repair south of Forks (milepost 184.25, December 2025 slide)",
+          "publisher": "OTHER",
+          "url": "https://wsdot.wa.gov/about/news/2026/nighttime-full-closures-us-101-south-forks-slide-repair-begin-thursday-feb-19",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-17",
+          "title": "FOX Weather — November 2021 atmospheric river totals (Forks 13.37 in, about 340 mm)",
+          "publisher": "OTHER",
+          "url": "https://www.foxweather.com/weather-news/atmospheric-river-leaves-record-flooding-175000-in-dark-in-western-washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-18",
+          "title": "AccuWeather — Bogachiel River record crest, November 2021",
+          "publisher": "OTHER",
+          "url": "https://www.accuweather.com/en/winter-weather/pineapple-express-pummels-northwest-british-columbia/1047699",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-19",
+          "title": "Peninsula Daily News — Flooding shuts down Highway 101, cutting off West End (15 Nov 2021)",
+          "publisher": "OTHER",
+          "url": "https://www.peninsuladailynews.com/2021/11/15/flooding-shuts-down-highway-101-cutting-off-west-end/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-20",
+          "title": "Patch — Coast Guard helps evacuate residents near Forks (Nov 2021)",
+          "publisher": "OTHER",
+          "url": "https://patch.com/washington/seattle/coast-guard-helps-evacuate-residents-amid-flooding-near-forks",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-21",
+          "title": "UW Libraries — The Great Forks Fire exhibit",
+          "publisher": "OTHER",
+          "url": "https://content.lib.washington.edu/cmpweb/exhibits/forksfire/index.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-22",
+          "title": "Historical Marker Database — Great Forks Fire marker",
+          "publisher": "OTHER",
+          "url": "https://www.hmdb.org/m.asp?m=290566",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-23",
+          "title": "Peninsula Daily News — Great Forks Fire 60th anniversary",
+          "publisher": "OTHER",
+          "url": "https://www.peninsuladailynews.com/news/on-60th-anniversary-today-great-forks-fire-still-sparks-legend-for-valiant-efforts",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-24",
+          "title": "WSDOT — US 101 Hoh River Bridge south of Forks reduced to one lane",
+          "publisher": "OTHER",
+          "url": "https://wsdot.wa.gov/about/news/2026/us-101-hoh-river-bridge-south-forks-reduced-one-lane",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-25",
+          "title": "WSDOT — Hoh River Bridge closures; no detour; Hood Canal four hours",
+          "publisher": "OTHER",
+          "url": "https://wsdot.wa.gov/about/news/2026/long-weekend-and-overnight-closures-horizon-us-101-hoh-river-bridge-south-forks",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-26",
+          "title": "WSDOT — US 101 Hoh River Bridge emergency repair (built 1931)",
+          "publisher": "OTHER",
+          "url": "https://wsdot.wa.gov/construction-planning/search-projects/us-101-hoh-river-bridge-emergency-repair",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-27",
+          "title": "Washington DOH — Forks Community Hospital listing",
+          "publisher": "OTHER",
+          "url": "https://ccwa.doh.wa.gov/search/a0df5f8b-e392-535f-8281-eb84cc9d8c9e",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-28",
+          "title": "NPS — Visiting tidepools (Hole in the Wall)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/olym/planyourvisit/tidepool-activities.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-29",
+          "title": "NPS — Sol Duc Falls Trail",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/places/000/sol-duc-falls-trail.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-30",
+          "title": "NPS — Olympic lodging seasons (Sol Duc Hot Springs Resort)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/olym/planyourvisit/lodging.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-31",
+          "title": "NPS — Spruce Railroad Trail project complete",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/olym/learn/news/spruce-railroad-trail-project-at-lake-crescent-complete.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-32",
+          "title": "Wikipedia — Quillayute Airport (1991–2020 normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Quillayute_Airport",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-33",
+          "title": "Wikipedia — Beaver, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Beaver,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-34",
+          "title": "Wikipedia — Quileute",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Quileute",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-35",
+          "title": "US Congress — Public Law 112-97 (Quileute tsunami and flood protection, 2012)",
+          "publisher": "OTHER",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-112publ97/html/PLAW-112publ97.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-36",
+          "title": "Newspapers.com — Port Angeles Daily News page on the 1889 La Push fire and hop picking",
+          "publisher": "OTHER",
+          "url": "https://www.newspapers.com/newspage/25628764/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-37",
+          "title": "HistoryLink — Northern spotted owl and the Dwyer injunctions",
+          "publisher": "OTHER",
+          "url": "https://www.historylink.org/file/5321",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-38",
+          "title": "WSU HortSense — Apple scab",
+          "publisher": "OTHER",
+          "url": "https://hortsense.cahnrs.wsu.edu/fact-sheet/apple-scab/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-39",
+          "title": "PNW Plant Disease Handbook — Apple scab (cultivars hard to grow in western Washington)",
+          "publisher": "OTHER",
+          "url": "https://pnwhandbooks.org/plantdisease/host-disease/apple-malus-spp-scab",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-40",
+          "title": "WSU Clallam County Extension — Digging Deeper: Growing Tomatoes",
+          "publisher": "OTHER",
+          "url": "https://extension.wsu.edu/clallam/event/digging-deeper-growing-tomatoes",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-41",
+          "title": "WSU HortSense — Slugs",
+          "publisher": "OTHER",
+          "url": "https://hortsense.cahnrs.wsu.edu/fact-sheet/common-insects-mites-slugs/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-42",
+          "title": "Extreme Weather Watch — Forks 1 E station records",
+          "publisher": "OTHER",
+          "url": "https://www.extremeweatherwatch.com/cities/forks/average-temperature-by-year",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-43",
+          "title": "Plantmaps — Forks, Washington hardiness zone",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/washington/forks/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "forks-wa-src-cite-44",
+          "title": "Wikimedia Commons — Hoh Rain Forest Olympic June 2018 002.jpg",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Hoh_Rain_Forest_Olympic_June_2018_002.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -42436,7 +43499,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -42451,7 +43514,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -42470,7 +43533,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -42483,7 +43546,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -42499,7 +43562,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "forks-wa-claim-risks",
@@ -42519,7 +43582,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "forks-wa-claim-lived",
@@ -42529,12 +43592,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "forks-wa-src-gnis-or-census",
-            "forks-wa-src-lived-0"
+            "forks-wa-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -42552,7 +43614,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -42562,12 +43624,11 @@
           ],
           "sourceIds": [
             "forks-wa-src-gnis-or-census",
-            "forks-wa-src-daymet-v4r1",
-            "forks-wa-src-lived-0"
+            "forks-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -42577,12 +43638,11 @@
           ],
           "sourceIds": [
             "forks-wa-src-gnis-or-census",
-            "forks-wa-src-daymet-v4r1",
-            "forks-wa-src-lived-0"
+            "forks-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -42592,12 +43652,11 @@
           ],
           "sourceIds": [
             "forks-wa-src-gnis-or-census",
-            "forks-wa-src-daymet-v4r1",
-            "forks-wa-src-lived-0"
+            "forks-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -42607,12 +43666,11 @@
           ],
           "sourceIds": [
             "forks-wa-src-gnis-or-census",
-            "forks-wa-src-daymet-v4r1",
-            "forks-wa-src-lived-0"
+            "forks-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -42622,12 +43680,11 @@
           ],
           "sourceIds": [
             "forks-wa-src-gnis-or-census",
-            "forks-wa-src-daymet-v4r1",
-            "forks-wa-src-lived-0"
+            "forks-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -42637,12 +43694,11 @@
           ],
           "sourceIds": [
             "forks-wa-src-gnis-or-census",
-            "forks-wa-src-daymet-v4r1",
-            "forks-wa-src-lived-0"
+            "forks-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -42652,12 +43708,11 @@
           ],
           "sourceIds": [
             "forks-wa-src-gnis-or-census",
-            "forks-wa-src-daymet-v4r1",
-            "forks-wa-src-lived-0"
+            "forks-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -42667,12 +43722,11 @@
           ],
           "sourceIds": [
             "forks-wa-src-gnis-or-census",
-            "forks-wa-src-daymet-v4r1",
-            "forks-wa-src-lived-0"
+            "forks-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -42682,12 +43736,11 @@
           ],
           "sourceIds": [
             "forks-wa-src-gnis-or-census",
-            "forks-wa-src-daymet-v4r1",
-            "forks-wa-src-lived-0"
+            "forks-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -42697,12 +43750,11 @@
           ],
           "sourceIds": [
             "forks-wa-src-gnis-or-census",
-            "forks-wa-src-daymet-v4r1",
-            "forks-wa-src-lived-0"
+            "forks-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -42712,12 +43764,11 @@
           ],
           "sourceIds": [
             "forks-wa-src-gnis-or-census",
-            "forks-wa-src-daymet-v4r1",
-            "forks-wa-src-lived-0"
+            "forks-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -42727,12 +43778,11 @@
           ],
           "sourceIds": [
             "forks-wa-src-gnis-or-census",
-            "forks-wa-src-daymet-v4r1",
-            "forks-wa-src-lived-0"
+            "forks-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -42742,13 +43792,51 @@
           ],
           "sourceIds": [
             "forks-wa-src-gnis-or-census",
-            "forks-wa-src-daymet-v4r1",
-            "forks-wa-src-lived-0"
+            "forks-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "forks-wa-claim-deep-wettest-slope",
+          "fieldPaths": [
+            "deepSections.wettest-slope"
+          ],
+          "sourceIds": [
+            "forks-wa-src-gnis-or-census",
+            "forks-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "forks-wa-claim-deep-floods-slides-one-road",
+          "fieldPaths": [
+            "deepSections.floods-slides-one-road"
+          ],
+          "sourceIds": [
+            "forks-wa-src-gnis-or-census",
+            "forks-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "forks-wa-claim-deep-fire-in-the-rainforest",
+          "fieldPaths": [
+            "deepSections.fire-in-the-rainforest"
+          ],
+          "sourceIds": [
+            "forks-wa-src-gnis-or-census",
+            "forks-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -45778,8 +46866,8 @@
     },
     {
       "placeId": "grand-marais-mi",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "grand-marais-mi-src-daymet-v4r1",
@@ -45787,7 +46875,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=46.6722 lon=-85.9752 placeId=grand-marais-mi",
@@ -45800,7 +46888,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for grand-marais-mi",
@@ -45808,11 +46896,11 @@
         },
         {
           "id": "grand-marais-mi-src-gnis-or-census",
-          "title": "U.S. place identity — Grand Marais, Michigan",
+          "title": "U.S. place identity — Grand Marais CDP (unincorporated), Burt Township, Alger County, Michigan",
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Grand Marais (Upper Peninsula) · Michigan · 46.6722,-85.9752",
           "geography": "municipality"
         },
@@ -45822,7 +46910,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 46.6722,-85.9752",
           "geography": "point"
         },
@@ -45832,45 +46920,385 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Michigan National Risk Index context for grand-marais-mi",
           "geography": "county"
         },
         {
           "id": "grand-marais-mi-src-cite-0",
-          "title": "NOAA — Munising coop",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Grid-only climatology; station validation pending.",
           "geography": "region"
         },
         {
           "id": "grand-marais-mi-src-cite-1",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Grand Marais 2 E (USW00014859)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00014859&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Station about 2 km east-southeast at an elevation of 190 m; temperature only, no snowfall normal.",
           "geography": "region"
         },
         {
-          "id": "grand-marais-mi-src-lived-0",
-          "title": "Munising Memorial Hospital — services",
-          "publisher": "Lived indicator source",
-          "url": "https://www.mgh.org/",
+          "id": "grand-marais-mi-src-cite-2",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual, Grand Marais 2 E (USW00014859)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00014859&format=csv&includeStationName=true&includeStationLocation=1&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,ANN-TMIN-AVGNDS-LSTH000",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "About 13 nights a year at or below 0 °F (about −18 °C); no snowfall normal published.",
+          "geography": "region"
         },
         {
-          "id": "grand-marais-mi-src-lived-1",
-          "title": "Alger County — community profile",
-          "publisher": "Lived indicator source",
-          "url": "https://www.algercounty.com/",
+          "id": "grand-marais-mi-src-cite-3",
+          "title": "NPS — Grand Sable Dunes, Pictured Rocks National Lakeshore",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/piro/learn/nature/grand-sable-dunes.htm",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Snowfall of 130 to 200+ in (about 330 to more than 500 cm); 70% mean cloud cover; 107-day growing season; dune geology.",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-4",
+          "title": "NPS — Logging History, Pictured Rocks National Lakeshore",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/piro/learn/historyculture/logging-history.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-5",
+          "title": "NPS — Maritime Sites, Pictured Rocks National Lakeshore",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/piro/planyourvisit/maritime.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-6",
+          "title": "NPS — Au Sable Light Station",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/places/au-sable-light-station.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-7",
+          "title": "NPS — Log Slide",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/places/log-slide.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-8",
+          "title": "NPS — Log Slide Overlook closed in 2017",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/piro/learn/news/log-slide-overlook-closed.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-9",
+          "title": "NPS — Third rescue at the Log Slide within two weeks (2014)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/piro/learn/news/log-slide-2014.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-10",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Michigan",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/MI300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "The shore strip at Grand Marais is shaded 5b, with 5a a short way inland.",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-11",
+          "title": "EPA — What Climate Change Means for Michigan (EPA 430-F-16-024, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-12",
+          "title": "NWS Marquette — Strong fall storm brings high winds and waves, 24 October 2017",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/mqt/StrongFallStorm10242017",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-13",
+          "title": "USFWS — Seney National Wildlife Refuge",
+          "publisher": "OTHER",
+          "url": "https://www.fws.gov/refuge/seney",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-14",
+          "title": "Wikipedia — Grand Marais, Michigan",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Grand_Marais,_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-15",
+          "title": "Wikipedia — Pictured Rocks National Lakeshore",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pictured_Rocks_National_Lakeshore",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-16",
+          "title": "Wikipedia — Au Sable Light",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Au_Sable_Light",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-17",
+          "title": "Wikipedia — Grand Marais Harbor of Refuge Inner and Outer Lights",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Grand_Marais_Harbor_of_Refuge_Inner_and_Outer_Lights",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-18",
+          "title": "Wikipedia — Big Two-Hearted River",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Big_Two-Hearted_River",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-19",
+          "title": "Wikipedia — Two Hearted River",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Two_Hearted_River",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-20",
+          "title": "Wikipedia — Lake Superior (water levels, temperature, climate change)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lake_Superior",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-21",
+          "title": "Wikipedia — Duck Lake Fire (2012)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Duck_Lake_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-22",
+          "title": "Wikipedia — Munising, Michigan (2020 census; 1991–2020 normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Munising,_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-23",
+          "title": "Wikipedia — Newberry, Michigan",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Newberry,_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-24",
+          "title": "Wikipedia — Burt Township, Alger County, Michigan",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Burt_Township,_Alger_County,_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-25",
+          "title": "Wikipedia — Seney, Michigan",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Seney,_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-26",
+          "title": "Wikipedia — Helen Newberry Joy Hospital",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Helen_Newberry_Joy_Hospital",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-27",
+          "title": "Wikimedia Commons — Grand Marais Agate Beach.jpg (CC BY 4.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Grand_Marais_Agate_Beach.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-28",
+          "title": "USDA NRCS — Official soil series description: Grand Sable",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GRAND_SABLE.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result; the site could not be opened from here.",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-29",
+          "title": "MSU Extension — Upper Peninsula Michigan gardening calendar",
+          "publisher": "ACADEMIC",
+          "url": "https://www.canr.msu.edu/resources/upper-peninsula-michigan-gardening-calendar",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-30",
+          "title": "Central Michigan University, Clarke Historical Library — About Hemingway",
+          "publisher": "OTHER",
+          "url": "https://www.cmich.edu/research/clarke-historical-library/explore-collection/explore-online/michigan-material/ernest-hemingway-in-michigan/about-hemingway",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-31",
+          "title": "MSU Extension — Soil test before you plant blueberries",
+          "publisher": "ACADEMIC",
+          "url": "https://www.canr.msu.edu/news/soil_test_before_you_plant_blueberries",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result: recommends soil pH 4.5–5.5.",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-32",
+          "title": "MSU Extension — Smart vegetable gardening with season extenders",
+          "publisher": "ACADEMIC",
+          "url": "https://www.canr.msu.edu/news/smart_vegetable_gardening_with_season_extenders",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result: row covers, black plastic mulch, high tunnels.",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-33",
+          "title": "MSU Cooperative Extension — Fruit Varieties for Michigan (F-116)",
+          "publisher": "ACADEMIC",
+          "url": "https://archive.lib.msu.edu/DMC/extension_publications/F116/F116.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result: separate Upper Peninsula list from the Chatham experiment station.",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-34",
+          "title": "Michigan EGLE — Wildfire smoke in Michigan resulted in several firsts (June 2023)",
+          "publisher": "OTHER",
+          "url": "https://michigan.gov/egle/newsroom/mi-environment/2023/06/14/wildfire-smoke-in-michigan-resulted-in-several-firsts",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-35",
+          "title": "Good Morning America — Canadian wildfires prompt air quality alerts in US Midwest (June 2023)",
+          "publisher": "OTHER",
+          "url": "https://www.goodmorningamerica.com/news/story/canadian-wildfires-prompt-air-quality-alerts-us-midwestern-100102478",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result: alerts in Minnesota and Wisconsin; Michigan statewide alert on 27 June.",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-36",
+          "title": "NPS — Soils, Pictured Rocks National Lakeshore",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/piro/learn/nature/soils.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-37",
+          "title": "USDA NRCS — Official soil series descriptions: Kalkaska and Stutts",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/STUTTS.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-38",
+          "title": "Plantmaps — Grand Marais, Michigan climate data (second source for zone 5b)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/michigan/grand-marais/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mi-src-cite-39",
+          "title": "Michigan Health & Hospital Association — Munising Memorial mobile clinic",
+          "publisher": "OTHER",
+          "url": "https://www.mha.org/newsroom/hospitals-help-munising-memorial-mobile-clinic-meets-up-residents-where-they-are/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result: Munising Memorial is a critical access hospital.",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -45889,7 +47317,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -45904,7 +47332,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -45923,7 +47351,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -45936,7 +47364,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -45952,7 +47380,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "grand-marais-mi-claim-risks",
@@ -45972,7 +47400,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "grand-marais-mi-claim-lived",
@@ -45982,13 +47410,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "grand-marais-mi-src-gnis-or-census",
-            "grand-marais-mi-src-lived-0",
-            "grand-marais-mi-src-lived-1"
+            "grand-marais-mi-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -46006,7 +47432,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -46016,13 +47442,11 @@
           ],
           "sourceIds": [
             "grand-marais-mi-src-gnis-or-census",
-            "grand-marais-mi-src-daymet-v4r1",
-            "grand-marais-mi-src-lived-0",
-            "grand-marais-mi-src-lived-1"
+            "grand-marais-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46032,13 +47456,11 @@
           ],
           "sourceIds": [
             "grand-marais-mi-src-gnis-or-census",
-            "grand-marais-mi-src-daymet-v4r1",
-            "grand-marais-mi-src-lived-0",
-            "grand-marais-mi-src-lived-1"
+            "grand-marais-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46048,13 +47470,11 @@
           ],
           "sourceIds": [
             "grand-marais-mi-src-gnis-or-census",
-            "grand-marais-mi-src-daymet-v4r1",
-            "grand-marais-mi-src-lived-0",
-            "grand-marais-mi-src-lived-1"
+            "grand-marais-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46064,13 +47484,11 @@
           ],
           "sourceIds": [
             "grand-marais-mi-src-gnis-or-census",
-            "grand-marais-mi-src-daymet-v4r1",
-            "grand-marais-mi-src-lived-0",
-            "grand-marais-mi-src-lived-1"
+            "grand-marais-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46080,13 +47498,11 @@
           ],
           "sourceIds": [
             "grand-marais-mi-src-gnis-or-census",
-            "grand-marais-mi-src-daymet-v4r1",
-            "grand-marais-mi-src-lived-0",
-            "grand-marais-mi-src-lived-1"
+            "grand-marais-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46096,13 +47512,11 @@
           ],
           "sourceIds": [
             "grand-marais-mi-src-gnis-or-census",
-            "grand-marais-mi-src-daymet-v4r1",
-            "grand-marais-mi-src-lived-0",
-            "grand-marais-mi-src-lived-1"
+            "grand-marais-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46112,13 +47526,11 @@
           ],
           "sourceIds": [
             "grand-marais-mi-src-gnis-or-census",
-            "grand-marais-mi-src-daymet-v4r1",
-            "grand-marais-mi-src-lived-0",
-            "grand-marais-mi-src-lived-1"
+            "grand-marais-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46128,13 +47540,11 @@
           ],
           "sourceIds": [
             "grand-marais-mi-src-gnis-or-census",
-            "grand-marais-mi-src-daymet-v4r1",
-            "grand-marais-mi-src-lived-0",
-            "grand-marais-mi-src-lived-1"
+            "grand-marais-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46144,13 +47554,11 @@
           ],
           "sourceIds": [
             "grand-marais-mi-src-gnis-or-census",
-            "grand-marais-mi-src-daymet-v4r1",
-            "grand-marais-mi-src-lived-0",
-            "grand-marais-mi-src-lived-1"
+            "grand-marais-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46160,13 +47568,11 @@
           ],
           "sourceIds": [
             "grand-marais-mi-src-gnis-or-census",
-            "grand-marais-mi-src-daymet-v4r1",
-            "grand-marais-mi-src-lived-0",
-            "grand-marais-mi-src-lived-1"
+            "grand-marais-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46176,13 +47582,11 @@
           ],
           "sourceIds": [
             "grand-marais-mi-src-gnis-or-census",
-            "grand-marais-mi-src-daymet-v4r1",
-            "grand-marais-mi-src-lived-0",
-            "grand-marais-mi-src-lived-1"
+            "grand-marais-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46192,13 +47596,11 @@
           ],
           "sourceIds": [
             "grand-marais-mi-src-gnis-or-census",
-            "grand-marais-mi-src-daymet-v4r1",
-            "grand-marais-mi-src-lived-0",
-            "grand-marais-mi-src-lived-1"
+            "grand-marais-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46208,14 +47610,51 @@
           ],
           "sourceIds": [
             "grand-marais-mi-src-gnis-or-census",
-            "grand-marais-mi-src-daymet-v4r1",
-            "grand-marais-mi-src-lived-0",
-            "grand-marais-mi-src-lived-1"
+            "grand-marais-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "grand-marais-mi-claim-deep-snow-off-the-lake",
+          "fieldPaths": [
+            "deepSections.snow-off-the-lake"
+          ],
+          "sourceIds": [
+            "grand-marais-mi-src-gnis-or-census",
+            "grand-marais-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "grand-marais-mi-claim-deep-perched-dunes",
+          "fieldPaths": [
+            "deepSections.perched-dunes"
+          ],
+          "sourceIds": [
+            "grand-marais-mi-src-gnis-or-census",
+            "grand-marais-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "grand-marais-mi-claim-deep-harbour-of-refuge",
+          "fieldPaths": [
+            "deepSections.harbour-of-refuge"
+          ],
+          "sourceIds": [
+            "grand-marais-mi-src-gnis-or-census",
+            "grand-marais-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -111177,8 +112616,8 @@
     },
     {
       "placeId": "santa-cruz-felton-ca",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "santa-cruz-felton-ca-src-daymet-v4r1",
@@ -111186,7 +112625,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=37.0513 lon=-122.0727 placeId=santa-cruz-felton-ca",
@@ -111199,7 +112638,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for santa-cruz-felton-ca",
@@ -111211,7 +112650,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Felton & the Santa Cruz Redwood Belt · California · 37.0513,-122.0727",
           "geography": "municipality"
         },
@@ -111221,7 +112660,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 37.0513,-122.0727",
           "geography": "point"
         },
@@ -111231,45 +112670,282 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "California National Risk Index context for santa-cruz-felton-ca",
           "geography": "county"
         },
         {
           "id": "santa-cruz-felton-ca-src-cite-0",
-          "title": "NOAA — Felton coop",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USC00040673 (Ben Lomond #4)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Station 4 km away, 34 overlapping years; warmer afternoons and colder nights than the raw grid.",
           "geography": "region"
         },
         {
           "id": "santa-cruz-felton-ca-src-cite-1",
-          "title": "USGS Santa Cruz Mtns climate",
-          "publisher": "USGS",
-          "url": "https://www.usgs.gov/",
+          "title": "Wikipedia — Ben Lomond, California (NOAA 1991–2020 normals for Ben Lomond #4)",
+          "publisher": "NOAA",
+          "url": "https://en.wikipedia.org/wiki/Ben_Lomond,_California",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "About 1,260 mm of rain a year (1991–2020 normals); an average of about 54 days at or above 32 °C; record low −9 °C on 22 December 1990.",
           "geography": "region"
         },
         {
-          "id": "santa-cruz-felton-ca-src-lived-0",
-          "title": "Santa Cruz County — CZU Lightning Complex recovery",
-          "publisher": "Lived indicator source",
-          "url": "https://www.sccounty.us/Departments/Administrative-Office-County-Executive/Recovery/CZU-Lightning-Complex",
+          "id": "santa-cruz-felton-ca-src-cite-2",
+          "title": "Wikipedia — Santa Cruz, California (NOAA 1991–2020 normals, Santa Cruz station)",
+          "publisher": "NOAA",
+          "url": "https://en.wikipedia.org/wiki/Santa_Cruz,_California",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "santa-cruz-felton-ca-src-lived-1",
-          "title": "Dominican Hospital — Santa Cruz",
-          "publisher": "Lived indicator source",
-          "url": "https://www.dominicanhospital.org/",
+          "id": "santa-cruz-felton-ca-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Felton’s valley reads as zone 9b, with 9a patches on higher ground; the town label overlaps the spot, so the reading was cross-checked against nearby Aptos (9b on the 2023 map) and the datasheet’s coldest night (−3.7 °C, at the 9a/9b boundary).",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-4",
+          "title": "US EPA — What Climate Change Means for California (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-5",
+          "title": "NWS San Francisco Bay Area/Monterey — Atmospheric rivers, 26 December 2022 – 17 January 2023",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/mtr/AtmosphericRivers_12_2022-01_2023",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-6",
+          "title": "Wikipedia — Felton, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Felton,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-7",
+          "title": "Wikipedia — Henry Cowell Redwoods State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Henry_Cowell_Redwoods_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-8",
+          "title": "Wikipedia — CZU Lightning Complex fires",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/CZU_Lightning_Complex_fires",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-9",
+          "title": "Wikipedia — San Lorenzo River",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/San_Lorenzo_River",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-10",
+          "title": "Wikipedia — January 1982 California floods",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/January_1982_California_floods",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-11",
+          "title": "Wikipedia — Sequoia sempervirens (fog and redwood water use)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sequoia_sempervirens",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-12",
+          "title": "Wikipedia — Awaswas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Awaswas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-13",
+          "title": "Wikipedia — Big Basin Redwoods State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Big_Basin_Redwoods_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-14",
+          "title": "Wikipedia — Boulder Creek, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Boulder_Creek,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-15",
+          "title": "Wikipedia — Scotts Valley, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Scotts_Valley,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-16",
+          "title": "Wikipedia — Roaring Camp & Big Trees Narrow Gauge Railroad",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Roaring_Camp_%26_Big_Trees_Narrow_Gauge_Railroad",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-17",
+          "title": "Wikipedia — Felton Covered Bridge",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Felton_Covered_Bridge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-18",
+          "title": "Wikipedia — Santa Cruz Mountains AVA",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Santa_Cruz_Mountains_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-19",
+          "title": "Santa Cruz County — Sandhills Conservation and Management Plan (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://cdi.santacruzcountyca.gov/Portals/35/CDI/UnifiedPermitCenter/EnvironmentalPlanning/Sandhills/sandhills%20conservation%20and%20management%20plan.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-20",
+          "title": "Wikimedia Commons — “The Giant” at Henry Cowell Redwoods State Park, June 2022 (CC BY-SA 4.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:%22The_Giant%22_at_Henry_Cowell_Redwoods_State_Park,_CA_-_June_2022.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-21",
+          "title": "USDA NRCS — Official soil series description: Zayante (read through search results)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/osd_docs/z/zayante.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-22",
+          "title": "USDA NRCS — Official soil series description: Felton (read through search results)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FELTON.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-23",
+          "title": "National Gardening Association — 2023 zone for ZIP 95003, Aptos (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://garden.org/nga/zipzone/?zip=95003",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-24",
+          "title": "American Presidency Project — Roosevelt’s remarks at the Big Tree Grove, 11 May 1903 (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-big-tree-grove-santa-cruz-california",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-25",
+          "title": "Calisphere — “Roosevelt” tree, Big Trees (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://calisphere.org/item/f6191d636c25fe246f4e5d1e839153b0/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-26",
+          "title": "Big Trees Grove blog — Roosevelt’s 1903 visit (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://bigtreesgrove.blogspot.com/2021/04/most-enjoyable.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-27",
+          "title": "Santa Cruz Public Libraries — 1954 dedication of Henry Cowell Redwoods State Park (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://history.santacruzpl.org/omeka/items/show/141316",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-28",
+          "title": "UC Master Gardeners — Preparing beds: hardware cloth against gophers (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://ucanr.edu/node/128483",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "santa-cruz-felton-ca-src-cite-29",
+          "title": "Wikipedia — Monterey, California (coordinates)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Monterey,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -111288,7 +112964,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -111303,7 +112979,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -111322,7 +112998,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -111335,7 +113011,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -111351,7 +113027,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "santa-cruz-felton-ca-claim-risks",
@@ -111371,7 +113047,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "santa-cruz-felton-ca-claim-lived",
@@ -111381,13 +113057,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "santa-cruz-felton-ca-src-gnis-or-census",
-            "santa-cruz-felton-ca-src-lived-0",
-            "santa-cruz-felton-ca-src-lived-1"
+            "santa-cruz-felton-ca-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -111405,7 +113079,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -111415,13 +113089,11 @@
           ],
           "sourceIds": [
             "santa-cruz-felton-ca-src-gnis-or-census",
-            "santa-cruz-felton-ca-src-daymet-v4r1",
-            "santa-cruz-felton-ca-src-lived-0",
-            "santa-cruz-felton-ca-src-lived-1"
+            "santa-cruz-felton-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -111431,13 +113103,11 @@
           ],
           "sourceIds": [
             "santa-cruz-felton-ca-src-gnis-or-census",
-            "santa-cruz-felton-ca-src-daymet-v4r1",
-            "santa-cruz-felton-ca-src-lived-0",
-            "santa-cruz-felton-ca-src-lived-1"
+            "santa-cruz-felton-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -111447,13 +113117,11 @@
           ],
           "sourceIds": [
             "santa-cruz-felton-ca-src-gnis-or-census",
-            "santa-cruz-felton-ca-src-daymet-v4r1",
-            "santa-cruz-felton-ca-src-lived-0",
-            "santa-cruz-felton-ca-src-lived-1"
+            "santa-cruz-felton-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -111463,13 +113131,11 @@
           ],
           "sourceIds": [
             "santa-cruz-felton-ca-src-gnis-or-census",
-            "santa-cruz-felton-ca-src-daymet-v4r1",
-            "santa-cruz-felton-ca-src-lived-0",
-            "santa-cruz-felton-ca-src-lived-1"
+            "santa-cruz-felton-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -111479,13 +113145,11 @@
           ],
           "sourceIds": [
             "santa-cruz-felton-ca-src-gnis-or-census",
-            "santa-cruz-felton-ca-src-daymet-v4r1",
-            "santa-cruz-felton-ca-src-lived-0",
-            "santa-cruz-felton-ca-src-lived-1"
+            "santa-cruz-felton-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -111495,13 +113159,11 @@
           ],
           "sourceIds": [
             "santa-cruz-felton-ca-src-gnis-or-census",
-            "santa-cruz-felton-ca-src-daymet-v4r1",
-            "santa-cruz-felton-ca-src-lived-0",
-            "santa-cruz-felton-ca-src-lived-1"
+            "santa-cruz-felton-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -111511,13 +113173,11 @@
           ],
           "sourceIds": [
             "santa-cruz-felton-ca-src-gnis-or-census",
-            "santa-cruz-felton-ca-src-daymet-v4r1",
-            "santa-cruz-felton-ca-src-lived-0",
-            "santa-cruz-felton-ca-src-lived-1"
+            "santa-cruz-felton-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -111527,13 +113187,11 @@
           ],
           "sourceIds": [
             "santa-cruz-felton-ca-src-gnis-or-census",
-            "santa-cruz-felton-ca-src-daymet-v4r1",
-            "santa-cruz-felton-ca-src-lived-0",
-            "santa-cruz-felton-ca-src-lived-1"
+            "santa-cruz-felton-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -111543,13 +113201,11 @@
           ],
           "sourceIds": [
             "santa-cruz-felton-ca-src-gnis-or-census",
-            "santa-cruz-felton-ca-src-daymet-v4r1",
-            "santa-cruz-felton-ca-src-lived-0",
-            "santa-cruz-felton-ca-src-lived-1"
+            "santa-cruz-felton-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -111559,13 +113215,11 @@
           ],
           "sourceIds": [
             "santa-cruz-felton-ca-src-gnis-or-census",
-            "santa-cruz-felton-ca-src-daymet-v4r1",
-            "santa-cruz-felton-ca-src-lived-0",
-            "santa-cruz-felton-ca-src-lived-1"
+            "santa-cruz-felton-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -111575,13 +113229,11 @@
           ],
           "sourceIds": [
             "santa-cruz-felton-ca-src-gnis-or-census",
-            "santa-cruz-felton-ca-src-daymet-v4r1",
-            "santa-cruz-felton-ca-src-lived-0",
-            "santa-cruz-felton-ca-src-lived-1"
+            "santa-cruz-felton-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -111591,13 +113243,11 @@
           ],
           "sourceIds": [
             "santa-cruz-felton-ca-src-gnis-or-census",
-            "santa-cruz-felton-ca-src-daymet-v4r1",
-            "santa-cruz-felton-ca-src-lived-0",
-            "santa-cruz-felton-ca-src-lived-1"
+            "santa-cruz-felton-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -111607,14 +113257,51 @@
           ],
           "sourceIds": [
             "santa-cruz-felton-ca-src-gnis-or-census",
-            "santa-cruz-felton-ca-src-daymet-v4r1",
-            "santa-cruz-felton-ca-src-lived-0",
-            "santa-cruz-felton-ca-src-lived-1"
+            "santa-cruz-felton-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "santa-cruz-felton-ca-claim-deep-warm-valley-cool-bay",
+          "fieldPaths": [
+            "deepSections.warm-valley-cool-bay"
+          ],
+          "sourceIds": [
+            "santa-cruz-felton-ca-src-gnis-or-census",
+            "santa-cruz-felton-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "santa-cruz-felton-ca-claim-deep-what-the-redwoods-drink",
+          "fieldPaths": [
+            "deepSections.what-the-redwoods-drink"
+          ],
+          "sourceIds": [
+            "santa-cruz-felton-ca-src-gnis-or-census",
+            "santa-cruz-felton-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "santa-cruz-felton-ca-claim-deep-floods-slides-and-fire",
+          "fieldPaths": [
+            "deepSections.floods-slides-and-fire"
+          ],
+          "sourceIds": [
+            "santa-cruz-felton-ca-src-gnis-or-census",
+            "santa-cruz-felton-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -134017,8 +135704,8 @@
     },
     {
       "placeId": "wenatchee-wa",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "wenatchee-wa-src-daymet-v4r1",
@@ -134026,7 +135713,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=47.4235 lon=-120.3103 placeId=wenatchee-wa",
@@ -134039,7 +135726,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for wenatchee-wa",
@@ -134051,7 +135738,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Wenatchee · Washington · 47.4235,-120.3103",
           "geography": "municipality"
         },
@@ -134061,7 +135748,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 47.4235,-120.3103",
           "geography": "point"
         },
@@ -134071,53 +135758,307 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Washington National Risk Index context for wenatchee-wa",
           "geography": "county"
         },
         {
           "id": "wenatchee-wa-src-cite-0",
-          "title": "NOAA — Wenatchee 1991–2020 normals",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Source of the place’s own temperature, precipitation, frost, heat-day and snow-on-the-ground figures.",
           "geography": "region"
         },
         {
           "id": "wenatchee-wa-src-cite-1",
-          "title": "PRISM 30-year precipitation",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "Wikipedia — Wenatchee, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "2020 census, GNIS elevation 218 m, NOAA 1991–2020 normals for the Wenatchee station (USC00459074: about 229 mm a year, 42 cm of snowfall, record low about −28 °C), history, transport, recreation.",
           "geography": "region"
         },
         {
-          "id": "wenatchee-wa-src-lived-0",
-          "title": "City of Wenatchee — municipal services",
-          "publisher": "Lived indicator source",
-          "url": "https://www.wenatcheewa.gov/",
+          "id": "wenatchee-wa-src-cite-2",
+          "title": "Wikipedia — Stevens Pass (SNOTEL 1991–2020 normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Stevens_Pass",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "About 2,299 mm a year at 1,204 m; June–August highs about 14–20 °C.",
+          "geography": "region"
         },
         {
-          "id": "wenatchee-wa-src-lived-1",
-          "title": "Chelan-Douglas Health District — regional health context",
-          "publisher": "Lived indicator source",
-          "url": "https://www.cdhd.wa.gov/",
+          "id": "wenatchee-wa-src-cite-3",
+          "title": "Wikipedia — Wenatchi",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wenatchi",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-4",
+          "title": "Wikipedia — Confederated Tribes of the Colville Reservation",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Confederated_Tribes_of_the_Colville_Reservation",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-5",
+          "title": "Wikipedia — Miss Veedol",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Miss_Veedol",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-6",
+          "title": "Wikipedia — Clyde Pangborn",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Clyde_Pangborn",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-7",
+          "title": "Wikipedia — Rock Island Dam",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Rock_Island_Dam",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-8",
+          "title": "Wikipedia — East Wenatchee, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/East_Wenatchee,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-9",
+          "title": "Wikipedia — Cashmere, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cashmere,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-10",
+          "title": "Wikipedia — Rock Island, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Rock_Island,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-11",
+          "title": "Wikipedia — Washington State Apple Blossom Festival",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Washington_State_Apple_Blossom_Festival",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-12",
+          "title": "EPA — What Climate Change Means for Washington (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Snowpack down 20% since 1950, melt likely three to four weeks earlier by 2050, streams supply most irrigation water, two-thirds of US apples, Northwest burned area likely to more than double by 2100.",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-13",
+          "title": "WSU Tree Fruit — Sunburn in apple and strategies to mitigate it",
+          "publisher": "ACADEMIC",
+          "url": "https://treefruit.wsu.edu/sunburn-in-apple-and-strategies-to-mitigate-it/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-14",
+          "title": "WSU Extension Chelan-Douglas — gardening (frost dates, hardiness zones)",
+          "publisher": "ACADEMIC",
+          "url": "https://extension.wsu.edu/chelan-douglas/?p=11210",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-15",
+          "title": "Chelan-Douglas Health District — unhealthy air quality, August 2021",
+          "publisher": "OTHER",
+          "url": "https://www.cdhd.wa.gov/press-releases/2021-49-unhealthy-air-quality",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-16",
+          "title": "Spokesman-Review — Sleepy Hollow Fire, June 2015",
+          "publisher": "OTHER",
+          "url": "https://www.spokesman.com/stories/2015/jun/30/fire-scorches-wenatchee-neighborhood-destroys",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-17",
+          "title": "KPQ — record temperatures in the June 2021 heat wave",
+          "publisher": "OTHER",
+          "url": "https://kpq.com/data-confirms-all-time-record-temperatures-during-summer-heatwave-in-north-central-washington/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through a search result; reports a National Weather Service summary.",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-18",
+          "title": "Chelan County Sheriff — Squilchuck flash flood, August 2019",
+          "publisher": "OTHER",
+          "url": "https://co.chelan.wa.us/files/sheriff/archives/2019/August/19C08947 Flash Flood with Property Damage.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-19",
+          "title": "Spokesman-Review — Wenatchee windstorm, January 2007",
+          "publisher": "OTHER",
+          "url": "https://www.spokesman.com/stories/2007/jan/09/wenatchee-hit-hard-by-windstorm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-20",
+          "title": "USDA NRCS — Wenatchee soil series description",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WENATCHEE.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through a search result; no pH range was read.",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-21",
+          "title": "Wikimedia Commons — Columbia River 5129.JPG (CC BY-SA 3.0, Walter Siegmund)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Columbia_River_5129.JPG",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-22",
+          "title": "Wikipedia — 2015 Washington wildfires (Sleepy Hollow Fire)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/2015_Washington_wildfires",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "2,950 acres (1,190 ha), 29 homes, fruit warehouses and a recycling centre.",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-23",
+          "title": "Washington Ecology — 2025 wildfire season air quality in review",
+          "publisher": "OTHER",
+          "url": "https://ecology.wa.gov/blog/october-2025/2025-wildfire-season-air-quality-in-review",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-24",
+          "title": "Washington DNR — Wildfire-associated debris flows",
+          "publisher": "OTHER",
+          "url": "https://dnr.wa.gov/node/312",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-25",
+          "title": "Chelan County — No. 1 Canyon debris basins",
+          "publisher": "OTHER",
+          "url": "https://co.chelan.wa.us/flood-control-zone-district/pages/no-1-canyon-debris-basins",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-26",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Checker read the map colours around Wenatchee: mostly 7a, with thin 7b strips by the Columbia.",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-27",
+          "title": "WSU Extension — Gardening in Central Washington",
+          "publisher": "ACADEMIC",
+          "url": "https://wpnetwork.extension.wsu.edu/gardening/gardening-in-central-washington/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through a search result: Mother’s Day as Wenatchee’s safe planting date.",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-28",
+          "title": "Chelan County — Ohme Gardens",
+          "publisher": "OTHER",
+          "url": "https://co.chelan.wa.us/news/article/ohme-gardens-is-setting-of-one-mans-life-story",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "wenatchee-wa-src-cite-29",
+          "title": "Washington DOH — trauma designated facilities list (July 2024)",
+          "publisher": "OTHER",
+          "url": "https://www.doh.wa.gov/sites/default/files/2024-07/530190.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through a search result: Central Washington Hospital, Wenatchee, Level III.",
+          "geography": "region"
         },
         {
           "id": "wenatchee-wa-src-lived-2",
-          "title": "Wenatchee Valley College — community profile",
+          "title": "U.S. Census Bureau — American Community Survey 5-year estimates, 2020–2024 (atlas housing extract)",
           "publisher": "Lived indicator source",
-          "url": "https://www.wvc.edu/",
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "municipality"
         }
       ],
@@ -134137,7 +136078,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -134152,7 +136093,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -134171,7 +136112,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -134184,7 +136125,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -134200,7 +136141,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "wenatchee-wa-claim-risks",
@@ -134220,7 +136161,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "wenatchee-wa-claim-lived",
@@ -134231,13 +136172,11 @@
           ],
           "sourceIds": [
             "wenatchee-wa-src-gnis-or-census",
-            "wenatchee-wa-src-lived-0",
-            "wenatchee-wa-src-lived-1",
             "wenatchee-wa-src-lived-2"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -134255,7 +136194,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -134266,12 +136205,11 @@
           "sourceIds": [
             "wenatchee-wa-src-gnis-or-census",
             "wenatchee-wa-src-daymet-v4r1",
-            "wenatchee-wa-src-lived-0",
-            "wenatchee-wa-src-lived-1"
+            "wenatchee-wa-src-lived-2"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -134282,12 +136220,11 @@
           "sourceIds": [
             "wenatchee-wa-src-gnis-or-census",
             "wenatchee-wa-src-daymet-v4r1",
-            "wenatchee-wa-src-lived-0",
-            "wenatchee-wa-src-lived-1"
+            "wenatchee-wa-src-lived-2"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -134298,12 +136235,11 @@
           "sourceIds": [
             "wenatchee-wa-src-gnis-or-census",
             "wenatchee-wa-src-daymet-v4r1",
-            "wenatchee-wa-src-lived-0",
-            "wenatchee-wa-src-lived-1"
+            "wenatchee-wa-src-lived-2"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -134314,12 +136250,11 @@
           "sourceIds": [
             "wenatchee-wa-src-gnis-or-census",
             "wenatchee-wa-src-daymet-v4r1",
-            "wenatchee-wa-src-lived-0",
-            "wenatchee-wa-src-lived-1"
+            "wenatchee-wa-src-lived-2"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -134330,12 +136265,11 @@
           "sourceIds": [
             "wenatchee-wa-src-gnis-or-census",
             "wenatchee-wa-src-daymet-v4r1",
-            "wenatchee-wa-src-lived-0",
-            "wenatchee-wa-src-lived-1"
+            "wenatchee-wa-src-lived-2"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -134346,12 +136280,11 @@
           "sourceIds": [
             "wenatchee-wa-src-gnis-or-census",
             "wenatchee-wa-src-daymet-v4r1",
-            "wenatchee-wa-src-lived-0",
-            "wenatchee-wa-src-lived-1"
+            "wenatchee-wa-src-lived-2"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -134362,12 +136295,11 @@
           "sourceIds": [
             "wenatchee-wa-src-gnis-or-census",
             "wenatchee-wa-src-daymet-v4r1",
-            "wenatchee-wa-src-lived-0",
-            "wenatchee-wa-src-lived-1"
+            "wenatchee-wa-src-lived-2"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -134378,12 +136310,11 @@
           "sourceIds": [
             "wenatchee-wa-src-gnis-or-census",
             "wenatchee-wa-src-daymet-v4r1",
-            "wenatchee-wa-src-lived-0",
-            "wenatchee-wa-src-lived-1"
+            "wenatchee-wa-src-lived-2"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -134394,12 +136325,11 @@
           "sourceIds": [
             "wenatchee-wa-src-gnis-or-census",
             "wenatchee-wa-src-daymet-v4r1",
-            "wenatchee-wa-src-lived-0",
-            "wenatchee-wa-src-lived-1"
+            "wenatchee-wa-src-lived-2"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -134410,12 +136340,11 @@
           "sourceIds": [
             "wenatchee-wa-src-gnis-or-census",
             "wenatchee-wa-src-daymet-v4r1",
-            "wenatchee-wa-src-lived-0",
-            "wenatchee-wa-src-lived-1"
+            "wenatchee-wa-src-lived-2"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -134426,12 +136355,11 @@
           "sourceIds": [
             "wenatchee-wa-src-gnis-or-census",
             "wenatchee-wa-src-daymet-v4r1",
-            "wenatchee-wa-src-lived-0",
-            "wenatchee-wa-src-lived-1"
+            "wenatchee-wa-src-lived-2"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -134442,12 +136370,11 @@
           "sourceIds": [
             "wenatchee-wa-src-gnis-or-census",
             "wenatchee-wa-src-daymet-v4r1",
-            "wenatchee-wa-src-lived-0",
-            "wenatchee-wa-src-lived-1"
+            "wenatchee-wa-src-lived-2"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -134458,12 +136385,11 @@
           "sourceIds": [
             "wenatchee-wa-src-gnis-or-census",
             "wenatchee-wa-src-daymet-v4r1",
-            "wenatchee-wa-src-lived-0",
-            "wenatchee-wa-src-lived-1"
+            "wenatchee-wa-src-lived-2"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -134474,42 +136400,39 @@
           "sourceIds": [
             "wenatchee-wa-src-gnis-or-census",
             "wenatchee-wa-src-daymet-v4r1",
-            "wenatchee-wa-src-lived-0",
-            "wenatchee-wa-src-lived-1"
+            "wenatchee-wa-src-lived-2"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "wenatchee-wa-claim-deep-wenatchee-fruit-chill",
+          "id": "wenatchee-wa-claim-deep-wenatchee-water-and-fruit",
           "fieldPaths": [
-            "deepSections.wenatchee-fruit-chill"
+            "deepSections.wenatchee-water-and-fruit"
           ],
           "sourceIds": [
             "wenatchee-wa-src-gnis-or-census",
             "wenatchee-wa-src-daymet-v4r1",
-            "wenatchee-wa-src-lived-0",
-            "wenatchee-wa-src-lived-1"
+            "wenatchee-wa-src-lived-2"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "wenatchee-wa-claim-deep-wenatchee-smoke-pressure",
+          "id": "wenatchee-wa-claim-deep-wenatchee-fire-and-smoke",
           "fieldPaths": [
-            "deepSections.wenatchee-smoke-pressure"
+            "deepSections.wenatchee-fire-and-smoke"
           ],
           "sourceIds": [
             "wenatchee-wa-src-gnis-or-census",
             "wenatchee-wa-src-daymet-v4r1",
-            "wenatchee-wa-src-lived-0",
-            "wenatchee-wa-src-lived-1"
+            "wenatchee-wa-src-lived-2"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []

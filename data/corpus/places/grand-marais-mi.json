@@ -6,24 +6,24 @@
   "tier": "C",
   "country": "USA",
   "region": "Michigan",
-  "municipality": "Grand Marais",
+  "municipality": "Grand Marais CDP (unincorporated), Burt Township, Alger County",
   "name": "Grand Marais (Upper Peninsula)",
   "lat": 46.6722,
   "lon": -85.9752,
-  "elevationM": 190,
-  "reliefContext": "South shore of Lake Superior; snowbelt downwind of cold dry northwesterlies over open water.",
-  "biome": "Northern hardwood-boreal",
+  "elevationM": 183,
+  "reliefContext": "Grand Marais lies at an elevation of 183 m, almost at the level of Lake Superior, around a broad, shallow harbour on the lake’s south shore. Immediately west, the Grand Sable Banks rise about 90 m above the lake at an angle of about 35°, capped by the perched Grand Sable Dunes; sandy outwash plains and forest run south toward the wetlands of the Seney refuge.",
+  "biome": "Northern hardwood forest of sugar maple, beech, yellow birch and hemlock, with jack pine on the dunes and sandy plains and cedar, black spruce and hemlock in the swamps",
   "koppen": "Dfb",
   "archetypes": [
    "lake-effect-snowbelt",
-   "cool-summer-maritime"
+   "lake-moderated"
   ],
   "drivers": [
    "lake-effect"
   ],
-  "summaryShort": "One of the snowiest lake-effect shorelines in the Lower 48 — over 4 m of snow a winter.",
-  "summaryImmersive": "Grand Marais is a small harbour town on the south shore of Lake Superior, in Michigan's Upper Peninsula. In winter, northwest winds cross more than 200 km of open water before they reach this shore, and they bring about 380 cm of snow a year. Winter afternoons average about −2°C and nights about −10°C. Summer is short and cool. Afternoons reach about 23°C, nights drop to about 11°C, and the lake is cold enough to chill the beach on any day with an onshore wind. About 920 mm of precipitation falls in a year, with the most in September and October. The town is far from a hospital or an airport.",
-  "whyDistinct": "Prevailing northwesterly flow over unfrozen Superior produces intense lake-effect convection.",
+  "summaryShort": "A harbour village of 234 at the eastern end of Pictured Rocks, where the Park Service puts snowfall on the nearby dunes at 330 to over 500 cm a year.",
+  "summaryImmersive": "Grand Marais curls around a broad, shallow harbour on the south shore of Lake Superior, at the eastern end of Pictured Rocks National Lakeshore. Just west of town the Grand Sable Banks rise about 90 m above the water, topped by perched dunes and jack pine. Winter is long: from December to February afternoons average about −2 °C and nights about −10 °C, and snow lies on the ground on about 170 days of an average year. The Park Service puts total snowfall on the dunes west of town at about 330 to more than 500 cm and places them in one of the cloudiest regions of the country. Summer is short and mild, with afternoons near 23 °C and nights near 11 °C, and October is the wettest month. In 2020, 234 people lived here. The nearest hospital, a 25-bed critical access hospital in Newberry, is about 50 km southeast, and state highway M-77 ends in town.",
+  "whyDistinct": "Lake Superior sets the terms on both ends of the year. Its surface warms and cools slowly, from about 0 °C to 13 °C over a year around 1970, and the Park Service notes that the lake spares Grand Marais both extreme lows in winter and extreme heat in summer. In the colder months the same open water feeds lake-effect snow, which gives Pictured Rocks and the Munising area some of the highest snowfall in the country. No snowfall normal is published for the village itself, so how much of its snow comes from the lake is inferred, not measured. Prevailing northwesterly winds off the lake also drove sand up the Grand Sable Banks to build the perched dunes west of town.",
   "climate": {
    "tempHighC": [
     -5.4,
@@ -111,64 +111,80 @@
    ],
    "annualPrecipMm": 822,
    "frostFreeDays": 130,
-   "hardinessZone": "4b"
+   "hardinessZone": "5b"
   },
   "soil": {
-   "texture": "Sandy loam",
+   "texture": "Sand: windblown dune sand over sandy glacial outwash",
    "drainage": "good",
    "phRange": [
-    5.2,
+    4.5,
     6.5
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "The Grand Sable soil series, described from Pictured Rocks beside the dunes, is very deep and well drained, formed in windblown sand over sandy outwash, with a very strongly acid surface layer; Kalkaska and Stutts soils occupy the nearby outwash plains. The Park Service finds no soil profile development in the active dune sand. The pH range is an editor’s estimate from those acidity classes, not a published range; test before planting."
   },
   "growability": {
    "score": 38,
+   "hardinessZone": "5b",
    "growsWell": [
-    "Hardy perennials",
-    "Blueberries",
-    "Cool vegetables"
+    "Blueberries on acid sand",
+    "Cool-season and fall vegetables sown in July and early August",
+    "Crops in hoop houses or under row covers",
+    "Native sand cherry and wild rose"
    ],
    "tricky": [
-    "Most tree fruit"
-   ]
+    "Tomatoes, peppers and squash without season extension",
+    "Most tree fruit",
+    "Anything planted out before early June"
+   ],
+   "orchard": "Tree fruit is a stretch. The grid gives only about 836 growing degree days above 10 °C and a coldest night of about −23.5 °C in an average year, and an older Michigan State University bulletin pointed Upper Peninsula growers to a separate fruit variety list from its experiment station at Chatham.",
+   "homeGarden": "The grid estimate gives about 144 frost-free days, but the Park Service puts the dunes’ growing season at about 107 days, and Michigan State University Extension advises that warm-season crops in the Upper Peninsula often cannot go out until early to mid-June. It recommends row covers and black plastic mulch to stretch the season; the acid sand suits blueberries, for which Michigan State University Extension recommends a soil pH of about 4.5–5.5."
   },
   "risks": {
    "wildfire": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Jack pine grows on the dunes and sandy plains; the lightning-started Duck Lake Fire of May 2012, centred about 47 km east-southeast, burned more than 8,500 ha and destroyed 136 structures, including 49 homes and cabins, by the final damage assessment."
    },
    "flood": {
     "level": "low",
-    "trend": "stable"
+    "trend": "worsening",
+    "note": "No river-flood record was found for the village; the grid’s wettest five days of an average year bring about 70 mm, and EPA expects severe rainstorms in Michigan to intensify."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "About 924 mm of precipitation falls in an average year with some in every month, but the longest dry spell averages about 17 days and the sand holds little water."
    },
    "extremeHeat": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The grid shows no days above 35 °C and almost no nights above 20 °C, though the Munising station, about 57 km west-southwest, has recorded 39 °C in July and August."
    },
    "extremeCold": {
-    "level": "high",
-    "trend": "improving"
+    "level": "elevated",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −23.5 °C in the grid; the Grand Marais 2 E station averaged about 13 nights a year at or below −18 °C in 1991–2020, and Munising has recorded −36 °C."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "In June 2023 smoke from Canadian wildfires brought air-quality alerts to Michigan, Minnesota and Wisconsin, and Michigan sent alerts again later that month."
    },
    "storm": {
     "level": "elevated",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Autumn gales on Lake Superior are severe: on 24 October 2017 NWS Marquette recorded gusts of about 124 km/h at Stannard Rock and waves near 9 m high off Grand Island."
    },
    "landslide": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "The Grand Sable Banks stand about 90 m high at about 35°; in winter 2016–2017 snow, ice, sand and erosion sent the Log Slide viewing platform about 30 m down the dune face."
    },
    "coastal": {
     "level": "moderate",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Lake Superior set new high-water records in nearly every month of 2019 and 2020, and after the 1940s the unmaintained harbour breakwater rotted away and sand filled the harbour."
    }
   },
   "scores": {
@@ -182,99 +198,1277 @@
   "liveSignals": {
    "costPressure": 28,
    "accessFriction": 82,
-   "note": "Alger County's eastern shore is among the most isolated lake-effect snowbelts in the Lower 48; Munising Memorial Hospital is the nearest acute-care anchor and Marquette or Traverse City handles specialty care. Seasonal tourism and a thinning year-round base shape housing and service availability.",
+   "note": "Grand Marais is a village of 234 (2020) at the end of M-77, and its own airport serves general aviation. The nearest hospital is Helen Newberry Joy Hospital in Newberry, about 50 km southeast, a 25-bed critical access hospital with a full-time emergency department; Munising Memorial Hospital, also critical access, is about 57 km west-southwest. No source compared local housing costs; the app shows Census housing figures.",
    "sources": [
     {
-     "label": "Munising Memorial Hospital — services",
-     "url": "https://www.mgh.org/"
+     "label": "Wikipedia — Grand Marais, Michigan (2020 census, transportation)",
+     "url": "https://en.wikipedia.org/wiki/Grand_Marais,_Michigan"
     },
     {
-     "label": "Alger County — community profile",
-     "url": "https://www.algercounty.com/"
+     "label": "Wikipedia — Helen Newberry Joy Hospital",
+     "url": "https://en.wikipedia.org/wiki/Helen_Newberry_Joy_Hospital"
+    },
+    {
+     "label": "Michigan Health & Hospital Association — Munising Memorial mobile clinic (read as a search result)",
+     "url": "https://www.mha.org/newsroom/hospitals-help-munising-memorial-mobile-clinic-meets-up-residents-where-they-are/"
     }
    ]
   },
   "relocationFit": [
-   "serious winter lovers"
+   "snow lovers",
+   "seasonal residents",
+   "solitude seekers"
   ],
   "travelFit": [
-   "snow sports",
-   "Pictured Rocks"
+   "Pictured Rocks dunes and lighthouses",
+   "snowmobiling",
+   "sea kayaking",
+   "agate hunting",
+   "birding at Seney"
   ],
-  "whoWouldLove": "People who feel most alive in winter and deep forest.",
-  "whoMightNot": "Anyone needing warmth, services, or long growing seasons.",
-  "confidence": "moderate"
+  "whoWouldLove": "People who want long, snowy winters for snowmobiling, cool summers on a quiet harbour, dunes and lighthouses close by, and very few neighbours.",
+  "whoMightNot": "Anyone who needs a hospital or airport nearby, steady year-round work, warm lake swimming or a long garden season; snow lies on the ground about 170 days a year.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Grand Marais",
+    "role": "village",
+    "population": "234 (2020)",
+    "note": "Unincorporated community and census-designated place in Burt Township, at the northern end of M-77 and the eastern gateway to Pictured Rocks by county road H-58."
+   },
+   {
+    "name": "Burt Township",
+    "role": "town",
+    "population": "411 (2020)",
+    "note": "The civil township that contains Grand Marais; its count includes the village. Burt Township Schools is the local school district."
+   },
+   {
+    "name": "Newberry",
+    "role": "hub",
+    "population": "1,446 (2020)",
+    "note": "Luce County seat about 50 km southeast and the only incorporated community in the county; Helen Newberry Joy Hospital runs a full-time emergency department."
+   },
+   {
+    "name": "Munising",
+    "role": "hub",
+    "population": "1,986 (2020)",
+    "note": "Alger County seat about 57 km west-southwest, at the western end of Pictured Rocks; M-28 runs west to Marquette and east toward Sault Ste. Marie."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk onto the Grand Sable Dunes from Sable Falls",
+    "kind": "trail",
+    "season": "summer to autumn",
+    "note": "The trail starts at the west end of the Sable Falls parking area, crosses Sable Creek and climbs through old jack pine dunes to open sand; stay on the trail, as rare plants grow here."
+   },
+   {
+    "label": "See Sable Falls",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "The falls drop about 23 m over Munising and Jacobsville sandstone on the way to Lake Superior, just west of the village."
+   },
+   {
+    "label": "Look out from the Log Slide",
+    "kind": "vista",
+    "season": "summer to autumn",
+    "note": "About 11 km west by road on H-58, then 1.6 km north; the former platform site is about 53 m above the lake. Rangers warn the climb back up the slope can take over an hour."
+   },
+   {
+    "label": "Walk to the Au Sable Light Station",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Drive about 19 km by road to the Hurricane River Campground, then walk 2.4 km each way past shipwreck remains on the beach; the 1874 tower is about 26 m high and summer tours charge a fee."
+   },
+   {
+    "label": "Visit the Lightkeepers House Museum",
+    "kind": "culture",
+    "season": "summer",
+    "note": "The 1908 keeper’s dwelling at the Harbor of Refuge, leased from the Park Service by the Grand Marais Historical Society."
+   },
+   {
+    "label": "Hunt for agates on the beach",
+    "kind": "water",
+    "season": "summer",
+    "note": "Agate collecting on the Lake Superior beach is one of the village’s summer pastimes, along with swimming, kayaking and fishing."
+   },
+   {
+    "label": "Drive the Marshland Wildlife Drive at Seney",
+    "kind": "wildlife",
+    "season": "15 May to 20 October",
+    "note": "An 11 km one-way road through Seney National Wildlife Refuge, south of Seney, with trumpeter swans, common loons, ospreys and bald eagles; bring insect repellent in spring."
+   },
+   {
+    "label": "Ride the snowmobile trails",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Snowmobiling is the village’s main winter draw, and snowmobiles may enter the interior of Pictured Rocks year round while most park roads are closed from December to March."
+   },
+   {
+    "label": "Join the Great Lakes Sea Kayak Symposium",
+    "kind": "seasonal",
+    "season": "mid-July",
+    "note": "A multi-day sea-kayaking gathering held at the harbour each July."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Seney and the Seney National Wildlife Refuge",
+    "note": "About 36 km south, at the eastern end of the Seney Stretch of M-28: a former lumber town that once held more than 3,000 people and now has under 200, with the wetlands and forests of the Seney National Wildlife Refuge to the south."
+   },
+   {
+    "label": "Munising",
+    "note": "About 57 km west-southwest at the other end of Pictured Rocks, southwest of the colored sandstone cliffs and near Grand Island; its 1991–2020 normals give January afternoons near −5 °C and July afternoons near 23 °C."
+   },
+   {
+    "label": "Mouth of the Two Hearted River",
+    "note": "About 43 km east, where a 38 km river through forested wilderness and peat wetlands reaches Lake Superior; Hemingway borrowed its name for his story."
+   }
+  ]
  },
  "experience": {
-  "feel": "Grand Marais feels like Lake Superior made physical — a snowbelt shore where northwesterlies cross 300 km of open water and dump meters of snow, then surrender to a short, cool, luminous summer that makes winter people feel vindicated.",
+  "feel": "Cool, cloudy and wind-washed for most of the year. July afternoons reach about 24 °C and nights about 12 °C; from December through February afternoons stay below freezing and snow covers the ground.",
   "seasons": {
-   "winter": "Lake-effect season — afternoon highs near −5°C and nights near −10°C, with snow measured in meters and storms that can stack a meter in a week when Superior stays open.",
-   "spring": "Slow thaw — ice retreats from the shore, hardwood buds break under still-cool highs in the single digits, and the first warm afternoons feel earned after months of white.",
-   "summer": "Brief and exquisite — highs near 20°C, Superior-blue water, and a growing season just long enough for blueberries and hardy perennials before autumn returns.",
-   "autumn": "Color and return — maples and birches flare, the first gales rake the shore, and lake-effect snow can arrive before Halloween on a strong northwest flow."
+   "winter": "Afternoons near −2 °C and nights near −10 °C from December to February, with February nights the coldest, near −12 °C. Snow lies on the ground on about 170 days of the year, and most park roads close from December to March while snowmobiles take over.",
+   "spring": "Late and slow. April afternoons average about 8 °C with nights just below freezing, and May reaches about 16 °C by day. Gardeners wait until early or mid-June for warm-season crops, and the Seney marshes are buggy.",
+   "summer": "July and August afternoons near 24 °C and nights near 12 °C, with no days above 35 °C in the grid record. On hot, humid days with a south wind, biting flies along the shore toward Au Sable Point can be fierce.",
+   "autumn": "September afternoons still average about 20 °C, but October falls to about 12 °C and is the wettest month, with about 111 mm. It is gale season: on 24 October 2017 waves near 9 m were measured off Grand Island."
   },
-  "travelerFit": "Visitors come for Pictured Rocks ice caves, snowmobiling, and the rare experience of measuring winter in meters.",
-  "residentFit": "It rewards serious winter lovers and solitude-seekers who can tolerate Munising as the nearest acute-care anchor and a thin year-round service base.",
-  "texture": "A real-tradeoff place: the main things to weigh are extreme cold, storm exposure, and access friction — daily life runs through seasonal tourism and a long drive to specialty care."
+  "travelerFit": "Visitors come for the eastern end of Pictured Rocks: the Grand Sable Dunes, Sable Falls, the Log Slide and the Au Sable Light Station, plus agate hunting and sea kayaking in summer and snowmobiling in winter.",
+  "residentFit": "It suits people who are content in a village of a few hundred, will plan around long drives for a hospital, specialist care or a commercial flight, and like winter enough to live with snow on the ground for nearly half the year.",
+  "texture": "The lake that makes the place also isolates it. The harbour has needed dredging and breakwall repair since the Army Corps of Engineers stopped maintaining its breakwater in the 1940s, the nearest hospital is in Newberry, and one state highway reaches town."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Munising coop",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid-only climatology; station validation pending.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Grand Marais 2 E (USW00014859)",
+    "kind": "noaa",
+    "note": "Station about 2 km east-southeast at an elevation of 190 m; temperature only, no snowfall normal.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00014859&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual, Grand Marais 2 E (USW00014859)",
+    "kind": "noaa",
+    "note": "About 13 nights a year at or below 0 °F (about −18 °C); no snowfall normal published.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00014859&format=csv&includeStationName=true&includeStationLocation=1&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,ANN-TMIN-AVGNDS-LSTH000"
+   },
+   {
+    "label": "NPS — Grand Sable Dunes, Pictured Rocks National Lakeshore",
+    "kind": "other",
+    "note": "Snowfall of 130 to 200+ in (about 330 to more than 500 cm); 70% mean cloud cover; 107-day growing season; dune geology.",
+    "url": "https://www.nps.gov/piro/learn/nature/grand-sable-dunes.htm"
+   },
+   {
+    "label": "NPS — Logging History, Pictured Rocks National Lakeshore",
+    "kind": "other",
+    "url": "https://www.nps.gov/piro/learn/historyculture/logging-history.htm"
+   },
+   {
+    "label": "NPS — Maritime Sites, Pictured Rocks National Lakeshore",
+    "kind": "other",
+    "url": "https://www.nps.gov/piro/planyourvisit/maritime.htm"
+   },
+   {
+    "label": "NPS — Au Sable Light Station",
+    "kind": "other",
+    "url": "https://www.nps.gov/places/au-sable-light-station.htm"
+   },
+   {
+    "label": "NPS — Log Slide",
+    "kind": "other",
+    "url": "https://www.nps.gov/places/log-slide.htm"
+   },
+   {
+    "label": "NPS — Log Slide Overlook closed in 2017",
+    "kind": "other",
+    "url": "https://www.nps.gov/piro/learn/news/log-slide-overlook-closed.htm"
+   },
+   {
+    "label": "NPS — Third rescue at the Log Slide within two weeks (2014)",
+    "kind": "other",
+    "url": "https://www.nps.gov/piro/learn/news/log-slide-2014.htm"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Michigan",
+    "kind": "usda",
+    "note": "The shore strip at Grand Marais is shaded 5b, with 5a a short way inland.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MI300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Michigan (EPA 430-F-16-024, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf"
+   },
+   {
+    "label": "NWS Marquette — Strong fall storm brings high winds and waves, 24 October 2017",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mqt/StrongFallStorm10242017"
+   },
+   {
+    "label": "USFWS — Seney National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/seney"
+   },
+   {
+    "label": "Wikipedia — Grand Marais, Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Marais,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Pictured Rocks National Lakeshore",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pictured_Rocks_National_Lakeshore"
+   },
+   {
+    "label": "Wikipedia — Au Sable Light",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Au_Sable_Light"
+   },
+   {
+    "label": "Wikipedia — Grand Marais Harbor of Refuge Inner and Outer Lights",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Marais_Harbor_of_Refuge_Inner_and_Outer_Lights"
+   },
+   {
+    "label": "Wikipedia — Big Two-Hearted River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Big_Two-Hearted_River"
+   },
+   {
+    "label": "Wikipedia — Two Hearted River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Two_Hearted_River"
+   },
+   {
+    "label": "Wikipedia — Lake Superior (water levels, temperature, climate change)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Superior"
+   },
+   {
+    "label": "Wikipedia — Duck Lake Fire (2012)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Duck_Lake_Fire"
+   },
+   {
+    "label": "Wikipedia — Munising, Michigan (2020 census; 1991–2020 normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Munising,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Newberry, Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Newberry,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Burt Township, Alger County, Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Burt_Township,_Alger_County,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Seney, Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Seney,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Helen Newberry Joy Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Helen_Newberry_Joy_Hospital"
+   },
+   {
+    "label": "Wikimedia Commons — Grand Marais Agate Beach.jpg (CC BY 4.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Grand_Marais_Agate_Beach.jpg"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description: Grand Sable",
+    "kind": "usda",
+    "note": "Read as a search result; the site could not be opened from here.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GRAND_SABLE.html"
+   },
+   {
+    "label": "MSU Extension — Upper Peninsula Michigan gardening calendar",
+    "kind": "academic",
+    "note": "Read as a search result.",
+    "url": "https://www.canr.msu.edu/resources/upper-peninsula-michigan-gardening-calendar"
+   },
+   {
+    "label": "Central Michigan University, Clarke Historical Library — About Hemingway",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.cmich.edu/research/clarke-historical-library/explore-collection/explore-online/michigan-material/ernest-hemingway-in-michigan/about-hemingway"
+   },
+   {
+    "label": "MSU Extension — Soil test before you plant blueberries",
+    "kind": "academic",
+    "note": "Read as a search result: recommends soil pH 4.5–5.5.",
+    "url": "https://www.canr.msu.edu/news/soil_test_before_you_plant_blueberries"
+   },
+   {
+    "label": "MSU Extension — Smart vegetable gardening with season extenders",
+    "kind": "academic",
+    "note": "Read as a search result: row covers, black plastic mulch, high tunnels.",
+    "url": "https://www.canr.msu.edu/news/smart_vegetable_gardening_with_season_extenders"
+   },
+   {
+    "label": "MSU Cooperative Extension — Fruit Varieties for Michigan (F-116)",
+    "kind": "academic",
+    "note": "Read as a search result: separate Upper Peninsula list from the Chatham experiment station.",
+    "url": "https://archive.lib.msu.edu/DMC/extension_publications/F116/F116.pdf"
+   },
+   {
+    "label": "Michigan EGLE — Wildfire smoke in Michigan resulted in several firsts (June 2023)",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://michigan.gov/egle/newsroom/mi-environment/2023/06/14/wildfire-smoke-in-michigan-resulted-in-several-firsts"
+   },
+   {
+    "label": "Good Morning America — Canadian wildfires prompt air quality alerts in US Midwest (June 2023)",
+    "kind": "other",
+    "note": "Read as a search result: alerts in Minnesota and Wisconsin; Michigan statewide alert on 27 June.",
+    "url": "https://www.goodmorningamerica.com/news/story/canadian-wildfires-prompt-air-quality-alerts-us-midwestern-100102478"
+   },
+   {
+    "label": "NPS — Soils, Pictured Rocks National Lakeshore",
+    "kind": "other",
+    "url": "https://www.nps.gov/piro/learn/nature/soils.htm"
+   },
+   {
+    "label": "USDA NRCS — Official soil series descriptions: Kalkaska and Stutts",
+    "kind": "usda",
+    "note": "Read as a search result.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/STUTTS.html"
+   },
+   {
+    "label": "Plantmaps — Grand Marais, Michigan climate data (second source for zone 5b)",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.plantmaps.com/en/clim/c/us/michigan/grand-marais/climate-data"
+   },
+   {
+    "label": "Michigan Health & Hospital Association — Munising Memorial mobile clinic",
+    "kind": "other",
+    "note": "Read as a search result: Munising Memorial is a critical access hospital.",
+    "url": "https://www.mha.org/newsroom/hospitals-help-munising-memorial-mobile-clinic-meets-up-residents-where-they-are/"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025 with no station correction (grid-only, low confidence). The NOAA 1991–2020 normals at Grand Marais 2 E, about 2 km away, agree with the grid’s monthly highs and lows to within about 1.5 °C. That station publishes no snowfall normal, so snowfall comes only from the Park Service’s range, and the share of it owed to the lake is inferred. The hardiness zone is read from the USDA map image; risk levels are editorial.",
   "climateChange": {
-   "outlook2050": "Less lake ice → potentially more lake-effect snow near-term; warming long-term reduces snow overall.",
-   "outlook2100": "Shift from snow to rain events.",
+   "outlook2050": "EPA expects Michigan to keep warming, with more spring rain, more intense rainstorms, and Great Lakes ice that forms later or melts sooner. Warmer winters are likely to shorten the season with snow on the ground, though snowfall has risen across much of the Great Lakes region, and warmer temperatures could bring more lake-effect snow along the Upper Peninsula shore. No downscaled projection for Grand Marais is used here.",
+   "outlook2100": "EPA expects the Great Lakes to warm a further 1.7–3.9 °C over 70 years. Paper birch, quaking aspen, balsam fir and black spruce may decline in the Upper Peninsula as oak, hickory and pine become more common, and EPA says the effect of warming on Great Lakes water levels is not yet known.",
    "keyShifts": [
     {
-     "variable": "Lake ice",
-     "direction": "down"
+     "variable": "Great Lakes ice cover",
+     "direction": "down",
+     "note": "Winter ice coverage on the Great Lakes has fallen 63% since the early 1970s (EPA), though Lake Superior still reached 95% ice cover in 2019."
+    },
+    {
+     "variable": "Lake Superior summer surface temperature",
+     "direction": "up",
+     "note": "A University of Minnesota Duluth study found summer surface water warmed about 2.5 °C between 1979 and 2007, faster than the surrounding air."
+    },
+    {
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "Rain on the four wettest days of the year has risen about 35% across the Midwest in the last half century (EPA)."
+    },
+    {
+     "variable": "Snow-cover season",
+     "direction": "down",
+     "note": "EPA expects warmer temperatures to shorten the season when the ground is snow-covered, even where snowfall itself has increased."
+    },
+    {
+     "variable": "Boreal trees",
+     "direction": "down",
+     "note": "Paper birch, quaking aspen, balsam fir and black spruce may decline in the Upper Peninsula (EPA)."
     }
    ],
-   "resilienceNote": "Snow-economy is vulnerable."
-  }
- },
- "history": {
-  "why": "Winter wind here has a 300 km run across open Lake Superior before it hits sand and forest, so snow is not a decoration but a structural season. Prevailing northwesterlies over unfrozen water produce intense lake-effect convection; Redfield-class totals are the U.P. version of that engine. Summers stay cool and short. The same lake that dumps metres of snow is the air conditioner that makes July exquisite. Ice loss may eventually change the snow machine — or make lake-effect more intense in windows when the lake stays open. Either way, a harbor this small feels the experiment first.",
-  "immersive": "Winter winds cross 300 km of open Lake Superior before reaching this sandy shore, dumping colossal snow totals. Summers are short, cool, and exquisite; winters are defining. Communities along the Grand Marais–Munising shore measure snow in meters, not centimeters. Pictured Rocks rise just west; the harbor itself is a dune-and-ice working edge, with July highs near 23°C because the lake is a heat sink. October gales can return the snow machine before the maples are fully bare. Isolation is structural: one highway, volunteer-scale services, and a lake that does not forgive a late crossing. Ice loss may change the snow bands, or intensify them in windows when Superior stays open.",
-  "seasons": {
-   "winter": "Deep, white, and wind-driven — afternoons just under freezing, nights near −10°C, and lake-effect squalls marching in off open Superior on every northwest wind until snowbanks top the car roofs. Skies stay gray for days while the lake is unfrozen; in a hard winter, when ice finally locks the shore, the bands slacken and the sun returns. On some weekends snowmobiles outnumber cars.",
-   "summer": "Short, bright, and cool — afternoons near 23°C, nights near 11°C, and a lake far too cold for long swims outside the shallow harbour. When warm air slides over the cold water, fog banks drift ashore and blot out the dunes for an hour or a day, but most days are clear, with sunsets after half past nine in late June and the occasional thunderstorm rolling off the land."
+   "resilienceNote": "The lake should keep sparing Grand Marais the worst heat and cold, but the village’s snow-based winter economy, its sand-prone harbour and its single road leave it exposed to changes in ice, storms and lake levels."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Seney flats (≈40 km S, inland)",
-    "note": "Away from the shore the lake-effect snow thins out, winter nights run colder, and summer afternoons warmer — a continental interior a short drive from a maritime harbour."
+    "id": "snow-off-the-lake",
+    "title": "Snow off an unfrozen lake",
+    "paragraphs": [
+     "Lake Superior’s surface changes temperature slowly, ranging from about 0 °C to 13 °C over a year around 1970, and that lag sets the shape of the year at Grand Marais. The slow-changing water tempers the air in both summer and winter and, in the colder months, feeds lake-effect snow on the shore. That is why Pictured Rocks and the Munising area rank among the snowiest places in the country.",
+     "The Park Service puts total snowfall at the Grand Sable Dunes at about 330 to more than 500 cm and describes the area as the second cloudiest region of the United States, with a mean cloud cover of 70%. The grid estimate counts snow on the ground on about 170 days of an average year. No snowfall normal is published for Grand Marais itself; the nearby Grand Marais 2 E station reports temperature only, so the village’s own share of lake-effect snow is an inference from its position on the shore.",
+     "How much ice forms decides how long the snow machine runs. Lake Superior reached 95% ice cover in 2019, but EPA reports that winter ice across the Great Lakes has fallen 63% since the early 1970s. Warmer temperatures could bring more lake-effect snow along the Upper Peninsula shore, even as warmer winters shorten the season with snow on the ground."
+    ]
    },
    {
-    "label": "Au Sable Point (≈20 km W)",
-    "note": "The exposed headland takes Lake Superior's full fetch: gales, fog, and the shipwrecks that put a lighthouse there in 1874."
+    "id": "perched-dunes",
+    "title": "Dunes perched on a glacial bank",
+    "paragraphs": [
+     "The Grand Sable Banks west of town are a pile of glacial sand and rubble that may have formed as a kame terrace along a meltwater river. About 9,500 years ago, the Park Service explains, lake levels in the basin dropped and left the area high and dry. Between 6,000 and 4,000 years ago the land rebounded from the weight of the ice, and ancestral Lake Superior rose to glacial Lake Nipissing, about 12 m higher than today.",
+     "As the rising lake cut into the banks, they became an active, north-facing slope, and prevailing northwesterly winds lifted loose sand onto the plateau above. The result is one of the best examples of perched dunes in the world: open sand and jack pine whose highest summits stand up to about 85 m above the lake, above a slope of about 35°. Buried soils and stands of dead ghost forest record episodes when moving sand overran the woods.",
+     "Most of the active dune field is protected as the Grand Sable Dunes Research Natural Area, designated in 1994 and covering about 7.3 km². The Park Service says the dunes were never inhabited, mined or logged. Pitcher’s thistle, grape ferns and orchids grow among the dune grass, and a few deer winter in the jack pine patches. Visitors are asked to stay on the trails and open sand."
+    ]
+   },
+   {
+    "id": "harbour-of-refuge",
+    "title": "A harbour of refuge that fills with sand",
+    "paragraphs": [
+     "In the 1870s, as traffic on Lake Superior grew, there was no safe harbour between Whitefish Bay and Grand Island. The Army Corps of Engineers began work at Grand Marais in 1881 and over the next decade dredged the bay, built a timber pile breakwater about 1,760 m long, and lined a new channel with two timber crib piers about 210 m long. Range lights followed on the west pier in 1895 and 1898.",
+     "As ships grew larger the harbour mattered less, and in the 1940s the Corps stopped maintaining the breakwater. It rotted away, and sand moved in. Paying for dredging and breakwall repair has caused many local controversies since. In 2011 the village drew more than 1.28 million online “cheers” in a Reader’s Digest contest and won $40,000 toward its harbour, along with national attention to its plight.",
+     "The harbour’s Coast Guard history is still on the shore. The U.S. Life-Saving Service built a station here in 1899; the Coast Guard replaced it in 1938 and closed it in 1981, and the building now serves as a ranger station. The 1908 keeper’s house became the Lightkeepers House Museum, and the inner range light still holds its Fresnel lens."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Grand Marais sits where a cold, slow-changing lake meets a sand coast. Lake Superior keeps the village from the deepest cold and from real heat, and the Park Service notes how the water tempers both seasons. The same open water feeds the lake-effect snow that gives this stretch of shore some of the highest snowfall in the country, and the winds off it built the perched dunes west of town. What is measured here is temperature at a station just outside the village; the snow totals are the Park Service’s range, and the lake’s share of them is an inference from the shoreline position. Changing ice cover will decide how that balance shifts.",
   "history": [
-   "Ernest Hemingway never actually fished the Two Hearted River. In the summer of 1919, back from the First World War with a leg full of shrapnel, he took the train to Seney and fished the Fox River in the cut-over pine country south of Grand Marais. When he turned the trip into his great short story Big Two-Hearted River, he borrowed the name of the stream that runs into Lake Superior east of town because, he later said, it sounded better. That mix of real and borrowed geography suits Grand Marais, a village that has reinvented itself several times on the same sand.",
-   "For centuries the harbour here — the only good shelter on a long, cliff-bound stretch of the south shore — served Ojibwe families as a fishing camp and a stop on canoe journeys along Gitche Gumee, the big lake. French voyageurs named it for the marsh behind the beach. In the lumber boom of the late nineteenth century the town filled with mills and saloons, and loggers on the Grand Sable Dunes sent pine logs thundering down a steep sand chute straight into the lake for shipment; the Log Slide is still there. When the timber ran out around 1910, the mills closed and most of the population left almost as fast as it had arrived.",
-   "What stayed was the lake. Lake Superior's long fetch and sudden gales wrecked so many ships along this coast that a lighthouse went up at Au Sable Point in 1874 and a life-saving station at Grand Marais a generation later; the ribs of old wrecks still surface on the beach after storms. In 1966 Congress made the cliffs and dunes to the west into Pictured Rocks, the first national lakeshore in the country, and Grand Marais became its quiet eastern gateway. Today the village lives on summer hikers, autumn colour and winter snowmobilers, with close to four metres of snow in a typical year."
+   "The Grand Sable Dunes west of Grand Marais figure in Ojibwa legend as Gitchee Nagow, the Great Sands, and were reportedly a traditional place of fasting stations used in religious ceremonies at important points in Ojibwa life. European accounts of les Grandes Sables begin with the French traders Radisson and Groseilliers in 1658. The name Grand Marais is French for “great marsh”, after the large, shallow harbour; New France traders also used marais to mean a harbour of refuge.",
+   "Logging made the town and then emptied it. About 300 people lived and worked in the mill town in 1884, but the pine mill closed for lack of logs in 1885 and by 1890 only 177 remained. In 1893 the Manistique Railroad ran a spur north from Seney, and by 1896 one mill alone was shipping 40 million board feet a year and the population had boomed to 2,000. When the pine ran out the Marais Lumber Company closed in 1909, the railroad abandoned the line a year later, and the town slipped into depression.",
+   "After the lumbering era ended around 1910, much of the land that now forms the national lakeshore reverted to the state for unpaid taxes. In 1966 Congress made the shore between Munising and Grand Marais into Pictured Rocks, the first national lakeshore in the United States, and Grand Marais became its eastern gateway. The village counted 234 people in 2020. It is now a four-season destination for snowmobiling, hiking, kayaking, fishing and agate hunting, and the writer Jim Harrison kept a cabin here."
   ],
-  "deepTitle": "Dune harbour",
+  "deepTitle": "Shipwreck coast",
   "deep": [
-   "The Grand Sable Dunes are perched dunes: sand blown up onto a bluff that already stands high above the lake, so they rise roughly 90 m from the water. The lumbermen's Log Slide used that drop as a free conveyor. A slide down was quick; the climb back up is a famous trap for tourists who underestimate it.",
-   "Au Sable Light, built in 1874, guarded a reef that had already claimed many ships. Keepers lived there through the shipping season, cut off by sand and water, and the station's foghorn sounded for days at a time when cold lake air met warmer summer winds. The wrecks of the steamers Sitka, Gale Staples and Mary Jarecki lie in the shallows nearby, and their timbers appear and disappear with shifting sand.",
-   "Hemingway's Upper Peninsula stories are full of the burned, cut-over country he saw in 1919 — the town of Seney nearly gone, blackened stumps, grasshoppers turned dark by the fire. That landscape is now the Seney National Wildlife Refuge, a vast marsh of cranes, loons and trumpeter swans, and the Fox River still runs through it.",
-   "Living in Grand Marais means planning around snow and distance. The village has a few hundred year-round residents, one road south, and a winter that can close it for days at a time when lake-effect bands stall overhead. Summer brings campers, boaters and agate hunters combing the beaches; by November the motels are shuttered and the lake takes over again."
+   "Au Sable Point, about 12 km west of the village, hides a sandstone reef that lies as little as 1.8 m below the surface and runs nearly 1.6 km into the lake. It was a notorious ship trap on Lake Superior’s shipwreck coast: the passenger ship Lady Elgin stranded there in 1859. Cold lake air meeting the warmth of the dunes bred thick fog. A lighthouse, a brick tower about 26 m high, was lit there on 19 August 1874, and keepers staffed it for 84 years until the Coast Guard automated it in 1958.",
+   "The Log Slide, about 11 km west of town by road, recalls how logs reached the Grand Marais mills. Loggers built a wooden chute into the Grand Sable Dunes at a point about 90 m above the lake, at an angle of about 35°, and sent decked logs down it in spring to be rafted east. It is most often linked to “Daylight Johnny” Gillece. The chute is gone, and rangers warn that the slope can take as little as five minutes to descend but over an hour to climb.",
+   "Ernest Hemingway’s story “Big Two-Hearted River”, published in 1925, opens with Nick Adams stepping off the train at Seney into burned-over country. The setting is deliberately inexact: Seney burned in 1891, not 1919, and the east branch of the Fox River where Nick camps is not a day’s hike from town. Hemingway fished near Seney in 1919 and is said to have borrowed the title from the Two Hearted River, whose mouth is about 43 km east of Grand Marais, because he found that name more poetic.",
+   "From 1954 to 1957 the village was home to Grand Marais Air Force Station, an Air Defense Command radar station that watched the northern frontier of the United States. It closed after only a few years, leaving the village to its harbour, its lights and its winter visitors."
   ]
  },
  "hero": {
   "file": "Grand Marais Agate Beach.jpg",
-  "alt": "Agate Beach on Lake Superior at Grand Marais, Michigan, with the Grand Sable bluffs beyond"
+  "alt": "Agate Beach on the Lake Superior shore at Grand Marais, Michigan, in July 2026"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 183 m (600 ft, GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Michigan",
+    "quote": "Elevation [3] 600 ft (180 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Coordinates 46.672, −85.975 match the named place",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Michigan",
+    "quote": "Coordinates : 46°40′19″N 85°58′28″W / 46.67194°N 85.97444°W",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Unincorporated CDP in Burt Township, Alger County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Michigan",
+    "quote": "an unincorporated community and census-designated place (CDP) in Alger County ... located within Burt Township",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Population 234 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Michigan",
+    "quote": "As of the 2020 census, Grand Marais had a population of 234.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Eastern gateway to Pictured Rocks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Michigan",
+    "quote": "the community is the eastern gateway to the Pictured Rocks National Lakeshore via H-58",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Snowfall at the Grand Sable Dunes about 330 to more than 500 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/nature/grand-sable-dunes.htm",
+    "quote": "total accumulation of snow ranges from 130 to 200+ inches",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Second cloudiest region, 70% cloud cover",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/nature/grand-sable-dunes.htm",
+    "quote": "The dunes are in the second most cloudy region of the United States, with an annual mean cloud cover of 70%.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Grand Sable Banks about 90 m (300 ft) above the lake at about 35°",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pictured_Rocks_National_Lakeshore",
+    "quote": "the Grand Sable Banks rise to heights of up to 300 ft. at a 35-degree angle from the shore of Lake Superior",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Town almost at lake level (lake datum 183.2 m)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Superior",
+    "quote": "above the datum ( 601.1 ft or 183.2 m )",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Shallow harbour; Grand Marais means great marsh",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Michigan",
+    "quote": "The name Grand Marais (French: great marsh) is a reference to the large, shallow harbor.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Sandy plains in the southeastern inland part of the lakeshore",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/nature/soils.htm",
+    "quote": "Plains sands occur throughout the Kingston Plains ... and extend into the southeastern and southcentral portions of the inland buffer zone.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Upland mesic forest of sugar maple, beech, yellow birch, hemlock; swamps of cedar, black spruce, hemlock",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/historyculture/logging-history.htm",
+    "quote": "the upland mesic, comprised of sugar maple, beech, yellow birch and hemlock ... Swamps were generally cedar, black spruce and hemlock.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Jack pine on the dunes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/nature/grand-sable-dunes.htm",
+    "quote": "the dunes also contain dense jack pine forests",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb: coldest month mean about −7 °C, warmest about 17.6 °C, four months at or above 10 °C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Feb high −2.5, low −11.6; Jul high 23.6, low 11.6; Jun–Sep means above 10 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.archetypes",
+    "claim": "Lake-effect snowbelt: Pictured Rocks has some of the highest snowfall in the country",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pictured_Rocks_National_Lakeshore",
+    "quote": "Due to the lake-effect snow, Pictured Rocks and the Munising area have some of the highest snowfall levels across the country.",
+    "via": "page"
+   },
+   {
+    "field": "place.archetypes",
+    "claim": "Lake-moderated",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/nature/grand-sable-dunes.htm",
+    "quote": "The proximity of Lake Superior prevents extreme low temperatures in winter and extreme warm temperatures in summer.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Lake surface 0–13 °C around 1970; moderates air; creates lake-effect snow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Superior",
+    "quote": "seasonally ranging between 32 and 55 °F (0 and 13 °C) around 1970, helps to moderate surrounding air temperatures ... and creates lake-effect snow",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Northwesterly winds built the perched dunes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/nature/grand-sable-dunes.htm",
+    "quote": "Unconsolidated sand on this slope was entrained by predominant northwesterly winds and deposited on the plateau top",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "No snowfall normal published for Grand Marais 2 E",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00014859&format=csv&includeStationName=true&includeStationLocation=1&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,ANN-TMIN-AVGNDS-LSTH000",
+    "quote": "ANN-SNOW-NORMAL field empty for USW00014859",
+    "via": "page"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Grand Marais 2 E station about 2 km east-southeast at 190 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00014859&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL",
+    "quote": "USW00014859, 46.6667, -85.9500, 190.2",
+    "via": "page"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Station monthly normals within about 1.5 °C of the grid",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00014859&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL",
+    "quote": "Jan 24.3/13.6 °F, Jul 74.5/54.6 °F, Aug 75.0/55.7 °F",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Grand Sable series: very deep, well drained, sandy eolian over sandy outwash, very strongly acid surface; Kalkaska and Stutts on outwash plains",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GRAND_SABLE.html",
+    "quote": "very deep, well drained soils that formed in sandy eolian deposits overlying buried soils that formed in sandy outwash",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "No soil profile development in active dune sand",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/nature/grand-sable-dunes.htm",
+    "quote": "No soil profile development can be observed in modern surface deposits.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "USDA 2023 zone 5b on the shore strip",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/MI300_HS.png",
+    "quote": "Shore strip at the Alger–Luce line shaded 5b (−26.1 to −23.3 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Second source: Grand Marais in zone 5b",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/michigan/grand-marais/climate-data",
+    "quote": "Plantmaps.com also places the town in Zone 5b",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "Growing degree days 836; coldest night −23.5 °C; frost-free 144 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 836; coldestNightOfAnAverageYearC −23.5; frostFreeDays 144",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Growing season averages 107 days at the dunes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/nature/grand-sable-dunes.htm",
+    "quote": "the growing season averages 107 days annually",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "UP warm-season crops often not out until early to mid-June",
+    "verdict": "supported",
+    "sourceUrl": "https://www.canr.msu.edu/resources/upper-peninsula-michigan-gardening-calendar",
+    "quote": "Gardeners in the Upper Peninsula often cannot plant warm-season crops until early to mid-June.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Fall vegetables planted July through early August",
+    "verdict": "supported",
+    "sourceUrl": "https://www.canr.msu.edu/resources/upper-peninsula-michigan-gardening-calendar",
+    "quote": "Most fall vegetables can be planted from July through early August in the Upper Peninsula.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Row covers and black plastic mulch as season extenders",
+    "verdict": "supported",
+    "sourceUrl": "https://www.canr.msu.edu/news/smart_vegetable_gardening_with_season_extenders",
+    "quote": "lists cold frames, high tunnels, black plastic mulch, row covers, and cloches as season extenders",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Blueberry soil pH 4.5–5.5 (MSU Extension)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.canr.msu.edu/news/soil_test_before_you_plant_blueberries",
+    "quote": "Michigan State University Extension recommends the soil pH be between 4.5 and 5.5.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Separate UP fruit variety list from Chatham station",
+    "verdict": "supported",
+    "sourceUrl": "https://archive.lib.msu.edu/DMC/extension_publications/F116/F116.pdf",
+    "quote": "a separate Upper Peninsula list can be requested from the Upper Peninsula Experiment Station in Chatham",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Wild roses and sand cherries on the dunes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/nature/grand-sable-dunes.htm",
+    "quote": "the smell of wild roses fills the air. Sand cherries ripen in the heat.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Duck Lake Fire: lightning, May 2012, 21,135 acres, 136 structures incl. 49 homes/cabins",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Duck_Lake_Fire",
+    "quote": "Damage assessments found 136 structures lost: 49 homes/cabins ... on 21,135 burnt acres.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Duck Lake Fire centre about 47 km east-southeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Duck_Lake_Fire",
+    "quote": "46.535301°N 85.394354°W (great-circle 46.8 km at 109°)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Severe rainstorms likely to intensify",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf",
+    "quote": "spring rainfall and annual precipitation are likely to increase, and severe rainstorms are likely to intensify",
+    "via": "page"
+   },
+   {
+    "field": "place.risks",
+    "claim": "Wettest 5 days about 70 mm; dry spell about 17 days; precip 924 mm; 0 days above 35 °C; 0.1 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wettest5DayMm 70.1; longestDrySpellDays 16.6; precipMm 923.8; daysAbove35C 0; nightsAbove20C 0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Munising record highs 39 °C in July and August",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Munising,_Michigan",
+    "quote": "Record high °F (°C) ... 103 (39) 103 (39)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Grand Marais 2 E: 12.9 nights at or below 0 °F",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00014859&format=csv&includeStationName=true&includeStationLocation=1&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,ANN-TMIN-AVGNDS-LSTH000",
+    "quote": "GRAND MARAIS 2 E, MI US, ANN-TMIN-AVGNDS-LSTH000 value 12.9",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Munising record low −36 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Munising,_Michigan",
+    "quote": "Record low °F (°C) −27 (−33) −33 (−36)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "June 2023 smoke alerts in MN, WI, MI; Michigan statewide alert 27 June",
+    "verdict": "supported",
+    "sourceUrl": "https://www.goodmorningamerica.com/news/story/canadian-wildfires-prompt-air-quality-alerts-us-midwestern-100102478",
+    "quote": "Minnesota and Wisconsin were under air quality alerts ... Michigan's EGLE issued an air quality alert for the entire state.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "24 Oct 2017 gust 77 mph (124 km/h) at Stannard Rock; waves near 30 ft off Grand Island",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mqt/StrongFallStorm10242017",
+    "quote": "The highest wind gust recorded was 77 mph ... off the coast of Grand Island ... peak wave height near 30 feet.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Log Slide platform slid about 100 ft (30 m) down the dune",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/news/log-slide-overlook-closed.htm",
+    "quote": "Heavy snow, ice, and sand deposits followed by erosion has caused the platform to break off and slide about 100 feet down the face of the dune.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Lake Superior records in 2019 and 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Superior",
+    "quote": "2019 and 2020 set new high-water records in nearly every month.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Breakwater unmaintained from the 1940s, rotted; sand filled harbour",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais_Harbor_of_Refuge_Inner_and_Outer_Lights",
+    "quote": "in the 1940s the Corps of Engineers stopped maintaining the breakwater. It quickly rotted away, allowing sand to fill the harbor.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Burt Township 411 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Burt_Township,_Alger_County,_Michigan",
+    "quote": "As of the 2020 census, its population was 411.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Burt Township Schools",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Michigan",
+    "quote": "Burt Township Schools is the local school district.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Newberry 1,446 (2020), Luce County seat, only incorporated community",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Newberry,_Michigan",
+    "quote": "county seat of Luce County ... the only incorporated community in Luce County. The population was 1,446 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Newberry about 50 km southeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Newberry,_Michigan",
+    "quote": "46.35222°N 85.51056°W (great-circle 50.2 km at 135°)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Munising 1,986 (2020), Alger County seat; M-28 west to Marquette and east to Sault Ste. Marie",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Munising,_Michigan",
+    "quote": "It is the county seat of Alger County. The population was 1,986 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Munising about 57 km west-southwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Munising,_Michigan",
+    "quote": "46.42722°N 86.62917°W (great-circle 57.0 km at 242°)",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "HNJH 25-bed critical access hospital with full-time emergency department",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Helen_Newberry_Joy_Hospital",
+    "quote": "operates a 25-bed acute care hospital ... a full-time Emergency Department ... is a Critical Access Hospital",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Munising Memorial is a critical access hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mha.org/newsroom/hospitals-help-munising-memorial-mobile-clinic-meets-up-residents-where-they-are/",
+    "quote": "describes the facility as a critical access hospital serving rural Michigan",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Grand Marais Airport is general aviation; M-77 terminus",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Michigan",
+    "quote": "Grand Marais Airport is a general aviation airport. ... Grand Marais is the northern terminus of M-77.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Dunes trail from west end of Sable Falls parking area across Sable Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/nature/grand-sable-dunes.htm",
+    "quote": "the trail that begins at the west end of the Sable Falls parking area ... crosses a bridge over Sable Creek",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Sable Falls drops 23 m over Munising and Jacobsville sandstone",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pictured_Rocks_National_Lakeshore",
+    "quote": "Sable Falls tumbles 75 feet (23 m) over several cliffs of Munising and Jacobsville sandstone",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Log Slide 7 mi (11 km) west on H-58 then 1.0 mi north",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/log-slide.htm",
+    "quote": "approximately 7 miles west of Grand Marais on Alger County Road H-58, and then 1.0 mile north",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Overlook 175 ft (53 m) above the lake",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/news/log-slide-overlook-closed.htm",
+    "quote": "The Log Slide Overlook sits 175 feet above Lake Superior",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Climb back can take over an hour",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/news/log-slide-2014.htm",
+    "quote": "can take as little as five minutes to walk down but over an hour to climb back up",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Au Sable: 12 mi (19 km) by road, 1.5 mi (2.4 km) walk, 86 ft tower, shipwreck remains, fee tours",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/planyourvisit/maritime.htm",
+    "quote": "Drive 12 miles west of Grand Marais ... walk 1.5 miles ... Tours are available for a fee during summer.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Lightkeepers House Museum in 1908 dwelling leased by the Historical Society",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/planyourvisit/maritime.htm",
+    "quote": "built in 1908 ... as the Lightkeeper's dwelling ... The Grand Marais Historical Society leases the building",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Agate collecting, kayak symposium in mid-July, snowmobiling",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Michigan",
+    "quote": "In mid July, the Great Lakes Sea Kayak Symposium is held at the harbor.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Marshland Wildlife Drive 7 mi one way, open 15 May–20 Oct; swans, loons, osprey, eagles; buggy",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/seney",
+    "quote": "The Marshland Wildlife Drive (7 miles) ... one-way ... (Open May 15 to October 20)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Park roads closed Dec–Mar; snowmobiles allowed year round",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pictured_Rocks_National_Lakeshore",
+    "quote": "All other park roads are closed from December to March ... Snowmobiles are permitted into the interior of the park year round.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Seney: eastern end of Seney Stretch, over 3,000 once, under 200 now; 36 km south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Seney,_Michigan",
+    "quote": "Seney quickly grew to over 3,000 people ... It currently has less than 200 people.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Munising normals Jan −4.8 °C, Jul 22.6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Munising,_Michigan",
+    "quote": "Mean daily maximum °F (°C) 23.4 (−4.8) ... 72.7 (22.6)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Two Hearted River 38 km through forested wilderness and peat wetlands; mouth 43 km east",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Two_Hearted_River",
+    "quote": "The river runs approximately 23.6 miles (38.0 km) through forested wilderness ... extensive peat wetlands",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter highs/lows −2.2/−10.0 °C; Feb low −11.6; snowpack 171 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC −2.2, meanLowC −10; Feb low −11.6; snowpackDays 171.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Summer: Jul/Aug highs 23.6/23.4, lows 11.6/12.0 (JJA 22.6/10.6)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul 23.6/11.6, Aug 23.4/12.0; summer meanHighC 22.6, meanLowC 10.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "April 8.2/−1.9; May 15.6; Sep 19.8; Oct 12.3 and 110.9 mm (wettest)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Apr 8.2/−1.9, May 15.6, Sep 19.8, Oct 12.3, Oct precip 110.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Biting flies with a south wind near Au Sable",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/au-sable-light-station.htm",
+    "quote": "On hot, humid days in summer with a south wind, biting flies in this area can be fierce",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Seney buggy in spring",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/seney",
+    "quote": "Seney can be a buggy place. In the spring it is especially important to wear long sleeves and bug spray.",
+    "via": "page"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Dredging and breakwall-repair controversies",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Michigan",
+    "quote": "Many controversies in the little town relate to the costs of dredging and breakwall-repair operations",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Ice cover down 63%; snow-cover season shorter; snowfall up; lakes warm 3–7 °F in 70 years; boreal trees decline",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf",
+    "quote": "Since the early 1970s, winter ice coverage in the Great Lakes has decreased by 63 percent.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Four wettest days up about 35%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf",
+    "quote": "rainfall during the four wettest days of the year has increased about 35 percent",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Lake Superior summer surface +2.5 °C 1979–2007; 95% ice in 2019; more UP lake-effect snow possible",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Superior",
+    "quote": "Summer surface temperatures ... increased by about 4.5 °F (2.5 °C) between 1979 and 2007",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[perched-dunes]",
+    "claim": "Kame terrace; high and dry about 9,500 years ago; Nipissing about 12 m higher",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/nature/grand-sable-dunes.htm",
+    "quote": "forming glacial Lake Nipissing ... about 40 feet higher than present Lake Superior",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[perched-dunes]",
+    "claim": "RNA designated 1994, 2.8 sq mi; never inhabited, mined or logged; deer winter in jack pine",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/nature/grand-sable-dunes.htm",
+    "quote": "The RNA was designated by the Lakeshore in 1994 ... comprises 2.8 square miles",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[perched-dunes]",
+    "claim": "Dune summits up to 85 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pictured_Rocks_National_Lakeshore",
+    "quote": "The summits of the tallest dunes are as high as 275 feet (85 m) above lake level.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[harbour-of-refuge]",
+    "claim": "Corps work from 1881; 1,760 m breakwater; 210 m piers; lights 1895 and 1898; inner light Fresnel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais_Harbor_of_Refuge_Inner_and_Outer_Lights",
+    "quote": "constructed a 5,770 feet (1,760 m) timber pile breakwater ... two timber crib piers 700 feet (210 m) long",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[harbour-of-refuge]",
+    "claim": "Reader’s Digest 2011: 1,281,724 cheers, $40,000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Michigan",
+    "quote": "Grand Marais attained 1,281,724 “cheers” and won the top municipal first prize of $40,000",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[harbour-of-refuge]",
+    "claim": "Coast Guard station 1938 replacing 1899 structure; deactivated 1981; ranger station",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/planyourvisit/maritime.htm",
+    "quote": "The U.S. Coast Guard opened this station in 1938, replacing a structure built in 1899 by the U.S. Life Saving Service.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Gitchee Nagow; fasting stations; Radisson and Groseilliers 1658",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/nature/grand-sable-dunes.htm",
+    "quote": "the “Gitchee Nagow” (Great Sands), figured prominently in Ojibwa legend ... beginning with Radisson and Groseillers in 1658",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "300 in 1884; mill closed 1885; 177 in 1890; 1893 spur from Seney; 2,000 by 1896; closed 1909; line abandoned 1910",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/historyculture/logging-history.htm",
+    "quote": "By 1890 the population was down to 177 people. Six years before, 300 people lived and worked",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Land reverted after 1910; first national lakeshore 1966",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pictured_Rocks_National_Lakeshore",
+    "quote": "After the lumbering era ended around 1910, much of the land ... reverted to the state of Michigan for unpaid property taxes.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Jim Harrison kept a cabin; four-season destination",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Michigan",
+    "quote": "The Michigan-born writer Jim Harrison (1937–2016) had a cabin in Grand Marais",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Au Sable reef 6 ft below surface, nearly 1 mi out; Lady Elgin 1859; fog from cold air and warm dunes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Au_Sable_Light",
+    "quote": "only 6 feet (1.8 m) below the surface and extends nearly 1 mile (1.6 km) ... Lady Elgin which was stranded there in 1859",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Light lit 19 August 1874; 86 ft tower; staffed 84 years until 1958",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/au-sable-light-station.htm",
+    "quote": "the light station was continually staffed for 84 years, until the Coast Guard left in 1958",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Au Sable Point about 12 km west",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Au_Sable_Light",
+    "quote": "46.67306°N 86.139333°W (great-circle 12.6 km at 271°)",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Log slide at about 300 ft (90 m) at about 35°, linked to Daylight Johnny Gillece, rafted to Grand Marais mills",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/learn/historyculture/logging-history.htm",
+    "quote": "at a point approximately 300 feet above the lake surface. The angle of the slide would have been about 35 degrees.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Big Two-Hearted River published 1925; Seney burned 1891 not 1919; Fox east branch not a day’s hike; 1919 trip",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Two-Hearted_River",
+    "quote": "Seney burned in 1891, not in 1919; ... the east branch of the Fox River, where he camps, is not a day's hike from the town.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Hemingway took the Two-Hearted name for its poetry",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cmich.edu/research/clarke-historical-library/explore-collection/explore-online/michigan-material/ernest-hemingway-in-michigan/about-hemingway",
+    "quote": "Hemingway was writing about the nearby Fox River, but liked the Two-Hearted name and appropriated it",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Grand Marais Air Force Station 1954–1957, Air Defense Command radar",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Michigan",
+    "quote": "The community was home to the Grand Marais Air Force Station from 1954 to 1957.",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "CC BY 4.0; description names Agate Beach, Grand Marais, July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Marais_Agate_Beach.jpg",
+    "quote": "Agate Beach on the shores of Lake Superior in Grand Marais, Michigan. July 2026",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.municipality",
+    "was": "Grand Marais",
+    "now": "Grand Marais CDP (unincorporated), Burt Township, Alger County",
+    "why": "Grand Marais is an unincorporated community and census-designated place in Burt Township, not a municipality (Wikipedia, Grand Marais, Michigan)."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "where the Park Service puts a winter’s snowfall at about 330 to more than 500 cm",
+    "now": "A harbour village of 234 at the eastern end of Pictured Rocks, where the Park Service puts snowfall on the nearby dunes at 330 to over 500 cm a year.",
+    "why": "The NPS range (130 to 200+ in) is given for the Grand Sable Dunes, west of the village, not for the village itself."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The Park Service puts total snowfall at about 330 to more than 500 cm and places the dunes",
+    "now": "The Park Service puts total snowfall on the dunes west of town at about 330 to more than 500 cm and places them",
+    "why": "The NPS snowfall range is stated for the Grand Sable Dunes."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "burned more than 8,500 ha and destroyed 132 structures, including 46 homes",
+    "now": "burned more than 8,500 ha and destroyed 136 structures, including 49 homes and cabins, by the final damage assessment",
+    "why": "The early count (132 structures, 46 homes) was superseded; Wikipedia reports the damage assessment found 136 structures lost, 49 of them homes or cabins."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "about 13 nights a year below −18 °C",
+    "now": "about 13 nights a year at or below −18 °C",
+    "why": "NCEI element ANN-TMIN-AVGNDS-LSTH000 counts nights at or below 0 °F (12.9)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "which want a pH of about 4.5–5.2",
+    "now": "for which Michigan State University Extension recommends a soil pH of about 4.5–5.5",
+    "why": "The 4.5–5.2 range is a UMass figure; MSU Extension gives 4.5–5.5."
+   },
+   {
+    "field": "experience.texture",
+    "was": "since the federal government stopped maintaining it in the 1940s",
+    "now": "since the Army Corps of Engineers stopped maintaining its breakwater in the 1940s",
+    "why": "The source says the Corps stopped maintaining the breakwater, not the harbour as a whole."
+   },
+   {
+    "field": "profile.deepSections[snow-off-the-lake].paragraphs[2]",
+    "was": "Less ice and warmer water could mean more lake-effect snow",
+    "now": "Warmer temperatures could bring more lake-effect snow",
+    "why": "The source (Wikipedia, Lake Superior) says warmer temperatures could lead to more snow in the lake-effect belts, especially in the Upper Peninsula."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "and warmer water could mean more lake-effect snow along the Upper Peninsula shore",
+    "now": "and warmer temperatures could bring more lake-effect snow along the Upper Peninsula shore",
+    "why": "Matches the source wording (warmer temperatures, not warmer water)."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "the slope takes five minutes to descend",
+    "now": "the slope can take as little as five minutes to descend",
+    "why": "NPS: “can take as little as five minutes to walk down”."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "because he preferred the name",
+    "now": "because he found that name more poetic",
+    "why": "Hemingway’s own account (as quoted in search results) is that the name was chosen as poetry."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[snow-off-the-lake].paragraphs[0]",
+    "claim": "In autumn and early winter the water is still far warmer than the air that crosses it, and the lake gives up heat and moisture that falls as snow on the downwind shore.",
+    "why": "No opened source states this sequence for Grand Marais; replaced with the sourced statement that the lake moderates air temperature and creates lake-effect snow in colder months (Wikipedia, Lake Superior)."
+   }
+  ]
  }
 }

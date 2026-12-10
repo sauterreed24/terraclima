@@ -577,6 +577,36 @@
    "place": "boulder-co",
    "on": "2026-12-10",
    "decision": "Elevation 1,606 m (GNIS) kept; the climate anchor's 1,655 m is its internal sampling elevation (not shown; no climate value depends on it)."
+  },
+  {
+   "place": "grand-marais-mi",
+   "on": "2026-12-10",
+   "decision": "Elevation 183 m (GNIS 600 ft) instead of 190 m; zone 5b (thin shore strip on the 2023 map; 5a inland stated); archetype lake-moderated replaces cool-summer-maritime (NPS: the lake prevents extreme lows and highs). Snowfall range attributed to the Grand Sable Dunes, as the Park Service gives it."
+  },
+  {
+   "place": "santa-cruz-felton-ca",
+   "on": "2026-12-10",
+   "decision": "Driver marine-layer dropped: the profile itself says Felton escapes the bay's marine influence (August maxima about 7 °C above Santa Cruz; frost from the lack of a maritime effect)."
+  },
+  {
+   "place": "wenatchee-wa",
+   "on": "2026-12-10",
+   "decision": "Zone 7a instead of 7b: the 2023 USDA map colours most of the area 7a and it is the safer planting guide; WSU's near-river 7b and the grid's coldest night just on the 7b side are stated."
+  },
+  {
+   "place": "apalachicola-fl",
+   "on": "2026-12-10",
+   "decision": "Soil drainage 'moderate' kept as a stated midpoint between dry sandhills and poorly drained flatwoods (Leon series); elevation 3 m kept (published 4.9 m, within 5 m)."
+  },
+  {
+   "place": "astoria-or",
+   "on": "2026-12-10",
+   "decision": "Zone 8b kept (USDA map colours) with the 8b/9a line stated; elevation 36 m (GNIS)."
+  },
+  {
+   "place": "forks-wa",
+   "on": "2026-12-10",
+   "decision": "Zone 8b kept (USDA map colours; station mean minimum just inside 8b) with the 8b/9a line stated."
   }
  ]
 }
