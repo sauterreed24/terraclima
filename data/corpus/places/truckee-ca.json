@@ -10,25 +10,23 @@
   "name": "Truckee (Tahoe Basin)",
   "lat": 39.328,
   "lon": -120.1833,
-  "elevationM": 1810,
-  "reliefContext": "Truckee River basin just east of the Sierra crest, about 15 km north of Lake Tahoe.",
-  "biome": "Sierra mixed conifer",
+  "elevationM": 1875,
+  "reliefContext": "Truckee lies at an elevation of 1,875 m on the Truckee River, just east of the Sierra Nevada crest. Donner Pass, at an elevation of 2,151 m, is about 12 km west; the river leaves Lake Tahoe at Tahoe City, about 18 km south-southeast, and runs on through Reno to Pyramid Lake in the Great Basin.",
+  "biome": "Sierra Nevada conifer forest of the Tahoe National Forest: mixed conifer and red fir, with eastside sage–pine and brush on drier ground",
   "koppen": "Dsb",
   "archetypes": [
    "cold-air-pool",
-   "frost-hollow",
-   "lake-moderated",
-   "alpine-tundra"
+   "frost-hollow"
   ],
   "drivers": [
    "cold-air-drainage",
    "inversion",
    "elevation-lapse-rate",
-   "lake-effect"
+   "orographic-lift"
   ],
-  "summaryShort": "One of California's true cold pools — a Sierra basin where summer nights still freeze and winter lows hit −30°C.",
-  "summaryImmersive": "Truckee lies at 1810 m in a basin just east of the Sierra Nevada crest, about 15 km north of Lake Tahoe. On clear nights cold air drains off the surrounding peaks and collects on the basin floor, and on summer mornings the town is often the coldest spot in the contiguous United States. Summer afternoons reach about 27°C and nights fall to about 6°C, with frost possible in any month. Winter afternoons average about 6°C and nights about −8°C. Storms crossing Donner Pass bring about 680 cm of snow in an average winter. The frost-free season is only about 90 days. Wildfire, smoke and heavy snow are the main risks.",
-  "whyDistinct": "Basin geometry plus clear Sierra nights produce strong radiative cooling and persistent cold-air pooling; Lake Tahoe adjacent provides a striking contrast.",
+  "summaryShort": "A railroad and ski town in a Sierra basin east of Donner Pass, whose in-town station records January and August nights about 2–3 °C colder than lakeshore Tahoe City.",
+  "summaryImmersive": "Truckee lies at an elevation of 1,875 m in a basin of river flats and forested ridges just east of Donner Pass, where Pacific storms unload on the Sierra crest before the air sinks toward Nevada. Its in-town station runs colder at night than the surrounding grid; Boca, a former ice-harvesting stop about 10 km northeast, holds California’s lowest recorded temperature, −42.8 °C in January 1937. The atlas record gives winter afternoons near 6 °C and nights near −7.5 °C, summer afternoons near 27 °C and nights near 6 °C, and only about 90 frost-free days. About 870 mm of precipitation falls in an average year, almost all of it between October and May, and snow lies on the ground on about 132 days. The trade-offs are storms that close Interstate 80, a town mapped almost entirely as high or very high fire hazard, and a garden season of about three months.",
+  "whyDistinct": "Truckee sits on the lee side of the Sierra crest in a basin of river flats ringed by higher, forested ridges. On clear, calm nights the ground loses heat quickly to the dry mountain sky, and air chilled against it is dense enough to drain toward low ground; the town station runs colder at night than the 1 km grid and than Tahoe City on the lake, and Boca, lower in the same drainage, colder still. That pooling is inferred from terrain and the stations’ pattern, not from a ridge-to-floor network of thermometers. Snow comes from the west: storms rising over Donner Pass drop about 1,045 cm a year at the pass, 525 cm at Truckee’s station, and 53 cm at Reno.",
   "climate": {
    "tempHighC": [
     4.2,
@@ -88,66 +86,82 @@
    ],
    "annualPrecipMm": 868,
    "frostFreeDays": 60,
-   "hardinessZone": "5b",
+   "hardinessZone": "6a",
    "diurnalSummerC": 22
   },
   "soil": {
-   "texture": "Granitic sandy loam",
-   "drainage": "excessive",
+   "texture": "Sandy and loamy soils from glacial outwash and volcanic (andesitic) material on the basin terraces",
+   "drainage": "good",
    "phRange": [
     5.8,
     6.8
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "USDA soil series descriptions place the deep, well-drained Martis and Euer soils on glacial outwash plains and terraces about 6–8 km northeast of Truckee, formed mainly from volcanic material; Lake Tahoe-area site descriptions add loamy soils derived from andesite and sandy outwash plains. No published pH range for Truckee was found: the range given, and the low water-holding rating, are the editor’s estimates."
   },
   "growability": {
    "score": 32,
-   "hardinessZone": "5b",
+   "hardinessZone": "6a",
    "growsWell": [
-    "Season-extension cool crops",
-    "Alpine perennials"
+    "Kale, chard and parsley, which UC Master Gardeners say tolerate cold dips",
+    "Tahoe native plants",
+    "Cool-season vegetables under frost cloth, cold frames or hoop houses",
+    "Seedlings started indoors 6–10 weeks before the last frost"
    ],
    "tricky": [
-    "Almost everything warm-season"
-   ]
+    "Beans, peppers, squash and tomatoes outside June to August",
+    "Anything tender set out before the mid-June average last frost",
+    "Crops that need much more than about 90 frost-free days",
+    "North-facing beds, which warm late in spring"
+   ],
+   "orchard": "No commercial orchards were found in the Truckee basin. In the editor’s reading, about 90 frost-free days and frost possible even in July leave fruit to the hardiest short-season trees and bushes, on south-facing ground that the Master Gardeners note warms first.",
+   "homeGarden": "UC Master Gardeners of the Lake Tahoe Basin put the average frost-free window at about 93 days, from about 18 June to 19 September, and advise starting seeds indoors, saving beans, peppers, squash and tomatoes for June to August, and using frost cloth, cold frames or hoop houses. The editor reads the 2023 USDA map as zone 6a around town."
   },
   "risks": {
    "wildfire": {
     "level": "high",
     "trend": "worsening",
-    "note": "2021 Caldor Fire came close."
+    "note": "State Fire Marshal maps adopted by the town in May 2025 class Truckee almost entirely as high or very high fire hazard; in 2021 the Caldor Fire crossed the Sierra crest and forced evacuation orders for more than 20,000 people around South Lake Tahoe."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "In the New Year’s flood of 1997, warm subtropical rain on a deep snowpack set record peaks at Truckee River gauges in Nevada; USGS estimated the river at Reno would have run at about two and a half times its measured peak flow without the reservoirs upstream."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Only about 29 mm of rain falls from June to August and the longest dry spell averages about 74 days; EPA expects longer dry periods and more severe droughts in California, and the Truckee River’s water rights over-allocate low flows."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The atlas record averages about one day above 35 °C every two years; the station’s record high is 38 °C, set on 28 August 1915."
    },
    "extremeCold": {
     "level": "high",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The station-corrected record’s average annual minimum is about −19 °C, frost comes on about 215 nights, and Boca, about 10 km northeast, recorded California’s lowest temperature, −42.8 °C, in 1937."
    },
    "smoke": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In 2021 both the Dixie and Caldor fires crossed the Sierra Nevada, the Caldor reaching Echo Summit, less than 8 km from South Lake Tahoe; EPA warns that wildfire smoke reduces air quality and increases medical visits for heart and lung problems."
    },
    "storm": {
     "level": "elevated",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The March 2024 blizzard closed Interstate 80 over the Sierra from Friday to Monday, and the Central Sierra Snow Lab near Donner Pass measured about 160–190 cm of snow from that storm, depending on the period counted."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The hazard on surrounding slopes is mainly avalanche: on 10 January 2024 a slide on KT-22 at Palisades Tahoe killed a skier, and avalanches near Donner Pass have killed backcountry riders."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland, at an elevation of 1,875 m in the Sierra Nevada; no coastal exposure."
    }
   },
   "scores": {
@@ -161,103 +175,629 @@
   "liveSignals": {
    "costPressure": 78,
    "accessFriction": 58,
-   "note": "Tahoe-basin housing pressure and short-term-rental rules dominate Truckee's live-here math; the 2021 Caldor Fire approached the basin from the south. Tahoe Forest Hospital covers acute care, but Reno and Sacramento remain the specialty-care and major-airport anchors.",
+   "note": "Amtrak’s California Zephyr and Greyhound stop at Truckee station, and a free Placer County bus links it to Lake Tahoe and Incline Village; the Truckee Tahoe Airport serves general aviation, and Reno, about 39 km northeast, is the nearest large city. At the 2020 census 50.6% of Truckee’s 13,374 housing units were counted vacant.",
    "sources": [
     {
-     "label": "Town of Truckee — housing",
-     "url": "https://www.truckee.ca.gov/departments/community-development/housing"
+     "label": "Wikipedia — Truckee, California (transportation; 2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Truckee,_California"
     },
     {
-     "label": "Tahoe Forest Health System",
-     "url": "https://www.tfhd.com/"
+     "label": "Wikipedia — Reno, Nevada (location and climate)",
+     "url": "https://en.wikipedia.org/wiki/Reno,_Nevada"
     }
    ]
   },
   "relocationFit": [
-   "snow people",
-   "alpine aesthetes"
+   "snow sports",
+   "mountain town",
+   "cool summer nights",
+   "rail access"
   ],
   "travelFit": [
-   "Tahoe",
-   "Mt. Rose skiing"
+   "skiing",
+   "Lake Tahoe",
+   "Donner Party history",
+   "river rafting",
+   "summer hiking"
   ],
-  "whoWouldLove": "People who want deep mountain winters.",
-  "whoMightNot": "Heat/garden people.",
-  "confidence": "high"
+  "whoWouldLove": "Skiers and people who want long, snowy winters, cool summer nights near 6 °C, a historic railroad main street, Amtrak on the doorstep, and Lake Tahoe’s north shore about 16–18 km away.",
+  "whoMightNot": "Gardeners who want tomatoes without frost cloth, anyone who dreads chain controls and snow on the ground for about four months, and households uneasy about a town mapped almost entirely as high or very high fire hazard.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "label": "Tahoe City, CA",
+    "note": "On the lakeshore at the Truckee River’s outlet, about 18 km south-southeast at an elevation of 1,905 m. Its 1991–2020 normals give a mean January minimum of −6.3 °C and a mean August minimum of 7.4 °C, about 2.6–2.8 °C milder than Truckee’s station, and a mean July maximum of 25.6 °C."
+   },
+   {
+    "label": "Boca, CA",
+    "note": "A former ice and brewing settlement about 10 km northeast, at an elevation of 1,685 m where the Little Truckee River joins the Truckee. Its station’s mean January minimum is −10.4 °C and it holds California’s record low, yet it gets about 250 cm of snow a year, under half Truckee’s."
+   },
+   {
+    "label": "Reno, NV",
+    "note": "About 39 km northeast and about 500 m lower, at an elevation of 1,373 m in the Sierra rain shadow. Reno–Tahoe International Airport’s 1991–2020 normals give about 187 mm of precipitation a year and a mean July maximum of 34.4 °C; snowfall averages about 53 cm."
+   },
+   {
+    "label": "Donner Pass",
+    "note": "About 12 km west on the Sierra crest, at an elevation of 2,151 m. Precipitation there averages about 1,310 mm a year and snowfall about 1,045 cm, about 1.7 times the Truckee station’s precipitation and twice its snowfall."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Truckee",
+    "role": "hub",
+    "population": "16,729 (2020)",
+    "note": "Incorporated in 1993; Amtrak’s California Zephyr stops daily, and Interstate 80 and State Route 89 meet in town."
+   },
+   {
+    "name": "Kings Beach",
+    "role": "town",
+    "population": "3,563 (2020)",
+    "note": "Census-designated place on Lake Tahoe’s north shore in Placer County, about 16 km east-southeast."
+   },
+   {
+    "name": "Tahoe City",
+    "role": "town",
+    "note": "Unincorporated lakeshore town at the Truckee River’s outlet from Lake Tahoe, about 18 km south-southeast."
+   },
+   {
+    "name": "Olympic Valley",
+    "role": "resort",
+    "note": "Home of Palisades Tahoe, host of the 1960 Winter Olympics, about 15 km south-southwest along State Route 89 near the Truckee River."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Donner Memorial State Park",
+    "kind": "historic",
+    "season": "summer",
+    "note": "About 5 km west, at the east end of Donner Lake: the 1918 Pioneer Monument, whose pedestal about 6.7 m high marks the snow depth of 1846–47, a visitor center opened in 2015, about 30 km of trails and lake frontage."
+   },
+   {
+    "label": "Summit Tunnel and the old railroad grade at Donner Pass",
+    "kind": "historic",
+    "season": "summer",
+    "note": "About 12 km west: the Summit Tunnel, about 0.5 km long, cut through granite by Chinese crews for the Central Pacific, used from 1868 until the summit track was abandoned in 1993; its walls are now heavily tagged."
+   },
+   {
+    "label": "Raft the Truckee River below Tahoe City",
+    "kind": "water",
+    "season": "summer",
+    "note": "The common River Ranch run starts at the Lake Tahoe outlet gates and runs about 4.8 km of mostly class 1 and 2 water."
+   },
+   {
+    "label": "Ski Palisades Tahoe",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "In Olympic Valley, about 15 km south-southwest: host of the 1960 Winter Olympics, renamed in 2021, with a base at an elevation of 1,890 m and a top at an elevation of 2,746 m; linked by gondola to Alpine Meadows since 2022."
+   },
+   {
+    "label": "Ride the California Zephyr over Donner Pass",
+    "kind": "culture",
+    "season": "winter",
+    "note": "Amtrak’s Chicago–San Francisco train stops daily at Truckee station downtown and follows the line the Central Pacific built over the Sierra."
+   },
+   {
+    "label": "Kings Beach on Lake Tahoe",
+    "kind": "water",
+    "season": "summer",
+    "note": "North-shore beach town about 16 km east-southeast; Lake Tahoe never freezes and lies at an elevation of 1,897 m."
+   },
+   {
+    "label": "Boca and the Little Truckee",
+    "kind": "historic",
+    "season": "autumn",
+    "note": "About 10 km northeast at Interstate 80 exit 194 (Hirschdale Road): site of the ice company founded in 1868 and of the brewery that made California’s first lager."
+   }
+  ]
  },
  "experience": {
-  "feel": "Truckee feels like one of California's true cold pools — a Sierra basin at 1810 m where summer frosts happen in any month, winter lows can approach −30°C, and a 20-minute drive to Tahoe's shore buys 6–10°C of moderation on a winter night.",
+  "feel": "Thin, dry mountain air and a wide swing between day and night: summer afternoons near 27 °C drop to nights near 6 °C, and in winter snow lies on the ground for about four months.",
   "seasons": {
-   "winter": "Deep and snowy — afternoons near 4°C, nights near −8°C, metres of Sierra cement, and the Caldor Fire memory still shaping basin evacuation planning.",
-   "spring": "Late thaw — snowpack lingering into May, the Truckee River swelling, and afternoons climbing through the teens as the basin wakes slowly.",
-   "summer": "Warm days, cold nights — highs near 27°C but nights often near 5°C, frost possible in any month, and Tahoe a short drive away for lake-moderated relief.",
-   "autumn": "Golden and smoky — aspen turning along the river, the first hard frosts in September, and regional wildfire smoke settling into the basin on bad years."
+   "winter": "December to February brings about 460 mm of precipitation, much of it as snow, with afternoons near 6 °C and nights near −7.5 °C. The Truckee station’s 1991–2020 normal snowfall is about 525 cm a year, and the worst storms close Interstate 80 over Donner Summit.",
+   "spring": "Late and slow. Afternoons rise from about 9 °C in March to 18 °C in May, but nights stay near freezing through May, and the Master Gardeners’ average last frost does not come until mid-June.",
+   "summer": "Afternoons near 27 °C and nights near 6 °C under mostly dry skies: only about 29 mm of rain falls from June to August. In the station’s 1904–2009 record the lowest July reading of an average year was −0.1 °C, so frost on the river flats is possible in midsummer.",
+   "autumn": "September is warm and nearly dry, with afternoons near 25 °C and only about 14 mm of rain. By November afternoons reach only about 10 °C and nights about −5 °C, and the average first frost, around 19 September, has long since ended the garden season."
   },
-  "travelerFit": "Visitors come for Tahoe access, Mt. Rose skiing, and a textbook cold-pool versus lake-moderation contrast within one watershed.",
-  "residentFit": "It rewards snow people and alpine aesthetes who accept a frost-free season of under three months, Tahoe-basin housing pressure, and Reno or Sacramento as specialty-care anchors.",
-  "texture": "Deep mountain winter with a cold-pool identity — the main things to weigh are short-term-rental politics, wildfire smoke, and a growing season measured in weeks not months."
+  "travelerFit": "Visitors come for skiing at Palisades Tahoe and the resorts near Donner Pass, the Donner Party story at Donner Memorial State Park, the railroad downtown on Donner Pass Road, summer rafting on the Truckee River and Lake Tahoe’s north shore.",
+  "residentFit": "It suits skiers and people who like deep winters and cool summer nights, with Amtrak, Interstate 80 and Reno within reach, provided they accept a garden season of about three months, chain controls, and fire-hazard maps that cover nearly the whole town.",
+  "texture": "The high, dry basin that makes the nights cold also makes the forest burn. Snow removal is a fact of winter life, gardens need covers, and at the 2020 census half of the town’s housing units were counted vacant."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Truckee Ranger Station",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Truckee ranger station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Truckee RS (USC00049043) and Boca (USC00040931), annual normals",
+    "kind": "noaa",
+    "note": "Truckee: precipitation about 776 mm, snowfall about 525 cm a year. Boca: about 573 mm and about 250 cm.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00049043,USC00040931&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,DJF-TMIN-NORMAL,JJA-TMAX-NORMAL"
+   },
+   {
+    "label": "Wikipedia — Truckee, California (elevation, history, station normals and extremes, 2020 census, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Truckee,_California"
+   },
+   {
+    "label": "Wikipedia — Boca, California (ice and brewing history; California’s record low)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Boca,_California"
+   },
+   {
+    "label": "Wikipedia — Donner Pass (elevation, Summit Tunnel, 1952 train, precipitation and snowfall)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Donner_Pass"
+   },
+   {
+    "label": "Wikipedia — Tahoe City, California (1991–2020 normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tahoe_City,_California"
+   },
+   {
+    "label": "Wikipedia — Reno, Nevada (elevation, 1991–2020 normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Reno,_Nevada"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Northern California",
+    "kind": "usda",
+    "note": "Read by the editor: the country around Truckee is shaded in a mix of 6a and 6b; the town is read as 6a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for California (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+   },
+   {
+    "label": "Wikipedia — Caldor Fire (2021)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Caldor_Fire"
+   },
+   {
+    "label": "Wikipedia — Lake Tahoe (Washoe homeland, outlet, never freezes)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Tahoe"
+   },
+   {
+    "label": "Wikipedia — Washoe people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Washoe_people"
+   },
+   {
+    "label": "Wikipedia — Truckee River (names, outlet, water rights, rafting)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Truckee_River"
+   },
+   {
+    "label": "Wikipedia — Donner Memorial State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Donner_Memorial_State_Park"
+   },
+   {
+    "label": "Wikipedia — Tahoe National Forest (vegetation zones)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tahoe_National_Forest"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, with temperature corrected to the Truckee ranger station (GHCN-Daily USC00049043, 1.1 km away, 18 overlapping years); the correction makes nights colder than the raw grid, and the Donner Memorial station agrees. Snowfall and station comparisons are NOAA 1991–2020 normals, a different period. Cold-air pooling is inferred from terrain and station contrasts, not measured by a slope network; the hardiness zone is the editor’s reading of the 2023 USDA map, and risk levels are editorial.",
   "climateChange": {
-   "outlook2050": "Snowpack decline; more rain, less snow; fire season lengthened.",
-   "outlook2100": "Major snowpack loss; ecosystem stress on Sierra conifers.",
+   "outlook2050": "EPA expects a warming California to see less precipitation fall as snow, more snow melt during winter, longer dry periods, more severe droughts and more wildfire. The atlas record so far shows small change: 1996–2025 means are 0.4 °C higher for summer maximums and 0.2 °C higher for January minimums than 1991–2020 means.",
+   "outlook2100": "No downscaled projection for Truckee is in the atlas. In the editor’s reading, the town’s height keeps most winter storms falling as snow, but a rising share of rain, earlier melt and drier summers would shift risk from cold toward fire, smoke and rain-on-snow floods like that of January 1997.",
    "keyShifts": [
     {
-     "variable": "Snowpack",
-     "direction": "down"
+     "variable": "Share of precipitation falling as snow (Tahoe City)",
+     "direction": "down",
+     "note": "UC Davis State of the Lake reports put the trend at about half in 1910 and about a third in recent years."
     },
     {
-     "variable": "Fire risk",
-     "direction": "up"
+     "variable": "Night-time temperatures",
+     "direction": "up",
+     "note": "At Tahoe City the long-term trend in daily minimums is about +2.4 °C, against +1.1 °C for daily maximums (UC Davis TERC)."
+    },
+    {
+     "variable": "Snowpack",
+     "direction": "down",
+     "note": "EPA: California’s snowpack has declined since the 1950s and has been melting earlier in the year."
+    },
+    {
+     "variable": "Wildfire and smoke",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of wildfires, and smoke to harm health."
     }
    ],
-   "resilienceNote": "Elevation cooling remains but snow economy at risk."
-  }
- },
- "history": {
-  "why": "Truckee sits in a high Sierra basin where cold air drains off granite and lodges on the river flats. Clear nights radiate heat away; surrounding ridges can be markedly warmer than the town on still winter mornings. Lake Tahoe, a short drive south, stores heat and breaks up that pooling, which is why lakeshore nights feel different from the depot. Elevation near 1810 m sets the snow climate; basin geometry sets the frost. Wildfire on the surrounding mixed-conifer slopes is the summer counterpart to that winter machine.",
-  "immersive": "Dawn frost silvers the Truckee River while the depot clock is still in shadow and the ridges already catch sun. Exhaust from idling snowplows hangs in the inversion until a breeze down canyon tears it. Twenty minutes toward Tahoe's shore, the same night is milder because the lake holds heat the basin floor cannot. That contrast is cold-air drainage, not a forecast quirk. Summer can still freeze in the hollows, which is why gardens are a gamble and why the town's identity is winter — rail, snow, and a valley that keeps the cold overnight.",
-  "seasons": {
-   "summer": "Warm, dry afternoons near 27°C and nights that crash to around 7°C — on the stillest mornings in the river flats, frost is possible even in July. Thunderstorms build over the crest some afternoons; the rest is clear mountain air, cold river swims, and a fire season that keeps everyone watching the ridgelines."
+   "resilienceNote": "A 2015 conference abstract by a U.S. Geological Survey scientist reported that the Truckee drainage’s cold-air pool has warmed in step with the region, while the Lake Tahoe basin’s has resisted it, so the town’s cold nights are no shield against warming. Its elevation still matters for snow, in the editor’s reading."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Lake Tahoe shore (≈25 km S)",
-    "note": "The lake stores heat and stirs the night air, so lakeshore mornings run several degrees milder than the frost-prone basin floor at Truckee."
+    "id": "cold-nights-on-the-flats",
+    "title": "Cold nights on the river flats",
+    "paragraphs": [
+     "Truckee’s official weather station is the ranger station in town. Its 1991–2020 normals give a mean January minimum of −8.9 °C and a mean August minimum of 4.6 °C, and when the atlas corrected its 1 km Daymet grid to that station it found the town colder at night than the grid suggests; a second station at Donner Memorial agrees. Tahoe City, on the lakeshore about 18 km south-southeast, has means of −6.3 °C and 7.4 °C for the same months over the same period.",
+     "The usual explanation is cold-air pooling. On clear, calm nights air chilled against the ground grows dense and drains off the slopes into low basins, where it sits until wind or morning sun mixes it away. No ridge-to-floor network of thermometers was found for Truckee, so the mechanism here is inferred from terrain and from the station pattern, which grows stronger downriver: Boca, about 10 km northeast and lower, has a mean January minimum of −10.4 °C.",
+     "Boca also holds California’s lowest recorded temperature, −42.8 °C on 20 January 1937. Lake Tahoe works the other way: it never freezes, and its great depth of water keeps giving up heat through the night. Even summer is not safe on the flats. In the Truckee station’s 1904–2009 record, the lowest July reading of an average year was −0.1 °C."
+    ]
    },
    {
-    "label": "Reno (≈50 km NE, down the Truckee River canyon)",
-    "note": "About 440 m lower in the Sierra rain shadow, Reno gets a fraction of Truckee's snow, under a quarter of its precipitation, and hotter summer afternoons."
+    "id": "snow-from-the-crest",
+    "title": "Snow from the crest, drought behind it",
+    "paragraphs": [
+     "Pacific storms rise over the Sierra crest just west of town and lose most of their water there. Donner Pass averages about 1,310 mm of precipitation and about 1,045 cm of snowfall a year. The Truckee station’s 1991–2020 normals are about 776 mm and 525 cm, and Boca’s about 573 mm and 250 cm; Reno, about 39 km northeast and about 500 m lower, gets only about 187 mm at its airport.",
+     "The atlas record for Truckee gives about 868 mm a year, of which about 462 mm falls from December to February and only about 29 mm from June to August; the longest dry spell averages about 74 days, and snow lies on the ground on about 132 days. The Truckee River, Lake Tahoe’s only outlet, carries that snowmelt to Reno and Pyramid Lake, and its water rights over-allocate the river in low-flow years.",
+     "The same storms can turn dangerous. Around New Year 1997, warm subtropical rain fell on a deep snowpack and set record peaks at Truckee River gauges in Nevada. In March 2024 a blizzard closed Interstate 80 over the Sierra from Friday to Monday, and the Central Sierra Snow Lab near Donner Pass measured about 160–190 cm of snow, depending on the period counted. UC Davis reports that the share of Tahoe City’s precipitation falling as snow has dropped from about half in 1910 to about a third."
+    ]
+   },
+   {
+    "id": "fire-season-in-a-snow-town",
+    "title": "Fire season in a snow town",
+    "paragraphs": [
+     "The forest around Truckee is the Tahoe National Forest’s mix of conifers, red fir and, on the drier east side, sage, pine and brush, and in dry summers it burns. State Fire Marshal hazard maps, which weigh fuels, slope and fire weather, now class Truckee almost entirely as high or very high fire hazard. The town adopted them by ordinance on 13 May 2025; it could not lower any zone the state had set.",
+     "The Caldor Fire of 2021 showed what a Sierra fire can do. It started on 14 August south of Pollock Pines, crossed the Sierra crest on 30 August, days after the Dixie Fire, and reached Echo Summit, less than 8 km from South Lake Tahoe, where evacuation orders covered more than 20,000 people. It burned about 898 km² and destroyed about 1,000 structures. EPA expects higher temperatures and drought to make California’s fires more frequent and severe, and their smoke to send more people to doctors."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Truckee’s weather is set by where it sits: on the dry side of the Sierra crest, in a basin of river flats below forested ridges. Storms rising over Donner Pass, about 12 km west, drop most of their snow there, yet the town station still averages about 525 cm a year. On clear, calm nights the dry air lets the ground lose heat quickly, and cold air appears to settle on the low ground: the in-town station runs colder than the surrounding grid, and Boca, downriver, holds California’s record low. That cold once fed an ice trade; the same dry summers now feed fire.",
   "history": [
-   "In the first days of November 1846, a wagon train of Midwestern families reached the lake just below the pass west of Truckee and found the way blocked by snow. They were late, having taken a disastrous shortcut, and the storm that caught them was the first of many in one of the snowiest winters on record. Over the next four months the Donner Party starved in crude cabins and tents; a desperate party on snowshoes tried to cross the mountains, and survivors on both sides of the pass ate the dead. Of the eighty-seven people in the party, roughly half survived to be rescued. The lake and the pass have carried their name ever since.",
-   "The Washoe had lived around Lake Tahoe and the Truckee River for thousands of years, fishing the lake in summer and moving to lower valleys in winter, and they knew exactly how much snow the pass could hold. The river itself was named for a Northern Paiute leader, called Truckee by the emigrants, who guided the first wagon party over the Sierra in 1844. Two decades later Chinese crews working for the Central Pacific Railroad blasted tunnels through the granite at the summit and laid track down the canyon, and in 1868 the railroad camp at Coburn's Station became the town of Truckee. Lumber, ice cut from ponds and shipped to Sacramento and San Francisco, and railroad work kept it alive — along with a famously rough main street of saloons.",
-   "The town's darker chapter came in 1886, when a local newspaper editor, Charles McGlashan, led a boycott that drove Truckee's large Chinese community out of town — a campaign so effective that it was copied across the West as the Truckee Method. The same McGlashan had written the first serious history of the Donner Party. In the twentieth century Truckee became a Hollywood stand-in for Alaska — Charlie Chaplin filmed scenes for The Gold Rush here in 1924 — and then a gateway to skiing after the 1960 Winter Olympics at nearby Squaw Valley. Interstate 80 and Bay Area money transformed it into a mountain town of second homes; it incorporated in 1993."
+   "The Washoe, whose name for themselves, wá·šiw, means “people from here”, have lived around Lake Tahoe and the eastern Sierra for at least 6,000 years. The lake was the centre of their territory, which took in the upper Truckee River. In early spring, as the snow melted, groups left their winter camps for the lake’s fishing grounds; few people wintered in the deep snow of the western mountains. In Washo, stretches of the river carry names meaning “trout stream”, and the Northern Paiute call it Kuyuinahukwa. Its English name honours a Paiute leader known as Truckee, who in 1844 guided an emigrant party up the river and over the pass.",
+   "The town began in 1863 as Gray’s Station, a roadhouse on the wagon road over the Sierra, and was known as Coburn’s Station by 1866. The Central Pacific Railroad chose the name Truckee for its station by 1867, and the tracks arrived in 1868. Cold winters became a cash crop: from 1868 ice companies dammed ponds along the Truckee River near rail stops such as Boca and shipped ice by rail to Sacramento and San Francisco, a trade that lasted until ice machines and refrigerated rail cars ended it around 1923.",
+   "By the mid-1870s about a quarter of Truckee’s residents were Chinese, many of whom had come after the Pacific railroad was finished, and white residents organised to drive them out. In 1876 vigilantes set fire to the cabins of Chinese woodcutters at Trout Creek and killed Ah Ling as the men fled; in 1878 the Chinese quarter burned; and in 1886 a boycott led by the newspaper owner Charles McGlashan, part of what was called the Truckee Method, forced the remaining Chinese residents out. Skiing and Interstate 80, built over the Sierra in the early 1960s, later remade the town, which incorporated in 1993 and had 16,729 people in 2020."
   ],
-  "deepTitle": "Pass and railroad",
+  "deepTitle": "Ice, rails, snow",
   "deep": [
-   "The Donner Party's ordeal was largely a matter of timing and bad advice. Leaving Illinois in the spring of 1846, they took Lansford Hastings's untested cut-off across the Wasatch and the Great Salt Lake desert, lost weeks and wagons, and reached the Sierra just as winter came early. The pioneer cabin site is now part of Donner Memorial State Park, where a monument's pedestal stands as high as the snow lay that winter: about 6.7 m deep.",
-   "Building the Central Pacific over Donner Pass was one of the great engineering feats of the century. Thousands of Chinese labourers drilled the Summit Tunnel through solid granite, working through winters in which avalanches buried camps; snowsheds kilometres long were later built over the tracks to keep the line open. The labourers were paid less than white workers and are barely named in the company records, but the tunnels they cut are still in use, and the old ones can be walked.",
-   "The pass has never stopped testing travellers. In January 1952 the luxury streamliner City of San Francisco was trapped by drifts near Donner Pass with more than two hundred people aboard; it took three days to dig them out, and two railroad men died in the rescue effort. Interstate 80 still closes in big storms, with chain controls and spun-out trucks a winter ritual.",
-   "Truckee regularly records some of the coldest temperatures in the lower forty-eight. The town sits in a basin where cold air slides off the surrounding mountains on still nights and pools along the river, so a clear winter morning can be far colder than the lake shore just over the hill. The ice ponds of the nineteenth century were built to exploit exactly that."
+   "The Donner Party left Springfield, Illinois, in the spring of 1846 and lost weeks on the Hastings Cutoff across the Wasatch Range and the Great Salt Lake Desert. By early November its wagons were trapped by heavy snow at Truckee Lake, now Donner Lake, west of today’s town, with a smaller camp at Alder Creek. The first relief party did not arrive until mid-February 1847. Of the 87 people in the party, 48 survived, some by eating the dead. The Pioneer Monument of 1918, now in Donner Memorial State Park, stands on a pedestal about 6.7 m high, the snow depth its plaque gives for that winter.",
+   "Crossing the crest took the Central Pacific almost three years of drilling and blasting through granite by hundreds of Chinese workers. The Summit Tunnel at Donner Pass, about 0.5 km long, carried its first passenger train on 18 June 1868, and that summit grade stayed in daily use until 1993, when Southern Pacific abandoned the stretch over the top. Interstate 80 crosses the crest about 3 km north of the pass, at a saddle the state signs as Donner Summit.",
+   "Boca’s cold found a second use in beer. The Boca Brewing company, founded there in 1875, made California’s first lager, a style that needs very cold fermentation, at a time when most of the state’s brewers made porters and ales; Boca had ice, cold winters, spring water and the railroad. In early 1924 Charlie Chaplin brought a film unit to the snow country at Truckee for two weeks to shoot The Gold Rush, staging prospectors climbing the Chilkoot Pass with some 600 extras; he kept only the opening scene, and the film was released on 26 June 1925.",
+   "Snow on the pass has never stopped testing the railroad. On 13 January 1952 the westbound streamliner City of San Francisco, with 222 passengers and crew aboard, was trapped by drifts at Yuba Gap, about 23 km west of Donner Pass. Rotary plows sent to free it froze to the tracks, and accounts differ on whether the people aboard were stranded for three days or six before a road caravan carried them out."
   ]
  },
  "hero": {
-  "file": "DSC02806-8 panorama, South Lake Tahoe, Nevada, USA (6958076412).jpg",
-  "alt": "Lake Tahoe high-Sierra water near the Truckee basin"
- }
+  "file": "Trout Creek Truckee.jpg",
+  "alt": "Trout Creek in Truckee, California, after the first snow of winter in December 2007"
+ },
+ "draftSources": [
+  {
+   "field": "place.elevationM",
+   "claim": "Truckee elevation 1,875 m, GNIS feature 2413403",
+   "url": "https://en.wikipedia.org/wiki/Truckee,_California"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Donner Pass elevation 2,151 m",
+   "url": "https://en.wikipedia.org/wiki/Donner_Pass"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Truckee River is Lake Tahoe’s sole outlet, leaving at Tahoe City and flowing through Truckee and Reno into Pyramid Lake",
+   "url": "https://en.wikipedia.org/wiki/Truckee_River"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Tahoe City at 39.17222 N, 120.13889 W (17.7 km SSE of the place coordinates); Donner Pass 39.31444 N, 120.32694 W (12.4 km W)",
+   "url": "https://en.wikipedia.org/wiki/Tahoe_City,_California"
+  },
+  {
+   "field": "place.biome",
+   "claim": "Tahoe National Forest vegetation zones include mountain chaparral, mixed conifer, red fir and eastside sage-pine/brush; Truckee is its nearest city",
+   "url": "https://en.wikipedia.org/wiki/Tahoe_National_Forest"
+  },
+  {
+   "field": "place.koppen",
+   "claim": "Truckee has a humid continental climate (Dsb) with Mediterranean-like characteristics",
+   "url": "https://en.wikipedia.org/wiki/Truckee,_California"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "On January 20, 1937 Boca fell to −42.8 °C, the lowest temperature ever recorded in California; Boca 10.5 km northeast of Truckee",
+   "url": "https://en.wikipedia.org/wiki/Boca,_California"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Boca Mill and Ice Company established 1868",
+   "url": "https://en.wikipedia.org/wiki/Boca,_California"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Donner Pass snowfall averages about 1,045 cm and precipitation about 1,310 mm per year",
+   "url": "https://en.wikipedia.org/wiki/Donner_Pass"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Truckee RS 1991–2020 annual snowfall normal about 525 cm, precipitation about 776 mm",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00049043,USC00040931&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,DJF-TMIN-NORMAL,JJA-TMAX-NORMAL"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Reno snowfall averages 53 cm annually",
+   "url": "https://en.wikipedia.org/wiki/Reno,_Nevada"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Boca snowfall is less heavy than Truckee and Tahoe City due to the rain shadow of the Sierra Nevada",
+   "url": "https://en.wikipedia.org/wiki/Boca,_California"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Datasheet validation: Daymet temperature corrected to TRUCKEE RS; colder nights than the grid; Donner Memorial agrees",
+   "url": "https://daymet.ornl.gov/single-pixel/"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Tahoe City 1991–2020 normals: January mean minimum −6.3 °C, August 7.4 °C",
+   "url": "https://en.wikipedia.org/wiki/Tahoe_City,_California"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Martis series: soils on glacial outwash plains, parent material mostly volcanic, type location about 6.4 km northeast of Truckee",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MARTIS.html"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Euer series: deep, well drained soils on terraces about 8 km northeast of Truckee, from glacial outwash and volcanic material",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/E/EUER.html"
+  },
+  {
+   "field": "place.growability.homeGarden",
+   "claim": "Average frost-free season about 93 days, roughly June 18 to September 19; south-facing aspects warm first; season extenders frost cloth, cold frames, hoop houses",
+   "url": "https://ucanr.edu/site/uc-master-gardeners-lake-tahoe-basin/article/growing-food-lake-tahoe-basin-site-soil-and"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Kale, chard, parsley and Tahoe native plants can handle temperature dips; start seeds indoors 6–10 weeks before last frost; beans, peppers, squash, tomatoes June–August",
+   "url": "https://ucanr.edu/site/uc-master-gardeners-lake-tahoe-basin/article/vegetable-planting-schedule-lake-tahoe-basin"
+  },
+  {
+   "field": "place.climate.hardinessZone",
+   "claim": "2023 USDA map: Truckee area shaded 6a with 6b nearby (editor’s reading); Truckee station mean annual minimum −22.7 °C, within zone 6a",
+   "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png"
+  },
+  {
+   "field": "place.risks.wildfire",
+   "claim": "Town adopted the state’s recommended Fire Hazard Severity Zones under Ordinance 2025-04 on May 13, 2025, and could not lower any zone",
+   "url": "https://townoftruckee.com/679/Fire-Hazard-Severity-Zone-Update"
+  },
+  {
+   "field": "place.risks.wildfire",
+   "claim": "Truckee is now almost entirely classified as a High or Very High Fire Hazard Severity Zone",
+   "url": "https://themountainmessenger.org/article/cal-fire-maps-bring-state-rules-to-local-doorsteps"
+  },
+  {
+   "field": "place.risks.wildfire",
+   "claim": "Caldor Fire crossed the Sierra on August 30, 2021, threatening Meyers and South Lake Tahoe with evacuations for more than 20,000 people",
+   "url": "https://en.wikipedia.org/wiki/Caldor_Fire"
+  },
+  {
+   "field": "place.risks.flood",
+   "claim": "1997 New Year’s floods set record peak discharge at several USGS gages on the Truckee River in Nevada; USGS estimated the Reno peak would have been about two and a half times higher without upstream reservoirs",
+   "url": "https://pubs.usgs.gov/publication/fs12397"
+  },
+  {
+   "field": "place.risks.flood",
+   "claim": "Warm storms of tropical origin from December 26, 1996 to January 3, 1997",
+   "url": "https://www.cnrfc.noaa.gov/storm_summaries/jan1997storms.php"
+  },
+  {
+   "field": "place.risks.drought",
+   "claim": "EPA: periods without rain likely to become longer, making droughts more severe",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+  },
+  {
+   "field": "place.risks.drought",
+   "claim": "Truckee River water-rights system over-allocates available water during low flow periods",
+   "url": "https://en.wikipedia.org/wiki/Truckee_River"
+  },
+  {
+   "field": "place.risks.extremeHeat",
+   "claim": "Record high 38.3 °C on August 28, 1915",
+   "url": "https://en.wikipedia.org/wiki/Truckee,_California"
+  },
+  {
+   "field": "place.risks.smoke",
+   "claim": "Caldor was the second fire known to cross the Sierra Nevada, after the Dixie Fire; reached Echo Summit less than five miles (8 km) from South Lake Tahoe",
+   "url": "https://en.wikipedia.org/wiki/Caldor_Fire"
+  },
+  {
+   "field": "place.risks.smoke",
+   "claim": "EPA: wildfire smoke can reduce air quality and increase medical visits for chest pains, respiratory and heart problems",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+  },
+  {
+   "field": "place.risks.storm",
+   "claim": "March 2024 blizzard: I-80 closed Friday night and reopened Monday; Central Sierra Snow Lab about 191 cm from the storm",
+   "url": "https://www.axios.com/2024/03/04/california-blizzard-snow-totals-100-inches"
+  },
+  {
+   "field": "place.risks.storm",
+   "claim": "NWS figure: about 162 cm in 72 hours at the Central Sierra Snow Lab",
+   "url": "https://www.kqed.org/news/11977909/sierra-nevada-braces-for-more-snow-after-blizzard-shuts-interstate-closes-ski-resorts"
+  },
+  {
+   "field": "place.risks.landslide",
+   "claim": "January 10, 2024 avalanche on KT-22 at Palisades Tahoe killed one person",
+   "url": "https://www.kqed.org/news/11972320/palisades-tahoe-ski-resort-reopens-in-wake-of-deadly-avalanche"
+  },
+  {
+   "field": "place.risks.landslide",
+   "claim": "Easy access near Donner Pass has led to a large number of avalanche fatalities, including snowboarder Jamil Khan",
+   "url": "https://en.wikipedia.org/wiki/Donner_Pass"
+  },
+  {
+   "field": "place.nearbyContrasts",
+   "claim": "Tahoe City elevation 1,905 m; July mean maximum 25.6 °C",
+   "url": "https://en.wikipedia.org/wiki/Tahoe_City,_California"
+  },
+  {
+   "field": "place.nearbyContrasts",
+   "claim": "Boca elevation 1,685 m at the mouth of the Little Truckee River; January mean minimum −10.4 °C; snowfall about 250 cm",
+   "url": "https://en.wikipedia.org/wiki/Boca,_California"
+  },
+  {
+   "field": "place.nearbyContrasts",
+   "claim": "Reno elevation 1,373 m; RNO 1991–2020 precipitation 187 mm, July mean maximum 34.4 °C; 39.52611 N, 119.8125 W (38.7 km NE)",
+   "url": "https://en.wikipedia.org/wiki/Reno,_Nevada"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Truckee population 16,729 at the 2020 census; incorporated March 23, 1993; I-80 and SR 89 pass through",
+   "url": "https://en.wikipedia.org/wiki/Truckee,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Kings Beach CDP, Placer County, north shore of Lake Tahoe, population 3,563 at the 2020 census; 39.25139 N, 120.02306 W",
+   "url": "https://en.wikipedia.org/wiki/Kings_Beach,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Tahoe City is an unincorporated town on Lake Tahoe at the outlet of the Truckee River",
+   "url": "https://en.wikipedia.org/wiki/Tahoe_City,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Olympic Valley lies along SR 89 on the Truckee River, home of Palisades Tahoe and the 1960 Winter Olympics; 39.19631 N, 120.23356 W",
+   "url": "https://en.wikipedia.org/wiki/Olympic_Valley,_California"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Donner Memorial State Park: 1918 Pioneer Monument with a 6.7 m pedestal for the snow depth; visitor center opened June 6, 2015; 29.8 km of trails; 39.32 N, 120.24167 W",
+   "url": "https://en.wikipedia.org/wiki/Donner_Memorial_State_Park"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Summit Tunnel (Tunnel #6), 506 m, first passenger train June 18, 1868; summit section abandoned 1993; tunnel heavily tagged",
+   "url": "https://en.wikipedia.org/wiki/Donner_Pass"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "River Ranch run from the Lake Tahoe outlet gates, about 4.8 km, almost all class 1 and 2",
+   "url": "https://en.wikipedia.org/wiki/Truckee_River"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Palisades Tahoe: 1960 Olympics host, renamed 2021, base 1,890 m, top 2,746 m, base-to-base gondola to Alpine Meadows opened 2022",
+   "url": "https://en.wikipedia.org/wiki/Palisades_Tahoe"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Amtrak’s California Zephyr stops daily at Truckee station; Chicago to San Francisco",
+   "url": "https://en.wikipedia.org/wiki/Truckee,_California"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Lake Tahoe never freezes; surface at 1,897 m",
+   "url": "https://en.wikipedia.org/wiki/Lake_Tahoe"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Boca at I-80 exit 194 onto Hirschdale Road; Boca Brewing company founded 1875 made California’s first lager",
+   "url": "https://en.wikipedia.org/wiki/Boca,_California"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "Greyhound and a free Placer County bus serve Truckee station; Truckee-Tahoe Airport provides general aviation; 50.6% of 13,374 housing units vacant in 2020",
+   "url": "https://en.wikipedia.org/wiki/Truckee,_California"
+  },
+  {
+   "field": "experience.seasons.summer",
+   "claim": "Truckee station mean minimum for July −0.1 °C, WRCC 1904–2009",
+   "url": "https://en.wikipedia.org/wiki/Truckee,_California"
+  },
+  {
+   "field": "experience.seasons.spring",
+   "claim": "In the Tahoe Basin the last average frost date is not until mid-June",
+   "url": "https://ucanr.edu/site/uc-master-gardeners-lake-tahoe-basin/article/vegetable-planting-schedule-lake-tahoe-basin"
+  },
+  {
+   "field": "profile.climateChange.keyShifts",
+   "claim": "Snow fell from an average of 51 percent of precipitation in 1910 to 33 percent at present (Tahoe City)",
+   "url": "https://tahoe.ucdavis.edu/sites/g/files/dgvnsk4286/files/inline-files/2016sotl_v3-sm.pdf"
+  },
+  {
+   "field": "profile.climateChange.keyShifts",
+   "claim": "Long-term trend in average daily minimum temperature +2.4 °C, maximum +1.1 °C",
+   "url": "https://tahoe.ucdavis.edu/sites/g/files/dgvnsk4286/files/inline-files/7_meteorology_0.pdf"
+  },
+  {
+   "field": "profile.climateChange.keyShifts",
+   "claim": "Since the 1950s California snowpack has declined; over 50 years snowpack has melted earlier",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+  },
+  {
+   "field": "profile.climateChange.resilienceNote",
+   "claim": "Dettinger (AGU Fall Meeting 2015, GC13J-01): the Lake Tahoe basin cold-air pool has resisted regional warming while the Truckee drainage’s has reflected it",
+   "url": "https://agu.confex.com/agu/fm15/webprogram/Paper59689.html"
+  },
+  {
+   "field": "history.history",
+   "claim": "Washoe (wá·šiw, “people from here”) lived in the Great Basin and eastern Sierra for at least 6,000 years; territory centred on Lake Tahoe; few wintered in the snowy west; spring fishing at the lake",
+   "url": "https://en.wikipedia.org/wiki/Washoe_people"
+  },
+  {
+   "field": "history.history",
+   "claim": "Washo names for the river translate as “trout stream”; Northern Paiute name Kuyuinahukwa; named for Paiute chief Truckee who guided an 1844 emigrant party",
+   "url": "https://en.wikipedia.org/wiki/Truckee_River"
+  },
+  {
+   "field": "history.history",
+   "claim": "Gray’s Station 1863, Coburn’s Station by 1866, CPRR station named Truckee by August 1867, tracks arrived 1868",
+   "url": "https://en.wikipedia.org/wiki/Truckee,_California"
+  },
+  {
+   "field": "history.history",
+   "claim": "Ice shipped to Sacramento and San Francisco from Truckee River ponds from 1868",
+   "url": "https://www.sierrasun.com/news/history-truckees-ice-industry-kept-the-west-cool/"
+  },
+  {
+   "field": "history.history",
+   "claim": "Ice trade ended around 1923 with ice-making machines and refrigerated rail cars",
+   "url": "https://en.wikipedia.org/wiki/Iceland,_California"
+  },
+  {
+   "field": "history.history",
+   "claim": "Chinese about a quarter of residents in the mid-1870s; 1876 Trout Creek Outrage killed Ah Ling; Chinese quarter burned October 1878",
+   "url": "https://en.wikipedia.org/wiki/Truckee,_California"
+  },
+  {
+   "field": "history.history",
+   "claim": "McGlashan’s Truckee Anti-Chinese Boycotting Committee; the so-called Truckee Method led to the Chinese leaving Truckee around 1886",
+   "url": "https://en.wikipedia.org/wiki/Charles_Fayette_McGlashan"
+  },
+  {
+   "field": "history.history",
+   "claim": "Interstate 80 was built through this area in the early 1960s",
+   "url": "https://en.wikipedia.org/wiki/Donner_Pass"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Donner Party from Springfield, Illinois; Hastings Cutoff; trapped early November 1846 at Truckee Lake; first relief mid-February 1847; 87 members, 48 survived",
+   "url": "https://en.wikipedia.org/wiki/Donner_Party"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Summit Tunnel cut by hundreds of Chinese workers over almost three years; I-80 crosses at Euer Saddle about 3.2 km north, called Donner Summit",
+   "url": "https://en.wikipedia.org/wiki/Donner_Pass"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Chaplin filmed near Truckee in early 1924 for two weeks; Chilkoot Pass scene with 600 extras; kept only the opening scene; released June 26, 1925; drew on the Donner Party story",
+   "url": "https://en.wikipedia.org/wiki/The_Gold_Rush"
+  },
+  {
+   "field": "history.deep",
+   "claim": "City of San Francisco trapped January 13, 1952 at Yuba Pass, 39.3262 N, 120.593 W; plows froze to the tracks; stranded six days",
+   "url": "https://en.wikipedia.org/wiki/City_of_San_Francisco_(train)"
+  },
+  {
+   "field": "history.deep",
+   "claim": "222 passengers and crew stranded about three days at Yuba Gap until a car caravan took them to Nyack Lodge",
+   "url": "https://en.wikipedia.org/wiki/Donner_Pass"
+  },
+  {
+   "field": "hero.file",
+   "claim": "Commons: “First snow of winter. Truckee, California. December 2007”, public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Trout_Creek_Truckee.jpg"
+  }
+ ]
 }

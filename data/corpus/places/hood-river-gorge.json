@@ -5,28 +5,28 @@
   "id": "hood-river-gorge",
   "tier": "C",
   "country": "USA",
-  "region": "Oregon",
-  "municipality": "Hood River (Gorge East)",
-  "name": "Columbia Gorge Gap Corridor",
+  "region": "Washington",
+  "municipality": "Lyle",
+  "name": "Lyle & the Rowena Gap",
   "lat": 45.695,
   "lon": -121.238,
   "elevationM": 70,
-  "reliefContext": "The 130-km Columbia Gorge slicing the Cascades east–west at sea level.",
-  "biome": "Steep transition — rainforest to shrub-steppe over 80 km",
-  "koppen": "Csb → BSk gradient",
+  "reliefContext": "The hills east of the Klickitat River’s mouth rise from the Columbia to a rolling plateau on the Washington side of the gorge. The 1 km grid cell for this point averages an elevation of about 410 m; Lyle lies about 3 km west at the river, and Rowena about 4 km southwest on the Oregon shore.",
+  "biome": "Oregon white oak and ponderosa pine thinning into bunchgrass and spring-wildflower grassland at the dry eastern end of the Columbia Gorge",
+  "koppen": "Csa",
   "archetypes": [
    "gap-wind-corridor",
    "rain-shadow-sanctuary",
-   "river-valley-moderation"
+   "mediterranean-pocket"
   ],
   "drivers": [
    "gap-winds",
    "rain-shadow",
-   "river-moderation"
+   "continentality"
   ],
-  "summaryShort": "One of the continent's most abrupt climate transects — about 2,000 mm of rain to 350 mm in 80 km of gorge.",
-  "summaryImmersive": "The Columbia River Gorge is the only sea-level route through the Cascade Range. Cool marine air west of the mountains and hot, dry air to the east are always trying to trade places through it, and the result is strong, steady wind: from the west on most summer days, from the east in winter cold snaps. The climate changes quickly along the river. Cascade Locks gets about 1900 mm of rain a year and stands in mossy forest; The Dalles, about 65 km east, gets under 400 mm and is grassland. Summer afternoons in the middle of the gorge average about 30°C. Wildfire, smoke and winter ice storms are the main risks.",
-  "whyDistinct": "Sea-level mountain gap combined with cross-Cascade pressure gradients produces persistent, predictable wind and one of the steepest climate gradients in North America.",
+  "summaryShort": "Oak-and-grass hills above Lyle, Washington, on the dry east side of the Columbia Gorge: July afternoons near 32 °C, strong afternoon winds, and repeated recent wildfires.",
+  "summaryImmersive": "East of the Klickitat River’s mouth, the bluffs above Lyle climb from the Columbia through Oregon white oak, balsamroot and bunchgrass to a rolling plateau. This is the dry end of the Columbia Gorge. The federal rule for the Columbia Gorge wine region gives Bonneville Dam, in the wet western gorge, about 1,970 mm of rain a year and The Dalles, about 11 km south-southeast of here, about 370 mm. In the station-corrected 1 km record for this hillside, July afternoons average about 32 °C and about 21 days a year pass 35 °C, while winter afternoons sit near 7 °C and nights near freezing. Pressure differences between the cool coast and the hot interior pull wind through the gap, from the west on most spring afternoons. That wind and dry grass carried two destructive fires in 2025, Rowena and Burdoin, and a third burned above Lyle in June 2026. Lyle itself, a village of 518 people at the 2020 census, lies about 3 km west at the river.",
+  "whyDistinct": "The Columbia’s gorge is the only navigable route through the Cascades. Pacific storms rise over the range and drop most of their water on its west side, so air reaching the east gorge is drier: annual rain falls from about 1,970 mm at Bonneville Dam to about 370 mm at The Dalles. Pressure differences between the cool coast and the hot interior drive wind through the gap, from the west in spring and summer and as cold east winds in winter. No wind or rain gauge stands on this hillside; its place on that gradient is inferred from terrain and nearby stations.",
   "climate": {
    "tempHighC": [
     5.1,
@@ -103,64 +103,76 @@
    "hardinessZone": "7b"
   },
   "soil": {
-   "texture": "Volcanic loess over basalt",
+   "texture": "Thin, rocky soils on lava-flow benches and broken volcanic rock on the slopes; silty loams on gentler benches (soil series not confirmed from a survey)",
    "drainage": "good",
    "phRange": [
     6,
-    7
+    7.5
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "low",
+   "notes": "The federal rule for the Columbia Gorge wine region, which ends at Lyle, describes silty loams with high water capacity inside the region and gravelly, more permeable soils beyond it; the Missoula floods left layers of volcanic rock exposed on the gorge walls. No county soil survey was read, and the pH range is an editor’s estimate."
   },
   "growability": {
-   "score": 76,
+   "score": 70,
    "hardinessZone": "7b",
    "growsWell": [
-    "Pears",
-    "Apples",
-    "Cherries",
-    "Wine grapes"
+    "Warm-climate wine grapes such as Syrah and Zinfandel",
+    "Sweet cherries, with irrigation",
+    "Dry-adapted natives such as Oregon white oak and balsamroot"
    ],
    "tricky": [
-    "Wind-sensitive high crops"
-   ]
+    "Anything that needs summer rain: July averages under 3 mm",
+    "Tall or brittle plants in persistent wind",
+    "Cool-climate grapes such as Pinot noir, better suited to the wetter western gorge"
+   ],
+   "orchard": "Cherries are a mainstay across the river: The Dalles holds the Northwest Cherry Festival each April, and Oregon Cherry Growers is among its largest employers. The preserve east of Lyle is named for the orchard remnant at the hike’s easternmost point. Plan to irrigate through a dry spell of about two months, and site trees out of the strongest wind.",
+   "homeGarden": "On the 2023 USDA state map the hills east of Lyle read as zone 7b, with milder 8a close by along the river (an editor’s reading of the map colours). The grid’s coldest night of an average year, about −11.6 °C, would fall in the 8a range, so treat 7b as the cautious choice. Gardens need summer irrigation and windbreaks, and poison oak borders trails on the slopes."
   },
   "risks": {
    "wildfire": {
-    "level": "elevated",
+    "level": "high",
     "trend": "worsening",
-    "note": "2017 Eagle Creek Fire."
+    "note": "The Burdoin Fire (July 2025) burned about 4,320 ha between White Salmon and Lyle and destroyed 14 homes; the Rowena Fire across the river destroyed 56 homes the month before, and the Lyle Hill Fire burned above Lyle in June 2026."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "mixed"
+    "level": "low",
+    "trend": "stable",
+    "note": "The point sits on the hills above the river, and the wettest five days of an average year bring about 81 mm in the grid record; low ground at the Klickitat River mouth is where flood maps matter."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "July averages under 3 mm of rain and the longest dry spell of an average year runs about 62 days; EPA expects falling summer streamflow to cut irrigation water in Washington."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 21 days a year pass 35 °C in the station-corrected record, and the Dallesport airport station reached 48 °C on 28 June 2021, tying Washington’s all-time high."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −11.6 °C here; the Dallesport station’s record low is −22 °C, and cold air trapped near the ground can turn winter rain to sleet or freezing rain."
    },
    "smoke": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Three fires burned within a few kilometres in 2025–26, and EPA expects the area the Northwest loses to forest fires in an average year to more than double by 2100; increasing wildfires, it notes, pollute the air."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Gorge winds often reach about 80 km/h in fire season, and in winter the gap draws very cold east winds and brings snow and ice storms."
    },
    "landslide": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "WSDOT reports recurring rockfall above several stretches of SR 14, the highway through Lyle, and after the 2025 fire rockslides and hazard trees kept some Rowena homes under evacuation."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland, far up the Columbia; no coastal exposure."
    }
   },
   "scores": {
@@ -174,104 +186,861 @@
   "liveSignals": {
    "costPressure": 58,
    "accessFriction": 42,
-   "note": "Hood River orchard and wind-sport tourism have tightened housing along the east-gorge corridor; the 2017 Eagle Creek Fire burned the west rim and keeps smoke-season salient. Mid-Columbia Medical Center and Portland access cover daily needs, but wind-exposed sites and fire insurance are parcel-level checks.",
+   "note": "Lyle is a small unincorporated village; SR 14 runs about 13 km east to Dallesport and about 18 km west to White Salmon, the nearest Columbia River road crossings. After the 2025 Rowena Fire, a Wasco County spokesperson estimated that more than half of Rowena’s residents had no home insurance because of its cost, and displaced residents found few rentals in a market dominated by vacation and second homes. Check wildfire insurance before buying.",
    "sources": [
     {
-     "label": "City of Hood River — housing & community development",
-     "url": "https://www.hoodriver.or.us/community/page/housing"
+     "label": "Wikipedia — Lyle, Washington (geography, road links, 2020 census)",
+     "url": "https://en.wikipedia.org/wiki/Lyle,_Washington"
     },
     {
-     "label": "USFS — Eagle Creek Fire recovery",
-     "url": "https://www.fs.usda.gov/detail/columbiariver/home/?cid=fseprd555444"
+     "label": "Wikipedia — Rowena Fire (insurance, rentals, damage)",
+     "url": "https://en.wikipedia.org/wiki/Rowena_Fire"
     },
     {
-     "label": "Mid-Columbia Medical Center",
-     "url": "https://www.mcmc.net/"
+     "label": "Wikipedia — Burdoin Fire (homes destroyed, SR 14 closure)",
+     "url": "https://en.wikipedia.org/wiki/Burdoin_Fire"
     }
    ]
   },
   "relocationFit": [
-   "windsurfers",
-   "orchardists"
+   "wind-sport enthusiasts",
+   "vineyard and orchard growers",
+   "hikers and naturalists",
+   "people who accept wildfire risk"
   ],
   "travelFit": [
-   "windsurfing",
-   "waterfalls",
-   "wine tasting"
+   "spring wildflowers",
+   "windsurfing and kiteboarding",
+   "wine tasting",
+   "rail-trail cycling",
+   "petroglyphs"
   ],
-  "whoWouldLove": "Kinetic outdoor people who want wind, sun, and Pacific access.",
-  "whoMightNot": "Fire- or smoke-sensitive.",
-  "confidence": "high"
+  "whoWouldLove": "Hikers, wildflower watchers, wind-sport sailors and growers of warm-climate grapes who want hot, dry summers, short winters and the Columbia below, with The Dalles about 11 km south-southeast for shops and services.",
+  "whoMightNot": "Anyone who needs clean summer air or low fire exposure: the Rowena and Burdoin fires of 2025 and the Lyle Hill Fire of 2026 all burned close by, and July afternoons average about 32 °C.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Lyle",
+    "role": "village",
+    "population": "518 (2020)",
+    "note": "Founded around 1859 as Klickitat Landing where the Klickitat River meets the Columbia; unincorporated, on State Route 14, about 3 km west of this point."
+   },
+   {
+    "name": "Rowena",
+    "role": "hamlet",
+    "population": "192 (2020)",
+    "note": "Across the river in Oregon, about 4 km southwest; all 56 homes destroyed by the Rowena Fire of June 2025 were here."
+   },
+   {
+    "name": "Mosier",
+    "role": "town",
+    "population": "468 (2020)",
+    "note": "Oregon city about 12 km west, settled in 1854 and incorporated in 1914; an oil train derailed and caught fire near town in June 2016."
+   },
+   {
+    "name": "Dallesport",
+    "role": "village",
+    "population": "1,328 (2020)",
+    "note": "On the Washington shore at the junction of SR 14 and US 197, with the regional airport and the nearest Columbia River bridge east of Lyle."
+   },
+   {
+    "name": "The Dalles",
+    "role": "hub",
+    "population": "16,010 (2020)",
+    "note": "Wasco County seat, about 11 km south-southeast across the river; the largest Oregon city on the Columbia outside the Portland area."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Lyle Cherry Orchard preserve",
+    "kind": "trail",
+    "season": "spring",
+    "note": "A preserve of about 220 ha owned by Friends of the Columbia Gorge, climbing east of Lyle through oaks and wildflowers to an old cherry orchard. Closed indefinitely after the June 2026 Lyle Hill Fire; check the Friends site first."
+   },
+   {
+    "label": "Klickitat Trail",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "A rail-trail on the first 50 km or so of an old railroad corridor between Lyle and Goldendale, following the Klickitat River and Swale Creek Canyon; the Forest Service shares its management."
+   },
+   {
+    "label": "Rowena Crest and the Tom McCall Preserve",
+    "kind": "vista",
+    "season": "spring",
+    "note": "A Nature Conservancy preserve on the plateau near Rowena, known for spring wildflowers and managed with Mayer State Park; the Rowena Crest viewpoint looks across the river to Lyle. Mayer State Park and the viewpoint were closed during the 2025 Rowena Fire."
+   },
+   {
+    "label": "Drive the Rowena Loops",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "US 30, the Historic Columbia River Highway, passes through Rowena on the Oregon side and is known for the Rowena Loops, a set of tight curves near the community."
+   },
+   {
+    "label": "Columbia Hills Historical State Park",
+    "kind": "culture",
+    "season": "spring",
+    "note": "About 12 km east-southeast on Horsethief Lake: petroglyph panels saved from The Dalles Dam reservoir, camping, windsurfing and about 19 km of trails."
+   },
+   {
+    "label": "Columbia Gorge wine region",
+    "kind": "food-drink",
+    "season": "autumn",
+    "note": "The federal wine region runs from Hood River and Underwood east to Lyle and Rowena, with about 90 vineyards and 50 wineries in 2023."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "placeId": "hood-river-or",
+    "label": "Hood River, OR",
+    "note": "About 22 km west, wetter and milder: its 1 km record gives summer afternoons about 2 °C cooler, about 9 days a year above 35 °C against 21 here, and about 830 mm of grid rain against 695 mm."
+   },
+   {
+    "label": "The Dalles, OR",
+    "note": "About 11 km south-southeast on the Oregon shore; the wine-region rule gives it about 370 mm of rain a year, and the city is usually classed as semi-arid steppe (BSk)."
+   },
+   {
+    "label": "Bonneville Dam",
+    "note": "In the wet western gorge, outside the wine region; the same federal rule gives it about 1,970 mm of rain a year, more than five times The Dalles."
+   }
+  ]
  },
  "experience": {
-  "feel": "The Columbia Gorge feels like a wind tunnel with a climate dial — from moss-dripping rainforest at Bonneville to sagebrush steppe 80 km east, with world-famous gap winds and a transect so steep that about 2,000 mm of rain becomes 350 mm before you've finished a drive.",
+  "feel": "Dry, bright and often windy: July afternoons average about 32 °C, winter afternoons sit near 7 °C, and the hills turn from spring green to summer gold, because the Cascades take most of the Pacific rain before it reaches here.",
   "seasons": {
-   "winter": "Wet west, dry east — highs near 5°C in the gap mouth, Pacific storms stacking on the rainforest flank while the east corridor sees clearer cold spells and occasional ice.",
-   "spring": "Wind season builds — highs climbing through the teens, orchard bloom on the Hood River bench, and predictable afternoon pressure-gradient winds that draw kiteboarders from around the world.",
-   "summer": "Hot, windy, smoky — highs near 31°C on the east-gorge bench, irrigation ditches running full, and wildfire smoke that can pool when high pressure locks the corridor.",
-   "autumn": "Harvest and first gales — October rains return to the west rim, east-side orchards finish pear and apple picks, and the Eagle Creek scar reminds everyone fire crosses the gorge too."
+   "winter": "Afternoons near 7 °C and nights near 0 °C, with frost on about 56 nights a year and snow on the ground on about 25 days in the grid record. About half the year’s rain falls from December to February. Cold air trapped near the ground can turn rain to sleet or freezing rain, and snow totals at The Dalles vary widely from year to year.",
+   "spring": "Afternoons climb from about 14 °C in March to 23 °C in May. This is the windiest season at The Dalles, with a strong west wind on most afternoons, and the hills turn briefly green; balsamroot, lupines and biscuitroot flower on the Lyle Cherry Orchard preserve.",
+   "summer": "Hot and dry: afternoons near 30 °C, with July near 32 °C, and nights near 15 °C. About 21 days a year pass 35 °C, July averages under 3 mm of rain, and in June 2021 the Dallesport airport station, about 10 km away, reached 48 °C.",
+   "autumn": "September afternoons still reach about 27 °C, but by November they are near 11 °C, and October brings the first steady rain. Before the rains, days and nights at The Dalles can differ by 20 °C, and the wind is far lighter than in spring."
   },
-  "travelerFit": "Visitors come for windsurfing, waterfall hikes, and the continent's steepest climate transect in a single afternoon drive.",
-  "residentFit": "It rewards orchardists and wind-sport athletes who accept smoke-season air quality and parcel-level wind exposure checks.",
-  "texture": "It asks for a few compromises: wildfire smoke ranks high and the 2017 Eagle Creek Fire burned the west rim — insurance and air-quality seasons are real filters."
+  "travelerFit": "Visitors come for spring wildflowers on the bluffs above Lyle and Rowena, the Klickitat Trail, windsurfing and kiteboarding on the Columbia, the wineries of the Columbia Gorge wine region, and the petroglyphs at Columbia Hills Historical State Park.",
+  "residentFit": "It suits people who want sun, dry summers and wind, and who can live with fire seasons, smoke and a small village’s services, with The Dalles across the river for larger shops and medical care.",
+  "texture": "The wind and dry grass that make the east gorge bright also make it burn. Two fires in 2025 destroyed about 70 homes in Rowena and near White Salmon and Lyle, a third burned above Lyle in 2026, and many Rowena residents had no home insurance."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — The Dalles 1991–2020",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Dallesport airport station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "USGS Gorge Climate Transect",
-    "kind": "usgs",
-    "url": "https://www.usgs.gov/"
+    "label": "NWS Pendleton — June 2021 Month in Review (Dallesport 118 °F, about 48 °C, on 28 June 2021, tying the Washington record)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/pdt/June%202021_MIR.pdf"
+   },
+   {
+    "label": "US EPA — What Climate Change Means for Washington (EPA 430-F-16-049, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+    "kind": "usda",
+    "note": "Editor’s reading of the state map colours: hills east of Lyle 7b, with 8a along the river nearby. Legend: 7b −15 to −12.2 °C; 8a −12.2 to −9.4 °C.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png"
+   },
+   {
+    "label": "US Fish and Wildlife Service — Salmon fishing in the Klickitat River (Yakama dip-net fishery)",
+    "kind": "other",
+    "url": "https://www.fws.gov/media/salmon-fishing-rushing-waters-klickitat-river"
+   },
+   {
+    "label": "Wikipedia — Columbia Gorge AVA (rain gradient from the 2004 federal rule)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Columbia_Gorge_AVA"
+   },
+   {
+    "label": "Wikipedia — Lyle, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lyle,_Washington"
+   },
+   {
+    "label": "Wikipedia — Rowena Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rowena_Fire"
+   },
+   {
+    "label": "Wikipedia — Burdoin Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Burdoin_Fire"
+   },
+   {
+    "label": "Wikipedia — The Dalles, Oregon (climate and Columbia Gorge Regional Airport normals)",
+    "kind": "other",
+    "note": "Dallesport station 1991–2020 normals: July mean high 31.3 °C; record low −22 °C.",
+    "url": "https://en.wikipedia.org/wiki/The_Dalles,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Columbia River Gorge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Columbia_River_Gorge"
+   },
+   {
+    "label": "Wikipedia — Klickitat people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Klickitat_people"
+   },
+   {
+    "label": "Wikipedia — Missoula floods",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Missoula_floods"
+   },
+   {
+    "label": "Wikipedia — Columbia Hills Historical State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Columbia_Hills_State_Park"
+   },
+   {
+    "label": "Wikimedia Commons — Lyle, Washington seen from Rowena Crest (hero photo, CC BY-SA 4.0, Joe Mabel)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Lyle,_Washington_seen_across_the_Columbia_River_from_Rowena_Crest,_Oregon_01.jpg"
+   },
+   {
+    "label": "Wikipedia — Rowena, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rowena,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Mosier, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mosier,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Dallesport, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dallesport,_Washington"
+   },
+   {
+    "label": "US Forest Service — Klickitat Trail",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/visit/destination/klickitat-trail"
+   },
+   {
+    "label": "Friends of the Columbia Gorge — Lyle Cherry Orchard hike",
+    "kind": "other",
+    "url": "https://gorgefriends.org/find-a-hike/lyle-cherry-orchard/"
+   },
+   {
+    "label": "Friends of the Columbia Gorge — Lyle Cherry Orchard preserve",
+    "kind": "other",
+    "url": "https://gorgefriends.org/our-preserves/lyle-cherry-orchard/"
+   },
+   {
+    "label": "Washington Trails Association — Lyle Cherry Orchard",
+    "kind": "other",
+    "url": "https://wta.org/go-hiking/hikes/lyle-cherry-orchard"
+   },
+   {
+    "label": "Friends of the Columbia Gorge — preserve closed by wildfire (July 2021)",
+    "kind": "other",
+    "url": "https://gorgefriends.org/newsroom/blog/2021-07-13/friends-closes-lyle-cherry-orchard-preserve-due-to-wild.html"
+   },
+   {
+    "label": "OPB — Evacuation orders for wildfire in Lyle (28 June 2026)",
+    "kind": "other",
+    "url": "https://www.opb.org/article/2026/06/28/wildfire-lyle-wash-prompts-evacuation-order/"
+   },
+   {
+    "label": "KPTV — Lyle Hill Fire 60% contained (30 June 2026)",
+    "kind": "other",
+    "url": "https://www.kptv.com/2026/06/30/lyle-hill-fire-60-contained-burns-233-acres-klickitat-county/"
+   },
+   {
+    "label": "Willamette Week — Lyle Cherry Orchard closed indefinitely (20 July 2026)",
+    "kind": "other",
+    "url": "https://www.wweek.com/news/environment/2026/07/20/lyle-cherry-orchard-closed-indefinitely-following-june-wildfire/"
+   },
+   {
+    "label": "WSDOT — SR 14 west of Chamberlain Lake rest area, unstable slope",
+    "kind": "other",
+    "url": "https://wsdot.wa.gov/construction-planning/search-projects/sr-14-07-02-miles-w-chamberlain-lake-rest-area-unstable-slope"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Temperatures are Daymet V4 R1 1 km grid means for 1996–2025, corrected to the Dallesport airport station (GHCN-Daily USW00024219, 10.2 km away, 35 overlapping years); the grid cell sits about 340 m above that river-level station. Rain is uncorrected grid output: about 695 mm a year, well above the about 370 mm the wine-region rule gives for The Dalles, so treat it as likely high. Wind is not measured here; the gap-wind and rain-shadow reading is inferred from terrain and nearby records. Risk levels and the hardiness reading are editorial.",
   "climateChange": {
-   "outlook2050": "Stronger summer heat domes; smoky late summers from Cascade fires.",
-   "outlook2100": "Continued warming with gorge wind patterns largely stable.",
+   "outlook2050": "EPA reports that most of Washington warmed by about 0.6–1.1 °C over the past century and expects snowpack to melt three to four weeks earlier by 2050, leaving less water in summer streams. For these hills that points to longer, hotter dry seasons; no downscaled projection for Lyle is used here.",
+   "outlook2100": "EPA expects the area burned by forest fires in an average Northwest year likely to more than double by the end of the century, with more smoke. This hillside’s summer afternoons in 1996–2025 already average about 0.4 °C warmer than in 1991–2020.",
    "keyShifts": [
     {
-     "variable": "Wildfire smoke days",
-     "direction": "up"
+     "variable": "Wildfire area",
+     "direction": "up",
+     "note": "EPA: the Northwest’s burned area in an average year is likely to more than double by 2100."
+    },
+    {
+     "variable": "Snowpack and summer streamflow",
+     "direction": "down",
+     "note": "Washington snowpack is down about 20% since 1950 and likely to melt three to four weeks earlier by 2050 (EPA)."
+    },
+    {
+     "variable": "Summer heat",
+     "direction": "up",
+     "note": "Grid summer afternoons are about 0.4 °C warmer in 1996–2025 than in 1991–2020; Dallesport tied the state record of 48 °C in 2021."
+    },
+    {
+     "variable": "Irrigation water",
+     "direction": "down",
+     "note": "EPA expects declining streamflow to reduce irrigation water in Washington, where most apples grow east of the Cascades."
     }
    ],
-   "resilienceNote": "The physical wind corridor is a geological constant; heat and smoke are the emerging concerns."
-  }
- },
- "history": {
-  "why": "A sea-level gap through the Cascades is the rarest kind of mountain pass: the Columbia cut a trench the weather can use. West of Hood River, marine air and gorge cliffs still feel like a rainforest edge; east toward The Dalles, the same corridor opens onto shrub-steppe. Pressure differences between cool coast and hot interior drive the famous gap winds. Orchards sit in that transect because irrigation and river-moderated winters work, while the wind that fills sails is the same gradient that dries the east end and funnels summer fire weather.",
-  "seasons": {
-   "winter": "The gap works in reverse — cold air from the interior plateau pours west through the gorge on east winds, so winter here can bite harder than either Portland or the high desert suggests: afternoons near 5°C, nights below freezing, and the occasional ice storm when Pacific rain falls through that river of cold air and glazes every branch. Some winters it closes the interstate; between storms, fog lies along the water.",
-   "summer": "Hot, dry, and wind-whipped — afternoons near 28°C, nights near 12°C, and a west wind that strengthens through the afternoon as the interior heats, filling the river with windsurf and kite sails. Rain almost disappears from late June to September, and in bad fire years smoke fills the corridor for days at a time."
+   "resilienceNote": "In the editor’s reading the gap and the rain shadow are fixed by terrain, so the wind and the dry summers will persist; what changes is how hot and how flammable those summers become."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Bonneville & Multnomah Falls (west gorge)",
-    "note": "Marine air keeps the western gorge wet and green, with two to three times the rain and mossy cliffs dripping year-round."
+    "id": "where-the-rain-runs-out",
+    "title": "Where the rain runs out",
+    "paragraphs": [
+     "The federal rule that created the Columbia Gorge wine region in 2004 measured the gradient. Annual rain drops by about 16 mm for every kilometre east, from about 914 mm west of Hood River to about 254 mm near Lyle on the region’s eastern boundary. Bonneville Dam, west of the region, averages about 1,970 mm; The Dalles, east of it, about 370 mm.",
+     "The cause is the Cascade crest. Storms off the Pacific rise over the range and rain out on its western side, and the air that spills east through the gorge is drier and sinking. The 1 km grid used for this atlas puts about 695 mm a year on this hillside cell, far more than the wine-region figure for Lyle. Its temperatures are corrected to the Dallesport airport station but its rain is not, and the editor would plan on totals nearer the station records.",
+     "Wind is the other half. Pressure differences between the cool coast and the hot interior funnel air through the gap, with a strong west wind on most spring afternoons at The Dalles and gusts up to about 80 km/h in fire season. In winter the flow can reverse as cold interior air pushes west. No anemometer stands on this hill; the description comes from nearby records and terrain."
+    ]
    },
    {
-    "label": "The Dalles (east gorge, ≈30 km E)",
-    "note": "Already sagebrush country — around 350 mm of rain a year, hotter summer afternoons, and colder, clearer winter nights."
+    "id": "three-fires-in-about-a-year",
+    "title": "Three fires in about a year",
+    "paragraphs": [
+     "The Rowena Fire started on the afternoon of 11 June 2025, after a record-breaking heat wave and months of abnormal dryness, and spread to about 1,200 ha that day across the grassy hills of the eastern gorge. It destroyed 56 homes, all in Rowena. Its cause remains under investigation; a lawsuit alleges sparks from a passing train, but no agency has confirmed a cause.",
+     "Five weeks later, on 18 July, the Burdoin Fire started on the Washington side between White Salmon and Lyle. A state investigation found the likely cause was a faulty exhaust system on a large vehicle that threw white-hot metal into dry roadside grass. The fire burned about 4,320 ha, destroyed 14 homes, and closed SR 14 between mileposts 66 and 75.8.",
+     "On 28 June 2026 the Lyle Hill Fire broke out above Lyle. Later mapping put it at about 90 ha, but it forced evacuations and closed the Lyle Cherry Orchard preserve indefinitely; a separate fire on the same hill closed the preserve in July 2021. For anyone buying here, defensible space, roof and vent materials, and insurance are the first questions."
+    ]
+   },
+   {
+    "id": "heat-on-the-hill-ice-in-the-gap",
+    "title": "Heat on the hill, ice in the gap",
+    "paragraphs": [
+     "Summer is long and hot by Northwest standards. The station-corrected record gives July afternoons near 32 °C, about 21 days a year above 35 °C, and a day-to-night swing of about 15 °C in summer. On 28 June 2021 the Dallesport airport station reached 48 °C, tying Washington’s all-time record, during the heat wave that broke records across the Northwest.",
+     "Winter is short but can bite. The grid record has frost on about 56 nights a year, snow on the ground on about 25 days, and a coldest night of about −11.6 °C in an average year; the Dallesport station’s record low is −22 °C. Snow at The Dalles varies wildly, from one or two light events in some winters to about 50 cm or more in others, and the 1949–50 season brought about 217 cm."
+    ]
+   },
+   {
+    "id": "grapes-and-cherries-at-the-dry-edge",
+    "title": "Grapes and cherries at the dry edge",
+    "paragraphs": [
+     "Grapes have grown in the Columbia Gorge for more than a century. John Balfour planted vines near the present town in the early 1900s, and vines brought by the Meress family from a cold region of France still survive in the gorge. Experimental plots in the early 1960s renewed the industry, and by 2023 the Columbia Gorge growers counted about 90 vineyards and 50 wineries, with about 526 ha under vine.",
+     "The federal rule notes that the gorge wind trims grape canopies, dries wet leaves so vines suffer less disease, and helps set how much irrigation they need. Early varieties such as Pinot noir suit the cooler, maritime western end; the continental east suits warm-weather varieties. Across the river, The Dalles holds the Northwest Cherry Festival each April, and Oregon Cherry Growers is among its largest employers."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Lyle sits where the Columbia Gorge runs out of rain. West of Hood River, Pacific storms still climb the Cascades and drop most of their water; by the time air reaches the mouth of the Klickitat River it is drier, and the oaks of the middle gorge thin into bunchgrass. The gorge is also the only navigable route through the range, so whenever the interior is hotter or colder than the coast, air pours through it: a west wind and long dry spells in summer, cold east winds and occasional ice in winter. The same sun and wind that ripen grapes dry the grass that burns.",
   "history": [
-   "Around 15,000 years ago, an ice dam in what is now the Idaho Panhandle gave way and released a lake holding more water than Lake Ontario in a matter of days. The water roared across eastern Washington and funnelled into the Columbia Gorge in a flood hundreds of metres deep, stripping the walls down to bare basalt and leaving its side streams to pour off the cliffs as waterfalls high above the river. It happened again and again, perhaps dozens of times. When a geologist named J Harlen Bretz proposed the idea in the 1920s, his colleagues laughed at him; it took forty years for aerial photographs and giant ripple marks to prove him right.",
-   "People have lived in the gorge since the floods receded, and its rapids made it the greatest fishing and trading corridor in the Northwest. Around 1450 an enormous landslide off the north wall dammed the river near today's Cascade Locks; the river eventually cut through, and the Cascades rapids that resulted lie behind the legend of the Bridge of the Gods, a land bridge that the Klickitat say collapsed when two mountain brothers fought over a beautiful third. Lewis and Clark lowered their canoes through those rapids in 1805. Oregon Trail families later tried to float their wagons down the Columbia on rafts, and so many drowned that a new road around Mount Hood opened in 1846 to give them a safer choice.",
-   "Engineers spent the next century taming the gap. The first steam locomotive in the Northwest, the little Oregon Pony, hauled freight around the Cascades rapids in 1862; locks opened in 1896; the Columbia River Highway hung a road of stone bridges and tunnels on the cliffs by 1922. Then in 1938 Bonneville Dam drowned the rapids for good. Three years later the government hired a young folk singer named Woody Guthrie for a month to write songs promoting the dams' cheap power; he produced twenty-six, including Roll On, Columbia. In 1986 Congress made the whole gorge a National Scenic Area, freezing its cliffs against development — and the wind that blows through it every summer afternoon turned it into a world capital of windsurfing."
+   "The Klickitat, who call themselves χwálχwaypam, “prairie people”, had ancestral lands north of the Columbia, at the headwaters of the Cowlitz, Lewis, White Salmon and Klickitat rivers and were known as traders between the coast and the interior. Lewis and Clark met them in 1805. In 1855 they joined the Yakama treaty at Camp Stevens and ceded their lands; today most Klickitat are enrolled in the Confederated Tribes and Bands of the Yakama Nation, whose fishers still dip-net fall Chinook on the Klickitat.",
+   "Settlement began around 1859 at a landing on the river mouth called Klickitat Landing; the first settler, Egbert French from Ohio, sold his holdings in 1866 to James O. Lyle of The Dalles. Mail came by steamer from the opposite shore until the railroad was completed; the Spokane, Portland and Seattle Railway reached the town in 1908 on a line somewhat north of the landing, and a new townsite was platted in 1909. Lyle has never incorporated.",
+   "The land has been worked for fruit and wine for more than a century: John Balfour planted grapevines near Lyle in the early 1900s, and the hill east of town keeps the remnant of a cherry orchard, now the namesake of a preserve of Friends of the Columbia Gorge. In 1986 Congress made the gorge a National Scenic Area, and in 2004 the federal Columbia Gorge wine region was drawn with Lyle on its eastern edge."
   ],
-  "deepTitle": "Floods and dams",
+  "deepTitle": "Fish, floods, fire",
   "deep": [
-   "Bretz first described the scablands of eastern Washington in 1923 — channels and dry falls and gravel bars far too big for any river. He argued that only a single catastrophic flood could explain them, which sounded like biblical catastrophism to geologists trained to believe in slow, gradual change. The missing piece was the source: glacial Lake Missoula, whose ancient shorelines are still visible as horizontal lines on the hills above Missoula. When the evidence finally convinced the profession, Bretz was in his nineties; he was awarded the Geological Society of America's highest honour in 1979.",
-   "The Bonneville landslide, which geologists date to around the mid-1400s, pushed the river south and created a dam of rock and debris. Native accounts describe a time when people could cross the river on dry land. The story of Wy'east and Pahto — Mount Hood and Mount Adams — quarrelling over Loowit, Mount St. Helens, and destroying the bridge in their anger, joined the geology so neatly that it is now told at the steel Bridge of the Gods, a toll bridge built across the river at Cascade Locks in 1926.",
-   "Woody Guthrie's month with the Bonneville Power Administration in 1941 is one of the oddest episodes in American music. The agency drove him around the Northwest to see the dams and the farms they would water, and he wrote at a furious pace — Pastures of Plenty, Grand Coulee Dam, Roll On, Columbia. The film the songs were meant for was delayed by the war, but the songs outlived it, and Roll On, Columbia is now Washington's official folk song.",
-   "The National Scenic Area Act of 1986 drew a line around 1,200 square kilometres of gorge and gave towns like Hood River, The Dalles and Cascade Locks room to grow while keeping new houses off the cliffs. The Eagle Creek Fire of 2017 burned across the west gorge for months and closed the historic highway; the slopes it scorched have since sent rockfalls and debris flows onto the roads below. The climate gradient that makes the gorge so dramatic — rainforest at one end, sagebrush at the other — is now also a fire gradient."
+   "Upriver, the site of The Dalles, beside the rapids of the Long Narrows, was a major Native trading centre, and the area around The Dalles is among the continent’s most significant archaeological regions. The Dalles Dam submerged the Long Narrows and Celilo Falls in 1957. Petroglyph panels saved from the reservoir now stand at Columbia Hills Historical State Park, formed in 2003 from Horsethief Lake State Park and Dalles Mountain Ranch.",
+   "The gorge’s steep walls were cut by the Missoula floods at the end of the last ice age, repeated outbursts from a glacial lake that swept down the Columbia and left layers of volcanic rock exposed. J Harlen Bretz began fieldwork on the Columbia Plateau in 1922 and argued in 1923 that a great flood had carved the Channeled Scablands; his catastrophic explanation ran against the slow-change thinking of the time and was at first disregarded.",
+   "A ferry once linked Lyle with Rowena on the Oregon shore. Rowena’s name is disputed: it may honour a railroad official named H. S. Rowe, a local girl called Rowena, or the heroine of Walter Scott’s Ivanhoe. The Historic Columbia River Highway near Rowena is known for the Rowena Loops, and a Nature Conservancy preserve on the plateau is known for its spring wildflowers.",
+   "The National Scenic Area of 1986, only the second in the country, was a compromise. Congress chose it in place of a national park, which would have forced existing industries in the river towns to relocate, and set up an interstate Columbia River Gorge Commission to manage it with the Forest Service. Residents feared rules reaching down to the colour of their paint, while conservationists feared the plan would allow more development."
   ]
  },
  "hero": {
-  "file": "Crown Point Vista House - Columbia River Gorge Oregon (35476869624).jpg",
-  "alt": "Columbia River Gorge from Crown Point and the Vista House"
+  "file": "Lyle, Washington seen across the Columbia River from Rowena Crest, Oregon 01.jpg",
+  "alt": "Lyle, Washington, seen across the Columbia River from the Rowena Crest Viewpoint, Oregon, in October 2022"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.municipality",
+    "claim": "Lyle, Washington (45.69556, −121.28056) is about 3.3 km west of the point; population 518 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lyle,_Washington",
+    "quote": "Coordinates: 45°41′44″N 121°16′50″W … The population was 518 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Lyle]",
+    "claim": "Established around 1859 as Klickitat Landing; unincorporated; SR 14 runs 13 km east to Dallesport and 18 km west to White Salmon, the closest road crossings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lyle,_Washington",
+    "quote": "Established around 1859, the community was originally called “Klickitat Landing” … 8 miles (13 km) east to Dallesport … 11 miles (18 km) west to White Salmon",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Egbert French sold to James O. Lyle in 1866; SP&S Railway reached the town in 1908; townsite platted 1909",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lyle,_Washington",
+    "quote": "In 1866, French sold his holdings to James O. Lyle … Spokane, Portland and Seattle Railway came to town in 1908 … present townsite was plotted in 1909",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Rowena]",
+    "claim": "Rowena (45.670, −121.275), about 4 km southwest, population 192 (2020); ferry to Lyle; disputed name origin",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rowena,_Oregon",
+    "quote": "As of the 2020 census, Rowena had a population of 192. … There was once a ferry operating between Rowena and Lyle, Washington",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Rowena Crest]",
+    "claim": "Tom McCall Preserve, Nature Conservancy, spring wildflowers, managed with Mayer State Park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rowena,_Oregon",
+    "quote": "The Nature Conservancy has a nature reserve on the plateau near Rowena, the Tom McCall Preserve, known for its spring wildflowers.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Mosier]",
+    "claim": "Mosier about 12 km west; 468 (2020); settled 1854, incorporated 1914; oil train derailment June 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mosier,_Oregon",
+    "quote": "Mosier was first settled in 1854 and incorporated as a city in 1914. … On June 3, 2016, a 96-car oil train derailed near Mosier.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Dallesport]",
+    "claim": "Dallesport 1,328 (2020), at SR 14 and US 197, with the regional airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dallesport,_Washington",
+    "quote": "The population was 1,328 at the 2020 census. … Columbia Gorge Regional Airport is in the southeast part of the CDP",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[The Dalles]",
+    "claim": "The Dalles 16,010 (2020), county seat, largest Oregon city on the Columbia outside Portland area; about 11 km south-southeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Dalles,_Oregon",
+    "quote": "The population was 16,010 at the 2020 census, and it is the largest city in Oregon along the Columbia River outside the Portland Metropolitan Area.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Spring is the windiest season at The Dalles, with a powerful west wind most afternoons; landscape briefly turns green",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Dalles,_Oregon",
+    "quote": "the landscape briefly turns lush and green. This is the windiest season of all, with a powerful west wind on most afternoons.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Before the autumn rains day–night differences can exceed 20 °C; far less wind than in spring",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Dalles,_Oregon",
+    "quote": "days with a very wide disparity between daytime and nighttime temperatures, sometimes exceeding 36 °F or 20 °C. There is far less wind in the fall",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Snow at The Dalles varies; some winters 50 cm or more; 1949–50 brought about 217 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Dalles,_Oregon",
+    "quote": "cumulative totals of 20 inches (0.51 m) or more. The most snowfall in a season has been 85.5 inches (2.17 m) between July 1949 and June 1950.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Columbia Gorge Regional Airport (Dallesport) record low −8 °F (−22 °C); inversions bring sleet or freezing rain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Dalles,_Oregon",
+    "quote": "Record low °F (°C) −8 (−22) … this can result in snow, sleet, freezing rain or a very cold liquid rain",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[The Dalles]",
+    "claim": "The Dalles usually classified BSk",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Dalles,_Oregon",
+    "quote": "The Dalles is usually classified as a semiarid (Köppen BSk) climate region.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Dallesport Airport reached 118 °F (about 48 °C) on 28 June 2021, tying the Washington all-time record",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pdt/June%202021_MIR.pdf",
+    "quote": "High Temperature June 28, 2021 Dallesport Airport, WA … 118 (All time WA state record tied)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "Rain falls about one inch per mile (16 mm/km) from 914 mm west of Hood River to 254 mm near Lyle; Bonneville about 1,970 mm; The Dalles about 370 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_Gorge_AVA",
+    "quote": "from 36 inches (914 mm) on the west side of the Hood River, to 10 inches (254 mm) near its eastern boundary at Lyle",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[wine region]",
+    "claim": "AVA runs from Hood River and Underwood east to Rowena and Lyle; 90+ vineyards and 50 wineries as of 2023; 526 ha under vine",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_Gorge_AVA",
+    "quote": "stretches from Hood River, Oregon and Underwood, Washington in the west, to Rowena, Oregon and Lyle, Washington in the east",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "John Balfour planted vines near Lyle in the early 1900s; Meress vines still alive; renewal in the early 1960s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_Gorge_AVA",
+    "quote": "John Balfour … planted grape vines in the early 1900s near the current location of Lyle, Washington.",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Silty loams with high available water capacity inside the AVA; gravelly, more permeable soils outside; lava-flow benchlands",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_Gorge_AVA",
+    "quote": "Permeability of the silty loams … is slow to moderate, and the available water capacity is high.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "The gorge is the only navigable route through the Cascades; pressure differentials create a wind tunnel; winter ice storms with cold east winds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_River_Gorge",
+    "quote": "the water gap furnishes the only navigable route through the Cascades",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Transition zone of Oregon white oak and ponderosa pine giving way to grasslands at the eastern end",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_River_Gorge",
+    "quote": "In the transition zone (between Hood River and The Dalles), vegetation turns to Oregon white oak, ponderosa pine, and cottonwood.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "1986 National Scenic Area, the second in the US, in lieu of a national park; Gorge Commission; paint-colour fears",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_River_Gorge",
+    "quote": "In November 1986, Congress made the gorge the second U.S. National Scenic Area and established the Columbia River Gorge Commission",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Rowena Fire began 11 June 2025, spread to about 1,200 ha that day, destroyed 56 homes, all in Rowena; cause under investigation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rowena_Fire",
+    "quote": "The fire destroyed 56 residential, 91 secondary, and 18 minor structures. All residential structures destroyed were in Rowena.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Over half of Rowena residents lacked home insurance due to cost; few rentals; vacation and second homes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rowena_Fire",
+    "quote": "A spokesperson for Wasco County estimated over fifty percent of the residents do not have home insurance due to the high cost.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Gorge winds up to 80 km/h in wildfire season",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rowena_Fire",
+    "quote": "often creating winds up to 50 miles per hour (80 km/h) during wildfire season",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Burdoin Fire began 18 July 2025 near White Salmon and Lyle, burned about 4,320 ha, destroyed 14 homes; SR 14 closed MP 66–75.8; likely cause faulty exhaust",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Burdoin_Fire",
+    "quote": "10,675 acres (4,320 ha) … 14 homes have also been destroyed … most likely cause … a faulty exhaust system",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Columbia Hills]",
+    "claim": "Columbia Hills Historical State Park on Horsethief Lake, formed 2003; petroglyphs saved from The Dalles Dam; 19 km of trails; about 12 km east-southeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_Hills_State_Park",
+    "quote": "hiking on 12 miles (19 km) of trails. Several petroglyph panels that were saved from inundation by the nearby Dalles Dam have been installed in the park.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Klickitat call themselves χwálχwaypam, prairie people; traders; met Lewis and Clark 1805; joined Yakima treaty at Camp Stevens 1855",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Klickitat_people",
+    "quote": "The Klickitat capitulated and joined in the Yakima treaty at Camp Stevens on June 9, 1855. They ceded their lands",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Yakama fishers dip-net fall Chinook on the Klickitat",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/media/salmon-fishing-rushing-waters-klickitat-river",
+    "quote": "Yakama tribal members fish in the Klickitat River for Fall Chinook salmon. Dip nets, traditional fishing",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Bretz began fieldwork in 1922, published in 1923; views initially disregarded",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula_floods",
+    "quote": "Beginning in the summer of 1922, Bretz conducted field research on the Columbia River Plateau … Bretz's views were initially disregarded.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Klickitat Trail]",
+    "claim": "Trail follows the first 31 miles (about 50 km) of an old railroad corridor linking Lyle and Goldendale",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/visit/destination/klickitat-trail",
+    "quote": "the Klickitat Trail follows the first 31 miles of an old railroad corridor linking the towns of Lyle and Goldendale.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Washington warmed 1–2 °F; snowpack down 20% since 1950; melt three to four weeks earlier by 2050; NW burned area likely more than double by 2100",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+    "quote": "Warmer winters have reduced average snowpack in Washington by 20 percent since 1950 … by 2050, it is likely to melt three to four weeks earlier.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Expected decline in streamflow would reduce water for irrigation",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+    "quote": "the expected decline in streamflow would reduce the water available for irrigation.",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Photo shows Lyle, Washington from Rowena Crest Viewpoint, 23 October 2022, CC BY-SA 4.0, Joe Mabel",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lyle,_Washington_seen_across_the_Columbia_River_from_Rowena_Crest,_Oregon_01.jpg",
+    "quote": "Lyle, Washington seen from across the Columbia River to Washington (state) from Rowena Crest Viewpoint, Columbia River Gorge, Oregon",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "2023 USDA Washington map: hills east of Lyle 7b, 8a along the river (editor’s reading of colours); 8a legend −12.2 to −9.4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Washington … 7b −15 to −12.2 … 8a −12.2 to −9.4",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Lyle Cherry Orchard]",
+    "claim": "540-acre (about 220 ha) Friends of the Columbia Gorge preserve; closed indefinitely after the June 2026 Lyle Hill Fire",
+    "verdict": "supported",
+    "sourceUrl": "https://www.wweek.com/news/environment/2026/07/20/lyle-cherry-orchard-closed-indefinitely-following-june-wildfire/",
+    "quote": "more than 90 acres of the 540-acre preserve was burned in the blaze",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "Lyle Hill Fire broke out 28 June 2026 and forced evacuations; later mapped at about 226 acres (about 90 ha)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.opb.org/article/2026/06/28/wildfire-lyle-wash-prompts-evacuation-order/",
+    "quote": "Evacuation orders downgraded for wildfire in Lyle, Washington",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Preserve named for the orchard remnant at the hike’s easternmost point; Oregon white oak woodland; balsamroot, lupines, biscuitroot; poison oak borders the trail",
+    "verdict": "supported",
+    "sourceUrl": "https://gorgefriends.org/find-a-hike/lyle-cherry-orchard/",
+    "quote": "the orchard remnant at the hike's easternmost point … poison oak frequently borders the trail",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "WSDOT: several sections of SR 14 have a history of recurring rockfall above the roadway",
+    "verdict": "supported",
+    "sourceUrl": "https://wsdot.wa.gov/construction-planning/search-projects/sr-14-07-02-miles-w-chamberlain-lake-rest-area-unstable-slope",
+    "quote": "Several sections of the slope on the north side of the roadway above SR 14 … had a history of rockfall, especially in fall and winter",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csa: July 2.8 mm vs December 143.6 mm; July mean about 24 °C; annual 695 mm above the dry threshold",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July precip 2.8 mm; December 143.6 mm; July high 32.1 °C, low 16.6 °C; annual 695.3 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons about 32 °C; about 21 days above 35 °C; winter afternoons near 7 °C, nights near 0 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "warmestMonthHighC 32.1; daysAbove35C 21.4; winter meanHighC 7.1, meanLowC −0.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 30 °C, nights near 15 °C; July under 3 mm of rain",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 30.3, meanLowC 15.3; July precipMm 2.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Frost on about 56 nights; snow on the ground about 25 days; about half the rain in Dec–Feb",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 56.2; snowpackDays 25.4; winter precipMm 344.9 of annual 695.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Longest dry spell about 62 days; wettest five days about 81 mm; coldest night about −11.6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 62.2; wettest5DayMm 80.8; coldestNightOfAnAverageYearC −11.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[Hood River]",
+    "claim": "Hood River summer afternoons about 2 °C cooler, about 9 days above 35 °C, about 830 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "hood-river-or sheet: summer meanHighC 28.1; daysAbove35C 9.2; annual precipMm 830.2",
+    "via": "datasheet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.region",
+    "was": "Oregon",
+    "now": "Washington",
+    "why": "The point (45.695, −121.238) lies on the hills north of the Columbia, 3.3 km due east of Lyle, Klickitat County, Washington; the entry already describes the Washington side."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Lyle itself, a village of 518, lies",
+    "now": "Lyle itself, a village of 518 people at the 2020 census, lies",
+    "why": "Population stated with its census year."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "The Columbia is the only sea-level cut through the Cascades.",
+    "now": "The Columbia’s gorge is the only navigable route through the Cascades.",
+    "why": "Wikipedia’s Columbia River Gorge article says the water gap is the only navigable route through the Cascades; it names three other rivers that also cut through the range, so “only sea-level cut” is not supported."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Dry-adapted natives: Oregon white oak, balsamroot, bitterbrush",
+    "now": "Dry-adapted natives such as Oregon white oak and balsamroot",
+    "why": "Bitterbrush is not named by any source read for the preserve or the gorge; oak and balsamroot are."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Cherries have a long history here: the preserve east of Lyle is named for an old orchard at its high point, and warm, dry summers around The Dalles suit Bing cherries. Plan to irrigate through a dry spell of about two months, and site trees out of the strongest wind.",
+    "now": "Cherries are a mainstay across the river: The Dalles holds the Northwest Cherry Festival each April, and Oregon Cherry Growers is among its largest employers. The preserve east of Lyle is named for the orchard remnant at the hike’s easternmost point. Plan to irrigate through a dry spell of about two months, and site trees out of the strongest wind.",
+    "why": "“Long history” and the Bing-cherry claim were not on The Dalles page; replaced with what that page states. The orchard remnant is at the hike’s easternmost point (Friends of the Columbia Gorge), not “its high point”."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 2023 USDA state map shades the hills east of Lyle zone 7b, with milder 8a close by along the river, and the grid’s coldest night of an average year is about −11.6 °C. Gardens need summer irrigation and windbreaks, and poison oak and yellow star thistle are common on the slopes.",
+    "now": "On the 2023 USDA state map the hills east of Lyle read as zone 7b, with milder 8a close by along the river (an editor’s reading of the map colours). The grid’s coldest night of an average year, about −11.6 °C, would fall in the 8a range, so treat 7b as the cautious choice. Gardens need summer irrigation and windbreaks, and poison oak borders trails on the slopes.",
+    "why": "The zone is a map-colour reading, not a lookup; the grid minimum falls in the map legend’s 8a band (−12.2 to −9.4 °C). Yellow star thistle was not found in any source read."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "its nearest Columbia River bridges are at Dallesport and White Salmon, about 13 km and 18 km by road.",
+    "now": "SR 14 runs about 13 km east to Dallesport and about 18 km west to White Salmon, the nearest Columbia River road crossings.",
+    "why": "The 13 km and 18 km are road distances to the two towns, not to the bridges (Wikipedia, Lyle)."
+   },
+   {
+    "field": "place.thingsToDo[Klickitat Trail]",
+    "was": "A rail-trail of nearly 48 km on an abandoned railroad grade following the Klickitat River canyon between the Goldendale area and the Columbia.",
+    "now": "A rail-trail on the first 50 km or so of an old railroad corridor between Lyle and Goldendale, following the Klickitat River and Swale Creek Canyon; the Forest Service shares its management.",
+    "why": "The Forest Service page gives the first 31 miles (about 50 km) of the Lyle–Goldendale corridor, along the Klickitat River and Swale Creek Canyon."
+   },
+   {
+    "field": "place.thingsToDo[Rowena Crest]",
+    "was": "A Nature Conservancy preserve on the plateau near Rowena, known for spring wildflowers and run with Mayer State Park; the viewpoint looks across the river to Lyle. Both closed during the 2025 Rowena Fire.",
+    "now": "A Nature Conservancy preserve on the plateau near Rowena, known for spring wildflowers and managed with Mayer State Park; the Rowena Crest viewpoint looks across the river to Lyle. Mayer State Park and the viewpoint were closed during the 2025 Rowena Fire.",
+    "why": "The Rowena Fire article names Mayer State Park and the Rowena Crest Viewpoint as closed, not the preserve."
+   },
+   {
+    "field": "place.thingsToDo[Rowena Loops]",
+    "was": "The Historic Columbia River Highway (US 30) climbs from Rowena to the plateau on a set of tight loops, on the Oregon side.",
+    "now": "US 30, the Historic Columbia River Highway, passes through Rowena on the Oregon side and is known for the Rowena Loops, a set of tight curves near the community.",
+    "why": "The Rowena page says only that US 30 near Rowena is notable for the loops; the climb to the plateau was not in a source read."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "balsamroot and desert parsley flower",
+    "now": "balsamroot, lupines and biscuitroot flower",
+    "why": "Trail guides for the preserve list lupines, buttercups, biscuitroot and balsamroot; “desert parsley” was not found."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "warmed by about 0.5–1 °C over the past century",
+    "now": "warmed by about 0.6–1.1 °C over the past century",
+    "why": "EPA gives one to two degrees F, which is 0.6–1.1 °C."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "Later mapping put it at about 94 ha",
+    "now": "Later mapping put it at about 90 ha",
+    "why": "Later reports give 226 acres (about 91 ha), down from the early 233 acres."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "Grapes have grown around Lyle for more than a century.",
+    "now": "Grapes have grown in the Columbia Gorge for more than a century.",
+    "why": "The source says the gorge, not Lyle."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "raises the water they need. Early varieties such as Pinot noir suit the cooler western end; the warmer, continental east suits varieties that need more heat. Around The Dalles the same warm, dry summers support Bing cherry orchards.",
+    "now": "helps set how much irrigation they need. Early varieties such as Pinot noir suit the cooler, maritime western end; the continental east suits warm-weather varieties. Across the river, The Dalles holds the Northwest Cherry Festival each April, and Oregon Cherry Growers is among its largest employers.",
+    "why": "The rule says wind volume is a key factor in irrigation, not that it raises it; the Bing-cherry claim was not on The Dalles page."
+   },
+   {
+    "field": "history.why",
+    "was": "The gorge is also the only sea-level gap through the range",
+    "now": "The gorge is also the only navigable route through the range",
+    "why": "Columbia River Gorge article: the only navigable route through the Cascades."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "lived north of the Columbia around the Klickitat and White Salmon rivers … on the lower Klickitat",
+    "now": "had ancestral lands north of the Columbia, at the headwaters of the Cowlitz, Lewis, White Salmon and Klickitat rivers … on the Klickitat",
+    "why": "Wording of the Klickitat article; the FWS record shows the dip-net fishery on the Klickitat without saying “lower”."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Mail came by steamer from the Oregon shore until the Spokane, Portland and Seattle Railway reached the town in 1908",
+    "now": "Mail came by steamer from the opposite shore until the railroad was completed; the Spokane, Portland and Seattle Railway reached the town in 1908",
+    "why": "Closer to the Lyle article’s wording."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "Upriver, the rapids of the Long Narrows and Celilo Falls made the eastern gorge one of the great fishing and trading places of the Northwest, and the area",
+    "now": "Upriver, the site of The Dalles, beside the rapids of the Long Narrows, was a major Native trading centre, and the area",
+    "why": "The Dalles article says the site was a major American Indian trading centre; the fishing superlative was not sourced."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "The cliffs and benches around Lyle were scoured by the Missoula floods",
+    "now": "The gorge’s steep walls were cut by the Missoula floods",
+    "why": "The source speaks of the gorge walls generally, not specifically around Lyle."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "Above it, the Historic Columbia River Highway climbs to the plateau on the Rowena Loops, and a Nature Conservancy preserve there",
+    "now": "The Historic Columbia River Highway near Rowena is known for the Rowena Loops, and a Nature Conservancy preserve on the plateau",
+    "why": "Matches the Rowena article; the climb was not sourced."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Lyle, Washington, at the mouth of the Klickitat River, seen across the Columbia from Rowena Crest, Oregon, in October 2022",
+    "now": "Lyle, Washington, seen across the Columbia River from the Rowena Crest Viewpoint, Oregon, in October 2022",
+    "why": "The Commons description does not mention the Klickitat River mouth."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Smoke from the 2025 Rowena Fire blew east as far as Kennewick and Walla Walla",
+    "why": "Not on the current Rowena Fire article or any other page read."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "the Weather Service reported gusts above 125 km/h in the gorge in January 2024",
+    "why": "No NWS statement found; search results give forecasts and a 74 mph news report from Corbett in the western gorge, not here."
+   }
+  ]
  }
 }

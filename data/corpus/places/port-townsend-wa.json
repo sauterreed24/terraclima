@@ -10,23 +10,23 @@
   "name": "Port Townsend",
   "lat": 48.117,
   "lon": -122.7604,
-  "elevationM": 30,
-  "reliefContext": "Northeast tip of the Olympic Peninsula, at the hinge between Puget Sound and the Strait of Juan de Fuca.",
-  "biome": "Douglas-fir / madrone woodland",
-  "koppen": "Csb / Cfb margin",
+  "elevationM": 47,
+  "reliefContext": "Port Townsend sits on the Quimper Peninsula at the northeast tip of the Olympic Peninsula, where the Strait of Juan de Fuca meets Admiralty Inlet, the entrance to Puget Sound. The downtown waterfront lies below a bluff; Fort Worden State Park covers the bluff and beaches that run north to Point Wilson, about 3 km north of the town centre. Summits of the Olympic Mountains, at an elevation of nearly 2,400 m, rise to the southwest.",
+  "biome": "Douglas-fir forest of the Olympic rain shadow, with remnants of Garry oak and camas prairie once kept open by Native burning",
+  "koppen": "Csb",
   "archetypes": [
    "rain-shadow-sanctuary",
    "cool-summer-maritime",
-   "gap-wind-corridor"
+   "mediterranean-pocket"
   ],
   "drivers": [
    "rain-shadow",
    "marine-layer",
    "gap-winds"
   ],
-  "summaryShort": "Sequim's Victorian cousin — a rain-shadow port where summer actually arrives, with 16-hour solstice days.",
-  "summaryImmersive": "Port Townsend sits in the same Olympic rain shadow as Sequim but with an exposed hinge-point character: the Strait of Juan de Fuca channels both sun and wind in from the west. The result is a mild, partly-sunny maritime climate with roughly half the rainfall of Seattle only 60 km south. The preserved Victorian downtown is a byproduct of the place's late-19th-century boomtown misfire; the climate is the daily reason people stay.",
-  "whyDistinct": "Double geography — Olympic rain shadow plus Strait gap — produces unusual mildness and relative sun for 48° north latitude.",
+  "summaryShort": "A Victorian seaport at the northeast tip of the Olympic Peninsula, in the mountains’ rain shadow, with about 470 mm of rain a year, under half of Seattle’s.",
+  "summaryImmersive": "Downtown’s brick commercial blocks, two to four storeys high, line the waterfront below a bluff where a bell tower once called volunteer firefighters. Port Townsend sits where the Strait of Juan de Fuca turns south into Admiralty Inlet, and the Olympic Mountains to the southwest wring most of the water out of Pacific storms before they arrive. The station-corrected grid record gives about 470 mm of rain a year, with July and August nearly dry, January afternoons near 8 °C and August afternoons near 23 °C. The price is exposure: the strait is open to Pacific westerlies and fog, and strong south winds make the bay a poor small-boat anchorage. The 1880s boom collapsed when the railroad never came, leaving hundreds of Victorian buildings that nobody could afford to replace; since the 1970s retirees, artists and boatbuilders have moved in.",
+  "whyDistinct": "Moist Pacific air is forced up the Olympic Mountains and drops much of its water on the windward side, where the Hoh Rain Forest averages roughly 3,600 mm a year. Descending the lee slopes it warms and dries, so Port Townsend, about 92 km east-northeast of the Hoh, gets about 470 mm in the grid record. Its place at the inner end of the Strait of Juan de Fuca adds sea air: the strait is open to Pacific westerlies and fog, so summers stay cool, with August afternoons near 23 °C, and winter nights average near 2 °C.",
   "climate": {
    "tempHighC": [
     7.2,
@@ -103,63 +103,76 @@
    "hardinessZone": "8b"
   },
   "soil": {
-   "texture": "Glacial till over outwash gravel",
-   "drainage": "good",
+   "texture": "Sandy and gravelly soils formed in wind-blown sand and glacial drift, over dense glaciomarine sediments in places",
+   "drainage": "moderate",
    "phRange": [
     5.6,
     6.6
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "The Townsend series, whose type location is in the City of Port Townsend, is a moderately deep, moderately well drained soil formed in wind-blown sands and glacial drift over dense glaciomarine sediments, with a perched water table as high as 45 cm below the surface from November to March. The nearby Swantown series is described as moderately acid (pH 5.8). No published pH range for the town itself was found, so the range given is an editor’s estimate."
   },
   "growability": {
    "score": 70,
    "hardinessZone": "8b",
    "growsWell": [
-    "Lavender",
-    "Cool-climate wine grapes (marginal)",
-    "Berries",
-    "Herbs"
+    "Heirloom and cider apples, as in Chimacum Valley orchards",
+    "Cool-season vegetables such as greens, peas and brassicas",
+    "Garden plants hardy to USDA zone 8b"
    ],
    "tricky": [
-    "Long-season heat crops"
-   ]
+    "Tomatoes, peppers and melons that need warm nights",
+    "Unwatered plantings through a nearly dry July and August",
+    "Plants rated only for zone 9 or warmer"
+   ],
+   "orchard": "Finnriver Farm & Cidery in the Chimacum Valley, south of town, grows more than 20 varieties of heirloom and traditional cider apples in a certified organic orchard. In the editor’s reading the cool summers suit cider apples, and the dry July and August mean young trees need regular watering.",
+   "homeGarden": "The 2023 USDA state map shades the Quimper Peninsula zone 8b, and the grid record gives about 243 frost-free days but only about 896 growing degree days (base 10 °C), so heat-loving crops ripen slowly. With July and August nearly dry, plan on irrigation."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "No large fire near town turned up in the sources used; EPA expects the area burned in an average Northwest year to more than double by 2100, though it notes forests in the western Cascades may be less vulnerable than those in the eastern Cascades."
    },
    "flood": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "stable",
+    "note": "No river runs through town, so flooding here is mainly coastal (see coastal); the grid’s wettest five days of an average year total only about 40 mm."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The city and its paper mill share water taken mainly from the Big and Little Quilcene rivers, with Lords Lake as a reserve; on 1 November 2015, after a dry year, the reservoir was reported to hold only about 10 days of the mill’s and city’s needs before stricter restrictions would apply."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid record averages almost no days above 35 °C, but the town station’s record highs are about 38 °C, in June and July."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −6.5 °C in the grid record; the town station’s record lows are about −15 °C, in January and December."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In September 2020 smoke from eastern Washington and other western fires held Jefferson County air in the unhealthy range, at times very unhealthy, for days; EPA notes that more wildfires mean more polluted air."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "In one windstorm as many as 10,000 customers in East Jefferson County lost power, most of Port Townsend after a transmission line failed, and in December 2018 seas about 1.2–1.8 m high cancelled the first two morning sailings of the Coupeville ferry."
    },
    "landslide": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The bluffs along North Beach and Fort Worden are eroding; a local geology guide warns that the bluff can change from day to day, and in October 2013 a section of the ‘End of the World’ bluff northwest of downtown collapsed onto the beach."
    },
    "coastal": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In windy weather salt spray reaches Water Street downtown, a waterfront apartment building damaged in a storm at high tide was evacuated in 2019, and a study for the city points to a reasonable chance of noticeably more downtown flooding in winter storms by 2030."
    }
   },
   "scores": {
@@ -173,100 +186,1228 @@
   "liveSignals": {
    "costPressure": 56,
    "accessFriction": 36,
-   "note": "Victorian downtown has tightened the housing market; Kingston / Edmonds ferries plus the 101 drive to Sea-Tac shape day-to-day logistics.",
+   "note": "The town is reached by State Route 20 from US 101 at Discovery Bay, about 21 km by road, or by the Port Townsend–Coupeville ferry, which needs a reservation for most vehicle space and is prone to cancellation in high winds. Jefferson Transit, fare-free since 2020, runs buses to Kingston, Sequim and Poulsbo. At the 2020 census the median age was 60.3, and 40.7% of residents were 65 or older.",
    "sources": [
     {
-     "label": "Niche — Port Townsend WA",
-     "url": "https://www.niche.com/places-to-live/port-townsend-jefferson-wa/"
+     "label": "Wikipedia — Port Townsend, Washington (transport and 2020 census)",
+     "url": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington"
     },
     {
-     "label": "NOAA — Port Townsend climate normals",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Peninsula Daily News — Port Townsend–Coupeville ferry sailings canceled for high winds",
+     "url": "https://www.peninsuladailynews.com/news/port-townsend-coupeville-ferry-sailings-canceled-for-high-winds"
     }
    ]
   },
   "relocationFit": [
-   "creative remote workers",
-   "retirees"
+   "retirees",
+   "artists and makers",
+   "maritime trades and sailors",
+   "mild-winter living"
   ],
   "travelFit": [
    "Victorian architecture",
-   "wooden boat culture"
+   "wooden boats and sailing",
+   "coastal forts and beaches",
+   "festivals",
+   "ferry day trips"
   ],
-  "whoWouldLove": "Anyone who wants Pacific Northwest life with fewer gray days.",
-  "whoMightNot": "Housing-price-sensitive — Jefferson-County medians track the Olympic Peninsula migration boom.",
-  "confidence": "high"
+  "whoWouldLove": "People who want mild winters without deep cold, cool summers with August afternoons near 23 °C, less rain than most of western Washington, and a walkable Victorian town with a working waterfront and an arts scene.",
+  "whoMightNot": "Anyone who needs Seattle’s jobs and specialist services close at hand, dislikes wind and cancelled ferries, wants hot summers for tomatoes and melons, or would rather live among younger households: the median age was 60.3 in 2020.",
+  "confidence": "high",
+  "nearbyContrasts": [
+   {
+    "placeId": "sequim-wa",
+    "label": "Sequim",
+    "note": "About 26 km west, deeper in the Olympic lee: the atlas record gives about 425 mm of rain a year, a little less than Port Townsend’s, but frost on about 64 nights against about 29, and a coldest night of an average year of about −8 °C."
+   },
+   {
+    "label": "Seattle",
+    "note": "About 65 km south-southeast and only partly sheltered by the Olympics: the 1991–2020 normals at Seattle–Tacoma airport give about 999 mm of precipitation a year, roughly twice Port Townsend’s, and July and August highs averaging about 25 °C."
+   },
+   {
+    "label": "Hoh Rain Forest",
+    "note": "About 92 km west-southwest on the windward side of the Olympic Mountains, the Hoh averages roughly 3,600 mm of rain a year, more than seven times Port Townsend’s total."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Port Townsend",
+    "role": "hub",
+    "population": "10,148 (2020)",
+    "note": "County seat and the only incorporated city in Jefferson County; its waterfront and uptown historic district became a National Historic Landmark in 1977."
+   },
+   {
+    "name": "Port Hadlock-Irondale",
+    "role": "town",
+    "population": "3,983 (2020)",
+    "note": "About 9 km south at the south end of Port Townsend Bay; once home to a sawmill and Washington Territory’s first iron blast furnace, now partly a commuter community."
+   },
+   {
+    "name": "Port Ludlow",
+    "role": "village",
+    "population": "2,959 (2020)",
+    "note": "About 25 km south-southeast; a sawmill community from the 1850s that became a site of resorts and planned communities after the Hood Canal Bridge opened in 1960."
+   },
+   {
+    "name": "Coupeville",
+    "role": "town",
+    "population": "1,942 (2020)",
+    "note": "About 13 km north-northeast across Admiralty Inlet on Whidbey Island, also in the Olympic rain shadow; county seat of Island County, reached by the state ferry."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Explore Fort Worden Historical State Park",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A former Coast Artillery post of about 175 ha, a state park since 1973, with its old gun batteries, about 3.4 km of beaches and high bluffs, the Puget Sound Coast Artillery Museum and the Point Wilson Lighthouse."
+   },
+   {
+    "label": "Walk the Port Townsend Historic District",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "About 700 houses and 60 commercial and civic buildings from the boom years, including the 1891 city hall and the Queen Anne and Romanesque Jefferson County Courthouse of 1892."
+   },
+   {
+    "label": "Follow the Chetzemoka Trail",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Created by a local fellowship group in partnership with the Jamestown S’Klallam Tribe, it links about 18 sites of S’Klallam and settler history around town; its longest loop, about 19 km, reaches North Beach and Fort Worden."
+   },
+   {
+    "label": "Wooden Boat Festival",
+    "kind": "seasonal",
+    "season": "September",
+    "note": "First held in September 1977 and run by Northwest Maritime from its waterfront centre, which also has a wooden boat shop; check its site for this year’s dates."
+   },
+   {
+    "label": "Port Townsend Marine Science Center",
+    "kind": "wildlife",
+    "season": "summer",
+    "note": "A marine science centre with facilities in Fort Worden State Park, on the shore where the Strait of Juan de Fuca meets Admiralty Inlet."
+   },
+   {
+    "label": "Ferry to Whidbey Island and Ebey’s Landing",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "The state ferry crosses Admiralty Inlet toward Coupeville and the Ebey’s Landing National Historical Reserve, created in 1978 and including Fort Casey State Park; vehicle space mostly needs a reservation and high winds can cancel sailings."
+   },
+   {
+    "label": "Welcome the Canoe Journey at North Beach",
+    "kind": "culture",
+    "season": "summer",
+    "note": "In recent Julys the three S’Klallam and Klallam tribes have hosted canoe families landing at North Beach, with a celebration at Fort Worden State Park."
+   }
+  ]
  },
  "experience": {
-  "feel": "Port Townsend feels like Sequim's Victorian cousin — rain-shadow mildness at 48° north with Strait-gap sun, half Seattle's rainfall, and solstice days long enough to make gardeners optimistic.",
+  "feel": "Cool, breezy and drier than most of western Washington: January afternoons near 8 °C, August afternoons near 23 °C, and about 470 mm of rain a year, more than two-thirds of it from October to March.",
   "seasons": {
-   "winter": "Maritime mild — highs near 7°C, nights near 2°C, and rain that arrives in Pacific fronts rather than all-day drizzle; snow is rare at sea level.",
-   "spring": "Lengthening light — highs climb through the low teens, rhododendrons and madrones bloom, and the first ferry-season weekends fill the waterfront.",
-   "summer": "The payoff season — highs near 21°C, 16-hour solstice days, lavender and cool-climate grapes on south slopes, and marine layer that usually burns off by noon.",
-   "autumn": "Return of the rains — October doubles summer precipitation, wooden boats go on the hard, and the Victorian downtown glows under low-angle light."
+   "winter": "Afternoons near 8 °C and nights near 2 °C, with frost on about 29 nights a year and snow on the ground on about one day. Winter brings about 164 mm of rain, a third of the year’s total, and its storms bring wind: one windstorm left as many as 10,000 East Jefferson County customers without power.",
+   "spring": "Afternoons rise from about 11 °C in March to 17 °C in May, nights from about 3 °C to 8 °C, and about 120 mm of rain falls through the season as the storms ease.",
+   "summer": "Afternoons near 22 °C and nights near 11 °C. July and August average only about 11–13 mm of rain each, and the longest dry spell of an average year lasts about five weeks, though breezes and fog off the strait keep the air from feeling as dry as the totals suggest. Heat waves still come: the town station’s record highs are about 38 °C.",
+   "autumn": "September afternoons are still near 20 °C, but by November they are near 10 °C and the rain is back: November is the wettest month, at about 69 mm. The Wooden Boat Festival is held in September."
   },
-  "travelerFit": "Visitors come for wooden-boat culture, Victorian architecture, and Olympic Peninsula access without Forks-level gloom.",
-  "residentFit": "It rewards creative remote workers and retirees who want Pacific Northwest life with more sun — if they can navigate Jefferson County housing pressure.",
-  "texture": "It is an easy place to settle into: no single hazard dominates, though drought stress and smoke seasons are creeping into the Strait corridor."
+  "travelerFit": "Visitors come for the Victorian historic district, the batteries, beaches and lighthouse at Fort Worden, the Wooden Boat Festival in September, the Chetzemoka Trail, and the ferry across Admiralty Inlet to Whidbey Island.",
+  "residentFit": "It suits retirees, artists, writers and people in the maritime trades who accept a small job market led by the paper mill and Jefferson Healthcare’s hospital, and a ferry crossing or a long drive to Seattle.",
+  "texture": "The mildness comes with exposure. South winds and westerlies cancel ferries and knock out power, eroding bluffs and king tides work at the shoreline, and the town’s water comes from rivers near Quilcene, about 34 km away, that a dry year can squeeze."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Port Townsend coop 1991–2020",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Port Townsend station (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected to GHCN-Daily USC00456678 (Port Townsend, 0.2 km, 14 overlapping years); Coupeville and Sequim agree.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "Wikipedia — Port Townsend, Washington",
+    "kind": "other",
+    "note": "Elevation 154 ft (about 47 m) from GNIS; 2020 population 10,148; NOAA 1991–2020 station normal of 19.04 in (about 484 mm); history, transport and culture.",
+    "url": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington"
+   },
+   {
+    "label": "Wikipedia — Climate of Seattle",
+    "kind": "other",
+    "note": "Seattle–Tacoma airport 1991–2020 normals (about 999 mm a year); Olympic rain shadow, Hoh Rain Forest about 3,600 mm, Sequim about 410 mm.",
+    "url": "https://en.wikipedia.org/wiki/Climate_of_Seattle"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+    "kind": "usda",
+    "note": "The Quimper Peninsula is shaded 8b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Washington (2016)",
+    "kind": "epa",
+    "note": "Snowpack, streamflow, sea level, wildfire and ocean acidity.",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf"
+   },
+   {
+    "label": "Wikipedia — Fort Worden",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Worden"
+   },
+   {
+    "label": "Wikipedia — Port Townsend Historic District",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Townsend_Historic_District"
+   },
+   {
+    "label": "Wikipedia — Chetzemoka",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chetzemoka"
+   },
+   {
+    "label": "Wikipedia — Strait of Juan de Fuca",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Strait_of_Juan_de_Fuca"
+   },
+   {
+    "label": "Wikipedia — Port Hadlock-Irondale, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Hadlock-Irondale,_Washington"
+   },
+   {
+    "label": "Wikipedia — Port Ludlow, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Ludlow,_Washington"
+   },
+   {
+    "label": "Wikipedia — Coupeville, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coupeville,_Washington"
+   },
+   {
+    "label": "Wikimedia Commons — Adventuress Schooner Port Townsend Marina (hero photo, CC BY-SA 4.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Adventuress_Schooner_Port_Townsend_Marina_,_Washington_State.jpg"
+   },
+   {
+    "label": "Wikipedia — Klallam",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Klallam"
+   },
+   {
+    "label": "Peninsula Daily News — lack of water could temporarily shut down port townsend paper corp mill",
+    "kind": "other",
+    "url": "https://www.peninsuladailynews.com/news/lack-of-water-could-temporarily-shut-down-port-townsend-paper-corp-mill"
+   },
+   {
+    "label": "Washington State Department of Health — Port Townsend water system (2015)",
+    "kind": "other",
+    "url": "https://doh.wa.gov/Portals/1/Documents/Pubs/331-562-PortTownsend.pdf"
+   },
+   {
+    "label": "KPTZ local news (May 2025) — mill water",
+    "kind": "other",
+    "url": "https://cdn.kptz.org/2025/05/0528News-Perkins.pdf"
+   },
+   {
+    "label": "City of Port Townsend — Water supply mill agreement",
+    "kind": "other",
+    "url": "https://cityofpt.us/engagept/page/water-supply-mill-agreement"
+   },
+   {
+    "label": "Peninsula Daily News — update some 10000 without power in east jefferson county most clallam county outages on east side of county",
+    "kind": "other",
+    "url": "https://www.peninsuladailynews.com/news/update-some-10000-without-power-in-east-jefferson-county-most-clallam-county-outages-on-east-side-of-county"
+   },
+   {
+    "label": "Peninsula Daily News — port townsend coupeville ferry sailings canceled for high winds",
+    "kind": "other",
+    "url": "https://www.peninsuladailynews.com/news/port-townsend-coupeville-ferry-sailings-canceled-for-high-winds"
+   },
+   {
+    "label": "Peninsula Daily News — eastern washington fires blanket peninsula in smoke",
+    "kind": "other",
+    "url": "https://www.peninsuladailynews.com/news/eastern-washington-fires-blanket-peninsula-in-smoke/"
+   },
+   {
+    "label": "Port Townsend Leader — smoke from forest fires creating unhealthy very unhealthy air quality",
+    "kind": "other",
+    "url": "https://ptleader.com/stories/smoke-from-forest-fires-creating-unhealthy-very-unhealthy-air-quality,71221"
+   },
+   {
+    "label": "Peninsula Daily News — port townsend warning stay clear of shaky bluff",
+    "kind": "other",
+    "url": "https://www.peninsuladailynews.com/news/port-townsend-warning-stay-clear-of-shaky-bluff/"
+   },
+   {
+    "label": "Quimper Geology — North Beach bluff guide (2021)",
+    "kind": "other",
+    "url": "https://quimpergeology.org/wp-content/uploads/2021/06/2021-NB-bluff-guide-final.pdf"
+   },
+   {
+    "label": "Port Townsend Leader — is it weather or climate",
+    "kind": "other",
+    "url": "https://ptleader.com/stories/is-it-weather-or-climate,67579"
+   },
+   {
+    "label": "Peninsula Daily News — coastal hazards specialist tells of ways to adapt to sea level rise on north olympic peninsula",
+    "kind": "other",
+    "url": "https://peninsuladailynews.com/news/coastal-hazards-specialist-tells-of-ways-to-adapt-to-sea-level-rise-on-north-olympic-peninsula"
+   },
+   {
+    "label": "Historical Marker Database — Port Townsend marker",
+    "kind": "other",
+    "url": "https://www.hmdb.org/m.asp?m=179731"
+   },
+   {
+    "label": "Port Townsend Leader — take a walk into history on the chetzemoka trail",
+    "kind": "other",
+    "url": "https://ptleader.com/stories/take-a-walk-into-history-on-the-chetzemoka-trail,80327"
+   },
+   {
+    "label": "Wikipedia — Port Townsend Wooden Boat Festival",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Townsend_Wooden_Boat_Festival"
+   },
+   {
+    "label": "Washington State Parks — Canoe Journey press release",
+    "kind": "other",
+    "url": "https://parks.wa.gov/node/3750"
+   },
+   {
+    "label": "Port Townsend Leader — marrowstone couple fosters garry oak seedlings",
+    "kind": "other",
+    "url": "https://www.ptleader.com/stories/marrowstone-couple-fosters-garry-oak-seedlings,69017"
+   },
+   {
+    "label": "Historical Marker Database — Port Townsend marker",
+    "kind": "other",
+    "url": "https://www.hmdb.org/m.asp?m=179762"
+   },
+   {
+    "label": "Washington Native Plant Society (archived) — ecosystems",
+    "kind": "other",
+    "url": "https://webarchive.library.unt.edu/eot2008/20090116081805/http://www.wnps.org/ecosystems/eco_system_home.htm"
+   },
+   {
+    "label": "University of Washington — Pacific Northwest weather course notes",
+    "kind": "other",
+    "url": "https://atmos.uw.edu/academics/classes/2011Q1/101/PNW_weather_2.pdf"
+   },
+   {
+    "label": "USDA NRCS Official Series Description — Townsend",
+    "kind": "other",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TOWNSEND.html"
+   },
+   {
+    "label": "USDA NRCS Official Series Description — Swantown",
+    "kind": "other",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SWANTOWN.html"
+   },
+   {
+    "label": "Finnriver Farm & Cidery — mission",
+    "kind": "other",
+    "url": "https://finnriver.com/mission"
+   },
+   {
+    "label": "Plant guide — Port Townsend, WA zone listing",
+    "kind": "other",
+    "url": "https://plant-guide-online-frontend-eha9hneubkd8aqcs.eastus-01.azurewebsites.net/states/WA/4023"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are a Daymet V4 R1 1 km grid estimate for 1996–2025, with precipitation corrected to the Port Townsend co-op station (GHCN-Daily USC00456678, 0.2 km away, 14 overlapping years), which is drier than the raw grid; Coupeville and Sequim agree. The station’s 1991–2020 NOAA normal, about 484 mm, is close to the corrected 470 mm. Sunshine is not measured here, and no local wind or fog records were used. The hardiness zone is read from the colours of the 2023 USDA state map, where 8b and 9a are hard to tell apart; one third-party site gives 9a, and the grid’s coldest night of an average year, about −6.5 °C, sits at the 8b/9a boundary; the soil pH range is an editor’s estimate; risk levels and scores are editorial. Several hazard and history facts rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Slightly drier, warmer summers; growing season lengthening.",
-   "outlook2100": "Continued maritime moderation with summer heat events.",
+   "outlook2050": "EPA reports Washington’s snowpack down about 20% since 1950 and expects it to melt three to four weeks earlier by 2050, leaving less water in summer streams such as the Quilcene rivers that supply Port Townsend. A study for the city points to a reasonable chance of noticeably more flooding downtown in winter storms by 2030 as seas rise. No downscaled projection for the town is used here.",
+   "outlook2100": "EPA expects the area burned by forest fires in an average Northwest year to more than double by the end of the century, which would mean more smoke, and coastal waters to keep growing more acidic, harming shellfish. In the editor’s reading the strait and the sound should go on moderating heat and cold.",
    "keyShifts": [
     {
-     "variable": "Summer dry spells",
-     "direction": "up"
+     "variable": "Snowpack feeding the town’s rivers",
+     "direction": "down",
+     "note": "Washington snowpack is down about 20% since 1950 and likely to melt three to four weeks earlier by 2050 (EPA)."
+    },
+    {
+     "variable": "Summer streamflow",
+     "direction": "down",
+     "note": "EPA reports flows rising in late winter and early spring but declining in summer."
+    },
+    {
+     "variable": "Downtown high-tide flooding",
+     "direction": "up",
+     "note": "A city-commissioned study points to more downtown flooding in winter storms by 2030."
+    },
+    {
+     "variable": "Wildfire smoke",
+     "direction": "up",
+     "note": "EPA expects the Northwest’s average area burned to more than double by 2100."
+    },
+    {
+     "variable": "Ocean acidity",
+     "direction": "up",
+     "note": "Washington oyster hatcheries are already less productive as shoreline water grows more corrosive (EPA)."
     }
    ],
-   "resilienceNote": "Exceptional climate resilience; tight water supply is the constraint."
-  }
- },
- "history": {
-  "why": "Olympic rain shadow and a Strait gap share the same hinge. Storms dump on the west Olympics, then the air descending toward Discovery Bay and Admiralty Inlet arrives drier and often sunnier than Seattle, only sixty kilometres south. The Strait of Juan de Fuca also channels wind and marine cloud, so mildness comes with exposure rather than stillness. Port Townsend's Victorian streets sit in that double geography: less rain than the west-end rainforest, more wind than a sheltered Puget cove, and long June evenings at forty-eight degrees north.",
-  "immersive": "Port Townsend sits in the same Olympic rain shadow as Sequim but with an exposed hinge-point character: the Strait of Juan de Fuca channels both sun and wind in from the west. The result is a mild, partly-sunny maritime climate with roughly half the rainfall of Seattle only 60 km south. Fort Worden's bluff takes that strait wind full in the face; the Victorian streets a kilometre inland feel kinder. Garry oak and madrone mark the drier ground. June evenings run long at 48°N, a light people move here for. The preserved downtown is a byproduct of the place's late-19th-century boomtown misfire; the climate is the daily reason people stay, wind and ferry weather included.",
-  "seasons": {
-   "winter": "Grey but gentle — afternoons near 8°C, nights near 2°C, and storms that arrive already wrung out by the Olympics, so the town gets roughly half of Seattle's winter rain. The real weather is wind: southeasterly gales funnel up Admiralty Inlet and cancel ferries to Whidbey Island when the chop builds. Snow comes most winters but rarely lasts.",
-   "summer": "Bright, breezy, and seldom hot — afternoons near 22°C, nights near 11°C, and long northern evenings that stay light until almost ten. A westerly off the Strait of Juan de Fuca fills the sails in the bay and cools the bluff at Fort Worden; fog sometimes slides in at dawn and burns away by mid-morning."
+   "resilienceNote": "Salt water on several sides buffers heat and cold, but the town depends on one river-fed water system shared with a paper mill, a ferry exposed to wind, and a low downtown waterfront; in the editor’s reading those, more than temperature, are where change will show."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Seattle (≈60 km SE)",
-    "note": "Outside the rain shadow, Seattle gets about twice Port Townsend's yearly rain and cloudier winters, but warmer summer afternoons."
+    "id": "half-of-seattles-rain",
+    "title": "Half of Seattle’s rain",
+    "paragraphs": [
+     "The Olympic Mountains, whose summits reach an elevation of nearly 2,400 m, stand across the path of storms arriving from the Pacific. Air forced up the windward side drops its moisture there, and the Hoh Rain Forest averages roughly 3,600 mm a year. Descending the lee slopes, the air warms and dries, and the shadow it casts reaches east along the strait to Sequim, at about 410 mm, and on to Port Townsend.",
+     "The grid record, corrected to the town’s own station, gives Port Townsend about 470 mm a year, and the station’s 1991–2020 NOAA normal is about 484 mm. Seattle–Tacoma airport, only partly sheltered by the range, averages about 999 mm over the same normal period. More than two-thirds of Port Townsend’s rain falls from October to March; July and August average only about 11–13 mm each, and the longest dry spell of an average year lasts about five weeks.",
+     "That dry summer puts the town in the warm-summer Mediterranean class (Csb), the same class given to Coupeville across Admiralty Inlet. It is not a desert dryness. Cool breezes and fog from the strait keep the air humid, the grid gives mean relative humidity near 74% in July and August, and the place is not as dry as its yearly total suggests."
+    ]
    },
    {
-    "label": "Sequim (≈50 km W)",
-    "note": "Deeper in the Olympic lee, Sequim is slightly drier and calmer; Port Townsend trades a little extra rain for its constant Strait breeze."
+    "id": "wind-at-the-end-of-the-strait",
+    "title": "Wind at the end of the strait",
+    "paragraphs": [
+     "The Strait of Juan de Fuca, about 154 km long, is the Salish Sea’s main opening to the Pacific. Open to the prevailing westerly winds and swell off the ocean, it is rougher on average than the sheltered waters farther in, and small-craft advisories and gale warnings are common. Port Townsend sits at its inner end, where the channel turns south into Admiralty Inlet.",
+     "Storms bring wind from the other quarter too. George Vancouver named the bay in 1792 and it was soon recognised as a safe harbour, but strong south winds and poor holding ground make small-boat anchorage off the waterfront difficult. The ferry across to Whidbey Island is prone to cancellation in storms and high winds; in December 2018 seas about 1.2–1.8 m high cancelled the first two morning sailings.",
+     "In summer the wind changes character. Surges of cool, moist marine air push in from the coast through the strait, about four times a month in summer according to a University of Washington course note. No local wind or fog measurements were used here, so how often the town itself is breezy or fogged in is not quantified; the grid’s August afternoons near 23 °C, against about 25 °C at Seattle’s airport, are consistent with that marine influence."
+    ]
+   },
+   {
+    "id": "water-from-the-quilcene",
+    "title": "Water from the Quilcene rivers",
+    "paragraphs": [
+     "Port Townsend draws almost none of its water from its own dry ground. The city takes it mainly from the Big and Little Quilcene rivers, which drain the east side of the Olympics near the village of Quilcene, about 34 km south-southwest, with Lords Lake and City Lake as reserves.",
+     "A 2015 state Department of Health publication put the paper mill’s share at about 90% of the system’s water demand, and the mill must cut back or shut down when water runs short; in the 2015 drought it shut down one paper machine. On 1 November 2015 Lords Lake was reported to hold only enough for the mill’s and the city’s needs for about 10 days before stricter restrictions would apply. With Washington’s snowpack expected to melt weeks earlier by 2050, late-summer river flows are, in the editor’s reading, the town’s most direct climate exposure."
+    ]
+   },
+   {
+    "id": "prairie-oak-and-fire",
+    "title": "Prairie, oak and fire",
+    "paragraphs": [
+     "Douglas fir now dominates the town’s remaining woods, but the land was once more open. A Port Townsend native, James McCurdy, wrote of scattered trees in the Kah Tai valley, in present-day Port Townsend; the Port Townsend Leader judges that they were most likely Garry oaks, the area’s only native oak, which often grow on camas prairies.",
+     "Those openings were kept by people. The Klallam harvested camas on the drier ground at Kah Tai, and periodic burning of the prairies was a regular S’Klallam practice; without fire, Douglas fir grows up over the shorter oaks. A remnant of the camas prairie, about 0.6 ha, was preserved by the Washington Native Plant Society in 1987, and the society places the Port Townsend and Sequim area in the Olympic rain-shadow ecosystem."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "The Olympic Mountains stand between Port Townsend and the Pacific. Storms arriving from the west rise over the range and drop most of their water on the windward slopes, where the Hoh Rain Forest averages roughly 3,600 mm a year; the air that reaches the Quimper Peninsula has descended and dried, and the town’s grid record gives about 470 mm. The town also sits at the inner end of the Strait of Juan de Fuca, a channel about 154 km long that is open to Pacific westerlies, gales and fog. So the mildness comes with exposure: little rain, cool summers, and wind that can stop the ferry across Admiralty Inlet.",
   "history": [
-   "In the 1880s Port Townsend was certain it was about to become the San Francisco of the north. It was the official port of entry for Puget Sound, every ship coming in from the Pacific stopped there to clear customs, and the railroads, everyone agreed, would surely end at its deep harbour. Speculators threw up brick hotels, banks and mansions on the bluff, and the waterfront filled with saloons, brothels and boarding houses where sailors were sometimes drugged and shanghaied onto outbound ships. Then the railroads chose Seattle and Tacoma, the depression of 1893 arrived, and the boom died almost overnight — leaving one of the best-preserved Victorian seaports in America.",
-   "The S'Klallam village of qatáy stood on the beach long before any of that, facing the meeting of the Strait of Juan de Fuca and Admiralty Inlet. Its leader, Chetzemoka, whom settlers nicknamed the Duke of York, befriended the first Americans who arrived in 1851 and tried for years to keep the peace as their numbers grew. After the 1855 Treaty of Point No Point, officials pressed the S'Klallam to move to a distant reservation, and in 1871 an Indian agent burned the remaining houses on the beach. Many families returned to nearby shores anyway; their descendants form the Jamestown, Port Gamble and Lower Elwha Klallam tribes.",
-   "At the turn of the century the army built Fort Worden on the bluff above town, one corner of a triangle of gun batteries meant to stop enemy fleets from entering Puget Sound. The guns never fired in anger, and the fort later became a state park — and the set for the 1982 film An Officer and a Gentleman. The Victorian buildings that nobody could afford to tear down became the town's fortune, drawing artists, wooden-boat builders and writers; the Wooden Boat Festival has filled the harbour every September since 1977. The paper mill on the edge of town still runs, and the ferry to Whidbey Island remains the town's front door."
+   "The S’Klallam village of qatáy stood on the shore here long before the Americans came; Klallam, Chimakum, Twana and other peoples lived in what is now Jefferson County. Its leader číčməhán, whom settlers called Chetzemoka and nicknamed the Duke of York, was about forty when the first American settlers arrived; the town was officially founded on 24 April 1851. He signed the 1855 Treaty of Point No Point, which gave up S’Klallam land while keeping the right to fish, hunt and gather. In August 1871, after a city ordinance of 1867 had banned Indian housing downtown, the village was burned on federal government orders, and many families moved to Port Gamble, the Skokomish Reservation, Port Discovery or Dungeness.",
+   "The town grew as a customs point at the entrance to Puget Sound and a shipping point for lumber from the peninsula’s forests. In the late 1880s businessmen counted on a rail link, and the population rose from under 1,000 in 1880 to about 4,500 in 1890, with enough housing built for 20,000. The railroad venture went bankrupt in 1890, the lines ended on the east side of the sound, and the population fell to about 2,000. With no money to replace them, the brick blocks and Queen Anne houses stayed, and in 1977 the historic district became a National Historic Landmark.",
+   "Fort Worden, an army post from 1902 to 1953, brought soldiers, and a paper mill built on the edge of town in the 1920s steadied the economy; it is still the largest private employer. From the 1970s artists, boatbuilders and retirees arrived. Fort Worden became a state park in 1973 and home to Centrum’s workshops and festivals, and the Wooden Boat Festival began in 1977. The town counted 10,148 people in 2020, with a median age of 60.3, and the three S’Klallam and Klallam tribes, Jamestown, Port Gamble and Lower Elwha, still host canoe families at Fort Worden during the summer Canoe Journey."
   ],
-  "deepTitle": "City of dreams",
+  "deepTitle": "City of Dreams",
   "deep": [
-   "Port Townsend's boom was built almost entirely on expectation. Businessmen raised the Hastings Building, the Hotel Waterstreet and grand homes like the Ann Starrett Mansion, and when rumours spread that a transcontinental line was coming, prices soared; the connection never arrived. By the mid-1890s many of the brick blocks stood half empty, and the town shrank from several thousand people to a fraction of that. Its nickname, the City of Dreams, was meant at first without irony.",
-   "Chetzemoka was born at qatáy and visited San Francisco as a young man, returning convinced that the newcomers could not be driven away and must be lived with. He is buried in the town cemetery, and a park on the bluff carries his name. The village site is now marked by an interpretive trail with S'Klallam place names, and canoe families from across the Salish Sea land on the beach at Fort Worden during the annual Tribal Canoe Journeys.",
-   "Fort Worden, Fort Flagler on Marrowstone Island and Fort Casey on Whidbey Island were built in the 1890s and early 1900s with disappearing guns that rose over concrete walls to fire and then dropped back out of sight. Aircraft made them obsolete within a generation. After the army left, the barracks, officers' row and the balloon hangar were turned into an arts centre, conference grounds and the Port Townsend Marine Science Center.",
-   "The waterfront's rowdy reputation was earned. Sailors, loggers and fishermen crowded the bars on Water Street, while respectable families lived uptown on the bluff and, legend has it, had a separate set of stairs to avoid walking through the lower town. The rain-shadow sunshine that the town now advertises is real enough: Port Townsend gets roughly half of Seattle's yearly rain, and noticeably more of its summer sun."
+   "číčməhán travelled to San Francisco in the early 1850s, where he befriended James G. Swan, and in 1854 the Superintendent of Indian Affairs recognised him as S’Klallam chief. In the story settlers later told of the war of 1855–56, S’Klallam leaders debated for nine days whether to attack Port Townsend while he signalled ‘danger’ from a rock each day, until the tenth day’s signal said the danger had passed. He died in 1888 and was buried in Laurel Grove cemetery; a park bears his name, and the Chetzemoka Trail, made in partnership with the Jamestown S’Klallam Tribe, marks S’Klallam sites around town.",
+   "Fort Worden was one corner of a ‘Triangle of Fire’ with Fort Flagler on Marrowstone Island and Fort Casey on Whidbey Island, built to keep hostile fleets out of Puget Sound. Building began in 1897; all the cement for its batteries came from Belgium around Cape Horn, and 200 men spent almost three years on excavation and concrete. Several of its batteries mounted guns on disappearing carriages, but aircraft and new warships soon made fixed artillery obsolete, and during the First World War 36 of its 41 pieces were shipped away. The state bought the post in 1957 as a youth treatment centre before it became a park.",
+   "The boom reached the head of the bay too. At Irondale the first iron-producing blast furnace in Washington Territory was completed in 1881, smelting ore from the Chimacum Valley; over 400 men worked there before it failed in 1889. At Port Hadlock, Samuel Hadlock’s sawmill shipped lumber to San Francisco, Hawaii and Australia, and an alcohol plant built there in 1910 to make wood alcohol from sawdust shut about 1913 and is now an inn and marina. Of the Washington Mill Company’s surviving buildings, one houses the Northwest School of Wooden Boat Building and Samuel Hadlock’s house is the Ajax Cafe.",
+   "In late October and November 1981 Fort Worden was the main filming location for An Officer and a Gentleman, released in 1982; Snow Falling on Cedars and The Ring later used the town. Centrum, Copper Canyon Press and the Port Townsend School of Woodworking work from the fort’s old buildings, Northwind Art occupies the 1885 Waterman & Katz Building downtown, and the town has held an international film festival each September since 1999."
   ]
  },
  "hero": {
   "file": "Adventuress Schooner Port Townsend Marina , Washington State.jpg",
-  "alt": "Port Townsend marina and wooden-boat waterfront on the Olympic rain shadow edge"
+  "alt": "The schooner Adventuress at the Port Townsend marina, Washington State"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryShort",
+    "claim": "About 470 mm of rain a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 470.5 (corrected to GHCN-Daily USC00456678)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "January afternoons near 8 °C, August afternoons near 23 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Jan 8.1, Aug 22.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 8 °C, nights near 2 °C, frost on about 29 nights, snow on the ground about one day, about 164 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 8.2, meanLowC 1.8, precipMm 164; frostDays 28.8; snowpackDays 0.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Afternoons 11 °C in March to 17 °C in May; nights 3 to 8 °C; about 120 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 11.3, May 17.2; lowC Mar 3.2, May 7.8; spring precipMm 118.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 22 °C, nights near 11 °C; July and August about 11–13 mm; longest dry spell about five weeks",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 21.7, meanLowC 11.2; Jul 11, Aug 12.5 mm; longestDrySpellDays 37.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September near 20 °C, November near 10 °C; November wettest at about 69 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 20, Nov 10.4; precip Nov 68.8 (highest month)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "More than two-thirds of the rain falls October to March",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Oct–Mar 44.1+68.8+64+57.4+42.6+45.9 = 322.8 of 470.5 mm (69%)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csb: dry summer, warmest month mean below 22 °C, coldest above 0 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul 11 mm < 1/3 of Nov 68.8; Aug mean 17.4 °C; Dec mean 4.7 °C; May–Oct above 10 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 243 frost-free days and 896 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 243; growingDegreeDaysBase10C 896",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "Wettest five days about 40 mm; coldest night of an average year about −6.5 °C; almost no days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wettest5DayMm 40.3; coldestNightOfAnAverageYearC -6.5; daysAbove35C 0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Mean relative humidity near 74% in July and August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "humidityPct Jul 74.7, Aug 74",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Sequim: about 425 mm, frost on about 64 nights, coldest night about −8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "sequim-wa: precipMm 425.6; frostDays 64.1; coldestNightOfAnAverageYearC -8.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Elevation 47 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "Elevation 154 ft (47 m) … GNIS feature ID 2411468",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Population 10,148 (2020); county seat and only incorporated city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "The population was 10,148 at the 2020 United States Census. It is the county seat of, and the only incorporated city in, Jefferson County.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Median age 60.3; 40.7% aged 65 or older",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "The median age was 60.3 years … and 40.7% were 65 years of age or older",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "SR 20 runs about 21 km to US 101 at Discovery Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "The highway terminates at 13 miles (21 km) to the southwest at a junction with U.S. Route 101 (US 101) in Discovery Bay.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Ferry needs reservations and is prone to wind cancellations; Jefferson Transit fare-free since 2020, serves Kingston",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "requires an advance reservation for most of its capacity. The route is also prone to cancellations during stormy weather and high winds … fare-free in 2020",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Vancouver named the bay in 1792; strong south winds and poor holding ground",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "named \"Port Townshend\" by Captain George Vancouver in 1792 … strong south winds and poor holding ground often make small-craft anchorage problematic",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Town founded 24 April 1851; Chimakum, Klallam, Twana and others in Jefferson County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "The official founding of the American city of the same name took place on April 24, 1851.",
+    "via": "page"
+   },
+   {
+    "field": "history.deepTitle",
+    "claim": "“City of Dreams” nickname",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "Port Townsend is called the \"City of Dreams\" because of the early speculation",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Paper mill built in the 1920s on the edge of town; largest private employer; retirees since 1970s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "very weak until the 1920s, when a paper mill was built on the edge of the town … The largest private employer is the Port Townsend Paper Mill.",
+    "via": "page"
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "Jefferson Healthcare is the largest employer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "The largest employer overall (private and public) is Jefferson Healthcare",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Bell tower on the bluff called volunteer firefighters",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "The Bell Tower on the bluff above downtown … used from 1890 to the 1940s to call volunteer firefighters.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Cool breezes and fog from the strait; Mediterranean climate; station normal about 484 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "receives an average of only 19.04 inches (483.6 mm) … cool breezes and fog from the Juan de Fuca Strait",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Station record lows about −15 °C in January and December",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "Record low °F (°C) 5 (−15) … 5 (−15)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Station record highs about 38 °C in June and July",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "Record high °F (°C) … 100 (38) 100 (38)",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Officer and a Gentleman filmed late Oct–Nov 1981; Snow Falling on Cedars, The Ring; Northwind Art in 1885 Waterman & Katz Building; film festival since 1999",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "In late October and November 1981, Fort Worden was the central filming location for the 1982 movie An Officer And A Gentleman",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Northwest Maritime Center with wooden boat shop; Marine Science Center at Fort Worden",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "The Northwest Maritime Center is located on the waterfront, and features a wooden boat shop. The Port Townsend Marine Science Center has facilities at Fort Worden State Park.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Douglas fir dominant in remaining woods",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "large Douglas fir dominant over many other tree species in the remaining wooded areas",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Quimper Peninsula at the northeast end of the Olympic Peninsula, adjacent to Admiralty Inlet",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "located on the Quimper Peninsula which extends out of the extreme northeastern end of the Olympic Peninsula",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Customs point; under 1,000 to about 4,500 (1880–1890); housing for 20,000; railroad bankrupt 1890; fell to about 2,000; NHL 1977",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend_Historic_District",
+    "quote": "The town grew from under 1,000 residents to about 4,500 between 1880 and 1890 … bankrupted in 1890 … dwindled to about 2,000",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "About 700 houses and 60 commercial and civic buildings; 1891 city hall; Queen Anne/Romanesque courthouse of 1892; two to four storey brick blocks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend_Historic_District",
+    "quote": "about 700 residences and 60 commercial and civic buildings, including the city hall (1891) and the Jefferson County Courthouse, a fine Queen Anne/Romanesque structure built in 1892",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Fort Worden State Park 175 ha, opened 1973, 3.4 km of beaches, Coast Artillery Museum, Point Wilson Lighthouse",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Worden",
+    "quote": "The 433-acre (175 ha) Fort Worden State Park was opened on August 18, 1973. Today the 2.1 miles (3.4 km) of sandy beaches",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Triangle of Fire; building from 1897; Belgian cement round Cape Horn; 200 men nearly three years; 36 of 41 pieces shipped in WWI; state purchase 1957; army post 1902–1953",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Worden",
+    "quote": "All cement for the batteries was imported from Belgium, shipped around Cape Horn … It took 200 men almost three years",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Chetzemoka about forty when settlers arrived; Duke of York; recognised chief 1854; Point No Point treaty 1855; Signal Rock story; died 1888, Laurel Grove",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetzemoka",
+    "quote": "Cheech-Ma-Ham was forty years old when the first white settlers arrived at Port Townsend",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Hoh Rain Forest about 3,600 mm; Sequim about 410 mm; Olympics nearly 2,400 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Seattle",
+    "quote": "the Hoh Rainforest on the western flank of the range averages roughly 142 inches (3,600 mm) annually",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Sea-Tac 1991–2020: 999 mm; July and August highs about 25 °C; Seattle only partly sheltered",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Seattle",
+    "quote": "1991–2020 normals … 77.4 (25.2) 77.6 (25.3) … 39.34 (999)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Strait about 154 km long, the Salish Sea’s main outlet; westerly exposure; advisories and gale warnings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Strait_of_Juan_de_Fuca",
+    "quote": "exposed to the generally westerly winds and waves of the Pacific … small-craft advisories, gale warnings, and storm warnings",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Port Hadlock-Irondale 3,983 (2020); Irondale blast furnace 1881–1889, over 400 men; alcohol plant 1910–1913; bedroom community",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Hadlock-Irondale,_Washington",
+    "quote": "The first iron-producing blast furnace in Washington Territory was completed in Irondale in 1881 … over 400 men employed",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Boat school and Ajax Cafe in the Washington Mill Company’s remaining buildings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Hadlock-Irondale,_Washington",
+    "quote": "Two of the remaining buildings of the Washington Mill Company are … the Northwest School of Wooden Boat Building, and the residence of Samuel Hadlock, presently known as the Ajax Cafe.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Port Ludlow 2,959 (2020); resorts after Hood Canal Bridge 1960",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Ludlow,_Washington",
+    "quote": "Following the completion of the nearby Hood Canal Bridge in 1960, Port Ludlow became the site of resorts and planned communities",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Coupeville 1,942 (2020); Island County seat; Olympic rain shadow; warm-summer Mediterranean",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coupeville,_Washington",
+    "quote": "Coupeville’s climate is classified as warm-summer Mediterranean … within the rain shadow of the Olympic Mountains.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Ebey’s Landing NHR established 1978, includes Fort Casey State Park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coupeville,_Washington",
+    "quote": "The reserve was established by Congress in 1978 … encompass farmlands, Fort Ebey State Park, Fort Casey State Park",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Three tribes: Jamestown, Port Gamble, Lower Elwha",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Klallam",
+    "quote": "officially recognized the Lower Elwha, Jamestown, and Port Gamble (or Little Boston) tribes",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Snowpack down 20% since 1950; melt three to four weeks earlier by 2050; summer flows declining",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+    "quote": "Warmer winters have reduced average snowpack in Washington by 20 percent since 1950 … by 2050, it is likely to melt three to four weeks earlier.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Area burned likely to more than double by 2100; western Cascades forests may be less vulnerable",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+    "quote": "likely to more than double the area in the Northwest burned by forest fires during an average year by the end of the 21st century",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Oyster hatcheries less productive; wildfires pollute the air",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+    "quote": "Oyster hatcheries in Washington are becoming less productive … Increasing wildfires also threaten homes and pollute the air.",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA map shades the Quimper Peninsula 8b (colour read against the legend)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Washington … 8b 15 to 20 °F, −9.4 to −6.7 °C",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file: CC BY-SA 4.0, described as the Adventuress schooner at Port Townsend Marina",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adventuress_Schooner_Port_Townsend_Marina_,_Washington_State.jpg",
+    "quote": "Adventuress Schooner Port Townsend Marina , Washington State … Creative Commons Attribution-Share Alike 4.0 International license",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Lords Lake held about 10 days of the mill’s and city’s needs (1 November 2015)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.peninsuladailynews.com/news/lack-of-water-could-temporarily-shut-down-port-townsend-paper-corp-mill",
+    "quote": "Lords Lake Reservoir had only enough reserves to satisfy the mill’s nearly 11 million-gallon daily needs and city needs for 10 days",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Mill about 90% of water demand (2015)",
+    "verdict": "supported",
+    "sourceUrl": "https://doh.wa.gov/Portals/1/Documents/Pubs/331-562-PortTownsend.pdf",
+    "quote": "the city provided 12 million gallons to the mill, about 90 percent of the total water demand",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Mill must shut down in a shortage; shut one paper machine in 2015 drought",
+    "verdict": "supported",
+    "sourceUrl": "https://cdn.kptz.org/2025/05/0528News-Perkins.pdf",
+    "quote": "the Mill is required to shut down if there is a water shortage … in the drought of 2015, the Mill shut down one paper machine",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Supply mainly from Big and Little Quilcene rivers, Lords Lake and City Lake reserves",
+    "verdict": "supported",
+    "sourceUrl": "https://cityofpt.us/engagept/page/water-supply-mill-agreement",
+    "quote": "supply comes mainly from the Big and Little Quilcene rivers, with Lords Lake and City Lake as backups",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "As many as 10,000 East Jefferson customers without power; transmission line to Port Townsend lost",
+    "verdict": "supported",
+    "sourceUrl": "https://www.peninsuladailynews.com/news/update-some-10000-without-power-in-east-jefferson-county-most-clallam-county-outages-on-east-side-of-county",
+    "quote": "as many as 10,000 customers were without electrical power in East Jefferson County",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "December 2018: seas of 4–6 ft cancelled first two Port Townsend–Coupeville runs",
+    "verdict": "supported",
+    "sourceUrl": "https://www.peninsuladailynews.com/news/port-townsend-coupeville-ferry-sailings-canceled-for-high-winds",
+    "quote": "high seas and winds of 4 to 6 feet forced the cancellation of the first two Port Townsend-to-Coupeville runs",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "September 2020 smoke from Eastern Washington; unhealthy to very unhealthy air",
+    "verdict": "supported",
+    "sourceUrl": "https://www.peninsuladailynews.com/news/eastern-washington-fires-blanket-peninsula-in-smoke/",
+    "quote": "air quality in the Port Townsend area is now unhealthy for sensitive groups … wildfire smoke originating from Eastern Washington",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Very unhealthy readings 11–12 September 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://ptleader.com/stories/smoke-from-forest-fires-creating-unhealthy-very-unhealthy-air-quality,71221",
+    "quote": "recorded \"very unhealthy\" levels from 5 p.m. Friday, Sept. 11 to 6 p.m. Saturday, Sept. 12",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "October 2013 collapse of End of the World bluff",
+    "verdict": "supported",
+    "sourceUrl": "https://www.peninsuladailynews.com/news/port-townsend-warning-stay-clear-of-shaky-bluff/",
+    "quote": "a major slide at a spot northwest of downtown Port Townsend known as \"End of the World\" collapsed to the beach",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Geology guide: bluff changes daily",
+    "verdict": "supported",
+    "sourceUrl": "https://quimpergeology.org/wp-content/uploads/2021/06/2021-NB-bluff-guide-final.pdf",
+    "quote": "the beach changes every day – and so can the bluff!",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Spray on Water Street; Admiralty Apartments damaged, evacuated May 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://ptleader.com/stories/is-it-weather-or-climate,67579",
+    "quote": "feel the spray of saltwater while walking down Water Street during windy weather … evacuation of residents from the building in May 2019",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Study: reasonable chance of noticeable downtown flooding increase in winter storms by 2030",
+    "verdict": "supported",
+    "sourceUrl": "https://peninsuladailynews.com/news/coastal-hazards-specialist-tells-of-ways-to-adapt-to-sea-level-rise-on-north-olympic-peninsula",
+    "quote": "reasonable chance for a noticeable flooding increase in downtown Port Townsend during winter storm events by 2030",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "qatáy burned 23 August 1871 by federal order; 1867 ordinance; families moved to Skokomish, Port Gamble, Port Discovery, Dungeness",
+    "verdict": "supported",
+    "sourceUrl": "https://www.hmdb.org/m.asp?m=179731",
+    "quote": "qatáy village was burned on August 23, 1871 by order of the federal government",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Chetzemoka Trail: with Jamestown S’Klallam Tribe, 18 sites, 12-mile loop to North Beach and Fort Worden",
+    "verdict": "supported",
+    "sourceUrl": "https://ptleader.com/stories/take-a-walk-into-history-on-the-chetzemoka-trail,80327",
+    "quote": "the 12-mile loop goes all the way out to North Beach County Park and Fort Worden",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Wooden Boat Festival first held 1977; Northwest Maritime Center headquarters",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend_Wooden_Boat_Festival",
+    "quote": "The first Port Townsend Wooden Boat Festival took place in 1977",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "S’Klallam tribes host canoe families at North Beach with celebration at Fort Worden",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.wa.gov/node/3750",
+    "quote": "staff the stop at North Beach, with a celebration at Fort Worden State Park",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Kah Tai trees most likely Garry oaks among camas prairie",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ptleader.com/stories/marrowstone-couple-fosters-garry-oak-seedlings,69017",
+    "quote": "Scattered trees dotted Kah Tai valley… Most likely these were Garry oaks, which often grow in of camas prairies",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Camas harvest and periodic burning by the S’Klallam; 1.4-acre prairie preserved 1987",
+    "verdict": "supported",
+    "sourceUrl": "https://www.hmdb.org/m.asp?m=179762",
+    "quote": "Periodic controlled burns of prairies were a regular practice of the S’Klallam",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Rain-shadow ecosystem includes Sequim and Port Townsend",
+    "verdict": "supported",
+    "sourceUrl": "https://webarchive.library.unt.edu/eot2008/20090116081805/http://www.wnps.org/ecosystems/eco_system_home.htm",
+    "quote": "includes areas around Sequim and Port Townsend on the Olympic Peninsula",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Marine pushes through the strait about four times a month in summer",
+    "verdict": "supported",
+    "sourceUrl": "https://atmos.uw.edu/academics/classes/2011Q1/101/PNW_weather_2.pdf",
+    "quote": "leaking into Puget Sound in mountain gaps and through the St. of Juan de Fuca … about four times per month in the summer",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Townsend series: type location Port Townsend; moderately well drained, eolian sands and drift over glaciomarine sediments; perched water table",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TOWNSEND.html",
+    "quote": "moderately deep, moderately well drained soil formed in eolian sands and glacial drift overlying dense glaciomarine sediments",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Swantown moderately acid (pH 5.8)",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SWANTOWN.html",
+    "quote": "moderately acid (pH 5.8)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Finnriver: more than 20 heirloom and traditional cider apple varieties, certified organic, Chimacum Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://finnriver.com/mission",
+    "quote": "20+ varieties of heirloom and traditional cider apple varieties",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Second source: Port Townsend (98368) zone 8b",
+    "verdict": "supported",
+    "sourceUrl": "https://plant-guide-online-frontend-eha9hneubkd8aqcs.eastus-01.azurewebsites.net/states/WA/4023",
+    "quote": "USDA Growing Zone: 8b … Zip Codes: 98368",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Directions and distances (Point Wilson 3 km N; Sequim 26 km W; Seattle 65 km SSE; Hoh 92 km WSW; Quilcene 34 km SSW; Hadlock 9 km S; Ludlow 25 km SSE; Coupeville 13 km NNE)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Townsend,_Washington",
+    "quote": "Coordinates 48.11528; -122.76194 (compared with each place’s Wikipedia coordinates by check-bearings)",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "Downtown’s brick commercial blocks, two to four storeys high, line the waterfront below a bluff where a bell tower once called volunteer firefighters. Port Townsend sits where the Strait of Juan de Fuca turns south into Admiralty Inlet, and the Olympic Mountains to the southwest wring most of the water out of Pacific storms before they arrive. The station-corrected grid record gives about 470 mm of rain a year, with July and August nearly dry, January afternoons near 8 °C and August afternoons near 23 °C. The price is exposure: the strait is open to Pacific westerlies and fog, and strong south winds make the bay a poor small-boat anchorage. The 1880s boom collapsed when the railroad never came, and the hundreds of Victorian buildings nobody could afford to replace later drew artists, boatbuilders and retirees.",
+    "now": "Downtown’s brick commercial blocks, two to four storeys high, line the waterfront below a bluff where a bell tower once called volunteer firefighters. Port Townsend sits where the Strait of Juan de Fuca turns south into Admiralty Inlet, and the Olympic Mountains to the southwest wring most of the water out of Pacific storms before they arrive. The station-corrected grid record gives about 470 mm of rain a year, with July and August nearly dry, January afternoons near 8 °C and August afternoons near 23 °C. The price is exposure: the strait is open to Pacific westerlies and fog, and strong south winds make the bay a poor small-boat anchorage. The 1880s boom collapsed when the railroad never came, leaving hundreds of Victorian buildings that nobody could afford to replace; since the 1970s retirees, artists and boatbuilders have moved in.",
+    "why": "The sources say the buildings survived and that newcomers arrived from the 1970s; that the buildings drew them is an inference, so it is no longer stated as cause."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The Townsend series, named for the area, is a moderately deep, moderately well drained soil formed in wind-blown sands and glacial drift over dense glaciomarine sediments, described as moderately to slightly acid. Nearby till soils such as Swantown and Dabob are moderately to slightly acid too. No published pH range for the town itself was found, so the range given is an editor’s estimate from those series descriptions.",
+    "now": "The Townsend series, whose type location is in the City of Port Townsend, is a moderately deep, moderately well drained soil formed in wind-blown sands and glacial drift over dense glaciomarine sediments, with a perched water table as high as 45 cm below the surface from November to March. The nearby Swantown series is described as moderately acid (pH 5.8). No published pH range for the town itself was found, so the range given is an editor’s estimate.",
+    "why": "The Townsend description found gives no reaction class, and the Dabob pH could not be confirmed; the type location and perched water table are from the series description."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Finnriver Farm & Cidery in the Chimacum Valley, south of town, grows more than 20 varieties of traditional and heirloom apples in a certified organic orchard, a sign that cider and heirloom apples suit the area’s cool summers. In the editor’s reading the dry summer means young trees need regular watering.",
+    "now": "Finnriver Farm & Cidery in the Chimacum Valley, south of town, grows more than 20 varieties of heirloom and traditional cider apples in a certified organic orchard. In the editor’s reading the cool summers suit cider apples, and the dry July and August mean young trees need regular watering.",
+    "why": "The suitability of cider apples is an editorial reading, now labelled as such."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 2023 USDA map shades Port Townsend zone 8b, and the grid record gives about 243 frost-free days but only about 896 growing degree days (base 10 °C). Jefferson County Master Gardeners note that the relatively cool weather rules out some vegetables that thrive in hotter places, and their tomato tip sheet ties misshapen fruit to cool periods. With July and August nearly dry, plan on irrigation.",
+    "now": "The 2023 USDA state map shades the Quimper Peninsula zone 8b, and the grid record gives about 243 frost-free days but only about 896 growing degree days (base 10 °C), so heat-loving crops ripen slowly. With July and August nearly dry, plan on irrigation.",
+    "why": "The Jefferson County Master Gardener tip-sheet statements could not be confirmed from any page or search result."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "No large fire near town turned up in the sources used; EPA expects the area burned in an average Northwest year to more than double by 2100, though west-side forests may be less vulnerable than those east of the Cascades.",
+    "now": "No large fire near town turned up in the sources used; EPA expects the area burned in an average Northwest year to more than double by 2100, though it notes forests in the western Cascades may be less vulnerable than those in the eastern Cascades.",
+    "why": "EPA compares the western and eastern Cascades, not west-side forests in general."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The city and its paper mill share water piped from the Big and Little Quilcene rivers; in November 2015, after a dry year, the Lords Lake reservoir held only about 10 days of supply before stricter restrictions would apply.",
+    "now": "The city and its paper mill share water taken mainly from the Big and Little Quilcene rivers, with Lords Lake as a reserve; on 1 November 2015, after a dry year, the reservoir was reported to hold only about 10 days of the mill’s and city’s needs before stricter restrictions would apply.",
+    "why": "The 10-day figure is from a Peninsula Daily News report of 1 November 2015; the date is now exact."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid record averages almost no days above 35 °C, but on 28 June 2021 the county airport south of town reached about 38 °C, beating a record of about 36 °C set in August 1960.",
+    "now": "The grid record averages almost no days above 35 °C, but the town station’s record highs are about 38 °C, in June and July.",
+    "why": "The county-airport reading of 28 June 2021 and the 1960 record could not be found in any source; the station record highs are in the NOAA table quoted by Wikipedia."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "A January 2020 windstorm left as many as 10,000 customers in East Jefferson County without power, and high winds and seas about 1.2–1.8 m high have cancelled sailings of the Coupeville ferry.",
+    "now": "In one windstorm as many as 10,000 customers in East Jefferson County lost power, most of Port Townsend after a transmission line failed, and in December 2018 seas about 1.2–1.8 m high cancelled the first two morning sailings of the Coupeville ferry.",
+    "why": "The 10,000-customer report is undated in the sources found, so the January 2020 date is removed; the ferry cancellation is dated December 2018."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "The bluffs along North Beach and Fort Worden are eroding, with a landslide scarp described in a local geology guide; a slide at the ‘End of the World’ bluff fell seconds after a walker had crossed.",
+    "now": "The bluffs along North Beach and Fort Worden are eroding; a local geology guide warns that the bluff can change from day to day, and in October 2013 a section of the ‘End of the World’ bluff northwest of downtown collapsed onto the beach.",
+    "why": "The landslide-scarp description and the story of a walker crossing seconds before could not be confirmed; the October 2013 collapse is reported by the Peninsula Daily News."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "A 2016 king tide amplified by wind and low pressure left seawater and debris in downtown streets, and a city-commissioned study points to a noticeable increase in downtown flooding during winter storms by 2030.",
+    "now": "In windy weather salt spray reaches Water Street downtown, a waterfront apartment building damaged in a storm at high tide was evacuated in 2019, and a study for the city points to a reasonable chance of noticeably more downtown flooding in winter storms by 2030.",
+    "why": "The 2016 king-tide flooding of downtown streets could not be confirmed; spray on Water Street and the 2019 evacuation are in the Port Townsend Leader."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The town is reached by State Route 20 from US 101 at Discovery Bay, about 21 km by road, or by the Port Townsend–Coupeville ferry, which needs a reservation for most vehicle space and is prone to cancellation in high winds. Jefferson Transit, fare-free since 2020, runs to the Kingston ferry. At the 2020 census the median age was 60.3, and 40.7% of residents were 65 or older.",
+    "now": "The town is reached by State Route 20 from US 101 at Discovery Bay, about 21 km by road, or by the Port Townsend–Coupeville ferry, which needs a reservation for most vehicle space and is prone to cancellation in high winds. Jefferson Transit, fare-free since 2020, runs buses to Kingston, Sequim and Poulsbo. At the 2020 census the median age was 60.3, and 40.7% of residents were 65 or older.",
+    "why": "Wikipedia says Jefferson Transit serves Kingston, not specifically the ferry."
+   },
+   {
+    "field": "place.settlementsWithinZone[Port Hadlock-Irondale].note",
+    "was": "About 9 km south at the head of Port Townsend Bay; once home to a sawmill and Washington Territory’s first iron blast furnace, now partly a commuter community.",
+    "now": "About 9 km south at the south end of Port Townsend Bay; once home to a sawmill and Washington Territory’s first iron blast furnace, now partly a commuter community.",
+    "why": "Wikipedia places it at the south end of the bay."
+   },
+   {
+    "field": "place.settlementsWithinZone[Port Ludlow].note",
+    "was": "About 22 km south-southeast; a sawmill community begun in 1852 that became a resort and planned community after the Hood Canal Bridge opened in 1960.",
+    "now": "About 25 km south-southeast; a sawmill community from the 1850s that became a site of resorts and planned communities after the Hood Canal Bridge opened in 1960.",
+    "why": "Straight-line distance between the two places’ Wikipedia coordinates is about 25 km; the mill was begun after 1852, not dated to that year."
+   },
+   {
+    "field": "place.thingsToDo[Fort Worden].note",
+    "was": "A former Coast Artillery post of about 175 ha, a state park since 1973, with abandoned gun batteries open to explore, about 3.4 km of beaches and high bluffs, the Puget Sound Coast Artillery Museum and the Point Wilson Lighthouse.",
+    "now": "A former Coast Artillery post of about 175 ha, a state park since 1973, with its old gun batteries, about 3.4 km of beaches and high bluffs, the Puget Sound Coast Artillery Museum and the Point Wilson Lighthouse.",
+    "why": "No source says the batteries are open to explore."
+   },
+   {
+    "field": "place.thingsToDo[Chetzemoka Trail].note",
+    "was": "Opened in 2019 as a joint project with the Jamestown S’Klallam Tribe, it links signed sites of S’Klallam history across town; its longest loop reaches North Beach and Fort Worden.",
+    "now": "Created by a local fellowship group in partnership with the Jamestown S’Klallam Tribe, it links about 18 sites of S’Klallam and settler history around town; its longest loop, about 19 km, reaches North Beach and Fort Worden.",
+    "why": "The 2019 opening year could not be confirmed; the partnership, 18 sites and the 12-mile loop are from the Port Townsend Leader."
+   },
+   {
+    "field": "place.thingsToDo[Wooden Boat Festival].note",
+    "was": "Held every September since 1977 and run by Northwest Maritime from its waterfront centre, which also has a wooden boat shop; check its site for this year’s dates.",
+    "now": "First held in September 1977 and run by Northwest Maritime from its waterfront centre, which also has a wooden boat shop; check its site for this year’s dates.",
+    "why": "Confirmed that the first festival was in 1977; an unbroken annual run was not checked."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 8 °C and nights near 2 °C, with frost on about 29 nights a year and snow on the ground on about one day. Winter brings about 164 mm of rain, a third of the year’s total, and its storms bring wind: in January 2020 as many as 10,000 East Jefferson County customers lost power.",
+    "now": "Afternoons near 8 °C and nights near 2 °C, with frost on about 29 nights a year and snow on the ground on about one day. Winter brings about 164 mm of rain, a third of the year’s total, and its storms bring wind: one windstorm left as many as 10,000 East Jefferson County customers without power.",
+    "why": "The 10,000-customer outage is undated in the sources found."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons near 22 °C and nights near 11 °C. July and August average only about 11–13 mm of rain each, and the longest dry spell of an average year lasts about five weeks, though breezes and fog off the strait keep the air from feeling as dry as the totals suggest. The heat wave of June 2021 still reached about 38 °C at the county airport.",
+    "now": "Afternoons near 22 °C and nights near 11 °C. July and August average only about 11–13 mm of rain each, and the longest dry spell of an average year lasts about five weeks, though breezes and fog off the strait keep the air from feeling as dry as the totals suggest. Heat waves still come: the town station’s record highs are about 38 °C.",
+    "why": "The county-airport reading of June 2021 could not be confirmed."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "September afternoons are still near 20 °C, but by November they are near 10 °C and the rain is back: November is the wettest month, at about 69 mm. The Wooden Boat Festival fills the harbour every September.",
+    "now": "September afternoons are still near 20 °C, but by November they are near 10 °C and the rain is back: November is the wettest month, at about 69 mm. The Wooden Boat Festival is held in September.",
+    "why": "“Fills the harbour” is unsourced."
+   },
+   {
+    "field": "profile.deepSections[half-of-seattles-rain].paragraphs[2]",
+    "was": "That dry summer puts the town in the warm-summer Mediterranean class (Csb), the same class given to Coupeville across Admiralty Inlet. It is not a desert dryness. Cool breezes and fog from the strait keep the air humid, and the grid gives mean relative humidity near 74% in July and August and the place is not as dry as its yearly total suggests.",
+    "now": "That dry summer puts the town in the warm-summer Mediterranean class (Csb), the same class given to Coupeville across Admiralty Inlet. It is not a desert dryness. Cool breezes and fog from the strait keep the air humid, the grid gives mean relative humidity near 74% in July and August, and the place is not as dry as its yearly total suggests.",
+    "why": "Grammar."
+   },
+   {
+    "field": "profile.deepSections[wind-at-the-end-of-the-strait].paragraphs[2]",
+    "was": "In summer the wind changes character. Forecasters describe daily westerly pushes of marine air moving down the strait, carrying marine air eastward toward the inlet. No local wind or fog measurements were used here, so how often the town itself is breezy or fogged in is not quantified; the grid’s August afternoons near 23 °C, against about 25 °C at Seattle’s airport, are consistent with that marine influence.",
+    "now": "In summer the wind changes character. Surges of cool, moist marine air push in from the coast through the strait, about four times a month in summer according to a University of Washington course note. No local wind or fog measurements were used here, so how often the town itself is breezy or fogged in is not quantified; the grid’s August afternoons near 23 °C, against about 25 °C at Seattle’s airport, are consistent with that marine influence.",
+    "why": "“Daily westerly pushes” was sourced only to a blog; the UW note describes marine pushes through the strait about four times a month in summer."
+   },
+   {
+    "field": "profile.deepSections[water-from-the-quilcene].paragraphs[0]",
+    "was": "Port Townsend draws almost none of its water from its own dry ground. In normal years the city takes it from the Big and Little Quilcene rivers, which drain the east side of the Olympics near the village of Quilcene, about 34 km south-southwest, and sends it north to City Lake in Chimacum. Lords Lake reservoir near Quilcene is the backup, used in late summer and when storms stir sediment into the rivers.",
+    "now": "Port Townsend draws almost none of its water from its own dry ground. The city takes it mainly from the Big and Little Quilcene rivers, which drain the east side of the Olympics near the village of Quilcene, about 34 km south-southwest, with Lords Lake and City Lake as reserves.",
+    "why": "The routing north to City Lake in Chimacum and the late-summer and sediment uses of Lords Lake could not be confirmed."
+   },
+   {
+    "field": "profile.deepSections[water-from-the-quilcene].paragraphs[1]",
+    "was": "The paper mill on the edge of town ordinarily uses about 90% of that water, though the city has priority and the mill’s use can be cut to nothing in an extreme drought. In November 2015, after a dry year, Lords Lake held only enough to meet the mill’s and the city’s needs for about 10 days before stricter restrictions would apply. With Washington’s snowpack expected to melt weeks earlier by 2050, late-summer river flows are the town’s most direct climate exposure.",
+    "now": "A 2015 state Department of Health publication put the paper mill’s share at about 90% of the system’s water demand, and the mill must cut back or shut down when water runs short; in the 2015 drought it shut down one paper machine. On 1 November 2015 Lords Lake was reported to hold only enough for the mill’s and the city’s needs for about 10 days before stricter restrictions would apply. With Washington’s snowpack expected to melt weeks earlier by 2050, late-summer river flows are, in the editor’s reading, the town’s most direct climate exposure.",
+    "why": "No source says the city has priority or that the mill’s use can be cut to nothing; sources say the mill must curtail or shut down in a shortage and shut one machine in 2015. The closing judgement is labelled editorial."
+   },
+   {
+    "field": "profile.deepSections[prairie-oak-and-fire].paragraphs[0]",
+    "was": "Douglas fir now dominates the town’s remaining woods, but the land was once more open. Early descriptions of the Kah Tai valley, a low crossing of the Quimper Peninsula in present-day Port Townsend that canoe travellers portaged, record scattered trees that were most likely Garry oaks, Washington’s only native oak, growing among camas prairie.",
+    "now": "Douglas fir now dominates the town’s remaining woods, but the land was once more open. A Port Townsend native, James McCurdy, wrote of scattered trees in the Kah Tai valley, in present-day Port Townsend; the Port Townsend Leader judges that they were most likely Garry oaks, the area’s only native oak, which often grow on camas prairies.",
+    "why": "The canoe portage could not be confirmed; the Garry oak judgement is attributed to the Leader article."
+   },
+   {
+    "field": "profile.deepSections[prairie-oak-and-fire].paragraphs[1]",
+    "was": "Those openings were kept by people. Native burning in autumn, after plants had gone to seed, held back the fir; without fire every two to ten years, Douglas fir quickly takes over oak and prairie. The Washington Native Plant Society places the Port Townsend and Sequim area in the Olympic rain-shadow ecosystem, and a USDA site description notes that Pacific madrone favours droughty, well-drained ground close to salt water.",
+    "now": "Those openings were kept by people. The Klallam harvested camas on the drier ground at Kah Tai, and periodic burning of the prairies was a regular S’Klallam practice; without fire, Douglas fir grows up over the shorter oaks. A remnant of the camas prairie, about 0.6 ha, was preserved by the Washington Native Plant Society in 1987, and the society places the Port Townsend and Sequim area in the Olympic rain-shadow ecosystem.",
+    "why": "The autumn timing and the two-to-ten-year fire interval could not be confirmed, nor the madrone site description; camas harvest, burning and the preserve are from the Kah Tai historical marker."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "EPA reports Washington’s snowpack down about 20% since 1950 and expects it to melt three to four weeks earlier by 2050, leaving less water in summer streams such as the Quilcene rivers that supply Port Townsend. Rising seas are expected to bring more frequent flooding to the low downtown waterfront during winter storms. No downscaled projection for the town is used here.",
+    "now": "EPA reports Washington’s snowpack down about 20% since 1950 and expects it to melt three to four weeks earlier by 2050, leaving less water in summer streams such as the Quilcene rivers that supply Port Townsend. A study for the city points to a reasonable chance of noticeably more flooding downtown in winter storms by 2030 as seas rise. No downscaled projection for the town is used here.",
+    "why": "Attributed to the city study as reported, rather than stated as fact."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "The S’Klallam village of qatáy stood on the shore here long before the Americans came; Klallam, Chimakum, Twana and other peoples lived in what is now Jefferson County. Its leader číčməhán, whom settlers called Chetzemoka and nicknamed the Duke of York, was about forty when the American town was founded on 24 April 1851. He signed the 1855 Treaty of Point No Point, which gave up S’Klallam land while keeping the right to fish, hunt and gather. In 1871, after the city had banned Indian housing downtown, the village was burned on government orders, and many families moved to Port Gamble, the Skokomish Reservation, Port Discovery or Dungeness.",
+    "now": "The S’Klallam village of qatáy stood on the shore here long before the Americans came; Klallam, Chimakum, Twana and other peoples lived in what is now Jefferson County. Its leader číčməhán, whom settlers called Chetzemoka and nicknamed the Duke of York, was about forty when the first American settlers arrived; the town was officially founded on 24 April 1851. He signed the 1855 Treaty of Point No Point, which gave up S’Klallam land while keeping the right to fish, hunt and gather. In August 1871, after a city ordinance of 1867 had banned Indian housing downtown, the village was burned on federal government orders, and many families moved to Port Gamble, the Skokomish Reservation, Port Discovery or Dungeness.",
+    "why": "The Chetzemoka article ties his age to the settlers’ arrival, not the founding date; the historical marker dates the burning to 23 August 1871 and the ordinance to 1867."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "číčməhán travelled to San Francisco in the early 1850s, where he befriended James G. Swan, and in 1854 the Superintendent of Indian Affairs recognised him as S’Klallam chief. In the story settlers later told of the war of 1855–56, S’Klallam leaders debated for nine days whether to attack Port Townsend while he signalled ‘danger’ from a rock each day, until the tenth day’s signal said the danger had passed. He died in 1888 and was buried in Laurel Grove cemetery; a park bears his name, and the Chetzemoka Trail, opened in 2019 with the Jamestown S’Klallam Tribe, marks S’Klallam sites around town.",
+    "now": "číčməhán travelled to San Francisco in the early 1850s, where he befriended James G. Swan, and in 1854 the Superintendent of Indian Affairs recognised him as S’Klallam chief. In the story settlers later told of the war of 1855–56, S’Klallam leaders debated for nine days whether to attack Port Townsend while he signalled ‘danger’ from a rock each day, until the tenth day’s signal said the danger had passed. He died in 1888 and was buried in Laurel Grove cemetery; a park bears his name, and the Chetzemoka Trail, made in partnership with the Jamestown S’Klallam Tribe, marks S’Klallam sites around town.",
+    "why": "The 2019 opening year could not be confirmed."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "The boom reached the head of the bay too. At Irondale the first iron-producing blast furnace in Washington Territory was completed in 1881, smelting ore from the Chimacum Valley; over 400 men worked there before it failed in 1889. At Port Hadlock, Samuel Hadlock’s sawmill shipped lumber to San Francisco, Hawaii and Australia, and an alcohol plant built there in 1910 to make wood alcohol from sawdust shut about 1913 and is now an inn and marina. Two old Washington Mill Company buildings house the Northwest School of Wooden Boat Building.",
+    "now": "The boom reached the head of the bay too. At Irondale the first iron-producing blast furnace in Washington Territory was completed in 1881, smelting ore from the Chimacum Valley; over 400 men worked there before it failed in 1889. At Port Hadlock, Samuel Hadlock’s sawmill shipped lumber to San Francisco, Hawaii and Australia, and an alcohol plant built there in 1910 to make wood alcohol from sawdust shut about 1913 and is now an inn and marina. Of the Washington Mill Company’s surviving buildings, one houses the Northwest School of Wooden Boat Building and Samuel Hadlock’s house is the Ajax Cafe.",
+    "why": "Wikipedia says the two surviving buildings are the boat school and Hadlock’s residence (the Ajax Cafe), not two school buildings."
+   },
+   {
+    "field": "hero.alt",
+    "was": "The schooner Adventuress in the Port Townsend marina, Washington, photographed in November 2020",
+    "now": "The schooner Adventuress at the Port Townsend marina, Washington State",
+    "why": "The Commons description names the schooner and marina; the November 2020 date is only in camera metadata."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Jefferson County Master Gardeners note cool weather rules out some vegetables; their tomato tip sheet ties misshapen fruit to cool periods",
+    "why": "Search returned only page metadata for the tip sheets; the wording could not be confirmed."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "On 28 June 2021 the county airport reached about 38 °C, beating a record of about 36 °C set in August 1960",
+    "why": "No page or search result confirmed the airport reading or the 1960 record."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "A slide at the End of the World bluff fell seconds after a walker had crossed",
+    "why": "Not found in any page or search result."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "A 2016 king tide amplified by wind and low pressure left seawater and debris in downtown streets",
+    "why": "No source found describing downtown street flooding in 2016."
+   },
+   {
+    "field": "profile.deepSections[prairie-oak-and-fire]",
+    "claim": "Native burning in autumn after seed set; fire every two to ten years; a USDA site description on Pacific madrone near salt water",
+    "why": "Not confirmed by any page or search result."
+   },
+   {
+    "field": "thingsToDo / history.deep",
+    "claim": "Chetzemoka Trail opened in 2019",
+    "why": "Year not confirmed by any page or search snippet."
+   }
+  ]
  }
 }
