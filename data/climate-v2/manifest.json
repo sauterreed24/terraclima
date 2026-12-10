@@ -11,7 +11,7 @@
     "version": "4.0 R1",
     "pinnedSoftwareMajor": "4.0"
   },
-  "placeCount": 271,
+  "placeCount": 275,
   "placeHashes": {
     "sequim-wa": "8a5fed73e66e8fca99ff8fbdff73b81b9bb7a91c9a461db854ceda462e33d50e",
     "portal-az": "7e2b91810838fddfaab5d7745dc6208c99bd25dddf90f76459f062b71ccd1e6d",
@@ -283,7 +283,11 @@
     "avalon-ca": "bb44c775256d1e7091c06d93c8031fe3984ed20dfa0b331da90f122a9397ed83",
     "hermann-mo": "71912a7fca59af12e3bfcafe032c133059b0611e590e3245e79b0e8d441a9f76",
     "put-in-bay-oh": "641dff0e9c9438484f75d07d6e7e0cf332963fc8de88458047c94d76078b800c",
-    "stowe-vt": "7a1ff1778f15ac61a9aae926f0106dec5ca7e3089d2fab50318eb5ed3d008112"
+    "stowe-vt": "7a1ff1778f15ac61a9aae926f0106dec5ca7e3089d2fab50318eb5ed3d008112",
+    "mendocino-ca": "127e2a24d3d1f14f9ff1dde57af46467eec78855dcd28b3b7997ee45a0371ea0",
+    "baker-nv": "bf984bf5688542486478fb88b595bd661ff951e20572ee996359a34bcb3c0ce8",
+    "mount-magazine-ar": "495b88adc788d87a219a3240925bd21c6ca9c731210799b67f1e15c6437fc885",
+    "pine-barrens-nj": "ae55719acf0f8d09de79f0b83e457623aedeb1abf91ce7a61c9e2d3f6a8aff3d"
   },
   "placeSourceHashes": {
     "sequim-wa": "8806660b9a654c86ae5058072f990db37ef20e113cea4d79b3a853411662efbc",
@@ -556,7 +560,11 @@
     "avalon-ca": "b86c2030111616dad68c1ea0647b36c9e0060a13c68e72db909f3b17d21fe4e1",
     "hermann-mo": "97e26443d3351a5575b49a3983b6d8eb8ce4fa26c7f167ef31813fcc42b5b08a",
     "put-in-bay-oh": "307946c18e29e68c3447e16b45d5e4c9f390a2e9eddaddd1108e068f8118ec73",
-    "stowe-vt": "c481da37982f66bb033319c0700a196ec25b78416fd3a6cb3601575633222ca8"
+    "stowe-vt": "c481da37982f66bb033319c0700a196ec25b78416fd3a6cb3601575633222ca8",
+    "mendocino-ca": "5418d4ac21ceb5176c9b37d4fbc6b224b72f5e171f92d896eda8546584fae0c3",
+    "baker-nv": "bc915da8c270b4399bd3ebb8569c4e4e0e451074c2cf23bff89e2e17874d6895",
+    "mount-magazine-ar": "ba68aed50a0e64c723598ca82edee16ae9c883b7625dca7601dde804bd2be2d7",
+    "pine-barrens-nj": "d9bb7ba2a31a6445f85e81dd9eeacb52772c5f09d492fb5036a688d077114f62"
   },
   "elevOutliers": [
     {
@@ -578,5 +586,5 @@
     "Daymet SWE is exposed as snowpack/SWE metrics only — never as snowfall cm.",
     "Humidity is estimated from vapor pressure."
   ],
-  "manifestHash": "1b2fd0ffe361f1e8d383405988eeca3b82ff5380d7a2f22811db68289ff05162"
+  "manifestHash": "1dec023c98bf1be397921ccb91379e7e6d7502575e60011071dc337eac907b46"
 }

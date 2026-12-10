@@ -530,6 +530,37 @@
       "notes": "housingPressureIndex percentile=30"
     },
     {
+      "placeId": "baker-nv",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 32,
+      "claimCount": 24,
+      "climateValidationStatus": "grid-only",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=8"
+    },
+    {
       "placeId": "banff-ab",
       "country": "Canada",
       "tier": "C",
@@ -5478,6 +5509,37 @@
       "notes": "housingPressureIndex percentile=2"
     },
     {
+      "placeId": "mendocino-ca",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 42,
+      "claimCount": 25,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=80"
+    },
+    {
       "placeId": "mentone-al",
       "country": "USA",
       "tier": "C",
@@ -5905,6 +5967,37 @@
       "climateValidationStatus": "reviewed-exception",
       "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
       "notes": "housingPressureIndex percentile=73"
+    },
+    {
+      "placeId": "mount-magazine-ar",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 34,
+      "claimCount": 24,
+      "climateValidationStatus": "grid-only",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=3"
     },
     {
       "placeId": "mount-shasta-ca",
@@ -7027,6 +7120,37 @@
       "climateValidationStatus": "grid-only",
       "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
       "notes": "housingPressureIndex percentile=19"
+    },
+    {
+      "placeId": "pine-barrens-nj",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 27,
+      "claimCount": 24,
+      "climateValidationStatus": "grid-only",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=6"
     },
     {
       "placeId": "pittsfield-ma",

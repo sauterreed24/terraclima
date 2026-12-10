@@ -78,10 +78,13 @@ def main():
     draft_stations = read(f"{DRAFTS}/station-entries.json")
     anchors = read("data/climate-v2/anchors.json")
     stations = {name: read(f"data/climate-v2/stations/{name}.json") for name, _, _ in STATION_FILES}
+    promoted = {a["id"] for a in anchors["anchors"]}
     for pid in ids:
         anchor = next((a for a in draft_anchors if a["id"] == pid), None)
         if not anchor:
             sys.exit(f"{pid}: no draft anchor")
+        if pid in promoted:
+            sys.exit(f"{pid}: already in the atlas; this tool is for drafts only")
         anchors["anchors"].append(anchor)
         for name, key, _ in STATION_FILES:
             entry = draft_stations.get(name, {}).get(pid)
@@ -92,6 +95,10 @@ def main():
         write("data/climate-v2/anchors.json", anchors, 2)
         for name, key, indent in STATION_FILES:
             write(f"data/climate-v2/stations/{name}.json", stations[name], indent)
+        if fetch:
+            for pid in ids:
+                shutil.rmtree(os.path.join(ROOT, ".cache", "daymet", pid), ignore_errors=True)
+            run(["npx", "tsx", "scripts/climate-data/fetch-daymet.ts", "--through=2025", "--concurrency=2"], capture_output=True)
         if radius is not None:
             out = run(["npx", "tsx", "scripts/climate-data/station-bias.ts", "--ids", ",".join(ids), "--radius-km", radius],
                       env={**os.environ, "TERRACLIMA_HTTP": os.environ.get("TERRACLIMA_HTTP", "curl")}, capture_output=True).stdout
@@ -104,10 +111,6 @@ def main():
                               f"yrs {c.get('usableYears')} P×{c.get('annualPrecipRatio')} Tmax {c.get('tmaxDeltaC')} Tmin {c.get('tminDeltaC')}")
                 os.remove(diag)
         else:
-            if fetch:
-                for pid in ids:
-                    shutil.rmtree(os.path.join(ROOT, ".cache", "daymet", pid), ignore_errors=True)
-                run(["npx", "tsx", "scripts/climate-data/fetch-daymet.ts", "--through=2025", "--concurrency=2"], capture_output=True)
             run(["npx", "tsx", "scripts/climate-data/generate.ts"], capture_output=True)
             generated = read("src/data/generated/climate-v2/records.json")
             generated = generated if isinstance(generated, list) else list(generated.get("records", generated).values())

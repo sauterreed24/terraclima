@@ -1030,6 +1030,171 @@
         "url": "https://www.ville.baie-saint-paul.qc.ca/"
       }
     ],
+    "baker-nv": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=39.0144 lon=−114.1264 placeId=baker-nv · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Baker, Nevada",
+        "kind": "usgs",
+        "note": "Baker (Great Basin) · Nevada · 39.0144,−114.1264",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 39.0144,−114.1264",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Nevada National Risk Index context for baker-nv",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA 1991–2020 normals, Great Basin National Park (Lehman Caves Visitor Center), as tabulated on Wikipedia",
+        "kind": "noaa",
+        "note": "About 360 mm of precipitation and 169 cm of snowfall a year; January mean daily minimum −6.8 °C.",
+        "url": "https://en.wikipedia.org/wiki/Great_Basin_National_Park"
+      },
+      {
+        "label": "NOAA 1991–2020 normals, Eskdale, Utah, as tabulated on Wikipedia",
+        "kind": "noaa",
+        "note": "163 mm of precipitation and about 45 cm of snowfall a year; January mean daily minimum −9.0 °C; record low −35 °C (extremes since 1966).",
+        "url": "https://en.wikipedia.org/wiki/Eskdale,_Utah"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Nevada",
+        "kind": "usda",
+        "note": "Editor’s reading of the state map: the Snake Valley floor around Baker in 6a, with 6b on the slopes just west.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/NV300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Nevada (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nv.pdf"
+      },
+      {
+        "label": "NPS — Great Basin National Park, Glaciers and glacial features",
+        "kind": "other",
+        "note": "Wheeler Peak Glacier in a cirque at about 3,500 m; about 0.85 ha as of 2020.",
+        "url": "https://www.nps.gov/grba/learn/nature/glaciers.htm"
+      },
+      {
+        "label": "NPS — Great Basin National Park, Weather",
+        "kind": "other",
+        "url": "https://www.nps.gov/grba/planyourvisit/weather.htm"
+      },
+      {
+        "label": "NPS — Great Basin National Park, Fire",
+        "kind": "other",
+        "url": "https://www.nps.gov/grba/learn/nature/fire.htm"
+      },
+      {
+        "label": "Wikipedia — Strawberry Fire (2016)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Strawberry_Fire_(2016)"
+      },
+      {
+        "label": "NPS — Baker Archaeological Site",
+        "kind": "other",
+        "url": "https://www.nps.gov/grba/learn/historyculture/baker-archeological-site.htm"
+      },
+      {
+        "label": "Wikipedia — Baker, Nevada (GNIS elevation, 2020 census, school, routes)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Baker,_Nevada"
+      },
+      {
+        "label": "Wikipedia — Wheeler Peak (Nevada) (elevation, coordinates, names, Prometheus)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wheeler_Peak_(Nevada)"
+      },
+      {
+        "label": "Wikipedia — Garrison, Utah",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Garrison,_Utah"
+      },
+      {
+        "label": "Wikipedia — Ely, Nevada",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ely,_Nevada"
+      },
+      {
+        "label": "Wikipedia — Snake Valley (Great Basin) (groundwater pipeline)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Snake_Valley_(Great_Basin)"
+      },
+      {
+        "label": "NPS — Great Basin National Park, Directions",
+        "kind": "other",
+        "url": "https://www.nps.gov/grba/planyourvisit/directions.htm"
+      },
+      {
+        "label": "NPS — Astronomy Programs",
+        "kind": "other",
+        "url": "https://www.nps.gov/grba/planyourvisit/astronomy-programs.htm"
+      },
+      {
+        "label": "NPS — Wheeler Peak Scenic Drive",
+        "kind": "other",
+        "url": "https://www.nps.gov/grba/planyourvisit/wheeler-peak-scenic-drive.htm"
+      },
+      {
+        "label": "NPS — Lehman Caves Tours",
+        "kind": "other",
+        "url": "https://www.nps.gov/grba/planyourvisit/lehman-caves-tours.htm"
+      },
+      {
+        "label": "NPS — Lehman Orchard",
+        "kind": "other",
+        "url": "https://www.nps.gov/grba/learn/historyculture/lehman-orchard.htm"
+      },
+      {
+        "label": "NPS — Great Basin Timeline",
+        "kind": "other",
+        "url": "https://www.nps.gov/grba/learn/historyculture/great-basin-timeline.htm"
+      },
+      {
+        "label": "NPS — Historic Tribes of the Great Basin",
+        "kind": "other",
+        "url": "https://www.nps.gov/grba/learn/historyculture/historic-tribes-of-the-great-basin.htm"
+      },
+      {
+        "label": "NPS — Fact Sheet: July 17 lightning fires (2024)",
+        "kind": "other",
+        "url": "https://www.nps.gov/grba/learn/news/2024-07-18-lightning-fires.htm"
+      },
+      {
+        "label": "Center for Biological Diversity — pipeline press release, 21 May 2020 (read as a search result)",
+        "kind": "other",
+        "url": "https://biologicaldiversity.org/w/news/press-releases/decades-long-campaign-forces-nevada-board-kill-huge-las-vegas-groundwater-pipeline-2020-05-21/"
+      },
+      {
+        "label": "KSL — BLM spares Snake Valley in Nevada pipeline plan (read as a search result)",
+        "kind": "other",
+        "url": "https://www.ksl.com/article/21550278/blm-spares-snake-valley-in-nevada-pipeline-plan"
+      },
+      {
+        "label": "UNR Extension — Getting Started with a Vegetable Garden (read as a search result)",
+        "kind": "academic",
+        "url": "https://extension.unr.edu/publication.aspx?PubID=3168"
+      },
+      {
+        "label": "Plantmaps — Baker, Nevada (zone 6a; read as a search result)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/nevada/baker/climate-data"
+      }
+    ],
     "banff-ab": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -10487,6 +10652,220 @@
         "url": "https://www.ag.ndsu.edu/publications/lawns-gardens-trees/iron-chlorosis-in-trees/"
       }
     ],
+    "mendocino-ca": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=39.3078 lon=−123.7994 placeId=mendocino-ca · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Mendocino (unincorporated, Mendocino County), California",
+        "kind": "usgs",
+        "note": "Mendocino · California · 39.3078,−123.7994",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 39.3078,−123.7994",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "California National Risk Index context for mendocino-ca",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record; temperatures corrected to GHCN-Daily Fort Bragg 5 N)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — GHCN-Daily station USC00043161, FT Bragg 5 N (temperature correction station)",
+        "kind": "noaa",
+        "url": "https://www.ncei.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND:USC00043161/detail"
+      },
+      {
+        "label": "Wikipedia — Fort Bragg, California (NOAA 1991–2020 normals table, extremes 1895–present)",
+        "kind": "noaa",
+        "note": "Station FT Bragg 5 N, north of the city: August normal maximum 18.4 °C, January normal minimum 4.6 °C, annual precipitation about 1,097 mm; freezing temperatures on 11.6 days a year.",
+        "url": "https://en.wikipedia.org/wiki/Fort_Bragg,_California"
+      },
+      {
+        "label": "Wikipedia — Ukiah, California (NOAA 1991–2020 normals table)",
+        "kind": "noaa",
+        "note": "July normal maximum 32.8 °C.",
+        "url": "https://en.wikipedia.org/wiki/Ukiah,_California"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Northern California",
+        "kind": "usda",
+        "note": "Read from the map image: headland coast near Mendocino shaded 10a, with 9b a short way inland.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Heeser (search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HEESER.html"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Blacklock (search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BLACKLOCK.html"
+      },
+      {
+        "label": "Limm, Simonin and Dawson — Foliar uptake of fog in the coast redwood ecosystem (USDA Forest Service PSW-GTR-238)",
+        "kind": "academic",
+        "url": "https://www.fs.usda.gov/psw/publications/documents/psw_gtr238/psw_gtr238_273.pdf"
+      },
+      {
+        "label": "EPA — What Climate Change Means for California (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+      },
+      {
+        "label": "Wikipedia — Mendocino, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mendocino,_California"
+      },
+      {
+        "label": "Wikipedia — California Current (upwelling and coastal fog)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/California_Current"
+      },
+      {
+        "label": "Wikipedia — Jug Handle State Natural Reserve",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Jug_Handle_State_Natural_Reserve"
+      },
+      {
+        "label": "Wikipedia — Mendocino Headlands State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mendocino_Headlands_State_Park"
+      },
+      {
+        "label": "Wikipedia — Van Damme State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Van_Damme_State_Park"
+      },
+      {
+        "label": "Wikipedia — Mendocino Complex Fire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mendocino_Complex_Fire"
+      },
+      {
+        "label": "UC Berkeley News — summer fog decline in the redwood region (2010, search result)",
+        "kind": "academic",
+        "url": "https://news.berkeley.edu/2010/02/16/fog_redwoods/"
+      },
+      {
+        "label": "California Geological Survey — new tsunami hazard maps for Del Norte and Mendocino counties (2021, search result)",
+        "kind": "other",
+        "url": "https://www.conservation.ca.gov/index/Pages/News/CGS-Issues-New-Tsunami-Maps-North-Coast.aspx"
+      },
+      {
+        "label": "Wikipedia — Comptche, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Comptche,_California"
+      },
+      {
+        "label": "Wikipedia — Caspar, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Caspar,_California"
+      },
+      {
+        "label": "Wikipedia — Little River, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Little_River,_California"
+      },
+      {
+        "label": "Wikipedia — Albion, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Albion,_California"
+      },
+      {
+        "label": "Wikipedia — Russian Gulch State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Russian_Gulch_State_Park"
+      },
+      {
+        "label": "Wikipedia — Point Cabrillo Light",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Point_Cabrillo_Light"
+      },
+      {
+        "label": "Wikipedia — Mendocino Coast Botanical Gardens",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mendocino_Coast_Botanical_Gardens"
+      },
+      {
+        "label": "Wikipedia — Mendocino and Headlands Historic District",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mendocino_and_Headlands_Historic_District"
+      },
+      {
+        "label": "Wikipedia — Mendocino Woodlands State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mendocino_Woodlands_State_Park"
+      },
+      {
+        "label": "Plantmaps — Mendocino, California climate data (2023 zone 10a, search result)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/california/mendocino/climate-data"
+      },
+      {
+        "label": "Mendocino Voice — smoky air comes to Mendocino (August 2020, search result)",
+        "kind": "other",
+        "url": "https://mendovoice.com/2020/08/smokey-air-comes-to-mendocino-as-wildfires-rage-across-northern-california/"
+      },
+      {
+        "label": "Mendocino Voice — wildfires have drastically increased air pollution in Mendocino County (September 2020, search result)",
+        "kind": "other",
+        "url": "https://mendovoice.com/2020/09/wildfires-have-drastically-increased-air-pollution-in-mendocino-co-how-will-it-impact-health/"
+      },
+      {
+        "label": "Reuters via Lincoln Daily News — Highway 1 closed in four places in Mendocino County (January 2023, search result)",
+        "kind": "other",
+        "url": "https://archives.lincolndailynews.com/2023/Jan/06/NEWS/news_h.shtml"
+      },
+      {
+        "label": "Mendocino Voice — storm outages to more than 4,400 customers in Mendocino County (January 2023, search result)",
+        "kind": "other",
+        "url": "https://mendovoice.com/2023/01/approaching-storm-brings-outages-to-more-than-4400-customers-in-mendocino-county-flooding-and-high-surf-in-the-forecast/"
+      },
+      {
+        "label": "UC Master Gardeners of San Mateo and San Francisco — tomatoes for our coastal climate (search result)",
+        "kind": "other",
+        "url": "https://ucanr.edu/blog/uc-master-gardeners-san-mateo-san-francisco-counties/article/tomatoes-our-coastal-climate"
+      },
+      {
+        "label": "UC Master Gardeners of San Mateo and San Francisco — cool coastal summers (Maggie Mah, 2020, search result)",
+        "kind": "other",
+        "url": "https://ucanr.edu/node/106037"
+      },
+      {
+        "label": "Word of Mouth Mendo — hoop houses on the coast (2022, search result)",
+        "kind": "other",
+        "url": "https://word-of-mouth-mendo.squarespace.com/word-of-mouth-stories/hoop-houses"
+      },
+      {
+        "label": "The Mendocino Beacon — rhododendrons take center stage the first weekend in May (2024, search result)",
+        "kind": "other",
+        "url": "https://www.pressreader.com/usa/the-mendocino-beacon/20240425/281513641215838"
+      },
+      {
+        "label": "Mendocino Music Festival — 2025 and 2026 seasons in July (search result)",
+        "kind": "other",
+        "url": "https://mendovoice.com/2026/07/mendocino-music-festival-fetes-40-years-of-welcoming-musicians-concertgoers/"
+      },
+      {
+        "label": "Wikimedia Commons — File:Mendocino California.jpg (CC BY 2.0, Jef Poskanzer)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Mendocino_California.jpg"
+      }
+    ],
     "mentone-al": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -10966,6 +11345,180 @@
         "label": "NWS Las Vegas — Spring Mountains forecast",
         "kind": "other",
         "url": "https://www.weather.gov/vef/"
+      }
+    ],
+    "mount-magazine-ar": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=35.1670 lon=−93.6447 placeId=mount-magazine-ar · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Logan County, near Havana and Paris, Arkansas",
+        "kind": "usgs",
+        "note": "Mount Magazine · Arkansas · 35.1670,−93.6447",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 35.1670,−93.6447",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Arkansas National Risk Index context for mount-magazine-ar",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record; grid only, not station-checked)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Blue Mountain Dam, AR (USC00030798), monthly normals",
+        "kind": "noaa",
+        "note": "Station at an elevation of about 130 m, about 6 km south of the summit; annual precipitation normal about 1,260 mm, annual snowfall normal about 5 cm.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00030798&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL&includeStationName=true&includeStationLocation=1"
+      },
+      {
+        "label": "NWS Little Rock — January 2020 significant events (10 January tornadoes; 22–23 January ice storm)",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/source/lzk/annual/2020event1.htm"
+      },
+      {
+        "label": "USDA Forest Service — Mount Magazine wildflower viewing area",
+        "kind": "usda",
+        "url": "https://www.fs.usda.gov/wildflowers/regions/southern/MountMagazine/index.shtml"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Arkansas",
+        "kind": "usda",
+        "note": "The mountaintop shows as a light-green zone 7b patch, ringed by zone 8a in the valleys. The grid’s coldest night of an average year, about −15.5 °C, sits at the 7a/7b boundary (−15 °C), so the summit is a marginal 7b.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/AR300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Arkansas (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ar.pdf"
+      },
+      {
+        "label": "USDA Forest Service — Ozark-St. Francis National Forests, fire",
+        "kind": "usda",
+        "url": "https://www.fs.usda.gov/r08/ozark-stfrancis/fire"
+      },
+      {
+        "label": "U.S. Fish and Wildlife Service — Magazine Mountain shagreen delisted (May 2013)",
+        "kind": "other",
+        "url": "https://www.fws.gov/press-release/2013-05/us-fish-and-wildlife-service-delists-magazine-mountain-shagreen"
+      },
+      {
+        "label": "Wikipedia — Mount Magazine (geology, climate, etymology)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Magazine"
+      },
+      {
+        "label": "Wikipedia — Mount Magazine State Park (history and facilities)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Magazine_State_Park"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description, Hector series (read in search results)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/Hector.html"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Blue Mountain Dam, AR, annual normals",
+        "kind": "noaa",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00030798&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
+      },
+      {
+        "label": "USDA Forest Service — FY26 Mt. Magazine planned burns map (burn block acres)",
+        "kind": "usda",
+        "note": "Lists a “Mount Magazine” burn block of 1,890 acres, about 765 ha.",
+        "url": "https://www.fs.usda.gov/media/261952"
+      },
+      {
+        "label": "Wikipedia — Blue Mountain Lake (Arkansas)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Blue_Mountain_Lake_(Arkansas)"
+      },
+      {
+        "label": "Wikipedia — Quercus acerifolia (maple-leaf oak)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Quercus_acerifolia"
+      },
+      {
+        "label": "Wikipedia — Paris, Arkansas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Paris,_Arkansas"
+      },
+      {
+        "label": "Wikipedia — Booneville, Arkansas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Booneville,_Arkansas"
+      },
+      {
+        "label": "Wikipedia — Magazine, Arkansas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Magazine,_Arkansas"
+      },
+      {
+        "label": "Wikipedia — Havana, Arkansas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Havana,_Arkansas"
+      },
+      {
+        "label": "Wikipedia — Logan County, Arkansas (2020 census housing)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Logan_County,_Arkansas"
+      },
+      {
+        "label": "Arkansas State Parks — Mount Magazine history: mountaintop settlers (read in search results)",
+        "kind": "other",
+        "url": "https://arkansasstateparks.com/parks/mount-magazine-state-park/history/mountaintop-settlers"
+      },
+      {
+        "label": "Arkansas State Parks — Mount Magazine hang gliding (read in search results)",
+        "kind": "other",
+        "url": "https://www.arkansasstateparks.com/parks/mount-magazine-state-park/things-to-do/hang-gliding"
+      },
+      {
+        "label": "Arkansas State Parks — Signal Hill Trail; 2026 park brochure gives 1.4 miles (read in search results)",
+        "kind": "other",
+        "url": "https://www.arkansas.com/state-parks/explore/trails/signal-hill-trail"
+      },
+      {
+        "label": "Federal Register — 2013 final rule removing the Magazine Mountain shagreen (read in search results; 1989 listing)",
+        "kind": "other",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2013-05-15/pdf/2013-11541.pdf"
+      },
+      {
+        "label": "University of Arkansas Cooperative Extension — fruit trees (read in search results)",
+        "kind": "other",
+        "url": "https://uaex.uada.edu/yard-garden/fruits-nuts/fruit-trees.aspx"
+      },
+      {
+        "label": "University of Arkansas Cooperative Extension — berries (read in search results)",
+        "kind": "other",
+        "url": "https://uaex.uada.edu/yard-garden/fruits-nuts/berries.aspx"
+      },
+      {
+        "label": "University of Arkansas Cooperative Extension — FSA6105 blackberries, home garden (read in search results)",
+        "kind": "other",
+        "url": "https://www.uaex.uada.edu/publications/PDF/FSA-6105.pdf"
+      },
+      {
+        "label": "University of Arkansas Cooperative Extension — FSA6104 blueberries, home garden (read in search results)",
+        "kind": "other",
+        "url": "https://www.uaex.uada.edu/publications/PDF/FSA-6104.pdf"
+      },
+      {
+        "label": "Wikimedia Commons — Overlooking Blue Mountain Lake from Mount Magazine.jpg (CC BY-SA 4.0, Jason Ronza)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Overlooking_Blue_Mountain_Lake_from_Mount_Magazine.jpg"
       }
     ],
     "mount-shasta-ca": [
@@ -12902,6 +13455,150 @@
         "label": "ECCC — Canadian Climate Normals",
         "kind": "other",
         "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+      }
+    ],
+    "pine-barrens-nj": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=39.8175 lon=−74.5350 placeId=pine-barrens-nj · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Woodland Township, New Jersey",
+        "kind": "usgs",
+        "note": "Pine Barrens (Chatsworth) · New Jersey · 39.8175,−74.5350",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 39.8175,−74.5350",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "New Jersey National Risk Index context for pine-barrens-nj",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record; grid only, no station check)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New Jersey",
+        "kind": "usda",
+        "url": "https://planthardiness.ars.usda.gov/system/files/NJ300_HS.png"
+      },
+      {
+        "label": "US EPA — What Climate Change Means for New Jersey (EPA 430-F-16-032, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nj.pdf"
+      },
+      {
+        "label": "USDA Forest Service — Pine Barrens potential natural vegetation group model (R7PIBA)",
+        "kind": "usda",
+        "note": "Fire intervals and the pine plains; frost pockets as an associated pine barrens type.",
+        "url": "https://www.fs.usda.gov/database/feis/pdfs/PNVGs/Northeast/R7PIBA.pdf"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Lakewood series",
+        "kind": "usda",
+        "note": "Read from search results; the soilseries host is not reachable from this session.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LAKEWOOD.html"
+      },
+      {
+        "label": "Wikipedia — Pine Barrens (New Jersey) (climate, ecology, history)",
+        "kind": "other",
+        "note": "Climate section cites Heavener, Microclimate of the New Jersey Pine Barrens (NOAA, 2011): nights commonly 6–8 °F (about 3–4 °C) colder, up to 10 °F (about 6 °C).",
+        "url": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)"
+      },
+      {
+        "label": "Wikipedia — Chatsworth, New Jersey",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Chatsworth,_New_Jersey"
+      },
+      {
+        "label": "Wikipedia — Woodland Township, New Jersey",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Woodland_Township,_New_Jersey"
+      },
+      {
+        "label": "Wikipedia — Apple Pie Hill",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Apple_Pie_Hill"
+      },
+      {
+        "label": "Wikipedia — Brendan T. Byrne State Forest",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Brendan_T._Byrne_State_Forest"
+      },
+      {
+        "label": "Wikipedia — Wharton State Forest",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wharton_State_Forest"
+      },
+      {
+        "label": "Wikipedia — Batona Trail",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Batona_Trail"
+      },
+      {
+        "label": "Wikipedia — Elizabeth Coleman White",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Elizabeth_Coleman_White"
+      },
+      {
+        "label": "Wikipedia — Indian Mills, New Jersey (Brotherton)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Indian_Mills,_New_Jersey"
+      },
+      {
+        "label": "National Park Service — New Jersey Pinelands National Reserve",
+        "kind": "other",
+        "url": "https://www.nps.gov/pine/index.htm"
+      },
+      {
+        "label": "Wikimedia Commons — Chatsworth Lake at Sunrise.jpg (CC BY-SA 2.0, Daniel D’Auria)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Chatsworth_Lake_at_Sunrise.jpg"
+      },
+      {
+        "label": "Wikipedia — Tabernacle Township, New Jersey",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tabernacle_Township,_New_Jersey"
+      },
+      {
+        "label": "New Jersey Pinelands Commission — Pinelands Fire Facts",
+        "kind": "other",
+        "note": "1963 fires: 183,000 acres (about 74,000 ha), 186 homes, seven deaths; read from search results.",
+        "url": "https://www.nj.gov/pinelands/infor/educational/curriculum/pinecur/pff.htm"
+      },
+      {
+        "label": "Rutgers Office of the New Jersey State Climatologist — NJ Climate Overview",
+        "kind": "other",
+        "note": "Read from search results.",
+        "url": "https://climate.rutgers.edu/stateclim_v1/njclimoverview.html"
+      },
+      {
+        "label": "Rutgers NJAES — Fact Sheet FS626 (soil pH for vegetables)",
+        "kind": "other",
+        "note": "Read from search results.",
+        "url": "https://njaes.rutgers.edu/FS626/"
+      },
+      {
+        "label": "Rutgers NJAES — Commercial Vegetable Production Recommendations, soil and nutrient management",
+        "kind": "other",
+        "note": "Read from search results.",
+        "url": "https://njaes.rutgers.edu/pubs/commercial-veg-rec/soil-nutrient-management.pdf"
+      },
+      {
+        "label": "New Jersey Pinelands Commission — Pinelands-friendly yards",
+        "kind": "other",
+        "note": "Read from search results.",
+        "url": "https://www.nj.gov/pinelands/infor/yard"
       }
     ],
     "pittsfield-ma": [

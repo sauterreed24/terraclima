@@ -129,6 +129,20 @@
    "homeValueToIncome": 8.9,
    "rentersPaying30PctOrMore": 58.6
   },
+  "baker-nv": {
+   "geoId": "0500000US32033",
+   "geography": "White Pine County, Nevada",
+   "level": "county",
+   "population": 8735,
+   "medianHomeValueUsd": 220000,
+   "medianHomeValueMoeUsd": 21101,
+   "medianHouseholdIncomeUsd": 72865,
+   "medianHouseholdIncomeMoeUsd": 11752,
+   "medianGrossRentUsd": 937,
+   "medianGrossRentMoeUsd": 142,
+   "homeValueToIncome": 3,
+   "rentersPaying30PctOrMore": 22.7
+  },
   "bar-harbor-me": {
    "geoId": "1600000US2302830",
    "geography": "Bar Harbor CDP, Maine",
@@ -1529,6 +1543,20 @@
    "homeValueToIncome": 2.1,
    "rentersPaying30PctOrMore": null
   },
+  "mendocino-ca": {
+   "geoId": "1600000US0646814",
+   "geography": "Mendocino CDP, California",
+   "level": "place",
+   "population": 574,
+   "medianHomeValueUsd": null,
+   "medianHomeValueMoeUsd": null,
+   "medianHouseholdIncomeUsd": 80833,
+   "medianHouseholdIncomeMoeUsd": 20717,
+   "medianGrossRentUsd": null,
+   "medianGrossRentMoeUsd": null,
+   "homeValueToIncome": null,
+   "rentersPaying30PctOrMore": null
+  },
   "mentone-al": {
    "geoId": "1600000US0148064",
    "geography": "Mentone town, Alabama",
@@ -1626,6 +1654,20 @@
    "medianGrossRentMoeUsd": null,
    "homeValueToIncome": 6.3,
    "rentersPaying30PctOrMore": null
+  },
+  "mount-magazine-ar": {
+   "geoId": "0500000US05083",
+   "geography": "Logan County, Arkansas",
+   "level": "county",
+   "population": 21277,
+   "medianHomeValueUsd": 139900,
+   "medianHomeValueMoeUsd": 10882,
+   "medianHouseholdIncomeUsd": 58555,
+   "medianHouseholdIncomeMoeUsd": 3191,
+   "medianGrossRentUsd": 745,
+   "medianGrossRentMoeUsd": 29,
+   "homeValueToIncome": 2.4,
+   "rentersPaying30PctOrMore": 36.4
   },
   "mount-shasta-ca": {
    "geoId": "1600000US0649852",
@@ -1906,6 +1948,20 @@
    "medianGrossRentMoeUsd": 62,
    "homeValueToIncome": 6.1,
    "rentersPaying30PctOrMore": 51.6
+  },
+  "pine-barrens-nj": {
+   "geoId": "0600000US3400582420",
+   "geography": "Woodland township, Burlington County, New Jersey",
+   "level": "town",
+   "population": 1486,
+   "medianHomeValueUsd": 361500,
+   "medianHomeValueMoeUsd": 20256,
+   "medianHouseholdIncomeUsd": 138750,
+   "medianHouseholdIncomeMoeUsd": 67545,
+   "medianGrossRentUsd": 1607,
+   "medianGrossRentMoeUsd": 518,
+   "homeValueToIncome": 2.6,
+   "rentersPaying30PctOrMore": null
   },
   "pittsfield-ma": {
    "geoId": "1600000US2553960",

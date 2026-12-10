@@ -67,6 +67,10 @@ export function validateStationCorrection(placeId: string, c: StationCorrection)
   if (c.regionalStandIn && (c.tmaxDeltaC !== undefined || c.precipRatio === undefined)) {
     throw new Error(`${placeId}: a regional stand-in corrects precipitation only`);
   }
+  const maxKm = c.regionalStandIn || c.coastalStandIn ? 30 : 15;
+  if (!(c.station.distanceKm <= maxKm)) {
+    throw new Error(`${placeId}: station ${c.station.distanceKm} km away; at most ${maxKm} km`);
+  }
   if (c.coastalStandIn && c.regionalStandIn) {
     throw new Error(`${placeId}: a correction is either a regional or a coastal stand-in, not both`);
   }

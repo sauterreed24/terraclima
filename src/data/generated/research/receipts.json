@@ -7221,6 +7221,672 @@
       "unresolved": []
     },
     {
+      "placeId": "baker-nv",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "baker-nv-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=39.0144 lon=-114.1264 placeId=baker-nv",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "baker-nv-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for baker-nv",
+          "geography": "point"
+        },
+        {
+          "id": "baker-nv-src-gnis-or-census",
+          "title": "U.S. place identity — Baker, Nevada",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Baker (Great Basin) · Nevada · 39.0144,-114.1264",
+          "geography": "municipality"
+        },
+        {
+          "id": "baker-nv-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "SSURGO context near 39.0144,-114.1264",
+          "geography": "point"
+        },
+        {
+          "id": "baker-nv-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "Nevada National Risk Index context for baker-nv",
+          "geography": "county"
+        },
+        {
+          "id": "baker-nv-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-1",
+          "title": "NOAA 1991–2020 normals, Great Basin National Park (Lehman Caves Visitor Center), as tabulated on Wikipedia",
+          "publisher": "NOAA",
+          "url": "https://en.wikipedia.org/wiki/Great_Basin_National_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "About 360 mm of precipitation and 169 cm of snowfall a year; January mean daily minimum −6.8 °C.",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-2",
+          "title": "NOAA 1991–2020 normals, Eskdale, Utah, as tabulated on Wikipedia",
+          "publisher": "NOAA",
+          "url": "https://en.wikipedia.org/wiki/Eskdale,_Utah",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "163 mm of precipitation and about 45 cm of snowfall a year; January mean daily minimum −9.0 °C; record low −35 °C (extremes since 1966).",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Nevada",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/NV300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Editor’s reading of the state map: the Snake Valley floor around Baker in 6a, with 6b on the slopes just west.",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-4",
+          "title": "EPA — What Climate Change Means for Nevada (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nv.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-5",
+          "title": "NPS — Great Basin National Park, Glaciers and glacial features",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grba/learn/nature/glaciers.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Wheeler Peak Glacier in a cirque at about 3,500 m; about 0.85 ha as of 2020.",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-6",
+          "title": "NPS — Great Basin National Park, Weather",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grba/planyourvisit/weather.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-7",
+          "title": "NPS — Great Basin National Park, Fire",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grba/learn/nature/fire.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-8",
+          "title": "Wikipedia — Strawberry Fire (2016)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Strawberry_Fire_(2016)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-9",
+          "title": "NPS — Baker Archaeological Site",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grba/learn/historyculture/baker-archeological-site.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-10",
+          "title": "Wikipedia — Baker, Nevada (GNIS elevation, 2020 census, school, routes)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Baker,_Nevada",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-11",
+          "title": "Wikipedia — Wheeler Peak (Nevada) (elevation, coordinates, names, Prometheus)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wheeler_Peak_(Nevada)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-12",
+          "title": "Wikipedia — Garrison, Utah",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Garrison,_Utah",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-13",
+          "title": "Wikipedia — Ely, Nevada",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ely,_Nevada",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-14",
+          "title": "Wikipedia — Snake Valley (Great Basin) (groundwater pipeline)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Snake_Valley_(Great_Basin)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-15",
+          "title": "NPS — Great Basin National Park, Directions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grba/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-16",
+          "title": "NPS — Astronomy Programs",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grba/planyourvisit/astronomy-programs.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-17",
+          "title": "NPS — Wheeler Peak Scenic Drive",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grba/planyourvisit/wheeler-peak-scenic-drive.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-18",
+          "title": "NPS — Lehman Caves Tours",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grba/planyourvisit/lehman-caves-tours.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-19",
+          "title": "NPS — Lehman Orchard",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grba/learn/historyculture/lehman-orchard.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-20",
+          "title": "NPS — Great Basin Timeline",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grba/learn/historyculture/great-basin-timeline.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-21",
+          "title": "NPS — Historic Tribes of the Great Basin",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grba/learn/historyculture/historic-tribes-of-the-great-basin.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-22",
+          "title": "NPS — Fact Sheet: July 17 lightning fires (2024)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grba/learn/news/2024-07-18-lightning-fires.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-23",
+          "title": "Center for Biological Diversity — pipeline press release, 21 May 2020 (read as a search result)",
+          "publisher": "OTHER",
+          "url": "https://biologicaldiversity.org/w/news/press-releases/decades-long-campaign-forces-nevada-board-kill-huge-las-vegas-groundwater-pipeline-2020-05-21/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-24",
+          "title": "KSL — BLM spares Snake Valley in Nevada pipeline plan (read as a search result)",
+          "publisher": "OTHER",
+          "url": "https://www.ksl.com/article/21550278/blm-spares-snake-valley-in-nevada-pipeline-plan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-25",
+          "title": "UNR Extension — Getting Started with a Vegetable Garden (read as a search result)",
+          "publisher": "ACADEMIC",
+          "url": "https://extension.unr.edu/publication.aspx?PubID=3168",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "baker-nv-src-cite-26",
+          "title": "Plantmaps — Baker, Nevada (zone 6a; read as a search result)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/nevada/baker/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "baker-nv-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "baker-nv-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census",
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "baker-nv-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "baker-nv-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "baker-nv-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "baker-nv-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "baker-nv-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "baker-nv-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "baker-nv-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "baker-nv-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "baker-nv-src-daymet-v4r1",
+            "baker-nv-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "baker-nv-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census",
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "baker-nv-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census",
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "baker-nv-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census",
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "baker-nv-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census",
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "baker-nv-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census",
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "baker-nv-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census",
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "baker-nv-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census",
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "baker-nv-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census",
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "baker-nv-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census",
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "baker-nv-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census",
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "baker-nv-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census",
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "baker-nv-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census",
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "baker-nv-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census",
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "baker-nv-claim-deep-colder-floor-warmer-slope",
+          "fieldPaths": [
+            "deepSections.colder-floor-warmer-slope"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census",
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "baker-nv-claim-deep-last-ice-on-wheeler-peak",
+          "fieldPaths": [
+            "deepSections.last-ice-on-wheeler-peak"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census",
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "baker-nv-claim-deep-water-in-a-closed-basin",
+          "fieldPaths": [
+            "deepSections.water-in-a-closed-basin"
+          ],
+          "sourceIds": [
+            "baker-nv-src-gnis-or-census",
+            "baker-nv-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "banff-ab",
       "reviewedOn": "2026-08-10",
       "status": "verified",
@@ -73422,6 +74088,774 @@
       "unresolved": []
     },
     {
+      "placeId": "mendocino-ca",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "mendocino-ca-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=39.3078 lon=-123.7994 placeId=mendocino-ca",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "mendocino-ca-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for mendocino-ca",
+          "geography": "point"
+        },
+        {
+          "id": "mendocino-ca-src-gnis-or-census",
+          "title": "U.S. place identity — Mendocino (unincorporated, Mendocino County), California",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Mendocino · California · 39.3078,-123.7994",
+          "geography": "municipality"
+        },
+        {
+          "id": "mendocino-ca-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "SSURGO context near 39.3078,-123.7994",
+          "geography": "point"
+        },
+        {
+          "id": "mendocino-ca-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "California National Risk Index context for mendocino-ca",
+          "geography": "county"
+        },
+        {
+          "id": "mendocino-ca-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record; temperatures corrected to GHCN-Daily Fort Bragg 5 N)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-1",
+          "title": "NOAA NCEI — GHCN-Daily station USC00043161, FT Bragg 5 N (temperature correction station)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND:USC00043161/detail",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-2",
+          "title": "Wikipedia — Fort Bragg, California (NOAA 1991–2020 normals table, extremes 1895–present)",
+          "publisher": "NOAA",
+          "url": "https://en.wikipedia.org/wiki/Fort_Bragg,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Station FT Bragg 5 N, north of the city: August normal maximum 18.4 °C, January normal minimum 4.6 °C, annual precipitation about 1,097 mm; freezing temperatures on 11.6 days a year.",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-3",
+          "title": "Wikipedia — Ukiah, California (NOAA 1991–2020 normals table)",
+          "publisher": "NOAA",
+          "url": "https://en.wikipedia.org/wiki/Ukiah,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "July normal maximum 32.8 °C.",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-4",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Northern California",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from the map image: headland coast near Mendocino shaded 10a, with 9b a short way inland.",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-5",
+          "title": "USDA NRCS — Official Series Description, Heeser (search result)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HEESER.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-6",
+          "title": "USDA NRCS — Official Series Description, Blacklock (search result)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BLACKLOCK.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-7",
+          "title": "Limm, Simonin and Dawson — Foliar uptake of fog in the coast redwood ecosystem (USDA Forest Service PSW-GTR-238)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.fs.usda.gov/psw/publications/documents/psw_gtr238/psw_gtr238_273.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-8",
+          "title": "EPA — What Climate Change Means for California (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-9",
+          "title": "Wikipedia — Mendocino, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mendocino,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-10",
+          "title": "Wikipedia — California Current (upwelling and coastal fog)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/California_Current",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-11",
+          "title": "Wikipedia — Jug Handle State Natural Reserve",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Jug_Handle_State_Natural_Reserve",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-12",
+          "title": "Wikipedia — Mendocino Headlands State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mendocino_Headlands_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-13",
+          "title": "Wikipedia — Van Damme State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Van_Damme_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-14",
+          "title": "Wikipedia — Mendocino Complex Fire",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mendocino_Complex_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-15",
+          "title": "UC Berkeley News — summer fog decline in the redwood region (2010, search result)",
+          "publisher": "ACADEMIC",
+          "url": "https://news.berkeley.edu/2010/02/16/fog_redwoods/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-16",
+          "title": "California Geological Survey — new tsunami hazard maps for Del Norte and Mendocino counties (2021, search result)",
+          "publisher": "OTHER",
+          "url": "https://www.conservation.ca.gov/index/Pages/News/CGS-Issues-New-Tsunami-Maps-North-Coast.aspx",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-17",
+          "title": "Wikipedia — Comptche, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Comptche,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-18",
+          "title": "Wikipedia — Caspar, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Caspar,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-19",
+          "title": "Wikipedia — Little River, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Little_River,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-20",
+          "title": "Wikipedia — Albion, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Albion,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-21",
+          "title": "Wikipedia — Russian Gulch State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Russian_Gulch_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-22",
+          "title": "Wikipedia — Point Cabrillo Light",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Point_Cabrillo_Light",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-23",
+          "title": "Wikipedia — Mendocino Coast Botanical Gardens",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mendocino_Coast_Botanical_Gardens",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-24",
+          "title": "Wikipedia — Mendocino and Headlands Historic District",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mendocino_and_Headlands_Historic_District",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-25",
+          "title": "Wikipedia — Mendocino Woodlands State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mendocino_Woodlands_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-26",
+          "title": "Plantmaps — Mendocino, California climate data (2023 zone 10a, search result)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/california/mendocino/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-27",
+          "title": "Mendocino Voice — smoky air comes to Mendocino (August 2020, search result)",
+          "publisher": "OTHER",
+          "url": "https://mendovoice.com/2020/08/smokey-air-comes-to-mendocino-as-wildfires-rage-across-northern-california/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-28",
+          "title": "Mendocino Voice — wildfires have drastically increased air pollution in Mendocino County (September 2020, search result)",
+          "publisher": "OTHER",
+          "url": "https://mendovoice.com/2020/09/wildfires-have-drastically-increased-air-pollution-in-mendocino-co-how-will-it-impact-health/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-29",
+          "title": "Reuters via Lincoln Daily News — Highway 1 closed in four places in Mendocino County (January 2023, search result)",
+          "publisher": "OTHER",
+          "url": "https://archives.lincolndailynews.com/2023/Jan/06/NEWS/news_h.shtml",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-30",
+          "title": "Mendocino Voice — storm outages to more than 4,400 customers in Mendocino County (January 2023, search result)",
+          "publisher": "OTHER",
+          "url": "https://mendovoice.com/2023/01/approaching-storm-brings-outages-to-more-than-4400-customers-in-mendocino-county-flooding-and-high-surf-in-the-forecast/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-31",
+          "title": "UC Master Gardeners of San Mateo and San Francisco — tomatoes for our coastal climate (search result)",
+          "publisher": "OTHER",
+          "url": "https://ucanr.edu/blog/uc-master-gardeners-san-mateo-san-francisco-counties/article/tomatoes-our-coastal-climate",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-32",
+          "title": "UC Master Gardeners of San Mateo and San Francisco — cool coastal summers (Maggie Mah, 2020, search result)",
+          "publisher": "OTHER",
+          "url": "https://ucanr.edu/node/106037",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-33",
+          "title": "Word of Mouth Mendo — hoop houses on the coast (2022, search result)",
+          "publisher": "OTHER",
+          "url": "https://word-of-mouth-mendo.squarespace.com/word-of-mouth-stories/hoop-houses",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-34",
+          "title": "The Mendocino Beacon — rhododendrons take center stage the first weekend in May (2024, search result)",
+          "publisher": "OTHER",
+          "url": "https://www.pressreader.com/usa/the-mendocino-beacon/20240425/281513641215838",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-35",
+          "title": "Mendocino Music Festival — 2025 and 2026 seasons in July (search result)",
+          "publisher": "OTHER",
+          "url": "https://mendovoice.com/2026/07/mendocino-music-festival-fetes-40-years-of-welcoming-musicians-concertgoers/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mendocino-ca-src-cite-36",
+          "title": "Wikimedia Commons — File:Mendocino California.jpg (CC BY 2.0, Jef Poskanzer)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Mendocino_California.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "mendocino-ca-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "mendocino-ca-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census",
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "mendocino-ca-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "mendocino-ca-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "mendocino-ca-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "mendocino-ca-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "mendocino-ca-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "mendocino-ca-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-daymet-v4r1",
+            "mendocino-ca-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "mendocino-ca-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census",
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mendocino-ca-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census",
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mendocino-ca-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census",
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mendocino-ca-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census",
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mendocino-ca-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census",
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mendocino-ca-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census",
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mendocino-ca-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census",
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mendocino-ca-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census",
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mendocino-ca-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census",
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mendocino-ca-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census",
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mendocino-ca-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census",
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mendocino-ca-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census",
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mendocino-ca-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census",
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mendocino-ca-claim-deep-cold-water-summer-fog",
+          "fieldPaths": [
+            "deepSections.cold-water-summer-fog"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census",
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "mendocino-ca-claim-deep-fog-in-the-redwoods",
+          "fieldPaths": [
+            "deepSections.fog-in-the-redwoods"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census",
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "mendocino-ca-claim-deep-terraces-and-pygmy-forest",
+          "fieldPaths": [
+            "deepSections.terraces-and-pygmy-forest"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census",
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "mendocino-ca-claim-deep-water-on-the-headland",
+          "fieldPaths": [
+            "deepSections.water-on-the-headland"
+          ],
+          "sourceIds": [
+            "mendocino-ca-src-gnis-or-census",
+            "mendocino-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "mentone-al",
       "reviewedOn": "2026-08-10",
       "status": "verified",
@@ -78356,6 +79790,689 @@
           "method": "editorial-synthesis",
           "verification": "primary-only",
           "checkedOn": "2026-08-10"
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "mount-magazine-ar",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "mount-magazine-ar-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=35.1670 lon=-93.6447 placeId=mount-magazine-ar",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "mount-magazine-ar-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for mount-magazine-ar",
+          "geography": "point"
+        },
+        {
+          "id": "mount-magazine-ar-src-gnis-or-census",
+          "title": "U.S. place identity — Logan County, near Havana and Paris, Arkansas",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Mount Magazine · Arkansas · 35.1670,-93.6447",
+          "geography": "municipality"
+        },
+        {
+          "id": "mount-magazine-ar-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "SSURGO context near 35.1670,-93.6447",
+          "geography": "point"
+        },
+        {
+          "id": "mount-magazine-ar-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "Arkansas National Risk Index context for mount-magazine-ar",
+          "geography": "county"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record; grid only, not station-checked)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Blue Mountain Dam, AR (USC00030798), monthly normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00030798&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL&includeStationName=true&includeStationLocation=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Station at an elevation of about 130 m, about 6 km south of the summit; annual precipitation normal about 1,260 mm, annual snowfall normal about 5 cm.",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-2",
+          "title": "NWS Little Rock — January 2020 significant events (10 January tornadoes; 22–23 January ice storm)",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/source/lzk/annual/2020event1.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-3",
+          "title": "USDA Forest Service — Mount Magazine wildflower viewing area",
+          "publisher": "USDA",
+          "url": "https://www.fs.usda.gov/wildflowers/regions/southern/MountMagazine/index.shtml",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-4",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Arkansas",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/AR300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "The mountaintop shows as a light-green zone 7b patch, ringed by zone 8a in the valleys. The grid’s coldest night of an average year, about −15.5 °C, sits at the 7a/7b boundary (−15 °C), so the summit is a marginal 7b.",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-5",
+          "title": "EPA — What Climate Change Means for Arkansas (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ar.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-6",
+          "title": "USDA Forest Service — Ozark-St. Francis National Forests, fire",
+          "publisher": "USDA",
+          "url": "https://www.fs.usda.gov/r08/ozark-stfrancis/fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-7",
+          "title": "U.S. Fish and Wildlife Service — Magazine Mountain shagreen delisted (May 2013)",
+          "publisher": "OTHER",
+          "url": "https://www.fws.gov/press-release/2013-05/us-fish-and-wildlife-service-delists-magazine-mountain-shagreen",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-8",
+          "title": "Wikipedia — Mount Magazine (geology, climate, etymology)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Magazine",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-9",
+          "title": "Wikipedia — Mount Magazine State Park (history and facilities)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Magazine_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-10",
+          "title": "USDA NRCS — Official soil series description, Hector series (read in search results)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/Hector.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-11",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Blue Mountain Dam, AR, annual normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00030798&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-12",
+          "title": "USDA Forest Service — FY26 Mt. Magazine planned burns map (burn block acres)",
+          "publisher": "USDA",
+          "url": "https://www.fs.usda.gov/media/261952",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Lists a “Mount Magazine” burn block of 1,890 acres, about 765 ha.",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-13",
+          "title": "Wikipedia — Blue Mountain Lake (Arkansas)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Blue_Mountain_Lake_(Arkansas)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-14",
+          "title": "Wikipedia — Quercus acerifolia (maple-leaf oak)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Quercus_acerifolia",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-15",
+          "title": "Wikipedia — Paris, Arkansas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Paris,_Arkansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-16",
+          "title": "Wikipedia — Booneville, Arkansas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Booneville,_Arkansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-17",
+          "title": "Wikipedia — Magazine, Arkansas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Magazine,_Arkansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-18",
+          "title": "Wikipedia — Havana, Arkansas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Havana,_Arkansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-19",
+          "title": "Wikipedia — Logan County, Arkansas (2020 census housing)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Logan_County,_Arkansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-20",
+          "title": "Arkansas State Parks — Mount Magazine history: mountaintop settlers (read in search results)",
+          "publisher": "OTHER",
+          "url": "https://arkansasstateparks.com/parks/mount-magazine-state-park/history/mountaintop-settlers",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-21",
+          "title": "Arkansas State Parks — Mount Magazine hang gliding (read in search results)",
+          "publisher": "OTHER",
+          "url": "https://www.arkansasstateparks.com/parks/mount-magazine-state-park/things-to-do/hang-gliding",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-22",
+          "title": "Arkansas State Parks — Signal Hill Trail; 2026 park brochure gives 1.4 miles (read in search results)",
+          "publisher": "OTHER",
+          "url": "https://www.arkansas.com/state-parks/explore/trails/signal-hill-trail",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-23",
+          "title": "Federal Register — 2013 final rule removing the Magazine Mountain shagreen (read in search results; 1989 listing)",
+          "publisher": "OTHER",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2013-05-15/pdf/2013-11541.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-24",
+          "title": "University of Arkansas Cooperative Extension — fruit trees (read in search results)",
+          "publisher": "OTHER",
+          "url": "https://uaex.uada.edu/yard-garden/fruits-nuts/fruit-trees.aspx",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-25",
+          "title": "University of Arkansas Cooperative Extension — berries (read in search results)",
+          "publisher": "OTHER",
+          "url": "https://uaex.uada.edu/yard-garden/fruits-nuts/berries.aspx",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-26",
+          "title": "University of Arkansas Cooperative Extension — FSA6105 blackberries, home garden (read in search results)",
+          "publisher": "OTHER",
+          "url": "https://www.uaex.uada.edu/publications/PDF/FSA-6105.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-27",
+          "title": "University of Arkansas Cooperative Extension — FSA6104 blueberries, home garden (read in search results)",
+          "publisher": "OTHER",
+          "url": "https://www.uaex.uada.edu/publications/PDF/FSA-6104.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "mount-magazine-ar-src-cite-28",
+          "title": "Wikimedia Commons — Overlooking Blue Mountain Lake from Mount Magazine.jpg (CC BY-SA 4.0, Jason Ronza)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Overlooking_Blue_Mountain_Lake_from_Mount_Magazine.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "mount-magazine-ar-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "mount-magazine-ar-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census",
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "mount-magazine-ar-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "mount-magazine-ar-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "mount-magazine-ar-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "mount-magazine-ar-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "mount-magazine-ar-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "mount-magazine-ar-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-daymet-v4r1",
+            "mount-magazine-ar-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "mount-magazine-ar-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census",
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-magazine-ar-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census",
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-magazine-ar-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census",
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-magazine-ar-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census",
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-magazine-ar-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census",
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-magazine-ar-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census",
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-magazine-ar-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census",
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-magazine-ar-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census",
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-magazine-ar-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census",
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-magazine-ar-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census",
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-magazine-ar-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census",
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-magazine-ar-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census",
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-magazine-ar-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census",
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-magazine-ar-claim-deep-a-mountain-made-by-erosion",
+          "fieldPaths": [
+            "deepSections.a-mountain-made-by-erosion"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census",
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "mount-magazine-ar-claim-deep-cooler-days-similar-nights",
+          "fieldPaths": [
+            "deepSections.cooler-days-similar-nights"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census",
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "mount-magazine-ar-claim-deep-species-of-one-mountain",
+          "fieldPaths": [
+            "deepSections.species-of-one-mountain"
+          ],
+          "sourceIds": [
+            "mount-magazine-ar-src-gnis-or-census",
+            "mount-magazine-ar-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -92865,6 +94982,631 @@
           "verification": "primary-only",
           "checkedOn": "2026-08-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "pine-barrens-nj",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "pine-barrens-nj-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=39.8175 lon=-74.5350 placeId=pine-barrens-nj",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "pine-barrens-nj-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for pine-barrens-nj",
+          "geography": "point"
+        },
+        {
+          "id": "pine-barrens-nj-src-gnis-or-census",
+          "title": "U.S. place identity — Woodland Township, New Jersey",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Pine Barrens (Chatsworth) · New Jersey · 39.8175,-74.5350",
+          "geography": "municipality"
+        },
+        {
+          "id": "pine-barrens-nj-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "SSURGO context near 39.8175,-74.5350",
+          "geography": "point"
+        },
+        {
+          "id": "pine-barrens-nj-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "New Jersey National Risk Index context for pine-barrens-nj",
+          "geography": "county"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record; grid only, no station check)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-1",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, New Jersey",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/NJ300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-2",
+          "title": "US EPA — What Climate Change Means for New Jersey (EPA 430-F-16-032, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nj.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-3",
+          "title": "USDA Forest Service — Pine Barrens potential natural vegetation group model (R7PIBA)",
+          "publisher": "USDA",
+          "url": "https://www.fs.usda.gov/database/feis/pdfs/PNVGs/Northeast/R7PIBA.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Fire intervals and the pine plains; frost pockets as an associated pine barrens type.",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-4",
+          "title": "USDA NRCS — Official Series Description, Lakewood series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LAKEWOOD.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from search results; the soilseries host is not reachable from this session.",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-5",
+          "title": "Wikipedia — Pine Barrens (New Jersey) (climate, ecology, history)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Climate section cites Heavener, Microclimate of the New Jersey Pine Barrens (NOAA, 2011): nights commonly 6–8 °F (about 3–4 °C) colder, up to 10 °F (about 6 °C).",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-6",
+          "title": "Wikipedia — Chatsworth, New Jersey",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chatsworth,_New_Jersey",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-7",
+          "title": "Wikipedia — Woodland Township, New Jersey",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Woodland_Township,_New_Jersey",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-8",
+          "title": "Wikipedia — Apple Pie Hill",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Apple_Pie_Hill",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-9",
+          "title": "Wikipedia — Brendan T. Byrne State Forest",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Brendan_T._Byrne_State_Forest",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-10",
+          "title": "Wikipedia — Wharton State Forest",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wharton_State_Forest",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-11",
+          "title": "Wikipedia — Batona Trail",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Batona_Trail",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-12",
+          "title": "Wikipedia — Elizabeth Coleman White",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Elizabeth_Coleman_White",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-13",
+          "title": "Wikipedia — Indian Mills, New Jersey (Brotherton)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Indian_Mills,_New_Jersey",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-14",
+          "title": "National Park Service — New Jersey Pinelands National Reserve",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/pine/index.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-15",
+          "title": "Wikimedia Commons — Chatsworth Lake at Sunrise.jpg (CC BY-SA 2.0, Daniel D’Auria)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Chatsworth_Lake_at_Sunrise.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-16",
+          "title": "Wikipedia — Tabernacle Township, New Jersey",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tabernacle_Township,_New_Jersey",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-17",
+          "title": "New Jersey Pinelands Commission — Pinelands Fire Facts",
+          "publisher": "OTHER",
+          "url": "https://www.nj.gov/pinelands/infor/educational/curriculum/pinecur/pff.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "1963 fires: 183,000 acres (about 74,000 ha), 186 homes, seven deaths; read from search results.",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-18",
+          "title": "Rutgers Office of the New Jersey State Climatologist — NJ Climate Overview",
+          "publisher": "OTHER",
+          "url": "https://climate.rutgers.edu/stateclim_v1/njclimoverview.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from search results.",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-19",
+          "title": "Rutgers NJAES — Fact Sheet FS626 (soil pH for vegetables)",
+          "publisher": "OTHER",
+          "url": "https://njaes.rutgers.edu/FS626/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from search results.",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-20",
+          "title": "Rutgers NJAES — Commercial Vegetable Production Recommendations, soil and nutrient management",
+          "publisher": "OTHER",
+          "url": "https://njaes.rutgers.edu/pubs/commercial-veg-rec/soil-nutrient-management.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from search results.",
+          "geography": "region"
+        },
+        {
+          "id": "pine-barrens-nj-src-cite-21",
+          "title": "New Jersey Pinelands Commission — Pinelands-friendly yards",
+          "publisher": "OTHER",
+          "url": "https://www.nj.gov/pinelands/infor/yard",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from search results.",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "pine-barrens-nj-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "pine-barrens-nj-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census",
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "pine-barrens-nj-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "pine-barrens-nj-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "pine-barrens-nj-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "pine-barrens-nj-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "pine-barrens-nj-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "pine-barrens-nj-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-daymet-v4r1",
+            "pine-barrens-nj-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "pine-barrens-nj-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census",
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "pine-barrens-nj-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census",
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "pine-barrens-nj-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census",
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "pine-barrens-nj-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census",
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "pine-barrens-nj-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census",
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "pine-barrens-nj-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census",
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "pine-barrens-nj-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census",
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "pine-barrens-nj-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census",
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "pine-barrens-nj-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census",
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "pine-barrens-nj-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census",
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "pine-barrens-nj-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census",
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "pine-barrens-nj-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census",
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "pine-barrens-nj-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census",
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "pine-barrens-nj-claim-deep-why-the-sand-runs-cold",
+          "fieldPaths": [
+            "deepSections.why-the-sand-runs-cold"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census",
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "pine-barrens-nj-claim-deep-a-forest-built-for-fire",
+          "fieldPaths": [
+            "deepSections.a-forest-built-for-fire"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census",
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "pine-barrens-nj-claim-deep-bogs-berries-and-the-aquifer",
+          "fieldPaths": [
+            "deepSections.bogs-berries-and-the-aquifer"
+          ],
+          "sourceIds": [
+            "pine-barrens-nj-src-gnis-or-census",
+            "pine-barrens-nj-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
