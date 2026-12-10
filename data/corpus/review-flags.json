@@ -522,6 +522,31 @@
    "place": "sequim-wa",
    "on": "2026-12-10",
    "decision": "Elevation 51 m (GNIS) instead of 55 m."
+  },
+  {
+   "place": "flagstaff-az",
+   "on": "2026-12-10",
+   "decision": "Elevation 2,079 m (GNIS via the Wikipedia infobox) instead of 2,106 m; Köppen Dsb (the 0 °C rule in src/lib/koppen.ts; January mean about −0.3 °C); confidence moderate to match the station review; hero replaced by a CC0 Commons photo whose description names Flagstaff. The climate anchor keeps its 2,106 m sampling elevation (internal; no climate value depends on it)."
+  },
+  {
+   "place": "santa-fe-nm",
+   "on": "2026-12-10",
+   "decision": "Elevation stays 2,133 m: the Wikipedia infobox (GNIS) and the climate table give 6,998 ft; the 7,199 ft figure on the same page is a different point. Zone 6b kept and the profile now says the coldest average night sits on the 6b/7a line, with the USDA ZIP-code lookup for an address."
+  },
+  {
+   "place": "silver-city-nm",
+   "on": "2026-12-10",
+   "decision": "Elevation stays 1,804 m (GNIS). Zone 7b kept as the safer planting guide; the profile now says the town is near the 8a edge and the grid's coldest average night is in the 8a range. Köppen BSk kept (the grid sits just under the dry threshold)."
+  },
+  {
+   "place": "ashland-or",
+   "on": "2026-12-10",
+   "decision": "Zone 8a kept (USDA map reading plus Plantmaps); the profile now says the town is near the 8a/8b line at the map's scale and points to the USDA ZIP-code lookup."
+  },
+  {
+   "place": "hood-river-or",
+   "on": "2026-12-10",
+   "decision": "Elevation stays 85 m (GNIS 279 ft). The up-valley 7b reading is stated as the editor's reading of the map colours, not a lookup."
   }
  ]
 }

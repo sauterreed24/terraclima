@@ -11,7 +11,7 @@
   "lat": 35.1983,
   "lon": -111.6513,
   "elevationM": 2079,
-  "reliefContext": "Flagstaff lies at an elevation of 2,079 m near the southwestern edge of the Colorado Plateau, inside the San Francisco volcanic field and beside Mount Elden, a dacite lava dome. Humphreys Peak, Arizona’s highest point, rises to an elevation of 3,851 m about 17 km north of downtown, some 1,770 m above the town. The Rio de Flag crosses the city but flows only after rain or snowmelt.",
+  "reliefContext": "Flagstaff lies at an elevation of 2,079 m near the southwestern edge of the Colorado Plateau, inside the San Francisco volcanic field, with Mount Elden, a dacite lava dome, rising on the city’s northeast side. Humphreys Peak, Arizona’s highest point, rises to an elevation of 3,852 m about 17 km north of downtown, some 1,770 m above the town. The Rio de Flag crosses the city but flows only after rain or snowmelt.",
   "biome": "Southwestern ponderosa pine forest, with Gambel oak at lower elevations, part of the largest contiguous ponderosa pine forest in the continental United States; mixed conifer, subalpine spruce–fir and Arizona’s only alpine tundra lie above on the San Francisco Peaks",
   "koppen": "Dsb",
   "archetypes": [
@@ -25,8 +25,8 @@
    "orographic-lift"
   ],
   "summaryShort": "A university and observatory town at an elevation of 2,079 m in ponderosa forest below the San Francisco Peaks, with snowy winters, monsoon thunderstorms and cool summer nights.",
-  "summaryImmersive": "Ponderosa pines crowd to the edge of the old railroad town, and the San Francisco Peaks fill the northern sky, holding snow while the deserts below are hot. Height does the work. At an elevation of 2,079 m, July afternoons average about 29 °C, roughly 13 °C below Phoenix Sky Harbor’s normal, and nights fall to about 11 °C. About 520 mm of rain and melted snow arrives in two seasons: Pacific storms from November into April, and monsoon thunderstorms in July and August, the wettest months. The Pulliam Airport station averages about 229 cm of snowfall a year, though the snow comes in bursts and rarely lasts into spring. Lowell Observatory sits on Mars Hill above downtown, and the city keeps its skies dark by ordinance. The price of the cool pines is fire: large wildfires in 2010, 2019 and 2022 burned the slopes above town, and floods and debris flows followed.",
-  "whyDistinct": "Altitude is the main mechanism. Flagstaff sits about 1,750 m above Phoenix, so air reaching it is far cooler, and the thin, dry air loses heat fast at night, giving a summer day–night swing of about 18 °C. The plateau also catches two moisture streams: Pacific storms in winter and monsoon moisture from Mexico in July and August, when thunderstorms form over the San Francisco Peaks. On the Peaks, precipitation rises with height, from about 460–660 mm a year in the ponderosa zone to about 890–1,020 mm in the alpine tundra; how much the mountain adds to the town’s own total has not been measured, so that role is inferred from terrain.",
+  "summaryImmersive": "Ponderosa pines crowd to the edge of the old railroad town, and the San Francisco Peaks fill the northern sky; the Diné call them Dook’o’oosłííd, “the summit that never melts”. Height does the work. At an elevation of 2,079 m, July afternoons average about 29 °C, roughly 13 °C below Phoenix Sky Harbor’s normal, and nights fall to about 11 °C. About 520 mm of rain and melted snow arrives in two seasons: Pacific storms from November into April, and monsoon thunderstorms in July and August, the wettest months. The Pulliam Airport station averages about 229 cm of snowfall a year, though the snow comes in bursts and rarely lasts into spring. Lowell Observatory stands on Mars Hill, and the city keeps its skies dark by ordinance. The price of the cool pines is fire: large wildfires in 2010, 2019 and 2022 burned the slopes above town, and floods and debris flows followed.",
+  "whyDistinct": "Altitude is the main mechanism. Flagstaff sits about 1,750 m above Phoenix, so air reaching it is far cooler, and the thin, dry air loses heat fast at night, giving a summer day–night swing of about 18 °C. The plateau also catches two moisture streams: Pacific storms in winter and monsoon moisture from Mexico in July and August, when thunderstorms can build first over the San Francisco Peaks. On the Peaks, precipitation rises with height, from about 460–660 mm a year in the ponderosa zone to about 890–1,020 mm in the alpine tundra; how much the mountain adds to the town’s own total has not been measured, so that role is inferred from terrain.",
   "climate": {
    "tempHighC": [
     7.8,
@@ -121,14 +121,14 @@
    "diurnalWinterC": 16
   },
   "soil": {
-   "texture": "Clay and clay loam mixed with volcanic cinders and basalt, over limestone and sandstone in places; detailed series not confirmed from a soil survey",
+   "texture": "Clay-rich soils mixed with abundant volcanic cinders, over limestone and basalt; soil series not confirmed from a soil survey",
    "drainage": "moderate",
    "phRange": [
     6.5,
     7.8
    ],
    "waterHolding": "moderate",
-   "notes": "A Flagstaff gardening column describes local soil as abundant clay that hardens when dry, with limestone, sandstone and volcanic debris; it recommends organic matter, and cinders also aerate. Coconino County Master Gardeners say soils here tip from neutral toward alkaline. No published pH range for Flagstaff was found, so the range given is an editor’s estimate; the University of Arizona Extension help desk tests soil pH."
+   "notes": "Coconino County Master Gardeners describe Flagstaff clay that hardens when dry, volcanic cinders nearly everywhere that loosen it when mixed in, and organic matter as the usual amendment; they add that local soils tip from neutral toward alkaline. No published pH range for Flagstaff was found, so the range given is an editor’s estimate."
   },
   "growability": {
    "score": 48,
@@ -136,32 +136,32 @@
    "growsWell": [
     "Peas, broccoli, kale, cabbage and spinach, which tolerate Flagstaff’s frosts",
     "Carrots, radishes and scallions",
-    "Late-blooming apples such as Rome Beauty, and pears",
+    "Apples and pears, which bloom later than other fruit trees and give more reliable crops",
     "Drought-tolerant native plants of the kind shown at the Arboretum at Flagstaff"
    ],
    "tricky": [
     "Tomatoes, melons and cucumbers, whose ripening is slowed by the large day–night temperature swing",
-    "Cherries, plums and apricots, which bloom early and lose blossoms to late frost",
+    "Early-blooming fruit trees, whose blossoms are often lost to late spring freezes",
     "Tender starts set out before mid-June, since frost can come in any month"
    ],
-   "orchard": "University of Arizona Extension notes that cooler places such as Flagstaff often lose their fruit crop to a late spring freeze, when blossoms die below about −4 °C. Apples and pears bloom later and tolerate cold better than stone fruit; above an elevation of about 1,830 m the extension advises varieties needing more than 1,000 chilling hours, and late bloomers such as Rome Beauty.",
+   "orchard": "University of Arizona Extension notes that cooler places such as Flagstaff often lose their fruit crop to a late spring freeze, with damage usually at about −2 °C or lower. Apples and pears bloom later and withstand slightly lower temperatures, so they crop more reliably; above an elevation of about 1,830 m the extension advises varieties needing more than 1,000 chilling hours.",
    "homeGarden": "The 2023 USDA map shades Flagstaff mostly zone 6a, with a patch of 5b on the city’s west side. The Arboretum at Flagstaff treats mid-June to mid-September as the frost-free gardening season, shorter than the roughly 128 frost-free days in the atlas grid, and frost can come in any month, so cool crops are the reliable core and tender plants need covers on cold nights."
   },
   "risks": {
    "wildfire": {
     "level": "high",
     "trend": "worsening",
-    "note": "The Schultz Fire burned about 6,100 ha on the Peaks northeast of town in 2010, and the Tunnel Fire about 10,700 ha north of the city in April 2022, destroying 30 homes; EPA expects Arizona wildfires to grow more frequent and severe."
+    "note": "The Schultz Fire burned about 6,100 ha on the Peaks northeast of town in 2010, and the Tunnel Fire, which broke out in April 2022, burned about 10,700 ha north of the city and destroyed 30 homes; EPA expects Arizona wildfires to grow more frequent and severe."
    },
    "flood": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "Monsoon rain on the Schultz burn scar on 20 July 2010 sent floods and debris flows into Timberline, Doney Park and neighbouring communities, flooding the interiors of dozens of homes and killing one person; in 2021 the Museum Fire scar above the city threatened up to 400 homes and businesses."
+    "note": "Monsoon rain on the Schultz burn scar on 20 July 2010 sent floods and debris flows into Timberline, Doney Park and neighbouring communities, flooding the interiors of dozens of homes and killing one person; on 17 August 2021 storms over the Museum Fire scar flooded at least 24 homes in the Mount Elden Estates and Sunnyside areas."
    },
    "drought": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "A USGS researcher dated an Early-21st-Century Drought here from 1996, with below-average rain in every season but summer; the longest dry spell of an average year lasts about 55 days, and EPA expects Arizona’s droughts to become more severe."
+    "note": "Since 1996 Flagstaff has been in its driest period, called the Early-21st-Century Drought, with below-average rain in every season but summer; the longest dry spell of an average year lasts about 55 days, and EPA expects Arizona’s droughts to become more severe."
    },
    "extremeHeat": {
     "level": "low",
@@ -181,12 +181,12 @@
    "storm": {
     "level": "moderate",
     "trend": "stable",
-    "note": "Thunderstorms occur almost daily in July and August, and lightning started the 2010 Eagle Rock Fire west of town; winter storms can be heavy, as on 21 February 2019, when about 91 cm of snow fell at the airport in one day."
+    "note": "Thunderstorms occur almost daily in July and August, and lightning started the 2010 Eagle Rock Fire west of town; winter storms can be heavy, as on 21 February 2019, when Flagstaff set its daily snowfall record of about 91 cm."
    },
    "landslide": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "Post-fire debris flows are the slope hazard: after the Schultz Fire a spotter estimated flows about 0.6 m deep through Timberline in July 2010, and the Museum Fire scar produced damaging debris flows again in the 2021 monsoon."
+    "note": "Post-fire debris flows are the slope hazard: after the Schultz Fire a spotter estimated debris flows about 0.6 m deep in many places around Timberline in July 2010, and the Museum Fire scar produced damaging debris flows again in the 2021 monsoon."
    },
    "coastal": {
     "level": "very-low",
@@ -205,7 +205,7 @@
    {
     "placeId": "sedona-az",
     "label": "Sedona, AZ",
-    "note": "About 38 km south-southwest and some 700 m lower, below the Mogollon Rim: the atlas record gives July afternoons near 36 °C, about 58 days a year above 35 °C and about 234 frost-free days, against about 29 °C, almost none and 128 days in Flagstaff."
+    "note": "About 38 km south-southwest and some 700 m lower: the atlas record gives July afternoons near 36 °C, about 58 days a year above 35 °C and about 234 frost-free days, against about 29 °C, almost none and 128 days in Flagstaff."
    },
    {
     "placeId": "phantom-ranch-az",
@@ -277,13 +277,13 @@
     "name": "Kachina Village",
     "role": "village",
     "population": "2,502 (2020)",
-    "note": "A forest community about 12 km south-southwest of downtown, chiefly a bedroom community for Flagstaff."
+    "note": "Census-designated place about 12 km south-southwest of downtown, chiefly a bedroom community for Flagstaff."
    },
    {
     "name": "Fort Valley",
     "role": "village",
     "population": "1,682 (2020)",
-    "note": "Census-designated place on Flagstaff’s northwestern border, on the road toward the San Francisco Peaks."
+    "note": "Census-designated place on the border with the city of Flagstaff, to the north-northwest."
    },
    {
     "name": "Munds Park",
@@ -297,7 +297,7 @@
     "label": "Visit Lowell Observatory on Mars Hill",
     "kind": "stargazing",
     "season": "year-round",
-    "note": "Founded in 1894; Pluto was found here in 1930, and the 24-inch Clark refractor, built in 1896, is still used for public observing."
+    "note": "Founded in 1894; Pluto was found here in 1930, and the 24-inch Clark refractor, built in 1896, is now used for public education."
    },
    {
     "label": "Walk among the cliff dwellings of Walnut Canyon",
@@ -344,9 +344,9 @@
   ]
  },
  "experience": {
-  "feel": "Thin, dry, pine-scented air at an elevation of 2,079 m. July afternoons reach about 29 °C and nights fall to about 11 °C, a day–night swing of about 18 °C, and January nights drop to about −8 °C, cold the deserts below rarely know.",
+  "feel": "Thin, dry, pine-scented air at an elevation of 2,079 m. July afternoons reach about 29 °C and nights fall to about 11 °C, a day–night swing of about 18 °C and January nights drop to about −8 °C.",
   "seasons": {
-   "winter": "Afternoons near 8 °C and nights near −7 °C from December to February, with snow on the ground on about 84 days a year. The Pulliam Airport station’s 1991–2020 normal snowfall is about 229 cm, and on 21 February 2019 about 91 cm fell there in one day.",
+   "winter": "Afternoons near 8 °C and nights near −7 °C from December to February, with snow on the ground on about 84 days a year. The Pulliam Airport station’s 1991–2020 normal snowfall is about 229 cm, and on 21 February 2019 Flagstaff set its daily record, about 91 cm.",
    "spring": "Afternoons climb from about 12 °C in March to 21 °C in May while nights rise from about −4 °C to 2 °C. May and June are the dry season before the monsoon; June averages only about 10 mm, and snow can return in May.",
    "summer": "Afternoons near 28 °C and nights near 10 °C. After the dry June, monsoon thunderstorms arrive in July and occur almost daily through August, the two wettest months at about 80 mm each, then the air cools quickly after dark.",
    "autumn": "Afternoons ease from about 24 °C in September to 12 °C in November, and nights fall from about 7 °C to −4 °C. Leaves turn from late September through October, and freezing nights return toward the end of September."
@@ -455,12 +455,6 @@
     "url": "https://en.wikipedia.org/wiki/Phoenix,_Arizona"
    },
    {
-    "label": "Duke Nicholas Institute — Flagstaff Watershed Protection Project case study",
-    "kind": "academic",
-    "note": "Read as a search result.",
-    "url": "https://nicholasinstitute.duke.edu/project/nature-based-solutions-roadmap/case-study/flagstaff-watershed-protection-project-federal"
-   },
-   {
     "label": "Arizona Geological Survey — Post-fire flooding and debris flow impacts, Museum Fire burn scar",
     "kind": "other",
     "note": "Read as a search result.",
@@ -471,6 +465,97 @@
     "kind": "academic",
     "note": "Read as a search result.",
     "url": "https://cales.arizona.edu/yavapai/anr/hort/byg/archive/freezedamageinfruitcrops2016.html"
+   },
+   {
+    "label": "Wikipedia — Humphreys Peak (elevation, coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Humphreys_Peak"
+   },
+   {
+    "label": "Wikipedia — Mount Elden",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Elden"
+   },
+   {
+    "label": "NWS Flagstaff — Flagstaff flooding, 17 August 2021",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/fgz/FlagstaffAugust2021"
+   },
+   {
+    "label": "Wikipedia — Doney Park, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Doney_Park,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Williams, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Williams,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Kachina Village, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kachina_Village,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Fort Valley, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Valley,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Munds Park, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Munds_Park,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Sedona, Arizona (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sedona,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Phantom Ranch (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Phantom_Ranch"
+   },
+   {
+    "label": "Duke Nicholas Institute — Flagstaff Watershed Protection Project case study (PDF)",
+    "kind": "academic",
+    "url": "https://nicholasinstitute.duke.edu/sites/default/files/projects/nbs-roadmap/case-studies/CAR13246.pdf",
+    "note": "Read as a search result."
+   },
+   {
+    "label": "University of Arizona Extension — Fruit tree chilling requirements",
+    "kind": "academic",
+    "url": "https://www.extension.arizona.edu/sites/default/files/2024-10/FruitTreeChillingRequirements.pdf",
+    "note": "Read as a search result."
+   },
+   {
+    "label": "The Arboretum at Flagstaff — Tips for growing warm season crops",
+    "kind": "other",
+    "url": "https://thearb.org/tips-for-growing-warm-season-crops/",
+    "note": "Read as a search result."
+   },
+   {
+    "label": "Flagstaff Business News — Protecting your garden from spring frosts",
+    "kind": "other",
+    "url": "https://www.flagstaffbusinessnews.com/protecting-your-garden-from-spring-frosts/",
+    "note": "Read as a search result."
+   },
+   {
+    "label": "Coconino Master Gardener Association — Gardening column, June 2011",
+    "kind": "other",
+    "url": "https://coconinomgassociation.blogspot.com/2011/06/gardening-excetera-column-62511.html",
+    "note": "Read as a search result."
+   },
+   {
+    "label": "High Country Gardener (Coconino Master Gardener) — Manufacturing soil, February 2009",
+    "kind": "other",
+    "url": "https://highcountrygardener.blogspot.com/2009/02/gardening-101-manufacturing-soil-rev.html",
+    "note": "Read as a search result."
+   },
+   {
+    "label": "Wikimedia Commons — Flagstaff with San Fransisco Peaks.jpg (CC0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Flagstaff_with_San_Fransisco_Peaks.jpg"
    }
   ],
   "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the grid cell lies at an elevation of 2,111 m against the town’s published 2,079 m, and the station mapping is still a reviewed exception, so confidence is moderate. Snowfall, records and the Phoenix comparison are station figures (Flagstaff Pulliam Airport, about 6 km south-southwest of downtown, and Phoenix Sky Harbor, 1991–2020 normals). The Peaks’ contribution to the town’s own precipitation is inferred from terrain, not measured; the soil pH range is an editor’s estimate; risk levels are editorial.",
@@ -506,23 +591,23 @@
     "id": "two-wet-seasons",
     "title": "Two wet seasons on a high plateau",
     "paragraphs": [
-     "Flagstaff’s precipitation comes in two pulses. Pacific storms bring the winter wet season, from November through April, much of it as snow; then a dry spell in May and June gives way to the summer monsoon, fed by moisture from Mexico, when thunderstorms occur almost daily in July and August. The grid record gives about 520 mm a year, with July and August each near 80 mm and June only about 10 mm. The Pulliam Airport station’s 1991–2020 normal is almost the same, about 521 mm.",
-     "Snow is the town’s signature, but it comes in bursts. The airport station averages about 229 cm of snowfall a year, and on 21 February 2019 it set a daily record of about 91 cm; yet storms are scattered, and snow cover rarely lasts into spring. The grid record finds snow on the ground on about 84 days a year. Monsoon storms build over the San Francisco Peaks, where precipitation rises with height, from about 460–660 mm a year in the ponderosa zone to about 890–1,020 mm above treeline."
+     "Flagstaff’s precipitation comes in two pulses. Pacific storms bring the winter wet season, from November through April, much of it as snow; then a dry spell in May and June gives way to the summer monsoon, which originates in the Mexican monsoon, when thunderstorms occur almost daily in July and August. The grid record gives about 520 mm a year, with July and August each near 80 mm and June only about 10 mm. The Pulliam Airport station’s 1991–2020 normal is almost the same, about 521 mm.",
+     "Snow is the town’s signature, but it comes in bursts. The airport station averages about 229 cm of snowfall a year, and on 21 February 2019 the city set a daily record of about 91 cm; yet storms are scattered, and snow cover rarely lasts into spring. The grid record finds snow on the ground on about 84 days a year. Monsoon storms can begin over the San Francisco Peaks, as on 20 July 2010, where precipitation rises with height, from about 460–660 mm a year in the ponderosa zone to about 890–1,020 mm above treeline."
     ]
    },
    {
     "id": "fire-above-floods-below",
     "title": "Fire above town, floods below",
     "paragraphs": [
-     "The Schultz Fire started on 20 June 2010 and burned about 6,100 ha on the Peaks northeast of Flagstaff; the Forest Service’s burn assessment rated about 55% of the scar severely burned. A month later, on 20 July, monsoon storms dropped an estimated 25–75 mm on the scar. Runoff carried debris flows and flash floods into Timberline, Doney Park, Wupatki Trails and nearby communities, flooding the interiors of dozens of homes and killing one person.",
-     "The fires kept coming. The Museum Fire of July 2019 burned in the Dry Lake Hills just north of the city, and its scar was still producing damaging debris flows in the 2021 monsoon, when officials warned that up to 400 homes and businesses could flood. In April 2022 the Tunnel Fire burned about 10,700 ha north of the city and destroyed 30 homes, and the Pipeline Fire followed in June. In 2012 Flagstaff voters approved a city bond to thin forest in the Rio de Flag and Lake Mary watersheds."
+     "The Schultz Fire started on 20 June 2010 and burned about 6,100 ha on the Peaks northeast of Flagstaff; the Burn Area Emergency Response team rated about 55% of the scar severely burned. A month later, on 20 July, monsoon storms dropped an estimated 25–75 mm on the scar. Runoff carried debris flows and flash floods into Timberline, Doney Park, Wupatki Trails and nearby communities, flooding the interiors of dozens of homes and killing one person.",
+     "The fires kept coming. The Museum Fire of July 2019 burned in the Dry Lake Hills just north of the city, and its scar was still producing damaging debris flows in the 2021 monsoon; on 17 August that year storms over the scar flooded at least 24 homes in the Mount Elden Estates and Sunnyside areas, and the warning was raised to a Flash Flood Emergency. The Tunnel Fire, which broke out in April 2022, burned about 10,700 ha north of the city and destroyed 30 homes, and the Pipeline Fire followed in June. In 2012 Flagstaff voters approved a city bond to thin forest in the Rio de Flag and Lake Mary watersheds."
     ]
    },
    {
     "id": "snow-water-warming",
     "title": "Snow, water and a warming plateau",
     "paragraphs": [
-     "Flagstaff draws its drinking water from Upper Lake Mary, from springs in the Inner Basin of the San Francisco Peaks, and from wells around the city. A USGS researcher dated an Early-21st-Century Drought here from 1996, with rainfall below average in every season but summer and less snowfall than before; monsoon rain is the most reliable, but in summer much of it evaporates quickly. EPA reports that April snowpack has declined at every measured Arizona site since the 1950s.",
+     "Flagstaff draws its drinking water from Upper Lake Mary, from springs in the Inner Basin of the San Francisco Peaks, and from wells around the city. Since 1996 the city has been in its driest period, the Early-21st-Century Drought, with rainfall below average in every season but summer and less snowfall than before; in 2007 a USGS researcher suggested that a growing population and global warming could make its effects severe. EPA reports that April snowpack has declined at every measured Arizona site since the 1950s.",
      "Winter sport has already adapted. Arizona Snowbowl, on the western slopes of the Peaks, has made artificial snow from reclaimed wastewater since the 2012–13 season, after a federal appeals court ruled against the tribes and environmental groups who had sued to stop it. EPA warns that declining snowpack shortens ski seasons and reduces water supplies, and that warmer, drier forests are more vulnerable to bark beetles, which have infested about 40,000 ha in Arizona."
     ]
    }
@@ -531,15 +616,15 @@
  "history": {
   "why": "Flagstaff shows what height does to the Southwest. At an elevation of 2,079 m on the Colorado Plateau, about 1,750 m above Phoenix, the air is cooler by day and loses heat fast at night under dry, thin skies, so July afternoons near 29 °C are followed by nights near 11 °C. The plateau catches Pacific storms in winter, as snow, and monsoon moisture in July and August, when thunderstorms build over the San Francisco Peaks. That gives about 520 mm a year where the desert below gets about a third as much. Cool, moist enough for ponderosa pine, and dry enough to burn: the forest that makes the climate pleasant is also what threatens it.",
   "history": [
-   "The Sinagua people moved into the Flagstaff area around 700 CE. The eruption of Sunset Crater, around 1085, buried homes and changed the land, and in the following centuries people built cliff dwellings in Walnut Canyon, between 1125 and 1250, and pueblos at Wupatki. The Sinagua left by the early 15th century, likely moving north to become part of the Hopi. Later the Wi:pukba, or Northeastern Yavapai, and the Oak Creek and Mormon Lake bands of the Northern Tonto Apache lived and hunted here. Thirteen tribes hold the San Francisco Peaks sacred: to the Hopi, Nuva’tukya’ovi is home of the katsinam, and to the Diné, Dook’o’oosłííd is the sacred mountain of the west.",
-   "Beale’s wagon road passed Antelope Spring, at the foot of Mars Hill, and Edward Whipple opened a saloon on it in 1871. Thomas F. McMillan built a cabin nearby in 1876, and on 4 July that year a flagstaff made from a stripped pine was raised at the spring for the national centennial. The Atlantic and Pacific Railroad came through in 1882, and the name Flagstaff was fixed in 1884, when a post office opened by the depot. The town became the seat of the new Coconino County in 1891, was incorporated in 1894 and became a city in 1928.",
-   "Timber and livestock built the early economy: in the 1890s the Riordan brothers founded the Arizona Lumber and Timber Company and brought electricity to town, and the Babbitt brothers ran cattle on the CO Bar Ranch from about 1886. Red Moenkopi sandstone quarried east of town built the downtown. The Northern Arizona Normal School opened in 1899 and became Northern Arizona University in 1966. Route 66 arrived in 1926, and by the end of the 1920s tourism had overtaken the older industries, with visitors drawn by the Grand Canyon and the monuments around the city."
+   "The Sinagua people moved into the Flagstaff area around 700 CE. The eruption of Sunset Crater, around 1085, buried homes and changed the land, and in the decades that followed people built cliff dwellings in Walnut Canyon, between 1125 and 1250, and pueblos at Wupatki. The Sinagua left by the early 15th century, likely moving north to become part of the Hopi. Later the Wi:pukba, or Northeastern Yavapai, and the Oak Creek and Mormon Lake bands of the Northern Tonto Apache lived and hunted here. Thirteen tribes hold the San Francisco Peaks sacred: to the Hopi, Nuva’tukya’ovi is home of the katsinam, and to the Diné, Dook’o’oosłííd is the sacred mountain of the west.",
+   "In the days of Beale’s wagon road the area was known as Antelope Spring, after a spring at the foot of Mars Hill, and Edward Whipple opened a saloon on the road in 1871. Thomas F. McMillan built a cabin nearby in 1876, and on 4 July that year a flagstaff made from a stripped pine was raised at the spring for the national centennial. The Atlantic and Pacific Railroad came through in 1882, and the name Flagstaff was fixed in 1884, when a post office opened by the depot. The town became the seat of the new Coconino County in 1891, was incorporated in 1894 and became a city in 1928.",
+   "Timber and livestock built the early economy: in the 1890s the Riordan brothers founded the Arizona Lumber and Timber Company and brought electricity to town, and the Babbitt brothers ran cattle on the CO Bar Ranch from about 1886. Red Moenkopi sandstone, quarried just east of town, built many of the historic downtown buildings. The Northern Arizona Normal School opened in 1899 and became Northern Arizona University in 1966. Route 66 arrived in 1926, and by the end of the 1920s tourism had overtaken the older industries, with visitors drawn by the Grand Canyon and the monuments around the city."
   ],
   "deepTitle": "Stars and pines",
   "deep": [
-   "Percival Lowell, a wealthy Bostonian fascinated by the supposed canals of Mars, sent A. E. Douglass to find a site, and in 1894 they chose Flagstaff, building on Mars Hill. Lowell’s canals proved illusory, but the observatory did lasting work: Vesto Slipher’s spectra there laid groundwork for observational cosmology, including the discovery that galaxies are receding. Douglass, meanwhile, began comparing tree rings in 1894 while working at Lowell, and his chronology of Flagstaff ponderosa pines was 500 years long by 1914; he went on to found dendrochronology.",
+   "Percival Lowell, a wealthy Bostonian fascinated by the supposed canals of Mars, sent A. E. Douglass to find a site, and in 1894 they chose Flagstaff, building on Mars Hill. Lowell spent years mapping what he took to be artificial canals on Mars, but the observatory’s lasting work lay elsewhere: Vesto Slipher’s spectra there laid groundwork for observational cosmology, including the discovery that galaxies are receding. Douglass, meanwhile, began comparing tree rings in 1894 while working at Lowell, and his chronology of Flagstaff ponderosa pines was 500 years long by 1914; he went on to found dendrochronology.",
    "Lowell’s search for a Planet X beyond Neptune outlived him. In 1928 his brother paid for a new astrograph, and on 18 February 1930 Clyde Tombaugh, comparing plates taken on 23 and 29 January, found Pluto. The U.S. Naval Observatory opened its Flagstaff station in 1955, and in 1958 the city passed Ordinance 400, banning large searchlights. On 24 October 2001 the International Dark-Sky Association named Flagstaff the world’s first International Dark Sky City.",
-   "In the 1960s the Moon came to Flagstaff. Air Force cartographers mapped it with Lowell’s 24-inch telescope for Apollo landing sites, and the USGS moved its astrogeology programme to the city in the early 1960s. Every astronaut who walked on the Moon trained here, on the Bonito Lava Flow at Sunset Crater and at Cinder Lake, where in 1967 the USGS created a crater field to simulate the lunar surface.",
+   "In the 1960s the Moon came to Flagstaff. From 1961 to 1969 Air Force cartographers worked on Lowell’s campus, mapping it with the 24-inch Clark telescope, and the USGS moved its astrogeology programme to the city in 1962. Every astronaut who walked on the Moon trained in Flagstaff; training sites included the Bonito Lava Flow at Sunset Crater and the Cinder Lake crater field, created in 1967 to simulate the lunar landscape.",
    "Not every use of the mountain has been welcome. Arizona Snowbowl has operated on the Peaks since 1938, and Hopi, Diné and other nations have fought its expansion in court for decades, arguing that it harms sacred ground; the tribes lost all five lawsuits they filed, and wastewater snowmaking began in the 2012–13 season."
   ]
  },
@@ -548,501 +633,949 @@
   "alt": "Flagstaff, Arizona, looking north to the San Francisco Peaks, photographed on 11 April 2025",
   "focusY": 40
  },
- "draftSources": [
-  {
-   "field": "place.elevationM",
-   "claim": "Flagstaff elevation 6,821 ft (2,079 m) in the infobox (GNIS)",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Near the southwestern edge of the Colorado Plateau, within the San Francisco volcanic field, next to Mount Elden, a dacite lava dome; Rio de Flag flows only after rain or snowmelt",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Humphreys Peak, highest point in Arizona, 12,633 ft (3,851 m)",
-   "url": "https://en.wikipedia.org/wiki/San_Francisco_Peaks"
-  },
-  {
-   "field": "place.biome",
-   "claim": "Ponderosa zone with Gambel oak; mixed conifer, subalpine and only alpine tundra in Arizona on the Peaks",
-   "url": "https://en.wikipedia.org/wiki/San_Francisco_Peaks"
-  },
-  {
-   "field": "place.biome",
-   "claim": "Largest contiguous ponderosa pine forest in the continental United States",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "place.koppen",
-   "claim": "Dsb by McMahon thresholds from the datasheet (coldest month below 0 °C, June 10 mm dry summer, warmest month under 22 °C)",
-   "url": "https://daymet.ornl.gov/single-pixel/"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Phoenix Sky Harbor 1991–2020 July mean maximum 106.5 °F (41.4 °C); annual precipitation 7.22 in (183 mm)",
-   "url": "https://en.wikipedia.org/wiki/Phoenix,_Arizona"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Pacific storms November through April; monsoon July–August with thunderstorms almost daily; wettest July and August",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Pulliam AP annual snowfall normal 90.1 in (about 229 cm)",
-   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00003103&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Snowstorms infrequent and scattered; persistent snowpack into spring rare",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Lowell Observatory on Mars Hill; dark-sky measures since 1958",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Schultz Fire 2010",
-   "url": "https://www.weather.gov/fgz/2010DoneyParkFlooding"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Museum Fire 2019, Dry Lake Hills north of Flagstaff",
-   "url": "https://www.weather.gov/fgz/MuseumFire2019"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Tunnel Fire April 2022, 30 homes destroyed",
-   "url": "https://en.wikipedia.org/wiki/Tunnel_Fire_(2022)"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "Phoenix elevation 1,086 ft (331 m)",
-   "url": "https://en.wikipedia.org/wiki/Phoenix,_Arizona"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "Summer monsoon originates from the Mexican monsoon; winter wet season caused by Pacific storms",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "Monsoon-related convection begins to form on the San Francisco Peaks",
-   "url": "https://www.weather.gov/fgz/2010DoneyParkFlooding"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "Precipitation by life zone: ponderosa 18–26 in (460–660 mm); tundra 35–40 in (890–1,020 mm)",
-   "url": "https://en.wikipedia.org/wiki/San_Francisco_Peaks"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Flagstaff soils: abundant clay that hardens when dry; limestone, sandstone and volcanic debris; organic matter and cinders aerate (read as a search result)",
-   "url": "https://warnercompanies.com/?p=9758"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Coconino Master Gardeners: in Flagstaff soils tip from neutral toward alkaline (read as a search result)",
-   "url": "https://coconinomgassociation.blogspot.com/2011/06"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "University of Arizona Extension help desks perform free pH soil testing (read as a search result)",
-   "url": "https://extension.arizona.edu/node/1193"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Peas, broccoli, kale, cabbage, spinach, carrots, radishes and scallions handle Flagstaff weather (read as a search result)",
-   "url": "https://www.flagstaffbusinessnews.com/protecting-your-garden-from-spring-frosts/"
-  },
-  {
-   "field": "place.growability.tricky",
-   "claim": "Large day–night temperature changes slow ripening of melons, tomatoes and cucumbers (read as a search result)",
-   "url": "https://thearb.org/tips-for-growing-warm-season-crops/"
-  },
-  {
-   "field": "place.growability.orchard",
-   "claim": "Cooler locations such as Prescott and Flagstaff often lose fruit crops to late spring freeze; blossoms die below 25 °F; apples and pears bloom later; stone fruits frost-prone; Rome Beauty late blooming (read as a search result)",
-   "url": "https://cales.arizona.edu/yavapai/anr/hort/byg/archive/freezedamageinfruitcrops2016.html"
-  },
-  {
-   "field": "place.growability.orchard",
-   "claim": "Above 6,000 ft choose varieties needing more than 1,000 chilling hours (read as a search result)",
-   "url": "https://cales.arizona.edu/yavapai/anr/hort/byg/archive/chillingreq2018.html"
-  },
-  {
-   "field": "place.growability.homeGarden",
-   "claim": "2023 USDA map: Flagstaff mostly 6a with a 5b patch on its west side",
-   "url": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png"
-  },
-  {
-   "field": "place.growability.homeGarden",
-   "claim": "Arboretum at Flagstaff: frost-free gardening season June 15 to September 15; frost possible in any month; tender starts after mid-June (read as a search result)",
-   "url": "https://thearb.org/tips-for-growing-warm-season-crops/"
-  },
-  {
-   "field": "place.risks.wildfire",
-   "claim": "Schultz Fire burned over 15,000 acres (about 6,100 ha) northeast of Flagstaff in June 2010",
-   "url": "https://www.weather.gov/fgz/2010DoneyParkFlooding"
-  },
-  {
-   "field": "place.risks.wildfire",
-   "claim": "Tunnel Fire, ignited 17 April 2022 north of Flagstaff, 26,532 acres (10,737 ha), 30 homes destroyed",
-   "url": "https://en.wikipedia.org/wiki/Tunnel_Fire_(2022)"
-  },
-  {
-   "field": "place.risks.wildfire",
-   "claim": "EPA: higher temperatures and drought likely to increase severity, frequency and extent of wildfires",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf"
-  },
-  {
-   "field": "place.risks.flood",
-   "claim": "20 July 2010 debris flows and flash flooding in Wupatki Trails, Doney Park, Timberline, Hutchison Acres; about 45 homes and about 40 Doney Park homes with flooded interiors; one death",
-   "url": "https://www.weather.gov/fgz/2010DoneyParkFlooding"
-  },
-  {
-   "field": "place.risks.flood",
-   "claim": "Museum Fire scar runoff could flood up to 400 homes and businesses (2021) (read as a search result)",
-   "url": "https://www.claimsjournal.com/news/west/2021/05/10/303635.htm"
-  },
-  {
-   "field": "place.risks.drought",
-   "claim": "Early-21st-Century Drought since 1996 (Richard Hereford, USGS); rainfall below average in all but summer",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "place.risks.drought",
-   "claim": "EPA: droughts likely to become more severe",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf"
-  },
-  {
-   "field": "place.risks.extremeHeat",
-   "claim": "Record high 97 °F (36 °C) in July 1973; records since 1898",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "place.risks.extremeCold",
-   "claim": "Record low −30 °F (−34 °C) in January 1937",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "place.risks.smoke",
-   "claim": "Backfires on the Schultz Fire created smoke in Flagstaff",
-   "url": "https://en.wikipedia.org/wiki/Schultz_Fire"
-  },
-  {
-   "field": "place.risks.smoke",
-   "claim": "Museum Fire smoke in Doney Park; portable particulate monitor set up",
-   "url": "https://www.weather.gov/fgz/MuseumFire2019"
-  },
-  {
-   "field": "place.risks.smoke",
-   "claim": "EPA: wildfire smoke reduces air quality and increases medical visits",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf"
-  },
-  {
-   "field": "place.risks.storm",
-   "claim": "Monsoon thunderstorms occur almost daily in July and August",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "place.risks.storm",
-   "claim": "Eagle Rock Fire west of Flagstaff started by lightning, June 2010",
-   "url": "https://en.wikipedia.org/wiki/Schultz_Fire"
-  },
-  {
-   "field": "place.risks.storm",
-   "claim": "Record daily snowfall 35.9 in (about 91 cm) on 21 February 2019",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "place.risks.landslide",
-   "claim": "Debris flows estimated 2 ft (about 0.6 m) deep in many locations (Timberline area, July 2010)",
-   "url": "https://www.weather.gov/fgz/2010DoneyParkFlooding"
-  },
-  {
-   "field": "place.risks.landslide",
-   "claim": "Museum Fire scar produced damaging debris flows during the 2021 monsoon (read as a search result)",
-   "url": "https://azgs.arizona.edu/news/post-fire-flooding-and-debris-flow-impacts-museum-fire-burn-scar"
-  },
-  {
-   "field": "place.localContrast",
-   "claim": "Phoenix Sky Harbor 1991–2020 mean daily maximum June 40.1, July 41.4, August 40.6 °C; elevation 331 m; coordinates 33.448°N 112.074°W",
-   "url": "https://en.wikipedia.org/wiki/Phoenix,_Arizona"
-  },
-  {
-   "field": "place.nearbyContrasts[2]",
-   "claim": "Phoenix Sky Harbor July mean maximum 41.4 °C; annual precipitation 183 mm",
-   "url": "https://en.wikipedia.org/wiki/Phoenix,_Arizona"
-  },
-  {
-   "field": "place.settlementsWithinZone[0]",
-   "claim": "Population 76,831 (2020); county seat of Coconino County; NAU; USGS; settled 1876, incorporated as city 1928",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "place.settlementsWithinZone[1]",
-   "claim": "Doney Park 5,910 (2020); residential area northeast of Flagstaff off U.S. Route 89; coordinates 35.27°N 111.5175°W",
-   "url": "https://en.wikipedia.org/wiki/Doney_Park,_Arizona"
-  },
-  {
-   "field": "place.settlementsWithinZone[1]",
-   "claim": "Significant flooding in Doney Park after flood waters crossed U.S. Hwy 89, July 2010",
-   "url": "https://www.weather.gov/fgz/2010DoneyParkFlooding"
-  },
-  {
-   "field": "place.settlementsWithinZone[2]",
-   "claim": "Williams 3,202 (2020), founded 1881, Route 66 and I-40, southern terminus of Grand Canyon Railway; coordinates 35.259°N 112.151°W",
-   "url": "https://en.wikipedia.org/wiki/Williams,_Arizona"
-  },
-  {
-   "field": "place.settlementsWithinZone[3]",
-   "claim": "Kachina Village 2,502 (2020), primarily a bedroom community for Flagstaff; coordinates 35.095°N 111.6925°W",
-   "url": "https://en.wikipedia.org/wiki/Kachina_Village,_Arizona"
-  },
-  {
-   "field": "place.settlementsWithinZone[4]",
-   "claim": "Fort Valley 1,682 (2020), on the border with the city of Flagstaff",
-   "url": "https://en.wikipedia.org/wiki/Fort_Valley,_Arizona"
-  },
-  {
-   "field": "place.settlementsWithinZone[5]",
-   "claim": "Munds Park 1,096 (2020), elevation 6,510 ft (1,980 m), surrounded by Coconino National Forest; coordinates 34.936°N 111.631°W",
-   "url": "https://en.wikipedia.org/wiki/Munds_Park,_Arizona"
-  },
-  {
-   "field": "place.thingsToDo[0]",
-   "claim": "Lowell Observatory established 1894; Pluto discovered 1930; 24-inch Clark refractor built 1896 still used for public observing",
-   "url": "https://en.wikipedia.org/wiki/Lowell_Observatory"
-  },
-  {
-   "field": "place.thingsToDo[1]",
-   "claim": "Walnut Canyon cliff dwellings built between 1125 and 1250 CE; communities farmed along the canyon rim",
-   "url": "https://www.nps.gov/waca/index.htm"
-  },
-  {
-   "field": "place.thingsToDo[2]",
-   "claim": "Sunset Crater youngest volcano in the San Francisco Volcanic Field, eruption around 1085",
-   "url": "https://www.nps.gov/sucr/learn/historyculture/index.htm"
-  },
-  {
-   "field": "place.thingsToDo[2]",
-   "claim": "Bonito Lava Flow training area at Sunset Crater Volcano National Monument",
-   "url": "https://www.usgs.gov/publications/walk-footsteps-apollo-astronauts-a-field-guide-northern-arizona-astronaut-training"
-  },
-  {
-   "field": "place.thingsToDo[3]",
-   "claim": "Wupatki established 9 December 1924 to preserve Citadel and Wupatki pueblos; now 35,422 acres (about 14,300 ha)",
-   "url": "https://www.nps.gov/wupa/learn/historyculture/index.htm"
-  },
-  {
-   "field": "place.thingsToDo[4]",
-   "claim": "Snowbowl base 9,200 ft (2,805 m), 2,300 ft (700 m) vertical, largest in Arizona; reclaimed-water snowmaking since 2012–13",
-   "url": "https://en.wikipedia.org/wiki/Arizona_Snowbowl"
-  },
-  {
-   "field": "place.thingsToDo[4]",
-   "claim": "Wastewater-to-snow conversion began in the 2012–2013 ski season",
-   "url": "https://en.wikipedia.org/wiki/San_Francisco_Peaks"
-  },
-  {
-   "field": "place.thingsToDo[5]",
-   "claim": "FUTS about 59 miles (95 km) of trails, roughly half paved",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "place.thingsToDo[6]",
-   "claim": "Museum of Northern Arizona displays biology, archeology, photography, anthropology and native art of the Colorado Plateau",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "place.thingsToDo[7]",
-   "claim": "Arboretum at Flagstaff, 200 acres (81 ha), 2,500 species of drought-tolerant native plants",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "I-17 to Phoenix, I-40; Amtrak Southwest Chief at downtown station; Pulliam Airport direct flights to Phoenix",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "2020 census: median age 26.3; 15.1% of housing units vacant; homeowner vacancy 1.4%, rental vacancy 8.8%",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "place.whoMightNot",
-   "claim": "Fires in 2010 (Schultz), 2019 (Museum) and 2022 (Tunnel, Pipeline)",
-   "url": "https://en.wikipedia.org/wiki/2022_Arizona_wildfires"
-  },
-  {
-   "field": "experience.seasons.winter",
-   "claim": "Daily snowfall record 35.9 in (91 cm) on 21 February 2019",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "experience.seasons.spring",
-   "claim": "Snow sometimes reappears in May",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "experience.seasons.summer",
-   "claim": "Thunderstorms almost daily in July and August",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "experience.seasons.autumn",
-   "claim": "Leaf colour change from end of September through October; freezing temperatures return toward end of September",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "experience.travelerFit",
-   "claim": "Tourism from Grand Canyon, Snowbowl, Route 66, monuments, cooler summer climate",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "experience.residentFit",
-   "claim": "Altitude training destination for elite athletes",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "profile.citations[1]",
-   "claim": "Flagstaff Pulliam AP station elevation 2,134.5 m, 35.1442°N 111.6664°W, 1991–2020 annual precipitation 20.52 in, snowfall 90.1 in",
-   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00003103&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
-  },
-  {
-   "field": "profile.climateChange.outlook2050",
-   "claim": "Arizona warmed about two degrees (F) in the last century; snowpack decreasing since 1950s; wildfire severity, frequency and extent likely to increase",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf"
-  },
-  {
-   "field": "profile.climateChange.outlook2100",
-   "claim": "Precipitation unlikely to increase enough to offset evaporation; soils drier; droughts more severe; snowpack decline shortens skiing season",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf"
-  },
-  {
-   "field": "profile.climateChange.keyShifts[3]",
-   "claim": "Bark beetles have infested 100,000 acres (about 40,000 ha) in Arizona",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf"
-  },
-  {
-   "field": "profile.deepSections[0]",
-   "claim": "Summer monsoon wetter than winter; dry period May–June; winter wet season November–April from Pacific storms",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "profile.deepSections[0]",
-   "claim": "Persistent snowpack into spring is rare; snowstorms infrequent and scattered",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "profile.deepSections[1]",
-   "claim": "Schultz Fire began 20 June 2010; BAER assessed 55% severely burned; 20 July 2010 rainfall estimated one to three inches (about 25–75 mm) on the scar",
-   "url": "https://www.weather.gov/fgz/2010DoneyParkFlooding"
-  },
-  {
-   "field": "profile.deepSections[1]",
-   "claim": "Museum Fire July 2019 in the Dry Lake Hills north of Flagstaff",
-   "url": "https://www.weather.gov/fgz/MuseumFire2019"
-  },
-  {
-   "field": "profile.deepSections[1]",
-   "claim": "Pipeline Fire June 2022 north of Flagstaff",
-   "url": "https://en.wikipedia.org/wiki/2022_Arizona_wildfires"
-  },
-  {
-   "field": "profile.deepSections[1]",
-   "claim": "November 2012 voters approved a $10 million bond for forest treatments in the Rio de Flag and Lake Mary watersheds (read as a search result)",
-   "url": "https://nicholasinstitute.duke.edu/project/nature-based-solutions-roadmap/case-study/flagstaff-watershed-protection-project-federal"
-  },
-  {
-   "field": "profile.deepSections[2]",
-   "claim": "Drinking water from Lake Mary Water Treatment Plant on Upper Lake Mary, Inner Basin springs, and wells",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "profile.deepSections[2]",
-   "claim": "An aquifer within the caldera supplies much of Flagstaff’s water",
-   "url": "https://en.wikipedia.org/wiki/San_Francisco_Peaks"
-  },
-  {
-   "field": "profile.deepSections[2]",
-   "claim": "Snowbowl on the western slopes; 2012 federal appeals court ruled for Snowbowl; wastewater snowmaking from 2012–13",
-   "url": "https://en.wikipedia.org/wiki/San_Francisco_Peaks"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "Northern Sinagua moved into the Flagstaff area about 700 CE; left by early 15th century, likely becoming the Hopi; Wi:pukba (Northeastern Yavapai); Oak Creek and Mormon Lake bands of Northern Tonto Apache",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "Sunset Crater eruption around 1085 displaced residents and buried homes",
-   "url": "https://www.nps.gov/sucr/learn/historyculture/index.htm"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "Peaks sacred to thirteen tribes; Hopi Nuva’tukya’ovi home of the katsinam; Navajo sacred mountain of the west Dook’o’oosłííd",
-   "url": "https://en.wikipedia.org/wiki/San_Francisco_Peaks"
-  },
-  {
-   "field": "history.history[1]",
-   "claim": "Beale wagon road; Antelope Spring at foot of Mars Hill; Whipple saloon 1871; McMillan cabin 1876; stripped-pine flagstaff 4 July 1876; railroad 1882; name reinstated 1884 with post office; county seat 1891; incorporated 1894; city 1928",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "history.history[2]",
-   "claim": "Riordan brothers’ Arizona Lumber and Timber Company and electricity; Babbitt CO Bar Ranch about 1886; Moenkopi sandstone quarry east of town; Normal School 1899 to NAU 1966; Route 66 1926; tourism took over in late 1920s",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "history.deep[0]",
-   "claim": "Lowell hired Douglass to find a site; Flagstaff chosen 1894; Slipher’s work laid groundwork for observational cosmology including discovery of galaxy recession",
-   "url": "https://en.wikipedia.org/wiki/Lowell_Observatory"
-  },
-  {
-   "field": "history.deep[0]",
-   "claim": "Douglass began tree-ring work in 1894 at Lowell; Flagstaff ponderosa chronology 500 years long in 1914; founded dendrochronology",
-   "url": "https://en.wikipedia.org/wiki/Andrew_Ellicott_Douglass"
-  },
-  {
-   "field": "history.deep[1]",
-   "claim": "1928 astrograph funded by Abbott Lawrence Lowell; Tombaugh found Pluto 18 February 1930 on plates from 23 and 29 January",
-   "url": "https://en.wikipedia.org/wiki/Lowell_Observatory"
-  },
-  {
-   "field": "history.deep[1]",
-   "claim": "Naval Observatory Flagstaff Station 1955; Ordinance 400 in 1958 outlawed large searchlights; first International Dark Sky City 24 October 2001",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "history.deep[2]",
-   "claim": "ACIC mapped the Moon using the 24-inch Clark Telescope 1961–1969",
-   "url": "https://en.wikipedia.org/wiki/Lowell_Observatory"
-  },
-  {
-   "field": "history.deep[2]",
-   "claim": "Astrogeology Research Program moved to Flagstaff in 1962",
-   "url": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona"
-  },
-  {
-   "field": "history.deep[2]",
-   "claim": "Every astronaut who walked on the Moon trained in Flagstaff; Bonito Lava Flow; Cinder Lake crater field created in 1967",
-   "url": "https://www.usgs.gov/publications/walk-footsteps-apollo-astronauts-a-field-guide-northern-arizona-astronaut-training"
-  },
-  {
-   "field": "history.deep[3]",
-   "claim": "Snowbowl skiing since 1938; tribes lost all five lawsuits; Hopi and Navajo suits",
-   "url": "https://en.wikipedia.org/wiki/Arizona_Snowbowl"
-  },
-  {
-   "field": "hero",
-   "claim": "CC0 photo; description: Flagstaff, Arizona, looking north at the San Fransisco Peaks; 11 April 2025",
-   "url": "https://commons.wikimedia.org/wiki/File:Flagstaff_with_San_Fransisco_Peaks.jpg"
-  }
- ]
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons about 29 °C, nights about 11 °C; about 520 mm a year; July and August wettest",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 28.6, lowC 11.4; annual precipMm 521.4; Jul 79.0, Aug 81.7 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Summer day–night swing about 18 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual summerDayNightSwingC 18 (winter 15.2)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 8 °C, nights near −7 °C; snow on the ground on about 84 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 7.8, meanLowC −7.4; snowpackDays 83.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March 12→May 21 °C afternoons; nights −4→2 °C; June about 10 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 12.2, May 21.2; lowC Mar −4.1, May 2.3; precip Jun 10.0",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 28 °C, nights near 10 °C; July and August about 80 mm each",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 27.6, meanLowC 9.6; Jul 79.0, Aug 81.7 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September 24→November 12 °C; nights 7→−4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 24.0, Nov 12.2; lowC Sep 6.5, Nov −4.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "January nights about −8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly lowC January −7.9 (December −7.7)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Days above 35 °C about once in five years",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual daysAbove35C 0.2; nightsAbove20C 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −19 °C; frost on about 185 nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC −19.1; frostDays 185.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Longest dry spell about 55 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longestDrySpellDays 55.4 (wettest5DayMm 72)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 128 frost-free days in the grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frostFreeDays 128; frostDays 185.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "JJA afternoons +0.2 °C, precipitation −3.5% vs 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2; annualPrecipDeltaPct −3.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.localContrast",
+    "claim": "Flagstaff June–August afternoons about 28 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal summer meanHighC 27.6, meanLowC 9.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Grid cell at 2,111 m; station mapping a reviewed exception",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "gridCellM 2111; status reviewed-exception",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dsb: coldest month mean below 0 °C, warmest month mean below 22 °C, June 10 mm against January 49.8 mm, annual 521 mm above the BSk threshold",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high 7.3/low −7.9; Jul high 28.6/low 11.4; precip Jun 10.0, Jan 49.8; annual 521.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Flagstaff elevation 2,079 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "Elevation[3] | 6,821 ft (2,079 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Southwestern edge of the Colorado Plateau, San Francisco volcanic field; Mount Elden a dacite lava dome; Rio de Flag flows only after rain or snowmelt",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "lies near the southwestern edge of the Colorado Plateau and within the San Francisco volcanic field … only flows in response to rain or snowmelt",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Largest contiguous ponderosa pine forest in the continental United States",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "along the western side of the largest contiguous ponderosa pine forest in the continental United States",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 76,831 (2020); county seat; settled 1876; incorporated as a city 1928",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "As of the 2020 United States census, the city's population was 76,831.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "claim": "Home of NAU, Lowell Observatory and USGS",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "home to the U.S. Naval Observatory Flagstaff Station, the U.S. Geological Survey, and Northern Arizona University",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Winter wet season from Pacific storms; summer monsoon from the Mexican monsoon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "The summer monsoon season, originating from the Mexican monsoon period … winter wet season is caused by Pacific storms",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Thunderstorms almost daily in July and August",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "monsoon season in July and August, when thunderstorms occur almost daily",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Snow can return in May; dry period May–June",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "Sometimes, snow reappears in May … Before the summer monsoon each year there is a dry period in May and June.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Leaves turn late September through October; freezing returns end of September",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "change starting at the end of September and happening throughout October",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Snowstorms scattered; snow rarely lasts into spring",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "due to the infrequent and scattered nature of the snowstorms, persistent snowpack into spring is rare",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Daily snowfall record about 91 cm on 21 February 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "record for its highest daily snowfall on February 21, 2019, with 35.9 inches (91 cm)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Record high 36 °C in July 1973; extremes since 1898",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "The hottest temperature on record is 97 °F (36 °C) in July 1973.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Record low −34 °C in January 1937",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "The coldest temperature on record is −30 °F (−34 °C) in January 1937.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Frost possible in any month (record lows at or below 0 °C every month)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "Record low °F (°C) … Jul 32 (0) | Aug 24 (−4)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Zone mostly 6a, some 5b",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "Flagstaff's hardiness zone is mostly 6a, with some areas 5b",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Early-21st-Century Drought since 1996; below-average rain in all but summer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "Since 1996 the city has been experiencing its driest period, known as the Early-21st Century Drought",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "USGS researcher in 2007 on growing population and global warming",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "Richard Hereford of USGS speculated that the effects of the drought … may be severe because of Flagstaff's growing population and global warming",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Water from Upper Lake Mary, Inner Basin springs and wells",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "Lake Mary Water Treatment Plant, on Upper Lake Mary, as well as from springs at the inner basin of the San Francisco Peaks",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Northern Sinagua moved in about 700 CE; left by early 15th century, likely becoming Hopi; Wi:pukba; Oak Creek and Mormon Lake bands",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "moving into the area that is now Flagstaff about 700 CE",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Antelope Spring; Whipple saloon 1871; McMillan 1876; stripped-pine flagstaff 4 July 1876; railroad 1882; name 1884; county seat 1891; town 1894; city 1928",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "an actual flagstaff made from a stripped pine tree that was erected at the spring … on July 4, 1876",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Riordans, electricity; Babbitt CO Bar Ranch about 1886; Moenkopi quarry 1 mile east; Normal School 1899, NAU 1966; Route 66 1926; tourism late 1920s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "a deposit 1 mile east of the town … In the last years of the 1920s, tourism took over from traditional industries.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Naval Observatory station 1955; Ordinance 400 in 1958; first International Dark Sky City 24 October 2001",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "In 1958, it passed Ordinance 400, which outlawed using large or powerful searchlights within city limits.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Astrogeology programme moved to Flagstaff in 1962",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "The Astrogeology Research Program was therefore moved to Flagstaff in 1962",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "FUTS about 95 km, roughly half paved",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "the system has about 59 miles (95 km) of trails; roughly half are paved",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Museum of Northern Arizona displays; north of downtown",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "displays of the biology, archeology, photography, anthropology, and native art of the Colorado Plateau",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7]",
+    "claim": "Arboretum 81 ha, 2,500 drought-tolerant native species",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "a 200-acre (81 ha) arboretum containing 2,500 species of drought-tolerant native plants",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "I-17, I-40, Southwest Chief, direct flights to Phoenix; 2020 median age 26.3; vacancy 15.1%, 1.4%, 8.8%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "The median age was 26.3 years … 15.1% were vacant. The homeowner vacancy rate was 1.4% and the rental vacancy rate was 8.8%.",
+    "via": "page"
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "Altitude-training destination for runners",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flagstaff,_Arizona",
+    "quote": "Flagstaff is also a popular destination for altitude training.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Humphreys Peak, Arizona’s highest point, 3,852 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Humphreys_Peak",
+    "quote": "Elevation 12,637 ft (3,852 m) NAVD 88",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Gambel oak in lower ponderosa zone; only alpine tundra in Arizona",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Francisco_Peaks",
+    "quote": "The San Francisco Peaks are the home of the only alpine tundra environment in Arizona",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Precipitation 460–660 mm in ponderosa zone, 890–1,020 mm in tundra",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Francisco_Peaks",
+    "quote": "The average annual precipitation in this zone is 18 to 26 inches (460 to 660 mm).",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Dook’o’oosłííd means “the summit that never melts”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Francisco_Peaks",
+    "quote": "“Dookʼoʼoosłííd” means “the summit that never melts” or “the mountain peak that never thaws”",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Peaks sacred to thirteen tribes; Hopi katsinam; Navajo sacred mountain of the west",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Francisco_Peaks",
+    "quote": "considerable religious significance to thirteen local American Indian tribes",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "2012 appeals ruling; wastewater snowmaking from 2012–13",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Francisco_Peaks",
+    "quote": "In 2012, a federal appeals court ruled in favor of Arizona Snowbowl, and wastewater to snow conversion began in the 2012–2013 ski season.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Base 2,805 m; 700 m vertical, largest in Arizona",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arizona_Snowbowl",
+    "quote": "yields a 2,300-foot (700 m) vertical drop, the largest in Arizona",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Skiing since 1938; tribes lost all five lawsuits",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arizona_Snowbowl",
+    "quote": "These tribes have lost all five lawsuits they have filed.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Schultz Fire over 15,000 acres (about 6,100 ha) northeast of Flagstaff, June 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/fgz/2010DoneyParkFlooding",
+    "quote": "burned over 15,000 acres of mountainous terrain northeast of Flagstaff in the San Francisco Peaks",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "55% severely burned; 25–75 mm on 20 July; Timberline, Doney Park, Wupatki Trails; one death",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/fgz/2010DoneyParkFlooding",
+    "quote": "Monsoon thunderstorms produced an estimated one to three inches of rainfall on the Schultz Fire burn scar area",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Dozens of homes with flooded interiors",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/fgz/2010DoneyParkFlooding",
+    "quote": "Approximately 45 homes had flooded interiors … Approximately 40 homes in Doney Park had flooded interiors",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Debris flows about 0.6 m deep in many locations",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/fgz/2010DoneyParkFlooding",
+    "quote": "Debris flows estimated to be 2 feet deep in many locations and deeper in washes by a spotter",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "claim": "Doney Park flooded after water crossed US 89",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/fgz/2010DoneyParkFlooding",
+    "quote": "Significant flooding also occurred in Doney Park after flood waters crossed U.S. Hwy 89",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Convection forming over the Peaks (20 July 2010)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/fgz/2010DoneyParkFlooding",
+    "quote": "Monsoon-related convection begins to form on the San Francisco Peaks and across northern Arizona",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Museum Fire July 2019 in the Dry Lake Hills north of the city",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/fgz/MuseumFire2019",
+    "quote": "The Dry Lake Hills are a mountainous terrain feature located north of the city of Flagstaff",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Particulate monitor set up in Doney Park",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/fgz/MuseumFire2019",
+    "quote": "Smoke impacts were noticed in Doney Park and a portable particulate monitor was setup to monitor air quality.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "17 August 2021: at least 24 homes flooded; Flash Flood Emergency",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/fgz/FlagstaffAugust2021",
+    "quote": "At least 24 homes sustained flood damage in the Mt. Elden Estates and Sunnyside areas",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Museum Fire scar debris flows in the 2021 monsoon",
+    "verdict": "supported",
+    "sourceUrl": "https://azgs.arizona.edu/news/post-fire-flooding-and-debris-flow-impacts-museum-fire-burn-scar",
+    "quote": "debris flows and floods were initiated on July 13th after 2.16 inches of rain fell on the scar",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Backfires on the Schultz Fire filled Flagstaff with smoke",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Schultz_Fire",
+    "quote": "largely due to backfires which created a great deal of smoke in Flagstaff",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Eagle Rock Fire west of Flagstaff started by lightning",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Schultz_Fire",
+    "quote": "Eagle Rock Fire west of Flagstaff, started June 11 by lightning",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Tunnel Fire from 17 April 2022, 10,737 ha, 30 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tunnel_Fire_(2022)",
+    "quote": "It had burned 26,532 acres (10,737 ha) and had destroyed 30 homes.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Pipeline Fire June 2022 near Flagstaff",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2022_Arizona_wildfires",
+    "quote": "The first wildfire to be discovered was the Pipeline Fire on June 12",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "2012 voters approved a bond for thinning in Rio de Flag and Lake Mary watersheds",
+    "verdict": "supported",
+    "sourceUrl": "https://nicholasinstitute.duke.edu/sites/default/files/projects/nbs-roadmap/case-studies/CAR13246.pdf",
+    "quote": "In November 2012, Flagstaff voters approved a $10 million bond … Rio de Flag and Lake Mary watersheds",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Arizona warmed about 1.1 °C (two degrees F) in the last century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+    "quote": "The state has warmed about two degrees (F) in the last century.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1]",
+    "claim": "April snowpack decreased at all Arizona sites since 1955",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+    "quote": "Snowpack has decreased at most sites in the basin and all sites in Arizona.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Wildfire severity, frequency and extent likely to increase",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+    "quote": "Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Drier soils, longer dry spells, more severe drought; shorter ski seasons",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+    "quote": "soils are likely to be drier, and periods without rain are likely to become longer, making droughts more severe",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3]",
+    "claim": "Bark beetles infested about 40,000 ha (100,000 acres)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+    "quote": "bark beetles, which have infested 100,000 acres in Arizona",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Wildfire smoke reduces air quality and increases medical visits",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+    "quote": "Wildfire smoke can reduce air quality and increase medical visits for chest pains, respiratory problems",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Pulliam AP 1991–2020 snowfall about 229 cm; precipitation about 521 mm; station 2,135 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00003103&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "FLAGSTAFF PULLIAM AP … 2134.5, 20.52, 90.1",
+    "via": "page"
+   },
+   {
+    "field": "place.localContrast",
+    "claim": "Phoenix Sky Harbor JJA highs about 41 °C; elevation 331 m; 183 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phoenix,_Arizona",
+    "quote": "Mean daily maximum … 104.2 (40.1) | 106.5 (41.4) | 105.1 (40.6); 7.22 (183)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Sunset Crater youngest volcano in the field, eruption around 1085",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/sucr/learn/historyculture/index.htm",
+    "quote": "Sunset Crater Volcano is the youngest volcano in the San Francisco Volcanic Field. Its eruption, around the year 1085",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Walnut Canyon cliff dwellings 1125–1250 CE; farming along the rim",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/waca/index.htm",
+    "quote": "protects a series of ancient cliff dwellings built between 1125 and 1250 CE",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Wupatki established 1924 for Citadel and Wupatki pueblos; 35,422 acres",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/wupa/learn/historyculture/index.htm",
+    "quote": "established by President Calvin Coolidge on December 9, 1924, to preserve Citadel and Wupatki pueblos",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Every Moonwalker trained in Flagstaff; Bonito Lava Flow; Cinder Lake crater field 1967",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/walk-footsteps-apollo-astronauts-a-field-guide-northern-arizona-astronaut-training",
+    "quote": "Every astronaut who walked on the Moon trained in Flagstaff, AZ.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Douglass chose Flagstaff in 1894; Slipher’s groundwork for cosmology, galaxy recession",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lowell_Observatory",
+    "quote": "Lowell hired American astronomer Andrew E. Douglass to find a suitable location … in 1894",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "1928 astrograph from his brother; Pluto 18 February 1930 on plates of 23 and 29 January",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lowell_Observatory",
+    "quote": "On 18 February 1930, Tombaugh was examining two plates taken on 23 January and 29 January and discovered Pluto.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "ACIC on Lowell campus 1961–1969 using 24-inch Clark Telescope",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lowell_Observatory",
+    "quote": "Between 1961 and 1969, the ACIC established offices on Lowell Observatory's campus to make use of the 24-inch Clark Telescope.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Clark refractor built 1896, now used for public education",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lowell_Observatory",
+    "quote": "The telescope, built in 1896 for $20,000",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Douglass began tree-ring work in 1894; Flagstaff chronology 500 years long in 1914",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_Ellicott_Douglass",
+    "quote": "Douglass's Flagstaff chronology of Ponderosa Pine, which was 500 years long in 1914",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Population (2020) and note; straight-line distance and bearing from coordinates",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Doney_Park,_Arizona",
+    "quote": "As of the 2020 census, Doney Park had a population of 5,910.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Population (2020) and note; straight-line distance and bearing from coordinates",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Williams,_Arizona",
+    "quote": "Founded in 1881 … southern terminus of the Grand Canyon Railway",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Population (2020) and note; straight-line distance and bearing from coordinates",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kachina_Village,_Arizona",
+    "quote": "Kachina Village is primarily a bedroom community for Flagstaff.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Population (2020) and note; straight-line distance and bearing from coordinates",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Valley,_Arizona",
+    "quote": "Fort Valley is located on the border with the city of Flagstaff.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[5]",
+    "claim": "Population (2020) and note; straight-line distance and bearing from coordinates",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Munds_Park,_Arizona",
+    "quote": "sits at an elevation of 6,510 feet (1,980 m), and is surrounded by the Coconino National Forest",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Sedona about 38 km SSW (computed from coordinates)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+    "quote": "Coordinates: 34°52′11″N 111°45′40″W / 34.86972°N 111.76111°W (Sedona infobox)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Phantom Ranch about 109 km NNW (computed from coordinates)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+    "quote": "Phantom Ranch's elevation is 2,460 feet (750 m); coordinates 36.10605°N 112.09469°W",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "2023 USDA map: Flagstaff mostly 6a, a 5b patch west of the city marker",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png",
+    "quote": "Map image: city dot in 6a shading, 5b patch immediately west",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell[0..1]",
+    "claim": "Peas, broccoli, kale, cabbage, spinach, carrots, radishes, scallions handle Flagstaff weather",
+    "verdict": "supported",
+    "sourceUrl": "https://www.flagstaffbusinessnews.com/protecting-your-garden-from-spring-frosts/",
+    "quote": "frost-tolerant plants such as peas, broccoli, kale, cabbage, spinach, carrots, radishes and scallions that handle Flagstaff's weather",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "claim": "Day–night swings slow ripening of tomatoes, melons, cucumbers; season mid-June to mid-September; freezes any time",
+    "verdict": "supported",
+    "sourceUrl": "https://thearb.org/tips-for-growing-warm-season-crops/",
+    "quote": "Large differences between day and night temperatures can slow fruit ripening",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Cooler places such as Flagstaff often lose fruit to late freeze; apples and pears bloom later",
+    "verdict": "supported",
+    "sourceUrl": "https://cales.arizona.edu/yavapai/anr/hort/byg/archive/freezedamageinfruitcrops2016.html",
+    "quote": "cooler locations such as Prescott and Flagstaff often do",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Above 6,000 ft choose varieties needing more than 1,000 chilling hours",
+    "verdict": "supported",
+    "sourceUrl": "https://www.extension.arizona.edu/sites/default/files/2024-10/FruitTreeChillingRequirements.pdf",
+    "quote": "for elevations above 6,000 ft, varieties with chilling requirements above 1,000 hours",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Flagstaff soils tip from neutral toward alkaline",
+    "verdict": "supported",
+    "sourceUrl": "https://coconinomgassociation.blogspot.com/2011/06/gardening-excetera-column-62511.html",
+    "quote": "Flagstaff soils tend to lean from neutral toward alkaline",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Clay hardens when dry; cinders everywhere loosen it; add organic matter",
+    "verdict": "supported",
+    "sourceUrl": "https://highcountrygardener.blogspot.com/2009/02/gardening-101-manufacturing-soil-rev.html",
+    "quote": "clay is abundant in Flagstaff … volcanic cinders are everywhere",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "CC0; description names Flagstaff, Arizona looking north at the San Francisco Peaks; 11 April 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flagstaff_with_San_Fransisco_Peaks.jpg",
+    "quote": "Flagstaff, Arizona, looking north at the San Fransisco Peaks",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "inside the San Francisco volcanic field and next to Mount Elden, a dacite lava dome. Humphreys Peak, Arizona’s highest point, rises to an elevation of 3,851 m",
+    "now": "inside the San Francisco volcanic field, with Mount Elden, a dacite lava dome, rising on the city’s northeast side. Humphreys Peak, Arizona’s highest point, rises to an elevation of 3,852 m",
+    "why": "Humphreys Peak article and Flagstaff article give 12,637 ft (3,852 m); “next to” replaced by the computed bearing (Elden summit lies northeast of downtown)."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "when thunderstorms form over the San Francisco Peaks",
+    "now": "when thunderstorms can build first over the San Francisco Peaks",
+    "why": "NWS documents convection forming first over the Peaks for one event (20 July 2010), not as a rule."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Clay and clay loam mixed with volcanic cinders and basalt, over limestone and sandstone in places",
+    "now": "Clay-rich soils mixed with abundant volcanic cinders, over limestone and basalt",
+    "why": "Master Gardener sources describe clay and cinders; Wikipedia geology gives limestone with a basalt layer; “clay loam” and sandstone subsoil were unsourced."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "limestone, sandstone and volcanic debris … the University of Arizona Extension help desk tests soil pH",
+    "now": "clay, cinders and organic matter per Master Gardeners; pH range an editor’s estimate",
+    "why": "Limestone/sandstone soil claim came from a commercial page not confirmed; the extension help-desk claim could not be confirmed."
+   },
+   {
+    "field": "place.growability.growsWell[2]",
+    "was": "Late-blooming apples such as Rome Beauty, and pears",
+    "now": "Apples and pears, which bloom later than other fruit trees and give more reliable crops",
+    "why": "Rome Beauty recommendation could not be traced to a confirmed page."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "was": "Cherries, plums and apricots, which bloom early and lose blossoms to late frost",
+    "now": "Early-blooming fruit trees, whose blossoms are often lost to late spring freezes",
+    "why": "Sources speak of early bloom and late frost in general, not of these species."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "blossoms die below about −4 °C … and late bloomers such as Rome Beauty",
+    "now": "damage usually at about −2 °C or lower; Rome Beauty dropped",
+    "why": "Extension fact sheet gives damage usually at 28 °F or lower (about −2 °C); 25 °F and Rome Beauty not confirmed."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "and the Tunnel Fire about 10,700 ha north of the city in April 2022, destroying 30 homes",
+    "now": "and the Tunnel Fire, which broke out in April 2022, burned about 10,700 ha north of the city and destroyed 30 homes",
+    "why": "The Tunnel Fire ignited 17 April 2022 but burned until it was contained on 3 June."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "in 2021 the Museum Fire scar above the city threatened up to 400 homes and businesses.",
+    "now": "on 17 August 2021 storms over the Museum Fire scar flooded at least 24 homes in the Mount Elden Estates and Sunnyside areas.",
+    "why": "The 400-homes figure came from a news page not confirmed; NWS Flagstaff gives the 2021 damage count."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "when about 91 cm of snow fell at the airport in one day",
+    "now": "when Flagstaff set its daily snowfall record of about 91 cm",
+    "why": "Wikipedia gives the record for the city; the station location is not stated with it."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "a spotter estimated flows about 0.6 m deep through Timberline in July 2010",
+    "now": "a spotter estimated debris flows about 0.6 m deep in many places around Timberline in July 2010",
+    "why": "NWS: “Debris flows estimated to be 2 feet deep in many locations”; wording kept closer to the source."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "is still used for public observing",
+    "now": "is now used for public education",
+    "why": "Lowell Observatory article: “now used for public education”."
+   },
+   {
+    "field": "experience.feel",
+    "was": ", and January nights drop to about −8 °C, cold the deserts below rarely know.",
+    "now": " and January nights drop to about −8 °C.",
+    "why": "Comparison with desert nights was unsourced."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "and on 21 February 2019 about 91 cm fell there in one day.",
+    "now": "and on 21 February 2019 Flagstaff set its daily record, about 91 cm.",
+    "why": "Wikipedia attributes the daily record to the city without naming the airport."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "and on 21 February 2019 it set a daily record of about 91 cm",
+    "now": "and on 21 February 2019 the city set a daily record of about 91 cm",
+    "why": "Record attributed to the city in the source."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "Monsoon storms often begin over the San Francisco Peaks,",
+    "now": "Monsoon storms can begin over the San Francisco Peaks, as on 20 July 2010,",
+    "why": "NWS documents this for one event, not as a frequency."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "and its scar was still producing damaging debris flows in the 2021 monsoon, when officials warned that up to 400 homes and businesses could flood.",
+    "now": "and its scar was still producing damaging debris flows in the 2021 monsoon; on 17 August that year storms over the scar flooded at least 24 homes in the Mount Elden Estates and Sunnyside areas, and the warning was raised to a Flash Flood Emergency.",
+    "why": "400-homes warning not confirmed; NWS August 2021 summary gives the damage and the emergency."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "In April 2022 the Tunnel Fire burned about 10,700 ha north of the city and destroyed 30 homes",
+    "now": "The Tunnel Fire, which broke out in April 2022, burned about 10,700 ha north of the city and destroyed 30 homes",
+    "why": "Fire ignited in April but burned until June."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "in 2007 a USGS researcher warned that",
+    "now": "in 2007 a USGS researcher suggested that",
+    "why": "Source says the researcher “speculated”."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Beale’s wagon road passed Antelope Spring, at the foot of Mars Hill, and Edward Whipple opened a saloon on it in 1871.",
+    "now": "In the days of Beale’s wagon road the area was known as Antelope Spring, after a spring at the foot of Mars Hill, and Edward Whipple opened a saloon on the road in 1871.",
+    "why": "Source says the area was known as Antelope Spring at the time of the road, not that the road passed the spring."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Red Moenkopi sandstone quarried east of town built the downtown.",
+    "now": "Red Moenkopi sandstone, quarried just east of town, built many of the historic downtown buildings.",
+    "why": "Source: “many of the historic downtown buildings”."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "Air Force cartographers mapped it with Lowell’s 24-inch telescope for Apollo landing sites, and the USGS moved its astrogeology programme to the city in the early 1960s. Every astronaut who walked on the Moon trained here, on the Bonito Lava Flow at Sunset Crater and at Cinder Lake, where in 1967 the USGS created a crater field to simulate the lunar surface.",
+    "now": "From 1961 to 1969 Air Force cartographers worked on Lowell’s campus, mapping it with the 24-inch Clark telescope, and the USGS moved its astrogeology programme to the city in 1962. Every astronaut who walked on the Moon trained in Flagstaff; training sites included the Bonito Lava Flow at Sunset Crater and the Cinder Lake crater field, created in 1967 to simulate the lunar landscape.",
+    "why": "USGS field guide lists the sites without saying every astronaut used both; ACIC dates from the Lowell article; who built the crater field is not stated in the source."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.flood.note",
+    "claim": "In 2021 the Museum Fire scar threatened up to 400 homes and businesses",
+    "why": "Only on a news page read as a search result, with conflicting figures (400 homes and 35 businesses; nearly 500 homes); replaced by the NWS damage count."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "The University of Arizona Extension help desk tests soil pH",
+    "why": "Not confirmed on any page read."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Blossoms die below about −4 °C; late bloomers such as Rome Beauty",
+    "why": "Not confirmed; extension snippet gives damage usually at 28 °F (about −2 °C)."
+   },
+   {
+    "field": "experience.feel",
+    "claim": "January cold the deserts below rarely know",
+    "why": "Unsourced comparison."
+   }
+  ]
+ }
 }
