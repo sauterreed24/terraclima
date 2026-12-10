@@ -781,7 +781,20 @@ export default function App() {
       applyFilterTriggerDock();
     });
     io.observe(quickSearchRow);
-    return () => { io.disconnect(); quickSearchInViewRef.current = false; setFilterTriggerDock(null); };
+    // When results change after a search (text that arrives with the profile files can turn "no
+    // results" into one), the page reflows and the row can leave the screen without the observer
+    // reporting it: the button then stayed docked below a small phone's screen (S2l, round 19).
+    // Re-check the row's position whenever the page changes size.
+    const recheck = () => {
+      const r = quickSearchRow.getBoundingClientRect();
+      const inView = r.bottom > 0 && r.top < window.innerHeight;
+      if (inView === quickSearchInViewRef.current) return;
+      quickSearchInViewRef.current = inView;
+      applyFilterTriggerDock();
+    };
+    const ro = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(recheck);
+    ro?.observe(document.body);
+    return () => { io.disconnect(); ro?.disconnect(); quickSearchInViewRef.current = false; setFilterTriggerDock(null); };
   }, [quickSearchRow, quickSearchSlot, applyFilterTriggerDock]);
   useEffect(() => {
     filterSheetOpenRef.current = filterSheetOpen;
