@@ -11,21 +11,20 @@
   "lat": 44.7631,
   "lon": -85.6206,
   "elevationM": 190,
-  "reliefContext": "Bay-indented eastern Lake Michigan shore; lake moderation is strong year-round.",
-  "biome": "Northern hardwood-conifer / Great Lakes fruit belt",
+  "reliefContext": "Traverse City sits at the head of Grand Traverse Bay, an arm of Lake Michigan about 51 km long that reaches depths of about 190 m. The Old Mission Peninsula splits the bay into East and West arms, and the Leelanau Peninsula separates it from the open lake.",
+  "biome": "Northern hardwood–conifer forest on glacial moraines, cut over for lumber and partly cleared for cherry orchards and vineyards",
   "koppen": "Dfb",
   "archetypes": [
    "lake-moderated",
-   "orchard-valley",
    "lake-effect-snowbelt"
   ],
   "drivers": [
    "lake-effect",
-   "river-moderation"
+   "cold-air-drainage"
   ],
-  "summaryShort": "North America's most famous cherry country — Lake Michigan's moderation makes fruit possible this far north.",
-  "summaryImmersive": "Traverse City's climate is written by Lake Michigan. The deep bay and the open lake to the west delay spring bloom past the last frost, then stretch the autumn into October. This narrow band of lake-moderated shoreline — the Leelanau and Old Mission peninsulas — is the heart of Michigan's tart-cherry belt (the state grows about 70% of the US crop) and is quietly becoming one of North America's great cool-climate wine regions. Winters are properly snowy with lake-effect bands, but the lake also pulls winter's cold punch; the coldest nights are never as deep as inland Michigan.",
-  "whyDistinct": "The lake is the engine — moderating temperature, delaying spring bloom until after frost, lengthening autumn, and producing lake-effect snow that insulates soil in winter.",
+  "summaryShort": "Cherry and wine country at the head of Grand Traverse Bay, where growers credit Lake Michigan with holding spring bloom back past the worst frosts.",
+  "summaryImmersive": "Two long arms of Grand Traverse Bay meet at Traverse City’s waterfront, and between them the Old Mission Peninsula runs north for about 27 km, its hills lined with cherry trees and vines. Growers here have long credited the water: Lake Michigan and the deep bay warm slowly in spring, which, by the account of a comment on the 1982 petition for the Leelanau wine area, holds fruit development back beyond the most serious frosts and then softens autumn’s first cold snaps. The same water feeds winter. North-northwest winds draw lake-effect bands across the city, and the airport station averages about 258 cm of snow a year. Summers are warm rather than hot, with July afternoons near 27°C. Michigan leads the country in tart cherries, the National Cherry Festival fills the waterfront each July, and the old state hospital now houses shops and flats. The lake also sets the limits: a warm March in 2012 woke the orchards early, and spring freezes destroyed most of the state’s crop.",
+  "whyDistinct": "Lake Michigan and the deep bay warm and cool slowly. In spring the cold water keeps buds from opening until the worst frosts are usually past, and in autumn stored heat delays the first hard freeze, as a comment quoted in the 1982 Leelanau wine-area rule put it. Growers favor hills because, as Michigan State University notes, upland sites escape frost that settles in low hollows. In winter the same open water feeds lake-effect snow on north-northwest winds. How many frost-free days the bay adds at Traverse City itself has not been measured here; that part is inferred from the terrain and growers’ accounts.",
   "climate": {
    "tempHighC": [
     -2.8,
@@ -120,91 +119,100 @@
    "diurnalWinterC": 7
   },
   "soil": {
-   "texture": "Sandy loam on glacial moraines",
+   "texture": "Loamy sand and sandy loam on glacial moraines (Leelanau series and related soils)",
    "drainage": "good",
    "phRange": [
-    6,
-    7
+    5.6,
+    7.3
    ],
-   "organicMatterPct": [
-    2,
-    5
-   ],
-   "waterHolding": "moderate"
+   "waterHolding": "low",
+   "notes": "The Leelanau series is a very deep, well-drained soil formed in sandy and loamy deposits on Wisconsinan ground and end moraines, with slopes up to 50%. Its published reaction could not be read for this check, so the pH range of 5.6–7.3 is an editor’s estimate for sandy moraine soils, and the low water-holding capacity is inferred from the sandy texture. Parcel soils vary widely across the moraines, so a site test is still needed."
   },
   "growability": {
    "score": 82,
    "hardinessZone": "6a",
    "growsWell": [
-    "Tart cherries (world-class)",
+    "Tart cherries (Montmorency) on hilly, frost-draining sites",
     "Sweet cherries",
     "Apples",
-    "Cold-climate wine grapes (Riesling, Chardonnay)",
-    "Blueberries",
-    "Hops"
+    "Riesling, Chardonnay, Pinot gris and Pinot noir wine grapes on the peninsulas"
    ],
    "tricky": [
-    "Heat-loving crops without warm microsites",
-    "Long-season peppers"
+    "Fruit on low ground where frosty air settles",
+    "Long-season, heat-loving vegetables without a warm, sheltered spot",
+    "Anything needing more than about 160 frost-free days"
    ],
-   "orchard": "The eastern continental fruit belt's centerpiece."
+   "orchard": "Fruit has grown here since Peter Dougherty planted Michigan’s first cherry trees in 1852, and the first commercial orchard on the Old Mission Peninsula followed in 1893. Michigan State University notes that rolling ground gives upland orchards frost protection, while frost settles in low hollows on nights when hilltops escape it. European wine grapes followed from 1974, and the Old Mission Peninsula AVA now holds 11 wineries.",
+   "homeGarden": "The 2023 USDA map puts the city in zone 6a, with 6b on parts of the peninsulas and 5b a short way inland, so plants hardy to 5b give a margin. The grid record gives about 162 frost-free days, enough for most vegetables, though peppers and melons do best in a warm, sheltered bed. Sandy moraine soils drain fast and hold little water, so compost and summer watering help."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "stable"
+    "trend": "mixed",
+    "note": "Michigan State University notes that most of the state’s major wildfires in recent decades have burned in jack pine forests, and the state DNR says nine of ten Michigan wildfires are caused by people."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "In April 2026, during record Michigan flooding, the Boardman River washed out a bridge at the USGS streamgage at Beitner Road near the city; in May 2020 heavy rain sent Kids Creek over its banks and flooded basements at Munson Medical Center and Building 50."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "mixed",
+    "note": "About 823 mm of precipitation is spread through the year and the longest dry spell averages about 18 days, but sandy moraine soils hold little water, so orchards and gardens dry quickly in a hot spell."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid record averages less than one day a year above 35°C and about four or five nights above 20°C; the airport station’s record high is 41°C, set in 1936."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −20°C in the grid record (−21.5°C in the airport’s 1991–2020 normals), and the station’s record low is −38°C, on 17 February 1979."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Canadian wildfire smoke brought Michigan’s first fine-particle Action Day advisories in June 2023 and a statewide Action Day later that month; Traverse City logged 16 Action Days that summer. Smoke returned to northern Michigan in 2024 and 2025, and in July 2026 the state issued a statewide air quality alert."
    },
    "storm": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "Great Lakes storms and occasional derechos."
+    "note": "On 2 August 2015 straight-line winds of about 95–130 km/h, locally 145–160 km/h, felled thousands of trees and power lines across northern Michigan, with severe damage around Glen Arbor; lake-effect bands bring sudden whiteouts in winter."
    },
    "landslide": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "The hazard here is mainly on Lake Michigan’s bluffs and beaches: in February 1995 a stretch of beach about 490 m long at Sleeping Bear Point slid into the lake, about 36 km west-northwest."
    },
    "coastal": {
-    "level": "low",
-    "trend": "worsening",
-    "note": "Lake-level extremes affect shoreline."
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Lake Michigan–Huron’s monthly record high (October 1986) stood about 1.9 m higher than its record low (January 2013); in October 2019 high water and waves washed over Clinch Park and closed part of Marina Drive, and the 2019–2020 high water undermined the Boardman River wall downtown."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 50,
-    "winterLowDeltaC": 4,
-    "growingSeasonDeltaDays": 25,
-    "note": "vs inland northern Michigan."
+    "radiusKm": 60,
+    "winterLowDeltaC": 2.7,
+    "note": "vs Cadillac, about 60 km south-southeast and inland: January nights average −8.3°C at Cherry Capital Airport against −11.0°C at Cadillac (1991–2020 station normals)."
    }
   ],
   "nearbyContrasts": [
    {
-    "label": "Cadillac / inland Michigan",
-    "note": "Colder winters, shorter growing season."
+    "label": "Cadillac, inland Michigan",
+    "note": "About 60 km south-southeast, at an elevation of about 400 m and away from the bay. Its 1991–2020 normals give January nights near −11°C and a coldest night of an average year near −26°C, against −8.3°C and −21.5°C at Traverse City’s airport; the 2023 USDA map shades it 5a."
    },
    {
-    "label": "Lake-front Leelanau tip",
-    "note": "Even more moderated; wine country sweet spot."
+    "placeId": "door-county-wi",
+    "label": "Door County (Fish Creek), WI",
+    "note": "Across Lake Michigan, about 134 km west-northwest, on the upwind shore. The atlas record gives winter nights near −10°C against about −7°C here, a coldest night of an average year near −24°C, and about 1,150 growing degree-days against about 1,330."
+   },
+   {
+    "placeId": "mackinac-island-mi",
+    "label": "Mackinac Island, MI",
+    "note": "About 147 km north-northeast in the Straits of Mackinac. The atlas record gives summer afternoons near 23°C against about 26°C here, and snow on the ground on about 140 days a year against about 103."
    }
   ],
   "scores": {
@@ -218,130 +226,1362 @@
   "liveSignals": {
    "costPressure": 64,
    "accessFriction": 18,
-   "note": "A strong regional hospital, commercial airport, and year-round services make Traverse City unusually practical for a small northern climate refuge; resort-town housing pressure, short-term-rental politics, and summer congestion are the real frictions.",
+   "note": "Munson Medical Center, opened in 1925, serves much of Northern Michigan, and Cherry Capital Airport is the state’s third-busiest. BATA runs local buses and Indian Trails runs intercity coaches. Summer brings crowds: the city of about 15,700 hosts about 500,000 visitors in Cherry Festival week. No local housing-cost source was checked here; the app shows Census figures.",
    "sources": [
     {
-     "label": "City of Traverse City - CDBG housing and community needs plan",
-     "url": "https://www.traversecitymi.gov/projects/cdbg-entitlement-community.html"
-    },
-    {
-     "label": "Cherry Capital Airport - 2026 air service",
-     "url": "https://tvcairport.com/"
-    },
-    {
-     "label": "Munson Medical Center - regional referral center",
-     "url": "https://www.munsonhealthcare.org/munson-medical-center/about-us"
+     "label": "Wikipedia — Traverse City, Michigan (history, transport, festivals)",
+     "url": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan"
     }
    ]
   },
   "relocationFit": [
    "fruit growers",
    "winemakers",
-   "families wanting four real seasons"
+   "winter-sports families",
+   "retirees wanting regional services",
+   "four-season lake life"
   ],
   "travelFit": [
-   "cherry blossom",
-   "wine country",
-   "summer lake season"
+   "cherry country",
+   "wine trails",
+   "summer lake season",
+   "sand dunes",
+   "cross-country skiing"
   ],
-  "whoWouldLove": "Those drawn to working fruit country and cold, bright Great Lakes winters.",
-  "whoMightNot": "Anyone unwilling to endure serious lake-effect winter.",
-  "confidence": "high"
+  "whoWouldLove": "People who want warm, rarely hot summers on the water, a real snow winter with skiing close to town, fruit and wine country on the doorstep, and a regional hospital and airport in a city of about 15,700.",
+  "whoMightNot": "Anyone who dislikes long snowy winters (about 258 cm a year at the airport), summer festival crowds, or shoreline and river property that high lake levels and spring floods have recently damaged.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Traverse City",
+    "role": "hub",
+    "population": "15,678 (2020)",
+    "note": "County seat of Grand Traverse County and the largest city in Northern Michigan, at the head of both arms of the bay; settled in 1847 and incorporated as a city in 1895."
+   },
+   {
+    "name": "Peninsula Township (Old Mission Peninsula)",
+    "role": "town",
+    "population": "6,068 (2020)",
+    "note": "Coterminous with the Old Mission Peninsula; cherry orchards, the Old Mission Peninsula AVA’s wineries and Mission Point Light at its tip."
+   },
+   {
+    "name": "Elk Rapids",
+    "role": "village",
+    "population": "1,529 (2020)",
+    "note": "Antrim County’s largest incorporated community, about 22 km northeast on the East Arm, where the Elk River runs through the village to the bay."
+   },
+   {
+    "name": "Suttons Bay",
+    "role": "village",
+    "population": "613 (2020)",
+    "note": "About 24 km north on the Leelanau Peninsula’s bay shore; founded in 1854 and closely tied to sweet and tart cherry growing."
+   },
+   {
+    "name": "Peshawbestown",
+    "role": "tribal",
+    "note": "About 29 km north on M-22; seat of the Grand Traverse Band of Ottawa and Chippewa Indians’ tribal offices and site of an annual August pow-wow."
+   },
+   {
+    "name": "Northport",
+    "role": "village",
+    "population": "496 (2020)",
+    "note": "Near the northern tip of the Leelanau Peninsula, about 41 km north; Leelanau County’s seat from 1863 to 1883."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Sleeping Bear Dunes National Lakeshore",
+    "kind": "nature",
+    "season": "summer",
+    "note": "Authorized in 1970, the lakeshore protects about 56 km of Lake Michigan coast and the Manitou Islands; the Dune Climb and Pierce Stocking Scenic Drive are in its Leelanau County section, near Glen Arbor about 32 km west-northwest."
+   },
+   {
+    "label": "National Cherry Festival",
+    "kind": "seasonal",
+    "season": "July",
+    "note": "Held since 1925, when it began as a spring “Blessing of the Blossoms”; now a July festival of parades, fireworks and an air show that draws about 500,000 visitors."
+   },
+   {
+    "label": "Old Mission Peninsula wine trail and Mission Point Light",
+    "kind": "food-drink",
+    "season": "summer and autumn",
+    "note": "Eleven wineries on the peninsula, reached by M-37, which runs up its spine to Mission Point Light, a few hundred metres south of the 45th parallel; the wineries hold a harvest festival each October."
+   },
+   {
+    "label": "Village at Grand Traverse Commons",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The restored Kirkbride buildings of the former Northern Michigan Asylum (1885–1989), reopened from 2002 as shops, restaurants and homes."
+   },
+   {
+    "label": "TART trails",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "A network of non-motorized trails in and around the city, including the path along Boardman Lake at Hull Park."
+   },
+   {
+    "label": "Sea kayaking off the Old Mission Peninsula",
+    "kind": "water",
+    "season": "summer",
+    "note": "The bay shelters paddlers from the prevailing westerly winds and Lake Michigan waves; rentals and guided tours are offered."
+   },
+   {
+    "label": "Traverse City State Park beach",
+    "kind": "water",
+    "season": "summer",
+    "note": "About 250 campsites and a beach on the East Arm of the bay, in East Bay Township."
+   },
+   {
+    "label": "Hickory Hills",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "City-owned ski area in neighboring Garfield Township with downhill and cross-country skiing and snowboarding, plus hiking trails and disc golf in summer."
+   }
+  ]
  },
  "experience": {
-  "feel": "Traverse City feels like cherry country written by Lake Michigan — a deep bay and open lake to the west delay spring bloom past the last frost, stretch autumn into October, and keep July afternoons in the mid-20s while inland Michigan roasts.",
+  "feel": "Lake-tempered four-season country: January nights near −8°C under frequent lake-effect snow, July afternoons near 27°C with only a few warm nights, and a long autumn on two arms of a deep bay.",
   "seasons": {
-   "winter": "Properly snowy but lake-moderated — afternoons near freezing, nights near −7°C, and lake-effect bands that blanket orchards in an insulating snowpack the growers actually depend on.",
-   "spring": "Late and deliberate — the lake holds cold until bloom timing is safe, then the Leelanau and Old Mission peninsulas erupt in cherry blossom and the first wine-country patio days.",
-   "summer": "The glory season — highs near 25°C, long evenings on the bay, cherry harvest in July, and a tourist town that earns its resort reputation without ever overheating.",
-   "autumn": "Extended and golden — lake heat stretching hang-time for wine grapes, hardwood color on the peninsulas, and a crisp return to single-digit afternoons by November."
+   "winter": "Afternoons near 0°C and nights near −7°C. North-northwest winds draw lake-effect bands across the city, the airport averages about 258 cm of snow a year, and snow lies on the ground on about 103 days.",
+   "spring": "Slow to warm: March afternoons near 5°C climb to about 19°C in May, while the cold bay, growers say, holds bud-burst back. Blossom Days celebrates the orchards in spring, and a late frost can still wipe out a season’s cherries.",
+   "summer": "Afternoons near 26°C and nights near 14°C, with only about four or five nights a year above 20°C. The National Cherry Festival takes over the waterfront in July, and the peninsulas’ beaches and wineries fill.",
+   "autumn": "Afternoons ease from about 22°C in September to 8°C in November. October is the wettest month, at about 100 mm, the wineries hold their harvest festival, and lake-effect snow returns in November."
   },
-  "travelerFit": "Visitors come for cherry blossom, the Leelanau wine trail, summer lake season, and North America's most famous tart-cherry country.",
-  "residentFit": "It rewards fruit growers, winemakers, and families who want four real seasons with unusually strong regional services for a small northern town.",
-  "texture": "Working fruit country with resort-town energy — the main things to weigh are serious lake-effect winter, housing pressure, and declining lake ice shifting bloom timing."
+  "travelerFit": "Visitors come for summer on the bay, the National Cherry Festival, the Old Mission and Leelanau wine trails, Sleeping Bear Dunes, and winter skiing at Hickory Hills.",
+  "residentFit": "It suits people who want lake life and real winters with a regional hospital, a commercial airport and a community college close by, and growers who work the peninsula orchards and vineyards.",
+  "texture": "The water that makes the fruit belt also floods it and buries it: high lake levels in 2019–2020 damaged the waterfront, the April 2026 flood washed out a Boardman River bridge, a 2012 spring freeze wiped out most of the cherry crop, and winters bring about 258 cm of snow."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Cherry Capital AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Source of all of this place’s own climate figures; station mapping for this Tier B place is a reviewed exception.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "MSU Extension fruit research",
-    "kind": "academic"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Traverse City Cherry Capital Airport (USW00014850)",
+    "kind": "noaa",
+    "note": "Annual precipitation normal about 740 mm; about 149 days a year with a low below freezing. No snowfall normal is published in this file.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00014850&format=csv"
    },
    {
-    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "label": "Wikipedia — Traverse City, Michigan (climate table from NOAA 1991–2020 normals; history; geography)",
+    "kind": "other",
+    "note": "Airport snowfall about 258 cm a year; record high 41°C (1936), record low −38°C (17 February 1979).",
+    "url": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Michigan",
+    "kind": "usda",
+    "note": "Read directly from the map: the city 6a; peninsula tips partly 6b; 5b a short way inland; Cadillac 5a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MI300_HS.png"
+   },
+   {
+    "label": "NWS Gaylord — Lake effect snow",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "note": "Lists Traverse City, Leland and Kalkaska under north-northwest flow.",
+    "url": "https://www.weather.gov/apx/les"
+   },
+   {
+    "label": "NWS Gaylord — August 2, 2015 severe weather recap",
+    "kind": "noaa",
+    "note": "Straight-line winds of about 95–130 km/h, locally about 145–160 km/h.",
+    "url": "https://www.weather.gov/apx/2015Aug2recap"
+   },
+   {
+    "label": "USGS — Response to April 2026 Michigan and Wisconsin floods",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/centers/upper-midwest-water-science-center/news/usgs-response-april-2026-michigan-and-wisconsin"
+   },
+   {
+    "label": "USGS — Washed out bridge over flooded Boardman River near Traverse City",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/media/images/washed-out-bridge-over-flooded-boardman-river-near-traverse-city"
+   },
+   {
+    "label": "USGS — Popular beach disappears underwater in huge coastal landslide, Sleeping Bear Dunes",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/publications/popular-beach-disappears-underwater-huge-coastal-landslide-sleeping-bear-dunes"
+   },
+   {
+    "label": "NPS — Sleeping Bear Dunes geology auto tour",
+    "kind": "other",
+    "url": "https://www.nps.gov/slbe/planyourvisit/geologytour.htm"
+   },
+   {
+    "label": "USDA NRCS — Official series description, Leelanau series",
+    "kind": "usda",
+    "note": "Read only from a search result summary: very deep, well drained, sandy and loamy moraine deposits; the reaction (pH) was not available.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LEELANAU.html"
+   },
+   {
+    "label": "Wikipedia — Leelanau Peninsula AVA (1982 ATF final rule, public domain text)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Leelanau_Peninsula_AVA"
+   },
+   {
+    "label": "Wikipedia — Old Mission Peninsula AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Old_Mission_Peninsula_AVA"
+   },
+   {
+    "label": "Wikipedia — Peninsula Township, Michigan (Old Mission Peninsula)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Peninsula_Township,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Cherry production in Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cherry_production_in_Michigan"
+   },
+   {
+    "label": "Wikipedia — Grand Traverse Bay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Traverse_Bay"
+   },
+   {
+    "label": "Wikipedia — Grand Traverse Band of Ottawa and Chippewa Indians",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Traverse_Band_of_Ottawa_and_Chippewa_Indians"
+   },
+   {
+    "label": "Wikipedia — Sleeping Bear Dunes National Lakeshore",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sleeping_Bear_Dunes_National_Lakeshore"
+   },
+   {
+    "label": "Wikipedia — Climate change in Michigan (drawing on EPA’s 2016 state summary)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Michigan"
+   },
+   {
+    "label": "Wikipedia — Cadillac, Michigan (NOAA 1991–2020 normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cadillac,_Michigan"
+   },
+   {
+    "label": "Wikimedia Commons — Boardman River, Traverse City (hero photo, CC BY 2.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Boardman_River_-_Traverse_City,_Michigan_(22410904091).jpg"
+   },
+   {
+    "label": "Wikipedia — Traverse City State Hospital (Northern Michigan Asylum)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Northern_Michigan_Asylum"
+   },
+   {
+    "label": "Wikipedia — Elk Rapids, Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Elk_Rapids,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Suttons Bay, Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Suttons_Bay,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Peshawbestown, Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Peshawbestown,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Northport, Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Northport,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Mission Point Light",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mission_Point_Light"
+   },
+   {
+    "label": "Wikipedia — National Cherry Festival (search result)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/National_Cherry_Festival"
+   },
+   {
+    "label": "NWS Gaylord — Explaining Northern Michigan Snow (training slides)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/apx/spotter/Snow_Climate.pdf"
+   },
+   {
+    "label": "NWS Gaylord — 16 October 2019 heavy rain, wind and lakeshore flooding (search result)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/apx/Oct162019HeavyRainWindLakeshoreFlooding"
+   },
+   {
+    "label": "MSU Extension — With a backwards spring (2012 freeze; search result)",
+    "kind": "academic",
+    "url": "https://www.canr.msu.edu/news/with_a_backwards_spring_mother_nature_pitches_a_change-up_after_a_fastball/"
+   },
+   {
+    "label": "MSU Geography — Fruit production in Michigan (search result)",
+    "kind": "academic",
+    "url": "https://project.geo.msu.edu/geogmich/fruit.html"
+   },
+   {
+    "label": "MSU Extension — Understand wildfire hazards in Michigan (search result)",
+    "kind": "academic",
+    "url": "https://www.canr.msu.edu/news/understand_wildfire_hazards_in_michigan"
+   },
+   {
+    "label": "Michigan DNR — fire danger release, May 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.michigan.gov/dnr/about/newsroom/releases/2026/05/05/keep-fire-danger-in-mind-especially-in-northern-lower-peninsula"
+   },
+   {
+    "label": "Michigan EGLE — Wildfire smoke in Michigan resulted in several firsts (search result)",
+    "kind": "other",
+    "url": "https://michigan.gov/egle/newsroom/mi-environment/2023/06/14/wildfire-smoke-in-michigan-resulted-in-several-firsts"
+   },
+   {
+    "label": "Traverse City Ticker — wildfire smoke and Munson Healthcare (search result)",
+    "kind": "other",
+    "url": "https://www.traverseticker.com/news/the-air-quality-problem-how-wildfire-smoke-is-contributing-to-a-busy-summer-for-munson-healthcare/"
+   },
+   {
+    "label": "Interlochen Public Radio — Air quality alerts for northern Michigan, July 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.interlochenpublicradio.org/ipr-news/2026-07-15/air-quality-alerts-issued-for-northern-michigan-as-wildfire-smoke-blankets-region"
+   },
+   {
+    "label": "Interlochen Public Radio — Heavy rains flood Traverse City, May 2020 (search result)",
+    "kind": "other",
+    "url": "https://www.interlochenpublicradio.org/michigan-environment/2020-05-28/heavy-rains-flood-traverse-city"
+   },
+   {
+    "label": "Traverse City Ticker — high-water damage and repair projects (search result)",
+    "kind": "other",
+    "url": "https://www.traverseticker.com/news/high-water-damages-could-top-1m-in-tc-city-eyes-repair-projects-state-funding"
+   },
+   {
+    "label": "Indiana DNR — Lake Michigan lake level fluctuations (search result)",
+    "kind": "other",
+    "url": "https://www.in.gov/dnr/water/lake-michigan/lake-level-fluctuations/"
+   },
+   {
+    "label": "USGS Fact Sheet 020-98 — Sleeping Bear Point landslides (search result)",
+    "kind": "usgs",
+    "url": "https://pubs.usgs.gov/fs/1998/fs020-98/"
+   },
+   {
+    "label": "Michigan Public — 2012 worst year on record for Michigan cherry growers (search result)",
+    "kind": "other",
+    "url": "https://www.michiganpublic.org/economy/2013-01-29/its-official-2012-worst-year-on-record-for-michigan-cherry-growers"
+   },
+   {
+    "label": "Grand Traverse Band — Traditional PowWow listing (search result)",
+    "kind": "other",
+    "url": "https://www.gtbindians.org/events.asp?eid=3617"
+   },
+   {
+    "label": "Michigan Attorney General opinion on the Leelanau County seat (search result)",
+    "kind": "other",
+    "url": "https://www.ag.state.mi.us/opinion/datafiles/1990s/op10085.htm"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025; this Tier B place has no reviewed station mapping yet (a documented exception), but the grid’s monthly highs and lows agree within about 0.5°C with the Cherry Capital Airport 1991–2020 normals. Snowfall comes from that station table, not the grid. The hardiness zone was read from the 2023 USDA state map, which shades the city 6a; the grid’s coldest night of an average year (−20.4°C) sits just on the 6b side of the 6a/6b line, and one commercial zone site lists the city as 6b, so treat it as 6a to 6b. That the lake delays bloom is documented in general terms, but the delay at Traverse City is not measured here. The soil pH range is an editor’s estimate because the Leelanau series description could not be read. Risk levels and scores are editorial; the 2019–2020 shoreline damage, the 2020 flood and the smoke counts rest on search results from local news and state pages rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Longer growing season, warmer winters, lake-ice decline.",
-   "outlook2100": "Lake moderation weakens as Great Lakes warm; ecosystem shifts north.",
+   "outlook2050": "EPA’s state summary, as quoted on Wikipedia, says most of Michigan warmed by about 1.1–1.7°C over the last century, that heavy storms now deliver 31% more precipitation than 50 years ago, and that ice on the Great Lakes forms later or melts sooner. No downscaled projection for Traverse City is loaded in the atlas.",
+   "outlook2100": "The same summary expects the lakes to warm by another 1.7–3.9°C over about 70 years, spring and annual precipitation to rise, and the snow-cover season to shorten; how that changes bloom timing on the peninsulas has not been projected here.",
    "keyShifts": [
     {
-     "variable": "Growing season",
-     "direction": "up"
+     "variable": "Great Lakes ice cover",
+     "direction": "down",
+     "note": "Winter ice coverage on the Great Lakes has fallen by about 63% since the early 1970s, per the EPA summary quoted on Wikipedia."
     },
     {
-     "variable": "Lake ice",
-     "direction": "down"
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "Heavy storms deliver about 31% more precipitation than 50 years ago; in the April 2026 floods 22 Michigan gauges recorded new maximum heights or flows."
     },
     {
-     "variable": "Extreme rainfall",
-     "direction": "up"
+     "variable": "Spring frost exposure for fruit",
+     "direction": "mixed",
+     "note": "In the editor’s reading, warmer late winters like March 2012 can wake buds early and leave them exposed to later freezes, even as average frost dates retreat."
+    },
+    {
+     "variable": "Lake-effect snow season",
+     "direction": "mixed",
+     "note": "Training slides from the NWS Gaylord office note that ice-covered water does not generate significant lake-effect snow, and EPA notes that annual snowfall has risen in much of the Great Lakes region; in the editor’s reading, less ice may lengthen the lake-effect season even as the snow-cover season shortens."
     }
    ],
-   "resilienceNote": "Fruit belt is adapting toward wine grapes; warming helps viticulture but threatens tart-cherry chill reliability."
+   "resilienceNote": "The bay’s moderation depends on water and geography rather than any single temperature, so it should persist, but in the editor’s reading the fruit belt’s margin depends on the timing of warm spells and late frosts, which 2012 showed can fail badly."
   },
   "deepSections": [
    {
-    "id": "traverse-city-lake-delay",
-    "title": "Lake Michigan thermal inertia and bloom-delay horticulture",
+    "id": "traverse-city-cold-water-spring",
+    "title": "Cold water, late buds",
     "paragraphs": [
-     "The bay’s water volume delays spring warming along shore — pushing bloom until after the riskiest advective frosts from continental cold-air outbreaks. That timing is the economic foundation of tart cherries: late flowers, reliable pollination windows, and harvest compressed into July.",
-     "Autumn moderation extends hang-time for wine grapes and color for tourism — the same heat storage that frustrates early-season beachgoers rewards growers."
+     "When the Leelanau Peninsula became Michigan’s second wine appellation in 1982, the federal rule quoted a petition comment that described the mechanism plainly: the moderating effect of Lake Michigan delays fruit development in spring generally beyond the most serious frost period, then prevents sudden drops in temperature in autumn. The Old Mission Peninsula appellation, added in 1987, covers a peninsula about 5 km across at its widest, with deep water on both sides that helps prevent frost in the growing season.",
+     "The grid record gives Traverse City about 162 frost-free days and about 1,330 growing degree-days above 10°C, modest numbers for a fruit district. What makes them work is placement. Michigan State University notes that rolling ground gives upland orchards frost protection while frost settles in low hollows. In the editor’s reading, the peninsulas’ rolling terrain lets cold air slide toward the bays on clear spring nights instead of pooling among the trees.",
+     "The margin is thin. In 2012 an unusually warm March pushed buds open early, and freezes that followed destroyed more than 90% of Michigan’s tart-cherry crop, the worst year on record for the state’s cherry growers. In the editor’s reading, the lake buys time in a normal spring but cannot protect buds that a heat wave has already woken."
     ]
    },
    {
-    "id": "traverse-city-lake-effect",
-    "title": "Lake-effect snow as soil-insulating winter precipitation",
+    "id": "traverse-city-lake-effect-snow",
+    "title": "Snow off the lake",
     "paragraphs": [
-     "Heavy lake-effect snow blankets orchards with an insulating layer that moderates soil freeze–thaw and protects roots — a counterintuitive benefit of otherwise arduous winter maintenance."
+     "The National Weather Service office at Gaylord lists Traverse City, Leland and Kalkaska among the places hit by lake-effect snow when winds blow from the north-northwest. Cold air crossing the warmer open lake picks up heat and moisture, and the snow falls in narrow bands, so sunshine in one place can turn to blinding snow within minutes as a band drifts.",
+     "Cherry Capital Airport’s 1991–2020 normals average about 258 cm of snow a year, on about 59 days with measurable snowfall, most of it from November to March. The grid record gives snow on the ground on about 103 days. A petition comment quoted in the 1982 Leelanau rule credited that cover with keeping soil from freezing and so protecting roots of fruit trees and vines.",
+     "Lake ice works the other way. Training slides from the NWS Gaylord office note that ice-covered water does not generate significant lake-effect snow, and Great Lakes winter ice has fallen by about 63% since the early 1970s. In the editor’s reading, more open water in midwinter could mean more lake-effect episodes even in a warming climate, though no local study was found."
     ]
    },
    {
-    "id": "traverse-city-ice-decline",
-    "title": "Declining Great Lakes ice and the future of moderation",
+    "id": "traverse-city-water-levels-floods",
+    "title": "A bay that rises, and a river that floods",
     "paragraphs": [
-     "As Lake Michigan loses winter ice cover, spring water temperatures rise earlier — potentially advancing bloom into riskier alignment with late frosts. Fruit breeders and growers watch chill-hour trends and bloom phenology together; climate change here is measured in degree-days and bloom date, not annual rainfall alone."
+     "Lake Michigan does not hold a fixed level. Lake Michigan–Huron set its monthly record low in January 2013, and its record high, from October 1986, stood about 1.9 m higher. In 2019 and 2020 the lake ran high again: in October 2019 waves broke over Clinch Park and closed part of Marina Drive, and the 2019–2020 high water undermined the Boardman River wall downtown.",
+     "The Boardman River drains about 740 km² and brings about a third of the bay’s inflow. Four of its five dams have been removed, and the last, at Union Street, is being converted into a fish passage. In late May 2020 heavy rain sent Kids Creek over its banks, flooding basements at Munson Medical Center and Building 50, and in April 2026 snowmelt and record rain washed out a bridge at the USGS streamgage at Beitner Road near the city."
     ]
    }
   ]
  },
  "history": {
-  "why": "Grand Traverse Bay holds summer heat and winter cold in a lake-effect engine: cherries survive because the water delays bloom past frost, then buffers July, while west winds off Lake Michigan can bury the same slopes in snow that insulates soil. The deep bay and the open lake to the west stretch autumn into October. The fruit belt is a thermal trick of shoreline geometry, a narrow band of lake-moderated country that inland counties a few kilometres away do not get. Ice-cover decline is a slow-motion threat to the same frost protection that made cherries rational.",
+  "why": "Grand Traverse Bay and Lake Michigan beyond it are slow to warm and slow to cool, and Traverse City’s orchards depend on that lag. In spring the cold water holds buds back until frosts are less likely; in autumn stored heat delays the first hard freeze. Hilly peninsulas let frosty air drain toward the water, so growers plant on slopes. In winter the same open lake turns north-northwest winds into lake-effect snow, about 258 cm a year at the airport. The local size of the delay has not been measured here, and the protection has limits: a warm March in 2012 let freezes destroy most of the state’s tart cherries.",
   "seasons": {
-   "summer": "Long, bright, and lake-cooled — afternoons near 26°C, nights near 14°C, and a breeze off Grand Traverse Bay that keeps inland humidity at arm's length. July is cherry month: shaker machines strip the tart Montmorency trees on the peninsulas and the National Cherry Festival takes over the waterfront. By August the shallow East Bay is warm enough for long swims, and thunderstorms roll in off Lake Michigan a few evenings a month."
+   "summer": "Long, bright and lake-tempered: afternoons near 26°C, nights near 14°C, and only about four or five nights a year above 20°C. In July the National Cherry Festival brings about 500,000 visitors to the waterfront. Summer storms can be violent: on 2 August 2015 straight-line winds felled thousands of trees across northern Michigan, with heavy damage at Glen Arbor."
   },
   "history": [
-   "In 1852 a Presbyterian missionary named Peter Dougherty planted a few cherry trees beside his mission house on the long finger of land that splits Grand Traverse Bay. Everyone said it was too far north for fruit. The trees thrived, because the deep water on both sides of the peninsula holds back spring bloom until the danger of frost has passed and keeps autumn mild into October. A century and a half later Traverse City calls itself the Cherry Capital of the World, and Michigan grows most of America's tart cherries on the same lake-tempered slopes.",
-   "The bay's first name was Anishinaabe. Odawa and Ojibwe families fished, planted and gathered maple sugar here, and French voyageurs crossing the wide mouth of the bay by canoe called the passage la grande traverse — the long crossing. Treaties in 1836 and 1855 took most of the land. Then came the lumbermen. Perry Hannah, the 'father of Traverse City', made a fortune cutting the white pine forests, and his firm laid out the town and built its brick downtown. In 1885 the state opened the Northern Michigan Asylum here, a vast Italianate hospital whose superintendent believed that beauty was therapy and surrounded patients with gardens, farms and a prize-winning dairy herd.",
-   "When the pines were gone, the cutover land went to orchards, and by the 1920s the town was celebrating its blossoms with a festival that became the National Cherry Festival. In 1980 the Grand Traverse Band of Ottawa and Chippewa Indians became the first tribe to win federal acknowledgement under the government's new recognition process. Wine followed cherries on the same slopes from the 1970s, the old asylum was restored into shops and apartments, and Sleeping Bear Dunes to the west drew summer crowds. The lake still sets the terms: in 2012 a freakish March heatwave coaxed the trees into bloom and an April freeze killed most of the state's tart cherry crop."
+   "Before European settlement the bay lay in the territory of the Council of Three Fires, the Odawa, Ojibwe and Potawatomi. The Odawa called the head of the bay Kitchiwikwedongsing, shortened to Wequetong, “place at the head of the great bay”. French voyageurs named the bay for la grande traverse, the long canoe crossing of its mouth. Presbyterian missionaries Peter Dougherty and John Fleming founded a mission on the peninsula in 1839, and in 1847 Captain Horace Boardman’s party sailed into the river that now bears his name and built a sawmill.",
+   "Lumber built the town. In 1851 Hannah, Lay & Co bought the Boardman mill, and Perry Hannah, remembered as the “father of Traverse City”, became its first mayor when it was incorporated as a city in 1895; the railroad arrived in 1872. Dougherty planted Michigan’s first cherry trees in 1852, the first commercial orchard on the Old Mission Peninsula followed in 1893, and in 1925 the town held a spring “Blessing of the Blossoms” that became the National Cherry Festival. European wine grapes followed from 1974.",
+   "In the 1836 Treaty of Washington the Odawa and Chippewa ceded more than 52,000 km² of the northwest Lower Peninsula, and the 1855 Treaty of Detroit followed. In 1980 the Grand Traverse Band of Ottawa and Chippewa Indians, descended from bands that signed those treaties, became the first federally recognized Odawa tribe in Michigan. The Northern Michigan Asylum, opened in 1885, grew into the city’s largest employer; it closed in 1989. Munson Medical Center opened in 1925, and Traverse City, 15,678 people in 2020, is now the largest city in Northern Michigan."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Missions and asylum",
   "deep": [
-   "The Old Mission Peninsula is barely three kilometres wide in places and more than 30 km long, with water on both sides — about as close as a farm can get to living on a ship. Cold air drains downhill into the bays on spring nights instead of settling on the orchards, and the lake's slow warm-up delays buds until late frosts are less likely. The same geography made the peninsula one of the first places in Michigan to grow European wine grapes, starting in the 1970s.",
-   "Dougherty's mission was itself a casualty of the treaties. After 1852 the Odawa families he served moved across the bay to the Leelanau Peninsula, where they could buy land, and he followed them to found a new mission at Omena. The community that stayed rooted there became the core of the Grand Traverse Band, whose federal recognition in 1980 restored a government that had been dissolved on paper since the 1870s.",
-   "The asylum, later Traverse City State Hospital, was a world unto itself, with its own power plant, greenhouses and herd of Holsteins — one of whom, a champion milk producer named Traverse Colantha Walker, was honoured with a gravestone on the grounds. The hospital closed in 1989 and sat empty for years before a developer restored the yellow-brick buildings as the Village at Grand Traverse Commons, now one of the largest historic-preservation projects in the Midwest.",
-   "Sleeping Bear Dunes takes its name from an Anishinaabe story: a mother bear and two cubs swam across Lake Michigan to escape a forest fire; the mother reached shore and lay down to wait, becoming the great dune, while the exhausted cubs drowned and became the North and South Manitou Islands. The dunes rise more than 100 m above the lake, and the national lakeshore protecting them was created in 1970."
+   "Dougherty arrived from Mackinac Island in May 1839 to find a nearly empty village by the harbor; a watchfire summoned a canoe of tribesmen from across the East Arm for several days of talks. By 1841 the seasonal village, used for trading, hunting, fishing and gathering wild rice, had become a permanent settlement. In 1852 Dougherty moved his mission across the West Arm to an existing Native village at present-day Omena, the “New Mission”, and the post office at the old site was renamed Old Mission.",
+   "The Grand Traverse Band sought federal recognition in 1934 and again in 1943 and was refused both times. A renewed effort led by Dodie Harris Chambers from 1978 succeeded on 27 May 1980, when the Interior Department also established the Grand Traverse reservation. Tribal offices are at Peshawbestown on the Leelanau shore, a community that grew from a Catholic mission to the Ojibwe and Odawa around 1850, and the band holds a pow-wow there each August.",
+   "Perry Hannah used his political weight to win the Northern Michigan Asylum for his town. Its first superintendent, James Decker Munson, believed that beauty was therapy: restraints such as straitjackets were forbidden and greenhouses supplied flowers year-round. In 2000, after a decade of failed plans, the Minervini Group secured an agreement to renovate the Kirkbride buildings, and they reopened from 2002 as the Village at Grand Traverse Commons.",
+   "West of the bay, an Ojibwe legend explains the dunes: a mother bear and two cubs swam across Lake Michigan to escape a forest fire; the cubs drowned and became North and South Manitou islands, and the mother, who waited on the shore, lies buried by the winds under the sand as the Sleeping Bear. The dune is perched on a plateau high above the lake and formed about 2,000 years ago; the national lakeshore around it was authorized on 21 October 1970."
   ]
  },
  "hero": {
   "file": "Boardman River - Traverse City, Michigan (22410904091).jpg",
-  "alt": "Autumn colour along the Boardman River in Traverse City, Michigan"
+  "alt": "The Boardman River in Traverse City, Michigan, photographed on 15 October 2015"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.koppen",
+    "claim": "Dfb: warmest month mean about 21.1 °C (<22), coldest about −4.9 °C (< −3), rain every month",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul high 27.1, low 15.1; Feb high −0.2, low −8.5; driest month Feb 38.3 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Traverse City is Dfb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan",
+    "quote": "Traverse City has a warm-summer continental climate (Köppen Dfb) close to being a hot-summer continental climate (Dfa).",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Published elevation 191 m (authored 190 m)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan",
+    "quote": "Elevation 627 ft (191 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Bay about 51 km long, up to about 190 m deep, separated from Lake Michigan by the Leelanau Peninsula",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Traverse_Bay",
+    "quote": "The bay is some 32 miles (51 km) long, ranges from 7 to 10 miles (11 to 16 km) wide, and up to 620 feet (190 m) deep",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Old Mission Peninsula splits the bay into East and West arms",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peninsula_Township,_Michigan",
+    "quote": "The peninsula divides the Grand Traverse Bay into an East Arm and West Arm.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Old Mission Peninsula runs north about 27 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peninsula_Township,_Michigan",
+    "quote": "projects about 17 miles (27 km) north from its base in Traverse City",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "1982 petition: lake delays fruit development beyond the most serious frosts and prevents sudden autumn drops",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leelanau_Peninsula_AVA",
+    "quote": "the moderating effect of Lake Michigan delays fruit development in the spring generally beyond the most serious frost period and then prevents sudden drops in temperature in the fall",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Lake-effect snow on north-northwest winds",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/apx/les",
+    "quote": "North-northwest — Whitefish Point, Traverse City, Leland, Kalkaska",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Airport snowfall about 258 cm a year, about 59 snowy days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan",
+    "quote": "Average snowfall inches (cm) … 101.4 (258); Average snowy days (≥ 0.1 in) … 58.6",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons near 27 °C; winter highs −0.1, lows −7.1; summer highs 25.9, lows 14.0",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul high 27.1; DJF mean high −0.1, low −7.1; JJA mean high 25.9, low 14.0",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Michigan leads US tart cherry production; 2012 frost lost over 90% of crop",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cherry_production_in_Michigan",
+    "quote": "Michigan is the leading producer of tart cherries in the United States … This occurred most recently in 2012, when over 90% of the crop was lost.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Warm March 2012 opened buds before freezes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.canr.msu.edu/news/with_a_backwards_spring_mother_nature_pitches_a_change-up_after_a_fastball/",
+    "quote": "heat wave began in earnest on March 11 … Temperatures dipped into the 20s the night of March 25, freezing millions of tart cherry buds",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Cherry Festival about 500,000 visitors in July; began 1925 as Blessing of the Blossoms",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan",
+    "quote": "The first National Cherry Festival was held in Traverse City in 1925. It was first called \"Blessing of the Blossoms\" and held in the spring",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Old state hospital reopened as shops, restaurants and homes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Northern_Michigan_Asylum",
+    "quote": "reopening in 2002 as The Village at Grand Traverse Commons, a social center including shops, restaurants, office space, and reside[nces]",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Rolling ground gives upland sites frost protection; frost hollows freeze",
+    "verdict": "supported",
+    "sourceUrl": "https://project.geo.msu.edu/geogmich/fruit.html",
+    "quote": "Rolling topography gives upland sites frost protection, while low \"frost hollows\" get frost",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Dougherty planted first Michigan cherry trees 1852; first commercial orchard 1893",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cherry_production_in_Michigan",
+    "quote": "The first cherry trees were planted in Michigan in 1852 by The Reverend Peter Dougherty … In 1893, the first commercial orchard was established on the Old Mission Peninsula",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Vinifera from 1974; 11 wineries; Riesling, Chardonnay, Pinot gris, Pinot noir",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Old_Mission_Peninsula_AVA",
+    "quote": "In 1974, Edward O’Keefe Jr. … began planting Vitis vinifera … There are 11 wineries in the Old Mission Peninsula AVA.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "2023 map: city 6a, parts of peninsulas 6b, 5b inland, Cadillac 5a",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/MI300_HS.png",
+    "quote": "Map read directly: city dot on 6a green, lighter 6b on peninsula tips, 5b cyan south-east, Cadillac in 5a",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 162 frost-free days; 1,326 GDD",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 162; growingDegreeDaysBase10C 1326",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Montmorency is the most common tart cherry",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cherry_production_in_Michigan",
+    "quote": "The Montmorency cherry is the variety of tart, or sour, cherry most commonly grown in the state.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Suttons Bay grows sweet and tart cherries",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Suttons_Bay,_Michigan",
+    "quote": "Suttons Bay also is highly embedded in the cherry industry, producing sweet and tart cherries of many varieties.",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Leelanau series: very deep, well drained, sandy and loamy deposits on Wisconsinan moraines, slopes 0–50%",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LEELANAU.html",
+    "quote": "very deep, well drained soils that formed in sandy and loamy deposits on moraines … slopes range from 0 to 50 percent",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Most major Michigan wildfires in jack pine",
+    "verdict": "supported",
+    "sourceUrl": "https://www.canr.msu.edu/news/understand_wildfire_hazards_in_michigan",
+    "quote": "most of the major wildfires over the past few decades have been in jack pine forests",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Nine of ten Michigan wildfires caused by people",
+    "verdict": "supported",
+    "sourceUrl": "https://www.michigan.gov/dnr/about/newsroom/releases/2026/05/05/keep-fire-danger-in-mind-especially-in-northern-lower-peninsula",
+    "quote": "nine out of 10 wildfires in Michigan are caused by human activity",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "April 2026 bridge washed out at the Boardman River streamgage near Traverse City",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/media/images/washed-out-bridge-over-flooded-boardman-river-near-traverse-city",
+    "quote": "A bridge over the Boardman River near Traverse City, Michigan is washed out … data loggers for the streamgage at this site.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "April 2026: record flooding, 22 Michigan gauges set new maxima",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/centers/upper-midwest-water-science-center/news/usgs-response-april-2026-michigan-and-wisconsin",
+    "quote": "29 streamgages (22 in Michigan, seven in Wisconsin) recorded new maximum gage heights and/or flows",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "May 2020 Kids Creek flooded basements of Munson and Building 50",
+    "verdict": "supported",
+    "sourceUrl": "https://www.interlochenpublicradio.org/michigan-environment/2020-05-28/heavy-rains-flood-traverse-city",
+    "quote": "buildings near Kids Creek, including Munson Medical Center and Building 50 on the Grand Traverse Commons, had flooding in their basement levels",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "About 823 mm precipitation; longest dry spell about 18 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precip 822.6 mm; longestDrySpellDays 17.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Under one day above 35 °C; about 4.5 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 0.4; nightsAbove20C 4.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Record high 41 °C in 1936; record low −38 °C on 17 February 1979",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan",
+    "quote": "record high temperature is 105 °F (41 °C), recorded in 1936, and its low temperature is −37 °F (−38 °C), recorded on February 17, 1979",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −20 °C (grid); −21.5 °C airport mean minimum",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldest night of an average year −20.4 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Airport 1991–2020 mean annual minimum −21.5 °C; January mean low −8.3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan",
+    "quote": "Mean minimum °F (°C) … −6.7 (−21.5); Mean daily minimum … 17.0 (−8.3)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "June 2023 first fine-particle Action Days; statewide Action Day late June",
+    "verdict": "supported",
+    "sourceUrl": "https://michigan.gov/egle/newsroom/mi-environment/2023/06/14/wildfire-smoke-in-michigan-resulted-in-several-firsts",
+    "quote": "the first Action Day for fine particulates anywhere in the state",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Traverse City 16 Action Days in summer 2023; 2024, 2025 smoke; July 2026 statewide alert",
+    "verdict": "supported",
+    "sourceUrl": "https://www.traverseticker.com/news/the-air-quality-problem-how-wildfire-smoke-is-contributing-to-a-busy-summer-for-munson-healthcare/",
+    "quote": "Traverse City logged 16 EGLE \"Action! Days\" in summer 2023, against none in 2022",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Smoke over northern Michigan June 2025 and statewide alert July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.interlochenpublicradio.org/ipr-news/2026-07-15/air-quality-alerts-issued-for-northern-michigan-as-wildfire-smoke-blankets-region",
+    "quote": "Air quality alerts issued for northern Michigan as wildfire smoke blankets region",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "2 August 2015: straight-line winds of about 95–130 km/h, locally 145–160 km/h; thousands of trees and power lines down; Glen Arbor damage",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/apx/2015Aug2recap",
+    "quote": "Thousands of downed trees and power lines were reported on Sunday as 60-80 mph (locally 90-100 mph) straight-line winds",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "February 1995: a stretch of beach about 490 m long slid into Lake Michigan",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/popular-beach-disappears-underwater-huge-coastal-landslide-sleeping-bear-dunes",
+    "quote": "In February 1995, a 1,600-foot stretch of popular beach at Sleeping Bear Dunes National Lakeshore suddenly slid into the waters",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "The 1995 slide was at Sleeping Bear Point",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.usgs.gov/fs/1998/fs020-98/",
+    "quote": "all three known slides at Sleeping Bear Point (1914, 1971, 1995) happened in unseasonably warm weather",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Record high Oct 1986 and record low Jan 2013 differ by about 1.9 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.in.gov/dnr/water/lake-michigan/lake-level-fluctuations/",
+    "quote": "582.35 feet IGLD 1985, occurred in October 1986. This is a difference of 6.33 feet",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "October 2019 water over Clinch Park; Marina Drive closed; Boardman River wall undermined",
+    "verdict": "supported",
+    "sourceUrl": "https://www.traverseticker.com/news/high-water-damages-could-top-1m-in-tc-city-eyes-repair-projects-state-funding",
+    "quote": "did not yet include the undermining of the Boardman River wall running from Union Street to Park Street",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "16–17 October 2019 east end of Marina Drive closed by flooding from high waves",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/apx/Oct162019HeavyRainWindLakeshoreFlooding",
+    "quote": "east end of Marina Drive was closed because of flooding from high waves",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.localContrast",
+    "claim": "Cadillac January mean low −11.0 °C, mean annual minimum −26.2 °C, elevation 399 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac,_Michigan",
+    "quote": "Mean daily minimum … 12.2 (−11.0); Mean minimum … −15.1 (−26.2); Elevation 1,309 ft (399 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Door County winter lows −9.7, coldest night −23.6, GDD 1,146; Mackinac summer highs 23.1, snowpack 140 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "door-county-wi DJF low −9.7, coldest −23.6, GDD 1146; mackinac-island-mi JJA high 23.1, snowpackDays 140.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Distances and bearings: Cadillac 60 km SSE, Door County 134 km WNW, Mackinac 147 km NNE",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac,_Michigan",
+    "quote": "Computed great-circle: Cadillac 59.7 km at 163°; Fish Creek 134.3 km at 288°; Mackinac Island 146.7 km at 32°",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Traverse City 15,678 (2020), county seat, largest city in Northern Michigan, settled 1847, city 1895",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan",
+    "quote": "The city’s population was 15,678 at the 2020 census … Traverse City is the largest city in Northern Michigan.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Peninsula Township 6,068 (2020), coterminous with Old Mission Peninsula",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peninsula_Township,_Michigan",
+    "quote": "The township had a population of 6,068 at the 2020 census … coterminous with … the Old Mission Peninsula",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Elk Rapids 1,529 (2020), largest incorporated community in Antrim County; Elk River bisects village",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Elk_Rapids,_Michigan",
+    "quote": "The village is the largest incorporated community in Antrim County, with a population of 1,529 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Suttons Bay 613 (2020), founded 1854",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Suttons_Bay,_Michigan",
+    "quote": "The population in the village reached 613 at the 2020 census … Founded 1854",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Peshawbestown on M-22, from a Catholic mission about 1850; tribal offices",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peshawbestown,_Michigan",
+    "quote": "The community developed from a Franciscan Catholic mission, beginning about 1850, to the Chippewa and Ottawa peoples",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "GTB pow-wow at Peshawbestown each August",
+    "verdict": "supported",
+    "sourceUrl": "https://www.gtbindians.org/events.asp?eid=3617",
+    "quote": "Traditional PowWow … Peshawbestown PowWow Ground … always the third weekend in August",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Northport 496 (2020), near northern tip of the peninsula",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Northport,_Michigan",
+    "quote": "Located near the northern tip of the Leelanau Peninsula … Northport had a population of 496 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Northport county seat 1863–1883",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ag.state.mi.us/opinion/datafiles/1990s/op10085.htm",
+    "quote": "supervisors voted in May 1882 to relocate the seat to Leland, effective January 1, 1883",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Lakeshore authorized 21 Oct 1970; 56 km of coast plus Manitou islands; Dune Climb and Pierce Stocking Drive in Leelanau County near Glen Arbor",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sleeping_Bear_Dunes_National_Lakeshore",
+    "quote": "extends along a 35-mile (56 km) stretch of Lake Michigan’s eastern coastline, as well as North and South Manitou islands",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Cherry Festival parades, fireworks and air show",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/National_Cherry_Festival",
+    "quote": "The festival has two parades … The July 4 fireworks … air show … held over West Grand Traverse Bay",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Mission Point Light a few hundred yards south of the 45th parallel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mission_Point_Light",
+    "quote": "the lighthouse stands a few hundred yards south of the 45th parallel north",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Eleven wineries; M-37 runs the peninsula spine to Old Mission Point; harvest fest each October; sea kayaking sheltered from westerlies",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peninsula_Township,_Michigan",
+    "quote": "There are eleven wineries on the Old Mission Peninsula … Every October the wineries host a harvest fest.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Asylum 1885–1989; reopened from 2002 as Village at Grand Traverse Commons",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Northern_Michigan_Asylum",
+    "quote": "the hospital was in operation from 1885 to 1989",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "TART trails; Hull Park on Boardman Lake; Hickory Hills in Garfield Township; state park about 250 campsites in East Bay Township",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan",
+    "quote": "Traverse City State Park, with about 250 campsites, is located east of the city, and features a beach on the East Bay arm",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Munson opened 1925; airport third busiest; BATA; Indian Trails; festival week about 500,000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan",
+    "quote": "Cherry Capital Airport in Traverse City is the third busiest airport in Michigan",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "March high 5.2, May 19.4, Sep 22.3, Nov 7.5; Oct wettest 99.6 mm; snowpack 103 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highs Mar 5.2, May 19.4, Sep 22.3, Nov 7.5; Oct precip 99.6; snowpackDays 103.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Blossom Days spring festival",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan",
+    "quote": "In 2004, the legislature added \"Blossom Days\", again as a spring festival.",
+    "via": "page"
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "Community college in town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan",
+    "quote": "Traverse City is home to Northwestern Michigan College, a two-year community college.",
+    "via": "page"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Airport annual precipitation normal about 740 mm; 149.2 days with a low below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00014850&format=csv",
+    "quote": "ANN-PRCP-NORMAL 29.12; ANN-TMIN-AVGNDS-LSTH032 149.2",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Michigan warmed about 1.1–1.7 °C; heavy storms 31% more precipitation; lakes about 1.7–3.9 °C warmer in 70 years; ice cover down 63% since early 1970s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Michigan",
+    "quote": "Since the early 1970s, winter ice coverage in the Great Lakes has decreased by 63 percent.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Ice-covered water does not generate significant lake-effect snow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/apx/spotter/Snow_Climate.pdf",
+    "quote": "Ice-covered water does NOT generate significant lake effect snow",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Leelanau AVA Michigan’s second appellation, 30 March 1982; snow prevents soil freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leelanau_Peninsula_AVA",
+    "quote": "established as the nation’s tenth and Michigan’s second wine appellation on March 30, 1982",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Old Mission Peninsula about 5.23 km at its widest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peninsula_Township,_Michigan",
+    "quote": "At its widest, the peninsula is only about 3.25 miles shore-to-shore (5.23 kilometers).",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Old Mission AVA 1987; surrounding waters help prevent frost",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Old_Mission_Peninsula_AVA",
+    "quote": "The climate on the peninsula is moderated by the surrounding waters, helping to prevent frost during the growing season.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "2012 worst year on record for Michigan cherry growers",
+    "verdict": "supported",
+    "sourceUrl": "https://www.michiganpublic.org/economy/2013-01-29/its-official-2012-worst-year-on-record-for-michigan-cherry-growers",
+    "quote": "It’s official: 2012 worst year on record for Michigan cherry growers",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Cold air over relatively warm open lake; narrow bands; sunny skies to blinding snow in minutes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/apx/les",
+    "quote": "sunny skies at a particular location to be quickly replaced by blinding, wind-driven snowfall in a matter of minutes",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Boardman watershed 740 km², one-third of bay inflow; one of five dams remains, Union Street being converted to FishPass",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan",
+    "quote": "only one of the five dams constructed on the Boardman River remains; the last, the Union Street Dam, is … being converted into FishPass",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Council of Three Fires; Kitchiwikwedongsing/Wequetong; la grande traverse; Boardman 1847; Hannah, Lay & Co 1851; rail 1872; city 1895, Hannah first mayor",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan",
+    "quote": "called the area Kitchiwikwedongsing, a name which was often shortened to Wequetong, meaning \"place at the head of the great bay\"",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Dougherty and Fleming founded mission May 1839; 1836 Treaty of Washington ceded more than 52,000 km²",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peninsula_Township,_Michigan",
+    "quote": "ceded more than 13 million acres of the northwest section of Michigan’s Lower Peninsula to the U.S. Government in the Treaty of Washington (1836)",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "GTB recognized 27 May 1980, first federally recognized Odawa tribe in Michigan; descended from 1836 and 1855 treaty bands",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Traverse_Band_of_Ottawa_and_Chippewa_Indians",
+    "quote": "The Grand Traverse Band is the first federally recognized tribe of Odawa in Michigan.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Asylum opened 1885, became city’s largest employer, closed 1989",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Northern_Michigan_Asylum",
+    "quote": "The institution became the city’s largest employer and contributed to its growth.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Dougherty from Mackinac Island; one resident; watchfire; canoe across East Arm; 1841 permanent village; 1852 New Mission at Omena",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peninsula_Township,_Michigan",
+    "quote": "The native made smoke signals over a watchfire, summoning a canoe of tribesmen who paddled across the East Arm",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Recognition sought 1934 and 1943; Dodie Harris Chambers from 1978",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Traverse_Band_of_Ottawa_and_Chippewa_Indians",
+    "quote": "they applied for federal recognition in 1934 and 1943 and were denied. However, in 1978 Dodie Harris Chambers led an effort",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Beauty is therapy, no straitjackets, greenhouses; Minervini agreement 2000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Northern_Michigan_Asylum",
+    "quote": "Restraints, such as the straitjacket, were forbidden.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Ojibwe legend of the sleeping bear",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sleeping_Bear_Dunes_National_Lakeshore",
+    "quote": "the Great Spirit created two islands (North and South Manitou islands) to commemorate the cubs, and the winds buried the sleeping bear under the sa[nd]",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Perched dune formed about 2,000 years ago on a plateau high above the lake",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/slbe/planyourvisit/geologytour.htm",
+    "quote": "the Sleeping Bear Dune, a perched dune that formed about 2,000 years ago … perched on top of a plateau, high above the lake",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "CC BY 2.0; Boardman River - Traverse City, Michigan; 15 October 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boardman_River_-_Traverse_City,_Michigan_(22410904091).jpg",
+    "quote": "Boardman River - Traverse City, Michigan … Date 15 October 2015, 13:41 … Creative Commons Attribution 2.0 Generic",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "and the hilly Leelanau Peninsula shelters it from the open lake",
+    "now": "and the Leelanau Peninsula separates it from the open lake",
+    "why": "The bay article says the Leelanau Peninsula separates the bay from Lake Michigan; “hilly” and “shelters” were not in the source."
+   },
+   {
+    "field": "place.biome",
+    "was": "replanted in places with cherry orchards",
+    "now": "partly cleared for cherry orchards",
+    "why": "Orchards replaced cleared forest; “replanted” implied reforestation."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "by the account of the 1982 petition",
+    "now": "by the account of a comment on the 1982 petition",
+    "why": "The quoted wording is a petition comment cited in the 1982 rule."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Northwest winds draw",
+    "now": "North-northwest winds draw",
+    "why": "NWS Gaylord’s lake-effect page lists Traverse City under north-northwest winds, not northwest."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "an effect the 1982 Leelanau wine-area petition described in those terms",
+    "now": "as a comment quoted in the 1982 Leelanau wine-area rule put it",
+    "why": "The wording comes from a petition comment quoted in the federal rule."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Orchards sit on hills so that frosty air drains downslope toward the water.",
+    "now": "Growers favor hills because, as Michigan State University notes, upland sites escape frost that settles in low hollows.",
+    "why": "Attributed to an MSU source; the original MSU podcast quote could not be opened."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "lake-effect snow on northwest winds",
+    "now": "lake-effect snow on north-northwest winds",
+    "why": "NWS Gaylord’s lake-effect page lists Traverse City under north-northwest winds, not northwest."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "Anything that cannot take about 160 frost-free days",
+    "now": "Anything needing more than about 160 frost-free days",
+    "why": "Wording inverted the meaning; the grid gives about 162 frost-free days."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "MSU’s cherry specialists say the best sites are hills where frost can drain off, on the sandy soils along Lake Michigan’s eastern shore.",
+    "now": "Michigan State University notes that rolling ground gives upland orchards frost protection, while frost settles in low hollows on nights when hilltops escape it.",
+    "why": "The MSU podcast quote could not be opened; replaced by what an MSU geography page states."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The Leelanau series, named for the peninsula, is a very deep, well-drained soil formed in sandy and loamy deposits on Wisconsinan ground and end moraines, with slopes up to 50%. Its official description gives the surface horizon a reaction of moderately acid to neutral, about pH 5.6–7.3, which is the range used here; deeper layers run strongly acid. Parcel soils vary widely across the moraines, so a site test is still needed.",
+    "now": "The Leelanau series is a very deep, well-drained soil formed in sandy and loamy deposits on Wisconsinan ground and end moraines, with slopes up to 50%. Its published reaction could not be read for this check, so the pH range of 5.6–7.3 is an editor’s estimate for sandy moraine soils, and the low water-holding capacity is inferred from the sandy texture. Parcel soils vary widely across the moraines, so a site test is still needed.",
+    "why": "The official series description could not be opened (host blocked) and no search result gave its reaction; the pH range is now labelled an editor’s estimate, and “named for the peninsula” was unsupported."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "Fires in northern Michigan burn mostly in jack pine; the Grand Traverse area was largely spared in the 1871 Great Michigan Fire, and the state DNR says nine of ten Michigan wildfires are caused by people.",
+    "now": "Michigan State University notes that most of the state’s major wildfires in recent decades have burned in jack pine forests, and the state DNR says nine of ten Michigan wildfires are caused by people.",
+    "why": "No source found that the Grand Traverse area was spared in the 1871 fires; the jack pine claim is now attributed to MSU Extension."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "washed out the bridge at the USGS gauge at Beitner Road near the city; in May 2020 heavy rain flooded basements",
+    "now": "washed out a bridge at the USGS streamgage at Beitner Road near the city; in May 2020 heavy rain sent Kids Creek over its banks and flooded basements",
+    "why": "USGS photo shows “a bridge” at the gage site; reports name Kids Creek as the source of the 2020 flooding."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "about four nights above 20°C",
+    "now": "about four or five nights above 20°C",
+    "why": "Datasheet gives 4.5 nights a year above 20 °C."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Canadian wildfire smoke reached the whole state in June 2023, when Michigan issued its first fine-particle Action Day advisories, and smoke returned to northern Michigan in 2024 and 2025.",
+    "now": "Canadian wildfire smoke brought Michigan’s first fine-particle Action Day advisories in June 2023 and a statewide Action Day later that month; Traverse City logged 16 Action Days that summer. Smoke returned to northern Michigan in 2024 and 2025, and in July 2026 the state issued a statewide air quality alert.",
+    "why": "The first-ever Action Days were in parts of the state; the statewide one came on 27–28 June 2023. Added the Traverse City count and the July 2026 statewide alert."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "The city is on gentle ground, but Lake Michigan bluffs do fail",
+    "now": "The hazard here is mainly on Lake Michigan’s bluffs and beaches",
+    "why": "No source for the city’s slopes; reworded to what the sources show."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "slid into the lake, about 35 km west.",
+    "now": "slid into the lake, about 36 km west-northwest.",
+    "why": "Sleeping Bear Point lies about 36 km from the city on a bearing of about 296°, west-northwest."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "washed over Clinch Park, and the high water undermined",
+    "now": "washed over Clinch Park and closed part of Marina Drive, and the 2019–2020 high water undermined",
+    "why": "The wall damage is reported for the 2019–2020 high-water period, not tied to October 2019."
+   },
+   {
+    "field": "place.thingsToDo[Old Mission].note",
+    "was": "Eleven wineries along M-37, which runs up the peninsula’s spine to Mission Point Light, just south of the 45th parallel; the wineries hold a harvest festival each October.",
+    "now": "Eleven wineries on the peninsula, reached by M-37, which runs up its spine to Mission Point Light, a few hundred metres south of the 45th parallel; the wineries hold a harvest festival each October.",
+    "why": "The source counts eleven wineries on the peninsula, not along M-37; the light stands a few hundred metres south of the parallel."
+   },
+   {
+    "field": "place.settlementsWithinZone[Elk Rapids].note",
+    "was": "Antrim County’s largest incorporated community, about 22 km northeast on the East Arm at the mouth of the Elk River.",
+    "now": "Antrim County’s largest incorporated community, about 22 km northeast on the East Arm, where the Elk River runs through the village to the bay.",
+    "why": "The village article says the Elk River bisects the village between Elk Lake and the bay."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Northwest winds draw",
+    "now": "North-northwest winds draw",
+    "why": "NWS Gaylord’s lake-effect page lists Traverse City under north-northwest winds, not northwest."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "a late freeze remains the growers’ main fear",
+    "now": "a late frost can still wipe out a season’s cherries",
+    "why": "The cherry article says a late spring frost can wipe out a season’s harvest; “main fear” was unsourced."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about four nights a year",
+    "now": "about four or five nights a year",
+    "why": "Datasheet gives 4.5 nights a year above 20 °C."
+   },
+   {
+    "field": "experience.texture",
+    "was": "high lake levels in 2019–2020 and the April 2026 river flood damaged the waterfront",
+    "now": "high lake levels in 2019–2020 damaged the waterfront, the April 2026 flood washed out a Boardman River bridge",
+    "why": "The April 2026 damage documented by USGS was a bridge near the city, not the waterfront."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[Lake-effect snow season].note",
+    "was": "NWS notes that ice-covered water does not generate significant lake-effect snow; less ice may lengthen the snow season even as the overall snow-cover season shortens.",
+    "now": "Training slides from the NWS Gaylord office note that ice-covered water does not generate significant lake-effect snow, and EPA notes that annual snowfall has risen in much of the Great Lakes region; in the editor’s reading, less ice may lengthen the lake-effect season even as the snow-cover season shortens.",
+    "why": "The inference about a longer season is the editor’s, so it is labelled; added EPA’s snowfall statement."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "the petition described the mechanism plainly",
+    "now": "the federal rule quoted a petition comment that described the mechanism plainly",
+    "why": "The words are from a petition comment quoted in the 1982 rule."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "rests on the same argument, with deep water on both sides of a ridge no more than about 5 km wide.",
+    "now": "covers a peninsula about 5 km across at its widest, with deep water on both sides that helps prevent frost in the growing season.",
+    "why": "Reworded to what the AVA and township articles state."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "MSU’s cherry specialists say the ideal sites are hills where frost can drain off, and the peninsulas’ steep, rolling terrain lets cold air slide",
+    "now": "Michigan State University notes that rolling ground gives upland orchards frost protection while frost settles in low hollows. In the editor’s reading, the peninsulas’ rolling terrain lets cold air slide",
+    "why": "The MSU podcast quote could not be opened; the drainage path toward the bays is an inference and now says so."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "the worst year on record for the state’s growers",
+    "now": "the worst year on record for the state’s cherry growers",
+    "why": "Michigan Public’s report is about cherry growers."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "The 1982 Leelanau petition credited",
+    "now": "A petition comment quoted in the 1982 Leelanau rule credited",
+    "why": "Attribution made exact."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "NWS training material notes",
+    "now": "Training slides from the NWS Gaylord office note",
+    "why": "Source named."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "the lake ran close to that record again",
+    "now": "the lake ran high again",
+    "why": "No source opened showed 2019–2020 levels close to the 1986 record."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "and the high water undermined",
+    "now": "and the 2019–2020 high water undermined",
+    "why": "The wall damage is not dated to October 2019."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "In late May 2020 heavy rain flooded basements",
+    "now": "In late May 2020 heavy rain sent Kids Creek over its banks, flooding basements",
+    "why": "Reports name Kids Creek."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "washed out the bridge at the USGS gauge at Beitner Road, south of the city.",
+    "now": "washed out a bridge at the USGS streamgage at Beitner Road near the city.",
+    "why": "The USGS page says “near Traverse City”; no source checked for “south of the city”."
+   },
+   {
+    "field": "history.why",
+    "was": "northwest winds",
+    "now": "north-northwest winds",
+    "why": "NWS Gaylord’s lake-effect page lists Traverse City under north-northwest winds, not northwest."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "only about four nights a year",
+    "now": "only about four or five nights a year",
+    "why": "Datasheet gives 4.5."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "worst around Glen Arbor",
+    "now": "with heavy damage at Glen Arbor",
+    "why": "NWS shows damage at Glen Arbor but does not rank it worst."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "The 1836 Treaty of Washington and the 1855 Treaty of Detroit took most Odawa and Ojibwe land.",
+    "now": "In the 1836 Treaty of Washington the Odawa and Chippewa ceded more than 52,000 km² of the northwest Lower Peninsula, and the 1855 Treaty of Detroit followed.",
+    "why": "The 1855 treaty created a reservation framework rather than a cession; the 1836 cession is more than 52,000 km²."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "became the city’s largest employer until it closed in 1989",
+    "now": "grew into the city’s largest employer; it closed in 1989",
+    "why": "Source says it became the largest employer, not that it stayed so until closure."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "After closure the Minervini Group began restoring the Kirkbride buildings in 2000, and they",
+    "now": "In 2000, after a decade of failed plans, the Minervini Group secured an agreement to renovate the Kirkbride buildings, and they",
+    "why": "The 2000 event was the renovation agreement."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "an Anishinaabe story explains the dunes",
+    "now": "an Ojibwe legend explains the dunes",
+    "why": "The article calls it an Ojibwe legend."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "and the mother still waits on the shore as the Sleeping Bear",
+    "now": "and the mother, who waited on the shore, lies buried by the winds under the sand as the Sleeping Bear",
+    "why": "Matches the legend as told in the source."
+   }
+  ],
+  "removed": [
+   {
+    "field": "history.deep[2]",
+    "claim": "The asylum farm’s herd produced a world-champion milk cow, Traverse Colantha Walker",
+    "why": "Not in the asylum article; no search result found it."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The Grand Traverse area was largely spared in the 1871 Great Michigan Fire",
+    "why": "Only a local-news lead; no page or search result stated it."
+   },
+   {
+    "field": "place.soil.phRange source",
+    "claim": "Leelanau series Ap reaction moderately acid to neutral (pH 5.6–7.3)",
+    "why": "Official series description could not be opened and no search result gave its reaction; range kept as an editor’s estimate."
+   }
+  ]
  }
 }

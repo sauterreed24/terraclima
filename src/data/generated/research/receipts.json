@@ -15033,8 +15033,8 @@
     },
     {
       "placeId": "boulder-co",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "boulder-co-src-daymet-v4r1",
@@ -15042,7 +15042,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=40.0150 lon=-105.2705 placeId=boulder-co",
@@ -15055,7 +15055,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for boulder-co",
@@ -15067,7 +15067,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Boulder · Colorado · 40.0150,-105.2705",
           "geography": "municipality"
         },
@@ -15077,7 +15077,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 40.0150,-105.2705",
           "geography": "point"
         },
@@ -15087,63 +15087,344 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Colorado National Risk Index context for boulder-co",
           "geography": "county"
         },
         {
           "id": "boulder-co-src-cite-0",
-          "title": "NOAA — Boulder",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
           "id": "boulder-co-src-cite-1",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "Wikipedia — Boulder, Colorado (GNIS elevation, history, climate summary of NOAA records, housing)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
           "id": "boulder-co-src-cite-2",
-          "title": "City of Boulder — climate and hazard planning",
-          "publisher": "OTHER",
-          "url": "https://bouldercolorado.gov/services/climate",
+          "title": "NOAA NCEI — Weather History: Chinook Winds of Winter 1982",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/node/282",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "NCAR roof gust of about 220 km/h on 17 January 1982, about 180 m above the city; an estimated 40% of Boulder buildings damaged.",
           "geography": "region"
         },
         {
-          "id": "boulder-co-src-lived-0",
-          "title": "City of Boulder — Housing & Human Services",
-          "publisher": "Lived indicator source",
-          "url": "https://bouldercolorado.gov/housing",
+          "id": "boulder-co-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Colorado",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "boulder-co-src-lived-1",
-          "title": "Boulder County Public Health — community health",
-          "publisher": "Lived indicator source",
-          "url": "https://www.bouldercounty.org/departments/public-health/",
+          "id": "boulder-co-src-cite-4",
+          "title": "EPA — What Climate Change Means for Colorado (EPA 430-F-16-008, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "boulder-co-src-lived-2",
-          "title": "UCHealth — Foothills Hospital",
-          "publisher": "Lived indicator source",
-          "url": "https://www.uchealth.org/locations/uchealth-foothills-hospital/",
+          "id": "boulder-co-src-cite-5",
+          "title": "USDA Forest Service — Fourmile Canyon Fire findings (RMRS-GTR-289)",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/rm/pubs/rmrs_gtr289.pdf",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "162 homes destroyed and about 2,300 ha burned on the first day, 6 September 2010.",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-6",
+          "title": "USGS — CalWood Fire “Heil Ranch” landslide monitoring site near Boulder",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/programs/landslide-hazards/science/calwood-fire-heil-ranch-landslide-monitoring-site-near-boulder",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-7",
+          "title": "Wikipedia — Marshall Fire",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Marshall_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-8",
+          "title": "Wikipedia — 2013 Colorado floods",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/2013_Colorado_floods",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-9",
+          "title": "Wikipedia — 2020 Colorado wildfires",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/2020_Colorado_wildfires",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-10",
+          "title": "Wikipedia — Chief Niwot",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chief_Niwot",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-11",
+          "title": "National Park Service — Sand Creek Massacre National Historic Site, history and culture",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/sand/learn/historyculture/index.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-12",
+          "title": "Wikipedia — Mary Rippon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mary_Rippon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-13",
+          "title": "Wikipedia — Colorado Chautauqua",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Colorado_Chautauqua",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-14",
+          "title": "Wikipedia — Mesa Laboratory (NCAR)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mesa_Laboratory",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-15",
+          "title": "Wikipedia — Denver (elevation, climate summary)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Denver",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-16",
+          "title": "Wikipedia — Niwot Ridge",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Niwot_Ridge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-17",
+          "title": "Wikimedia Commons — File:Flatirons Sunrise.jpg (hero photo, CC BY-SA 4.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Flatirons_Sunrise.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-18",
+          "title": "Wikipedia — Lafayette, Colorado",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lafayette,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-19",
+          "title": "Wikipedia — Louisville, Colorado",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Louisville,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-20",
+          "title": "Wikipedia — Superior, Colorado",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Superior,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-21",
+          "title": "Wikipedia — Niwot, Colorado",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Niwot,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-22",
+          "title": "Wikipedia — Lyons, Colorado",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lyons,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-23",
+          "title": "Wikipedia — Eldorado Springs, Colorado",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Eldorado_Springs,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-24",
+          "title": "Wikipedia — Eldorado Canyon State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Eldorado_Canyon_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-25",
+          "title": "Wikipedia — Pearl Street Mall",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pearl_Street_Mall",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-26",
+          "title": "Wikipedia — Denver International Airport (coordinates)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Denver_International_Airport",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-27",
+          "title": "USGS — Landslides in the northern Colorado Front Range caused by rainfall, September 11–13, 2013 (Fact Sheet 2013–3114)",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/landslides-northern-colorado-front-range-caused-rainfall-september-11-13-2013",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-28",
+          "title": "GSA Today — New insights into debris-flow hazards from an extraordinary event in the Colorado Front Range",
+          "publisher": "ACADEMIC",
+          "url": "https://www.geosociety.org/gsatoday/archive/24/10/abstract/i1052-5173-24-10-4.htm",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-29",
+          "title": "Boulder County — OSCAR newsletter, October 2020 (smoke days)",
+          "publisher": "OTHER",
+          "url": "https://bouldercounty.gov/news/oscar-newsletter-october-2020",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-30",
+          "title": "NSF NCAR — Mesa Lab public tours and visitor centre",
+          "publisher": "OTHER",
+          "url": "https://scied.ucar.edu/visit/ncar-tours",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-31",
+          "title": "Plantmaps — Boulder, Colorado hardiness zone (2023 map)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/colorado/boulder/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-32",
+          "title": "CSU Extension — Soil pH",
+          "publisher": "OTHER",
+          "url": "https://extension.colostate.edu/resource/soil-ph/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-33",
+          "title": "CSU Extension — Soil compaction",
+          "publisher": "OTHER",
+          "url": "https://extension.colostate.edu/resource/soil-compaction/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-34",
+          "title": "CSU Extension Boulder County CO-Horts blog — Spring frosts and fruit tree buds (2022)",
+          "publisher": "OTHER",
+          "url": "https://csuhort.blogspot.com/2022/04/spring-frosts-and-fruit-tree-buds.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-35",
+          "title": "CSU PlantTalk — Apricots",
+          "publisher": "OTHER",
+          "url": "https://planttalk.colostate.edu/topics/fruits/1209-apricots",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "boulder-co-src-cite-36",
+          "title": "CSU PlantTalk — Fireblight",
+          "publisher": "OTHER",
+          "url": "https://planttalk.colostate.edu/topics/insects-diseases/1411-fireblight",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -15162,7 +15443,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -15177,7 +15458,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -15196,7 +15477,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -15209,7 +15490,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -15225,7 +15506,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "boulder-co-claim-risks",
@@ -15245,7 +15526,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "boulder-co-claim-lived",
@@ -15255,14 +15536,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "boulder-co-src-gnis-or-census",
-            "boulder-co-src-lived-0",
-            "boulder-co-src-lived-1",
-            "boulder-co-src-lived-2"
+            "boulder-co-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -15280,7 +15558,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -15290,13 +15568,11 @@
           ],
           "sourceIds": [
             "boulder-co-src-gnis-or-census",
-            "boulder-co-src-daymet-v4r1",
-            "boulder-co-src-lived-0",
-            "boulder-co-src-lived-1"
+            "boulder-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15306,13 +15582,11 @@
           ],
           "sourceIds": [
             "boulder-co-src-gnis-or-census",
-            "boulder-co-src-daymet-v4r1",
-            "boulder-co-src-lived-0",
-            "boulder-co-src-lived-1"
+            "boulder-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15322,13 +15596,11 @@
           ],
           "sourceIds": [
             "boulder-co-src-gnis-or-census",
-            "boulder-co-src-daymet-v4r1",
-            "boulder-co-src-lived-0",
-            "boulder-co-src-lived-1"
+            "boulder-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15338,13 +15610,11 @@
           ],
           "sourceIds": [
             "boulder-co-src-gnis-or-census",
-            "boulder-co-src-daymet-v4r1",
-            "boulder-co-src-lived-0",
-            "boulder-co-src-lived-1"
+            "boulder-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15354,13 +15624,11 @@
           ],
           "sourceIds": [
             "boulder-co-src-gnis-or-census",
-            "boulder-co-src-daymet-v4r1",
-            "boulder-co-src-lived-0",
-            "boulder-co-src-lived-1"
+            "boulder-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15370,13 +15638,11 @@
           ],
           "sourceIds": [
             "boulder-co-src-gnis-or-census",
-            "boulder-co-src-daymet-v4r1",
-            "boulder-co-src-lived-0",
-            "boulder-co-src-lived-1"
+            "boulder-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15386,13 +15652,11 @@
           ],
           "sourceIds": [
             "boulder-co-src-gnis-or-census",
-            "boulder-co-src-daymet-v4r1",
-            "boulder-co-src-lived-0",
-            "boulder-co-src-lived-1"
+            "boulder-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15402,13 +15666,11 @@
           ],
           "sourceIds": [
             "boulder-co-src-gnis-or-census",
-            "boulder-co-src-daymet-v4r1",
-            "boulder-co-src-lived-0",
-            "boulder-co-src-lived-1"
+            "boulder-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15418,13 +15680,11 @@
           ],
           "sourceIds": [
             "boulder-co-src-gnis-or-census",
-            "boulder-co-src-daymet-v4r1",
-            "boulder-co-src-lived-0",
-            "boulder-co-src-lived-1"
+            "boulder-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15434,13 +15694,11 @@
           ],
           "sourceIds": [
             "boulder-co-src-gnis-or-census",
-            "boulder-co-src-daymet-v4r1",
-            "boulder-co-src-lived-0",
-            "boulder-co-src-lived-1"
+            "boulder-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15450,13 +15708,11 @@
           ],
           "sourceIds": [
             "boulder-co-src-gnis-or-census",
-            "boulder-co-src-daymet-v4r1",
-            "boulder-co-src-lived-0",
-            "boulder-co-src-lived-1"
+            "boulder-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15466,13 +15722,11 @@
           ],
           "sourceIds": [
             "boulder-co-src-gnis-or-census",
-            "boulder-co-src-daymet-v4r1",
-            "boulder-co-src-lived-0",
-            "boulder-co-src-lived-1"
+            "boulder-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15482,44 +15736,64 @@
           ],
           "sourceIds": [
             "boulder-co-src-gnis-or-census",
-            "boulder-co-src-daymet-v4r1",
-            "boulder-co-src-lived-0",
-            "boulder-co-src-lived-1"
+            "boulder-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
-          "id": "boulder-co-claim-deep-boulder-front-range-chinook-and-basin-air",
+          "id": "boulder-co-claim-deep-boulder-chinooks-and-the-mountain-wall",
           "fieldPaths": [
-            "deepSections.boulder-front-range-chinook-and-basin-air"
+            "deepSections.boulder-chinooks-and-the-mountain-wall"
           ],
           "sourceIds": [
             "boulder-co-src-gnis-or-census",
-            "boulder-co-src-daymet-v4r1",
-            "boulder-co-src-lived-0",
-            "boulder-co-src-lived-1"
+            "boulder-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "boulder-co-claim-deep-boulder-wildfire-flood-and-cost-pressure",
+          "id": "boulder-co-claim-deep-boulder-fire-on-grass-and-forest",
           "fieldPaths": [
-            "deepSections.boulder-wildfire-flood-and-cost-pressure"
+            "deepSections.boulder-fire-on-grass-and-forest"
           ],
           "sourceIds": [
             "boulder-co-src-gnis-or-census",
-            "boulder-co-src-daymet-v4r1",
-            "boulder-co-src-lived-0",
-            "boulder-co-src-lived-1"
+            "boulder-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "boulder-co-claim-deep-boulder-when-the-canyons-flood",
+          "fieldPaths": [
+            "deepSections.boulder-when-the-canyons-flood"
+          ],
+          "sourceIds": [
+            "boulder-co-src-gnis-or-census",
+            "boulder-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "boulder-co-claim-deep-boulder-the-blue-line-and-the-view",
+          "fieldPaths": [
+            "deepSections.boulder-the-blue-line-and-the-view"
+          ],
+          "sourceIds": [
+            "boulder-co-src-gnis-or-census",
+            "boulder-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -33906,8 +34180,8 @@
     },
     {
       "placeId": "driggs-id",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "driggs-id-src-daymet-v4r1",
@@ -33915,7 +34189,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=43.7232 lon=-111.1111 placeId=driggs-id",
@@ -33928,7 +34202,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for driggs-id",
@@ -33940,7 +34214,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Teton Valley (Driggs) · Idaho · 43.7232,-111.1111",
           "geography": "municipality"
         },
@@ -33950,7 +34224,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 43.7232,-111.1111",
           "geography": "point"
         },
@@ -33960,54 +34234,353 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Idaho National Risk Index context for driggs-id",
           "geography": "county"
         },
         {
           "id": "driggs-id-src-cite-0",
-          "title": "NOAA — Driggs-Reed Memorial AP",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Driggs station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Driggs, ID (USC00102676), annual and winter normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00102676&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,DJF-TMIN-NORMAL&includeStationName=true&includeStationLocation=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Station at an elevation of 1,865 m; annual precipitation normal about 491 mm.",
           "geography": "region"
         },
         {
           "id": "driggs-id-src-cite-2",
-          "title": "NOAA NCEI 1991-2020 U.S. Climate Normals",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+          "title": "Wikipedia — Driggs, Idaho (elevation, 2020 census, 1991–2020 station normals and records)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Driggs,_Idaho",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
-          "id": "driggs-id-src-lived-0",
-          "title": "Teton County Idaho — community profile",
-          "publisher": "Lived indicator source",
-          "url": "https://www.tetoncountyidaho.gov/",
+          "id": "driggs-id-src-cite-3",
+          "title": "Wikipedia — Grand Targhee Resort (base elevation, snowfall, 2007–2020 station normals, history)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Grand_Targhee_Resort",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "driggs-id-src-lived-1",
-          "title": "City of Driggs — municipal services",
-          "publisher": "Lived indicator source",
-          "url": "https://www.driggsidaho.org/",
+          "id": "driggs-id-src-cite-4",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Idaho",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/ID300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Teton County’s valley floor shaded mostly zone 5a (−28.9 to −26.1 °C), with darker 4b on the mountains.",
+          "geography": "region"
         },
         {
-          "id": "driggs-id-src-lived-2",
-          "title": "Eastern Idaho Public Health — Teton County",
-          "publisher": "Lived indicator source",
-          "url": "https://eiph.idaho.gov/",
+          "id": "driggs-id-src-cite-5",
+          "title": "EPA — What Climate Change Means for Idaho (EPA 430-F-16-014, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-6",
+          "title": "USDA Forest Service — Teton Basin Ranger District, Caribou-Targhee National Forest",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r04/caribou-targhee/recreation/teton-basin-rd",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-7",
+          "title": "USDA Forest Service — North Teton Trailhead (Table Mountain trail)",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r04/caribou-targhee/recreation/north-teton-trailhead",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-8",
+          "title": "Wikipedia — Battle of Pierre’s Hole (Pierre’s Hole and the 1832 rendezvous)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Pierre%27s_Hole",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-9",
+          "title": "Wikipedia — Tetonia, Idaho (record low, 2020 census)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tetonia,_Idaho",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-10",
+          "title": "Wikipedia — Teton Dam",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Teton_Dam",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-11",
+          "title": "Wikipedia — Fort Hall Indian Reservation",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fort_Hall_Indian_Reservation",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-12",
+          "title": "WYDOT — Teton Pass road failure, long-term closure expected (June 2024)",
+          "publisher": "OTHER",
+          "url": "https://www.dot.state.wy.us/news/teton-pass-road-failure-long-term-closure-expected-1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-13",
+          "title": "Wikipedia — Victor, Idaho (2020 census, founding, SH 33)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Victor,_Idaho",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-14",
+          "title": "Wikipedia — Alta, Wyoming (2020 census, schools, Teton Pass, road distance to Jackson)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Alta,_Wyoming",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-15",
+          "title": "Wikipedia — Teton County, Idaho (2020 census, housing, founding)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Teton_County,_Idaho",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-16",
+          "title": "Wikipedia — Teton Valley, Idaho (surrounding ranges, first peoples, no scheduled flights)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Teton_Valley,_Idaho",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-17",
+          "title": "Wikipedia — Teton Range (Shoshone name Teewinot)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Teton_Range",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-18",
+          "title": "Wikipedia — Jedediah Smith Wilderness",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Jedediah_Smith_Wilderness",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-19",
+          "title": "USDA Forest Service — Teton Canyon Road (season, campgrounds, Alaska Basin)",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r04/caribou-targhee/recreation/teton-canyon-rd",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-20",
+          "title": "Wikimedia Commons — Driggs, Idaho by tetraconz (CC BY 2.0, 31 August 2006)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Driggs,_Idaho_by_tetraconz.jpeg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-21",
+          "title": "USDA NRCS — Official soil series description: Driggs",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DRIGGS.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-22",
+          "title": "USDA NRCS — Official soil series description: Tetonia",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TETONIA.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-23",
+          "title": "University of Idaho Extension — Teton County horticulture (zones 5a to 3a)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uidaho.edu/extension/county/teton/horticulture",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-24",
+          "title": "University of Idaho Extension — BUL 867, tree fruit for short-season, high-altitude areas",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uidaho.edu/extension/publications/bul-0867",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-25",
+          "title": "BYU–Idaho — Our orchard (1984 winter, Antonovka rootstock)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.byui.edu/applied-plant-science/our-orchard",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-26",
+          "title": "University of Idaho — Tetonia Research and Extension Center, potatoes",
+          "publisher": "ACADEMIC",
+          "url": "https://uidaho.edu/cals/tetonia-research-and-extension-center/potatoes",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-27",
+          "title": "Edible Idaho — No Small Potatoes: Spuds Mean Business in Teton Valley (seed potato area about 1,500 ha)",
+          "publisher": "OTHER",
+          "url": "https://edibleidaho.ediblecommunities.com/food-thought/no-small-potatoes-spuds-mean-business-teton-valley",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-28",
+          "title": "Teton County, Idaho — Economic Plan Update 2024 (farm economy)",
+          "publisher": "OTHER",
+          "url": "https://cms3.revize.com/revize/tetoncounty/documents/Government/Teton%20County%20Plans/Teton%20County%20Economic%20Plan%20Update%20Final%202024%2005.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-29",
+          "title": "Friends of the Teton River — Community Action Plan for Agriculture",
+          "publisher": "OTHER",
+          "url": "https://www.tetonwater.org/wp-content/uploads/2023/02/Community-Action-Plan-for-Agriculture.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-30",
+          "title": "Idaho National Laboratory community fact sheet — Teton Valley (workforce outside the valley)",
+          "publisher": "OTHER",
+          "url": "https://factsheets.inl.gov/SiteAssets/Idaho%20Infrastructure/inc/html/598.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-31",
+          "title": "American Hospital Directory — Teton Valley Hospital, Driggs",
+          "publisher": "OTHER",
+          "url": "https://ahd.com/free_profile/131313/Teton_Valley_Hospital/Driggs/Idaho",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-32",
+          "title": "Idaho Fish and Game — Fishing Planner: Teton River",
+          "publisher": "OTHER",
+          "url": "https://idfg.idaho.gov/ifwis/fishingplanner/water/1118383438988",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-33",
+          "title": "East Idaho News — Highway 33 flooding, flood warning in Teton County (June 2024)",
+          "publisher": "OTHER",
+          "url": "https://www.eastidahonews.com/2024/06/part-of-highway-33-experiencing-flooding-warning-issued-in-teton-county",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-34",
+          "title": "Buckrail — Air stagnation advisory issued in Teton Valley, no controlled burns",
+          "publisher": "OTHER",
+          "url": "https://buckrail.com/air-stagnation-advisory-issued-in-teton-valley-no-controlled-burns-allowed/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-35",
+          "title": "WYDOT — Glory Bowl avalanche largest in recent years (December 2025)",
+          "publisher": "OTHER",
+          "url": "https://dot.state.wy.us/news/glory-bowl-avalanche-largest-in-recent-years",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-36",
+          "title": "WYDOT — Teton Pass reopens to commuter, tourist traffic (June 2024)",
+          "publisher": "OTHER",
+          "url": "https://www.dot.state.wy.us/news/teton-pass-reopens-to-commuter-tourist-traffic",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "driggs-id-src-cite-37",
+          "title": "WYDOT — WYO 22 Teton Pass closed due to avalanche",
+          "publisher": "OTHER",
+          "url": "https://www.dot.state.wy.us/news/wydot-closes-wyo-22-teton-pass-due-to-avalanche",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -34026,7 +34599,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -34041,7 +34614,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -34060,7 +34633,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -34073,7 +34646,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -34089,7 +34662,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "driggs-id-claim-risks",
@@ -34109,7 +34682,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "driggs-id-claim-lived",
@@ -34119,14 +34692,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "driggs-id-src-gnis-or-census",
-            "driggs-id-src-lived-0",
-            "driggs-id-src-lived-1",
-            "driggs-id-src-lived-2"
+            "driggs-id-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -34144,7 +34714,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -34154,13 +34724,11 @@
           ],
           "sourceIds": [
             "driggs-id-src-gnis-or-census",
-            "driggs-id-src-daymet-v4r1",
-            "driggs-id-src-lived-0",
-            "driggs-id-src-lived-1"
+            "driggs-id-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -34170,13 +34738,11 @@
           ],
           "sourceIds": [
             "driggs-id-src-gnis-or-census",
-            "driggs-id-src-daymet-v4r1",
-            "driggs-id-src-lived-0",
-            "driggs-id-src-lived-1"
+            "driggs-id-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -34186,13 +34752,11 @@
           ],
           "sourceIds": [
             "driggs-id-src-gnis-or-census",
-            "driggs-id-src-daymet-v4r1",
-            "driggs-id-src-lived-0",
-            "driggs-id-src-lived-1"
+            "driggs-id-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -34202,13 +34766,11 @@
           ],
           "sourceIds": [
             "driggs-id-src-gnis-or-census",
-            "driggs-id-src-daymet-v4r1",
-            "driggs-id-src-lived-0",
-            "driggs-id-src-lived-1"
+            "driggs-id-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -34218,13 +34780,11 @@
           ],
           "sourceIds": [
             "driggs-id-src-gnis-or-census",
-            "driggs-id-src-daymet-v4r1",
-            "driggs-id-src-lived-0",
-            "driggs-id-src-lived-1"
+            "driggs-id-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -34234,13 +34794,11 @@
           ],
           "sourceIds": [
             "driggs-id-src-gnis-or-census",
-            "driggs-id-src-daymet-v4r1",
-            "driggs-id-src-lived-0",
-            "driggs-id-src-lived-1"
+            "driggs-id-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -34250,13 +34808,11 @@
           ],
           "sourceIds": [
             "driggs-id-src-gnis-or-census",
-            "driggs-id-src-daymet-v4r1",
-            "driggs-id-src-lived-0",
-            "driggs-id-src-lived-1"
+            "driggs-id-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -34266,13 +34822,11 @@
           ],
           "sourceIds": [
             "driggs-id-src-gnis-or-census",
-            "driggs-id-src-daymet-v4r1",
-            "driggs-id-src-lived-0",
-            "driggs-id-src-lived-1"
+            "driggs-id-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -34282,13 +34836,11 @@
           ],
           "sourceIds": [
             "driggs-id-src-gnis-or-census",
-            "driggs-id-src-daymet-v4r1",
-            "driggs-id-src-lived-0",
-            "driggs-id-src-lived-1"
+            "driggs-id-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -34298,13 +34850,11 @@
           ],
           "sourceIds": [
             "driggs-id-src-gnis-or-census",
-            "driggs-id-src-daymet-v4r1",
-            "driggs-id-src-lived-0",
-            "driggs-id-src-lived-1"
+            "driggs-id-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -34314,13 +34864,11 @@
           ],
           "sourceIds": [
             "driggs-id-src-gnis-or-census",
-            "driggs-id-src-daymet-v4r1",
-            "driggs-id-src-lived-0",
-            "driggs-id-src-lived-1"
+            "driggs-id-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -34330,13 +34878,11 @@
           ],
           "sourceIds": [
             "driggs-id-src-gnis-or-census",
-            "driggs-id-src-daymet-v4r1",
-            "driggs-id-src-lived-0",
-            "driggs-id-src-lived-1"
+            "driggs-id-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -34346,59 +34892,64 @@
           ],
           "sourceIds": [
             "driggs-id-src-gnis-or-census",
-            "driggs-id-src-daymet-v4r1",
-            "driggs-id-src-lived-0",
-            "driggs-id-src-lived-1"
+            "driggs-id-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
-          "id": "driggs-id-claim-deep-driggs-teton-basin-pool",
+          "id": "driggs-id-claim-deep-driggs-cold-valley-floor",
           "fieldPaths": [
-            "deepSections.driggs-teton-basin-pool"
+            "deepSections.driggs-cold-valley-floor"
           ],
           "sourceIds": [
             "driggs-id-src-gnis-or-census",
-            "driggs-id-src-daymet-v4r1",
-            "driggs-id-src-lived-0",
-            "driggs-id-src-lived-1"
+            "driggs-id-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "driggs-id-claim-deep-driggs-targhee-contrast",
+          "id": "driggs-id-claim-deep-driggs-snow-above-dry-floor",
           "fieldPaths": [
-            "deepSections.driggs-targhee-contrast"
+            "deepSections.driggs-snow-above-dry-floor"
           ],
           "sourceIds": [
             "driggs-id-src-gnis-or-census",
-            "driggs-id-src-daymet-v4r1",
-            "driggs-id-src-lived-0",
-            "driggs-id-src-lived-1"
+            "driggs-id-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "driggs-id-claim-deep-driggs-growing-season",
+          "id": "driggs-id-claim-deep-driggs-short-season",
           "fieldPaths": [
-            "deepSections.driggs-growing-season"
+            "deepSections.driggs-short-season"
           ],
           "sourceIds": [
             "driggs-id-src-gnis-or-census",
-            "driggs-id-src-daymet-v4r1",
-            "driggs-id-src-lived-0",
-            "driggs-id-src-lived-1"
+            "driggs-id-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "driggs-id-claim-deep-driggs-one-pass",
+          "fieldPaths": [
+            "deepSections.driggs-one-pass"
+          ],
+          "sourceIds": [
+            "driggs-id-src-gnis-or-census",
+            "driggs-id-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -45671,8 +46222,8 @@
     },
     {
       "placeId": "grand-marais-mn",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "grand-marais-mn-src-daymet-v4r1",
@@ -45680,7 +46231,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=47.7506 lon=-90.3343 placeId=grand-marais-mn",
@@ -45693,7 +46244,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for grand-marais-mn",
@@ -45705,7 +46256,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Grand Marais & the Lake Superior North Shore · Minnesota · 47.7506,-90.3343",
           "geography": "municipality"
         },
@@ -45715,7 +46266,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 47.7506,-90.3343",
           "geography": "point"
         },
@@ -45725,54 +46276,335 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Minnesota National Risk Index context for grand-marais-mn",
           "geography": "county"
         },
         {
           "id": "grand-marais-mn-src-cite-0",
-          "title": "NOAA — Grand Marais coop",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Grand Marais station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-1",
+          "title": "Wikipedia — Grand Marais, Minnesota (geography, climate table from NOAA 1991–2020 normals for station USC00213282, history)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Station normals 1991–2020: July mean high 20.7°C, annual snowfall about 129 cm; records 38°C and −37°C.",
           "geography": "region"
         },
         {
           "id": "grand-marais-mn-src-cite-2",
-          "title": "NOAA NCEI 1991-2020 U.S. Climate Normals",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+          "title": "Wikipedia — Judge C. R. Magney State Park (lake moderation, Devil’s Kettle)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Judge_C._R._Magney_State_Park",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
-          "id": "grand-marais-mn-src-lived-0",
-          "title": "Cook County Minnesota — community resources",
-          "publisher": "Lived indicator source",
-          "url": "https://www.co.cook.mn.us/",
+          "id": "grand-marais-mn-src-cite-3",
+          "title": "Wikipedia — Lake Superior (depth, water temperature, storms, warming)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lake_Superior",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "grand-marais-mn-src-lived-1",
-          "title": "City of Grand Marais — municipal services",
-          "publisher": "Lived indicator source",
-          "url": "https://grandmarais.gov/",
+          "id": "grand-marais-mn-src-cite-4",
+          "title": "EPA — What Climate Change Means for Minnesota (EPA 430-F-16-025, August 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mn.pdf",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "grand-marais-mn-src-lived-2",
-          "title": "Minnesota Department of Health — rural health context",
-          "publisher": "Lived indicator source",
-          "url": "https://www.health.state.mn.us/",
+          "id": "grand-marais-mn-src-cite-5",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Minnesota",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/MN300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "At statewide scale the shore band at Grand Marais is shaded mostly 4b (−31.7 to −28.9°C) with pockets of 5a (−28.9 to −26.1°C); inland Cook County 4b and 4a.",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-6",
+          "title": "USDA Forest Service, Superior National Forest — Emergency expanded closure for the Boundary Waters (July 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r09/superior/newsroom/releases/emergency-expanded-closure-boundary-waters-canoe-area-wilderness",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-7",
+          "title": "NWS Duluth — Lakeshore flooding on western Lake Superior",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/dlh/lakeshoreflooding",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-8",
+          "title": "NPS — Grand Portage National Monument, directions and season",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grpo/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-9",
+          "title": "Wikipedia — Grand Portage National Monument",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Grand_Portage_National_Monument",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-10",
+          "title": "Wikipedia — Gunflint Trail (County Road 12)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Gunflint_Trail",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-11",
+          "title": "Wikipedia — Boundary Waters–Canadian derecho (1999)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Boundary_Waters%E2%80%93Canadian_derecho",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-12",
+          "title": "Wikipedia — Sawtooth Mountains (Minnesota)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sawtooth_Mountains_(Minnesota)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-13",
+          "title": "Wikipedia — Lutsen Mountains",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lutsen_Mountains",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-14",
+          "title": "Plantmaps — Grand Marais, Minnesota climate data (2023 hardiness zone)",
+          "publisher": "USDA",
+          "url": "https://www.plantmaps.com/en/clim/c/us/minnesota/grand-marais/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-15",
+          "title": "Wikipedia — Grand Marais Light",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Grand_Marais_Light",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-16",
+          "title": "Wikipedia — Grand Portage, Minnesota",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Grand_Portage,_Minnesota",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-17",
+          "title": "Wikipedia — Lutsen, Minnesota",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lutsen,_Minnesota",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-18",
+          "title": "Wikipedia — Tofte, Minnesota",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tofte,_Minnesota",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-19",
+          "title": "Wikipedia — Hovland, Minnesota",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hovland,_Minnesota",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-20",
+          "title": "Wikipedia — Superior Hiking Trail",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Superior_Hiking_Trail",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-21",
+          "title": "Wikipedia — Cook County, Minnesota",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cook_County,_Minnesota",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-22",
+          "title": "Wikipedia — Grand Portage Indian Reservation",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Grand_Portage_Indian_Reservation",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-23",
+          "title": "Wikipedia — Justine Kerfoot",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Justine_Kerfoot",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-24",
+          "title": "Minnesota DNR — North Shore Highlands Subsection (soils)",
+          "publisher": "OTHER",
+          "url": "https://dnr.state.mn.us/ecs/212Lb/index.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-25",
+          "title": "Northern Wilds — The challenge of northern gardening",
+          "publisher": "OTHER",
+          "url": "https://northernwilds.com/challenge-northern-gardening/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-26",
+          "title": "WTIP — Growing apple orchards in Grand Marais",
+          "publisher": "OTHER",
+          "url": "https://archive.wtip.org/growing-apple-orchards-grand-marais",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-27",
+          "title": "Visit Cook County — Breweries and wineries",
+          "publisher": "OTHER",
+          "url": "https://www.visitcookcounty.com/things-to-do/restaurants/breweries-wineries/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-28",
+          "title": "MPR News — Cook County flooding, 6 June 2008",
+          "publisher": "OTHER",
+          "url": "https://www.mprnews.org/story/2008/06/06/cook_county_flooding",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-29",
+          "title": "MPR News — Grand Marais “Landicane ’10” storm photos",
+          "publisher": "OTHER",
+          "url": "https://www.mprnews.org/story/2010/10/29/grand-marais-amazing-landicane-10-storm-photos",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-30",
+          "title": "Star Tribune — Wind, waves batter Duluth shore (October 2018)",
+          "publisher": "OTHER",
+          "url": "https://www.startribune.com/wind-waves-batter-duluth-shore-forcing-road-beach-closures/496623921/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-31",
+          "title": "KTTC — What is behind the unprecedented wildfire smoke in Minnesota (16 July 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.kttc.com/2026/07/16/heres-whats-behind-unprecedented-wildfire-smoke-minnesota/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-32",
+          "title": "MNopedia via MinnPost — Grand Marais, home of Minnesota’s longest-lived art colony",
+          "publisher": "OTHER",
+          "url": "https://www.minnpost.com/mnopedia/2013/03/grand-marais-home-minnesotas-longest-lived-art-colony/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-33",
+          "title": "Minnesota Sea Grant — Lake Superior lake trout recovery (2024)",
+          "publisher": "ACADEMIC",
+          "url": "https://seagrant.umn.edu/news-info/featured-stories/lake-superior-trout-recovery-2024",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-34",
+          "title": "CIMSS Satellite Blog — Advection of fog/stratus across western Lake Superior",
+          "publisher": "ACADEMIC",
+          "url": "https://cimss.ssec.wisc.edu/satellite-blog/archives/20011",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "grand-marais-mn-src-cite-35",
+          "title": "Wikimedia Commons — BreakwaterGrandMaraisMN.jpg (hero photo)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:BreakwaterGrandMaraisMN.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -45791,7 +46623,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -45806,7 +46638,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -45825,7 +46657,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -45838,7 +46670,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -45854,7 +46686,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "grand-marais-mn-claim-risks",
@@ -45874,7 +46706,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "grand-marais-mn-claim-lived",
@@ -45884,14 +46716,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "grand-marais-mn-src-gnis-or-census",
-            "grand-marais-mn-src-lived-0",
-            "grand-marais-mn-src-lived-1",
-            "grand-marais-mn-src-lived-2"
+            "grand-marais-mn-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -45909,7 +46738,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -45919,13 +46748,11 @@
           ],
           "sourceIds": [
             "grand-marais-mn-src-gnis-or-census",
-            "grand-marais-mn-src-daymet-v4r1",
-            "grand-marais-mn-src-lived-0",
-            "grand-marais-mn-src-lived-1"
+            "grand-marais-mn-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -45935,13 +46762,11 @@
           ],
           "sourceIds": [
             "grand-marais-mn-src-gnis-or-census",
-            "grand-marais-mn-src-daymet-v4r1",
-            "grand-marais-mn-src-lived-0",
-            "grand-marais-mn-src-lived-1"
+            "grand-marais-mn-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -45951,13 +46776,11 @@
           ],
           "sourceIds": [
             "grand-marais-mn-src-gnis-or-census",
-            "grand-marais-mn-src-daymet-v4r1",
-            "grand-marais-mn-src-lived-0",
-            "grand-marais-mn-src-lived-1"
+            "grand-marais-mn-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -45967,13 +46790,11 @@
           ],
           "sourceIds": [
             "grand-marais-mn-src-gnis-or-census",
-            "grand-marais-mn-src-daymet-v4r1",
-            "grand-marais-mn-src-lived-0",
-            "grand-marais-mn-src-lived-1"
+            "grand-marais-mn-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -45983,13 +46804,11 @@
           ],
           "sourceIds": [
             "grand-marais-mn-src-gnis-or-census",
-            "grand-marais-mn-src-daymet-v4r1",
-            "grand-marais-mn-src-lived-0",
-            "grand-marais-mn-src-lived-1"
+            "grand-marais-mn-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -45999,13 +46818,11 @@
           ],
           "sourceIds": [
             "grand-marais-mn-src-gnis-or-census",
-            "grand-marais-mn-src-daymet-v4r1",
-            "grand-marais-mn-src-lived-0",
-            "grand-marais-mn-src-lived-1"
+            "grand-marais-mn-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46015,13 +46832,11 @@
           ],
           "sourceIds": [
             "grand-marais-mn-src-gnis-or-census",
-            "grand-marais-mn-src-daymet-v4r1",
-            "grand-marais-mn-src-lived-0",
-            "grand-marais-mn-src-lived-1"
+            "grand-marais-mn-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46031,13 +46846,11 @@
           ],
           "sourceIds": [
             "grand-marais-mn-src-gnis-or-census",
-            "grand-marais-mn-src-daymet-v4r1",
-            "grand-marais-mn-src-lived-0",
-            "grand-marais-mn-src-lived-1"
+            "grand-marais-mn-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46047,13 +46860,11 @@
           ],
           "sourceIds": [
             "grand-marais-mn-src-gnis-or-census",
-            "grand-marais-mn-src-daymet-v4r1",
-            "grand-marais-mn-src-lived-0",
-            "grand-marais-mn-src-lived-1"
+            "grand-marais-mn-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46063,13 +46874,11 @@
           ],
           "sourceIds": [
             "grand-marais-mn-src-gnis-or-census",
-            "grand-marais-mn-src-daymet-v4r1",
-            "grand-marais-mn-src-lived-0",
-            "grand-marais-mn-src-lived-1"
+            "grand-marais-mn-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46079,13 +46888,11 @@
           ],
           "sourceIds": [
             "grand-marais-mn-src-gnis-or-census",
-            "grand-marais-mn-src-daymet-v4r1",
-            "grand-marais-mn-src-lived-0",
-            "grand-marais-mn-src-lived-1"
+            "grand-marais-mn-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46095,13 +46902,11 @@
           ],
           "sourceIds": [
             "grand-marais-mn-src-gnis-or-census",
-            "grand-marais-mn-src-daymet-v4r1",
-            "grand-marais-mn-src-lived-0",
-            "grand-marais-mn-src-lived-1"
+            "grand-marais-mn-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -46111,59 +46916,51 @@
           ],
           "sourceIds": [
             "grand-marais-mn-src-gnis-or-census",
-            "grand-marais-mn-src-daymet-v4r1",
-            "grand-marais-mn-src-lived-0",
-            "grand-marais-mn-src-lived-1"
+            "grand-marais-mn-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
-          "id": "grand-marais-mn-claim-deep-grand-marais-mn-superior-mass",
+          "id": "grand-marais-mn-claim-deep-grand-marais-mn-cold-water",
           "fieldPaths": [
-            "deepSections.grand-marais-mn-superior-mass"
+            "deepSections.grand-marais-mn-cold-water"
           ],
           "sourceIds": [
             "grand-marais-mn-src-gnis-or-census",
-            "grand-marais-mn-src-daymet-v4r1",
-            "grand-marais-mn-src-lived-0",
-            "grand-marais-mn-src-lived-1"
+            "grand-marais-mn-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "grand-marais-mn-claim-deep-grand-marais-mn-fog",
+          "id": "grand-marais-mn-claim-deep-grand-marais-mn-fog-and-gales",
           "fieldPaths": [
-            "deepSections.grand-marais-mn-fog"
+            "deepSections.grand-marais-mn-fog-and-gales"
           ],
           "sourceIds": [
             "grand-marais-mn-src-gnis-or-census",
-            "grand-marais-mn-src-daymet-v4r1",
-            "grand-marais-mn-src-lived-0",
-            "grand-marais-mn-src-lived-1"
+            "grand-marais-mn-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "grand-marais-mn-claim-deep-grand-marais-mn-boreal-edge",
+          "id": "grand-marais-mn-claim-deep-grand-marais-mn-fire-and-wind",
           "fieldPaths": [
-            "deepSections.grand-marais-mn-boreal-edge"
+            "deepSections.grand-marais-mn-fire-and-wind"
           ],
           "sourceIds": [
             "grand-marais-mn-src-gnis-or-census",
-            "grand-marais-mn-src-daymet-v4r1",
-            "grand-marais-mn-src-lived-0",
-            "grand-marais-mn-src-lived-1"
+            "grand-marais-mn-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -49813,8 +50610,8 @@
     },
     {
       "placeId": "highlands-nc",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "highlands-nc-src-daymet-v4r1",
@@ -49822,7 +50619,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=35.0526 lon=-83.1969 placeId=highlands-nc",
@@ -49835,7 +50632,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for highlands-nc",
@@ -49847,7 +50644,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Highlands (Southern Appalachian Cloud Forest) · North Carolina · 35.0526,-83.1969",
           "geography": "municipality"
         },
@@ -49857,7 +50654,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 35.0526,-83.1969",
           "geography": "point"
         },
@@ -49867,36 +50664,299 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "North Carolina National Risk Index context for highlands-nc",
           "geography": "county"
         },
         {
           "id": "highlands-nc-src-cite-0",
-          "title": "NOAA — Highlands coop",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Highlands, NC (USC00314055), annual and seasonal normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00314055&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,JJA-TMAX-NORMAL,DJF-TMIN-NORMAL&includeStationName=true&includeStationLocation=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Station at an elevation of 1,173.5 m; annual precipitation 88.28 in (about 2,242 mm), snowfall 10.2 in (about 26 cm), June–August mean high 76.2°F (about 24.6°C).",
           "geography": "region"
         },
         {
           "id": "highlands-nc-src-cite-2",
-          "title": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+          "title": "NWS Greenville-Spartanburg — 26–27 September 2024 flood event summary (Helene)",
           "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+          "url": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
-          "id": "highlands-nc-src-lived-1",
-          "title": "Town of Highlands — municipal services",
-          "publisher": "Lived indicator source",
-          "url": "https://www.highlandsnc.org/",
+          "id": "highlands-nc-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, North Carolina",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/NC300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Southeastern Macon County around Highlands shaded mostly zone 7a, with patches of 6b on higher ground (editor’s reading of the state map).",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-4",
+          "title": "US EPA — What Climate Change Means for North Carolina (EPA 430-F-16-035, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-5",
+          "title": "USDA Forest Service — Whiteside Mountain, Nantahala Ranger District",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/whiteside-mountain",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-6",
+          "title": "USDA Forest Service — Dry Falls, Nantahala Ranger District",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/dry-falls",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-7",
+          "title": "Wikipedia — Highlands, North Carolina",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-8",
+          "title": "Wikipedia — Appalachian temperate rainforest",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Appalachian_temperate_rainforest",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-9",
+          "title": "Wikipedia — Nikwasi",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Nikwasi",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-10",
+          "title": "Wikipedia — Franklin, North Carolina",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Franklin,_North_Carolina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-11",
+          "title": "Wikipedia — Cashiers, North Carolina",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cashiers,_North_Carolina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-12",
+          "title": "Wikipedia — Sky Valley, Georgia",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sky_Valley,_Georgia",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-13",
+          "title": "Wikipedia — Scaly Mountain, North Carolina",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Scaly_Mountain,_North_Carolina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-14",
+          "title": "Wikipedia — Whiteside Mountain",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Whiteside_Mountain",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-15",
+          "title": "Wikipedia — 2016 Southeastern United States wildfires",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-16",
+          "title": "Wikipedia — Hemlock woolly adelgid",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hemlock_woolly_adelgid",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-17",
+          "title": "Wikipedia — Shortia galacifolia (Oconee bell)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Shortia_galacifolia",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-18",
+          "title": "Wikimedia Commons — View from Whiteside Mountain Trail, Whiteside Mountain, Highlands, NC (CC BY-SA 2.0, Warren LeMay)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:View_from_Whiteside_Mountain_Trail,_Whiteside_Mountain,_Highlands,_NC_-_53044659188.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-19",
+          "title": "Wikipedia — Hutchinson, Kansas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hutchinson,_Kansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-20",
+          "title": "USDA Forest Service — Seasonal restriction near peregrine falcon nesting areas (January 2025)",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r08/northcarolina/newsroom/releases/seasonal-restriction-near-peregrine-falcon-nesting-areas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-21",
+          "title": "PlantMaps — Highlands, North Carolina climate data (hardiness zone)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/north-carolina/highlands/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-22",
+          "title": "Zoller Hardware, Cashiers — Gardening on the Plateau",
+          "publisher": "OTHER",
+          "url": "https://www.doitbest.com/zoller-hardware/resources/blog/gardening-on-the-plateau/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-23",
+          "title": "NC State Extension, Buncombe County — Last frost in the garden?",
+          "publisher": "OTHER",
+          "url": "https://buncombe.ces.ncsu.edu/2025/03/last-frost-in-the-garden",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-24",
+          "title": "USDA NRCS — Official soil series description: Plott",
+          "publisher": "OTHER",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PLOTT.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-25",
+          "title": "NCDOT — NC 106 closure in Macon County (26 September 2024)",
+          "publisher": "OTHER",
+          "url": "https://www.ncdot.gov/news/press-releases/Pages/2024/2024-09-26-macon-county-closure.aspx",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-26",
+          "title": "The Franklin Press — Macon County recovering from Hurricane Helene",
+          "publisher": "OTHER",
+          "url": "https://www.thefranklinpress.com/news-newsletter/macon-county-recovering-hurricane-helene",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-27",
+          "title": "The Highlander — Gorge road reopens (US 64, 2024)",
+          "publisher": "OTHER",
+          "url": "https://www.highlandsnews.com/local-news/gorge-road-reopens",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-28",
+          "title": "Highlands Chamber of Commerce — A legacy of theatre in Highlands",
+          "publisher": "OTHER",
+          "url": "https://www.highlandschamber.org/articles/post/a-legacy-of-theatre-in-highlands/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-29",
+          "title": "Franklin County (Kansas) Historical Society — C. C. Hutchinson and S. T. Kelsey",
+          "publisher": "OTHER",
+          "url": "https://www.franklincokshistory.org/?p=1343",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-30",
+          "title": "NC State Historic Preservation Office — Highlands North Historic District nomination",
+          "publisher": "OTHER",
+          "url": "https://files.nc.gov/ncdcr/nr/MA0554.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "highlands-nc-src-cite-31",
+          "title": "Western Carolina University — Highlands Biological Station becomes formal unit of WCU (2019)",
+          "publisher": "OTHER",
+          "url": "https://www.wcu.edu/stories/posts/News/2019/02/highlands-biological-station-becomes-formal-unit-of-wcu/index.aspx",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -49915,7 +50975,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -49930,7 +50990,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -49949,7 +51009,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -49962,7 +51022,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -49978,7 +51038,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "highlands-nc-claim-risks",
@@ -49998,7 +51058,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "highlands-nc-claim-lived",
@@ -50008,12 +51068,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "highlands-nc-src-gnis-or-census",
-            "highlands-nc-src-lived-1"
+            "highlands-nc-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -50031,7 +51090,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -50041,12 +51100,11 @@
           ],
           "sourceIds": [
             "highlands-nc-src-gnis-or-census",
-            "highlands-nc-src-daymet-v4r1",
-            "highlands-nc-src-lived-1"
+            "highlands-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50056,12 +51114,11 @@
           ],
           "sourceIds": [
             "highlands-nc-src-gnis-or-census",
-            "highlands-nc-src-daymet-v4r1",
-            "highlands-nc-src-lived-1"
+            "highlands-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50071,12 +51128,11 @@
           ],
           "sourceIds": [
             "highlands-nc-src-gnis-or-census",
-            "highlands-nc-src-daymet-v4r1",
-            "highlands-nc-src-lived-1"
+            "highlands-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50086,12 +51142,11 @@
           ],
           "sourceIds": [
             "highlands-nc-src-gnis-or-census",
-            "highlands-nc-src-daymet-v4r1",
-            "highlands-nc-src-lived-1"
+            "highlands-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50101,12 +51156,11 @@
           ],
           "sourceIds": [
             "highlands-nc-src-gnis-or-census",
-            "highlands-nc-src-daymet-v4r1",
-            "highlands-nc-src-lived-1"
+            "highlands-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50116,12 +51170,11 @@
           ],
           "sourceIds": [
             "highlands-nc-src-gnis-or-census",
-            "highlands-nc-src-daymet-v4r1",
-            "highlands-nc-src-lived-1"
+            "highlands-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50131,12 +51184,11 @@
           ],
           "sourceIds": [
             "highlands-nc-src-gnis-or-census",
-            "highlands-nc-src-daymet-v4r1",
-            "highlands-nc-src-lived-1"
+            "highlands-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50146,12 +51198,11 @@
           ],
           "sourceIds": [
             "highlands-nc-src-gnis-or-census",
-            "highlands-nc-src-daymet-v4r1",
-            "highlands-nc-src-lived-1"
+            "highlands-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50161,12 +51212,11 @@
           ],
           "sourceIds": [
             "highlands-nc-src-gnis-or-census",
-            "highlands-nc-src-daymet-v4r1",
-            "highlands-nc-src-lived-1"
+            "highlands-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50176,12 +51226,11 @@
           ],
           "sourceIds": [
             "highlands-nc-src-gnis-or-census",
-            "highlands-nc-src-daymet-v4r1",
-            "highlands-nc-src-lived-1"
+            "highlands-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50191,12 +51240,11 @@
           ],
           "sourceIds": [
             "highlands-nc-src-gnis-or-census",
-            "highlands-nc-src-daymet-v4r1",
-            "highlands-nc-src-lived-1"
+            "highlands-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50206,12 +51254,11 @@
           ],
           "sourceIds": [
             "highlands-nc-src-gnis-or-census",
-            "highlands-nc-src-daymet-v4r1",
-            "highlands-nc-src-lived-1"
+            "highlands-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50221,12 +51268,11 @@
           ],
           "sourceIds": [
             "highlands-nc-src-gnis-or-census",
-            "highlands-nc-src-daymet-v4r1",
-            "highlands-nc-src-lived-1"
+            "highlands-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50236,12 +51282,11 @@
           ],
           "sourceIds": [
             "highlands-nc-src-gnis-or-census",
-            "highlands-nc-src-daymet-v4r1",
-            "highlands-nc-src-lived-1"
+            "highlands-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "highlands-nc-claim-deep-highlands-temperate-rainforest",
@@ -50250,12 +51295,11 @@
           ],
           "sourceIds": [
             "highlands-nc-src-gnis-or-census",
-            "highlands-nc-src-daymet-v4r1",
-            "highlands-nc-src-lived-1"
+            "highlands-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "highlands-nc-claim-deep-highlands-helene-hydro",
@@ -50264,12 +51308,11 @@
           ],
           "sourceIds": [
             "highlands-nc-src-gnis-or-census",
-            "highlands-nc-src-daymet-v4r1",
-            "highlands-nc-src-lived-1"
+            "highlands-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -56887,8 +57930,8 @@
     },
     {
       "placeId": "ithaca-ny",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "ithaca-ny-src-daymet-v4r1",
@@ -56896,7 +57939,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=42.4440 lon=-76.5019 placeId=ithaca-ny",
@@ -56909,7 +57952,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for ithaca-ny",
@@ -56921,7 +57964,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Ithaca & the Finger Lakes · New York · 42.4440,-76.5019",
           "geography": "municipality"
         },
@@ -56931,7 +57974,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 42.4440,-76.5019",
           "geography": "point"
         },
@@ -56941,54 +57984,360 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "New York National Risk Index context for ithaca-ny",
           "geography": "county"
         },
         {
           "id": "ithaca-ny-src-cite-0",
-          "title": "Cornell NRCC — Ithaca Cornell",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Validation status: reviewed exception, awaiting a reviewed station mapping; grid cell at an elevation of 115 m.",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Ithaca Cornell Univ (USC00304174)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00304174&format=csv&includeStationLocation=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Snowfall normal 62.9 in (about 160 cm); median freeze-free season 145 days, last freeze 11 May, first freeze 3 October; station at an elevation of 292.6 m.",
           "geography": "region"
         },
         {
           "id": "ithaca-ny-src-cite-2",
-          "title": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Ithaca Cornell Univ (USC00304174)",
           "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00304174&format=json",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "January mean high 31.0 °F and low 14.6 °F (about −0.6 °C and −9.7 °C); July mean high 79.9 °F (about 26.6 °C).",
           "geography": "region"
         },
         {
-          "id": "ithaca-ny-src-lived-0",
-          "title": "Tompkins County - housing data and strategy",
-          "publisher": "Lived indicator source",
-          "url": "https://www.tompkinscountyny.gov/All-Departments/Planning-and-Sustainability/Housing",
+          "id": "ithaca-ny-src-cite-3",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Syracuse Hancock Intl AP (USW00014771)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00014771&format=json",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Snowfall normal 127.8 in (about 325 cm).",
+          "geography": "region"
         },
         {
-          "id": "ithaca-ny-src-lived-1",
-          "title": "Ithaca Tompkins International Airport - regional gateway",
-          "publisher": "Lived indicator source",
-          "url": "https://www.flyithaca.com/about/",
+          "id": "ithaca-ny-src-cite-4",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, New York",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/NY300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Ithaca and the Cayuga Lake valley shaded 6a; uplands to the east 5b.",
+          "geography": "region"
         },
         {
-          "id": "ithaca-ny-src-lived-2",
-          "title": "Tompkins County - Ithaca Tompkins International Airport",
-          "publisher": "Lived indicator source",
-          "url": "https://www.tompkinscountyny.gov/Resident-Services/Ithaca-Tompkins-International-Airport",
+          "id": "ithaca-ny-src-cite-5",
+          "title": "USGS — Flood-Inundation Maps for Four Stream Reaches, Ithaca",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/centers/new-york-water-science-center/science/flood-inundation-maps-four-stream-reaches-ithaca",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Flood causes, floodwalls and storm-sewer backflow on Fall, Cascadilla and Sixmile Creeks and Cayuga Inlet.",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-6",
+          "title": "EPA — What Climate Change Means for New York (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/production/files/2016-09/documents/climate-change-ny.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-7",
+          "title": "NWS Binghamton — 24 July 2023 microburst, Enfield to Ithaca",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/bgm/pastSevereJuly242023",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Straight-line winds to 100 mph (about 160 km/h).",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-8",
+          "title": "NWS Binghamton — Canadian wildfire smoke, 5–7 June 2023",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/bgm/pastNonPrecipJune05072023",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-9",
+          "title": "Wikipedia — Ithaca, New York",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "History, geography, climate summary and transport.",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-10",
+          "title": "Wikipedia — Cayuga Lake",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cayuga_Lake",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Length 61.4 km in the infobox, maximum depth 133 m, surface at an elevation of about 116 m.",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-11",
+          "title": "Wikipedia — Cayuga Lake AVA",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cayuga_Lake_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-12",
+          "title": "Wikipedia — 2016 New York drought",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/2016_New_York_drought",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-13",
+          "title": "Wikipedia — Cayuga Heights, New York",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cayuga_Heights,_New_York",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-14",
+          "title": "Wikipedia — Lansing (village), New York",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lansing_(village),_New_York",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-15",
+          "title": "Wikipedia — Trumansburg, New York",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Trumansburg,_New_York",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-16",
+          "title": "Wikipedia — Taughannock Falls State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Taughannock_Falls_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-17",
+          "title": "Wikipedia — Robert H. Treman State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Robert_H._Treman_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-18",
+          "title": "Wikipedia — Buttermilk Falls State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Buttermilk_Falls_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-19",
+          "title": "Wikipedia — Finger Lakes",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Finger_Lakes",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-20",
+          "title": "Wikipedia — Cornell University",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cornell_University",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-21",
+          "title": "Wikipedia — Ezra Cornell",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ezra_Cornell",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-22",
+          "title": "Wikipedia — Wharton Studio",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wharton_Studio",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-23",
+          "title": "Wikipedia — Moosewood Restaurant",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Moosewood_Restaurant",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-24",
+          "title": "Wikipedia — Ithaca Hours",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ithaca_Hours",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-25",
+          "title": "Wikipedia — Ithaca Gun Company",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ithaca_Gun_Company",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-26",
+          "title": "Wikipedia — Konstantin Frank",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Konstantin_Frank",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-27",
+          "title": "Wikipedia — Finger Lakes GrassRoots Festival of Music and Dance",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Finger_Lakes_GrassRoots_Festival_of_Music_and_Dance",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-28",
+          "title": "NY State Parks — Allan H. Treman State Marine Park",
+          "publisher": "OTHER",
+          "url": "https://parks.ny.gov/parks/35/details.aspx",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-29",
+          "title": "Cornell Cooperative Extension Tompkins — vegetable planting dates Q&A",
+          "publisher": "OTHER",
+          "url": "https://ccetompkins.org/gardening/home-gardening/publications/veggie-planting-dates-q-a",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-30",
+          "title": "Cornell Finger Lakes Grape Program — 2022 crop update (winter bud injury)",
+          "publisher": "ACADEMIC",
+          "url": "https://nygpadmin.cce.cornell.edu/pdf/newsletter_update/pdf657_pdf.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-31",
+          "title": "Tompkins County Whole Health — air quality alerts, June 2023",
+          "publisher": "OTHER",
+          "url": "https://tompkinscountyny.gov/node/3828",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-32",
+          "title": "Tompkins County Whole Health — air quality very unhealthy, July 2026",
+          "publisher": "OTHER",
+          "url": "https://www.tompkinscountyny.gov/All-Departments/Whole-Health/Whole-Health-Press-Room/2026-07-July/Air-Quality-Increases-to-very-unhealthy",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-33",
+          "title": "Ithaca Trails — Cascadilla Gorge Trail",
+          "publisher": "OTHER",
+          "url": "https://ithacatrails.org/experience/cascadilla-gorge-trail/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-34",
+          "title": "Finger Lakes 1 — Cascadilla Gorge Trail closes for winter (2024)",
+          "publisher": "OTHER",
+          "url": "https://fingerlakes1.com/2024/11/27/cascadilla-gorge-trail-closes-for-winter",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-35",
+          "title": "USDA NRCS — Official Series Description, Lordstown",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//L/LORDSTOWN.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-36",
+          "title": "USDA NRCS — Official Series Description, Volusia",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/V/VOLUSIA.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "ithaca-ny-src-cite-37",
+          "title": "Wikimedia Commons — Fall Reflection in Beebe Lake (Ithaca, New York), CC BY 2.0",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Fall_Reflection_in_Beebe_Lake_(Ithaca,_New_York)_(4015202262).jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -57007,7 +58356,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -57022,7 +58371,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -57041,7 +58390,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -57054,7 +58403,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -57070,7 +58419,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "ithaca-ny-claim-risks",
@@ -57090,7 +58439,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "ithaca-ny-claim-lived",
@@ -57100,14 +58449,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "ithaca-ny-src-gnis-or-census",
-            "ithaca-ny-src-lived-0",
-            "ithaca-ny-src-lived-1",
-            "ithaca-ny-src-lived-2"
+            "ithaca-ny-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -57125,7 +58471,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -57135,13 +58481,11 @@
           ],
           "sourceIds": [
             "ithaca-ny-src-gnis-or-census",
-            "ithaca-ny-src-daymet-v4r1",
-            "ithaca-ny-src-lived-0",
-            "ithaca-ny-src-lived-1"
+            "ithaca-ny-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -57151,13 +58495,11 @@
           ],
           "sourceIds": [
             "ithaca-ny-src-gnis-or-census",
-            "ithaca-ny-src-daymet-v4r1",
-            "ithaca-ny-src-lived-0",
-            "ithaca-ny-src-lived-1"
+            "ithaca-ny-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -57167,13 +58509,11 @@
           ],
           "sourceIds": [
             "ithaca-ny-src-gnis-or-census",
-            "ithaca-ny-src-daymet-v4r1",
-            "ithaca-ny-src-lived-0",
-            "ithaca-ny-src-lived-1"
+            "ithaca-ny-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -57183,13 +58523,11 @@
           ],
           "sourceIds": [
             "ithaca-ny-src-gnis-or-census",
-            "ithaca-ny-src-daymet-v4r1",
-            "ithaca-ny-src-lived-0",
-            "ithaca-ny-src-lived-1"
+            "ithaca-ny-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -57199,13 +58537,11 @@
           ],
           "sourceIds": [
             "ithaca-ny-src-gnis-or-census",
-            "ithaca-ny-src-daymet-v4r1",
-            "ithaca-ny-src-lived-0",
-            "ithaca-ny-src-lived-1"
+            "ithaca-ny-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -57215,13 +58551,11 @@
           ],
           "sourceIds": [
             "ithaca-ny-src-gnis-or-census",
-            "ithaca-ny-src-daymet-v4r1",
-            "ithaca-ny-src-lived-0",
-            "ithaca-ny-src-lived-1"
+            "ithaca-ny-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -57231,13 +58565,11 @@
           ],
           "sourceIds": [
             "ithaca-ny-src-gnis-or-census",
-            "ithaca-ny-src-daymet-v4r1",
-            "ithaca-ny-src-lived-0",
-            "ithaca-ny-src-lived-1"
+            "ithaca-ny-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -57247,13 +58579,11 @@
           ],
           "sourceIds": [
             "ithaca-ny-src-gnis-or-census",
-            "ithaca-ny-src-daymet-v4r1",
-            "ithaca-ny-src-lived-0",
-            "ithaca-ny-src-lived-1"
+            "ithaca-ny-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -57263,13 +58593,11 @@
           ],
           "sourceIds": [
             "ithaca-ny-src-gnis-or-census",
-            "ithaca-ny-src-daymet-v4r1",
-            "ithaca-ny-src-lived-0",
-            "ithaca-ny-src-lived-1"
+            "ithaca-ny-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -57279,13 +58607,11 @@
           ],
           "sourceIds": [
             "ithaca-ny-src-gnis-or-census",
-            "ithaca-ny-src-daymet-v4r1",
-            "ithaca-ny-src-lived-0",
-            "ithaca-ny-src-lived-1"
+            "ithaca-ny-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -57295,13 +58621,11 @@
           ],
           "sourceIds": [
             "ithaca-ny-src-gnis-or-census",
-            "ithaca-ny-src-daymet-v4r1",
-            "ithaca-ny-src-lived-0",
-            "ithaca-ny-src-lived-1"
+            "ithaca-ny-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -57311,13 +58635,11 @@
           ],
           "sourceIds": [
             "ithaca-ny-src-gnis-or-census",
-            "ithaca-ny-src-daymet-v4r1",
-            "ithaca-ny-src-lived-0",
-            "ithaca-ny-src-lived-1"
+            "ithaca-ny-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -57327,59 +58649,51 @@
           ],
           "sourceIds": [
             "ithaca-ny-src-gnis-or-census",
-            "ithaca-ny-src-daymet-v4r1",
-            "ithaca-ny-src-lived-0",
-            "ithaca-ny-src-lived-1"
+            "ithaca-ny-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
-          "id": "ithaca-ny-claim-deep-ithaca-finger-lakes-fetch",
+          "id": "ithaca-ny-claim-deep-ithaca-deep-lake",
           "fieldPaths": [
-            "deepSections.ithaca-finger-lakes-fetch"
+            "deepSections.ithaca-deep-lake"
           ],
           "sourceIds": [
             "ithaca-ny-src-gnis-or-census",
-            "ithaca-ny-src-daymet-v4r1",
-            "ithaca-ny-src-lived-0",
-            "ithaca-ny-src-lived-1"
+            "ithaca-ny-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "ithaca-ny-claim-deep-ithaca-slope-viticulture",
+          "id": "ithaca-ny-claim-deep-ithaca-gorges-floods",
           "fieldPaths": [
-            "deepSections.ithaca-slope-viticulture"
+            "deepSections.ithaca-gorges-floods"
           ],
           "sourceIds": [
             "ithaca-ny-src-gnis-or-census",
-            "ithaca-ny-src-daymet-v4r1",
-            "ithaca-ny-src-lived-0",
-            "ithaca-ny-src-lived-1"
+            "ithaca-ny-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "ithaca-ny-claim-deep-ithaca-gorge-cloud",
+          "id": "ithaca-ny-claim-deep-ithaca-vineyard-slopes",
           "fieldPaths": [
-            "deepSections.ithaca-gorge-cloud"
+            "deepSections.ithaca-vineyard-slopes"
           ],
           "sourceIds": [
             "ithaca-ny-src-gnis-or-census",
-            "ithaca-ny-src-daymet-v4r1",
-            "ithaca-ny-src-lived-0",
-            "ithaca-ny-src-lived-1"
+            "ithaca-ny-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -126756,8 +128070,8 @@
     },
     {
       "placeId": "traverse-city-mi",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "traverse-city-mi-src-daymet-v4r1",
@@ -126765,7 +128079,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=44.7631 lon=-85.6206 placeId=traverse-city-mi",
@@ -126778,7 +128092,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for traverse-city-mi",
@@ -126790,7 +128104,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Traverse City & the Leelanau Fruit Belt · Michigan · 44.7631,-85.6206",
           "geography": "municipality"
         },
@@ -126800,7 +128114,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 44.7631,-85.6206",
           "geography": "point"
         },
@@ -126810,54 +128124,412 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Michigan National Risk Index context for traverse-city-mi",
           "geography": "county"
         },
         {
           "id": "traverse-city-mi-src-cite-0",
-          "title": "NOAA — Cherry Capital AP",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Source of all of this place’s own climate figures; station mapping for this Tier B place is a reviewed exception.",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Traverse City Cherry Capital Airport (USW00014850)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00014850&format=csv",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Annual precipitation normal about 740 mm; about 149 days a year with a low below freezing. No snowfall normal is published in this file.",
           "geography": "region"
         },
         {
           "id": "traverse-city-mi-src-cite-2",
-          "title": "NOAA NCEI 1991-2020 U.S. Climate Normals",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+          "title": "Wikipedia — Traverse City, Michigan (climate table from NOAA 1991–2020 normals; history; geography)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Airport snowfall about 258 cm a year; record high 41°C (1936), record low −38°C (17 February 1979).",
           "geography": "region"
         },
         {
-          "id": "traverse-city-mi-src-lived-0",
-          "title": "City of Traverse City - CDBG housing and community needs plan",
-          "publisher": "Lived indicator source",
-          "url": "https://www.traversecitymi.gov/projects/cdbg-entitlement-community.html",
+          "id": "traverse-city-mi-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Michigan",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/MI300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Read directly from the map: the city 6a; peninsula tips partly 6b; 5b a short way inland; Cadillac 5a.",
+          "geography": "region"
         },
         {
-          "id": "traverse-city-mi-src-lived-1",
-          "title": "Cherry Capital Airport - 2026 air service",
-          "publisher": "Lived indicator source",
-          "url": "https://tvcairport.com/",
+          "id": "traverse-city-mi-src-cite-4",
+          "title": "NWS Gaylord — Lake effect snow",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/apx/les",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Lists Traverse City, Leland and Kalkaska under north-northwest flow.",
+          "geography": "region"
         },
         {
-          "id": "traverse-city-mi-src-lived-2",
-          "title": "Munson Medical Center - regional referral center",
-          "publisher": "Lived indicator source",
-          "url": "https://www.munsonhealthcare.org/munson-medical-center/about-us",
+          "id": "traverse-city-mi-src-cite-5",
+          "title": "NWS Gaylord — August 2, 2015 severe weather recap",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/apx/2015Aug2recap",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Straight-line winds of about 95–130 km/h, locally about 145–160 km/h.",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-6",
+          "title": "USGS — Response to April 2026 Michigan and Wisconsin floods",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/centers/upper-midwest-water-science-center/news/usgs-response-april-2026-michigan-and-wisconsin",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-7",
+          "title": "USGS — Washed out bridge over flooded Boardman River near Traverse City",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/media/images/washed-out-bridge-over-flooded-boardman-river-near-traverse-city",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-8",
+          "title": "USGS — Popular beach disappears underwater in huge coastal landslide, Sleeping Bear Dunes",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/popular-beach-disappears-underwater-huge-coastal-landslide-sleeping-bear-dunes",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-9",
+          "title": "NPS — Sleeping Bear Dunes geology auto tour",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/slbe/planyourvisit/geologytour.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-10",
+          "title": "USDA NRCS — Official series description, Leelanau series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LEELANAU.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read only from a search result summary: very deep, well drained, sandy and loamy moraine deposits; the reaction (pH) was not available.",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-11",
+          "title": "Wikipedia — Leelanau Peninsula AVA (1982 ATF final rule, public domain text)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Leelanau_Peninsula_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-12",
+          "title": "Wikipedia — Old Mission Peninsula AVA",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Old_Mission_Peninsula_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-13",
+          "title": "Wikipedia — Peninsula Township, Michigan (Old Mission Peninsula)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Peninsula_Township,_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-14",
+          "title": "Wikipedia — Cherry production in Michigan",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cherry_production_in_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-15",
+          "title": "Wikipedia — Grand Traverse Bay",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Grand_Traverse_Bay",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-16",
+          "title": "Wikipedia — Grand Traverse Band of Ottawa and Chippewa Indians",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Grand_Traverse_Band_of_Ottawa_and_Chippewa_Indians",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-17",
+          "title": "Wikipedia — Sleeping Bear Dunes National Lakeshore",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sleeping_Bear_Dunes_National_Lakeshore",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-18",
+          "title": "Wikipedia — Climate change in Michigan (drawing on EPA’s 2016 state summary)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Climate_change_in_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-19",
+          "title": "Wikipedia — Cadillac, Michigan (NOAA 1991–2020 normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cadillac,_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-20",
+          "title": "Wikimedia Commons — Boardman River, Traverse City (hero photo, CC BY 2.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Boardman_River_-_Traverse_City,_Michigan_(22410904091).jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-21",
+          "title": "Wikipedia — Traverse City State Hospital (Northern Michigan Asylum)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Northern_Michigan_Asylum",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-22",
+          "title": "Wikipedia — Elk Rapids, Michigan",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Elk_Rapids,_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-23",
+          "title": "Wikipedia — Suttons Bay, Michigan",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Suttons_Bay,_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-24",
+          "title": "Wikipedia — Peshawbestown, Michigan",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Peshawbestown,_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-25",
+          "title": "Wikipedia — Northport, Michigan",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Northport,_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-26",
+          "title": "Wikipedia — Mission Point Light",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mission_Point_Light",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-27",
+          "title": "Wikipedia — National Cherry Festival (search result)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/National_Cherry_Festival",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-28",
+          "title": "NWS Gaylord — Explaining Northern Michigan Snow (training slides)",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/apx/spotter/Snow_Climate.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-29",
+          "title": "NWS Gaylord — 16 October 2019 heavy rain, wind and lakeshore flooding (search result)",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/apx/Oct162019HeavyRainWindLakeshoreFlooding",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-30",
+          "title": "MSU Extension — With a backwards spring (2012 freeze; search result)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.canr.msu.edu/news/with_a_backwards_spring_mother_nature_pitches_a_change-up_after_a_fastball/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-31",
+          "title": "MSU Geography — Fruit production in Michigan (search result)",
+          "publisher": "ACADEMIC",
+          "url": "https://project.geo.msu.edu/geogmich/fruit.html",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-32",
+          "title": "MSU Extension — Understand wildfire hazards in Michigan (search result)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.canr.msu.edu/news/understand_wildfire_hazards_in_michigan",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-33",
+          "title": "Michigan DNR — fire danger release, May 2026 (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.michigan.gov/dnr/about/newsroom/releases/2026/05/05/keep-fire-danger-in-mind-especially-in-northern-lower-peninsula",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-34",
+          "title": "Michigan EGLE — Wildfire smoke in Michigan resulted in several firsts (search result)",
+          "publisher": "OTHER",
+          "url": "https://michigan.gov/egle/newsroom/mi-environment/2023/06/14/wildfire-smoke-in-michigan-resulted-in-several-firsts",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-35",
+          "title": "Traverse City Ticker — wildfire smoke and Munson Healthcare (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.traverseticker.com/news/the-air-quality-problem-how-wildfire-smoke-is-contributing-to-a-busy-summer-for-munson-healthcare/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-36",
+          "title": "Interlochen Public Radio — Air quality alerts for northern Michigan, July 2026 (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.interlochenpublicradio.org/ipr-news/2026-07-15/air-quality-alerts-issued-for-northern-michigan-as-wildfire-smoke-blankets-region",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-37",
+          "title": "Interlochen Public Radio — Heavy rains flood Traverse City, May 2020 (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.interlochenpublicradio.org/michigan-environment/2020-05-28/heavy-rains-flood-traverse-city",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-38",
+          "title": "Traverse City Ticker — high-water damage and repair projects (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.traverseticker.com/news/high-water-damages-could-top-1m-in-tc-city-eyes-repair-projects-state-funding",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-39",
+          "title": "Indiana DNR — Lake Michigan lake level fluctuations (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.in.gov/dnr/water/lake-michigan/lake-level-fluctuations/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-40",
+          "title": "USGS Fact Sheet 020-98 — Sleeping Bear Point landslides (search result)",
+          "publisher": "USGS",
+          "url": "https://pubs.usgs.gov/fs/1998/fs020-98/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-41",
+          "title": "Michigan Public — 2012 worst year on record for Michigan cherry growers (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.michiganpublic.org/economy/2013-01-29/its-official-2012-worst-year-on-record-for-michigan-cherry-growers",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-42",
+          "title": "Grand Traverse Band — Traditional PowWow listing (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.gtbindians.org/events.asp?eid=3617",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "traverse-city-mi-src-cite-43",
+          "title": "Michigan Attorney General opinion on the Leelanau County seat (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.ag.state.mi.us/opinion/datafiles/1990s/op10085.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -126876,7 +128548,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -126891,7 +128563,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -126910,7 +128582,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -126923,7 +128595,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -126939,7 +128611,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "traverse-city-mi-claim-risks",
@@ -126959,7 +128631,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "traverse-city-mi-claim-lived",
@@ -126969,14 +128641,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "traverse-city-mi-src-gnis-or-census",
-            "traverse-city-mi-src-lived-0",
-            "traverse-city-mi-src-lived-1",
-            "traverse-city-mi-src-lived-2"
+            "traverse-city-mi-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -126994,7 +128663,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -127004,13 +128673,11 @@
           ],
           "sourceIds": [
             "traverse-city-mi-src-gnis-or-census",
-            "traverse-city-mi-src-daymet-v4r1",
-            "traverse-city-mi-src-lived-0",
-            "traverse-city-mi-src-lived-1"
+            "traverse-city-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127020,13 +128687,11 @@
           ],
           "sourceIds": [
             "traverse-city-mi-src-gnis-or-census",
-            "traverse-city-mi-src-daymet-v4r1",
-            "traverse-city-mi-src-lived-0",
-            "traverse-city-mi-src-lived-1"
+            "traverse-city-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127036,13 +128701,11 @@
           ],
           "sourceIds": [
             "traverse-city-mi-src-gnis-or-census",
-            "traverse-city-mi-src-daymet-v4r1",
-            "traverse-city-mi-src-lived-0",
-            "traverse-city-mi-src-lived-1"
+            "traverse-city-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127052,13 +128715,11 @@
           ],
           "sourceIds": [
             "traverse-city-mi-src-gnis-or-census",
-            "traverse-city-mi-src-daymet-v4r1",
-            "traverse-city-mi-src-lived-0",
-            "traverse-city-mi-src-lived-1"
+            "traverse-city-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127068,13 +128729,11 @@
           ],
           "sourceIds": [
             "traverse-city-mi-src-gnis-or-census",
-            "traverse-city-mi-src-daymet-v4r1",
-            "traverse-city-mi-src-lived-0",
-            "traverse-city-mi-src-lived-1"
+            "traverse-city-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127084,13 +128743,11 @@
           ],
           "sourceIds": [
             "traverse-city-mi-src-gnis-or-census",
-            "traverse-city-mi-src-daymet-v4r1",
-            "traverse-city-mi-src-lived-0",
-            "traverse-city-mi-src-lived-1"
+            "traverse-city-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127100,13 +128757,11 @@
           ],
           "sourceIds": [
             "traverse-city-mi-src-gnis-or-census",
-            "traverse-city-mi-src-daymet-v4r1",
-            "traverse-city-mi-src-lived-0",
-            "traverse-city-mi-src-lived-1"
+            "traverse-city-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127116,13 +128771,11 @@
           ],
           "sourceIds": [
             "traverse-city-mi-src-gnis-or-census",
-            "traverse-city-mi-src-daymet-v4r1",
-            "traverse-city-mi-src-lived-0",
-            "traverse-city-mi-src-lived-1"
+            "traverse-city-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127132,13 +128785,11 @@
           ],
           "sourceIds": [
             "traverse-city-mi-src-gnis-or-census",
-            "traverse-city-mi-src-daymet-v4r1",
-            "traverse-city-mi-src-lived-0",
-            "traverse-city-mi-src-lived-1"
+            "traverse-city-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127148,13 +128799,11 @@
           ],
           "sourceIds": [
             "traverse-city-mi-src-gnis-or-census",
-            "traverse-city-mi-src-daymet-v4r1",
-            "traverse-city-mi-src-lived-0",
-            "traverse-city-mi-src-lived-1"
+            "traverse-city-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127164,13 +128813,11 @@
           ],
           "sourceIds": [
             "traverse-city-mi-src-gnis-or-census",
-            "traverse-city-mi-src-daymet-v4r1",
-            "traverse-city-mi-src-lived-0",
-            "traverse-city-mi-src-lived-1"
+            "traverse-city-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127180,13 +128827,11 @@
           ],
           "sourceIds": [
             "traverse-city-mi-src-gnis-or-census",
-            "traverse-city-mi-src-daymet-v4r1",
-            "traverse-city-mi-src-lived-0",
-            "traverse-city-mi-src-lived-1"
+            "traverse-city-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127196,59 +128841,51 @@
           ],
           "sourceIds": [
             "traverse-city-mi-src-gnis-or-census",
-            "traverse-city-mi-src-daymet-v4r1",
-            "traverse-city-mi-src-lived-0",
-            "traverse-city-mi-src-lived-1"
+            "traverse-city-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
-          "id": "traverse-city-mi-claim-deep-traverse-city-lake-delay",
+          "id": "traverse-city-mi-claim-deep-traverse-city-cold-water-spring",
           "fieldPaths": [
-            "deepSections.traverse-city-lake-delay"
+            "deepSections.traverse-city-cold-water-spring"
           ],
           "sourceIds": [
             "traverse-city-mi-src-gnis-or-census",
-            "traverse-city-mi-src-daymet-v4r1",
-            "traverse-city-mi-src-lived-0",
-            "traverse-city-mi-src-lived-1"
+            "traverse-city-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "traverse-city-mi-claim-deep-traverse-city-lake-effect",
+          "id": "traverse-city-mi-claim-deep-traverse-city-lake-effect-snow",
           "fieldPaths": [
-            "deepSections.traverse-city-lake-effect"
+            "deepSections.traverse-city-lake-effect-snow"
           ],
           "sourceIds": [
             "traverse-city-mi-src-gnis-or-census",
-            "traverse-city-mi-src-daymet-v4r1",
-            "traverse-city-mi-src-lived-0",
-            "traverse-city-mi-src-lived-1"
+            "traverse-city-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "traverse-city-mi-claim-deep-traverse-city-ice-decline",
+          "id": "traverse-city-mi-claim-deep-traverse-city-water-levels-floods",
           "fieldPaths": [
-            "deepSections.traverse-city-ice-decline"
+            "deepSections.traverse-city-water-levels-floods"
           ],
           "sourceIds": [
             "traverse-city-mi-src-gnis-or-census",
-            "traverse-city-mi-src-daymet-v4r1",
-            "traverse-city-mi-src-lived-0",
-            "traverse-city-mi-src-lived-1"
+            "traverse-city-mi-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []

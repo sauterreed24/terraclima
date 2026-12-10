@@ -2737,34 +2737,191 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Boulder",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "Wikipedia — Boulder, Colorado (GNIS elevation, history, climate summary of NOAA records, housing)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Boulder,_Colorado"
+      },
+      {
+        "label": "NOAA NCEI — Weather History: Chinook Winds of Winter 1982",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "NCAR roof gust of about 220 km/h on 17 January 1982, about 180 m above the city; an estimated 40% of Boulder buildings damaged.",
+        "url": "https://www.ncei.noaa.gov/node/282"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Colorado",
+        "kind": "usda",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png"
       },
       {
-        "label": "City of Boulder — climate and hazard planning",
+        "label": "EPA — What Climate Change Means for Colorado (EPA 430-F-16-008, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf"
+      },
+      {
+        "label": "USDA Forest Service — Fourmile Canyon Fire findings (RMRS-GTR-289)",
         "kind": "other",
-        "url": "https://bouldercolorado.gov/services/climate"
+        "note": "162 homes destroyed and about 2,300 ha burned on the first day, 6 September 2010.",
+        "url": "https://www.fs.usda.gov/rm/pubs/rmrs_gtr289.pdf"
       },
       {
-        "label": "City of Boulder — Housing & Human Services",
-        "kind": "other",
-        "url": "https://bouldercolorado.gov/housing"
+        "label": "USGS — CalWood Fire “Heil Ranch” landslide monitoring site near Boulder",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/programs/landslide-hazards/science/calwood-fire-heil-ranch-landslide-monitoring-site-near-boulder"
       },
       {
-        "label": "Boulder County Public Health — community health",
+        "label": "Wikipedia — Marshall Fire",
         "kind": "other",
-        "url": "https://www.bouldercounty.org/departments/public-health/"
+        "url": "https://en.wikipedia.org/wiki/Marshall_Fire"
       },
       {
-        "label": "UCHealth — Foothills Hospital",
+        "label": "Wikipedia — 2013 Colorado floods",
         "kind": "other",
-        "url": "https://www.uchealth.org/locations/uchealth-foothills-hospital/"
+        "url": "https://en.wikipedia.org/wiki/2013_Colorado_floods"
+      },
+      {
+        "label": "Wikipedia — 2020 Colorado wildfires",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2020_Colorado_wildfires"
+      },
+      {
+        "label": "Wikipedia — Chief Niwot",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Chief_Niwot"
+      },
+      {
+        "label": "National Park Service — Sand Creek Massacre National Historic Site, history and culture",
+        "kind": "other",
+        "url": "https://www.nps.gov/sand/learn/historyculture/index.htm"
+      },
+      {
+        "label": "Wikipedia — Mary Rippon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mary_Rippon"
+      },
+      {
+        "label": "Wikipedia — Colorado Chautauqua",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Colorado_Chautauqua"
+      },
+      {
+        "label": "Wikipedia — Mesa Laboratory (NCAR)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mesa_Laboratory"
+      },
+      {
+        "label": "Wikipedia — Denver (elevation, climate summary)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Denver"
+      },
+      {
+        "label": "Wikipedia — Niwot Ridge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Niwot_Ridge"
+      },
+      {
+        "label": "Wikimedia Commons — File:Flatirons Sunrise.jpg (hero photo, CC BY-SA 4.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Flatirons_Sunrise.jpg"
+      },
+      {
+        "label": "Wikipedia — Lafayette, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lafayette,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Louisville, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Louisville,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Superior, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Superior,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Niwot, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Niwot,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Lyons, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lyons,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Eldorado Springs, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Eldorado_Springs,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Eldorado Canyon State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Eldorado_Canyon_State_Park"
+      },
+      {
+        "label": "Wikipedia — Pearl Street Mall",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pearl_Street_Mall"
+      },
+      {
+        "label": "Wikipedia — Denver International Airport (coordinates)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Denver_International_Airport"
+      },
+      {
+        "label": "USGS — Landslides in the northern Colorado Front Range caused by rainfall, September 11–13, 2013 (Fact Sheet 2013–3114)",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/publications/landslides-northern-colorado-front-range-caused-rainfall-september-11-13-2013"
+      },
+      {
+        "label": "GSA Today — New insights into debris-flow hazards from an extraordinary event in the Colorado Front Range",
+        "kind": "academic",
+        "url": "https://www.geosociety.org/gsatoday/archive/24/10/abstract/i1052-5173-24-10-4.htm"
+      },
+      {
+        "label": "Boulder County — OSCAR newsletter, October 2020 (smoke days)",
+        "kind": "other",
+        "url": "https://bouldercounty.gov/news/oscar-newsletter-october-2020"
+      },
+      {
+        "label": "NSF NCAR — Mesa Lab public tours and visitor centre",
+        "kind": "other",
+        "url": "https://scied.ucar.edu/visit/ncar-tours"
+      },
+      {
+        "label": "Plantmaps — Boulder, Colorado hardiness zone (2023 map)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/colorado/boulder/climate-data"
+      },
+      {
+        "label": "CSU Extension — Soil pH",
+        "kind": "other",
+        "url": "https://extension.colostate.edu/resource/soil-ph/"
+      },
+      {
+        "label": "CSU Extension — Soil compaction",
+        "kind": "other",
+        "url": "https://extension.colostate.edu/resource/soil-compaction/"
+      },
+      {
+        "label": "CSU Extension Boulder County CO-Horts blog — Spring frosts and fruit tree buds (2022)",
+        "kind": "other",
+        "url": "https://csuhort.blogspot.com/2022/04/spring-frosts-and-fruit-tree-buds.html"
+      },
+      {
+        "label": "CSU PlantTalk — Apricots",
+        "kind": "other",
+        "url": "https://planttalk.colostate.edu/topics/fruits/1209-apricots"
+      },
+      {
+        "label": "CSU PlantTalk — Fireblight",
+        "kind": "other",
+        "url": "https://planttalk.colostate.edu/topics/insects-diseases/1411-fireblight"
       }
     ],
     "bozeman-mt": [
@@ -5432,29 +5589,196 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Driggs-Reed Memorial AP",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Driggs station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Driggs, ID (USC00102676), annual and winter normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Station at an elevation of 1,865 m; annual precipitation normal about 491 mm.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00102676&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,DJF-TMIN-NORMAL&includeStationName=true&includeStationLocation=1"
       },
       {
-        "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
-      },
-      {
-        "label": "Teton County Idaho — community profile",
+        "label": "Wikipedia — Driggs, Idaho (elevation, 2020 census, 1991–2020 station normals and records)",
         "kind": "other",
-        "url": "https://www.tetoncountyidaho.gov/"
+        "url": "https://en.wikipedia.org/wiki/Driggs,_Idaho"
       },
       {
-        "label": "City of Driggs — municipal services",
+        "label": "Wikipedia — Grand Targhee Resort (base elevation, snowfall, 2007–2020 station normals, history)",
         "kind": "other",
-        "url": "https://www.driggsidaho.org/"
+        "url": "https://en.wikipedia.org/wiki/Grand_Targhee_Resort"
       },
       {
-        "label": "Eastern Idaho Public Health — Teton County",
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Idaho",
+        "kind": "usda",
+        "note": "Teton County’s valley floor shaded mostly zone 5a (−28.9 to −26.1 °C), with darker 4b on the mountains.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/ID300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Idaho (EPA 430-F-16-014, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf"
+      },
+      {
+        "label": "USDA Forest Service — Teton Basin Ranger District, Caribou-Targhee National Forest",
         "kind": "other",
-        "url": "https://eiph.idaho.gov/"
+        "url": "https://www.fs.usda.gov/r04/caribou-targhee/recreation/teton-basin-rd"
+      },
+      {
+        "label": "USDA Forest Service — North Teton Trailhead (Table Mountain trail)",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r04/caribou-targhee/recreation/north-teton-trailhead"
+      },
+      {
+        "label": "Wikipedia — Battle of Pierre’s Hole (Pierre’s Hole and the 1832 rendezvous)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Pierre%27s_Hole"
+      },
+      {
+        "label": "Wikipedia — Tetonia, Idaho (record low, 2020 census)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tetonia,_Idaho"
+      },
+      {
+        "label": "Wikipedia — Teton Dam",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Teton_Dam"
+      },
+      {
+        "label": "Wikipedia — Fort Hall Indian Reservation",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fort_Hall_Indian_Reservation"
+      },
+      {
+        "label": "WYDOT — Teton Pass road failure, long-term closure expected (June 2024)",
+        "kind": "other",
+        "url": "https://www.dot.state.wy.us/news/teton-pass-road-failure-long-term-closure-expected-1"
+      },
+      {
+        "label": "Wikipedia — Victor, Idaho (2020 census, founding, SH 33)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Victor,_Idaho"
+      },
+      {
+        "label": "Wikipedia — Alta, Wyoming (2020 census, schools, Teton Pass, road distance to Jackson)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Alta,_Wyoming"
+      },
+      {
+        "label": "Wikipedia — Teton County, Idaho (2020 census, housing, founding)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Teton_County,_Idaho"
+      },
+      {
+        "label": "Wikipedia — Teton Valley, Idaho (surrounding ranges, first peoples, no scheduled flights)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Teton_Valley,_Idaho"
+      },
+      {
+        "label": "Wikipedia — Teton Range (Shoshone name Teewinot)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Teton_Range"
+      },
+      {
+        "label": "Wikipedia — Jedediah Smith Wilderness",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Jedediah_Smith_Wilderness"
+      },
+      {
+        "label": "USDA Forest Service — Teton Canyon Road (season, campgrounds, Alaska Basin)",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r04/caribou-targhee/recreation/teton-canyon-rd"
+      },
+      {
+        "label": "Wikimedia Commons — Driggs, Idaho by tetraconz (CC BY 2.0, 31 August 2006)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Driggs,_Idaho_by_tetraconz.jpeg"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description: Driggs",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DRIGGS.html"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description: Tetonia",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TETONIA.html"
+      },
+      {
+        "label": "University of Idaho Extension — Teton County horticulture (zones 5a to 3a)",
+        "kind": "academic",
+        "url": "https://www.uidaho.edu/extension/county/teton/horticulture"
+      },
+      {
+        "label": "University of Idaho Extension — BUL 867, tree fruit for short-season, high-altitude areas",
+        "kind": "academic",
+        "url": "https://www.uidaho.edu/extension/publications/bul-0867"
+      },
+      {
+        "label": "BYU–Idaho — Our orchard (1984 winter, Antonovka rootstock)",
+        "kind": "academic",
+        "url": "https://www.byui.edu/applied-plant-science/our-orchard"
+      },
+      {
+        "label": "University of Idaho — Tetonia Research and Extension Center, potatoes",
+        "kind": "academic",
+        "url": "https://uidaho.edu/cals/tetonia-research-and-extension-center/potatoes"
+      },
+      {
+        "label": "Edible Idaho — No Small Potatoes: Spuds Mean Business in Teton Valley (seed potato area about 1,500 ha)",
+        "kind": "other",
+        "url": "https://edibleidaho.ediblecommunities.com/food-thought/no-small-potatoes-spuds-mean-business-teton-valley"
+      },
+      {
+        "label": "Teton County, Idaho — Economic Plan Update 2024 (farm economy)",
+        "kind": "other",
+        "url": "https://cms3.revize.com/revize/tetoncounty/documents/Government/Teton%20County%20Plans/Teton%20County%20Economic%20Plan%20Update%20Final%202024%2005.pdf"
+      },
+      {
+        "label": "Friends of the Teton River — Community Action Plan for Agriculture",
+        "kind": "other",
+        "url": "https://www.tetonwater.org/wp-content/uploads/2023/02/Community-Action-Plan-for-Agriculture.pdf"
+      },
+      {
+        "label": "Idaho National Laboratory community fact sheet — Teton Valley (workforce outside the valley)",
+        "kind": "other",
+        "url": "https://factsheets.inl.gov/SiteAssets/Idaho%20Infrastructure/inc/html/598.html"
+      },
+      {
+        "label": "American Hospital Directory — Teton Valley Hospital, Driggs",
+        "kind": "other",
+        "url": "https://ahd.com/free_profile/131313/Teton_Valley_Hospital/Driggs/Idaho"
+      },
+      {
+        "label": "Idaho Fish and Game — Fishing Planner: Teton River",
+        "kind": "other",
+        "url": "https://idfg.idaho.gov/ifwis/fishingplanner/water/1118383438988"
+      },
+      {
+        "label": "East Idaho News — Highway 33 flooding, flood warning in Teton County (June 2024)",
+        "kind": "other",
+        "url": "https://www.eastidahonews.com/2024/06/part-of-highway-33-experiencing-flooding-warning-issued-in-teton-county"
+      },
+      {
+        "label": "Buckrail — Air stagnation advisory issued in Teton Valley, no controlled burns",
+        "kind": "other",
+        "url": "https://buckrail.com/air-stagnation-advisory-issued-in-teton-valley-no-controlled-burns-allowed/"
+      },
+      {
+        "label": "WYDOT — Glory Bowl avalanche largest in recent years (December 2025)",
+        "kind": "other",
+        "url": "https://dot.state.wy.us/news/glory-bowl-avalanche-largest-in-recent-years"
+      },
+      {
+        "label": "WYDOT — Teton Pass reopens to commuter, tourist traffic (June 2024)",
+        "kind": "other",
+        "url": "https://www.dot.state.wy.us/news/teton-pass-reopens-to-commuter-tourist-traffic"
+      },
+      {
+        "label": "WYDOT — WYO 22 Teton Pass closed due to avalanche",
+        "kind": "other",
+        "url": "https://www.dot.state.wy.us/news/wydot-closes-wyo-22-teton-pass-due-to-avalanche"
       }
     ],
     "duluth-mn": [
@@ -6846,29 +7170,186 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Grand Marais coop",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Grand Marais station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "Wikipedia — Grand Marais, Minnesota (geography, climate table from NOAA 1991–2020 normals for station USC00213282, history)",
+        "kind": "other",
+        "note": "Station normals 1991–2020: July mean high 20.7°C, annual snowfall about 129 cm; records 38°C and −37°C.",
+        "url": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota"
+      },
+      {
+        "label": "Wikipedia — Judge C. R. Magney State Park (lake moderation, Devil’s Kettle)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Judge_C._R._Magney_State_Park"
+      },
+      {
+        "label": "Wikipedia — Lake Superior (depth, water temperature, storms, warming)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake_Superior"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Minnesota (EPA 430-F-16-025, August 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mn.pdf"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Minnesota",
+        "kind": "usda",
+        "note": "At statewide scale the shore band at Grand Marais is shaded mostly 4b (−31.7 to −28.9°C) with pockets of 5a (−28.9 to −26.1°C); inland Cook County 4b and 4a.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/MN300_HS.png"
+      },
+      {
+        "label": "USDA Forest Service, Superior National Forest — Emergency expanded closure for the Boundary Waters (July 2026)",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r09/superior/newsroom/releases/emergency-expanded-closure-boundary-waters-canoe-area-wilderness"
+      },
+      {
+        "label": "NWS Duluth — Lakeshore flooding on western Lake Superior",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "url": "https://www.weather.gov/dlh/lakeshoreflooding"
       },
       {
-        "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
-      },
-      {
-        "label": "Cook County Minnesota — community resources",
+        "label": "NPS — Grand Portage National Monument, directions and season",
         "kind": "other",
-        "url": "https://www.co.cook.mn.us/"
+        "url": "https://www.nps.gov/grpo/planyourvisit/directions.htm"
       },
       {
-        "label": "City of Grand Marais — municipal services",
+        "label": "Wikipedia — Grand Portage National Monument",
         "kind": "other",
-        "url": "https://grandmarais.gov/"
+        "url": "https://en.wikipedia.org/wiki/Grand_Portage_National_Monument"
       },
       {
-        "label": "Minnesota Department of Health — rural health context",
+        "label": "Wikipedia — Gunflint Trail (County Road 12)",
         "kind": "other",
-        "url": "https://www.health.state.mn.us/"
+        "url": "https://en.wikipedia.org/wiki/Gunflint_Trail"
+      },
+      {
+        "label": "Wikipedia — Boundary Waters–Canadian derecho (1999)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Boundary_Waters%E2%80%93Canadian_derecho"
+      },
+      {
+        "label": "Wikipedia — Sawtooth Mountains (Minnesota)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sawtooth_Mountains_(Minnesota)"
+      },
+      {
+        "label": "Wikipedia — Lutsen Mountains",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lutsen_Mountains"
+      },
+      {
+        "label": "Plantmaps — Grand Marais, Minnesota climate data (2023 hardiness zone)",
+        "kind": "usda",
+        "url": "https://www.plantmaps.com/en/clim/c/us/minnesota/grand-marais/climate-data"
+      },
+      {
+        "label": "Wikipedia — Grand Marais Light",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Grand_Marais_Light"
+      },
+      {
+        "label": "Wikipedia — Grand Portage, Minnesota",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Grand_Portage,_Minnesota"
+      },
+      {
+        "label": "Wikipedia — Lutsen, Minnesota",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lutsen,_Minnesota"
+      },
+      {
+        "label": "Wikipedia — Tofte, Minnesota",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tofte,_Minnesota"
+      },
+      {
+        "label": "Wikipedia — Hovland, Minnesota",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hovland,_Minnesota"
+      },
+      {
+        "label": "Wikipedia — Superior Hiking Trail",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Superior_Hiking_Trail"
+      },
+      {
+        "label": "Wikipedia — Cook County, Minnesota",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cook_County,_Minnesota"
+      },
+      {
+        "label": "Wikipedia — Grand Portage Indian Reservation",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Grand_Portage_Indian_Reservation"
+      },
+      {
+        "label": "Wikipedia — Justine Kerfoot",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Justine_Kerfoot"
+      },
+      {
+        "label": "Minnesota DNR — North Shore Highlands Subsection (soils)",
+        "kind": "other",
+        "url": "https://dnr.state.mn.us/ecs/212Lb/index.html"
+      },
+      {
+        "label": "Northern Wilds — The challenge of northern gardening",
+        "kind": "other",
+        "url": "https://northernwilds.com/challenge-northern-gardening/"
+      },
+      {
+        "label": "WTIP — Growing apple orchards in Grand Marais",
+        "kind": "other",
+        "url": "https://archive.wtip.org/growing-apple-orchards-grand-marais"
+      },
+      {
+        "label": "Visit Cook County — Breweries and wineries",
+        "kind": "other",
+        "url": "https://www.visitcookcounty.com/things-to-do/restaurants/breweries-wineries/"
+      },
+      {
+        "label": "MPR News — Cook County flooding, 6 June 2008",
+        "kind": "other",
+        "url": "https://www.mprnews.org/story/2008/06/06/cook_county_flooding"
+      },
+      {
+        "label": "MPR News — Grand Marais “Landicane ’10” storm photos",
+        "kind": "other",
+        "url": "https://www.mprnews.org/story/2010/10/29/grand-marais-amazing-landicane-10-storm-photos"
+      },
+      {
+        "label": "Star Tribune — Wind, waves batter Duluth shore (October 2018)",
+        "kind": "other",
+        "url": "https://www.startribune.com/wind-waves-batter-duluth-shore-forcing-road-beach-closures/496623921/"
+      },
+      {
+        "label": "KTTC — What is behind the unprecedented wildfire smoke in Minnesota (16 July 2026)",
+        "kind": "other",
+        "url": "https://www.kttc.com/2026/07/16/heres-whats-behind-unprecedented-wildfire-smoke-minnesota/"
+      },
+      {
+        "label": "MNopedia via MinnPost — Grand Marais, home of Minnesota’s longest-lived art colony",
+        "kind": "other",
+        "url": "https://www.minnpost.com/mnopedia/2013/03/grand-marais-home-minnesotas-longest-lived-art-colony/"
+      },
+      {
+        "label": "Minnesota Sea Grant — Lake Superior lake trout recovery (2024)",
+        "kind": "academic",
+        "url": "https://seagrant.umn.edu/news-info/featured-stories/lake-superior-trout-recovery-2024"
+      },
+      {
+        "label": "CIMSS Satellite Blog — Advection of fog/stratus across western Lake Superior",
+        "kind": "academic",
+        "url": "https://cimss.ssec.wisc.edu/satellite-blog/archives/20011"
+      },
+      {
+        "label": "Wikimedia Commons — BreakwaterGrandMaraisMN.jpg (hero photo)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:BreakwaterGrandMaraisMN.jpg"
       }
     ],
     "guanajuato-mx": [
@@ -7467,19 +7948,166 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Highlands coop",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Highlands, NC (USC00314055), annual and seasonal normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+        "note": "Station at an elevation of 1,173.5 m; annual precipitation 88.28 in (about 2,242 mm), snowfall 10.2 in (about 26 cm), June–August mean high 76.2°F (about 24.6°C).",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00314055&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,JJA-TMAX-NORMAL,DJF-TMIN-NORMAL&includeStationName=true&includeStationLocation=1"
       },
       {
-        "label": "Town of Highlands — municipal services",
+        "label": "NWS Greenville-Spartanburg — 26–27 September 2024 flood event summary (Helene)",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, North Carolina",
+        "kind": "usda",
+        "note": "Southeastern Macon County around Highlands shaded mostly zone 7a, with patches of 6b on higher ground (editor’s reading of the state map).",
+        "url": "https://planthardiness.ars.usda.gov/system/files/NC300_HS.png"
+      },
+      {
+        "label": "US EPA — What Climate Change Means for North Carolina (EPA 430-F-16-035, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf"
+      },
+      {
+        "label": "USDA Forest Service — Whiteside Mountain, Nantahala Ranger District",
         "kind": "other",
-        "url": "https://www.highlandsnc.org/"
+        "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/whiteside-mountain"
+      },
+      {
+        "label": "USDA Forest Service — Dry Falls, Nantahala Ranger District",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/dry-falls"
+      },
+      {
+        "label": "Wikipedia — Highlands, North Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina"
+      },
+      {
+        "label": "Wikipedia — Appalachian temperate rainforest",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Appalachian_temperate_rainforest"
+      },
+      {
+        "label": "Wikipedia — Nikwasi",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Nikwasi"
+      },
+      {
+        "label": "Wikipedia — Franklin, North Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Franklin,_North_Carolina"
+      },
+      {
+        "label": "Wikipedia — Cashiers, North Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cashiers,_North_Carolina"
+      },
+      {
+        "label": "Wikipedia — Sky Valley, Georgia",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sky_Valley,_Georgia"
+      },
+      {
+        "label": "Wikipedia — Scaly Mountain, North Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Scaly_Mountain,_North_Carolina"
+      },
+      {
+        "label": "Wikipedia — Whiteside Mountain",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Whiteside_Mountain"
+      },
+      {
+        "label": "Wikipedia — 2016 Southeastern United States wildfires",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires"
+      },
+      {
+        "label": "Wikipedia — Hemlock woolly adelgid",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hemlock_woolly_adelgid"
+      },
+      {
+        "label": "Wikipedia — Shortia galacifolia (Oconee bell)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Shortia_galacifolia"
+      },
+      {
+        "label": "Wikimedia Commons — View from Whiteside Mountain Trail, Whiteside Mountain, Highlands, NC (CC BY-SA 2.0, Warren LeMay)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:View_from_Whiteside_Mountain_Trail,_Whiteside_Mountain,_Highlands,_NC_-_53044659188.jpg"
+      },
+      {
+        "label": "Wikipedia — Hutchinson, Kansas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hutchinson,_Kansas"
+      },
+      {
+        "label": "USDA Forest Service — Seasonal restriction near peregrine falcon nesting areas (January 2025)",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r08/northcarolina/newsroom/releases/seasonal-restriction-near-peregrine-falcon-nesting-areas"
+      },
+      {
+        "label": "PlantMaps — Highlands, North Carolina climate data (hardiness zone)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/north-carolina/highlands/climate-data"
+      },
+      {
+        "label": "Zoller Hardware, Cashiers — Gardening on the Plateau",
+        "kind": "other",
+        "url": "https://www.doitbest.com/zoller-hardware/resources/blog/gardening-on-the-plateau/"
+      },
+      {
+        "label": "NC State Extension, Buncombe County — Last frost in the garden?",
+        "kind": "other",
+        "url": "https://buncombe.ces.ncsu.edu/2025/03/last-frost-in-the-garden"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description: Plott",
+        "kind": "other",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PLOTT.html"
+      },
+      {
+        "label": "NCDOT — NC 106 closure in Macon County (26 September 2024)",
+        "kind": "other",
+        "url": "https://www.ncdot.gov/news/press-releases/Pages/2024/2024-09-26-macon-county-closure.aspx"
+      },
+      {
+        "label": "The Franklin Press — Macon County recovering from Hurricane Helene",
+        "kind": "other",
+        "url": "https://www.thefranklinpress.com/news-newsletter/macon-county-recovering-hurricane-helene"
+      },
+      {
+        "label": "The Highlander — Gorge road reopens (US 64, 2024)",
+        "kind": "other",
+        "url": "https://www.highlandsnews.com/local-news/gorge-road-reopens"
+      },
+      {
+        "label": "Highlands Chamber of Commerce — A legacy of theatre in Highlands",
+        "kind": "other",
+        "url": "https://www.highlandschamber.org/articles/post/a-legacy-of-theatre-in-highlands/"
+      },
+      {
+        "label": "Franklin County (Kansas) Historical Society — C. C. Hutchinson and S. T. Kelsey",
+        "kind": "other",
+        "url": "https://www.franklincokshistory.org/?p=1343"
+      },
+      {
+        "label": "NC State Historic Preservation Office — Highlands North Historic District nomination",
+        "kind": "other",
+        "url": "https://files.nc.gov/ncdcr/nr/MA0554.pdf"
+      },
+      {
+        "label": "Western Carolina University — Highlands Biological Station becomes formal unit of WCU (2019)",
+        "kind": "other",
+        "url": "https://www.wcu.edu/stories/posts/News/2019/02/highlands-biological-station-becomes-formal-unit-of-wcu/index.aspx"
       }
     ],
     "hilo-hi": [
@@ -8739,29 +9367,203 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "Cornell NRCC — Ithaca Cornell",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Validation status: reviewed exception, awaiting a reviewed station mapping; grid cell at an elevation of 115 m.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Ithaca Cornell Univ (USC00304174)",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Snowfall normal 62.9 in (about 160 cm); median freeze-free season 145 days, last freeze 11 May, first freeze 3 October; station at an elevation of 292.6 m.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00304174&format=csv&includeStationLocation=1"
       },
       {
-        "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Ithaca Cornell Univ (USC00304174)",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+        "note": "January mean high 31.0 °F and low 14.6 °F (about −0.6 °C and −9.7 °C); July mean high 79.9 °F (about 26.6 °C).",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00304174&format=json"
       },
       {
-        "label": "Tompkins County - housing data and strategy",
-        "kind": "other",
-        "url": "https://www.tompkinscountyny.gov/All-Departments/Planning-and-Sustainability/Housing"
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Syracuse Hancock Intl AP (USW00014771)",
+        "kind": "noaa",
+        "note": "Snowfall normal 127.8 in (about 325 cm).",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00014771&format=json"
       },
       {
-        "label": "Ithaca Tompkins International Airport - regional gateway",
-        "kind": "other",
-        "url": "https://www.flyithaca.com/about/"
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New York",
+        "kind": "usda",
+        "note": "Ithaca and the Cayuga Lake valley shaded 6a; uplands to the east 5b.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/NY300_HS.png"
       },
       {
-        "label": "Tompkins County - Ithaca Tompkins International Airport",
+        "label": "USGS — Flood-Inundation Maps for Four Stream Reaches, Ithaca",
+        "kind": "usgs",
+        "note": "Flood causes, floodwalls and storm-sewer backflow on Fall, Cascadilla and Sixmile Creeks and Cayuga Inlet.",
+        "url": "https://www.usgs.gov/centers/new-york-water-science-center/science/flood-inundation-maps-four-stream-reaches-ithaca"
+      },
+      {
+        "label": "EPA — What Climate Change Means for New York (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/production/files/2016-09/documents/climate-change-ny.pdf"
+      },
+      {
+        "label": "NWS Binghamton — 24 July 2023 microburst, Enfield to Ithaca",
+        "kind": "noaa",
+        "note": "Straight-line winds to 100 mph (about 160 km/h).",
+        "url": "https://www.weather.gov/bgm/pastSevereJuly242023"
+      },
+      {
+        "label": "NWS Binghamton — Canadian wildfire smoke, 5–7 June 2023",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/bgm/pastNonPrecipJune05072023"
+      },
+      {
+        "label": "Wikipedia — Ithaca, New York",
         "kind": "other",
-        "url": "https://www.tompkinscountyny.gov/Resident-Services/Ithaca-Tompkins-International-Airport"
+        "note": "History, geography, climate summary and transport.",
+        "url": "https://en.wikipedia.org/wiki/Ithaca,_New_York"
+      },
+      {
+        "label": "Wikipedia — Cayuga Lake",
+        "kind": "other",
+        "note": "Length 61.4 km in the infobox, maximum depth 133 m, surface at an elevation of about 116 m.",
+        "url": "https://en.wikipedia.org/wiki/Cayuga_Lake"
+      },
+      {
+        "label": "Wikipedia — Cayuga Lake AVA",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cayuga_Lake_AVA"
+      },
+      {
+        "label": "Wikipedia — 2016 New York drought",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2016_New_York_drought"
+      },
+      {
+        "label": "Wikipedia — Cayuga Heights, New York",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cayuga_Heights,_New_York"
+      },
+      {
+        "label": "Wikipedia — Lansing (village), New York",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lansing_(village),_New_York"
+      },
+      {
+        "label": "Wikipedia — Trumansburg, New York",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Trumansburg,_New_York"
+      },
+      {
+        "label": "Wikipedia — Taughannock Falls State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Taughannock_Falls_State_Park"
+      },
+      {
+        "label": "Wikipedia — Robert H. Treman State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Robert_H._Treman_State_Park"
+      },
+      {
+        "label": "Wikipedia — Buttermilk Falls State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Buttermilk_Falls_State_Park"
+      },
+      {
+        "label": "Wikipedia — Finger Lakes",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Finger_Lakes"
+      },
+      {
+        "label": "Wikipedia — Cornell University",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cornell_University"
+      },
+      {
+        "label": "Wikipedia — Ezra Cornell",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ezra_Cornell"
+      },
+      {
+        "label": "Wikipedia — Wharton Studio",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wharton_Studio"
+      },
+      {
+        "label": "Wikipedia — Moosewood Restaurant",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Moosewood_Restaurant"
+      },
+      {
+        "label": "Wikipedia — Ithaca Hours",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ithaca_Hours"
+      },
+      {
+        "label": "Wikipedia — Ithaca Gun Company",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ithaca_Gun_Company"
+      },
+      {
+        "label": "Wikipedia — Konstantin Frank",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Konstantin_Frank"
+      },
+      {
+        "label": "Wikipedia — Finger Lakes GrassRoots Festival of Music and Dance",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Finger_Lakes_GrassRoots_Festival_of_Music_and_Dance"
+      },
+      {
+        "label": "NY State Parks — Allan H. Treman State Marine Park",
+        "kind": "other",
+        "url": "https://parks.ny.gov/parks/35/details.aspx"
+      },
+      {
+        "label": "Cornell Cooperative Extension Tompkins — vegetable planting dates Q&A",
+        "kind": "other",
+        "url": "https://ccetompkins.org/gardening/home-gardening/publications/veggie-planting-dates-q-a"
+      },
+      {
+        "label": "Cornell Finger Lakes Grape Program — 2022 crop update (winter bud injury)",
+        "kind": "academic",
+        "url": "https://nygpadmin.cce.cornell.edu/pdf/newsletter_update/pdf657_pdf.pdf"
+      },
+      {
+        "label": "Tompkins County Whole Health — air quality alerts, June 2023",
+        "kind": "other",
+        "url": "https://tompkinscountyny.gov/node/3828"
+      },
+      {
+        "label": "Tompkins County Whole Health — air quality very unhealthy, July 2026",
+        "kind": "other",
+        "url": "https://www.tompkinscountyny.gov/All-Departments/Whole-Health/Whole-Health-Press-Room/2026-07-July/Air-Quality-Increases-to-very-unhealthy"
+      },
+      {
+        "label": "Ithaca Trails — Cascadilla Gorge Trail",
+        "kind": "other",
+        "url": "https://ithacatrails.org/experience/cascadilla-gorge-trail/"
+      },
+      {
+        "label": "Finger Lakes 1 — Cascadilla Gorge Trail closes for winter (2024)",
+        "kind": "other",
+        "url": "https://fingerlakes1.com/2024/11/27/cascadilla-gorge-trail-closes-for-winter"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Lordstown",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//L/LORDSTOWN.html"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Volusia",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/V/VOLUSIA.html"
+      },
+      {
+        "label": "Wikimedia Commons — Fall Reflection in Beebe Lake (Ithaca, New York), CC BY 2.0",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Fall_Reflection_in_Beebe_Lake_(Ithaca,_New_York)_(4015202262).jpg"
       }
     ],
     "jackson-wy": [
@@ -19300,29 +20102,231 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Cherry Capital AP",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Source of all of this place’s own climate figures; station mapping for this Tier B place is a reviewed exception.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Traverse City Cherry Capital Airport (USW00014850)",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Annual precipitation normal about 740 mm; about 149 days a year with a low below freezing. No snowfall normal is published in this file.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00014850&format=csv"
       },
       {
-        "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+        "label": "Wikipedia — Traverse City, Michigan (climate table from NOAA 1991–2020 normals; history; geography)",
+        "kind": "other",
+        "note": "Airport snowfall about 258 cm a year; record high 41°C (1936), record low −38°C (17 February 1979).",
+        "url": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Michigan",
+        "kind": "usda",
+        "note": "Read directly from the map: the city 6a; peninsula tips partly 6b; 5b a short way inland; Cadillac 5a.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/MI300_HS.png"
+      },
+      {
+        "label": "NWS Gaylord — Lake effect snow",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+        "note": "Lists Traverse City, Leland and Kalkaska under north-northwest flow.",
+        "url": "https://www.weather.gov/apx/les"
       },
       {
-        "label": "City of Traverse City - CDBG housing and community needs plan",
-        "kind": "other",
-        "url": "https://www.traversecitymi.gov/projects/cdbg-entitlement-community.html"
+        "label": "NWS Gaylord — August 2, 2015 severe weather recap",
+        "kind": "noaa",
+        "note": "Straight-line winds of about 95–130 km/h, locally about 145–160 km/h.",
+        "url": "https://www.weather.gov/apx/2015Aug2recap"
       },
       {
-        "label": "Cherry Capital Airport - 2026 air service",
-        "kind": "other",
-        "url": "https://tvcairport.com/"
+        "label": "USGS — Response to April 2026 Michigan and Wisconsin floods",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/centers/upper-midwest-water-science-center/news/usgs-response-april-2026-michigan-and-wisconsin"
       },
       {
-        "label": "Munson Medical Center - regional referral center",
+        "label": "USGS — Washed out bridge over flooded Boardman River near Traverse City",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/media/images/washed-out-bridge-over-flooded-boardman-river-near-traverse-city"
+      },
+      {
+        "label": "USGS — Popular beach disappears underwater in huge coastal landslide, Sleeping Bear Dunes",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/publications/popular-beach-disappears-underwater-huge-coastal-landslide-sleeping-bear-dunes"
+      },
+      {
+        "label": "NPS — Sleeping Bear Dunes geology auto tour",
         "kind": "other",
-        "url": "https://www.munsonhealthcare.org/munson-medical-center/about-us"
+        "url": "https://www.nps.gov/slbe/planyourvisit/geologytour.htm"
+      },
+      {
+        "label": "USDA NRCS — Official series description, Leelanau series",
+        "kind": "usda",
+        "note": "Read only from a search result summary: very deep, well drained, sandy and loamy moraine deposits; the reaction (pH) was not available.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LEELANAU.html"
+      },
+      {
+        "label": "Wikipedia — Leelanau Peninsula AVA (1982 ATF final rule, public domain text)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Leelanau_Peninsula_AVA"
+      },
+      {
+        "label": "Wikipedia — Old Mission Peninsula AVA",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Old_Mission_Peninsula_AVA"
+      },
+      {
+        "label": "Wikipedia — Peninsula Township, Michigan (Old Mission Peninsula)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Peninsula_Township,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Cherry production in Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cherry_production_in_Michigan"
+      },
+      {
+        "label": "Wikipedia — Grand Traverse Bay",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Grand_Traverse_Bay"
+      },
+      {
+        "label": "Wikipedia — Grand Traverse Band of Ottawa and Chippewa Indians",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Grand_Traverse_Band_of_Ottawa_and_Chippewa_Indians"
+      },
+      {
+        "label": "Wikipedia — Sleeping Bear Dunes National Lakeshore",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sleeping_Bear_Dunes_National_Lakeshore"
+      },
+      {
+        "label": "Wikipedia — Climate change in Michigan (drawing on EPA’s 2016 state summary)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Climate_change_in_Michigan"
+      },
+      {
+        "label": "Wikipedia — Cadillac, Michigan (NOAA 1991–2020 normals)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cadillac,_Michigan"
+      },
+      {
+        "label": "Wikimedia Commons — Boardman River, Traverse City (hero photo, CC BY 2.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Boardman_River_-_Traverse_City,_Michigan_(22410904091).jpg"
+      },
+      {
+        "label": "Wikipedia — Traverse City State Hospital (Northern Michigan Asylum)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Northern_Michigan_Asylum"
+      },
+      {
+        "label": "Wikipedia — Elk Rapids, Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Elk_Rapids,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Suttons Bay, Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Suttons_Bay,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Peshawbestown, Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Peshawbestown,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Northport, Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Northport,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Mission Point Light",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mission_Point_Light"
+      },
+      {
+        "label": "Wikipedia — National Cherry Festival (search result)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/National_Cherry_Festival"
+      },
+      {
+        "label": "NWS Gaylord — Explaining Northern Michigan Snow (training slides)",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/media/apx/spotter/Snow_Climate.pdf"
+      },
+      {
+        "label": "NWS Gaylord — 16 October 2019 heavy rain, wind and lakeshore flooding (search result)",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/apx/Oct162019HeavyRainWindLakeshoreFlooding"
+      },
+      {
+        "label": "MSU Extension — With a backwards spring (2012 freeze; search result)",
+        "kind": "academic",
+        "url": "https://www.canr.msu.edu/news/with_a_backwards_spring_mother_nature_pitches_a_change-up_after_a_fastball/"
+      },
+      {
+        "label": "MSU Geography — Fruit production in Michigan (search result)",
+        "kind": "academic",
+        "url": "https://project.geo.msu.edu/geogmich/fruit.html"
+      },
+      {
+        "label": "MSU Extension — Understand wildfire hazards in Michigan (search result)",
+        "kind": "academic",
+        "url": "https://www.canr.msu.edu/news/understand_wildfire_hazards_in_michigan"
+      },
+      {
+        "label": "Michigan DNR — fire danger release, May 2026 (search result)",
+        "kind": "other",
+        "url": "https://www.michigan.gov/dnr/about/newsroom/releases/2026/05/05/keep-fire-danger-in-mind-especially-in-northern-lower-peninsula"
+      },
+      {
+        "label": "Michigan EGLE — Wildfire smoke in Michigan resulted in several firsts (search result)",
+        "kind": "other",
+        "url": "https://michigan.gov/egle/newsroom/mi-environment/2023/06/14/wildfire-smoke-in-michigan-resulted-in-several-firsts"
+      },
+      {
+        "label": "Traverse City Ticker — wildfire smoke and Munson Healthcare (search result)",
+        "kind": "other",
+        "url": "https://www.traverseticker.com/news/the-air-quality-problem-how-wildfire-smoke-is-contributing-to-a-busy-summer-for-munson-healthcare/"
+      },
+      {
+        "label": "Interlochen Public Radio — Air quality alerts for northern Michigan, July 2026 (search result)",
+        "kind": "other",
+        "url": "https://www.interlochenpublicradio.org/ipr-news/2026-07-15/air-quality-alerts-issued-for-northern-michigan-as-wildfire-smoke-blankets-region"
+      },
+      {
+        "label": "Interlochen Public Radio — Heavy rains flood Traverse City, May 2020 (search result)",
+        "kind": "other",
+        "url": "https://www.interlochenpublicradio.org/michigan-environment/2020-05-28/heavy-rains-flood-traverse-city"
+      },
+      {
+        "label": "Traverse City Ticker — high-water damage and repair projects (search result)",
+        "kind": "other",
+        "url": "https://www.traverseticker.com/news/high-water-damages-could-top-1m-in-tc-city-eyes-repair-projects-state-funding"
+      },
+      {
+        "label": "Indiana DNR — Lake Michigan lake level fluctuations (search result)",
+        "kind": "other",
+        "url": "https://www.in.gov/dnr/water/lake-michigan/lake-level-fluctuations/"
+      },
+      {
+        "label": "USGS Fact Sheet 020-98 — Sleeping Bear Point landslides (search result)",
+        "kind": "usgs",
+        "url": "https://pubs.usgs.gov/fs/1998/fs020-98/"
+      },
+      {
+        "label": "Michigan Public — 2012 worst year on record for Michigan cherry growers (search result)",
+        "kind": "other",
+        "url": "https://www.michiganpublic.org/economy/2013-01-29/its-official-2012-worst-year-on-record-for-michigan-cherry-growers"
+      },
+      {
+        "label": "Grand Traverse Band — Traditional PowWow listing (search result)",
+        "kind": "other",
+        "url": "https://www.gtbindians.org/events.asp?eid=3617"
+      },
+      {
+        "label": "Michigan Attorney General opinion on the Leelanau County seat (search result)",
+        "kind": "other",
+        "url": "https://www.ag.state.mi.us/opinion/datafiles/1990s/op10085.htm"
       }
     ],
     "truckee-ca": [

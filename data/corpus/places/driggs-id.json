@@ -10,22 +10,22 @@
   "name": "Teton Valley (Driggs)",
   "lat": 43.7232,
   "lon": -111.1111,
-  "elevationM": 1866,
-  "reliefContext": "Closed basin west of the Tetons; a textbook cold-air pool in winter.",
-  "biome": "High-elevation sagebrush steppe",
-  "koppen": "Dfb / Dsc transition",
+  "elevationM": 1873,
+  "reliefContext": "Teton Valley, the fur trappers’ Pierre’s Hole, is a broad, flat-floored valley at an elevation of about 1,850–1,900 m, with the Teton Range to the east, the Big Hole Mountains to the west and the Snake River Range to the south. The Teton River gathers its headwaters here, flows north across the floor and then turns west into Teton Canyon toward the Snake River Plain.",
+  "biome": "Barley and potato fields and pasture with sagebrush-grass on the valley floor, rising through juniper and mountain mahogany, aspen, lodgepole pine and Douglas fir to patches of subalpine and limber pine on the surrounding ranges",
+  "koppen": "Dsb",
   "archetypes": [
    "basin-inversion",
-   "high-desert-escape"
+   "cold-air-pool"
   ],
   "drivers": [
    "cold-air-drainage",
    "inversion",
-   "elevation-lapse-rate"
+   "orographic-lift"
   ],
-  "summaryShort": "One of the coldest winter basins in the lower 48 — by topographic design.",
-  "summaryImmersive": "Teton Valley is a lesson in cold-air pooling written in capital letters. Enclosed by the Tetons to the east and the Big Hole Mountains west, the basin traps dense cold air on every clear calm winter night. Calm, clear mornings sink well below −15°C, and in a real arctic outbreak the valley floor can bottom out near −35°C. Daytime sun partially warms the valley, but inversions can linger for days, leaving the basin floor a gray freezer while Grand Targhee, 1000 m higher, bakes in February sunshine. Summers are glorious — mild, dry, and long-lit — with July highs in the mid-20s and wildflower meadows that rival anywhere in the Rockies.",
-  "whyDistinct": "Cold air drains off the Tetons and Big Hole range into a closed basin; there is no outlet for it to escape. Winter inversions are among the most reliable in North America.",
+  "summaryShort": "A high farm valley on the Idaho side of the Tetons, where January nights at the Driggs station average colder than at a ski-area station about 960 m higher.",
+  "summaryImmersive": "Barley and potato fields run flat to the foot of the Tetons, and the Grand Teton stands about 25 km east of town, across the Wyoming line. Driggs sits on the valley floor at an elevation of 1,873 m. Winter afternoons hover near −1 °C and nights near −11 °C; the coldest night of an average year reaches about −26 °C, and the town station has recorded −46 °C. Higher up is milder at night: a weather station at Grand Targhee, about 950 m above the town, averages slightly warmer January nights than Driggs, a sign that cold air settles on the valley floor, though no study here has measured it. The mountains catch the snow: that station averages about 1,265 mm of precipitation a year, against about 450 mm in town. Summers repay the wait, with July afternoons near 28 °C, nights near 9 °C and little rain.",
+  "whyDistinct": "On clear, calm nights the ground and the air touching it cool fast, and that dense air can drain off the Teton, Big Hole and Snake River ranges onto the flat valley floor, where it settles. The NOAA normals show the result: January nights at the Driggs station (1991–2020) average −12.6 °C, while a station at Grand Targhee, about 960 m higher, averages −10.7 °C (2007–2020), although air normally cools with height. The pooling is inferred from these averages and the terrain; no inversion study of the valley was found. The same mountains lift Pacific storms, so the slopes are far wetter than the floor.",
   "climate": {
    "tempHighC": [
     -2.4,
@@ -114,93 +114,105 @@
    "annualPrecipMm": 418,
    "frostFreeDays": 60,
    "gdd10": 650,
-   "hardinessZone": "4b",
+   "hardinessZone": "5a",
    "chillHours": 2500,
    "diurnalSummerC": 22,
    "diurnalWinterC": 14
   },
   "soil": {
-   "texture": "Alluvial gravelly loam",
+   "texture": "Loam from alluvium with loess on fan remnants, and silty soils formed in loess with lime (carbonates) below the surface",
    "drainage": "good",
    "phRange": [
-    6.5,
-    7.4
+    7.4,
+    8.4
    ],
-   "organicMatterPct": [
-    2,
-    4
-   ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The Driggs series, named for the town, is a very deep, well-drained loam formed in alluvium with loess on fan remnants, with a clay-enriched subsoil. The loess-derived Tetonia series, also very deep and well drained, is described as moderately to strongly alkaline, with lime at depth. The pH range given here is the editor’s estimate from those series descriptions, not a published range for the valley."
   },
   "growability": {
    "score": 32,
-   "hardinessZone": "4b",
+   "hardinessZone": "5a",
    "growsWell": [
-    "Short-season cool-weather vegetables",
-    "Potatoes",
-    "Hardy perennials",
-    "Native wildflowers"
+    "Barley, the valley’s main grain, and spring oats and wheat, which the Tetonia research centre breeds",
+    "Potatoes, including certified seed potatoes",
+    "Frost-hardy vegetables such as peas, lettuce, spinach and cabbage family crops",
+    "Hardy apples on cold-hardy rootstock, chosen to ripen early"
    ],
    "tricky": [
-    "Most tree fruit",
-    "Tomatoes without greenhouse",
-    "Anything requiring a long warm season"
+    "Frost-tender warm-season crops such as tomatoes, squash and peppers without season extension",
+    "Late-ripening apples and most stone fruit",
+    "Anything planted in low spots where cold air settles"
    ],
-   "orchard": "Very limited; cherry and apple only with serious thermal-belt siting."
+   "orchard": "University of Idaho Extension lists apple varieties suited to Idaho’s short-season, high-altitude areas, McIntosh among them, and hardy rootstocks such as Antonovka. Roots matter: in BYU–Idaho’s Rexburg orchard, a severe 1984 winter below −40 °C killed most trees except those on hardy Russian Antonovka rootstock.",
+   "homeGarden": "University of Idaho Extension’s Teton County office calls gardening here rewarding but challenging because of the short, high-elevation climate, and points gardeners to its bulletins on short-season, high-altitude gardening. It gives zones from 5a on the valley floor to 3a at higher elevations; the grid record has about 103 frost-free days a year."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "EPA reports that Idaho has burned nearly 1% of its land a year since 1984, the most of any state, and expects the area burned in Northwest forests to more than double by late century; forested ranges ring the valley."
    },
    "flood": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Spring snowmelt raises the Teton River and creeks; in June 2024 a flood warning covered Driggs and Victor, and a county official called highway flooding near Fox Creek a nearly annual event."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "July is the driest month at about 15 mm, and EPA notes that Idaho’s snowpack has declined at most sites since the 1950s, with summer flows in some streams possibly 50% lower by mid-century."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid record averages about 0.1 day a year above 35 °C and no nights above 20 °C; the Driggs station’s record high is 38 °C."
    },
    "extremeCold": {
     "level": "high",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −26 °C in the grid record; the Driggs station has recorded −46 °C, and Tetonia −49.4 °C on 9 February 1933."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "EPA warns that more wildfires will pollute Idaho’s air, and in winter stagnant air can be trapped in the valley; county fire and sheriff’s officials have barred controlled burns during an air-stagnation advisory."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Winter storms close Teton Pass, the route to Jackson, for avalanche danger; in December 2025 WYDOT crews triggered the largest controlled avalanche they had seen in recent years at Glory Bowl, closing the pass overnight."
    },
    "landslide": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "In June 2024 a landslide destroyed the “Big Fill” section of WYO 22 on Teton Pass; WYDOT reopened the highway on a temporary detour about three weeks later."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Far inland in the northern Rockies, Teton Valley has no coastal flooding or storm-surge exposure at all."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 25,
-    "winterLowDeltaC": -7,
-    "note": "vs Grand Targhee ridge — valley floor far colder overnight during inversions."
+    "radiusKm": 15,
+    "winterLowDeltaC": -2,
+    "note": "vs the Grand Targhee station, about 960 m higher: January nights at the Driggs station average about 2 °C colder (NOAA normals; 1991–2020 in Driggs, 2007–2020 at Grand Targhee)."
    }
   ],
   "nearbyContrasts": [
    {
-    "label": "Jackson, WY (other side of Tetons)",
-    "note": "Similar elevation; slightly less extreme cold pooling."
+    "placeId": "jackson-wy",
+    "label": "Jackson, WY",
+    "note": "About 39 km southeast, over the Tetons, at an elevation of about 1,900 m: the atlas record gives Jackson colder winter nights (near −13 °C), about 84 frost-free days against about 103 here, and a coldest night of an average year near −28 °C."
    },
    {
-    "label": "Grand Targhee ski area",
-    "note": "Higher elevation; warmer overnight in inversions, colder days."
+    "label": "Grand Targhee Resort, WY",
+    "note": "About 14 km east-northeast, on the west slope of the Tetons; its weather station at an elevation of 2,822 m averages about 1,265 mm of precipitation a year (2007–2020) and slightly milder January nights than Driggs, while the resort reports more than 12.7 m of snowfall a season."
+   },
+   {
+    "label": "Tetonia, ID",
+    "note": "About 11 km north-northwest on the same valley floor, at an elevation of 1,849 m; its station recorded −49.4 °C on 9 February 1933."
    }
   ],
   "scores": {
@@ -214,127 +226,1012 @@
   "liveSignals": {
    "costPressure": 62,
    "accessFriction": 58,
-   "note": "Teton Valley housing has tightened with Jackson spillover; daily services sit in Driggs/Victor but specialty care and a major airport require the Jackson Hole drive over Teton Pass.",
+   "note": "Driggs has a 13-bed critical access hospital with a 24-hour emergency room, but the valley has no scheduled passenger flights; Jackson lies about 64 km by road from Alta over Teton Pass, at an elevation of 2,570 m, which closed for about three weeks after the 2024 landslide. At the 2020 census a quarter of Teton County’s housing units were vacant, and a valley agriculture plan reports farmland shifting mostly to low-density housing.",
    "sources": [
     {
-     "label": "Teton County Idaho — community profile",
-     "url": "https://www.tetoncountyidaho.gov/"
+     "label": "Wikipedia — Alta, Wyoming (road distance to Jackson over Teton Pass)",
+     "url": "https://en.wikipedia.org/wiki/Alta,_Wyoming"
     },
     {
-     "label": "City of Driggs — municipal services",
-     "url": "https://www.driggsidaho.org/"
+     "label": "Wikipedia — Teton County, Idaho (2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Teton_County,_Idaho"
     },
     {
-     "label": "Eastern Idaho Public Health — Teton County",
-     "url": "https://eiph.idaho.gov/"
+     "label": "Wikipedia — Teton Valley, Idaho (no scheduled passenger flights)",
+     "url": "https://en.wikipedia.org/wiki/Teton_Valley,_Idaho"
+    },
+    {
+     "label": "American Hospital Directory — Teton Valley Hospital, Driggs",
+     "url": "https://ahd.com/free_profile/131313/Teton_Valley_Hospital/Driggs/Idaho"
+    },
+    {
+     "label": "WYDOT — Teton Pass reopens to commuter, tourist traffic (June 2024)",
+     "url": "https://www.dot.state.wy.us/news/teton-pass-reopens-to-commuter-tourist-traffic"
+    },
+    {
+     "label": "Teton Valley community action plan for agriculture",
+     "url": "https://www.tetonwater.org/wp-content/uploads/2023/02/Community-Action-Plan-for-Agriculture.pdf"
+    },
+    {
+     "label": "Teton County, Idaho — Economic Plan Update 2024 (farm economy)",
+     "url": "https://cms3.revize.com/revize/tetoncounty/documents/Government/Teton%20County%20Plans/Teton%20County%20Economic%20Plan%20Update%20Final%202024%2005.pdf"
     }
    ]
   },
   "relocationFit": [
-   "ski mountaineers",
-   "true-winter lovers",
-   "big-sky obsessives"
+   "cold-winter lovers",
+   "skiers and backcountry travellers",
+   "small-town quiet",
+   "remote workers with Jackson ties"
   ],
   "travelFit": [
    "powder skiing",
-   "backcountry",
-   "summer wildflowers"
+   "summer hiking",
+   "fly fishing",
+   "fur-trade history"
   ],
-  "whoWouldLove": "People who fall in love with clear, bitter-cold mountain winters and long golden summers.",
-  "whoMightNot": "Anyone who can't tolerate −25°C mornings; gardeners needing long season; inversion-affected asthma.",
-  "confidence": "high"
+  "whoWouldLove": "People who want long, snowy winters, dry summer days with cool nights, the Tetons on the skyline and a small farm town with Grand Targhee and the national forest close by.",
+  "whoMightNot": "Anyone who dreads nights of −25 °C or colder, wants a long garden season or a big hospital nearby, or cannot accept a commute that depends on one mountain pass.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Driggs",
+    "role": "hub",
+    "population": "1,984 (2020)",
+    "note": "Teton County seat, founded in 1888 by Benjamin Woodbury Driggs Jr. and Don Carlos Driggs; home to the county’s only traditional high school and the Driggs-Reed Memorial Airport."
+   },
+   {
+    "name": "Victor",
+    "role": "town",
+    "population": "2,157 (2020)",
+    "note": "The county’s largest city, about 14 km south, formed in 1889 from four settlements; State Highway 33 leaves it for Teton Pass and Jackson."
+   },
+   {
+    "name": "Tetonia",
+    "role": "village",
+    "population": "308 (2020)",
+    "note": "An agricultural town about 11 km north-northwest that grew when the Union Pacific railroad arrived; the University of Idaho’s Tetonia Research and Extension Center is nearby."
+   },
+   {
+    "name": "Alta, Wyoming",
+    "role": "village",
+    "population": "429 (2020)",
+    "note": "An unincorporated community about 9 km east-northeast, just across the state line on the road from Driggs to Grand Targhee."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Hike to Table Mountain from the North Teton Trailhead",
+    "kind": "trail",
+    "season": "late July to September",
+    "note": "A trail of about 10 km one way from Teton Canyon to Table Mountain, a noted viewpoint for the Tetons and Cascade Canyon; it climbs more than 1,200 m, has steep stretches, is heavily used, and snow can linger on its north-facing slopes until mid-July."
+   },
+   {
+    "label": "Camp and look for wildflowers in Teton Canyon",
+    "kind": "nature",
+    "season": "late May to November",
+    "note": "The Forest Service road is open from the Friday before Memorial Day to Thanksgiving, with campgrounds and trailheads into the Jedediah Smith Wilderness, including Alaska Basin."
+   },
+   {
+    "label": "Ski Grand Targhee",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Reached only from the west, through Driggs; the resort averages more than 12.7 m of snowfall a season, on the west, ‘wet’ side of the Tetons."
+   },
+   {
+    "label": "Ride the Grand Targhee lift and bike trails",
+    "kind": "trail",
+    "season": "summer",
+    "note": "In summer the resort runs scenic chairlift rides and more than 110 km of cross-country and downhill bike trails."
+   },
+   {
+    "label": "Fish the Teton River",
+    "kind": "water",
+    "season": "summer",
+    "note": "Idaho Fish and Game lists cutthroat and brook trout and calls the river excellent fly fishing for every experience level."
+   },
+   {
+    "label": "Visit the Pierre’s Hole 1832 Battle Area Site",
+    "kind": "historic",
+    "season": "summer",
+    "note": "About 160 ha near Driggs, listed on the National Register of Historic Places in 1984, marking the battle that followed the 1832 fur-trade rendezvous."
+   }
+  ]
  },
  "experience": {
-  "feel": "Driggs feels like the cold-air bottom of the Tetons. On the quiet back side of the range the valley is a closed bowl, so still winter nights pour dense cold onto the floor — mornings well below −15°C are routine, and arctic outbreaks push toward −35°C — while summers turn glorious: mild, dry, long-lit, and wildflowered.",
+  "feel": "Dry and cold at the bottom: winter nights average near −11 °C on the valley floor, July afternoons reach about 28 °C, and the Tetons fill the eastern skyline.",
   "seasons": {
-   "winter": "Reliably, architecturally cold — afternoons struggling near freezing, mornings near −12°C and often far colder as the basin pools air, with deep snow and inversions that can gray the valley for days while the ski hill above bakes in sun.",
-   "spring": "Late and muddy — snow lingers through April, afternoons finally climbing through the teens, and the Tetons holding white well into the green-up.",
-   "summer": "The payoff season — warm, dry afternoons near 26°C, cool nights, endless evening light, and wildflower meadows that rival anywhere in the Rockies.",
-   "autumn": "Short, crisp, and golden — aspens turning under the peaks, frosty mornings arriving early, and the first snows dusting the high country by October."
+   "winter": "Afternoons near −1 °C and nights near −11 °C, with the coldest night of an average year around −26 °C. Snow lies on the ground on about 191 days a year, and the Driggs station’s normal snowfall is about 175 cm, far less than on the ski slopes above.",
+   "spring": "Slow to arrive: afternoons climb from about 5 °C in March to 16 °C in May, and nights stay near freezing into May. Melting mountain snow swells the Teton River and its creeks, and floodwater can cross Highway 33 in late spring.",
+   "summer": "Afternoons near 26 °C, reaching about 28 °C in July, and nights near 8 °C, a day–night swing of about 18 °C. July is the driest month, with about 15 mm of rain, though snow can linger on north-facing trails until mid-July.",
+   "autumn": "Afternoons fall from about 22 °C in September to 5 °C in November, and nights drop below freezing by October. Frost returns early: the grid record averages about 103 frost-free days a year."
   },
-  "travelerFit": "Visitors come for the quiet back side of the Tetons, Grand Targhee powder, and summer hiking and fly-fishing without the Jackson crowds.",
-  "residentFit": "It rewards skiers, anglers, and cold-hardy mountain people who will trade a brutal winter for big-peak summers and small-town quiet.",
-  "texture": "A demanding winter climate to settle into: the main things to weigh are deep, persistent cold and inversions, a short growing season, and snow-country isolation."
+  "travelerFit": "Visitors come for Grand Targhee’s deep snow, summer hikes into Teton Canyon and the Jedediah Smith Wilderness, fly fishing on the Teton River and the site of the 1832 fur-trade rendezvous.",
+  "residentFit": "It suits skiers, anglers, farm families and people with work in Jackson who accept long, cold winters, a short growing season and a commute over Teton Pass.",
+  "texture": "The same flat floor that grows barley and hay collects the coldest air. Winters are long and snowy, the garden season is about 103 days, and the main road to Jackson crosses a pass that storms, avalanches and a 2024 landslide have closed."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Driggs-Reed Memorial AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Driggs station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Idaho Climate-Economy Impacts Assessment",
-    "kind": "academic"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Driggs, ID (USC00102676), annual and winter normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of 1,865 m; annual precipitation normal about 491 mm.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00102676&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,DJF-TMIN-NORMAL&includeStationName=true&includeStationLocation=1"
    },
    {
-    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "label": "Wikipedia — Driggs, Idaho (elevation, 2020 census, 1991–2020 station normals and records)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Driggs,_Idaho"
+   },
+   {
+    "label": "Wikipedia — Grand Targhee Resort (base elevation, snowfall, 2007–2020 station normals, history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Targhee_Resort"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Idaho",
+    "kind": "usda",
+    "note": "Teton County’s valley floor shaded mostly zone 5a (−28.9 to −26.1 °C), with darker 4b on the mountains.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/ID300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Idaho (EPA 430-F-16-014, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf"
+   },
+   {
+    "label": "USDA Forest Service — Teton Basin Ranger District, Caribou-Targhee National Forest",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r04/caribou-targhee/recreation/teton-basin-rd"
+   },
+   {
+    "label": "USDA Forest Service — North Teton Trailhead (Table Mountain trail)",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r04/caribou-targhee/recreation/north-teton-trailhead"
+   },
+   {
+    "label": "Wikipedia — Battle of Pierre’s Hole (Pierre’s Hole and the 1832 rendezvous)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Pierre%27s_Hole"
+   },
+   {
+    "label": "Wikipedia — Tetonia, Idaho (record low, 2020 census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tetonia,_Idaho"
+   },
+   {
+    "label": "Wikipedia — Teton Dam",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Teton_Dam"
+   },
+   {
+    "label": "Wikipedia — Fort Hall Indian Reservation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Hall_Indian_Reservation"
+   },
+   {
+    "label": "WYDOT — Teton Pass road failure, long-term closure expected (June 2024)",
+    "kind": "other",
+    "url": "https://www.dot.state.wy.us/news/teton-pass-road-failure-long-term-closure-expected-1"
+   },
+   {
+    "label": "Wikipedia — Victor, Idaho (2020 census, founding, SH 33)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Victor,_Idaho"
+   },
+   {
+    "label": "Wikipedia — Alta, Wyoming (2020 census, schools, Teton Pass, road distance to Jackson)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alta,_Wyoming"
+   },
+   {
+    "label": "Wikipedia — Teton County, Idaho (2020 census, housing, founding)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Teton_County,_Idaho"
+   },
+   {
+    "label": "Wikipedia — Teton Valley, Idaho (surrounding ranges, first peoples, no scheduled flights)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Teton_Valley,_Idaho"
+   },
+   {
+    "label": "Wikipedia — Teton Range (Shoshone name Teewinot)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Teton_Range"
+   },
+   {
+    "label": "Wikipedia — Jedediah Smith Wilderness",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jedediah_Smith_Wilderness"
+   },
+   {
+    "label": "USDA Forest Service — Teton Canyon Road (season, campgrounds, Alaska Basin)",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r04/caribou-targhee/recreation/teton-canyon-rd"
+   },
+   {
+    "label": "Wikimedia Commons — Driggs, Idaho by tetraconz (CC BY 2.0, 31 August 2006)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Driggs,_Idaho_by_tetraconz.jpeg"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description: Driggs",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DRIGGS.html"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description: Tetonia",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TETONIA.html"
+   },
+   {
+    "label": "University of Idaho Extension — Teton County horticulture (zones 5a to 3a)",
+    "kind": "academic",
+    "url": "https://www.uidaho.edu/extension/county/teton/horticulture"
+   },
+   {
+    "label": "University of Idaho Extension — BUL 867, tree fruit for short-season, high-altitude areas",
+    "kind": "academic",
+    "url": "https://www.uidaho.edu/extension/publications/bul-0867"
+   },
+   {
+    "label": "BYU–Idaho — Our orchard (1984 winter, Antonovka rootstock)",
+    "kind": "academic",
+    "url": "https://www.byui.edu/applied-plant-science/our-orchard"
+   },
+   {
+    "label": "University of Idaho — Tetonia Research and Extension Center, potatoes",
+    "kind": "academic",
+    "url": "https://uidaho.edu/cals/tetonia-research-and-extension-center/potatoes"
+   },
+   {
+    "label": "Edible Idaho — No Small Potatoes: Spuds Mean Business in Teton Valley (seed potato area about 1,500 ha)",
+    "kind": "other",
+    "url": "https://edibleidaho.ediblecommunities.com/food-thought/no-small-potatoes-spuds-mean-business-teton-valley"
+   },
+   {
+    "label": "Teton County, Idaho — Economic Plan Update 2024 (farm economy)",
+    "kind": "other",
+    "url": "https://cms3.revize.com/revize/tetoncounty/documents/Government/Teton%20County%20Plans/Teton%20County%20Economic%20Plan%20Update%20Final%202024%2005.pdf"
+   },
+   {
+    "label": "Friends of the Teton River — Community Action Plan for Agriculture",
+    "kind": "other",
+    "url": "https://www.tetonwater.org/wp-content/uploads/2023/02/Community-Action-Plan-for-Agriculture.pdf"
+   },
+   {
+    "label": "Idaho National Laboratory community fact sheet — Teton Valley (workforce outside the valley)",
+    "kind": "other",
+    "url": "https://factsheets.inl.gov/SiteAssets/Idaho%20Infrastructure/inc/html/598.html"
+   },
+   {
+    "label": "American Hospital Directory — Teton Valley Hospital, Driggs",
+    "kind": "other",
+    "url": "https://ahd.com/free_profile/131313/Teton_Valley_Hospital/Driggs/Idaho"
+   },
+   {
+    "label": "Idaho Fish and Game — Fishing Planner: Teton River",
+    "kind": "other",
+    "url": "https://idfg.idaho.gov/ifwis/fishingplanner/water/1118383438988"
+   },
+   {
+    "label": "East Idaho News — Highway 33 flooding, flood warning in Teton County (June 2024)",
+    "kind": "other",
+    "url": "https://www.eastidahonews.com/2024/06/part-of-highway-33-experiencing-flooding-warning-issued-in-teton-county"
+   },
+   {
+    "label": "Buckrail — Air stagnation advisory issued in Teton Valley, no controlled burns",
+    "kind": "other",
+    "url": "https://buckrail.com/air-stagnation-advisory-issued-in-teton-valley-no-controlled-burns-allowed/"
+   },
+   {
+    "label": "WYDOT — Glory Bowl avalanche largest in recent years (December 2025)",
+    "kind": "other",
+    "url": "https://dot.state.wy.us/news/glory-bowl-avalanche-largest-in-recent-years"
+   },
+   {
+    "label": "WYDOT — Teton Pass reopens to commuter, tourist traffic (June 2024)",
+    "kind": "other",
+    "url": "https://www.dot.state.wy.us/news/teton-pass-reopens-to-commuter-tourist-traffic"
+   },
+   {
+    "label": "WYDOT — WYO 22 Teton Pass closed due to avalanche",
+    "kind": "other",
+    "url": "https://www.dot.state.wy.us/news/wydot-closes-wyo-22-teton-pass-due-to-avalanche"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, with precipitation corrected to GHCN-Daily USC00102676 (Driggs) because the grid overstates valley-floor precipitation; the datasheet rates the validation high. Station figures (snowfall, records, the Grand Targhee comparison) come from NOAA normals for different periods, 1991–2020 in Driggs and 2007–2020 at Grand Targhee, so the 2 °C contrast is indicative. That cold air pools on the floor is inferred from those averages and the terrain, not measured by an inversion study. The grid’s monthly rainfall puts the valley on the Dsb side of the Dsb/Dfb line; the Driggs station normals, wetter in July, would give Dfb. The hardiness zone follows University of Idaho Extension and the 2023 USDA map; the soil pH range is an editor’s estimate; risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Shorter ski season, warmer winter extremes, longer frost-free growing season.",
-   "outlook2100": "Inversions weaken slightly; snowpack variability increases; fire risk in surrounding forests grows.",
+   "outlook2050": "EPA reports that most of Idaho warmed by about 0.6–1.1 °C over the last century, that snowpack has declined at most sites since the 1950s, and that snow is melting earlier. In this valley’s grid record, summer afternoons are about 0.4 °C warmer than the 1991–2020 average, while January nights show no change.",
+   "outlook2100": "EPA expects less precipitation to fall as snow, lower summer streamflow and more fire: the area burned in Northwest forests is likely to more than double by the end of the century. How the valley’s cold-air pooling will respond has not been studied.",
    "keyShifts": [
     {
-     "variable": "Winter inversion frequency",
-     "direction": "down"
+     "variable": "Mountain snowpack",
+     "direction": "down",
+     "note": "EPA: Idaho’s April snowpack has declined at most monitoring sites since the 1950s."
     },
     {
-     "variable": "Snowpack",
-     "direction": "mixed"
+     "variable": "Summer streamflow",
+     "direction": "down",
+     "note": "EPA: in some Idaho streams, summer flow may be 50% lower by mid-century as snow melts earlier."
     },
     {
-     "variable": "Wildfire risk",
-     "direction": "up"
+     "variable": "Area burned by wildfire",
+     "direction": "up",
+     "note": "EPA: likely to more than double in Northwest forests in an average year by late century."
+    },
+    {
+     "variable": "Summer afternoon temperatures",
+     "direction": "up",
+     "note": "Grid record: June–August highs about 0.4 °C above the 1991–2020 mean."
     }
    ],
-   "resilienceNote": "Warming is a net positive for habitability but net negative for water and ski economy."
+   "resilienceNote": "In the editor’s reading, the night-time pooling depends on terrain and clear, calm weather rather than on a set temperature, so cold valley nights should persist; the larger risks are to snow-fed water, the ski season and summer smoke."
   },
   "deepSections": [
    {
-    "id": "driggs-teton-basin-pool",
-    "title": "Closed-basin cold-air pooling and multi-day valley inversions",
+    "id": "driggs-cold-valley-floor",
+    "title": "Cold air on the valley floor",
     "paragraphs": [
-     "Teton Valley has no low outlet for dense nocturnal air — cold drains from the Tetons and Big Hole summits and accumulates on the floor until sun angle or synoptic mixing breaks the lid. Multi-day inversions are common; wood smoke and particulates can accumulate under the same stable layer that holds −30°C mornings.",
-     "Ski-area operations and valley agriculture literally occupy different air masses during the coldest weeks — the microclimate story is vertical as much as horizontal."
+     "Teton Valley is wide and nearly flat, and on three sides it is walled by mountains: the Tetons to the east, the Big Hole Mountains to the west and the Snake River Range to the south. On clear, calm nights the ground loses heat quickly, the air above it cools and grows dense, and that air flows downhill toward the lowest ground it can reach. Here that is the open floor around Driggs, which lies at an elevation of 1,873 m.",
+     "The station records support that picture without proving it. NOAA’s 1991–2020 normals give the Driggs station January nights averaging −12.6 °C, while a station at Grand Targhee, at an elevation of 2,822 m, averaged −10.7 °C over 2007–2020; air usually gets colder with height, so the reversal points to cold air settling below. The periods differ and no inversion study of the valley was found, so treat the contrast as a strong hint rather than a measurement.",
+     "The extremes are where the valley stands out. The Driggs station’s record is −46 °C, set in February, and Tetonia, about 11 km to the north-northwest, recorded −49.4 °C on 9 February 1933. The Grand Targhee station’s lowest reading over its shorter record is −29 °C. In the grid record, the coldest night of an average year in Driggs is about −26 °C."
     ]
    },
    {
-    "id": "driggs-targhee-contrast",
-    "title": "Grand Targhee versus valley floor — skiing above the inversion",
+    "id": "driggs-snow-above-dry-floor",
+    "title": "Deep snow on the slopes, a drier valley floor",
     "paragraphs": [
-     "Resort elevations often sit above the inversion ceiling — warmer overnight in mid-winter than the valley, paradoxically, while receiving far more snow from orographic lift. The contrast is economically central: powder skiing above, ice fog below."
+     "Grand Targhee sits on the west slope of the Tetons, the side that faces incoming Pacific storms, and the Snake River Plain gives that moisture a path through the mountains. Air forced up the range cools and drops its moisture, which is why the resort reports more than 12.7 m of snowfall in an average season and its weather station averages about 1,265 mm of precipitation a year.",
+     "Down on the floor the picture is much drier. The station-corrected grid record gives Driggs about 450 mm a year, and NOAA’s 1991–2020 normals give the town station about 491 mm and about 175 cm of snowfall. Even so, the cold keeps what does fall: the grid record has snow on the ground on about 191 days a year, roughly from November into spring.",
+     "That gap shapes daily life. Skiers drive up to deep powder while the town stays cold and comparatively dry, and in late spring the melting mountain snowpack swells the Teton River and its creeks; in June 2024 the weather service issued a flood warning covering Driggs and Victor as runoff spread across low ground."
     ]
    },
    {
-    "id": "driggs-growing-season",
-    "title": "Compressed frost-free season and high-UV horticulture",
+    "id": "driggs-short-season",
+    "title": "Farming and gardening in a short season",
     "paragraphs": [
-     "Summers are glorious but frost-free days are few; growing seasons rely on cold-hardy cultivars, season extension, and careful siting on benches that drain cold air. Intense solar UV at 1860 m speeds growth but also stresses tender transplants."
+     "The growing season is short and uncertain. The grid record averages about 103 frost-free days and about 200 nights a year at or below freezing, with only about 774 growing degree-days above 10 °C. University of Idaho Extension’s Teton County office calls gardening here rewarding but challenging in a short, high-elevation climate, and it gives hardiness zones from 5a on the valley floor to 3a at higher elevations.",
+     "Farmers have built around those limits. Teton County’s economic plan names potatoes, barley and cattle ranching as the core of its farm economy. Seed potatoes are a specialty: the Teton Seed Potato Management Area covers about 1,500 ha, and the University of Idaho’s research centre at Tetonia produces all the seed potatoes that the Idaho Foundation Seed Program offers Northwest growers and breeds new spring barley, oat and wheat varieties.",
+     "For home gardeners, extension bulletins on short-season, high-altitude gardening point to frost-hardy vegetables, apple varieties suited to the climate and hardy rootstocks such as Antonovka. In the editor’s reading, the valley’s cold-air pooling also argues for siting gardens and trees on slightly higher ground rather than in the lowest spots, where frost is likely to come first."
+    ]
+   },
+   {
+    "id": "driggs-one-pass",
+    "title": "One road over the pass",
+    "paragraphs": [
+     "Teton Valley’s ties to Jackson run over Teton Pass, which reaches an elevation of 2,570 m. Alta’s students in grades six to twelve can attend school in Jackson, about 64 km away by road over the pass, and nearly a third of Teton Valley’s workforce works outside the valley, most of it in Jackson. Grand Targhee itself can be reached only from the west, through Driggs.",
+     "The pass is a weak link. WYDOT closes it for avalanche danger and control work, and in December 2025 its crews brought down the largest controlled avalanche they had seen in recent years at Glory Bowl. In June 2024 the native soil under the road’s “Big Fill” section failed, and a landslide destroyed part of the highway; the pass reopened on a temporary detour on 28 June, about three weeks later, and WYDOT expected a permanent repair in 2025."
     ]
    }
   ]
  },
  "history": {
-  "why": "Teton Valley sits in a high, west-of-the-range pocket at 1,866 m: Pacific storms are lifted against the Tetons just above town, burying the range's west slope in snow, while the valley floor, partly shadowed by the Big Hole and Snake River ranges upwind, stays far drier; cold air drains off the Tetons and the Big Hole Mountains into a closed basin with no easy outlet. Winter inversions are among the most reliable in North America. Summers stay sharp; nights cool hard. It feels like the Tetons' quieter back door because it is. The pass is still a weather gate, and the basin still traps dense cold on clear, still nights.",
+  "why": "Driggs sits on the floor of a high, flat valley at an elevation of 1,873 m, with the Tetons rising to the east and lower ranges to the west and south. On clear, calm nights, air cooled by the ground can drain off those slopes and settle on the floor, which would explain why January nights in town average colder than at a ski-area station about 950 m higher. The mountains also lift Pacific storms, so that station gets nearly three times the town’s precipitation and the floor stays comparatively dry. The result is long, cold, snowy winters, a frost-free season of about 103 days and dry summer days with cool nights.",
   "history": [
-   "In July 1832 this quiet hay valley hosted one of the wildest gatherings in the history of the American West. Trappers, traders and hundreds of Nez Perce and Salish families converged on what the mountain men called Pierre's Hole — named for an Iroquois trapper, Pierre Tevanitagon — for the annual fur-trade rendezvous: weeks of trading pelts for powder, coffee and whiskey, horse races and brawls. As the parties broke up, a band of Gros Ventre ran into a group of trappers at the south end of the valley, and the Battle of Pierre's Hole left dozens dead on both sides. French-speaking trappers, looking at the peaks from this side, had already given the range its cheeky name: Les Trois Tétons.",
-   "The valley belonged to Shoshone and Bannock bands long before the trappers came, part of a seasonal round that took families to camas meadows, buffalo country and the hot springs of Yellowstone. The 1868 Fort Bridger Treaty confined them to the Fort Hall reservation on the Snake River plain, and in the late 1880s Latter-day Saint settlers arrived to plough the high, frost-prone flats. They named their main town for Benjamin Driggs, a church leader, and laid it out on the wide-streeted Mormon grid. Life ran on hay, dairy cattle and seed potatoes — crops that can survive a growing season in which a hard frost is possible in almost any month.",
-   "For most of the twentieth century Teton Valley was the quiet back side of famous mountains. That began to change in 1969, when Grand Targhee ski area opened on the Wyoming slope above town, selling deep powder at lower prices than Jackson Hole. Then Jackson's property prices exploded, and workers, climbers and second-home buyers began crossing Teton Pass to live on the Idaho side. Today Driggs is part farm town and part bedroom community for one of the most expensive resort valleys in America, with the old drive-in, the grain elevators and the potato fields still in view of new subdivisions."
+   "Mountain man John Colter said he crossed the valley in 1808, and trappers named it Pierre’s Hole for “le grand Pierre” Tivanitagon, a Hudson’s Bay Company trader said to be of Iroquois descent. In July 1832 it hosted one of the largest fur-trade rendezvous: an estimated 400 mountain men, 108 lodges of Nez Perce and 80 of Flatheads, and more than 3,000 horses camped from Teton Creek north toward present-day Tetonia. Farming settlement came later; Driggs was founded in 1888 by Benjamin Woodbury Driggs Jr. and Don Carlos Driggs, Victor in 1889, and Teton County in 1915.",
+   "Mormon farmers used the fertile but high valley to graze cattle and raise hay and other feed. The Union Pacific railroad drew businesses to Tetonia, and potatoes, barley and cattle ranching remain the core of the county’s farm economy, with seed potatoes a specialty. In 1966 east Idaho residents formed Grand Targhee, Inc. to build a ski area on the Wyoming slope above town, and it opened on 26 December 1969. Over the last two decades much farmland has shifted to low-density housing, as the valley became a bedroom community for Jackson.",
+   "The valley was first home to Shoshone-Bannock and Northern Paiute people; the Shoshone likely called the whole Teton Range Teewinot, “many pinnacles”, and after the fur trade faded the basin again became a quiet summer hunting ground for Native Americans. The Fort Bridger Treaty of 1868 created the Fort Hall Reservation, Pohoko’ikkatee in Shoshone, about 130 km to the southwest, home today to the Shoshone-Bannock Tribes. Teton County had 11,630 people at the 2020 census and Driggs 1,984, of whom 28.7% were Hispanic or Latino."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Rendezvous to resort",
   "deep": [
-   "The 1832 rendezvous drew the biggest names of the mountain fur trade: William Sublette, Jim Bridger, Nathaniel Wyeth's party of greenhorn New Englanders and agents of the rival American and Rocky Mountain fur companies. When the Gros Ventre group was spotted, a trapper and a Flathead ally rode out under a show of truce and shot the Gros Ventre leader; the fight that followed lasted most of a day around a willow fort in the creek bottom. Sublette was wounded. Accounts disagree about the death toll, but the battle passed into mountain-man legend and the valley's name stuck to maps for decades.",
-   "The Shoshone-Bannock tribes at Fort Hall retained treaty hunting rights on unoccupied federal land, and families still hunt and gather in the mountains around the valley. Grand Targhee itself is named for Targhee, a nineteenth-century Bannock leader. The settler grid, the irrigation ditches and the wooden churches came later and filled in the valley floor; the high country above stayed public land.",
-   "The Teton River drains the valley north through a deep canyon, and in June 1976 the newly built Teton Dam on that canyon failed as its reservoir filled for the first time. The flood that poured out swept through Rexburg and Sugar City downstream, killing eleven people and destroying thousands of homes. The dam was never rebuilt, and its broken abutments are still visible from the canyon rim — a sobering monument in a landscape usually admired for its peaks.",
-   "Driggs's climate is famously extreme for its elevation. The valley floor is a closed basin, so on clear, calm winter nights dense cold air drains off the mountains and pools on the flats, and the town can be one of the coldest places in the lower forty-eight while the ski hill above sits in milder air. Summers are the reward: dry, sunny, wildflower-bright and cool at night, which is exactly what drew the newcomers — and why housing in a hay valley now costs what it does."
+   "The rendezvous ended in bloodshed. About 17 July 1832, departing trappers camped about 13 km south of Pierre’s Hole met a migrating band of Gros Ventres. When a chief came forward, apparently in greeting, Antoine Godin rode out with a Flathead companion, who shot the chief at Godin’s shout. The Gros Ventres took shelter in a thicket of willows and cottonwoods, and the fight lasted the day; at least 26 Gros Ventres, including women and children, and perhaps a dozen trappers and Flatheads died. William Sublette was wounded.",
+   "After the fur trade faded, an Englishman, Richard “Beaver Dick” Leigh, trapped and hunted in the basin from about 1860. In 1872 he guided Ferdinand Hayden’s geological survey through the Teton and Yellowstone country; Leigh Lake in Grand Teton National Park is named for him and Jenny Lake for his wife.",
+   "The Teton River leaves the valley through a canyon, and in it the Bureau of Reclamation built Teton Dam, about 40 km west-northwest of Driggs. On 5 June 1976, filling for the first time, the dam failed. The flood destroyed Wilford and Sugar City, damaged an estimated 80% of structures in Rexburg and Hibbard, killed 11 people and 16,000 livestock, and led to $322 million in federal claims. It was never rebuilt.",
+   "Grand Targhee carries the name of Targhee, remembered as head chief of the Bannock by 1867, who led his people through their forced move onto the Fort Hall Reservation and was killed in the winter of 1871–72. A national forest, a pass and a creek also bear his name."
   ]
  },
  "hero": {
-  "file": "Grand Teton - panoramio.jpg",
-  "alt": "Grand Teton from the Idaho side of Teton Valley"
+  "file": "Driggs, Idaho by tetraconz.jpeg",
+  "alt": "Part of Driggs, the largest town in Teton Valley, Idaho, photographed in August 2006"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons near −1 °C, nights near −11 °C; coldest night of an average year about −26 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC −0.8, meanLowC −11; coldestNightOfAnAverageYearC −25.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons near 28 °C, nights near 9 °C; about 450 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 27.9, lowC 9.2; annual precipMm 450",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Snow on the ground on about 191 days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual snowpackDays 190.9 (snow on the ground)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Afternoons about 5 °C in March to 16 °C in May; nights near freezing into May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "March highC 5.4, May highC 16.4; April lowC −2.8, May lowC 1.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 26 °C, nights near 8 °C, swing about 18 °C; July driest at about 15 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 25.5, meanLowC 7.7; summerDayNightSwingC 17.9; July precipMm 15.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September 22 °C to November 5 °C; nights below freezing by October; about 103 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "September highC 21.5, November highC 4.8; October lowC −1; frostFreeDays 103",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "About 200 frost nights and 774 growing degree-days above 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 199.8; growingDegreeDaysBase10C 774",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 0.1 day a year above 35 °C and no nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 0.1; nightsAbove20C 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Summer highs about 0.4 °C above the 1991–2020 mean; January nights unchanged",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.4; janLowDeltaC 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dsb: coldest month below −3 °C, July driest summer month under a third of January’s precipitation",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC −1.5, lowC −11.7; July precipMm 15.1; January precipMm 50.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Driggs at an elevation of 1,873 m; population 1,984 (2020); county seat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Driggs,_Idaho",
+    "quote": "Elevation 6,145 ft (1,873 m) … As of the 2020 census, Driggs had a population of 1,984",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Driggs station January mean minimum −12.6 °C (1991–2020); record low −46 °C in February; record high 38 °C; snowfall about 175 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Driggs,_Idaho",
+    "quote": "Mean daily minimum °F (°C) 9.3 (−12.6) … Record low −50 (−46) [Feb] … Average snowfall 68.8 (174.5)",
+    "via": "page"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Driggs station at 1,865 m with annual precipitation normal 19.35 in (about 491 mm)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00102676&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,DJF-TMIN-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "USC00102676, DRIGGS, ID US, ELEVATION 1865.4, ANN-PRCP-NORMAL 19.35",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Grand Targhee station at 2,822 m: January mean minimum −10.7 °C, 1,265 mm a year (2007–2020), record low −29 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Targhee_Resort",
+    "quote": "Climate data for Grand Targhee, Wyoming, 2007–2020 normals: 9260ft (2822m) … 12.7 (−10.7) … 49.73 (1,265)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Grand Targhee averages over 12.7 m of snow on the wet west slope, with a Snake River Plain moisture channel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Targhee_Resort",
+    "quote": "averages over 500 inches (41.7 ft; 12.7 m) of snowfall per season … west slope or “wet” side",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Grand Targhee, Inc. formed in 1966 by east Idahoans; opened 26 December 1969",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Targhee_Resort",
+    "quote": "In 1966, Grand Targhee, Inc. was formed by east Idahoans … opened … on December 26, 1969",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Chief Targhee head chief of the Bannock by 1867, killed winter 1871/72; forest, pass and creek bear his name",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Targhee_Resort",
+    "quote": "By 1867, Chief Targhee was known as “the great head chief of all the Bannock people”",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Summer chairlift rides and more than 110 km of bike trails; reached only from the west through Driggs",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Targhee_Resort",
+    "quote": "scenic chairlift rides … and 70+ miles of cross-country and downhill bike trails",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Teton River flows north through Pierre’s Hole then turns west into Teton Canyon; valley above 1,830 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Pierre%27s_Hole",
+    "quote": "The Teton River flows northward through the mountain meadows of Pierre's Hole … turns west and into Teton Canyon",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Colter 1808; Tivanitagon; 1832 rendezvous with 400 mountain men, 108 Nez Perce and 80 Flathead lodges, 3,000 horses",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Pierre%27s_Hole",
+    "quote": "four hundred mountain men, one hundred and eight lodges of Nez Perce, eighty lodges of Flatheads, and over three thousand horses",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Battle about 17 July 1832, 13 km south; at least 26 Gros Ventres and perhaps a dozen trappers and Flatheads killed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Pierre%27s_Hole",
+    "quote": "at least 26 Gros Ventres were killed, including some women and children, and perhaps a dozen traders and Flatheads",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Beaver Dick Leigh from about 1860; guided Hayden survey 1872; Leigh Lake and Jenny Lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Pierre%27s_Hole",
+    "quote": "Beaver Dick guided F. V. Hayden and his geological survey through the Teton and Yellowstone region in 1872",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Pierre’s Hole 1832 Battle Area Site, 160 ha, NRHP 1984",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Pierre%27s_Hole",
+    "quote": "A 400-acre (160 ha) area at the site was listed on the National Register of Historic Places in 1984",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Founded 1888 by B. W. Driggs Jr. and Don Carlos Driggs; only traditional high school; airport in city limits",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Driggs,_Idaho",
+    "quote": "Driggs was founded in 1888 by Benjamin Woodbury Driggs, Jr. and Don Carlos Driggs",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Driggs 2020: Hispanic or Latino 28.7%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Driggs,_Idaho",
+    "quote": "Hispanic or Latino (of any race) 570 28.7%",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Victor 2,157 (2020), largest city, established 1889 from four settlements, SH 33 to Teton Pass",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Victor,_Idaho",
+    "quote": "Victor was established in 1889 from four existing settlements, namely Trail Creek, Fox Creek, Chapin and Cedron",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Tetonia 308 (2020), 1,849 m, Union Pacific railroad; record −49.4 °C on 9 February 1933",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tetonia,_Idaho",
+    "quote": "the coldest temperature recorded was −57 °F (−49.4 °C) on February 9, 1933",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Alta CDP 429 (2020), between Driggs and Grand Targhee",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alta,_Wyoming",
+    "quote": "The population was 429 at the 2020 census … located between Driggs, Idaho and the Grand Targhee ski resort",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Alta grades 6–12 may attend school in Jackson, about 64 km over 2,570 m Teton Pass",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alta,_Wyoming",
+    "quote": "secondary schools in Jackson, Wyoming, about 40 miles (64 km) away and over 8,431-foot (2,570 m) Teton Pass",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Teton County 2020: 5,815 housing units, 25.0% vacant; population 11,630; founded 1915",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Teton_County,_Idaho",
+    "quote": "There were 5,815 housing units, of which 25.0% were vacant",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "No regularly scheduled passenger flights; Big Hole Mountains west, Snake River Range south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Teton_Valley,_Idaho",
+    "quote": "Teton Valley has no regularly scheduled passenger carrying flights",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Shoshone-Bannock and Northern Paiute first inhabitants",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Teton_Valley,_Idaho",
+    "quote": "The area was initially populated by the Shoshone-Bannock and Northern Paiute Indian tribes",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Shoshone likely called the range Teewinot, “many pinnacles”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Teton_Range",
+    "quote": "It is likely that the local Shoshone people once called the whole range Teewinot, meaning “many pinnacles”",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Fort Hall Reservation founded by the Fort Bridger Treaty Council of 1868; Pohoko’ikkatee",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Hall_Indian_Reservation",
+    "quote": "Founded by the Fort Bridger Treaty Council of 1868 … Pohoko’ikkatee in the Shoshone language",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Teton Dam failed 5 June 1976 on first filling; 11 deaths, 16,000 livestock; 80% of structures in Hibbard and Rexburg; $322 million claims",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Teton_Dam",
+    "quote": "The collapse of Teton Dam killed 11 people and 16,000 livestock … total amount of $322 million",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Sagebrush-grass to juniper, mountain mahogany, aspen, lodgepole pine, Douglas fir, subalpine and limber pine",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r04/caribou-targhee/recreation/teton-basin-rd",
+    "quote": "Vegetation type varies from sagebrush-grass to juniper and mountain mahogany to stands of aspen, lodgepole pine, Douglas fir",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Table Mountain trail 6.4 mi (10.3 km), over 4,000 ft (1,220 m) climb, snow until mid-July, heavily used",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r04/caribou-targhee/recreation/north-teton-trailhead",
+    "quote": "After a 6.4 mile hike, this trail dead ends on Table Mountain, a noted point for viewing the Tetons and Cascade Canyon",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Teton Canyon road open Friday before Memorial Day to Thanksgiving; Alaska Basin; wildflowers",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r04/caribou-targhee/recreation/teton-canyon-rd",
+    "quote": "Teton Canyon road is open seasonally, from the Friday before Memorial Day to Thanksgiving Day",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Nearly 1% of Idaho burned per year since 1984; Northwest burned area likely to more than double",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf",
+    "quote": "nearly 1 percent of the land in Idaho has burned per year since 1984, making it the most heavily burned state",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Idaho snowpack declining since the 1950s; summer flow may be 50% less by mid-century; warmed 1–2 °F",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf",
+    "quote": "in other streams, the flow of water during summer may be 50 percent less by mid-century",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "2023 USDA map shows the Teton County valley floor in zone 5a",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/ID300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Idaho … 5a −20 to −15 °F (−28.9 to −26.1 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Teton County zones from 5a in the valley to 3a at higher elevations",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uidaho.edu/extension/county/teton/horticulture",
+    "quote": "USDA hardiness zones in Teton County range from Zone 5a in the valley to 3a in higher elevations",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "BYU–Idaho orchard: 1984 winter below −40 °F killed most trees except those on Antonovka",
+    "verdict": "supported",
+    "sourceUrl": "https://www.byui.edu/applied-plant-science/our-orchard",
+    "quote": "in 1984 Rexburg experienced a severe winter … most trees died, but those on a hardy Russian rootstock survived",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Tetonia centre produces all seed potatoes for Northwest growers through the Foundation Seed Program",
+    "verdict": "supported",
+    "sourceUrl": "https://uidaho.edu/cals/tetonia-research-and-extension-center/potatoes",
+    "quote": "produces all of the seed potatoes made available to Northwest growers through the Idaho Foundation Seed Program",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Teton Seed Potato Management Area of 3,800 acres (about 1,500 ha)",
+    "verdict": "supported",
+    "sourceUrl": "https://edibleidaho.ediblecommunities.com/food-thought/no-small-potatoes-spuds-mean-business-teton-valley",
+    "quote": "the Teton Seed Potato Management Area … a 3,800-acre swath",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "County farm economy: potatoes, barley, cattle ranching",
+    "verdict": "supported",
+    "sourceUrl": "https://cms3.revize.com/revize/tetoncounty/documents/Government/Teton%20County%20Plans/Teton%20County%20Economic%20Plan%20Update%20Final%202024%2005.pdf",
+    "quote": "Agriculture (15%): Potatoes, barley, cattle ranching",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Farmland shifting mostly to low-density residential development",
+    "verdict": "supported",
+    "sourceUrl": "https://www.tetonwater.org/wp-content/uploads/2023/02/Community-Action-Plan-for-Agriculture.pdf",
+    "quote": "most farmland in Teton County, Idaho is shifting out of farming and into low-density residential development",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Nearly a third of Teton Valley’s workforce works outside the valley, mostly in Jackson",
+    "verdict": "supported",
+    "sourceUrl": "https://factsheets.inl.gov/SiteAssets/Idaho%20Infrastructure/inc/html/598.html",
+    "quote": "Today, nearly one third of Teton Valleys workforce works outside the Valley",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "13-bed critical access hospital with 24/7 ER",
+    "verdict": "supported",
+    "sourceUrl": "https://ahd.com/free_profile/131313/Teton_Valley_Hospital/Driggs/Idaho",
+    "quote": "Teton Valley Hospital, a 13-bed critical access facility with 24/7 ER",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Teton River: cutthroat and brook trout; excellent fly fishing for all levels",
+    "verdict": "supported",
+    "sourceUrl": "https://idfg.idaho.gov/ifwis/fishingplanner/water/1118383438988",
+    "quote": "excellent for fly fishing at every experience level … Cutthroat Trout and Brook Trout",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "June 2024 flood warning for Driggs and Victor; Fox Creek highway flooding nearly annual",
+    "verdict": "supported",
+    "sourceUrl": "https://www.eastidahonews.com/2024/06/part-of-highway-33-experiencing-flooding-warning-issued-in-teton-county",
+    "quote": "A county official called it a nearly annual occurrence along this portion of highway",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Controlled burns barred while stagnant air trapped in the valley",
+    "verdict": "supported",
+    "sourceUrl": "https://buckrail.com/air-stagnation-advisory-issued-in-teton-valley-no-controlled-burns-allowed/",
+    "quote": "stagnant air was trapped in the valley, so controlled burns will not be allowed",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Glory Bowl: largest controlled avalanche crews had seen in recent years, December 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://dot.state.wy.us/news/glory-bowl-avalanche-largest-in-recent-years",
+    "quote": "brought down the largest controlled avalanche seen by crews in recent years",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Big Fill failure at milepost 12.8, native soil failed; reopened 28 June 2024 on a detour; fix expected 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.dot.state.wy.us/news/teton-pass-reopens-to-commuter-tourist-traffic",
+    "quote": "reopened at noon on June 28 with an interim detour around the Big Fill landslide at milepost 12.8",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Driggs series very deep, well drained, alluvium with loess on fan remnants; Tetonia series loess, moderately to strongly alkaline",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TETONIA.html",
+    "quote": "very deep, well drained soils that formed in loess … Reaction: moderately to strongly alkaline",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file CC BY 2.0, the largest town in Teton Valley, 31 August 2006",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Driggs,_Idaho_by_tetraconz.jpeg",
+    "quote": "The largest town in Teton Valley (whats shown isn't all of it) … 31 August 2006",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Jackson winter nights near −13 °C, 84 frost-free days, coldest night near −28 °C (atlas datasheet for jackson-wy)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jackson-wy winter meanLowC −12.7; frostFreeDays 84; coldestNightOfAnAverageYearC −28.3",
+    "via": "datasheet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.biome",
+    "was": "Hay, barley and potato fields with sagebrush-grass ... subalpine and limber pine",
+    "now": "Barley and potato fields and pasture ... patches of subalpine and limber pine",
+    "why": "Teton County’s economic plan names potatoes, barley and cattle ranching; hay as a main crop is unconfirmed. Vegetation follows the Forest Service district page wording."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Barley and hay fields run flat",
+    "now": "Barley and potato fields run flat",
+    "why": "Hay as a main crop not confirmed; county economic plan names potatoes and barley."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 960 m above the town",
+    "now": "about 950 m above the town",
+    "why": "Station at 2,822 m is 949 m above the town’s published 1,873 m (960 m is the station-to-station difference)."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "On clear, calm nights the ground and the air touching it cool fast, and that dense air drains off",
+    "now": "On clear, calm nights the ground and the air touching it cool fast, and that dense air can drain off",
+    "why": "Mechanism is inferred, not measured; stated conditionally."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Loam and silt loam from mixed alluvium and loess, calcareous below the surface",
+    "now": "Loam from alluvium with loess on fan remnants, and silty soils formed in loess with lime (carbonates) below the surface",
+    "why": "Driggs series OSD: loam in alluvium with loess on fan remnants; Tetonia series OSD: loess with 2–30% secondary carbonates. Calcareous Driggs profile not confirmed."
+   },
+   {
+    "field": "place.growability.growsWell[0]",
+    "was": "Barley, wheat and forage hay, the valley’s main field crops",
+    "now": "Barley, the valley’s main grain, and spring oats and wheat, which the Tetonia research centre breeds",
+    "why": "County economic plan names potatoes and barley; University of Idaho says Tetonia is the primary breeding site for spring barley, oat and wheat. Hay and wheat as main crops not confirmed."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "apples can be reliably hardy ... pick apples that ripen no later than Red McIntosh",
+    "now": "lists apple varieties suited to short-season, high-altitude areas, McIntosh among them, and hardy rootstocks such as Antonovka",
+    "why": "The Red McIntosh advice could not be found; the extension bulletin lists McIntosh and Antonovka for short-season areas."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "valley inversions hold wood smoke and exhaust near the ground; Teton County has banned controlled burns during air-stagnation advisories",
+    "now": "stagnant air can be trapped in the valley; county fire and sheriff’s officials have barred controlled burns during an air-stagnation advisory",
+    "why": "Buckrail report describes one advisory and burn bar; the wood-smoke claim came from a statewide blog and the ban was not a standing county rule."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "WYDOT called the Glory Bowl avalanche of December 2025 the largest in recent years.",
+    "now": "in December 2025 WYDOT crews triggered the largest controlled avalanche they had seen in recent years at Glory Bowl, closing the pass overnight.",
+    "why": "WYDOT describes the Glory Bowl slide as a controlled avalanche its crews triggered."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "A steep, heavily used trail ... to a viewpoint on the Grand Teton",
+    "now": "A trail of about 10 km one way from Teton Canyon to Table Mountain, a noted viewpoint for the Tetons and Cascade Canyon; it climbs more than 1,200 m, has steep stretches, is heavily used, and snow can linger on its north-facing slopes until mid-July.",
+    "why": "Forest Service: ‘a noted point for viewing the Tetons and Cascade Canyon’; ‘most of it is easily hiked, although some portions are steep’."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "good fly fishing for all skill levels; an Idaho licence is required",
+    "now": "excellent fly fishing for every experience level",
+    "why": "Matches the IDFG Fishing Planner wording; licence clause dropped as unsourced."
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "was": "the county’s only high school",
+    "now": "the county’s only traditional high school",
+    "why": "Wikipedia: ‘The county's only traditional high school (Teton High School)… are in Driggs.’"
+   },
+   {
+    "field": "experience.feel",
+    "was": "Dry, bright and cold at the bottom",
+    "now": "Dry and cold at the bottom",
+    "why": "Sunshine is not measured here; ‘bright’ unsupported."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "Alta’s school-age children can attend school in Jackson ... many valley residents work on the Wyoming side",
+    "now": "Alta’s students in grades six to twelve ... nearly a third of Teton Valley’s workforce works outside the valley, most of it in Jackson",
+    "why": "Wikipedia (Alta) limits the Jackson option to grades 6–12; workforce share from an Idaho National Laboratory community fact sheet (search snippet)."
+   },
+   {
+    "field": "history.why",
+    "was": "slopes get several times the town’s precipitation; pooling stated as fact",
+    "now": "that station gets nearly three times the town’s precipitation; pooling stated as the likely explanation",
+    "why": "1,265 mm against about 450–491 mm is 2.6–2.8 times; pooling is inferred."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "the valley still grows barley, forage hay, wheat and potatoes; valley residents formed Grand Targhee, Inc.; as Jackson grew costlier",
+    "now": "potatoes, barley and cattle ranching remain the core; east Idaho residents formed Grand Targhee, Inc.; as the valley became a bedroom community for Jackson",
+    "why": "County economic plan crop list; Wikipedia: ‘formed by east Idahoans’; INL fact sheet: valley ‘began to serve as a bedroom community to Jackson Hole as land values rose’."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Shoshone, Bannock and Northern Paiute people, who knew the Tetons as Teewinot ... used the basin for summer hunting long after the fur trade ended",
+    "now": "the Shoshone likely called the whole Teton Range Teewinot ... after the fur trade faded the basin again became a quiet summer hunting ground",
+    "why": "Wikipedia (Teton Range): ‘It is likely that the local Shoshone people once called the whole range Teewinot’; Pierre’s Hole page: ‘returned to a quiet summer hunting valley for Native Americans’."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "Antoine Godin and a Flathead companion shot him",
+    "now": "Antoine Godin rode out with a Flathead companion, who shot the chief at Godin’s shout",
+    "why": "Wikipedia: ‘Godin shouted for the Flathead to shoot, which he did’."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Driggs and the floor of Teton Valley, Idaho, photographed in August 2006",
+    "now": "Part of Driggs, the largest town in Teton Valley, Idaho, photographed in August 2006",
+    "why": "Commons description: ‘The largest town in Teton Valley (whats shown isn't all of it)’, taken 31 August 2006."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.soil.notes",
+    "claim": "typical Driggs profile slightly alkaline, about pH 7.8, and calcareous; somewhat poorly drained silty soils on the wetter valley floor along the river",
+    "why": "Not confirmed in any source read; the pH figure came from the writer’s search summary only."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "the short season and cool nights hinder growth, so it recommends careful plant choice, season extension and hardy varieties",
+    "why": "Wording not found on the extension page; replaced with what the page says."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "the base lies at an elevation of 2,393 m",
+    "why": "Wikipedia gives two conflicting base elevations (2,393 m in text, 2,258 m in the infobox)."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "the Tetonia centre produces 80% of the oat, wheat and barley seed of the Idaho Foundation Seed Program; extension says short season and cool nights hinder growth; forage hay and wheat main crops",
+    "why": "No source found for the 80% figure or that wording; crops replaced with the county economic plan’s list."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "WYDOT closes the pass during storms for drifting snow",
+    "why": "No source read mentions drifting-snow closures."
+   }
+  ]
  }
 }
