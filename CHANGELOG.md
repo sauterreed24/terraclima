@@ -4,6 +4,13 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### The older places, upgraded: fourth six (Grand Marais MI, Apalachicola, Felton, Wenatchee, Forks, Astoria)
+
+- **Six more places brought up to the flagship standard:** **Grand Marais** on Michigan’s Lake Superior shore, **Apalachicola**, **Felton** in the Santa Cruz Mountains, **Wenatchee**, **Forks** and **Astoria**. Each was rewritten from opened sources and checked claim by claim by a second, independent pass (526 statements; 138 corrected, 19 removed), with all 26 stated distances and directions recomputed from coordinates. 79 of the 275 places are now at this depth.
+- **Corrections that matter for a move:** Wenatchee’s garden zone is now 7a, which the 2023 USDA map shows for most of the area and which is the safer guide; the 7b strip by the river is noted. Felton no longer claims a marine-layer effect, because its own figures show it escapes the bay’s influence (about 7 °C warmer in August than Santa Cruz). Grand Marais now uses its published elevation, 183 m, and is tagged lake-moderated.
+- **Checked a third time:** a separate pass re-verified 36 randomly chosen statements and found 2 wrong, both in Grand Marais: the lighthouse climbs do not charge a fee (the line no longer states fees or dates, which change every year), and a Lake Superior warming study covers 1979–2006, not 1979–2007. Every place in this batch was then searched for other fees, hours and admission claims; none remained.
+- **Units:** a wave height and a river’s flood flow were given in units the app could not convert; they now read correctly in both metric and US units.
+
 ### The older places, upgraded: third six (Driggs, Traverse City, Ithaca, Grand Marais MN, Highlands, Boulder)
 
 - **Six more places brought up to the flagship standard:** **Driggs** in Teton Valley, **Traverse City**, **Ithaca**, **Grand Marais** on Minnesota’s North Shore, **Highlands** in North Carolina and **Boulder**. Each was rewritten from opened sources and checked claim by claim by a second, independent pass (453 statements; 161 corrected, 16 removed), with all 34 stated distances and directions recomputed from coordinates. 73 of the 275 places are now at this depth.
