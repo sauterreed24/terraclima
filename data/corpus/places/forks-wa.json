@@ -10,21 +10,20 @@
   "name": "Forks & the Hoh Rainforest",
   "lat": 47.9507,
   "lon": -124.3852,
-  "elevationM": 105,
-  "reliefContext": "Olympic Peninsula west slope — the wettest corner of the contiguous United States.",
-  "biome": "Temperate rainforest (Sitka spruce–western hemlock)",
+  "elevationM": 93,
+  "reliefContext": "Forks stands at an elevation of 93 m on Forks Prairie, just east of where the Calawah River joins the Bogachiel, on a coastal plain about 20–35 km wide between the Pacific and the western Olympic Mountains.",
+  "biome": "Temperate rainforest: Sitka spruce and western hemlock, with western red cedar, Douglas-fir, bigleaf maple and red alder",
   "koppen": "Cfb",
   "archetypes": [
    "hyper-maritime",
    "cool-summer-maritime"
   ],
   "drivers": [
-   "orographic-lift",
-   "marine-layer"
+   "orographic-lift"
   ],
-  "summaryShort": "The rainforest to Sequim's rain shadow — about 2,800 mm of rain a year in town and 3,500+ mm up the Hoh, in one of North America's greatest orographic sinks.",
-  "summaryImmersive": "Forks and the Hoh Valley sit at the foot of the Olympics on the Pacific-facing side. Storms hit the west slope first, unleashing their moisture as they climb — producing one of the wettest climates in the contiguous US. Moss drips from every surface; temperatures barely vary from about 2 to 22°C; sunshine is rare and precious. And yet the same storm system that gives Forks 400 mm in December gives Sequim, 95 km away, less than 30 mm.",
-  "whyDistinct": "Direct Pacific exposure plus Olympic orographic lift produces persistent, heavy precipitation year-round — the windward twin of Sequim's rain shadow.",
+  "summaryShort": "A timber town on the Olympic Peninsula’s coastal plain where Pacific storms meet the mountains: about 2,770 mm of precipitation a year, mild wet winters and cool summers.",
+  "summaryImmersive": "Rain is the ordinary weather of Forks. The grid record gives the town about 2,770 mm of precipitation a year, and the Forks 1 E station’s 1991–2020 normal is just over 3,000 mm, with measurable precipitation on about 212 days. The water arrives mostly from October to March, when winter afternoons hover near 8 °C and nights near 2 °C; snow lies on the ground on only a day or so in an average year. Summer is the drier season, with July down to about 43 mm and afternoons near 20 °C. The rain feeds the Bogachiel, Calawah and Sol Duc, which join downstream of town to form the Quillayute, and the spruce and hemlock rainforest of the Hoh valley, about 36 km east-southeast. The same storms that soak Forks leave Sequim, about 96 km east, with roughly a sixth as much. The tradeoff is isolation: one highway link to the rest of the state, frequent flood and slide closures, and specialist services far away.",
+  "whyDistinct": "Forks lies on the low coastal plain between the Pacific and the Olympic Mountains, where Mount Olympus reaches an elevation of about 2,430 m only about 56 km from the ocean. Moist Pacific air driven ashore by winter storms is forced up that wall, and the western slopes are the wettest ground in the contiguous states; the Hoh Rain Forest averages about 3,550 mm a year. Forks, lower and nearer the sea, gets less than the Hoh valley, which fits that pattern, though no measurement isolates the mountains’ effect on the town itself. Northeast of the range the same air descends into a rain shadow, and Sequim receives about 410 mm.",
   "climate": {
    "tempHighC": [
     7.9,
@@ -101,68 +100,79 @@
    "hardinessZone": "8b"
   },
   "soil": {
-   "texture": "Deep organic over glacial till",
-   "drainage": "moderate",
+   "texture": "Silt loams and silty clay loams on coastal-plain and till-plain terraces",
+   "drainage": "good",
    "phRange": [
-    4.8,
-    5.8
+    4.5,
+    5.5
    ],
    "waterHolding": "high",
-   "notes": "Podzols under heavy leaching."
+   "notes": "The pH range is the published one for the Calawah series, a very deep, well-drained silt loam on coastal-plain and till-plain terraces whose type location is in Olympic National Park in Clallam County; that it underlies Forks itself is an editor’s estimate, not confirmed by a soil survey of the town, and the high water-holding rating is an editor’s estimate for a deep silt loam. Soils this acid are worth testing before liming for vegetables."
   },
   "growability": {
    "score": 44,
    "hardinessZone": "8b",
    "growsWell": [
-    "Moss-tolerant everything",
-    "Ferns",
-    "Berries",
-    "Conifer seedlings"
+    "Leafy greens such as lettuce",
+    "Root crops",
+    "Cole crops such as kale",
+    "Scab-resistant apples (Liberty, Akane, Prima)",
+    "Sitka spruce and western hemlock"
    ],
    "tricky": [
     "Tomatoes",
-    "Stone fruit",
-    "Mediterranean herbs"
+    "Beans, sweet corn, cucumbers and melons",
+    "Red Delicious, Gala and Granny Smith apples (scab)",
+    "Warm-soil crops sown early"
    ],
-   "homeGarden": "Drainage discipline and microshelter against wind are everything."
+   "orchard": "Apple scab spores are released in wet spring weather, so in a place this rainy WSU recommends scab-resistant apples such as Liberty, Akane, Chehalis or Prima; Red Delicious, Gala and Granny Smith are hard to grow in western Washington because of scab.",
+   "homeGarden": "With about 730 growing degree days (base 10 °C) and 210 frost-free days in the grid record, cool-season crops suit Forks better than heat lovers; Clallam County Master Gardeners teach tomatoes as a short-season struggle. Slugs are common garden pests in western Washington, and the acid soils are worth testing before liming."
   },
   "risks": {
    "wildfire": {
-    "level": "low",
+    "level": "moderate",
     "trend": "worsening",
-    "note": "Rising — 2015 Paradise Fire surprised everyone."
+    "note": "The Great Forks Fire of 20 September 1951 ran about 29 km within hours and destroyed several homes and businesses in town; in 2015 the lightning-caused Paradise Fire smoldered in the Queets valley from late May, was found on 14 June and was declared out on 18 November."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "From 10 to 15 November 2021 Forks recorded about 340 mm of rain; on 15 November the Bogachiel near La Push reached its highest level on record, flooding closed US 101 and cut off the West End, and the Coast Guard lifted ten people from floodwater near Forks."
    },
    "drought": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "worsening",
+    "note": "July averages only about 43 mm in the grid record and the longest dry spell of an average year is about 24 days; EPA expects summer streamflow in Washington to keep declining as snow melts earlier."
    },
    "extremeHeat": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The grid record shows about one day above 35 °C a decade, but on 28 June 2021 the Quillayute Airport station reached 43 °C, 6 °C above its previous record."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −6 °C in the grid record; the Forks 1 E station’s record low is −16 °C."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Olympic National Park reports smoke reaching the park from large fires in the Canadian interior and eastern Washington, and EPA expects the area burned in the Northwest to more than double by late century."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "A bomb cyclone in November 2024 weakened the embankment of the Upper Hoh Road, which the Hoh River then washed out in December, closing the only road to the rainforest until May 2025."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "A landslide triggered by the December 2025 storm damaged US 101 south of Forks near Dowans Creek Road, cutting the highway to one lane for months of repair."
    },
    "coastal": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "worsening",
+    "note": "The town stands inland at an elevation of 93 m, but at La Push the Quileute Tribe moved its school to higher ground outside the tsunami zone in 2022, after Congress transferred about 318 ha of park land in 2012 to make the move possible."
    }
   },
   "scores": {
@@ -176,108 +186,1192 @@
   "liveSignals": {
    "costPressure": 30,
    "accessFriction": 78,
-   "note": "Logging-economy town with limited services; nearest staffed hospital is in Port Angeles and Sea-Tac is a 5-hour drive plus ferry; persistent overcast and rainy summers temper the climate score.",
+   "note": "Forks has a 25-bed critical access hospital with a 24-hour emergency room; Olympic Medical Center, the level III trauma center in Port Angeles, is about 73 km east-northeast, and weather and road closures can lengthen the drive. US 101 links the town to the rest of the state: in July 2026 the 1931 Hoh River Bridge south of town was cut to one lane, and during full closures there is no detour across the river, so the trip between Forks and Hoquiam via Hood Canal takes about four hours. Clallam Transit buses run to Port Angeles, La Push and Neah Bay.",
    "sources": [
     {
-     "label": "Niche — Forks WA",
-     "url": "https://www.niche.com/places-to-live/forks-clallam-wa/"
+     "label": "Washington DOH — Forks Community Hospital listing (25-bed critical access, 24/7 ER)",
+     "url": "https://ccwa.doh.wa.gov/search/a0df5f8b-e392-535f-8281-eb84cc9d8c9e"
     },
     {
-     "label": "NOAA — Forks climate normals",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "WSDOT — US 101 Hoh River Bridge reduced to one lane (2026)",
+     "url": "https://wsdot.wa.gov/about/news/2026/us-101-hoh-river-bridge-south-forks-reduced-one-lane"
+    },
+    {
+     "label": "WSDOT — Hoh River Bridge closures and Hood Canal detour",
+     "url": "https://wsdot.wa.gov/about/news/2026/long-weekend-and-overnight-closures-horizon-us-101-hoh-river-bridge-south-forks"
+    },
+    {
+     "label": "Wikipedia — Forks, Washington (2020 census; transport)",
+     "url": "https://en.wikipedia.org/wiki/Forks,_Washington"
     }
    ]
   },
   "relocationFit": [
-   "solitude-seekers",
-   "rainforest people"
+   "rain lovers",
+   "anglers",
+   "remote workers",
+   "outdoor workers",
+   "people seeking small-town quiet"
   ],
   "travelFit": [
-   "Hoh Rainforest",
-   "Rialto Beach"
+   "Hoh Rain Forest",
+   "Rialto Beach and La Push",
+   "winter steelhead",
+   "Sol Duc valley",
+   "Twilight fans"
   ],
-  "whoWouldLove": "People who find rain meditative and want to live inside a green cathedral.",
-  "whoMightNot": "Sun-dependent moods. Anyone reliant on dense daily services — Forks sits hours from a major hospital, airport, or specialty retailer.",
-  "confidence": "high"
+  "whoWouldLove": "People who find steady rain restful, want old-growth rainforest, wild beaches and steelhead rivers within an hour, and like a small timber town.",
+  "whoMightNot": "Anyone who needs sun in winter, quick access to specialist medicine or a commercial airport, or roads that never close; floods, slides and bridge repairs have repeatedly narrowed or closed US 101.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "placeId": "sequim-wa",
+    "label": "Sequim, WA",
+    "note": "About 96 km east, in the rain shadow northeast of the Olympics: the atlas record gives about 425 mm of precipitation a year against about 2,770 mm at Forks, with similar summer afternoons near 20–21 °C."
+   },
+   {
+    "label": "Hoh Rain Forest",
+    "note": "About 36 km east-southeast, farther up a glacier-carved valley toward Mount Olympus; the park gives it about 3,550 mm of precipitation a year, and the visitor center is closed from January to early March."
+   },
+   {
+    "label": "Quillayute Airport station",
+    "note": "The Quillayute Airport weather station averages about 2,570 mm a year (1991–2020), less than the Forks 1 E station’s roughly 3,050 mm; it set a record of 43 °C in June 2021."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Forks",
+    "role": "hub",
+    "population": "3,335 (2020)",
+    "note": "Incorporated in 1945 and named for the river forks that join to form the Quillayute; it has a critical access hospital with a 24-hour emergency room."
+   },
+   {
+    "name": "La Push",
+    "role": "tribal",
+    "note": "The Quileute Tribe’s main village at the mouth of the Quillayute River, about 19 km west-southwest of Forks; it began moving to higher ground in 2017."
+   },
+   {
+    "name": "Hoh Indian Reservation",
+    "role": "tribal",
+    "note": "Home of the Hoh (Chalá·at) at the mouth of the Hoh River, established by executive order in 1893; it lies about halfway between Forks and Queets."
+   },
+   {
+    "name": "Beaver",
+    "role": "hamlet",
+    "note": "Unincorporated community on US 101 by Lake Pleasant, about 12 km north-northeast of Forks at an elevation of 126 m, with a county park and boat launch."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Hall of Mosses Trail in the Hoh Rain Forest",
+    "kind": "trail",
+    "season": "year-round (visitor center closed January to early March)",
+    "note": "A loop about 1.2 km long through old growth and a grove of maples draped in club moss; the Spruce Nature Trail adds a loop about 1.9 km long beside the Hoh River."
+   },
+   {
+    "label": "Hike the Hoh River Trail toward Mount Olympus",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "An out-and-back trail; Five Mile Island is about 8 km in, and the trail ends about 30 km out at the Blue Glacier moraine."
+   },
+   {
+    "label": "Walk Rialto Beach to Hole-in-the-Wall",
+    "kind": "vista",
+    "season": "year-round, at low tide",
+    "note": "The sea arch is about 2.4 km north of the Rialto Beach trailhead; the park advises arriving at least 30 minutes before the lowest tide."
+   },
+   {
+    "label": "Sol Duc Falls",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "A nearly level walk of about 1.3 km from the end of the Sol Duc Road; the nearby hot springs resort opens only from late March to autumn."
+   },
+   {
+    "label": "Winter steelhead fishing on the Quillayute system",
+    "kind": "water",
+    "season": "winter",
+    "note": "Forks is known for winter steelhead on the Hoh, Sol Duc, Bogachiel and Calawah, with local guides for float trips."
+   },
+   {
+    "label": "Quileute Days at La Push",
+    "kind": "culture",
+    "season": "July",
+    "note": "A parade, traditional salmon bake, bone games, canoe races and a street fair, held by the Quileute Tribe."
+   },
+   {
+    "label": "Forever Twilight in Forks festival",
+    "kind": "culture",
+    "season": "week of 13 September",
+    "note": "The annual festival that replaced Stephenie Meyer Day, timed to the fictional heroine’s birthday, with a film marathon and a blood drive."
+   }
+  ]
  },
  "experience": {
-  "feel": "Forks feels like living inside a green cathedral — the wettest corner of the contiguous US where moss drips from every surface, temperatures barely wander between about 2 and 22°C, and a single December can bring 400 mm of rain while Sequim, 95 km east, gets roughly 60 mm.",
+  "feel": "Damp, mild and green most of the year: winter afternoons near 8 °C under steady rain, summer afternoons near 20 °C, and about 2,770 mm of precipitation in the grid record, most of it from October to March.",
   "seasons": {
-   "winter": "Soaking and mild — highs near 8°C, nights near 2°C, and rain that falls as steady sheets rather than bursts; the Hoh stays green when the rest of the peninsula freezes.",
-   "spring": "Still wet, brightening — lengthening days lift highs into the low teens, the rainforest floor erupts in sword fern and moss, and dry windows are measured in hours not weeks.",
-   "summer": "Cool and precious — highs near 22°C on the rare sunny afternoon, marine layer returning by evening, and July the driest month that still feels like a rainforest.",
-   "autumn": "The big rains return — October and November can each exceed 300 mm, rivers swell, and the valley reads as the Pacific's receiving basin."
+   "winter": "Afternoons near 8 °C and nights near 2 °C, with December to February bringing about 1,080 mm of rain. Snow lies on the ground on only about one day a year in the grid record, while the Olympics behind town take the snow.",
+   "spring": "A slow drying: afternoons near 13 °C and nights near 4 °C, with March still near 330 mm and May about 120 mm. Cool springs make warm-soil crops slow to germinate.",
+   "summer": "The dry season by local standards: afternoons near 20 °C, nights near 10 °C, and only about 190 mm of rain across June to August; August is the warmest month, with afternoons near 22 °C.",
+   "autumn": "September afternoons stay near 20 °C, then the rain returns fast: October brings about 300 mm and November about 420 mm, and the rivers rise for the winter steelhead runs."
   },
-  "travelerFit": "Visitors come for the Hoh Rainforest, Rialto Beach, and the Twilight-country mood of perpetual green.",
-  "residentFit": "It rewards solitude-seekers who find rain meditative — if they accept Port Angeles hospitals, Sea-Tac five hours away, and logging-economy services.",
-  "texture": "A real-tradeoff place: access friction dominates daily life, and the 2015 Paradise Fire reminded everyone that even rainforests are not fire-proof anymore."
+  "travelerFit": "Visitors come for the Hoh Rain Forest’s mossy trails, the tide pools and sea arch at Rialto Beach, winter steelhead on four rivers, and the Twilight festival each September.",
+  "residentFit": "It suits people who are content with rain, a small town of about 3,300 and a local hospital with an emergency room, and who can live with Port Angeles, the nearest larger city, being about 73 km east-northeast and a single highway that floods, slides and bridge work can close.",
+  "texture": "The rain that grows the forest also shapes daily life: rivers that reach flood stage, slides on US 101, a 1931 bridge on one lane, and a timber economy far smaller than its 1970s peak. Fire is uncommon in a forest this wet, but 1951 and 2015 showed it can happen."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Forks 1A2",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid-only record; station validation pending.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "NPS Olympic Climate Data",
-    "kind": "other"
+    "label": "Wikipedia — Forks, Washington (history, 2020 census, Forks 1 E 1991–2020 normals)",
+    "kind": "other",
+    "note": "Forks 1 E normal precipitation 119.94 in (about 3,046 mm); Quillayute Airport 101.32 in (about 2,574 mm).",
+    "url": "https://en.wikipedia.org/wiki/Forks,_Washington"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NPS — Visiting the Hoh Rain Forest",
+    "kind": "other",
+    "note": "Yearly average about 140 in (about 3,550 mm); trail lengths; visitor center season.",
+    "url": "https://www.nps.gov/olym/planyourvisit/visiting-the-hoh.htm"
+   },
+   {
+    "label": "Wikipedia — Hoh Rainforest",
+    "kind": "other",
+    "note": "Upper Hoh Road washout, December 2024 to May 2025; dominant trees.",
+    "url": "https://en.wikipedia.org/wiki/Hoh_Rainforest"
+   },
+   {
+    "label": "Wikipedia — Olympic Mountains (climate)",
+    "kind": "other",
+    "note": "Western slopes the wettest in the contiguous states; Sequim rain shadow about 16 in (about 410 mm); glaciers expected largely gone by 2070.",
+    "url": "https://en.wikipedia.org/wiki/Olympic_Mountains"
+   },
+   {
+    "label": "Wikipedia — Olympic National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Olympic_National_Park"
+   },
+   {
+    "label": "Wikipedia — Quileute people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Quileute_people"
+   },
+   {
+    "label": "Wikipedia — La Push, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Push,_Washington"
+   },
+   {
+    "label": "Wikipedia — Hoh people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hoh_people"
+   },
+   {
+    "label": "NPS — Olympic Fires 2015–2019 (Paradise Fire)",
+    "kind": "other",
+    "url": "https://www.nps.gov/olym/learn/management/olympic-fires-2015-2019.htm"
+   },
+   {
+    "label": "Wikipedia — 2021 Western North America heat wave",
+    "kind": "other",
+    "note": "Quillayute Airport 110 °F (43 °C) on 28 June 2021.",
+    "url": "https://en.wikipedia.org/wiki/2021_Western_North_America_heat_wave"
+   },
+   {
+    "label": "Wikipedia — Spruce Production Division",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Spruce_Production_Division"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Washington (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+    "kind": "usda",
+    "note": "Colour around Forks matches the 8b legend (−9.4 to −6.7 °C).",
+    "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png"
+   },
+   {
+    "label": "USDA NRCS — Calawah series official description",
+    "kind": "usda",
+    "note": "Reaction 4.5 to 5.5; silt loam and silty clay loam on coastal and till plains with terraces; type location in Olympic National Park, Clallam County.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CALAWAH.html"
+   },
+   {
+    "label": "Peninsula Daily News — January 2009 West End floods",
+    "kind": "other",
+    "url": "https://www.peninsuladailynews.com/news/west-end-melt-off-becomes-floods-that-close-roads-cut-off-residents"
+   },
+   {
+    "label": "WSDOT — US 101 slide repair south of Forks (milepost 184.25, December 2025 slide)",
+    "kind": "other",
+    "url": "https://wsdot.wa.gov/about/news/2026/nighttime-full-closures-us-101-south-forks-slide-repair-begin-thursday-feb-19"
+   },
+   {
+    "label": "FOX Weather — November 2021 atmospheric river totals (Forks 13.37 in, about 340 mm)",
+    "kind": "other",
+    "url": "https://www.foxweather.com/weather-news/atmospheric-river-leaves-record-flooding-175000-in-dark-in-western-washington"
+   },
+   {
+    "label": "AccuWeather — Bogachiel River record crest, November 2021",
+    "kind": "other",
+    "url": "https://www.accuweather.com/en/winter-weather/pineapple-express-pummels-northwest-british-columbia/1047699"
+   },
+   {
+    "label": "Peninsula Daily News — Flooding shuts down Highway 101, cutting off West End (15 Nov 2021)",
+    "kind": "other",
+    "url": "https://www.peninsuladailynews.com/2021/11/15/flooding-shuts-down-highway-101-cutting-off-west-end/"
+   },
+   {
+    "label": "Patch — Coast Guard helps evacuate residents near Forks (Nov 2021)",
+    "kind": "other",
+    "url": "https://patch.com/washington/seattle/coast-guard-helps-evacuate-residents-amid-flooding-near-forks"
+   },
+   {
+    "label": "UW Libraries — The Great Forks Fire exhibit",
+    "kind": "other",
+    "url": "https://content.lib.washington.edu/cmpweb/exhibits/forksfire/index.html"
+   },
+   {
+    "label": "Historical Marker Database — Great Forks Fire marker",
+    "kind": "other",
+    "url": "https://www.hmdb.org/m.asp?m=290566"
+   },
+   {
+    "label": "Peninsula Daily News — Great Forks Fire 60th anniversary",
+    "kind": "other",
+    "url": "https://www.peninsuladailynews.com/news/on-60th-anniversary-today-great-forks-fire-still-sparks-legend-for-valiant-efforts"
+   },
+   {
+    "label": "WSDOT — US 101 Hoh River Bridge south of Forks reduced to one lane",
+    "kind": "other",
+    "url": "https://wsdot.wa.gov/about/news/2026/us-101-hoh-river-bridge-south-forks-reduced-one-lane"
+   },
+   {
+    "label": "WSDOT — Hoh River Bridge closures; no detour; Hood Canal four hours",
+    "kind": "other",
+    "url": "https://wsdot.wa.gov/about/news/2026/long-weekend-and-overnight-closures-horizon-us-101-hoh-river-bridge-south-forks"
+   },
+   {
+    "label": "WSDOT — US 101 Hoh River Bridge emergency repair (built 1931)",
+    "kind": "other",
+    "url": "https://wsdot.wa.gov/construction-planning/search-projects/us-101-hoh-river-bridge-emergency-repair"
+   },
+   {
+    "label": "Washington DOH — Forks Community Hospital listing",
+    "kind": "other",
+    "url": "https://ccwa.doh.wa.gov/search/a0df5f8b-e392-535f-8281-eb84cc9d8c9e"
+   },
+   {
+    "label": "NPS — Visiting tidepools (Hole in the Wall)",
+    "kind": "other",
+    "url": "https://www.nps.gov/olym/planyourvisit/tidepool-activities.htm"
+   },
+   {
+    "label": "NPS — Sol Duc Falls Trail",
+    "kind": "other",
+    "url": "https://www.nps.gov/places/000/sol-duc-falls-trail.htm"
+   },
+   {
+    "label": "NPS — Olympic lodging seasons (Sol Duc Hot Springs Resort)",
+    "kind": "other",
+    "url": "https://www.nps.gov/olym/planyourvisit/lodging.htm"
+   },
+   {
+    "label": "NPS — Spruce Railroad Trail project complete",
+    "kind": "other",
+    "url": "https://www.nps.gov/olym/learn/news/spruce-railroad-trail-project-at-lake-crescent-complete.htm"
+   },
+   {
+    "label": "Wikipedia — Quillayute Airport (1991–2020 normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Quillayute_Airport"
+   },
+   {
+    "label": "Wikipedia — Beaver, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Beaver,_Washington"
+   },
+   {
+    "label": "Wikipedia — Quileute",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Quileute"
+   },
+   {
+    "label": "US Congress — Public Law 112-97 (Quileute tsunami and flood protection, 2012)",
+    "kind": "other",
+    "url": "https://www.govinfo.gov/content/pkg/PLAW-112publ97/html/PLAW-112publ97.htm"
+   },
+   {
+    "label": "Newspapers.com — Port Angeles Daily News page on the 1889 La Push fire and hop picking",
+    "kind": "other",
+    "url": "https://www.newspapers.com/newspage/25628764/"
+   },
+   {
+    "label": "HistoryLink — Northern spotted owl and the Dwyer injunctions",
+    "kind": "other",
+    "url": "https://www.historylink.org/file/5321"
+   },
+   {
+    "label": "WSU HortSense — Apple scab",
+    "kind": "other",
+    "url": "https://hortsense.cahnrs.wsu.edu/fact-sheet/apple-scab/"
+   },
+   {
+    "label": "PNW Plant Disease Handbook — Apple scab (cultivars hard to grow in western Washington)",
+    "kind": "other",
+    "url": "https://pnwhandbooks.org/plantdisease/host-disease/apple-malus-spp-scab"
+   },
+   {
+    "label": "WSU Clallam County Extension — Digging Deeper: Growing Tomatoes",
+    "kind": "other",
+    "url": "https://extension.wsu.edu/clallam/event/digging-deeper-growing-tomatoes"
+   },
+   {
+    "label": "WSU HortSense — Slugs",
+    "kind": "other",
+    "url": "https://hortsense.cahnrs.wsu.edu/fact-sheet/common-insects-mites-slugs/"
+   },
+   {
+    "label": "Extreme Weather Watch — Forks 1 E station records",
+    "kind": "other",
+    "url": "https://www.extremeweatherwatch.com/cities/forks/average-temperature-by-year"
+   },
+   {
+    "label": "Plantmaps — Forks, Washington hardiness zone",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/washington/forks/climate-data"
+   },
+   {
+    "label": "Wikimedia Commons — Hoh Rain Forest Olympic June 2018 002.jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Hoh_Rain_Forest_Olympic_June_2018_002.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025; the datasheet marks it grid-only with station validation pending, so confidence in the exact numbers is low. The grid gives about 2,770 mm a year, between the Quillayute Airport (about 2,570 mm) and Forks 1 E (about 3,050 mm) station normals for 1991–2020; periods and sites differ. The grid cell sits at 96 m against the town’s published 93 m. The orographic explanation is the published one for the range; no study isolates its effect at Forks. The hardiness zone is read from the 2023 USDA state map, where the colour around Forks matches 8b, and the Forks 1 E 1991–2020 mean annual minimum of about −6.8 °C is just inside 8b; a third-party ZIP lookup gives 9a, and the grid’s coldest night of about −6.2 °C would fall in 9a, so the town is close to the line. The soil pH is a nearby series’s published range. Risk levels are editorial.",
   "climateChange": {
-   "outlook2050": "Slightly warmer; slightly drier summers.",
-   "outlook2100": "Summer drought stress on lower-elevation rainforest.",
+   "outlook2050": "EPA reports Washington has warmed about 0.5–1 °C over the past century and expects snowpack to melt three to four weeks earlier by 2050, lowering summer streamflow. The grid record shows no clear change at Forks yet between 1991–2020 and 1996–2025.",
+   "outlook2100": "EPA expects the area burned by forest fires in the Northwest in an average year to more than double by late century, while warmer, more acidic coastal water stresses shellfish and salmon. Glaciers in the Olympics are expected to largely disappear by 2070.",
    "keyShifts": [
     {
-     "variable": "Summer dry-spell length",
-     "direction": "up"
+     "variable": "Olympic glaciers and snowpack",
+     "direction": "down",
+     "note": "Washington snowpack is down about 20% since 1950 (EPA), and Olympic glaciers are expected to largely disappear by 2070."
     },
     {
-     "variable": "Winter warmth",
-     "direction": "up"
+     "variable": "Summer streamflow",
+     "direction": "down",
+     "note": "EPA expects less water in summer streams as snow melts earlier, a concern for salmon and steelhead."
+    },
+    {
+     "variable": "Area burned by forest fire",
+     "direction": "up",
+     "note": "EPA: likely to more than double across the Northwest in an average year by late century."
+    },
+    {
+     "variable": "Coastal ocean acidity",
+     "direction": "up",
+     "note": "EPA: Washington’s coastal waters are more acidic than most of the ocean and growing more so."
+    },
+    {
+     "variable": "Heavy rainstorms",
+     "direction": "mixed",
+     "note": "EPA says warming raises the frequency of heavy rain in many places; no Forks-specific projection was found."
     }
    ],
-   "resilienceNote": "Extraordinary hydrological reservoir; ecosystem climate-resilient."
-  }
- },
- "history": {
-  "why": "Pacific storms hit the Olympic west slope first. Moist marine air is forced up the range and drops extraordinary rain on the Hoh, Bogachiel, and Quillayute drainages before the same air dries in the Sequim rain shadow a short drive east. Cool sea-surface temperatures and persistent onshore flow keep summer from becoming a heat story. Sitka spruce, western hemlock, and moss are the vegetation of that orographic sink, not a decoration applied to a generic coast. Forks sits at the foot of the lift, so the climate is the mountain's windward machine rather than a Seattle average copied westward.",
-  "immersive": "Forks and the Hoh Valley sit at the foot of the Olympics on the Pacific-facing side. Storms hit the west slope first, unleashing their moisture as they climb — producing one of the wettest climates in the contiguous US. Moss drips from every surface; temperatures barely vary from about 2 to 22°C; sunshine is rare and precious. Sitka spruce and western hemlock hold that rain as a dripping interior, especially along the Hoh, where maple and nurse logs stay wet even in July. And yet the same storm system that gives Forks about 400 mm in December gives Sequim, about 95 km east, roughly 60 mm. Fire is less the daily story than windthrow, flood, and a two-lane highway that winter storms can close. Drainage, not drought, is what a garden here has to solve.",
-  "seasons": {
-   "winter": "Rain by the metre — afternoons near 8°C, nights just above freezing, and storm after storm off the Pacific; a single winter can bring well over a metre of rain. Days are short and the light comes filtered through cloud and moss. Snow rarely lasts at the town's low elevation, while the Olympics behind it pile it deep, and the rivers run brown and fast for the winter steelhead.",
-   "summer": "The dry season, by Forks standards — afternoons near 20°C, nights near 10°C, ocean fog in the mornings, and a few weeks in July and August when the moss actually dries out. It still rains now and then, but the rainforest trails are at their most inviting and the sea stacks at Rialto Beach and La Push glow at sunset."
+   "resilienceNote": "Rain falls in every month and the ocean keeps the climate mild, which limits heat and cold; the larger exposure is to floods, slides and the single highway that links the West End to the rest of the state."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Sequim (≈100 km E by road)",
-    "note": "On the dry side of the same mountains, Sequim gets roughly a fifth of Forks's rain and far more summer sun."
+    "id": "wettest-slope",
+    "title": "Where the Pacific meets the Olympic wall",
+    "paragraphs": [
+     "The Olympic Mountains are not especially high, but they stand close to the sea. Mount Olympus reaches an elevation of about 2,430 m only about 56 km from the Pacific, and that steep wall is what makes the western slopes the wettest ground in the contiguous states. About 80% of the precipitation falls in the winter months, when storms come ashore one after another.",
+     "Forks sits on the coastal plain in front of that wall, lower and closer to the sea than the rainforest valleys. The grid record gives it about 2,770 mm a year; the Forks 1 E station’s 1991–2020 normal is about 3,050 mm and the Quillayute Airport normal about 2,570 mm. Up the Hoh valley the park gives about 3,550 mm, and northeast of the range Sequim receives roughly 410 mm.",
+     "Summer is the exception. July averages only about 43 mm in the grid record, just above the 40 mm line that would make the climate a dry-summer one, and the longest dry spell of an average year lasts about 24 days. Because even the driest month stays above that line, the climate stays oceanic rather than Mediterranean, and August is wetter again at about 58 mm."
+    ]
    },
    {
-    "label": "Hoh Rain Forest (≈50 km SE)",
-    "note": "Up the Hoh valley, deeper into the mountain wall, yearly rain climbs past 3,500 mm and the mossed maples drip even in summer."
+    "id": "floods-slides-one-road",
+    "title": "Floods, slides and a single highway",
+    "paragraphs": [
+     "From 10 to 15 November 2021 an atmospheric river dropped about 340 mm of rain on Forks. On 15 November the Bogachiel near La Push reached its highest level on record, flooding shut US 101 and cut off the West End, and Coast Guard helicopters lifted ten people from rising water near Forks. An earlier flood, in January 2009, came from heavy rain on fast-melting snow: the Bogachiel and Calawah reached their second-highest gauge heights on record and the highway to La Push closed.",
+     "The Hoh valley road has its own history. A bomb cyclone in November 2024 weakened the embankment of the Upper Hoh Road, a December flood washed out parts of it, and the only road to the rainforest stayed closed until May 2025, reopening after the state and more than 100 private donors paid for repairs.",
+     "In 2026 the strain moved to US 101 itself. A slide from the December 2025 storm left the highway one lane near Dowans Creek Road south of Forks, and on 14 July the state cut the 1931 Hoh River Bridge to one lane and began emergency repairs to support beams and steel members under its deck. During full closures there is no detour across the Hoh, and the trip between Forks and Hoquiam via Hood Canal takes about four hours."
+    ]
+   },
+   {
+    "id": "fire-in-the-rainforest",
+    "title": "Fire, heat and a wet forest",
+    "paragraphs": [
+     "Rain does not rule out fire. On 20 September 1951 a fire that had flared from an earlier blaze near Camp Creek ran about 29 km within hours, pushed by strong winds (the UW exhibit says under eight hours, the historical marker six). Residents were told to leave, hundreds packed their cars and fled, and several homes, businesses and shops in Forks burned; estimates of the area range from about 12,000 to 15,000 ha.",
+     "In 2015 lightning started the Paradise Fire deep in the Queets valley in late May; it smoldered unseen until 14 June and was not declared out until 18 November, almost six months after the lightning strike. Six years later, on 28 June 2021, the Quillayute Airport station reached 43 °C, 6 °C above its previous record, in a heat wave that set records across the Northwest."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Pacific storms reach the Olympic Peninsula with nothing in their way, and Mount Olympus stands only about 56 km from the ocean. Air forced up that wall gives the western slopes the most precipitation in the contiguous states, about 3,550 mm a year in the Hoh valley. Forks, on the coastal plain in front of the mountains, takes about 2,770 mm in the grid record, most of it from October to March, and the cool ocean keeps both winter and summer mild. The rivers that drain this slope join downstream of town to form the Quillayute. Across the range, in the rain shadow, Sequim gets about 410 mm.",
   "history": [
-   "The Quileute say their first people were made from wolves. In the old story the Transformer, K'wati, came to the mouth of the Quillayute River, found no people there, and changed a pair of wolves into the ancestors of the nation. For thousands of years the Quileute and their Hoh relatives lived along these rivers and beaches, fishing salmon and smelt, hunting seals and the occasional whale from cedar canoes, and gathering camas on the prairie where Forks now stands. In 1889, while many Quileute families were away working the hop harvest inland, a settler who coveted the village site at La Push burned it to the ground. That same year the government finally reserved a single square mile there for them.",
-   "Homesteaders reached Forks Prairie in the 1870s and named the settlement for the river forks that drain the west side of the Olympics. Farming was a losing battle with rain and stumps; logging paid. In the First World War the army sent soldiers into the peninsula's forests to cut Sitka spruce, a light, strong wood prized for building warplanes, and built a railroad to haul it out — finishing the line just after the war ended. Theodore Roosevelt had already protected the high country as a national monument in 1909, partly to save the elk that had been named for him in 1897, and in 1938 his cousin Franklin signed Olympic National Park into law. Forks itself stayed a timber town and proudly called itself the logging capital of the world.",
-   "The listing of the northern spotted owl as a threatened species in 1990 and the end of big federal timber sales hit Forks hard. Then, in 2005, a novelist named Stephenie Meyer set a vampire romance called Twilight in the rainiest town she could find on a map, and gave her werewolves to the Quileute. Tourists arrived by the busload looking for characters who had never existed. The Quileute and Hoh tribes, meanwhile, have spent recent decades moving their villages away from the tsunami zone and fighting to protect the rivers they have fished since K'wati's time. The town remains a long, wet drive from the nearest hospital, airport or big store."
+   "The Quileute have lived at the mouth of the Quillayute River for thousands of years; early sites in their territory date back about 9,000 years. In their oral history the Transformer, Ḳ̓ʷá̱·ti, created the Quileute from wolves. They fished five species of salmon, steelhead and smelt, hunted seals and whales from cedar canoes, and used James Island as a fortified refuge from raiders. To the south the Hoh, who call themselves Chalá·at, kept seven villages along the Hoh River. Quileute leaders signed the Quinault Treaty in January 1856, agreeing to move to the Quinault Reservation, but most stayed in place; a one-square-mile reservation was set aside at La Push in February 1889, and a Hoh reservation followed in 1893.",
+   "Settlers followed the rivers in from the 1860s, and Luther and Esther Ford claimed the first homestead on the prairie in January 1878, adding the area’s first dairy a year later. The post office that opened in 1884 was named Forks, after the nearby river forks. Hop growing gave way to a cooperative creamery, and the town was platted in 1912. A road from Lake Crescent arrived in 1927, replaced by the Olympic Loop Highway, now US 101, in 1931, and Forks incorporated in 1945. Logging boomed from the 1950s to the 1970s, and the town called itself the Logging Capital of the World.",
+   "Environmental rules brought the timber boom down in the 1980s and 1990s, and after the northern spotted owl was listed as threatened in 1990, court rulings in 1991 halted most federal timber sales in its old-growth habitat. Then Stephenie Meyer, looking online for a rainy setting, put her Twilight novels in Forks and gave her werewolves to the Quileute. Yearly visitors rose from about 6,000 to nearly 73,000 by 2010. The tribe received nothing from the books and has worked with the Burke Museum to correct the record, while moving its school to higher ground away from the tsunami zone."
   ],
   "deepTitle": "Wolves and spruce",
   "deep": [
-   "The fire at La Push in September 1889 destroyed some two dozen houses and generations of carved and woven belongings. The settler responsible had filed a claim on the village land, and the burning was meant to drive the Quileute out for good. It failed: families rebuilt on the same beach, and the reservation set aside that year — tiny, wedged between river and ocean — has remained their home. In 2012 Congress transferred more upland to the tribe so that the school and houses could move above the reach of a tsunami.",
-   "The Spruce Production Division was one of the strangest military projects of the First World War. Tens of thousands of soldiers were sent into Northwest logging camps to cut the clear, straight-grained spruce that aircraft frames required, and in the Olympics the army built a railroad around Lake Crescent toward the west-end forests at breakneck speed. The Armistice came before the first trainload of spruce rolled. Part of the old grade is now the Spruce Railroad Trail.",
-   "Forks's logging years left a culture of chainsaws, log trucks and gyppo outfits that still shapes the town's sense of itself, along with memories of a 1951 forest fire that came close enough to send residents fleeing toward the coast. When the spotted owl rules arrived, the conflict was personal: bumper stickers, protests and a long decline in mill jobs. Some forests regrew; much of the land around town is still worked as timber plantations on a short rotation.",
-   "The Twilight boom brought an unlikely revival. Shops sold vampire souvenirs, the chamber of commerce hosted a festival on the fictional heroine's birthday, and fans flew in from around the world. The Quileute Nation used the attention to tell its own story, insisting that the real people of La Push be seen as more than a novelist's werewolves. When the tourists go home, the rain stays — close to three metres of it in an average year."
+   "The same year, while most of the tribe was away picking hops near Puyallup, a settler who had wrongfully claimed the village land at La Push burned all twenty-six houses there. The fire destroyed regalia, hunting gear, baskets and carved masks from before contact, except what collectors had already taken. The Quileute formed a tribal government under the Indian Reorganization Act in 1936, and in 2012 Congress transferred about 318 ha of Olympic National Park land so the school and other buildings could move out of the tsunami zone.",
+   "During the First World War the army’s Spruce Production Division took over Northwest logging to supply Sitka spruce for aircraft, a wood prized for being light, strong and resilient. On the Olympic Peninsula it built a railroad of about 58 km to Port Angeles to carry the region’s spruce. The line was nearly finished when the armistice came in November 1918, no spruce hauled on it was ever milled for warplanes, and Congress later attacked its cost. Part of the grade along Lake Crescent is now the Spruce Railroad Trail.",
+   "Theodore Roosevelt protected the high country as Mount Olympus National Monument in 1909, and Congress and Franklin Roosevelt made it Olympic National Park in 1938, with the Roosevelt elk’s winter range among its stated purposes. The park became a biosphere reserve in 1976 and a World Heritage Site in 1981. Forks remained a timber town on its western edge; along the Hoh, much of the forest between the park boundary and the sea has been logged within the last century.",
+   "The Quileute language is one of only two Chimakuan languages, and the other, Chemakum, is extinct. The last native speaker of Quileute died in 1999. The tribe now teaches it at the Quileute Tribal School with books written by elders, released a language and culture app in 2021, and shares vocabulary and audiobooks with members, an effort that began in 2007."
   ]
  },
  "hero": {
   "file": "Hoh Rain Forest Olympic June 2018 002.jpg",
-  "alt": "Hoh Rain Forest moss and Sitka spruce near Forks"
+  "alt": "Hall of Mosses in the Hoh Rain Forest, Olympic National Park, Washington"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryShort",
+    "claim": "About 2,770 mm of precipitation a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet annual precipitation 2770.3 mm (Daymet 1996–2025).",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 8 °C, nights near 2 °C, Dec–Feb about 1,080 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet winter mean high 8.1 °C, mean low 1.7 °C, precipitation 1079 mm.",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 20 °C, nights near 10 °C, about 190 mm; August highs near 22 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet summer mean high 20.4 °C, low 10.1 °C, 186 mm; August high 21.8 °C.",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Spring afternoons near 13 °C, nights near 4 °C; March about 330 mm, May about 120 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet spring mean high 13.3 °C, low 4.1 °C; March 332.4 mm, May 117.4 mm.",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September afternoons near 20 °C; October about 300 mm, November about 420 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet September high 19.8 °C; October 296.3 mm; November 419.4 mm.",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Snow on the ground on about one day a year; July about 43 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet snowpackDays 1.3; July precipitation 42.9 mm.",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 730 growing degree days and 210 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet growingDegreeDaysBase10C 732; frostFreeDays 210.",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "Longest dry spell about 24 days; about one day above 35 °C a decade; coldest night about −6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet longestDrySpellDays 23.5; daysAbove35C 0.1; coldestNightOfAnAverageYearC −6.2.",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Sequim atlas record about 425 mm with summer afternoons near 20–21 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sequim datasheet annual precipitation 425.6 mm; summer mean high 20.8 °C.",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfb oceanic climate",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Forks,_Washington",
+    "quote": "Forks has an oceanic climate (Cfb) in a temperate rainforest with high rainfall",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Elevation 93 m (305 ft, GNIS 2410520)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Forks,_Washington",
+    "quote": "elevation_ft = 305 … GNIS feature ID 2410520",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "On Forks Prairie just east of the Calawah–Bogachiel confluence",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Forks,_Washington",
+    "quote": "The city lies on Forks Prairie just east of the confluence of the Calawah River with the Bogachiel River.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 3,335 (2020); incorporated 1945; named for river forks forming the Quillayute",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Forks,_Washington",
+    "quote": "The population was 3,335 at the 2020 census. It is named after the forks in the nearby Bogachiel, Calawah, and Sol Duc rivers which join to form the Quillayute River.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Forks station 1991–2020 normal about 3,046 mm; 212 days with measurable precipitation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Forks,_Washington",
+    "quote": "Forks averages 212 days per year with measurable precipitation. (Monthly 1991–2020 normals sum to 119.94 in.)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Forks station record low −16 °C (3 °F)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Forks,_Washington",
+    "quote": "year record low F = 3 (Forks, Washington 1991–2020 normals, extremes 1907–present)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Quillayute Airport 1991–2020 precipitation about 2,574 mm; 110 °F in June",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Quillayute_Airport",
+    "quote": "Quillayute Airport, Washington (1991–2020 normals…) Jun record high F = 110; monthly precipitation sums to 101.32 in.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Quillayute Airport 43 °C on 28 June 2021, 6 °C above prior record",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2021_Western_North_America_heat_wave",
+    "quote": "The Quillayute Airport weather station … reported 110 °F on June 28, exceeding its prior record by 11 °F",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "First homestead January 1878 (Fords), dairy 1879, post office 1884, platted 1912, road 1927, US 101 1931, incorporated 1945",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Forks,_Washington",
+    "quote": "The first homestead on the prairie was claimed in January 1878 by Luther and Esther Ford … first dairy in the area, set up in 1879",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Visitors rose from 6,000 to nearly 73,000 by 2010; Meyer searched Google for rainy settings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Forks,_Washington",
+    "quote": "rose from 6,000 before Twilight to 18,000 in 2008 … and nearly 73,000 by 2010.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Army railroad of about 58 km (36 mi) to Port Angeles, unused after the war",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Forks,_Washington",
+    "quote": "built a 36 mi railroad to Port Angeles to aid in transport; the railroad was not used due to the end of the war.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Winter steelhead on the Hoh, Sol Duc, Bogachiel and Calawah; Quileute Days in July; Forever Twilight festival week of 13 September",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Forks,_Washington",
+    "quote": "Forks is well known for its winter steelhead fishing with the Quillayute river system – the Hoh, Sol Duc, Bogachiel and Calawah rivers.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Clallam Transit routes to Port Angeles, La Push and Neah Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Forks,_Washington",
+    "quote": "Clallam Transit operates local service in Forks … as well as intercity routes to Port Angeles, La Push, and Neah Bay.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Mount Olympus about 2,430 m, 56 km from the Pacific; western slopes wettest in contiguous states",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Olympic_Mountains",
+    "quote": "Mount Olympus, nearly 8,000 ft tall, is a mere 35 mi from the Pacific Ocean, accounting for the high precipitation of the area",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Sequim rain shadow about 410 mm; 80% of precipitation in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Olympic_Mountains",
+    "quote": "receive as little as 16 in of precipitation around the city of Sequim … 80% of precipitation falls during the winter months.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Coastal plain 20–35 km wide",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Olympic_Mountains",
+    "quote": "separated from the Pacific Ocean by the low-lying 20 to 35 km wide Pacific Ocean coastal plain",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Olympic glaciers expected largely gone by 2070",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Olympic_Mountains",
+    "quote": "Due to global warming, glaciers in the Olympics are expected to largely disappear by 2070.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Hoh Rain Forest yearly average about 3,550 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/olym/planyourvisit/visiting-the-hoh.htm",
+    "quote": "contributing to the yearly average of 140 inches (3.55 meters) of precipitation each year",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Hall of Mosses 1.2 km loop; Spruce Nature Trail 1.9 km; visitor center closed January to early March",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/olym/planyourvisit/visiting-the-hoh.htm",
+    "quote": "The Hall of Mosses Trail (.8 miles/ 1.2 km) is an iconic loop … grove of maple trees draped with abundant club moss.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Five Mile Island 8 km; trail ends 30 km out at Blue Glacier moraine",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/olym/planyourvisit/visiting-the-hoh.htm",
+    "quote": "ultimately ends 18.5 miles/ 30 km out at the Blue Glacier moraine … 5 mile Island (5.0 miles/ 8.0 km one way)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Hole-in-the-Wall 2.4 km north of Rialto Beach trailhead; arrive 30 minutes before low tide",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/olym/planyourvisit/tidepool-activities.htm",
+    "quote": "Hole in the Wall is 1.5 miles north of the Rialto Beach Trailhead … arrive … at least 30 minutes before the lowest tide.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Sol Duc Falls 1.3 km, relatively level; resort open late March to autumn",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/000/sol-duc-falls-trail.htm",
+    "quote": "the walk through old-growth forest to cascading Sol Duc Falls is just .8 of a mile (1.3 km) and relatively level.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Sol Duc Hot Springs Resort season late March to autumn",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/olym/planyourvisit/lodging.htm",
+    "quote": "Sol Duc Hot Springs Resort Season: March 20, 2026 – November 1, 2026",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Sitka spruce and western hemlock dominant, with Douglas-fir, red cedar, bigleaf maple, red alder",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hoh_Rainforest",
+    "quote": "The dominant species in the rainforest are Sitka spruce and western hemlock … western red cedar, bigleaf maple, red alder … are also found",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Nov 2024 bomb cyclone weakened Upper Hoh Road; Dec washout; reopened May 2025 with state and 100+ donors",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hoh_Rainforest",
+    "quote": "The embankment … had been weakened by a major bomb cyclone a month earlier … reopened to traffic on May 8",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Paradise Fire: lightning late May 2015, found 14 June, out 18 November, Queets Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/olym/learn/management/olympic-fires-2015-2019.htm",
+    "quote": "caused by a lightning strike in late May 2015 but smoldered undetected until June 14. It was declared out on November 18.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Smoke in the park from fires in the Canadian interior and eastern Washington",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/olym/learn/management/olympic-fires-2015-2019.htm",
+    "quote": "Smoke may be evident in areas of the park due to some major fires burning in the Canadian interior and a few in eastern Washington.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Washington warmed 1–2 °F; snowpack down 20% since 1950; melt 3–4 weeks earlier by 2050; burned area to more than double",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+    "quote": "winters have reduced average snowpack in Washington by 20 percent since 1950 … by 2050, it is likely to melt three to four weeks earlier.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Sites 9,000 years old; created from wolves by Ḳ̓ʷá̱·ti; James Island refuge; five salmon species",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Quileute",
+    "quote": "the Quileutes were created from wolves by the Qwaeti the Transformer, known as Ḳ̓ʷá̱·ti",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Quileute signed Quinault Treaty January 1856; reservation at La Push February 1889",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Quileute",
+    "quote": "signed on January 25, 1856 by three Quileute men … On February 22, 1889, the Quileute Indian Reservation was created via executive order",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Settler burned all 26 houses at La Push in 1889; tribe formed 1936 under IRA",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Quileute",
+    "quote": "a settler who had wrongfully claimed the land at La Push burned down all twenty-six houses there",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Quileute one of two Chimakuan languages; last speaker 1999; app 2021; project from 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Quileute",
+    "quote": "In 1999, the last native speaker of the Quileute language died … released a language and culture app in 2021",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Tribe received no compensation from Twilight; Burke Museum collaboration",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Quileute",
+    "quote": "The Quileute Tribe received no compensation from Twilight … The Burke Museum created a website in collaboration with the Quileute Tribe",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "La Push at the mouth of the Quillayute; relocation began 2017; school moved 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Push,_Washington",
+    "quote": "Work began in 2017 to relocate the village to higher ground … The first building that was moved was the K-12 school.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Hoh reservation at mouth of Hoh River, executive order 1893, halfway between Forks and Queets; seven settlements",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hoh_people",
+    "quote": "The Hoh Indian Reservation was established on September 11, 1893, by an executive order signed by President Grover Cleveland.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Beaver on US 101 by Lake Pleasant, 126 m, county park and boat launch",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beaver,_Washington",
+    "quote": "Beaver is 413 ft above sea level. A county park with a playground and boat launching facilities is located on Lake Pleasant.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Spruce valued for lightness, strength, resiliency; Congress critical of $4 million unfinished Olympic railroad",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spruce_Production_Division",
+    "quote": "Congress was particularly critical of the $4 million spent on an unfinished railroad located in the Olympic Peninsula of Washington.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Railroad almost complete in fall 1918; no spruce processed for biplanes; trail follows grade",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/olym/learn/news/spruce-railroad-trail-project-at-lake-crescent-complete.htm",
+    "quote": "The railroad was almost complete in the fall of 1918 … no Sitka spruce were ever processed at the local mills for biplanes.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Monument 1909; park 1938 with elk winter range purpose; biosphere reserve 1976; World Heritage 1981",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Olympic_National_Park",
+    "quote": "designated the park as Mount Olympus National Monument on March 2, 1909 … in 1981 as a World Heritage Site.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Forks 13.37 in (about 340 mm) from 10 to 15 November 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.foxweather.com/weather-news/atmospheric-river-leaves-record-flooding-175000-in-dark-in-western-washington",
+    "quote": "some spots reported over a foot of rain from Nov. 10-15, including Bow (15.45\"), Forks (13.37\")",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Bogachiel near La Push set all-time record level in November 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.accuweather.com/en/winter-weather/pineapple-express-pummels-northwest-british-columbia/1047699",
+    "quote": "the Bogachiel River near La Push reached its all-time record high level Monday at 44.93 feet",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "January 2009: Bogachiel and Calawah second-highest gauge heights; SR 110 closed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.peninsuladailynews.com/news/west-end-melt-off-becomes-floods-that-close-roads-cut-off-residents",
+    "quote": "the Bogachiel and Calawah rivers crested with their second-highest gauge heights on record",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Great Forks Fire 20 September 1951 ran 18 mi (29 km); 30,275–38,000 acres; homes destroyed; town evacuated",
+    "verdict": "supported",
+    "sourceUrl": "https://www.peninsuladailynews.com/news/on-60th-anniversary-today-great-forks-fire-still-sparks-legend-for-valiant-efforts",
+    "quote": "Hundreds wisely stuffed their cars with belongings and fled.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Hoh River Bridge built 1931, one lane from 14 July 2026; no detour; Forks–Hoquiam via Hood Canal four hours",
+    "verdict": "supported",
+    "sourceUrl": "https://wsdot.wa.gov/about/news/2026/long-weekend-and-overnight-closures-horizon-us-101-hoh-river-bridge-south-forks",
+    "quote": "there is no alternative route or detour available across the Hoh River … US 101 along Hood Canal – a four-hour trip",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "December 2025 slide at milepost 184.25 near Dowans Creek Road; one lane",
+    "verdict": "supported",
+    "sourceUrl": "https://wsdot.wa.gov/about/news/2026/nighttime-full-closures-us-101-south-forks-slide-repair-begin-thursday-feb-19",
+    "quote": "a landslide at milepost 184.25 near Dowans Creek Road damaged the existing road and embankment",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "25-bed critical access hospital with 24/7 emergency room",
+    "verdict": "supported",
+    "sourceUrl": "https://ccwa.doh.wa.gov/search/a0df5f8b-e392-535f-8281-eb84cc9d8c9e",
+    "quote": "25-bed Licensed Critical Access Hospital, a 20-bed Skilled Nursing Unit, a 24/7 Emergency Room",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "2012 law transferred 785 acres (about 318 ha) of park land for move to higher ground",
+    "verdict": "supported",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/PLAW-112publ97/html/PLAW-112publ97.htm",
+    "quote": "PUBLIC LAW 112–97—FEB. 27, 2012 … to provide the Quileute Indian Tribe Tsunami and Flood Protection",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "1889 fire while tribe was away picking hops near Puyallup",
+    "verdict": "supported",
+    "sourceUrl": "https://www.newspapers.com/newspage/25628764/",
+    "quote": "nearly the entire tribe of Quileutes went to the Puyallup area to pick hops",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Owl listed 1990; Dwyer rulings shut down most timber sales in old-growth habitat",
+    "verdict": "supported",
+    "sourceUrl": "https://www.historylink.org/file/5321",
+    "quote": "Dwyer … temporarily shut down most timber sales in old-growth habitat",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.phRange",
+    "claim": "Calawah series reaction 4.5 to 5.5; silt loam and silty clay loam on terraces",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CALAWAH.html",
+    "quote": "Fine-earth texture--silt loam, silty clay loam; Reaction--4.5 to 5.5",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "WSU recommends scab-resistant Akane, Chehalis, Liberty, Prima",
+    "verdict": "supported",
+    "sourceUrl": "https://hortsense.cahnrs.wsu.edu/fact-sheet/apple-scab/",
+    "quote": "Plant scab-resistant varieties … Akane, Chehalis, Liberty, Paulared, Prima, and Tydeman Red",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Red Delicious, Gala, Granny Smith not easily grown due to scab in western Washington",
+    "verdict": "supported",
+    "sourceUrl": "https://pnwhandbooks.org/plantdisease/host-disease/apple-malus-spp-scab",
+    "quote": "Red Delicious … Granny Smith, Gala … not easily grown due to scab in western Washington, Oregon, or coastal British Columbia",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Clallam County Master Gardeners teach tomatoes for a short, cool season",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.wsu.edu/clallam/event/digging-deeper-growing-tomatoes",
+    "quote": "tips on growing tomatoes successfully in our short, cool growing season",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA zone 8b at Forks (map colour); station mean annual extreme minimum 19.8 °F",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Washington: Average Annual Extreme Minimum Temperature 1991–2020; legend 8b 15 to 20 °F",
+    "via": "page"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Forks station mean annual extreme minimum 19.8 °F (about −6.8 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Forks,_Washington",
+    "quote": "year avg record low F = 19.8 (Forks, Washington 1991–2020 normals)",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file describes Hall of Mosses, Hoh Rain Forest; CC BY-SA 4.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoh_Rain_Forest_Olympic_June_2018_002.jpg",
+    "quote": "Hall of Mosses, Hoh Rain Forest, Olympic National Park, Washington. … Creative Commons Attribution-Share Alike 4.0 International",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "with measurable rain on about 212 days",
+    "now": "with measurable precipitation on about 212 days",
+    "why": "Wikipedia gives 212 days with measurable precipitation, not rain alone."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "which join just below town as the Quillayute",
+    "now": "which join downstream of town to form the Quillayute",
+    "why": "The Calawah meets the Bogachiel just west of town, but the Quillayute itself forms farther downstream; Wikipedia says only that the rivers join to form it."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "one highway, frequent flood and slide closures, and services an hour or more apart.",
+    "now": "one highway link to the rest of the state, frequent flood and slide closures, and specialist services far away.",
+    "why": "“Services an hour or more apart” had no source; no agency drive time was found."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Silt loams and silty clay loams on terraces of loess, marine deposits and glacial outwash",
+    "now": "Silt loams and silty clay loams on coastal-plain and till-plain terraces",
+    "why": "The Calawah series description gives silt loam and silty clay loam on coastal and till plains with terraces; loess is not named as its parent material (that is the Quillayute series)."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The pH range is the published one for the Calawah series, a very deep, well-drained soil on coastal and till-plain terraces whose type location is in Olympic National Park in Clallam County; that it underlies Forks itself is an editor’s estimate, not confirmed by a soil survey of the town. Strongly acid soils like these usually need lime every few years for vegetables.",
+    "now": "The pH range is the published one for the Calawah series, a very deep, well-drained silt loam on coastal-plain and till-plain terraces whose type location is in Olympic National Park in Clallam County; that it underlies Forks itself is an editor’s estimate, not confirmed by a soil survey of the town, and the high water-holding rating is an editor’s estimate for a deep silt loam. Soils this acid are worth testing before liming for vegetables.",
+    "why": "Removed the unsourced “lime every few years” and loess wording; marked water holding as an estimate."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Slug damage is worst in cool, moist weather, and acid soils usually need lime.",
+    "now": "Slugs are common garden pests in western Washington, and the acid soils are worth testing before liming.",
+    "why": "WSU HortSense says slugs are common pests in western Washington; no source was found for the weather claim or a liming schedule."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The Great Forks Fire of 20 September 1951 ran about 29 km in under eight hours and destroyed several homes and businesses in town; in 2015 the lightning-caused Paradise Fire burned in the Queets valley rainforest from June until it was declared out on 18 November.",
+    "now": "The Great Forks Fire of 20 September 1951 ran about 29 km within hours and destroyed several homes and businesses in town; in 2015 the lightning-caused Paradise Fire smoldered in the Queets valley from late May, was found on 14 June and was declared out on 18 November.",
+    "why": "Sources disagree on the 1951 fire’s run time (under eight hours in the UW exhibit, six hours on the historical marker); NPS dates the Paradise Fire’s start to late May, not June."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "From 10 to 15 November 2021 Forks recorded about 340 mm of rain; the Bogachiel and Calawah rivers crested at their second-highest gauge heights on record and the highway to La Push closed.",
+    "now": "From 10 to 15 November 2021 Forks recorded about 340 mm of rain; on 15 November the Bogachiel near La Push reached its highest level on record, flooding closed US 101 and cut off the West End, and the Coast Guard lifted ten people from floodwater near Forks.",
+    "why": "The “second-highest gauge heights” and SR 110 closure come from a January 2009 Peninsula Daily News story, not November 2021; in 2021 the Bogachiel near La Push set its all-time record."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "The town stands inland at an elevation of 93 m, but at La Push the Quileute Tribe moved its school out of the tsunami zone in 2022, on park land Congress transferred in 2012.",
+    "now": "The town stands inland at an elevation of 93 m, but at La Push the Quileute Tribe moved its school to higher ground outside the tsunami zone in 2022, after Congress transferred about 318 ha of park land in 2012 to make the move possible.",
+    "why": "The sources say the school moved elsewhere on the reservation and that the 2012 land was for the move to higher ground; they do not say the school stands on the transferred land."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Forks has a 25-bed critical access hospital with a 24-hour emergency room; Olympic Medical Center in Port Angeles is about an hour’s drive, and weather and road closures can lengthen it. US 101 links the town to the rest of the state: in 2026 the 1931 Hoh River Bridge south of town was cut to one lane, and with no detour across the river the trip between Forks and Hoquiam via Hood Canal takes about four hours. Clallam Transit buses run to Port Angeles, La Push and Neah Bay.",
+    "now": "Forks has a 25-bed critical access hospital with a 24-hour emergency room; Olympic Medical Center, the level III trauma center in Port Angeles, is about 73 km east-northeast, and weather and road closures can lengthen the drive. US 101 links the town to the rest of the state: in July 2026 the 1931 Hoh River Bridge south of town was cut to one lane, and during full closures there is no detour across the river, so the trip between Forks and Hoquiam via Hood Canal takes about four hours. Clallam Transit buses run to Port Angeles, La Push and Neah Bay.",
+    "why": "“About an hour’s drive” to Port Angeles was not found in any agency source; replaced with straight-line distance and bearing. The four-hour Hood Canal trip applies during closures."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "quick access to specialist medicine or an airport",
+    "now": "quick access to specialist medicine or a commercial airport",
+    "why": "Forks has a municipal airport (Wikipedia); the point is the lack of airline service."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "farther up a glacier-fed valley toward Mount Olympus",
+    "now": "farther up a glacier-carved valley toward Mount Olympus",
+    "why": "Wikipedia (Olympic Mountains) describes the Hoh valley as U-shaped, carved by alpine glaciers; “glacier-fed” was not checked."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "a grove of bigleaf maples draped in club moss",
+    "now": "a grove of maples draped in club moss",
+    "why": "NPS says “a grove of maple trees draped with abundant club moss”."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "the sea stacks and tide pools of Rialto Beach and La Push",
+    "now": "the tide pools and sea arch at Rialto Beach",
+    "why": "NPS names the Hole-in-the-Wall tide pools at Rialto Beach; sea stacks at La Push were not checked."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "who can live with an hour’s drive to Port Angeles",
+    "now": "who can live with Port Angeles, the nearest larger city, being about 73 km east-northeast",
+    "why": "No agency drive time was found; straight-line distance and bearing substituted."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "Because rain still falls in every month, the climate stays oceanic rather than Mediterranean, even in a dry August.",
+    "now": "Because even the driest month stays above that line, the climate stays oceanic rather than Mediterranean, and August is wetter again at about 58 mm.",
+    "why": "Rain in every month is not the Köppen test; the driest-month threshold is. August is not the dry month on the sheet (58 mm against July’s 43 mm)."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "From 10 to 15 November 2021 an atmospheric river dropped about 340 mm of rain on Forks. The Bogachiel and Calawah crested at their second-highest gauge heights on record, the highway to La Push closed where the Bogachiel ran over it, and US 101 needed an emergency contract to repair the hillside south of town.",
+    "now": "From 10 to 15 November 2021 an atmospheric river dropped about 340 mm of rain on Forks. On 15 November the Bogachiel near La Push reached its highest level on record, flooding shut US 101 and cut off the West End, and Coast Guard helicopters lifted ten people from rising water near Forks. An earlier flood, in January 2009, came from heavy rain on fast-melting snow: the Bogachiel and Calawah reached their second-highest gauge heights on record and the highway to La Push closed.",
+    "why": "The second-highest crests and the La Push highway closure belong to the January 2009 flood (Peninsula Daily News), not November 2021; the “emergency contract to repair the hillside” was not found for 2021 and was removed."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "in July the state cut the 1931 Hoh River Bridge to one lane after engineers found it needed extensive repairs",
+    "now": "on 14 July the state cut the 1931 Hoh River Bridge to one lane and began emergency repairs to support beams and steel members under its deck",
+    "why": "WSDOT describes repairs to support beams and steel members, not unspecified extensive repairs."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "During full closures there is no way across the Hoh",
+    "now": "During full closures there is no detour across the Hoh",
+    "why": "WSDOT wording: no alternative route or detour across the Hoh River."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "ran about 29 km in under eight hours, pushed by strong winds",
+    "now": "ran about 29 km within hours, pushed by strong winds (the UW exhibit says under eight hours, the historical marker six)",
+    "why": "Sources disagree on the run time."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "hundreds fled with what they could carry",
+    "now": "hundreds packed their cars and fled",
+    "why": "Peninsula Daily News: hundreds stuffed their cars with belongings and fled."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "and was not declared out until 18 November, after burning through old-growth rainforest and deep duff.",
+    "now": "and was not declared out until 18 November, almost six months after the lightning strike.",
+    "why": "The NPS page gives the dates and the Queets Valley location but says nothing about old-growth or duff."
+   },
+   {
+    "field": "history.why",
+    "was": "Pacific storms reach the Olympic Peninsula with nothing in their way, and Mount Olympus stands only about 56 km from the ocean. Air forced up that wall gives the western slopes the most precipitation in the contiguous states, about 3,550 mm a year in the Hoh valley. Forks, on the coastal plain in front of the mountains, takes about 2,770 mm in the grid record, most of it from October to March, and the cool ocean keeps both winter and summer mild. The rivers that drain this slope meet below town as the Quillayute. Across the range, in the rain shadow, Sequim gets about 410 mm.",
+    "now": "Pacific storms reach the Olympic Peninsula with nothing in their way, and Mount Olympus stands only about 56 km from the ocean. Air forced up that wall gives the western slopes the most precipitation in the contiguous states, about 3,550 mm a year in the Hoh valley. Forks, on the coastal plain in front of the mountains, takes about 2,770 mm in the grid record, most of it from October to March, and the cool ocean keeps both winter and summer mild. The rivers that drain this slope join downstream of town to form the Quillayute. Across the range, in the rain shadow, Sequim gets about 410 mm.",
+    "why": "The Quillayute forms downstream of town, not just below it."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "The Quileute were party to the Quinault Treaty of 1855 but most stayed in place",
+    "now": "Quileute leaders signed the Quinault Treaty in January 1856, agreeing to move to the Quinault Reservation, but most stayed in place",
+    "why": "Wikipedia (Quileute) dates the Quileute signatures to 25 January 1856."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "court rulings shut down almost all timber sales in old-growth habitat",
+    "now": "court rulings in 1991 halted most federal timber sales in its old-growth habitat",
+    "why": "Judge Dwyer’s 1991 injunction halted most federal sales; “almost all” and the timing were overstated."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "Later in 1889, while many families were away picking hops near Puyallup,",
+    "now": "The same year, while most of the tribe was away picking hops near Puyallup,",
+    "why": "Wikipedia says “the same year”; a Port Angeles newspaper says nearly the entire tribe had gone to pick hops."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "The Quileute rebuilt on the same beach, formed a tribal government",
+    "now": "The Quileute formed a tribal government",
+    "why": "No source found for rebuilding on the same beach."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "transferred 785 acres (about 318 ha) of park and riverside land so the school",
+    "now": "transferred about 318 ha of Olympic National Park land so the school",
+    "why": "Public Law 112-97 transfers park land; “riverside” was not in the source; acres removed per the metric rule."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "Forks remained a timber town on its western edge, with much of the forest between the park boundary and the sea logged within the last century.",
+    "now": "Forks remained a timber town on its western edge; along the Hoh, much of the forest between the park boundary and the sea has been logged within the last century.",
+    "why": "Wikipedia (Hoh Rainforest) makes the logging statement about the Hoh River corridor only."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Forks sits on the 8b/9a line",
+    "now": "colour around Forks matches 8b; station just inside 8b; ZIP lookup gives 9a",
+    "why": "The state map’s colour at Forks matches the 8b legend, not a boundary; the 9a evidence is noted."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "US 101 needed an emergency contract to repair the hillside south of town after the November 2021 flood",
+    "why": "The cited Peninsula Daily News story is from January 2009; no 2021 source was checked."
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "The Quileute rebuilt on the same beach after the 1889 fire",
+    "why": "No source found."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "The Paradise Fire burned through old-growth rainforest and deep duff",
+    "why": "The NPS page gives dates and location only."
+   },
+   {
+    "field": "place.soil.notes / growability.homeGarden",
+    "claim": "Acid soils usually need lime every few years",
+    "why": "No source found for a liming schedule."
+   },
+   {
+    "field": "place.liveSignals.note / experience.residentFit",
+    "claim": "Olympic Medical Center in Port Angeles is about an hour’s drive",
+    "why": "No agency drive time found; replaced by straight-line distance."
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Soils formed in loess",
+    "why": "The Calawah series description does not name loess."
+   }
+  ]
  }
 }

@@ -224,9 +224,38 @@ for (const p of PLACES) {
   }
 }
 
+// Bare "N degrees" (no °C/°F) never converts: a Fahrenheit reader sees a Celsius difference as if it
+// were Fahrenheit ("11 degrees below" when the gap is about 20 °F). Write differences as "about 7 °C
+// higher/below/warmer …" so the delta conversion applies, and keep temperatures out of section titles,
+// which are shown as written (round 22, Codex review of Felton).
+let bareDegrees = 0;
+{
+  const { readdirSync, readFileSync } = await import("node:fs");
+  const BARE = /\b(\d+(?:\.\d+)?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty)[ -]degrees?\b(?!\s*(?:C\b|F\b|Celsius|Fahrenheit|of\s+latitude|(?:farther|further)\s+(?:north|south)|north|south|east|west))/i;
+  const walk = (o: unknown, path: string, out: Array<[string, string]>): void => {
+    if (typeof o === "string") { out.push([path, o]); return; }
+    if (Array.isArray(o)) { o.forEach((v, i) => walk(v, `${path}[${i}]`, out)); return; }
+    if (o && typeof o === "object") {
+      for (const [k, v] of Object.entries(o)) {
+        if (k === "verification" || k === "draftSources" || k === "id") continue;
+        walk(v, `${path}.${k}`, out);
+      }
+    }
+  };
+  for (const file of readdirSync("data/corpus/places").filter(f => f.endsWith(".json"))) {
+    const strings: Array<[string, string]> = [];
+    walk(JSON.parse(readFileSync(`data/corpus/places/${file}`, "utf8")), file.replace(/\.json$/, ""), strings);
+    for (const [where, text] of strings) {
+      const m = BARE.exec(text);
+      if (m) { bareDegrees++; console.log(`BARE-DEGREES ${where}: …${text.slice(Math.max(0, m.index - 60), m.index + 50)}…`); }
+    }
+  }
+}
+
 console.log(
   `\nF-mode: ${leaks === 0 ? "OK" : "FAIL"} ${leaks} leak${leaks === 1 ? "" : "s"} · ` +
     `imperial-distance: ${metricLeaks === 0 ? "OK" : "FAIL"} ${metricLeaks} leak${metricLeaks === 1 ? "" : "s"} · ` +
-    `C-mode: ${mismatches === 0 ? "OK" : "FAIL"} ${mismatches} mismatch${mismatches === 1 ? "" : "es"}`,
+    `C-mode: ${mismatches === 0 ? "OK" : "FAIL"} ${mismatches} mismatch${mismatches === 1 ? "" : "es"} · ` +
+    `bare-degrees: ${bareDegrees === 0 ? "OK" : "FAIL"} ${bareDegrees}`,
 );
-process.exit(leaks > 0 || metricLeaks > 0 || mismatches > 0 ? 1 : 0);
+process.exit(leaks > 0 || metricLeaks > 0 || mismatches > 0 || bareDegrees > 0 ? 1 : 0);

@@ -1,0 +1,336 @@
+{
+ "results": [
+  {
+   "place": "grand-marais-mi",
+   "field": "place.reliefContext",
+   "claim": "Shallow harbour; Grand Marais means great marsh",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Grand Marais, Michigan): elevation 600 ft (183 m); the name (French 'great marsh') refers to the 'large, shallow harbor'. NPS Grand Sable Dunes page: Grand Sable Banks 300 ft (91 m) above Lake Superior; secondary sources give the 35-degree slope. Text matches (it does not actually mention the 'great marsh' etymology in the summary).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Michigan",
+   "fix": ""
+  },
+  {
+   "place": "grand-marais-mi",
+   "field": "place.thingsToDo",
+   "claim": "Au Sable: 12 mi (19 km) by road, 1.5 mi (2.4 km) walk, 86 ft tower, shipwreck remains, fee tours",
+   "verdict": "wrong",
+   "evidence": "NPS Au Sable page (updated 19 Aug 2026): Hurricane River Campground 12 mi (19 km) west of Grand Marais; 1.5 mi (2.4 km) walk one way; shipwreck remains on the beach; NPS places page gives tower height 86 ft (26 m), built 1873-74. But NPS says 'Free Guided Climbs... Climbs are free, but spots on each tour are limited... first-come, first served' (7 Jun-15 Oct 2026). The text's 'summer tours charge a fee' is false.",
+   "sourceUrl": "https://www.nps.gov/piro/planyourvisit/au-sable.htm",
+   "fix": "Drive about 19 km by road to the Hurricane River Campground, then walk 2.4 km each way past shipwreck remains on the beach; the 1874 tower is about 26 m high, and free ranger-led climbs run in summer, first come, first served."
+  },
+  {
+   "place": "grand-marais-mi",
+   "field": "place.growability.growsWell",
+   "claim": "Fall vegetables planted July through early August",
+   "verdict": "correct",
+   "evidence": "MSU Extension Upper Peninsula gardening calendar (seen via search, canr.msu.edu blocked): most fall vegetables can be planted from July through early August in the UP; MSU bulletin E3172: most fall crops planted at the end of July or early August.",
+   "sourceUrl": "https://www.canr.msu.edu/resources/upper-peninsula-michigan-gardening-calendar",
+   "fix": ""
+  },
+  {
+   "place": "grand-marais-mi",
+   "field": "profile.deepSections[perched-dunes]",
+   "claim": "Kame terrace; high and dry about 9,500 years ago; Nipissing about 12 m higher",
+   "verdict": "correct",
+   "evidence": "NPS Grand Sable Dunes: Banks 'may have originated as a glaciofluvial kame terrace'; area left 'high and dry' about 9,500 years ago; between 6,000 and 4,000 years ago rebound, lake rose to Lake Nipissing 'about 40 feet [12 m] higher than present'; NW winds built dunes; paleosols and 'ghost forests'; RNA designated 1994, 2.8 sq mi (7.3 km2); never inhabited, mined or logged; Pitcher's thistle, grape ferns, orchids; deer winter in jack pine patches. Dune summits 275 ft (85 m) per MSU geography page via search.",
+   "sourceUrl": "https://www.nps.gov/piro/learn/nature/grand-sable-dunes.htm",
+   "fix": ""
+  },
+  {
+   "place": "grand-marais-mi",
+   "field": "profile.climateChange",
+   "claim": "Ice cover down 63%; snow-cover season shorter; snowfall up; lakes warm 3–7 °F in 70 years; boreal trees decline",
+   "verdict": "wrong",
+   "evidence": "EPA 'What Climate Change Means for Michigan' (EPA 430-F-16-024) confirms: Great Lakes winter ice down 63% since early 1970s; warmer temps likely to shorten snow-cover season; annual snowfall has increased in much of the region; lakes likely to warm another 3-7 F (1.7-3.9 C) in 70 years; paper birch, aspen, balsam fir, black spruce may decline in the UP; four wettest days +35% in the Midwest; Great Lakes water-level impact 'not yet known'. Wikipedia (Lake Superior) supports 95% ice in 2019 and more lake-effect snow in the UP. One detail is off: the University of Minnesota Duluth study (Austin & Colman 2007, GRL) found summer surface water warmed about 2.5 C over 1979-2006, not 1979-2007 (Wikipedia repeats 2007).",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf",
+   "fix": "A University of Minnesota Duluth study found summer surface water warmed about 2.5 °C between 1979 and 2006, faster than the surrounding air."
+  },
+  {
+   "place": "grand-marais-mi",
+   "field": "history.deep[0]",
+   "claim": "Au Sable reef 6 ft below surface, nearly 1 mi out; Lady Elgin 1859; fog from cold air and warm dunes",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Au Sable Light): reef 'only 6 feet (1.8 m) below the surface and extends nearly 1 mile (1.6 km)'; Lady Elgin stranded there in 1859; 'Thick fogs resulted from the mix of frigid lake air and warmth from the sand dunes'. NPS places page: tower 86 ft (26 m), staffed 84 years until 1958, automated 1958; NPS/Lighthouse Friends: first lit 19 Aug 1874. Computed distance from the place point to the light (46.6725 N, 86.1395 W) is 12.5 km due west.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Au_Sable_Light",
+   "fix": ""
+  },
+  {
+   "place": "apalachicola-fl",
+   "field": "hero",
+   "claim": "Public-domain photo; description “A street in Apalachicola showing the Dixie Theatre”, dated 27 July 2008",
+   "verdict": "correct",
+   "evidence": "Wikimedia Commons File:Apalachicolastreet1.jpg: description 'A street in Apalachicola showing the Dixie Theatre, Apalachicola, Florida, USA'; taken 27 July 2008 (EXIF 14:13, 27 July 2008); released into the public domain by the author (PD-self). Alt text matches.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apalachicolastreet1.jpg",
+   "fix": ""
+  },
+  {
+   "place": "apalachicola-fl",
+   "field": "place.thingsToDo[St. Vincent National Wildlife Refuge]",
+   "claim": "12,300-acre (about 5,000 ha) island reached only by boat; no facilities or water; sambar deer; red wolves breed; closed during hunts and burns",
+   "verdict": "correct",
+   "evidence": "USFWS St. Vincent NWR: 'a 12,300 acre [4,980 ha] undeveloped... barrier island accessible only by boat'; 'no facilities or potable drinking water'; open sunrise to sunset; 'open every day except during hunts or prescribed burns'; Wikipedia: sambar deer introduced, red wolves bred on the island since 1990 (endangered).",
+   "sourceUrl": "https://www.fws.gov/refuge/st-vincent",
+   "fix": ""
+  },
+  {
+   "place": "apalachicola-fl",
+   "field": "place.whyDistinct",
+   "claim": "Tallahassee 1991–2020: January mean minimum 4.7°C, July mean maximum 33.4°C, coldest night of a typical year −6.6°C, 34.6 freezing nights",
+   "verdict": "correct",
+   "evidence": "NCEI 1991-2020 normals: Apalachicola AP (USW00012832) Jan mean min 44.4 F = 6.9 C; Tallahassee (USW00093805) Jan mean min 40.5 F = 4.7 C (July max 92.1 F = 33.4 C). Mean annual lowest minimum computed from GHCN-Daily 1991-2020: Tallahassee -6.5 C, Apalachicola -3.5 C (20 complete years), matching about -6.6 and -3.6. Wikipedia: Apalachicola Bay system about 208 sq mi (540 km2). Computed Apalachicola to Tallahassee 104.5 km, bearing 40 deg (NE).",
+   "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00093805.csv",
+   "fix": ""
+  },
+  {
+   "place": "apalachicola-fl",
+   "field": "place.summaryImmersive",
+   "claim": "Bay system about 540 km² closed off by St. Vincent, Cape St. George, St. George and Dog islands",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Apalachicola Bay): system covers 'about 208 square miles (540 km2)'; 'Four islands, St. Vincent Island to the west, Cape St. George Island and St. George Island to the south, and Dog Island to the east, separate the system from the Gulf'. NPR/AP (Oct 2018): Hurricane Michael's surge flooded Apalachicola's small downtown and waterfront businesses.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Apalachicola_Bay",
+   "fix": ""
+  },
+  {
+   "place": "apalachicola-fl",
+   "field": "place.settlementsWithinZone[1]",
+   "claim": "Eastpoint 2,614 (2020)",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Eastpoint, Florida): 2020 census population 2,614; 24 June 2018 fire burned about 1,000 acres and 36 families lost their homes. Eastpoint lies at the east end of the John Gorrie Bridge and the start of the bridge to St. George Island.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Eastpoint,_Florida",
+   "fix": ""
+  },
+  {
+   "place": "apalachicola-fl",
+   "field": "profile.deepSections[1]",
+   "claim": "FWC suspended wild oyster harvest from 1 August 2020 through 2025",
+   "verdict": "correct",
+   "evidence": "FWC (via search; myfwc.com blocked): wild oyster harvest in Apalachicola Bay suspended from 1 Aug 2020 through 2025; bay reopened for recreational and commercial harvest 1 Jan-28 Feb 2026; commercial harvest requires an Apalachicola Bay (AB) endorsement. Florida v. Georgia remanded 2018, dismissed 1 April 2021.",
+   "sourceUrl": "https://myfwc.com/news/all-news/oyster-1231/",
+   "fix": ""
+  },
+  {
+   "place": "santa-cruz-felton-ca",
+   "field": "history.deep[1]",
+   "claim": "Roaring Camp began in 1963 on the Big Trees Ranch from the Felton depot; took over the line to Santa Cruz in 1985",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Roaring Camp & Big Trees Narrow Gauge Railroad): operations began 1963 under F. Norman Clark on a lease of the Big Trees Ranch; Dixiana found abandoned near an Appalachian coal mine in 1958; 1976 fire (alleged arson) destroyed the two trestles of the corkscrew loop at Spring Canyon; within six months a switchback of about 10.5% grade. Wikipedia (Santa Cruz, Big Trees and Pacific Railway): Roaring Camp's standard-gauge line to Santa Cruz started 1985.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Roaring_Camp_%26_Big_Trees_Narrow_Gauge_Railroad",
+   "fix": ""
+  },
+  {
+   "place": "santa-cruz-felton-ca",
+   "field": "history.history[2]",
+   "claim": "1875 flume from Boulder Creek to Felton; rail line to the Santa Cruz wharf",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Felton, California): in 1875 Felton became the southern terminus of the San Lorenzo Valley flume from Boulder Creek and the northern terminus of the Santa Cruz and Felton Railroad, a new line carrying logs to the Santa Cruz wharf. Wikipedia (Henry Cowell Redwoods SP): I.X.L. Lime Company on Fall Creek established 1874, later acquired by Henry Cowell; redwood and lime used in San Francisco buildings; county purchase 1930; park created 15 Aug 1954. Roaring Camp article: Welch bought the grove in 1867 to save it.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Felton,_California",
+   "fix": ""
+  },
+  {
+   "place": "santa-cruz-felton-ca",
+   "field": "place.risks.storm.note",
+   "claim": "Tree damage in Ben Lomond; gusts over 100 mph (about 160 km/h), 26 Dec 2022–17 Jan 2023",
+   "verdict": "correct",
+   "evidence": "NWS San Francisco Bay Area, 'Atmospheric Rivers - December 26, 2022 - January 17, 2023': hazards included 'wind gusts over 100 mph'; storm-report table lists '101 mph gusts January 4 to January 5' and 'Tree Damage in Ben Lomond'.",
+   "sourceUrl": "https://www.weather.gov/mtr/AtmosphericRivers_12_2022-01_2023",
+   "fix": ""
+  },
+  {
+   "place": "santa-cruz-felton-ca",
+   "field": "place.risks.smoke.note",
+   "claim": "Smoke reduces air quality and increases medical visits",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for California' (2016): 'Wildfire smoke can reduce air quality and increase medical visits for chest pains, respiratory problems, and heart problems.' Wikipedia (CZU Lightning Complex): fires destroyed buildings in Boulder Creek and Bonny Doon and burned Big Basin. Computed bearings from Felton point: Boulder Creek 10.0 km NNW, Bonny Doon 5.8 km W, Big Basin 18.9 km NW.",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+   "fix": ""
+  },
+  {
+   "place": "santa-cruz-felton-ca",
+   "field": "place.risks.landslide.note",
+   "claim": "Love Creek slide on the night of 5 January killed 10; more than 18,000 landslides",
+   "verdict": "correct",
+   "evidence": "USGS (PP 1434 and related pages, via search): 3-5 Jan 1982 storm; Love Creek slide in Santa Cruz County buried and killed 10 people; storm triggered about 18,000 landslides in the Bay region. NWS Bay Area 2022-23 summary: 'several reported shallow landslides' and 'Flash Flood Watch for burn areas'.",
+   "sourceUrl": "https://pubs.usgs.gov/publication/pp1434",
+   "fix": ""
+  },
+  {
+   "place": "santa-cruz-felton-ca",
+   "field": "place.thingsToDo[1].note",
+   "claim": "5.23 km to the top of Bear Mountain from the Roaring Camp depot",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Roaring Camp & Big Trees): narrow-gauge tourist line running since 1963 from the Roaring Camp depot in Felton to the top of Bear Mountain, 3.25 mi (5.23 km); switchback built within six months of the 1976 fire.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Roaring_Camp_%26_Big_Trees_Narrow_Gauge_Railroad",
+   "fix": ""
+  },
+  {
+   "place": "wenatchee-wa",
+   "field": "place.thingsToDo[2]",
+   "claim": "Ohme Gardens on a rocky bluff bought in 1929 by Herman and Ruth Ohme; Chelan County park; open about mid-April to mid-October",
+   "verdict": "correct",
+   "evidence": "Chelan County news and other sources (via search): Herman Ohme bought the bluff property in 1929; Herman and Ruth Ohme built the gardens on a dry, craggy bluff; gardens owned and maintained by Chelan County; open about 15 April to 15 October ('Ohme Gardens opens on April 15').",
+   "sourceUrl": "https://co.chelan.wa.us/news/article/ohme-gardens-opens-on-april-15",
+   "fix": ""
+  },
+  {
+   "place": "wenatchee-wa",
+   "field": "place.settlementsWithinZone[3]",
+   "claim": "Rock Island 1,279 (2020), Douglas County",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Rock Island, Washington): city in Douglas County, population 1,279 at the 2020 census. Wikipedia (Rock Island Dam): built 1929-33, 'the first dam to span the Columbia'. Computed from Wenatchee point: 14.5 km, bearing 112 deg (ESE).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Rock_Island,_Washington",
+   "fix": ""
+  },
+  {
+   "place": "wenatchee-wa",
+   "field": "place.settlementsWithinZone[0]",
+   "claim": "35,508 (2020); Chelan County seat; Amtrak Empire Builder at Columbia Station",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Wenatchee): county seat of Chelan County; 35,508 at the 2020 census; at the Columbia-Wenatchee confluence on the west side of the Columbia. Wikipedia (Columbia Station): intermodal station in Wenatchee, a stop on Amtrak's Empire Builder.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+   "fix": ""
+  },
+  {
+   "place": "wenatchee-wa",
+   "field": "place.growability.orchard",
+   "claim": "Evaporative cooling and shade netting reduce apple sunburn; netting can delay colour",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Washington': 'About two-thirds of the nation's apples come from Washington, and most are grown east of the Cascade Mountains where the dry climate requires irrigation.' WSU Tree Fruit (via search): evaporative cooling is very effective at lowering fruit surface temperature; protective netting lowers fruit surface temperature 4.7-7.7 F; 'red color development can be reduced' under nets (retract about 10 days before harvest).",
+   "sourceUrl": "https://treefruit.wsu.edu/sunburn-in-apple-and-strategies-to-mitigate-it/",
+   "fix": ""
+  },
+  {
+   "place": "wenatchee-wa",
+   "field": "place.growability.homeGarden",
+   "claim": "Last frost 1–10 May in the Wenatchee Valley; 7b near the river; frost expected by mid-October",
+   "verdict": "correct",
+   "evidence": "WSU Chelan-Douglas Extension (via search; host blocked): 'Last frost usually occurs May 1-10 in the Wenatchee Valley'; Mother's Day is the safe spring planting date; 'Expect frost by mid-October in the Wenatchee Valley'; 'Wenatchee: near the river: 7b (min. 5 F)'. USDA 2023 Washington state map (planthardiness.ars.usda.gov WA150_HS.png): map colour around Wenatchee matches 7a. (Another WSU page gives average first frost 30 Oct, but the calendar says mid-October.)",
+   "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/WA150_HS.png",
+   "fix": ""
+  },
+  {
+   "place": "wenatchee-wa",
+   "field": "history.deep[0]",
+   "claim": "Fog at Boise, Spokane, Pasco; sagebrush strip; mother and brother waiting",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Clyde Pangborn; Miss Veedol): 5 Oct 1931 belly landing on 'a strip cut out of the sagebrush on Fancher Field near what is now East Wenatchee' after 41 h 13 min from Sabishiro Beach, Misawa; first nonstop transpacific flight; held in Japan 'on unfounded suspicions of spying'; modified for more fuel and jettisonable gear, dropped three hours after takeoff; 'Due to fog they could not land in Boise, Spokane, or Pasco'; 'Pangborn's mother, brother... were there waiting'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Clyde_Pangborn",
+   "fix": ""
+  },
+  {
+   "place": "forks-wa",
+   "field": "history.deep[1]",
+   "claim": "Spruce valued for lightness, strength, resiliency; Congress critical of $4 million unfinished Olympic railroad",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Spruce Production Division): Sitka spruce prized for its 'lightness, strength, and resiliency'; 'Congress was particularly critical of the $4 million spent on an unfinished railroad located in the Olympic Peninsula'. NPS Olympic news: railroad 'almost complete in the fall of 1918... no Sitka spruce were ever processed at the local mills for bi-planes'. NPS historic resource study (via search): 36 miles (58 km) of Spruce Railroad No. 1 west of Port Angeles. Spruce Railroad Trail follows the grade along Lake Crescent.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Spruce_Production_Division",
+   "fix": ""
+  },
+  {
+   "place": "forks-wa",
+   "field": "profile.climateChange",
+   "claim": "Washington warmed 1–2 °F; snowpack down 20% since 1950; melt 3–4 weeks earlier by 2050; burned area to more than double",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Washington': most of the state warmed 1-2 F (0.5-1 C) over the past century; snowpack reduced 20% since 1950; by 2050 likely to melt three to four weeks earlier; area burned in the Northwest likely to more than double by late century; coastal waters more acidic than most of the ocean. AGU/PSU 2022 study: Olympic glaciers could largely disappear by 2070.",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+   "fix": ""
+  },
+  {
+   "place": "forks-wa",
+   "field": "history.history[1]",
+   "claim": "First homestead January 1878 (Fords), dairy 1879, post office 1884, platted 1912, road 1927, US 101 1931, incorporated 1945",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Forks, Washington): first homestead on the prairie claimed January 1878 by Luther and Esther Ford, first dairy 1879; post office 1884 named Forks for nearby river forks; hops declined and a cooperative creamery was set up; platted 1912; auto road from Lake Crescent 1927, replaced by the Olympic Loop Highway (US 101) in 1931; incorporated 7 Aug 1945; 'Logging Capital of the World' boom in the 1950s-70s.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Forks,_Washington",
+   "fix": ""
+  },
+  {
+   "place": "forks-wa",
+   "field": "history.deep[2]",
+   "claim": "Monument 1909; park 1938 with elk winter range purpose; biosphere reserve 1976; World Heritage 1981",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Olympic National Park): Mount Olympus National Monument 2 Mar 1909 (Theodore Roosevelt); national park 29 Jun 1938 (Congress and FDR); stated purpose includes 'to provide suitable winter range and permanent protection for the herds of native Roosevelt elk'; biosphere reserve 1976; World Heritage Site 1981.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Olympic_National_Park",
+   "fix": ""
+  },
+  {
+   "place": "forks-wa",
+   "field": "place.thingsToDo[3]",
+   "claim": "Sol Duc Hot Springs Resort season late March to autumn",
+   "verdict": "correct",
+   "evidence": "NPS Olympic lodging page: Sol Duc Hot Springs Resort 'Season: March 20, 2026 - November 1, 2026', i.e. late March to autumn.",
+   "sourceUrl": "https://www.nps.gov/olym/planyourvisit/lodging.htm",
+   "fix": ""
+  },
+  {
+   "place": "forks-wa",
+   "field": "place.climate.hardinessZone",
+   "claim": "2023 USDA zone 8b at Forks (map colour); station mean annual extreme minimum 19.8 °F",
+   "verdict": "correct",
+   "evidence": "USDA 2023 Plant Hardiness Zone Map, Washington (WA150_HS.png): sampled colour at Forks matches the 8b swatch (G/R ratio about 0.86-0.87 vs 0.86 for 8b, 0.83 for 9a). GHCN-Daily FORKS 1 E (USC00452914), 1991-2020: mean annual extreme minimum 20.0 F (-6.7 C) by my count, on the 8b/9a boundary, so 8b is a reasonable reading.",
+   "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/WA150_HS.png",
+   "fix": ""
+  },
+  {
+   "place": "astoria-or",
+   "field": "place.settlementsWithinZone[0]",
+   "claim": "10,181 (2020); county seat; founded 1811; incorporated 1876; deepwater port; Columbia River Bar Pilots headquarters",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Astoria, Oregon): county seat of Clatsop County; 10,181 at the 2020 census; founded 1811 (Fort Astoria); incorporated 20 Oct 1876; deepwater port operated by the Port of Astoria; headquarters of the Columbia River Bar Pilots.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Astoria,_Oregon",
+   "fix": ""
+  },
+  {
+   "place": "astoria-or",
+   "field": "place.thingsToDo[3,5]",
+   "claim": "South Jetty platform most accessible place to watch ships cross; steep 1.2 km trail to Cape Disappointment Lighthouse for a more dramatic view",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Columbia Bar): 'The most accessible place to watch ships cross the bar is at the South Jetty viewing platform at Fort Stevens State Park... A more dramatic view can be found by hiking the steep 0.75-mile (1.21 km) trail to the Cape Disappointment Lighthouse'. Wikipedia (Peter Iredale): four-masted steel barque ran ashore 25 Oct 1906. Computed from Astoria point: Peter Iredale 11.6 km W; Cape Disappointment Light 19.6 km WNW.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_Bar",
+   "fix": ""
+  },
+  {
+   "place": "astoria-or",
+   "field": "history.deep[3]",
+   "claim": "Bridge opened 29 July 1966, completed US 101; 6,545 m; longest continuous truss in North America; built for 240 km/h gusts",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Astoria-Megler Bridge): opened to traffic 29 July 1966, 'marking the completion of U.S. Route 101'; 21,474 ft (6,545 m); 'longest continuous truss bridge in North America'; 'built to withstand 150 mph (240 km/h) wind gusts'. Wikipedia (Astoria Column): dedicated 22 July 1926 on Coxcomb Hill, financed by the Great Northern Railway and Vincent Astor, sgraffito frieze painted by Attilio Pusterla, 164 steps.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Astoria%E2%80%93Megler_Bridge",
+   "fix": ""
+  },
+  {
+   "place": "astoria-or",
+   "field": "place.risks.storm",
+   "claim": "Destructive windstorms common; winds often exceed 50 mph (80 km/h), commonly 70 mph (113 km/h); Columbus Day 1962 104 mph (167 km/h); hills to S and SE shelter town",
+   "verdict": "correct",
+   "evidence": "NWS Portland 'Climate of Astoria': 'Destructive windstorms are common in Astoria... Surface winds often exceed gale force (50 mph or greater) and have commonly exceed 70 mph... Columbus Day storm of 1962, when south winds peaked at 104 mph [167 km/h]'; it also notes Astoria is often spared the strongest winds by hills to the S and SE. Wikipedia (Great Coastal Gale of 2007): Astoria among Oregon locations with gusts over 100 mph (160 km/h).",
+   "sourceUrl": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf",
+   "fix": ""
+  },
+  {
+   "place": "astoria-or",
+   "field": "place.settlementsWithinZone[2]",
+   "claim": "Seaside 7,115 (2020); tsunami inundation zone; 2016 bonds to move schools",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Seaside, Oregon): 7,115 at the 2020 census; part of the city is in a tsunami inundation zone; on 8 Nov 2016 voters approved $99.7 million in bonds to move the remaining three schools out of the zone. Travel Oregon and other sources call Seaside Oregon's first or oldest seashore resort (Newport's 1866 Ocean House is an arguable rival). Computed from Astoria point: 22.3 km, bearing 197 deg (SSW).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Seaside,_Oregon",
+   "fix": ""
+  },
+  {
+   "place": "astoria-or",
+   "field": "hero",
+   "claim": "CC BY 4.0 aerial drone photo, 28 June 2024, description ‘Astoria-Megler Bridge’, city shown Astoria",
+   "verdict": "correct",
+   "evidence": "Wikimedia Commons File:Astoria-Megler Bridge.jpg: description 'Astoria-Megler Bridge'; date 28 June 2024, 13:23:36; DJI drone camera (FC8284); CC BY 4.0; camera location 46.1808 N, 123.8510 W, which is in Astoria. Alt text matches.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Astoria-Megler_Bridge.jpg",
+   "fix": ""
+  }
+ ],
+ "counts": {
+  "correct": 34,
+  "wrong": 2,
+  "framing": 0,
+  "unverifiable": 0,
+  "total": 36
+ },
+ "notes": "Upgrade batch 4 (Grand Marais MI, Apalachicola, Felton, Wenatchee, Forks, Astoria): 36 claims drawn at random (6 per place, seed 20261216, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block. 34 correct, 2 wrong (5.6%, above the 2% line), both in Grand Marais: the Au Sable tower 'tours charge a fee' (NPS 2026: climbs free, first come) and a Lake Superior warming study dated 1979–2007 (it covers 1979–2006). Fixed: the tower line now names no fee or schedule (they change yearly), the study period is 1979–2006. Because a fee line was one of the errors, the owner scanned all six places' things-to-do for fees, hours, closures and admission: no other time-sensitive claim found beyond dated, sourced closures (St. Vincent during hunts; Big Basin campgrounds as of 2024)."
+}

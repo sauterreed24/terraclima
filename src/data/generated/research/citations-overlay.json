@@ -538,24 +538,215 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Apalachicola",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "Wikipedia — Apalachicola, Florida (airport 1991–2020 normals, records, history, 2020 population)",
+        "kind": "other",
+        "note": "Station normals quoted from NOAA: annual precipitation about 1,348 mm; January mean minimum 6.9°C; July mean maximum 32.1°C.",
+        "url": "https://en.wikipedia.org/wiki/Apalachicola,_Florida"
+      },
+      {
+        "label": "Wikipedia — Tallahassee, Florida (airport 1991–2020 normals and freeze statistics)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tallahassee,_Florida"
+      },
+      {
+        "label": "NWS Tallahassee — Hurricane Michael, October 10, 2018",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "url": "https://www.weather.gov/tae/HurricaneMichael2018"
       },
       {
-        "label": "City of Apalachicola — municipal context",
+        "label": "Wikipedia — Hurricane Michael (landfall, Franklin County effects)",
         "kind": "other",
-        "url": "https://www.cityofapalachicola.com/"
+        "url": "https://en.wikipedia.org/wiki/Hurricane_Michael"
       },
       {
-        "label": "Franklin County, FL — emergency management",
-        "kind": "other",
-        "url": "https://www.franklincountyflorida.com/departments/emergency-management/"
+        "label": "EPA — What Climate Change Means for Florida (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-08/documents/climate-change-fl.pdf"
       },
       {
-        "label": "NOAA — Hurricane Michael summary",
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Florida",
+        "kind": "usda",
+        "url": "https://planthardiness.ars.usda.gov/system/files/FL300_HS.png"
+      },
+      {
+        "label": "Wikipedia — Apalachicola Bay (bay system, oysters, tri-state water dispute)",
         "kind": "other",
-        "url": "https://www.ncei.noaa.gov/access/monitoring/monthly-report/hurricane/201810"
+        "url": "https://en.wikipedia.org/wiki/Apalachicola_Bay"
+      },
+      {
+        "label": "Wikipedia — Florida v. Georgia (2018; dismissed 2021)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Florida_v._Georgia_(2021)"
+      },
+      {
+        "label": "Wikipedia — Negro Fort",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Negro_Fort"
+      },
+      {
+        "label": "Wikipedia — Prospect Bluff Historic Sites",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Prospect_Bluff_Historic_Sites"
+      },
+      {
+        "label": "Wikipedia — John Gorrie",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/John_Gorrie"
+      },
+      {
+        "label": "U.S. Fish and Wildlife Service — St. Vincent National Wildlife Refuge",
+        "kind": "other",
+        "url": "https://www.fws.gov/refuge/st-vincent"
+      },
+      {
+        "label": "USGS — Native American shell middens along an eroding Apalachicola Bay shoreline",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/media/images/native-american-shell-middens-along-many-coastlines-are-vulnerable-shoreline-erosion"
+      },
+      {
+        "label": "USDA Forest Service — National Forests in Florida, fire management",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r08/florida/fire"
+      },
+      {
+        "label": "Wikipedia — Apalachicola National Forest",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Apalachicola_National_Forest"
+      },
+      {
+        "label": "Wikipedia — Nyssa ogeche (Ogeechee tupelo)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Nyssa_ogeche"
+      },
+      {
+        "label": "Wikipedia — Apalachicola Province",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Apalachicola_Province"
+      },
+      {
+        "label": "Wikipedia — Florida Seafood Festival",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Florida_Seafood_Festival"
+      },
+      {
+        "label": "Wikipedia — Franklin County, Florida",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Franklin_County,_Florida"
+      },
+      {
+        "label": "Wikipedia — Apalachicola River",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Apalachicola_River"
+      },
+      {
+        "label": "Wikipedia — Eastpoint, Florida",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Eastpoint,_Florida"
+      },
+      {
+        "label": "Wikipedia — St. George Island, Florida",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/St._George_Island,_Florida"
+      },
+      {
+        "label": "Wikipedia — Carrabelle, Florida",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Carrabelle,_Florida"
+      },
+      {
+        "label": "Wikipedia — Port St. Joe, Florida",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Port_St._Joe,_Florida"
+      },
+      {
+        "label": "Wikipedia — Mexico Beach, Florida (coordinates)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mexico_Beach,_Florida"
+      },
+      {
+        "label": "Wikipedia — Wewahitchka, Florida (coordinates)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wewahitchka,_Florida"
+      },
+      {
+        "label": "Wikipedia — Cape St. George Light",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cape_St._George_Light"
+      },
+      {
+        "label": "Wikipedia — Orman House",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Orman_House"
+      },
+      {
+        "label": "Wikipedia — Apalachicola Historic District",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Apalachicola_Historic_District"
+      },
+      {
+        "label": "Wikipedia — Apalachicola Maritime Museum",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Apalachicola_Maritime_Museum"
+      },
+      {
+        "label": "Wikipedia — John Gorrie Museum State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/John_Gorrie_Museum_State_Park"
+      },
+      {
+        "label": "Wikipedia — Ulee’s Gold",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ulee%27s_Gold"
+      },
+      {
+        "label": "NOAA Tides and Currents — US linear sea level trends (Apalachicola 8728690, 1967–2024; read via search result)",
+        "kind": "noaa",
+        "url": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf"
+      },
+      {
+        "label": "CBS News — Florida wildfire that destroyed 36 homes was sparked by controlled burn (2018; read via search result)",
+        "kind": "other",
+        "url": "https://www.cbsnews.com/news/florida-wildfire-that-destroyed-36-homes-was-sparked-by-controlled-burn-authorities-say-2018-06-27"
+      },
+      {
+        "label": "WFSU — FWC suspends Apalachicola Bay wild oyster harvesting until 2025 (read via search result)",
+        "kind": "other",
+        "url": "https://news.wfsu.org/wfsu-local-news/2020-12-16/fwc-suspends-apalachicola-bay-wild-oyster-harvesting-until-2025"
+      },
+      {
+        "label": "Florida Fish and Wildlife Conservation Commission — Apalachicola Bay oyster season, 31 December 2025 (read via search result)",
+        "kind": "other",
+        "url": "https://myfwc.com/news/all-news/oyster-1231/"
+      },
+      {
+        "label": "UF/IFAS Extension — Satsuma, a new old alternative crop for North Florida (read via search result)",
+        "kind": "academic",
+        "url": "https://nwdistrict.ifas.ufl.edu/phag/2013/02/08/satsuma-a-new-old-alternative-crop-for-north-florida"
+      },
+      {
+        "label": "UF/IFAS Extension Northwest District — figs and blueberries (read via search result)",
+        "kind": "academic",
+        "url": "https://nwdistrict.ifas.ufl.edu/hort/tag/fig"
+      },
+      {
+        "label": "PlantMaps — Apalachicola climate and hardiness zone (read via search result)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/florida/apalachicola/climate-data"
+      },
+      {
+        "label": "USDA NRCS — Leon soil series official description (read via search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LEON.html"
+      },
+      {
+        "label": "Wikimedia Commons — File:Apalachicolastreet1.jpg (hero photo)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Apalachicolastreet1.jpg"
       }
     ],
     "asheville-nc": [
@@ -847,19 +1038,214 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Astoria 1991–2020",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Precipitation corrected to GHCN-Daily USW00094224 (Astoria airport, 5.3 km away, 35 overlapping years).",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA National Weather Service Portland — Climate of Astoria (revised through January 2024)",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Geography, fog, rainfall distribution, snowfall of about 3.6 cm a year, windstorms and record temperatures.",
+        "url": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf"
       },
       {
-        "label": "City of Astoria — municipal context",
+        "label": "Wikipedia — Astoria, Oregon (history, 2020 census, climate table from NOAA 1991–2020 normals, Astoria Regional Airport)",
         "kind": "other",
-        "url": "https://www.astoriaor.gov/"
+        "note": "Airport normal precipitation 1,785 mm; measurable precipitation on 191 days; elevation 36 m (GNIS).",
+        "url": "https://en.wikipedia.org/wiki/Astoria,_Oregon"
       },
       {
-        "label": "Niche — Astoria OR",
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon",
+        "kind": "usda",
+        "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png"
+      },
+      {
+        "label": "Chinook Observer — New plant hardiness map shows higher temps (2023)",
         "kind": "other",
-        "url": "https://www.niche.com/places-to-live/astoria-clatsop-or/"
+        "note": "Lists Astoria as zone 8b on the 1990, 2012 and 2023 maps (read from a search result); the USDA map colour at Astoria matches 8b.",
+        "url": "https://chinookobserver.com/2023/11/28/new-plant-hardiness-map-shows-higher-temps"
+      },
+      {
+        "label": "U.S. EPA — What Climate Change Means for Oregon (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
+      },
+      {
+        "label": "National Park Service — Fort Clatsop",
+        "kind": "other",
+        "url": "https://www.nps.gov/lecl/learn/historyculture/fort-clatsop.htm"
+      },
+      {
+        "label": "National Park Service — Lewis and Clark NHP, History & Culture: Tribes",
+        "kind": "other",
+        "url": "https://www.nps.gov/lewi/learn/historyculture/histcult-people-tribes.htm"
+      },
+      {
+        "label": "Wikipedia — Columbia Bar",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Columbia_Bar"
+      },
+      {
+        "label": "Wikipedia — Fort Stevens (Oregon)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fort_Stevens_(Oregon)"
+      },
+      {
+        "label": "Wikipedia — Great Coastal Gale of 2007",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Great_Coastal_Gale_of_2007"
+      },
+      {
+        "label": "Wikipedia — Tonquin (1807 ship)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tonquin_(1807_ship)"
+      },
+      {
+        "label": "Wikipedia — Astoria Column",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Astoria_Column"
+      },
+      {
+        "label": "Wikipedia — Astoria–Megler Bridge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Astoria–Megler_Bridge"
+      },
+      {
+        "label": "NOAA Tides & Currents — U.S. linear relative sea level trends (Astoria 9439040)",
+        "kind": "noaa",
+        "note": "−0.14 ± 0.29 mm a year, 1925–2024 (read from a search result).",
+        "url": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf"
+      },
+      {
+        "label": "DOGAMI — Landslide hazard and risk study, City of Astoria (press release, 2013)",
+        "kind": "other",
+        "note": "About 55% of the city highly susceptible to shallow landslides (read from a search result).",
+        "url": "https://pubs.oregon.gov/dogami/nr/press-release-2013-10-16.pdf"
+      },
+      {
+        "label": "DOGAMI Open-File Report O-22-01 — tsunami evacuation analysis, Astoria",
+        "kind": "other",
+        "note": "Read from a search result.",
+        "url": "https://pubs.oregon.gov/dogami/ofr/O-22-01/p-O-22-01.htm"
+      },
+      {
+        "label": "OSU Extension — The best vegetables to grow in Oregon’s coastal climate",
+        "kind": "other",
+        "note": "Read from a search result.",
+        "url": "https://extension.oregonstate.edu/gardening/vegetables/best-vegetables-grow-oregons-coastal-climate"
+      },
+      {
+        "label": "OSU Extension — How to manage apple scab during Oregon’s wet spring months",
+        "kind": "other",
+        "note": "Read from a search result.",
+        "url": "https://extension.oregonstate.edu/news/how-manage-apple-scab-during-oregons-wet-spring-months"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description, Astoria series",
+        "kind": "usda",
+        "note": "Read from a search result; the page itself could not be opened.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/A/ASTORIA.html"
+      },
+      {
+        "label": "Wikipedia — Warrenton, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Warrenton,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Seaside, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Seaside,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Ilwaco, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ilwaco,_Washington"
+      },
+      {
+        "label": "Wikipedia — Clatsop County, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Clatsop_County,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Peter Iredale",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Peter_Iredale"
+      },
+      {
+        "label": "Wikipedia — Astoria Riverfront Trolley",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Astoria_Riverfront_Trolley"
+      },
+      {
+        "label": "Wikipedia — Columbia River Maritime Museum",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Columbia_River_Maritime_Museum"
+      },
+      {
+        "label": "Wikipedia — Clatsop Plains",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Clatsop_Plains"
+      },
+      {
+        "label": "Oregon DEQ — Advisory lifted for Oregon coast (September 2020; read from a search result)",
+        "kind": "other",
+        "url": "https://apps.oregon.gov/oregon-newsroom/OR/DEQ/Posts/Post/air-quality-update--advisory-lifted-for-oregon-coast--smoke-to-remain-elsewhere-next-couple-of-days-71145"
+      },
+      {
+        "label": "LRAPA and DEQ — Wildfire smoke brings record poor air quality to Oregon (15 September 2020; read from a search result)",
+        "kind": "other",
+        "url": "https://www.lrapa-or.gov/download/117/2020/4253/09-15-2020-wildfire-smoke-brings-record-poor-air-quality-to-oregon-new-data-shows"
+      },
+      {
+        "label": "City of Astoria — 27th Street and Grand Avenue landslide (read from a search result)",
+        "kind": "other",
+        "url": "https://astoria.gov/27th_and_Grand_Landslide.aspx"
+      },
+      {
+        "label": "Bend Bulletin — Landslide threatens homes in Astoria (January 2024; read from a search result)",
+        "kind": "other",
+        "url": "https://bendbulletin.com/?p=465215"
+      },
+      {
+        "label": "OPB — Supreme Court denies Chinook petition for federal recognition (25 March 2026; read from a search result)",
+        "kind": "other",
+        "url": "https://www.opb.org/article/2026/03/25/chinook-indian-nation-supreme-court-petition/"
+      },
+      {
+        "label": "U.S. Congress — Clatsop-Nehalem Restoration Act, H.R. 5215 (2014; read from a search result)",
+        "kind": "other",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-113hr5215ih/html/BILLS-113hr5215ih.htm"
+      },
+      {
+        "label": "OPB — New evacuation models for tsunami on the Oregon coast (2022; read from a search result)",
+        "kind": "other",
+        "url": "https://opb.org/article/2022/03/18/new-evacuation-models-tsunami-oregon-coast"
+      },
+      {
+        "label": "OSU Extension — EC 819, Growing tree fruits and nuts in the home orchard (read from a search result)",
+        "kind": "other",
+        "url": "https://extension.oregonstate.edu/catalog/pub/ec-819-growing-tree-fruits-nuts-home"
+      },
+      {
+        "label": "OSU Extension — Coastal gardening: how to succeed in wind and microclimates (read from a search result)",
+        "kind": "other",
+        "url": "https://extension.oregonstate.edu/news/coastal-gardening-how-succeed-wind-microclimates"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description, Quartzville (competing series note on Astoria soils; read from a search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/Q/QUARTZVILLE.html"
+      },
+      {
+        "label": "USDA NRCS — Official soil series descriptions, Knappa and Walluski (read from a search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WALLUSKI.html"
+      },
+      {
+        "label": "Wikimedia Commons — File:Astoria-Megler Bridge.jpg (CC BY 4.0, Nils Huenerfuerst)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Astoria-Megler_Bridge.jpg"
       }
     ],
     "atlin-lake-bc": [
@@ -6801,19 +7187,237 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Forks 1A2",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid-only record; station validation pending.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
-      },
-      {
-        "label": "Niche — Forks WA",
+        "label": "Wikipedia — Forks, Washington (history, 2020 census, Forks 1 E 1991–2020 normals)",
         "kind": "other",
-        "url": "https://www.niche.com/places-to-live/forks-clallam-wa/"
+        "note": "Forks 1 E normal precipitation 119.94 in (about 3,046 mm); Quillayute Airport 101.32 in (about 2,574 mm).",
+        "url": "https://en.wikipedia.org/wiki/Forks,_Washington"
+      },
+      {
+        "label": "NPS — Visiting the Hoh Rain Forest",
+        "kind": "other",
+        "note": "Yearly average about 140 in (about 3,550 mm); trail lengths; visitor center season.",
+        "url": "https://www.nps.gov/olym/planyourvisit/visiting-the-hoh.htm"
+      },
+      {
+        "label": "Wikipedia — Hoh Rainforest",
+        "kind": "other",
+        "note": "Upper Hoh Road washout, December 2024 to May 2025; dominant trees.",
+        "url": "https://en.wikipedia.org/wiki/Hoh_Rainforest"
+      },
+      {
+        "label": "Wikipedia — Olympic Mountains (climate)",
+        "kind": "other",
+        "note": "Western slopes the wettest in the contiguous states; Sequim rain shadow about 16 in (about 410 mm); glaciers expected largely gone by 2070.",
+        "url": "https://en.wikipedia.org/wiki/Olympic_Mountains"
+      },
+      {
+        "label": "Wikipedia — Olympic National Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Olympic_National_Park"
+      },
+      {
+        "label": "Wikipedia — Quileute people",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Quileute_people"
+      },
+      {
+        "label": "Wikipedia — La Push, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/La_Push,_Washington"
+      },
+      {
+        "label": "Wikipedia — Hoh people",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hoh_people"
+      },
+      {
+        "label": "NPS — Olympic Fires 2015–2019 (Paradise Fire)",
+        "kind": "other",
+        "url": "https://www.nps.gov/olym/learn/management/olympic-fires-2015-2019.htm"
+      },
+      {
+        "label": "Wikipedia — 2021 Western North America heat wave",
+        "kind": "other",
+        "note": "Quillayute Airport 110 °F (43 °C) on 28 June 2021.",
+        "url": "https://en.wikipedia.org/wiki/2021_Western_North_America_heat_wave"
+      },
+      {
+        "label": "Wikipedia — Spruce Production Division",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Spruce_Production_Division"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Washington (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+        "kind": "usda",
+        "note": "Colour around Forks matches the 8b legend (−9.4 to −6.7 °C).",
+        "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png"
+      },
+      {
+        "label": "USDA NRCS — Calawah series official description",
+        "kind": "usda",
+        "note": "Reaction 4.5 to 5.5; silt loam and silty clay loam on coastal and till plains with terraces; type location in Olympic National Park, Clallam County.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CALAWAH.html"
+      },
+      {
+        "label": "Peninsula Daily News — January 2009 West End floods",
+        "kind": "other",
+        "url": "https://www.peninsuladailynews.com/news/west-end-melt-off-becomes-floods-that-close-roads-cut-off-residents"
+      },
+      {
+        "label": "WSDOT — US 101 slide repair south of Forks (milepost 184.25, December 2025 slide)",
+        "kind": "other",
+        "url": "https://wsdot.wa.gov/about/news/2026/nighttime-full-closures-us-101-south-forks-slide-repair-begin-thursday-feb-19"
+      },
+      {
+        "label": "FOX Weather — November 2021 atmospheric river totals (Forks 13.37 in, about 340 mm)",
+        "kind": "other",
+        "url": "https://www.foxweather.com/weather-news/atmospheric-river-leaves-record-flooding-175000-in-dark-in-western-washington"
+      },
+      {
+        "label": "AccuWeather — Bogachiel River record crest, November 2021",
+        "kind": "other",
+        "url": "https://www.accuweather.com/en/winter-weather/pineapple-express-pummels-northwest-british-columbia/1047699"
+      },
+      {
+        "label": "Peninsula Daily News — Flooding shuts down Highway 101, cutting off West End (15 Nov 2021)",
+        "kind": "other",
+        "url": "https://www.peninsuladailynews.com/2021/11/15/flooding-shuts-down-highway-101-cutting-off-west-end/"
+      },
+      {
+        "label": "Patch — Coast Guard helps evacuate residents near Forks (Nov 2021)",
+        "kind": "other",
+        "url": "https://patch.com/washington/seattle/coast-guard-helps-evacuate-residents-amid-flooding-near-forks"
+      },
+      {
+        "label": "UW Libraries — The Great Forks Fire exhibit",
+        "kind": "other",
+        "url": "https://content.lib.washington.edu/cmpweb/exhibits/forksfire/index.html"
+      },
+      {
+        "label": "Historical Marker Database — Great Forks Fire marker",
+        "kind": "other",
+        "url": "https://www.hmdb.org/m.asp?m=290566"
+      },
+      {
+        "label": "Peninsula Daily News — Great Forks Fire 60th anniversary",
+        "kind": "other",
+        "url": "https://www.peninsuladailynews.com/news/on-60th-anniversary-today-great-forks-fire-still-sparks-legend-for-valiant-efforts"
+      },
+      {
+        "label": "WSDOT — US 101 Hoh River Bridge south of Forks reduced to one lane",
+        "kind": "other",
+        "url": "https://wsdot.wa.gov/about/news/2026/us-101-hoh-river-bridge-south-forks-reduced-one-lane"
+      },
+      {
+        "label": "WSDOT — Hoh River Bridge closures; no detour; Hood Canal four hours",
+        "kind": "other",
+        "url": "https://wsdot.wa.gov/about/news/2026/long-weekend-and-overnight-closures-horizon-us-101-hoh-river-bridge-south-forks"
+      },
+      {
+        "label": "WSDOT — US 101 Hoh River Bridge emergency repair (built 1931)",
+        "kind": "other",
+        "url": "https://wsdot.wa.gov/construction-planning/search-projects/us-101-hoh-river-bridge-emergency-repair"
+      },
+      {
+        "label": "Washington DOH — Forks Community Hospital listing",
+        "kind": "other",
+        "url": "https://ccwa.doh.wa.gov/search/a0df5f8b-e392-535f-8281-eb84cc9d8c9e"
+      },
+      {
+        "label": "NPS — Visiting tidepools (Hole in the Wall)",
+        "kind": "other",
+        "url": "https://www.nps.gov/olym/planyourvisit/tidepool-activities.htm"
+      },
+      {
+        "label": "NPS — Sol Duc Falls Trail",
+        "kind": "other",
+        "url": "https://www.nps.gov/places/000/sol-duc-falls-trail.htm"
+      },
+      {
+        "label": "NPS — Olympic lodging seasons (Sol Duc Hot Springs Resort)",
+        "kind": "other",
+        "url": "https://www.nps.gov/olym/planyourvisit/lodging.htm"
+      },
+      {
+        "label": "NPS — Spruce Railroad Trail project complete",
+        "kind": "other",
+        "url": "https://www.nps.gov/olym/learn/news/spruce-railroad-trail-project-at-lake-crescent-complete.htm"
+      },
+      {
+        "label": "Wikipedia — Quillayute Airport (1991–2020 normals)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Quillayute_Airport"
+      },
+      {
+        "label": "Wikipedia — Beaver, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Beaver,_Washington"
+      },
+      {
+        "label": "Wikipedia — Quileute",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Quileute"
+      },
+      {
+        "label": "US Congress — Public Law 112-97 (Quileute tsunami and flood protection, 2012)",
+        "kind": "other",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-112publ97/html/PLAW-112publ97.htm"
+      },
+      {
+        "label": "Newspapers.com — Port Angeles Daily News page on the 1889 La Push fire and hop picking",
+        "kind": "other",
+        "url": "https://www.newspapers.com/newspage/25628764/"
+      },
+      {
+        "label": "HistoryLink — Northern spotted owl and the Dwyer injunctions",
+        "kind": "other",
+        "url": "https://www.historylink.org/file/5321"
+      },
+      {
+        "label": "WSU HortSense — Apple scab",
+        "kind": "other",
+        "url": "https://hortsense.cahnrs.wsu.edu/fact-sheet/apple-scab/"
+      },
+      {
+        "label": "PNW Plant Disease Handbook — Apple scab (cultivars hard to grow in western Washington)",
+        "kind": "other",
+        "url": "https://pnwhandbooks.org/plantdisease/host-disease/apple-malus-spp-scab"
+      },
+      {
+        "label": "WSU Clallam County Extension — Digging Deeper: Growing Tomatoes",
+        "kind": "other",
+        "url": "https://extension.wsu.edu/clallam/event/digging-deeper-growing-tomatoes"
+      },
+      {
+        "label": "WSU HortSense — Slugs",
+        "kind": "other",
+        "url": "https://hortsense.cahnrs.wsu.edu/fact-sheet/common-insects-mites-slugs/"
+      },
+      {
+        "label": "Extreme Weather Watch — Forks 1 E station records",
+        "kind": "other",
+        "url": "https://www.extremeweatherwatch.com/cities/forks/average-temperature-by-year"
+      },
+      {
+        "label": "Plantmaps — Forks, Washington hardiness zone",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/washington/forks/climate-data"
+      },
+      {
+        "label": "Wikimedia Commons — Hoh Rain Forest Olympic June 2018 002.jpg",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Hoh_Rain_Forest_Olympic_June_2018_002.jpg"
       }
     ],
     "fort-davis-tx": [
@@ -7106,7 +7710,7 @@
         "url": "https://daymet.ornl.gov/"
       },
       {
-        "label": "U.S. place identity — Grand Marais, Michigan",
+        "label": "U.S. place identity — Grand Marais CDP (unincorporated), Burt Township, Alger County, Michigan",
         "kind": "usgs",
         "note": "Grand Marais (Upper Peninsula) · Michigan · 46.6722,−85.9752",
         "url": "https://www.census.gov/quickfacts/"
@@ -7124,24 +7728,220 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Munising coop",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid-only climatology; station validation pending.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Grand Marais 2 E (USW00014859)",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Station about 2 km east-southeast at an elevation of 190 m; temperature only, no snowfall normal.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00014859&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual, Grand Marais 2 E (USW00014859)",
+        "kind": "noaa",
+        "note": "About 13 nights a year at or below 0 °F (about −18 °C); no snowfall normal published.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00014859&format=csv&includeStationName=true&includeStationLocation=1&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,ANN-TMIN-AVGNDS-LSTH000"
       },
       {
-        "label": "Munising Memorial Hospital — services",
+        "label": "NPS — Grand Sable Dunes, Pictured Rocks National Lakeshore",
         "kind": "other",
-        "url": "https://www.mgh.org/"
+        "note": "Snowfall of 130 to 200+ in (about 330 to more than 500 cm); 70% mean cloud cover; 107-day growing season; dune geology.",
+        "url": "https://www.nps.gov/piro/learn/nature/grand-sable-dunes.htm"
       },
       {
-        "label": "Alger County — community profile",
+        "label": "NPS — Logging History, Pictured Rocks National Lakeshore",
         "kind": "other",
-        "url": "https://www.algercounty.com/"
+        "url": "https://www.nps.gov/piro/learn/historyculture/logging-history.htm"
+      },
+      {
+        "label": "NPS — Maritime Sites, Pictured Rocks National Lakeshore",
+        "kind": "other",
+        "url": "https://www.nps.gov/piro/planyourvisit/maritime.htm"
+      },
+      {
+        "label": "NPS — Au Sable Light Station",
+        "kind": "other",
+        "url": "https://www.nps.gov/places/au-sable-light-station.htm"
+      },
+      {
+        "label": "NPS — Log Slide",
+        "kind": "other",
+        "url": "https://www.nps.gov/places/log-slide.htm"
+      },
+      {
+        "label": "NPS — Log Slide Overlook closed in 2017",
+        "kind": "other",
+        "url": "https://www.nps.gov/piro/learn/news/log-slide-overlook-closed.htm"
+      },
+      {
+        "label": "NPS — Third rescue at the Log Slide within two weeks (2014)",
+        "kind": "other",
+        "url": "https://www.nps.gov/piro/learn/news/log-slide-2014.htm"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Michigan",
+        "kind": "usda",
+        "note": "The shore strip at Grand Marais is shaded 5b, with 5a a short way inland.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/MI300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Michigan (EPA 430-F-16-024, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf"
+      },
+      {
+        "label": "NWS Marquette — Strong fall storm brings high winds and waves, 24 October 2017",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/mqt/StrongFallStorm10242017"
+      },
+      {
+        "label": "USFWS — Seney National Wildlife Refuge",
+        "kind": "other",
+        "url": "https://www.fws.gov/refuge/seney"
+      },
+      {
+        "label": "Wikipedia — Grand Marais, Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Grand_Marais,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Pictured Rocks National Lakeshore",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pictured_Rocks_National_Lakeshore"
+      },
+      {
+        "label": "Wikipedia — Au Sable Light",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Au_Sable_Light"
+      },
+      {
+        "label": "Wikipedia — Grand Marais Harbor of Refuge Inner and Outer Lights",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Grand_Marais_Harbor_of_Refuge_Inner_and_Outer_Lights"
+      },
+      {
+        "label": "Wikipedia — Big Two-Hearted River",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Big_Two-Hearted_River"
+      },
+      {
+        "label": "Wikipedia — Two Hearted River",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Two_Hearted_River"
+      },
+      {
+        "label": "Wikipedia — Lake Superior (water levels, temperature, climate change)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake_Superior"
+      },
+      {
+        "label": "Wikipedia — Duck Lake Fire (2012)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Duck_Lake_Fire"
+      },
+      {
+        "label": "Wikipedia — Munising, Michigan (2020 census; 1991–2020 normals)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Munising,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Newberry, Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Newberry,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Burt Township, Alger County, Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Burt_Township,_Alger_County,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Seney, Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Seney,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Helen Newberry Joy Hospital",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Helen_Newberry_Joy_Hospital"
+      },
+      {
+        "label": "Wikimedia Commons — Grand Marais Agate Beach.jpg (CC BY 4.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Grand_Marais_Agate_Beach.jpg"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description: Grand Sable",
+        "kind": "usda",
+        "note": "Read as a search result; the site could not be opened from here.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GRAND_SABLE.html"
+      },
+      {
+        "label": "MSU Extension — Upper Peninsula Michigan gardening calendar",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://www.canr.msu.edu/resources/upper-peninsula-michigan-gardening-calendar"
+      },
+      {
+        "label": "Central Michigan University, Clarke Historical Library — About Hemingway",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.cmich.edu/research/clarke-historical-library/explore-collection/explore-online/michigan-material/ernest-hemingway-in-michigan/about-hemingway"
+      },
+      {
+        "label": "MSU Extension — Soil test before you plant blueberries",
+        "kind": "academic",
+        "note": "Read as a search result: recommends soil pH 4.5–5.5.",
+        "url": "https://www.canr.msu.edu/news/soil_test_before_you_plant_blueberries"
+      },
+      {
+        "label": "MSU Extension — Smart vegetable gardening with season extenders",
+        "kind": "academic",
+        "note": "Read as a search result: row covers, black plastic mulch, high tunnels.",
+        "url": "https://www.canr.msu.edu/news/smart_vegetable_gardening_with_season_extenders"
+      },
+      {
+        "label": "MSU Cooperative Extension — Fruit Varieties for Michigan (F-116)",
+        "kind": "academic",
+        "note": "Read as a search result: separate Upper Peninsula list from the Chatham experiment station.",
+        "url": "https://archive.lib.msu.edu/DMC/extension_publications/F116/F116.pdf"
+      },
+      {
+        "label": "Michigan EGLE — Wildfire smoke in Michigan resulted in several firsts (June 2023)",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://michigan.gov/egle/newsroom/mi-environment/2023/06/14/wildfire-smoke-in-michigan-resulted-in-several-firsts"
+      },
+      {
+        "label": "Good Morning America — Canadian wildfires prompt air quality alerts in US Midwest (June 2023)",
+        "kind": "other",
+        "note": "Read as a search result: alerts in Minnesota and Wisconsin; Michigan statewide alert on 27 June.",
+        "url": "https://www.goodmorningamerica.com/news/story/canadian-wildfires-prompt-air-quality-alerts-us-midwestern-100102478"
+      },
+      {
+        "label": "NPS — Soils, Pictured Rocks National Lakeshore",
+        "kind": "other",
+        "url": "https://www.nps.gov/piro/learn/nature/soils.htm"
+      },
+      {
+        "label": "USDA NRCS — Official soil series descriptions: Kalkaska and Stutts",
+        "kind": "usda",
+        "note": "Read as a search result.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/STUTTS.html"
+      },
+      {
+        "label": "Plantmaps — Grand Marais, Michigan climate data (second source for zone 5b)",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.plantmaps.com/en/clim/c/us/michigan/grand-marais/climate-data"
+      },
+      {
+        "label": "Michigan Health & Hospital Association — Munising Memorial mobile clinic",
+        "kind": "other",
+        "note": "Read as a search result: Munising Memorial is a critical access hospital.",
+        "url": "https://www.mha.org/newsroom/hospitals-help-munising-memorial-mobile-clinic-meets-up-residents-where-they-are/"
       }
     ],
     "grand-marais-mn": [
@@ -17424,24 +18224,157 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Felton coop",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USC00040673 (Ben Lomond #4)",
+        "kind": "daymet",
+        "note": "Station 4 km away, 34 overlapping years; warmer afternoons and colder nights than the raw grid.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "Wikipedia — Ben Lomond, California (NOAA 1991–2020 normals for Ben Lomond #4)",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "About 1,260 mm of rain a year (1991–2020 normals); an average of about 54 days at or above 32 °C; record low −9 °C on 22 December 1990.",
+        "url": "https://en.wikipedia.org/wiki/Ben_Lomond,_California"
       },
       {
-        "label": "USGS Santa Cruz Mtns climate",
-        "kind": "usgs",
-        "url": "https://www.usgs.gov/"
+        "label": "Wikipedia — Santa Cruz, California (NOAA 1991–2020 normals, Santa Cruz station)",
+        "kind": "noaa",
+        "url": "https://en.wikipedia.org/wiki/Santa_Cruz,_California"
       },
       {
-        "label": "Santa Cruz County — CZU Lightning Complex recovery",
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
+        "kind": "usda",
+        "note": "Felton’s valley reads as zone 9b, with 9a patches on higher ground; the town label overlaps the spot, so the reading was cross-checked against nearby Aptos (9b on the 2023 map) and the datasheet’s coldest night (−3.7 °C, at the 9a/9b boundary).",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+      },
+      {
+        "label": "US EPA — What Climate Change Means for California (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+      },
+      {
+        "label": "NWS San Francisco Bay Area/Monterey — Atmospheric rivers, 26 December 2022 – 17 January 2023",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/mtr/AtmosphericRivers_12_2022-01_2023"
+      },
+      {
+        "label": "Wikipedia — Felton, California",
         "kind": "other",
-        "url": "https://www.sccounty.us/Departments/Administrative-Office-County-Executive/Recovery/CZU-Lightning-Complex"
+        "url": "https://en.wikipedia.org/wiki/Felton,_California"
       },
       {
-        "label": "Dominican Hospital — Santa Cruz",
+        "label": "Wikipedia — Henry Cowell Redwoods State Park",
         "kind": "other",
-        "url": "https://www.dominicanhospital.org/"
+        "url": "https://en.wikipedia.org/wiki/Henry_Cowell_Redwoods_State_Park"
+      },
+      {
+        "label": "Wikipedia — CZU Lightning Complex fires",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/CZU_Lightning_Complex_fires"
+      },
+      {
+        "label": "Wikipedia — San Lorenzo River",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/San_Lorenzo_River"
+      },
+      {
+        "label": "Wikipedia — January 1982 California floods",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/January_1982_California_floods"
+      },
+      {
+        "label": "Wikipedia — Sequoia sempervirens (fog and redwood water use)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sequoia_sempervirens"
+      },
+      {
+        "label": "Wikipedia — Awaswas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Awaswas"
+      },
+      {
+        "label": "Wikipedia — Big Basin Redwoods State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Big_Basin_Redwoods_State_Park"
+      },
+      {
+        "label": "Wikipedia — Boulder Creek, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Boulder_Creek,_California"
+      },
+      {
+        "label": "Wikipedia — Scotts Valley, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Scotts_Valley,_California"
+      },
+      {
+        "label": "Wikipedia — Roaring Camp & Big Trees Narrow Gauge Railroad",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Roaring_Camp_%26_Big_Trees_Narrow_Gauge_Railroad"
+      },
+      {
+        "label": "Wikipedia — Felton Covered Bridge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Felton_Covered_Bridge"
+      },
+      {
+        "label": "Wikipedia — Santa Cruz Mountains AVA",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Santa_Cruz_Mountains_AVA"
+      },
+      {
+        "label": "Santa Cruz County — Sandhills Conservation and Management Plan (read through search results)",
+        "kind": "other",
+        "url": "https://cdi.santacruzcountyca.gov/Portals/35/CDI/UnifiedPermitCenter/EnvironmentalPlanning/Sandhills/sandhills%20conservation%20and%20management%20plan.pdf"
+      },
+      {
+        "label": "Wikimedia Commons — “The Giant” at Henry Cowell Redwoods State Park, June 2022 (CC BY-SA 4.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:%22The_Giant%22_at_Henry_Cowell_Redwoods_State_Park,_CA_-_June_2022.jpg"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description: Zayante (read through search results)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/osd_docs/z/zayante.html"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description: Felton (read through search results)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FELTON.html"
+      },
+      {
+        "label": "National Gardening Association — 2023 zone for ZIP 95003, Aptos (read through search results)",
+        "kind": "other",
+        "url": "https://garden.org/nga/zipzone/?zip=95003"
+      },
+      {
+        "label": "American Presidency Project — Roosevelt’s remarks at the Big Tree Grove, 11 May 1903 (read through search results)",
+        "kind": "other",
+        "url": "https://www.presidency.ucsb.edu/documents/remarks-the-big-tree-grove-santa-cruz-california"
+      },
+      {
+        "label": "Calisphere — “Roosevelt” tree, Big Trees (read through search results)",
+        "kind": "other",
+        "url": "https://calisphere.org/item/f6191d636c25fe246f4e5d1e839153b0/"
+      },
+      {
+        "label": "Big Trees Grove blog — Roosevelt’s 1903 visit (read through search results)",
+        "kind": "other",
+        "url": "https://bigtreesgrove.blogspot.com/2021/04/most-enjoyable.html"
+      },
+      {
+        "label": "Santa Cruz Public Libraries — 1954 dedication of Henry Cowell Redwoods State Park (read through search results)",
+        "kind": "other",
+        "url": "https://history.santacruzpl.org/omeka/items/show/141316"
+      },
+      {
+        "label": "UC Master Gardeners — Preparing beds: hardware cloth against gophers (read through search results)",
+        "kind": "other",
+        "url": "https://ucanr.edu/node/128483"
+      },
+      {
+        "label": "Wikipedia — Monterey, California (coordinates)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Monterey,_California"
       }
     ],
     "santa-fe-nm": [
@@ -20929,29 +21862,179 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Wenatchee 1991–2020 normals",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Source of the place’s own temperature, precipitation, frost, heat-day and snow-on-the-ground figures.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "PRISM 30-year precipitation",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
-      },
-      {
-        "label": "City of Wenatchee — municipal services",
+        "label": "Wikipedia — Wenatchee, Washington",
         "kind": "other",
-        "url": "https://www.wenatcheewa.gov/"
+        "note": "2020 census, GNIS elevation 218 m, NOAA 1991–2020 normals for the Wenatchee station (USC00459074: about 229 mm a year, 42 cm of snowfall, record low about −28 °C), history, transport, recreation.",
+        "url": "https://en.wikipedia.org/wiki/Wenatchee,_Washington"
       },
       {
-        "label": "Chelan-Douglas Health District — regional health context",
+        "label": "Wikipedia — Stevens Pass (SNOTEL 1991–2020 normals)",
         "kind": "other",
-        "url": "https://www.cdhd.wa.gov/"
+        "note": "About 2,299 mm a year at 1,204 m; June–August highs about 14–20 °C.",
+        "url": "https://en.wikipedia.org/wiki/Stevens_Pass"
       },
       {
-        "label": "Wenatchee Valley College — community profile",
+        "label": "Wikipedia — Wenatchi",
         "kind": "other",
-        "url": "https://www.wvc.edu/"
+        "url": "https://en.wikipedia.org/wiki/Wenatchi"
+      },
+      {
+        "label": "Wikipedia — Confederated Tribes of the Colville Reservation",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Confederated_Tribes_of_the_Colville_Reservation"
+      },
+      {
+        "label": "Wikipedia — Miss Veedol",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Miss_Veedol"
+      },
+      {
+        "label": "Wikipedia — Clyde Pangborn",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Clyde_Pangborn"
+      },
+      {
+        "label": "Wikipedia — Rock Island Dam",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Rock_Island_Dam"
+      },
+      {
+        "label": "Wikipedia — East Wenatchee, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/East_Wenatchee,_Washington"
+      },
+      {
+        "label": "Wikipedia — Cashmere, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cashmere,_Washington"
+      },
+      {
+        "label": "Wikipedia — Rock Island, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Rock_Island,_Washington"
+      },
+      {
+        "label": "Wikipedia — Washington State Apple Blossom Festival",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Washington_State_Apple_Blossom_Festival"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Washington (2016)",
+        "kind": "epa",
+        "note": "Snowpack down 20% since 1950, melt likely three to four weeks earlier by 2050, streams supply most irrigation water, two-thirds of US apples, Northwest burned area likely to more than double by 2100.",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf"
+      },
+      {
+        "label": "WSU Tree Fruit — Sunburn in apple and strategies to mitigate it",
+        "kind": "academic",
+        "note": "Read through a search result.",
+        "url": "https://treefruit.wsu.edu/sunburn-in-apple-and-strategies-to-mitigate-it/"
+      },
+      {
+        "label": "WSU Extension Chelan-Douglas — gardening (frost dates, hardiness zones)",
+        "kind": "academic",
+        "note": "Read through a search result.",
+        "url": "https://extension.wsu.edu/chelan-douglas/?p=11210"
+      },
+      {
+        "label": "Chelan-Douglas Health District — unhealthy air quality, August 2021",
+        "kind": "other",
+        "note": "Read through a search result.",
+        "url": "https://www.cdhd.wa.gov/press-releases/2021-49-unhealthy-air-quality"
+      },
+      {
+        "label": "Spokesman-Review — Sleepy Hollow Fire, June 2015",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.spokesman.com/stories/2015/jun/30/fire-scorches-wenatchee-neighborhood-destroys"
+      },
+      {
+        "label": "KPQ — record temperatures in the June 2021 heat wave",
+        "kind": "other",
+        "note": "Read through a search result; reports a National Weather Service summary.",
+        "url": "https://kpq.com/data-confirms-all-time-record-temperatures-during-summer-heatwave-in-north-central-washington/"
+      },
+      {
+        "label": "Chelan County Sheriff — Squilchuck flash flood, August 2019",
+        "kind": "other",
+        "note": "Read through a search result.",
+        "url": "https://co.chelan.wa.us/files/sheriff/archives/2019/August/19C08947 Flash Flood with Property Damage.pdf"
+      },
+      {
+        "label": "Spokesman-Review — Wenatchee windstorm, January 2007",
+        "kind": "other",
+        "note": "Read through a search result.",
+        "url": "https://www.spokesman.com/stories/2007/jan/09/wenatchee-hit-hard-by-windstorm"
+      },
+      {
+        "label": "USDA NRCS — Wenatchee soil series description",
+        "kind": "usda",
+        "note": "Read through a search result; no pH range was read.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WENATCHEE.html"
+      },
+      {
+        "label": "Wikimedia Commons — Columbia River 5129.JPG (CC BY-SA 3.0, Walter Siegmund)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Columbia_River_5129.JPG"
+      },
+      {
+        "label": "Wikipedia — 2015 Washington wildfires (Sleepy Hollow Fire)",
+        "kind": "other",
+        "note": "2,950 acres (1,190 ha), 29 homes, fruit warehouses and a recycling centre.",
+        "url": "https://en.wikipedia.org/wiki/2015_Washington_wildfires"
+      },
+      {
+        "label": "Washington Ecology — 2025 wildfire season air quality in review",
+        "kind": "other",
+        "note": "Read through a search result.",
+        "url": "https://ecology.wa.gov/blog/october-2025/2025-wildfire-season-air-quality-in-review"
+      },
+      {
+        "label": "Washington DNR — Wildfire-associated debris flows",
+        "kind": "other",
+        "note": "Read through a search result.",
+        "url": "https://dnr.wa.gov/node/312"
+      },
+      {
+        "label": "Chelan County — No. 1 Canyon debris basins",
+        "kind": "other",
+        "note": "Read through a search result.",
+        "url": "https://co.chelan.wa.us/flood-control-zone-district/pages/no-1-canyon-debris-basins"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+        "kind": "usda",
+        "note": "Checker read the map colours around Wenatchee: mostly 7a, with thin 7b strips by the Columbia.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png"
+      },
+      {
+        "label": "WSU Extension — Gardening in Central Washington",
+        "kind": "academic",
+        "note": "Read through a search result: Mother’s Day as Wenatchee’s safe planting date.",
+        "url": "https://wpnetwork.extension.wsu.edu/gardening/gardening-in-central-washington/"
+      },
+      {
+        "label": "Chelan County — Ohme Gardens",
+        "kind": "other",
+        "note": "Read through a search result.",
+        "url": "https://co.chelan.wa.us/news/article/ohme-gardens-is-setting-of-one-mans-life-story"
+      },
+      {
+        "label": "Washington DOH — trauma designated facilities list (July 2024)",
+        "kind": "other",
+        "note": "Read through a search result: Central Washington Hospital, Wenatchee, Level III.",
+        "url": "https://www.doh.wa.gov/sites/default/files/2024-07/530190.pdf"
+      },
+      {
+        "label": "U.S. Census Bureau — American Community Survey 5-year estimates, 2020–2024 (atlas housing extract)",
+        "kind": "other",
+        "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/"
       }
     ],
     "west-glacier-mt": [

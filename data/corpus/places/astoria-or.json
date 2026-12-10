@@ -10,23 +10,23 @@
   "name": "Astoria (Columbia Mouth)",
   "lat": 46.1879,
   "lon": -123.8313,
-  "elevationM": 7,
-  "reliefContext": "Southern lip of the Columbia River estuary; mouth of the great river corridor.",
-  "biome": "Sitka spruce coast",
-  "koppen": "Cfb",
+  "elevationM": 36,
+  "reliefContext": "Astoria climbs hills on the south shore of the Columbia estuary, between the river and Youngs Bay. Coxcomb Hill, topped by the Astoria Column, rises to an elevation of about 180 m; beyond it the ridges of the Coast Range climb to the east and south, and the Pacific lies open to the west across the dune lands of the Clatsop Plains.",
+  "biome": "Forested Coast Range hills above estuary tidelands, diked flood plain and dairy bottomlands along Youngs River and the Lewis and Clark River",
+  "koppen": "Csb",
   "archetypes": [
-   "hyper-maritime",
    "cool-summer-maritime",
-   "river-valley-moderation"
+   "hyper-maritime"
   ],
   "drivers": [
    "marine-layer",
-   "river-moderation",
-   "orographic-lift"
+   "sea-breeze",
+   "orographic-lift",
+   "gap-winds"
   ],
-  "summaryShort": "One of the cloudiest towns in the lower 48: a cool, misty port at the mouth of the Columbia, with a narrow annual temperature range.",
-  "summaryImmersive": "Astoria stands at the mouth of the Columbia River, where the river, the Pacific and the Coast Range meet. The ocean holds the temperature in a narrow band: winter afternoons near 10°C, summer afternoons near 20°C. Rain is the main fact of life. About 1790 mm falls in a year, and November, December and January each bring about 275 mm, while July gets under 20 mm. Low cloud and fog are common even in summer, and winter storms come straight off the Pacific across the Columbia Bar. People who like a working port, big weather and green hills do well here. People who need sun do not.",
-  "whyDistinct": "River-mouth exposure to Pacific storms combined with marine layer and Coast Range orographic lift produces sustained cool wetness.",
+  "summaryShort": "A steep port town on the Columbia’s south shore, about 16 km inside the river mouth, where Pacific air keeps winters wet and mild and summers cool and dry.",
+  "summaryImmersive": "Rain is the main fact of a year in Astoria. About 1,790 mm falls, and November, December and January each bring roughly 275 mm, while July gets under 20 mm. The town climbs hills on the south shore of the Columbia, about 16 km inside the river mouth, with the Pacific open to the west and the Coast Range rising to the east and south. Ocean air holds the temperature in a narrow band: winter afternoons near 10°C, summer afternoons near 20°C, and frost on about 30 nights a year. The National Weather Service describes frequent cloudy skies in winter, dense autumn fog that can last for days, and a summer sea breeze that pushes up the river by early afternoon and stops the day’s warming. Windstorms come off the Pacific between October and March. Pilots based here still take ships across the Columbia Bar, and the waterfront mixes fishing boats, museums and visitors.",
+  "whyDistinct": "The Columbia breaks through the coastal hills here, and Pacific air moves in over the estuary with little to stop it. The weather service notes that cooler ocean air soon ends any warm spell, so in this record afternoons average under 22°C even in August and no day in an average year reaches 35°C. Fronts from the ocean bring nearly 90% of the year’s rain between early October and mid-May, and rainfall rises with the terrain: the coast gets about 1,650–2,290 mm a year, the Coast Range just inland over 3,050 mm. In summer, high pressure offshore shuts off the rain and a sea breeze commonly runs up the river by early afternoon. In winter, cold air from east of the Cascades can drain west through the Columbia Gorge and turn rain to ice. These mechanisms come from published station descriptions; how strongly each acts on a given street is not measured here.",
   "climate": {
    "tempHighC": [
     9.2,
@@ -103,63 +103,79 @@
    "hardinessZone": "8b"
   },
   "soil": {
-   "texture": "Silty loam over marine sediments",
+   "texture": "Silt loams: the Astoria series on the forested hills, formed from shale and siltstone; Knappa and Walluski soils on terraces; diked tidal flats in the lowlands",
    "drainage": "moderate",
    "phRange": [
-    5,
-    6
+    4.5,
+    5.5
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "USDA describes the Astoria series, named for the town, as deep, well-drained silt loams weathered from shale and siltstone in the Coast Range, and a related series description calls them very strongly acid. Knappa (well drained) and Walluski (moderately well drained) soils occupy terraces, while the airport lowlands are diked tidal flats. No published pH range was opened, so 4.5–5.5 is an editor’s estimate."
   },
   "growability": {
    "score": 56,
    "hardinessZone": "8b",
    "growsWell": [
-    "Cool-maritime berries",
-    "Brassicas",
-    "Rhododendrons"
+    "Spinach, chard, endive and other cool-season greens",
+    "Cauliflower and other brassicas",
+    "Root crops in loose, deep soil",
+    "Peas, and bush beans, which stand up to wind better than tall types",
+    "Scab-resistant apples such as Liberty"
    ],
    "tricky": [
-    "Heat-loving crops",
-    "Stone fruit"
-   ]
+    "Tomatoes and peppers, which need short-season varieties and protection",
+    "Cucumbers and basil, which need warmth and shelter from wind",
+    "Tall plants on windy, exposed sites",
+    "Apples and pears prone to scab in the humid, still air"
+   ],
+   "orchard": "OSU Extension names very high humidity and poor air flow as the coast’s apple-scab pressure; it advises pruning for airflow, orchard sanitation and resistant apples such as Liberty, Akane, Chehalis, Prima and Tydeman Red. Its home-orchard guide says low summer temperatures and rain limit fruit growing on the coast.",
+   "homeGarden": "The 2023 USDA map places Astoria in zone 8b. OSU Extension favours cool-season greens, brassicas, peas and root crops on the coast, and suggests raised beds, which drain better and warm earlier, and compost; tomatoes need the earliest-maturing varieties and protection."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "stable"
+    "trend": "worsening",
+    "note": "Forest covers the hills around town, but the wet coastal climate keeps local fire risk low; EPA expects the area burned by Northwest forest fires in an average year to more than double by 2100."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The weather service warns that heavy winter rain can inundate the lowlands and that storm-surge high tides can push seawater across highways; the wettest five days of an average year bring about 150 mm in this record."
    },
    "drought": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Only about 2% of the year’s rain falls in July and August and the longest dry spell of an average year runs about 30 days, but the annual supply is large, about 1,790 mm."
    },
    "extremeHeat": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "No day in an average year reaches 35°C in this record, and the weather service says temperatures above 37.8°C have come only twice since 1890, both 38.3°C, on 1 July 1942 and 27 June 2021."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −5.6°C in this record; the airport’s record low is −14.4°C (1972 and 1990), and cold east winds from the Columbia Gorge can bring freezing rain."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "In September 2020 Oregon air quality reached unhealthy or hazardous levels in all parts of the state during the Labor Day fires, though the advisory lifted on the coast before inland areas."
    },
    "storm": {
-    "level": "elevated",
-    "trend": "stable"
+    "level": "high",
+    "trend": "stable",
+    "note": "The weather service calls destructive windstorms common: winds across the lowlands often exceed 80 km/h, the 1962 Columbus Day storm reached 167 km/h, and the December 2007 gale brought gusts above 160 km/h at Astoria."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "mixed",
+    "note": "Oregon’s geological survey classed about 55% of the city as highly susceptible to shallow landslides (2013); a slow slide near 27th Street and Grand Avenue red-tagged five homes in January 2024."
    },
    "coastal": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "Parts of downtown and the waterfront lie within the area DOGAMI models for a Cascadia earthquake tsunami; the Astoria tide gauge shows relative sea level nearly flat since 1925 (−0.14 ± 0.29 mm a year)."
    }
   },
   "scores": {
@@ -173,121 +189,1206 @@
   "liveSignals": {
    "costPressure": 50,
    "accessFriction": 56,
-   "note": "Columbia-mouth weather is famously dim and wet; Portland International is a 100-mile drive and the local economy still leans on a thinning port and tourism base.",
+   "note": "In 2020, 10.2% of Astoria’s 5,266 housing units were vacant and 52.2% of occupied homes were rented, against 23.8% vacant across Clatsop County. U.S. Route 30 follows the Columbia to Portland and U.S. Route 101 crosses the Astoria–Megler Bridge to Washington; Astoria Regional Airport has had no scheduled passenger flights since SeaPort Airlines ended service in 2011.",
    "sources": [
     {
-     "label": "Niche — Astoria OR",
-     "url": "https://www.niche.com/places-to-live/astoria-clatsop-or/"
+     "label": "Wikipedia — Astoria, Oregon (2020 census housing; transportation)",
+     "url": "https://en.wikipedia.org/wiki/Astoria,_Oregon"
     },
     {
-     "label": "NOAA — Astoria climate normals",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Clatsop County, Oregon (2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Clatsop_County,_Oregon"
     }
    ]
   },
   "relocationFit": [
-   "maritime-loving remote workers"
+   "cool-summer living",
+   "small port city",
+   "remote work",
+   "maritime culture"
   ],
   "travelFit": [
-   "Goonies tourism",
-   "Columbia bar",
-   "port food"
+   "maritime history",
+   "shipwrecks and the bar",
+   "Lewis and Clark sites",
+   "film locations",
+   "storm watching"
   ],
-  "whoWouldLove": "People who romanticize storm-coast ports.",
-  "whoMightNot": "Sun-seekers; relocators reliant on metro-scale services or a major airport at the door.",
-  "confidence": "high"
+  "whoWouldLove": "People who like cool summers, steady winter rain, storm-watching, maritime history and a working river port, and who do not mind grey skies for much of the year.",
+  "whoMightNot": "Anyone who needs sun and warm summer evenings, flat streets, or scheduled flights close by, and anyone unwilling to plan around landslide-prone slopes and the Cascadia tsunami zone.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Astoria",
+    "role": "hub",
+    "population": "10,181 (2020)",
+    "note": "Clatsop County seat, founded as Fort Astoria in 1811 and incorporated in 1876; home of the Columbia River Bar Pilots and a deepwater port."
+   },
+   {
+    "name": "Warrenton",
+    "role": "town",
+    "population": "6,277 (2020)",
+    "note": "About 6 km west-southwest across Youngs Bay; built on tidal flats behind dikes raised by Chinese labourers, with Astoria Regional Airport and Fort Stevens."
+   },
+   {
+    "name": "Seaside",
+    "role": "resort",
+    "population": "7,115 (2020)",
+    "note": "About 22 km south-southwest on the open coast; Oregon’s oldest ocean resort community, partly in a tsunami inundation zone, where voters in 2016 approved bonds to move schools out of it."
+   },
+   {
+    "name": "Ilwaco, Washington",
+    "role": "town",
+    "population": "1,087 (2020)",
+    "note": "About 19 km northwest across the river on Baker Bay; named for the Lower Chinook leader Elwahko Jim, son-in-law of Chief Comcomly."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Climb the Astoria Column",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "On Coxcomb Hill above downtown; 164 steps of an interior spiral stair climb to a deck overlooking the river mouth, and a spiral sgraffito frieze of regional history wraps the outside."
+   },
+   {
+    "label": "Columbia River Maritime Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Oregon’s official state maritime museum, on the waterfront since 1982, with exhibits on bar rescues and the salmon era and the Lightship Columbia moored nearby."
+   },
+   {
+    "label": "Fort Clatsop, Lewis and Clark National Historical Park",
+    "kind": "historic",
+    "season": "winter",
+    "note": "A replica of the expedition’s 1805–06 winter camp, about 7 km south-southwest of town; visiting in the rain shows what the Corps endured."
+   },
+   {
+    "label": "Peter Iredale wreck and the South Jetty, Fort Stevens State Park",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "About 12 km west; the bow and ribs of a barque wrecked in 1906 lie on the beach, and the South Jetty platform is the most accessible place to watch ships cross the bar."
+   },
+   {
+    "label": "Ride the Astoria Riverfront Trolley",
+    "kind": "urban",
+    "season": "summer",
+    "note": "A 1913 streetcar on a 4.8 km line along the river, run by volunteers, typically daily from May through September and sometimes during spring break."
+   },
+   {
+    "label": "Cape Disappointment Lighthouse trail",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "About 20 km west-northwest across the river in Washington; a steep trail of about 1.2 km to the lighthouse gives a more dramatic view of the bar than the South Jetty."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "placeId": "cannon-beach-or",
+    "label": "Cannon Beach, OR",
+    "note": "On the open coast about 34 km south-southwest: the atlas record gives about 2,320 mm of precipitation a year against Astoria’s 1,790 mm, with winter afternoons averaging about 10°C there and summer afternoons about 19°C."
+   },
+   {
+    "placeId": "hood-river-or",
+    "label": "Hood River, OR",
+    "note": "In the Columbia River Gorge about 187 km east-southeast: in the atlas record summer afternoons there average about 28°C and winter afternoons about 7°C, with about 830 mm of precipitation a year."
+   },
+   {
+    "placeId": "forks-wa",
+    "label": "Forks, WA",
+    "note": "On the Olympic Peninsula about 200 km north-northwest: summer afternoons there average about 20°C, much as at Astoria, but the atlas record gives about 2,770 mm of precipitation a year."
+   }
+  ]
  },
  "experience": {
-  "feel": "Astoria feels like a storm-lashed river mouth — one of the continent's narrowest annual temperature ranges, fewer than 70 sunny days a year, and a persistent marine gloom that makes summer highs of 20°C feel like a gift.",
+  "feel": "Cool, damp and soft-edged: winter afternoons near 10°C, summer afternoons near 20°C, measurable rain on about 191 days a year at the airport, and fog that can settle in for days in autumn.",
   "seasons": {
-   "winter": "Mild and wet — highs near 9°C, nights near 3°C, and Pacific systems stacking against the Columbia bar with fog that can sit for days.",
-   "spring": "Slow brightening — highs climb through the low teens, rhododendrons along the hills, and the first clear afternoons that reveal the river mouth in full.",
-   "summer": "The gentle season — highs near 21°C, the driest months still carry marine layer mornings, and locals treat a sunny August week like a festival.",
-   "autumn": "Return of the storms — October rains exceed 180 mm, gales rake the headlands, and the port character reasserts itself."
+   "winter": "Afternoons near 10°C and nights near 3°C, with about 730 mm of rain from December to February and snow on the ground on about one day a year. Gales off the Pacific, and cold east winds down the Columbia Gorge that can bring freezing rain, are the season’s hazards.",
+   "spring": "Slow and damp. Afternoons climb from about 12°C in March to 16°C in May and nights from 3°C to 7°C. March and April are often damp and cool, with only a few warm, dry days, though a spell of offshore wind can lift late-April to June afternoons above 27°C.",
+   "summer": "Mild and mostly dry: afternoons near 20°C and nights near 11°C, with about 19 mm of rain in July. A sea breeze up the river by early afternoon stops the day’s warming, and warm spells soon give way to ocean air; the record, 38.3°C, was set on 1 July 1942 and tied on 27 June 2021.",
+   "autumn": "September stays mild and fairly dry, with afternoons near 20°C; by mid-October the rain returns, and November brings about 275 mm. Longer nights let dense fog form on clear nights, and it can linger for several days."
   },
-  "travelerFit": "Visitors come for Goonies nostalgia, Columbia bar drama, and the romance of a working storm coast.",
-  "residentFit": "It suits maritime-loving remote workers who can tolerate Portland International 160 km away and an economy still tied to port and tourism.",
-  "texture": "It asks for a few compromises: coastal and storm exposure rank high, and sea-level rise presses the estuary edges."
+  "travelerFit": "Visitors come for maritime history at the Columbia River Maritime Museum, the view from the Astoria Column, the Lewis and Clark winter camp at Fort Clatsop, the Peter Iredale wreck and South Jetty at Fort Stevens, and locations from The Goonies (1985).",
+  "residentFit": "It suits people who want a small county seat with a community college, a deepwater port and cool summers, and who accept driving toward Portland, about 117 km southeast in a straight line, for a major airport.",
+  "texture": "The hills that give Astoria its views are also its hazard: state geologists class about 55% of the city as highly susceptible to shallow landslides, and parts of the low waterfront lie within the modelled Cascadia tsunami zone."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Astoria 1991–2020",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Precipitation corrected to GHCN-Daily USW00094224 (Astoria airport, 5.3 km away, 35 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "City of Astoria — municipal context",
+    "label": "NOAA National Weather Service Portland — Climate of Astoria (revised through January 2024)",
+    "kind": "noaa",
+    "note": "Geography, fog, rainfall distribution, snowfall of about 3.6 cm a year, windstorms and record temperatures.",
+    "url": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf"
+   },
+   {
+    "label": "Wikipedia — Astoria, Oregon (history, 2020 census, climate table from NOAA 1991–2020 normals, Astoria Regional Airport)",
     "kind": "other",
-    "url": "https://www.astoriaor.gov/"
+    "note": "Airport normal precipitation 1,785 mm; measurable precipitation on 191 days; elevation 36 m (GNIS).",
+    "url": "https://en.wikipedia.org/wiki/Astoria,_Oregon"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png"
+   },
+   {
+    "label": "Chinook Observer — New plant hardiness map shows higher temps (2023)",
+    "kind": "other",
+    "note": "Lists Astoria as zone 8b on the 1990, 2012 and 2023 maps (read from a search result); the USDA map colour at Astoria matches 8b.",
+    "url": "https://chinookobserver.com/2023/11/28/new-plant-hardiness-map-shows-higher-temps"
+   },
+   {
+    "label": "U.S. EPA — What Climate Change Means for Oregon (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
+   },
+   {
+    "label": "National Park Service — Fort Clatsop",
+    "kind": "other",
+    "url": "https://www.nps.gov/lecl/learn/historyculture/fort-clatsop.htm"
+   },
+   {
+    "label": "National Park Service — Lewis and Clark NHP, History & Culture: Tribes",
+    "kind": "other",
+    "url": "https://www.nps.gov/lewi/learn/historyculture/histcult-people-tribes.htm"
+   },
+   {
+    "label": "Wikipedia — Columbia Bar",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Columbia_Bar"
+   },
+   {
+    "label": "Wikipedia — Fort Stevens (Oregon)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Stevens_(Oregon)"
+   },
+   {
+    "label": "Wikipedia — Great Coastal Gale of 2007",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_Coastal_Gale_of_2007"
+   },
+   {
+    "label": "Wikipedia — Tonquin (1807 ship)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tonquin_(1807_ship)"
+   },
+   {
+    "label": "Wikipedia — Astoria Column",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Astoria_Column"
+   },
+   {
+    "label": "Wikipedia — Astoria–Megler Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Astoria–Megler_Bridge"
+   },
+   {
+    "label": "NOAA Tides & Currents — U.S. linear relative sea level trends (Astoria 9439040)",
+    "kind": "noaa",
+    "note": "−0.14 ± 0.29 mm a year, 1925–2024 (read from a search result).",
+    "url": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf"
+   },
+   {
+    "label": "DOGAMI — Landslide hazard and risk study, City of Astoria (press release, 2013)",
+    "kind": "other",
+    "note": "About 55% of the city highly susceptible to shallow landslides (read from a search result).",
+    "url": "https://pubs.oregon.gov/dogami/nr/press-release-2013-10-16.pdf"
+   },
+   {
+    "label": "DOGAMI Open-File Report O-22-01 — tsunami evacuation analysis, Astoria",
+    "kind": "other",
+    "note": "Read from a search result.",
+    "url": "https://pubs.oregon.gov/dogami/ofr/O-22-01/p-O-22-01.htm"
+   },
+   {
+    "label": "OSU Extension — The best vegetables to grow in Oregon’s coastal climate",
+    "kind": "other",
+    "note": "Read from a search result.",
+    "url": "https://extension.oregonstate.edu/gardening/vegetables/best-vegetables-grow-oregons-coastal-climate"
+   },
+   {
+    "label": "OSU Extension — How to manage apple scab during Oregon’s wet spring months",
+    "kind": "other",
+    "note": "Read from a search result.",
+    "url": "https://extension.oregonstate.edu/news/how-manage-apple-scab-during-oregons-wet-spring-months"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description, Astoria series",
+    "kind": "usda",
+    "note": "Read from a search result; the page itself could not be opened.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/A/ASTORIA.html"
+   },
+   {
+    "label": "Wikipedia — Warrenton, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Warrenton,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Seaside, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Seaside,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Ilwaco, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ilwaco,_Washington"
+   },
+   {
+    "label": "Wikipedia — Clatsop County, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clatsop_County,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Peter Iredale",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Peter_Iredale"
+   },
+   {
+    "label": "Wikipedia — Astoria Riverfront Trolley",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Astoria_Riverfront_Trolley"
+   },
+   {
+    "label": "Wikipedia — Columbia River Maritime Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Columbia_River_Maritime_Museum"
+   },
+   {
+    "label": "Wikipedia — Clatsop Plains",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clatsop_Plains"
+   },
+   {
+    "label": "Oregon DEQ — Advisory lifted for Oregon coast (September 2020; read from a search result)",
+    "kind": "other",
+    "url": "https://apps.oregon.gov/oregon-newsroom/OR/DEQ/Posts/Post/air-quality-update--advisory-lifted-for-oregon-coast--smoke-to-remain-elsewhere-next-couple-of-days-71145"
+   },
+   {
+    "label": "LRAPA and DEQ — Wildfire smoke brings record poor air quality to Oregon (15 September 2020; read from a search result)",
+    "kind": "other",
+    "url": "https://www.lrapa-or.gov/download/117/2020/4253/09-15-2020-wildfire-smoke-brings-record-poor-air-quality-to-oregon-new-data-shows"
+   },
+   {
+    "label": "City of Astoria — 27th Street and Grand Avenue landslide (read from a search result)",
+    "kind": "other",
+    "url": "https://astoria.gov/27th_and_Grand_Landslide.aspx"
+   },
+   {
+    "label": "Bend Bulletin — Landslide threatens homes in Astoria (January 2024; read from a search result)",
+    "kind": "other",
+    "url": "https://bendbulletin.com/?p=465215"
+   },
+   {
+    "label": "OPB — Supreme Court denies Chinook petition for federal recognition (25 March 2026; read from a search result)",
+    "kind": "other",
+    "url": "https://www.opb.org/article/2026/03/25/chinook-indian-nation-supreme-court-petition/"
+   },
+   {
+    "label": "U.S. Congress — Clatsop-Nehalem Restoration Act, H.R. 5215 (2014; read from a search result)",
+    "kind": "other",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-113hr5215ih/html/BILLS-113hr5215ih.htm"
+   },
+   {
+    "label": "OPB — New evacuation models for tsunami on the Oregon coast (2022; read from a search result)",
+    "kind": "other",
+    "url": "https://opb.org/article/2022/03/18/new-evacuation-models-tsunami-oregon-coast"
+   },
+   {
+    "label": "OSU Extension — EC 819, Growing tree fruits and nuts in the home orchard (read from a search result)",
+    "kind": "other",
+    "url": "https://extension.oregonstate.edu/catalog/pub/ec-819-growing-tree-fruits-nuts-home"
+   },
+   {
+    "label": "OSU Extension — Coastal gardening: how to succeed in wind and microclimates (read from a search result)",
+    "kind": "other",
+    "url": "https://extension.oregonstate.edu/news/coastal-gardening-how-succeed-wind-microclimates"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description, Quartzville (competing series note on Astoria soils; read from a search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/Q/QUARTZVILLE.html"
+   },
+   {
+    "label": "USDA NRCS — Official soil series descriptions, Knappa and Walluski (read from a search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WALLUSKI.html"
+   },
+   {
+    "label": "Wikimedia Commons — File:Astoria-Megler Bridge.jpg (CC BY 4.0, Nils Huenerfuerst)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Astoria-Megler_Bridge.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, with precipitation corrected to the Astoria airport gauge (GHCN-Daily USW00094224, 5.3 km away, 35 overlapping years) because the raw grid overstates rainfall at the river mouth; the grid cell sits at an elevation of 21 m against the town’s published 36 m. Sunshine is not measured here. Fog, sea-breeze and cold-air descriptions come from the National Weather Service’s station summary, not from local measurements across town. The hardiness zone (8b) is read from the 2023 USDA map and a newspaper table; the grid’s coldest night of an average year (−5.6°C) would fall in zone 9a, and an OSU Extension page places the coast from Astoria south in 9a, so the town sits close to the 8b/9a line. The soil pH range is an editor’s estimate, and risk levels and scores are editorial. Landslide, tsunami, sea-level, soil and garden facts rest partly on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Slightly drier summers, rising seas pressuring estuary.",
-   "outlook2100": "Continued marine ecosystem reorganization.",
+   "outlook2050": "EPA expects Oregon’s coastal waters to grow warmer and more acidic, harming shellfish and the plankton young salmon eat, and Cascade snowpack to melt three to four weeks earlier by 2050, lowering summer streamflow.",
+   "outlook2100": "EPA expects the area burned by Northwest forest fires in an average year to more than double by the end of the century. In the editor’s reading, how much global sea-level rise reaches Astoria’s waterfront depends on how it compares with the uplift that has kept local sea level nearly flat.",
    "keyShifts": [
     {
-     "variable": "Sea level",
-     "direction": "up"
+     "variable": "Ocean acidity",
+     "direction": "up",
+     "note": "EPA: upwelling makes Oregon’s coastal water more acidic than most of the ocean, and rising acidity thins shells and plankton skeletons."
     },
     {
-     "variable": "Summer dry spells",
-     "direction": "up"
+     "variable": "Area burned by forest fire (smoke source)",
+     "direction": "up",
+     "note": "EPA: likely to more than double in the Northwest in an average year by 2100."
+    },
+    {
+     "variable": "Summer streamflow",
+     "direction": "down",
+     "note": "EPA: Cascade snowpack down about 20% since 1950 and likely to melt three to four weeks earlier by 2050."
+    },
+    {
+     "variable": "Relative sea level at Astoria",
+     "direction": "mixed",
+     "note": "NOAA tide gauge trend −0.14 ± 0.29 mm a year for 1925–2024, statistically flat; EPA still warns that rising seas will threaten coastal development."
+    },
+    {
+     "variable": "Summer afternoon highs",
+     "direction": "up",
+     "note": "June–August highs in this record are 0.2°C warmer than the 1991–2020 means, a small change."
     }
    ],
-   "resilienceNote": "Climate moderation is profound; coastal exposure is the vulnerability."
+   "resilienceNote": "In the editor’s reading, the ocean keeps Astoria out of heat extremes and deep cold; its main vulnerabilities are windstorms, landslides on wet slopes and a Cascadia tsunami, none of which a warmer climate removes."
   },
   "deepSections": [
    {
-    "id": "astoria-columbia-mouth-and-pacific-fog-machine",
-    "title": "River mouth, ocean air and the grey season",
+    "id": "astoria-ocean-air-and-the-grey-months",
+    "title": "Ocean air, river gap and the grey months",
     "paragraphs": [
-     "Astoria faces the Columbia estuary a few kilometres from the open Pacific. Marine air moves in over the water with nothing to stop it, so winters are grey and wet for weeks at a time and summers are cool. Summer mornings often start in low cloud or fog that clears back to the beaches by afternoon.",
-     "The town climbs a steep hill between the Columbia and Youngs Bay. The waterfront is windier and stays cool almost all year. Streets higher on the hill get a little more sun when the fog is shallow, and they take the full force of winter gales. Seaside and Cannon Beach, on the open coast to the south, are foggier in summer."
+     "The National Weather Service’s climate summary for Astoria describes a place hemmed by fairly low hills to the north, east and south and open to the Pacific on the west. For pilots, fog and low cloud are the main hazards: stratus banks against the hills before and during storms, and when the air cools below the water temperature, fog forms easily and rolls in from the ocean, the Columbia or Youngs Bay, often lasting into the next day.",
+     "The seasons follow the Pacific. Nearly 90% of the year’s rain falls between early October and mid-May and only about 2% in July and August, when high pressure offshore shuts off the moisture and north-to-northwest winds blow in the afternoons. A sea breeze usually pushes up the Columbia by early afternoon and stops the day’s warming, so summer afternoons near 20°C are typical and warm spells do not last. Offshore winds in late spring can briefly lift afternoons above 27°C."
     ]
    },
    {
-    "id": "astoria-fishing-port-and-rainy-season-flood",
-    "title": "A working port, winter storms and tsunami ground",
+    "id": "astoria-low-ground-and-high-ground",
+    "title": "Low ground by the bay, high ground on the hill",
     "paragraphs": [
-     "Astoria still works for a living. Fishing, seafood processing, the river pilots and the Coast Guard keep people employed when tourism is slow, and housing has stayed cheaper than in the resort towns down the coast. Columbia Memorial Hospital handles everyday care. Specialists and the nearest major airport are in Portland, about two hours away.",
-     "Winter storms are the regular hazard. The Great Coastal Gale of December 2007 brought hurricane-force gusts, and it cut power and road links for days. Steep, wet slopes in town are prone to landslides. The low waterfront lies in the tsunami zone for a Cascadia earthquake. For any address, look at the slope, the elevation and the evacuation route."
+     "Conditions change over short distances. The airport, across Youngs Bay in Warrenton, sits on diked flood plain and tidal flats, and the weather service notes that this low, bog-like ground collects chilly air, with fog and frost. The dune lands of the Clatsop Plains to the south, with shallow lakes and cranberry bogs, are also prone to fog and frost. Hillside streets in Astoria probably sit above that pooled air, an inference from terrain; no local measurements compare them.",
+     "Rain changes with terrain too. The weather service puts coastal rainfall at about 1,650–2,290 mm a year, while the Coast Range just inland gets over 3,050 mm. This atlas record uses a 1 km grid whose rainfall was corrected down to the airport gauge, because the raw grid overstated rain at the river mouth; it gives about 1,790 mm a year, close to the airport’s 1991–2020 normal of 1,785 mm. Snow is rare: Astoria averages about 3.6 cm a year, and it most often falls above an elevation of about 240 m."
+    ]
+   },
+   {
+    "id": "astoria-wind-water-and-moving-ground",
+    "title": "Wind, water and moving ground",
+    "paragraphs": [
+     "Destructive windstorms are common between October and March. Hills to the south and southeast shelter the town from the strongest southerly winds, but winds across the lowlands between the ocean and Astoria often exceed 80 km/h and commonly exceed 113 km/h. The Columbus Day storm of 1962 brought south winds of 167 km/h, and in the Great Coastal Gale of December 2007 gusts above 160 km/h were reported at Astoria while 36,000 Oregon customers lost power.",
+     "The rain that greens the hills also loosens them. Oregon’s geological survey classed about 55% of the city as highly susceptible to shallow landslides in 2013, and in January 2024 a slow slide near 27th Street and Grand Avenue, part of an older slide dating to the 1950s, led the city to post five homes as unsafe to occupy. On low ground, storm-driven high tides can push seawater across roads, and parts of downtown lie within the area modelled for a Cascadia tsunami. Anyone buying should check slope, elevation and the walking route to high ground."
+    ]
+   },
+   {
+    "id": "astoria-gardening-cool-and-wet",
+    "title": "Gardening in a cool, wet climate",
+    "paragraphs": [
+     "OSU Extension’s guide to vegetables in Oregon’s coastal climate favours cool-season crops: spinach, chard, endive and escarole, cauliflower and other brassicas, peas, and root crops in loose, deep soil. Bush beans and other bush types stand up to wind better than tall ones. Extension suggests raised beds, which drain better and warm earlier, and compost for the coast’s acidic soils.",
+     "Heat-loving crops are the hard part. Extension advises the earliest-maturing tomato varieties, protection and the sunniest spot, and says cloches may be essential for tomatoes, cucumbers, basil and peppers; one OSU Master Gardener says tomatoes are one thing the coast cannot do well. For fruit trees, OSU’s apple-scab guidance names very high humidity and poor air flow as the coast’s disease pressure and lists scab-resistant apples such as Liberty, Akane, Chehalis, Prima and Tydeman Red."
     ]
    }
   ]
  },
  "history": {
-  "why": "River, ocean, and Coast Range meet at a single bar. Pacific storms ride the Columbia estuary inland while marine stratus and fog stall against the coastal hills, so sunshine is scarce and the annual temperature range stays unusually tight. Orographic lift on the Coast Range wrings extra rain from the same systems that soak the Olympic west slope farther north. The bar itself, where river current collides with swell, is why the town still feels like a working storm port rather than a mild Cfb average copied from inland Oregon.",
-  "seasons": {
-   "winter": "Storm season on the bar — afternoons near 10°C, nights just above freezing, and Pacific gales that drive rain sideways up the hillside streets. Daylight is short and sunshine scarcer still; ships wait offshore for the bar to calm, and storm-watchers gather at the jetties to see waves explode against the rocks. Snow is a rare novelty.",
-   "summer": "Mild and breezy — afternoons near 20°C, evenings near 11°C, and a marine layer that often hangs over the river mouth until midday before burning back. Air conditioning is almost unknown: when Portland bakes, Astoria is a sweater town, and the long evenings belong to the waterfront trolley and the sea lions on the docks."
-  },
-  "contrasts": [
-   {
-    "label": "Portland (≈150 km E, up the Columbia)",
-    "note": "Behind the Coast Range, summers run far hotter and sunnier, winters a little colder, and the year brings well under half of Astoria's rain."
-   },
-   {
-    "label": "Long Beach Peninsula (across the river mouth)",
-    "note": "The open-ocean shore north of the bar takes the Pacific wind and storm surf head-on — the same mild temperatures with even more exposure."
-   }
-  ],
+  "why": "Astoria’s weather is the Pacific’s weather, delivered through a gap. The Columbia breaks through the coastal hills here, and ocean air moves in over the estuary with little to stop it: winter afternoons stay near 10°C, summer afternoons near 20°C, and frost comes on only about 30 nights a year. Fronts from the ocean bring nearly 90% of the rain between October and May, and the hills behind town catch fog and low cloud. In summer a sea breeze up the river caps the day’s warmth. Now and then cold air from the interior drains west down the Columbia Gorge and turns rain to ice.",
   "history": [
-   "Lewis and Clark spent the winter of 1805–06 in a log stockade a few kilometres from present-day Astoria, and they did not enjoy it. By their count it rained on all but a dozen of the hundred-odd days they spent at Fort Clatsop; their clothes rotted, fleas infested their furs, and they lived largely on elk and on fish and roots bought from their Clatsop neighbours, who had been trading with European ships at the river mouth for years. Chinook and Clatsop villages controlled the lower Columbia, and their headman Comcomly was a shrewd broker for everyone who arrived by sea.",
-   "Five years later the fur magnate John Jacob Astor sent the ship Tonquin around Cape Horn to found a trading post at the river's mouth. Eight men drowned trying to find a channel across the bar, and after landing the colonists the Tonquin sailed north to trade, where its abrasive captain insulted a local chief; attackers swarmed the ship, and a wounded crewman blew up its powder magazine, killing everyone aboard. Fort Astoria survived — the first American settlement on the Pacific coast — but during the War of 1812 Astor's partners sold it to the British North West Company. When a British warship arrived to capture it, the captain found the fort had already changed hands and could only run up his flag.",
-   "In the late nineteenth century salmon made Astoria rich. Dozens of canneries lined the waterfront on pilings, staffed largely by Chinese crews and supplied by Finnish, Swedish and Norwegian fishermen who filled the hillside neighbourhoods with churches, saunas and union halls. The salmon runs collapsed under overfishing and dams, the canneries closed one by one, and Astoria settled into its role as a small, steep port with a lot of history and a famous view. Hollywood found it in the 1980s — The Goonies was filmed here — and the Columbia River Maritime Museum now tells the story of the bar that has sunk around two thousand ships."
+   "The lower Columbia was home to the Chinook, Clatsop, Kathlamet, Klatskanie and Tillamook peoples, and the river carried a trade network that reached along the coast and into the interior. When Lewis and Clark arrived in 1805, some 400 Clatsop lived in villages on the south shore and down the coast to Tillamook Head, with the Chinook on the north bank. The Corps of Discovery wintered at Fort Clatsop, about 7 km south-southwest of today’s town, from December 1805 to March 1806, trading for dried fish and roots and killing 131 elk. Patrick Gass wrote that from early November to late March there were no more than twelve days without rain. On leaving, the captains gave the fort to the Clatsop leader Coboway. Smallpox brought by shipwrecked explorers and fur traders cut Indigenous populations sharply.",
+   "In 1811 John Jacob Astor’s Pacific Fur Company built Fort Astoria here, the first permanent American settlement west of the Rocky Mountains. During the War of 1812 the company’s officers sold it to the North West Company, which renamed it Fort George, and the area became American only with the Oregon Treaty of 1846. The first U.S. post office west of the Rockies opened here in 1847, and the city was incorporated in 1876. Salmon canning, lumber and shipping built the town, and about 30 canneries still worked along the Columbia in 1945. Bumble Bee closed its last Astoria cannery in 1980, the Astoria Plywood Mill, the city’s largest employer, closed in 1989, and freight rail service ended in 1996.",
+   "From the late 19th century immigrants reshaped the town. Swedes, Swedish-speaking Finns and other Nordic settlers took fishing jobs and lived largely in Uniontown, near today’s bridge, while Chinese workers did much of the cannery labour; by the late 1800s about 22% of Astoria was Chinese. Sikhs from Punjab came too, and the Ghadar Party, which sought to end British rule in India, was founded in Astoria on 15 July 1913. Today tourism, an art scene and light manufacturing lead the economy, cruise ships have called since 1982, and The Goonies, filmed in town and released in 1985, still draws visitors. The Clatsop-Nehalem Confederated Tribes, terminated by Congress in 1954, have sought restoration bills, and the Chinook Indian Nation still seeks federal recognition after the Supreme Court declined to hear its case in March 2026."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Furs, fish and bar",
   "deep": [
-   "Washington Irving immortalised the Astor venture in his 1836 book Astoria, turning a commercial failure into an epic of the frontier. The Tonquin disaster happened at Clayoquot Sound on Vancouver Island, where the Tla-o-qui-aht people had reason to resent the captain's contempt. The fur post at the river mouth, renamed Fort George under the British, became a minor depot of the Hudson's Bay Company after it moved its headquarters upriver to Fort Vancouver, and the United States only gained clear title when the boundary was settled in 1846.",
-   "The Columbia River Bar, where the river's current collides with Pacific swells over shifting sand, earned the name Graveyard of the Pacific. Since 1846 a specialised corps of bar pilots has met every large ship offshore and guided it across. The rusted ribs of the Peter Iredale, a British sailing ship driven ashore in 1906, still stick out of the sand at Fort Stevens, and the Coast Guard trains its surf rescue crews on the bar because there is no harder water in the country.",
-   "On the night of 21 June 1942 a Japanese submarine, I-25, surfaced off the river mouth and fired seventeen shells at Fort Stevens, the old army post guarding the Columbia's south shore. Nobody was hurt and the fort's commander chose not to fire back, but it made Fort Stevens the only military installation in the contiguous United States attacked by an enemy during the Second World War.",
-   "Astoria's Victorian houses climb a hill so steep that some streets are staircases, and the Astoria Column on top, built in 1926 with a painted spiral frieze of local history, gives a view across the estuary to Washington. The 1966 Astoria–Megler Bridge, more than six kilometres long, ended the town's days as a dead end. Today the docks host sea lions, fishing boats and cruise ships, and the town's main worry is less the bar than the housing squeeze as remote workers discover a cool, cheap-ish, foggy port."
+   "The voyage that founded Astoria was costly from the start. Astor’s ship Tonquin reached the Columbia on 22 March 1811, and eight men drowned in boats sent to find a channel across the bar before the ship crossed two days later. After landing the colonists it sailed north to trade on Vancouver Island. At Clayoquot Sound in June, a dispute over Captain Jonathan Thorn’s treatment of a Tla-o-qui-aht elder ended with all but four of the crew killed; the survivors blew up the powder magazine and the ship sank. Joseachal, a Quinault interpreter, was the only one to return to Fort Astoria.",
+   "The Columbia Bar, a belt of shoals about 5 km wide and 10 km long where the river’s current meets the Pacific swell, earned the name Graveyard of the Pacific: about 2,000 large ships have sunk in and around it since 1792. The Army Corps of Engineers built the south jetty in 1884 and added the north jetty in 1914. The Columbia River Bar Pilots, based in Astoria, still guide ships across, and the Coast Guard’s National Motor Lifeboat School at Cape Disappointment trains surf-rescue crews in those waters. On Clatsop Spit the bow and ribs of the Peter Iredale, a steel barque driven ashore in 1906, still stand in the sand.",
+   "Fort Stevens, built in 1863–64 on the south shore of the river mouth, guarded the Columbia for more than eighty years. On the night of 21–22 June 1942 the Japanese submarine I-25 surfaced offshore and fired 17 shells from its deck gun, making the fort the first military installation in the contiguous United States to come under enemy fire in the Second World War. Nothing was damaged except the backstop of the post’s baseball field. The fort closed in 1947 and is now a state park within Lewis and Clark National Historical Park.",
+   "Two structures frame the modern town. The Astoria Column, dedicated in 1926 on Coxcomb Hill and paid for by the Great Northern Railway and Vincent Astor, carries a spiral sgraffito frieze painted by Attilio Pusterla, and 164 steps lead to the top. Down on the river, the Astoria–Megler Bridge opened on 29 July 1966 and completed U.S. Route 101; about 6.5 km long, it is the longest continuous truss bridge in North America and was built to withstand gusts of 240 km/h."
   ]
  },
  "hero": {
   "file": "Astoria-Megler Bridge.jpg",
-  "alt": "Astoria–Megler Bridge spanning the Columbia River mouth"
+  "alt": "Aerial view of the Astoria–Megler Bridge over the Columbia River at Astoria, Oregon, photographed on 28 June 2024"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,790 mm a year; Nov, Dec, Jan each about 275 mm; July under 20 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1787.8; Nov 276.7, Dec 278.3, Jan 272; Jul 19.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons near 10°C, summer afternoons near 20°C, frost on about 30 nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 9.7; summer meanHighC 20.3; frostDays 30",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Afternoons average under 22°C even in August; no day of 35°C in an average year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Aug highC 21.5; daysAbove35C 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 10°C, nights near 3°C, about 730 mm Dec–Feb, snow on the ground about one day",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 9.7, meanLowC 2.6, precipMm 733.8; snowpackDays 1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Afternoons 12°C in March to 16°C in May; nights 3°C to 7°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 11.8, May 16.4; lowC Mar 3.2, May 7.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 20°C, nights near 11°C, about 19 mm in July",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 20.3, meanLowC 10.9; Jul precipMm 19.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September afternoons near 20°C; November about 275 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep highC 20.3; Nov precipMm 276.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Wettest five days of an average year about 150 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual wettest5DayMm 150 mm in the sheet",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "About 2% of rain in July–August; longest dry spell about 30 days; about 1,790 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul 19.1 + Aug 27.4 of 1787.8 mm; longestDrySpellDays 29.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −5.6°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC -5.6 °C in the sheet",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "June–August highs 0.2°C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020 jjaHighDeltaC 0.2 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csb: driest summer month 19 mm, under a third of the wettest winter month; warmest month mean under 22°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul precip 19.1 vs Dec 278.3; Aug mean (21.5+11.7)/2 = 16.6°C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Cannon Beach 2,320 mm, winter 10°C, summer 19°C; Hood River summer 28°C, winter 7°C, 830 mm; Forks summer 20°C, 2,770 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "cannon-beach-or 10.4/19.4/2317.8; hood-river-or 6.7/28.1/830.2; forks-wa 8.1/20.4/2770.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Hills north, east and south; open to the Pacific on the west; Coast Range ridges east to southeast; dune lands",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf",
+    "quote": "hemmed by rather low mountains to the north, east and south. To the west, it is open to the Pacific Ocean",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Forested hills; dairy farms on lower lands along Youngs River and the Lewis and Clark River",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf",
+    "quote": "dairy and other farms that dot the lower lands, particularly along Youngs River and the Lewis and Clark River. Forest cover much of the surrounding hills",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Frequent cloudy winter skies; dense autumn fog lasting days; summer sea breeze by early afternoon; windstorms October–March",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf",
+    "quote": "sea breeze commonly blows inland up the Columbia River by early afternoon, thus stopping the diurnal rise in temperature",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Nearly 90% of rain early October–mid-May; coast 1,650–2,290 mm, Coast Range over 3,050 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf",
+    "quote": "Nearly 90 percent of the annual rainfall occurs between early October and mid-May… coast, rainfall is generally 65 to 90 inches… over 120 inches",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Pacific high shuts off moisture in summer; arctic air spills west via the Gorge bringing freezing rain; cooler ocean air ends warm spells",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf",
+    "quote": "Outbreaks of cold arctic air from east of the Cascades will occasionally spill into Western Oregon via the Columbia River Gorge",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Fog and low cloud the greatest flying hazards; stratus banks against hills; fog rolls in from ocean, Columbia or Youngs Bay and persists into next day",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf",
+    "quote": "fog and/or frost. When air temperatures drop below water temperatures, fog forms easily, or will roll in from the Pacific Ocean, Columbia River, and/or Youngs Bay",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Only about 2% of rain in July and August; north-northwest afternoon winds; late-spring offshore flow can bring 80s°F (above 27°C)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf",
+    "quote": "not uncommon to see temperatures into the 80s during late April through June. This will occur when winds blow from the land out to sea",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Airport on diked flood plain and tidal flats collecting chilly air with fog and frost; dune lands with lakes and cranberry bogs",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf",
+    "quote": "Low dikes shut out their waters… This increases the bog-like characteristics in collecting chilly air, with fog and/or frost",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Snow about 3.6 cm a year, most likely above about 240 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf",
+    "quote": "On average, Astoria receives 1.4 inches of snow annually. Most likely areas of snow will be the higher terrain above 800 feet",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Heavy winter rain can inundate lowlands; storm surge can push seawater across highways",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf",
+    "quote": "Heavy winter rains can inundate the lowlands… High tides enhanced by storm surge from gales can push seawater across highways",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Above 100°F (37.8°C) only twice since 1890: 101°F (38.3°C) on 1 July 1942 and 27 June 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf",
+    "quote": "Temperatures above 100 degrees are quite rare, only occurring twice since 1890… 101°F, occurring on 1st of July 1942 and 27th of June 2021",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record low 6°F (−14.4°C) in 1972 and 1990",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf",
+    "quote": "During the 1990 and 1972 cold snap, Astoria recorded its lowest temperature at 6°F above zero",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Destructive windstorms common; winds often exceed 50 mph (80 km/h), commonly 70 mph (113 km/h); Columbus Day 1962 104 mph (167 km/h); hills to S and SE shelter town",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf",
+    "quote": "Surface winds often exceed gale force (50 mph or greater) and have commonly exceed 70 mph… south winds peaked at 104 mph",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September warm and dry; wet weather by early to mid-October; dense fog on clear nights can persist several days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf",
+    "quote": "September is still warm and dry, but by early to mid-October, the wet autumn weather arrives… can persist for several days",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March and April often damp and cool with only a few warm dry days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pqr/climate/ClimateBookAstoria/pg1.pdf",
+    "quote": "March and April are often damp and cool, with only a few warm dry days",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Elevation 118 ft (36 m), GNIS",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Astoria,_Oregon",
+    "quote": "Elevation 118 ft (36 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "GNIS coordinates 46.18833, −123.81; draft point about 1.6 km west, in the town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Astoria,_Oregon",
+    "quote": "Coordinates: 46°11′18″N 123°48′36″W, source GNIS",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Wikipedia classes Astoria Csb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Astoria,_Oregon",
+    "quote": "Astoria lies within the Mediterranean climate zone (Köppen Csb), with cool winters and mild summers",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "10,181 (2020); county seat; founded 1811; incorporated 1876; deepwater port; Columbia River Bar Pilots headquarters",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Astoria,_Oregon",
+    "quote": "county seat of Clatsop County… population was 10,181 at the 2020 census… Founded in 1811",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "5,266 housing units, 10.2% vacant, 52.2% renter-occupied; US 30 to Portland; US 101 on the bridge; SeaPort ended 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Astoria,_Oregon",
+    "quote": "there were 5,266 housing units, of which 10.2% were vacant… 52.2% were renter-occupied",
+    "via": "page"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "Measurable precipitation on 191 days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Astoria,_Oregon",
+    "quote": "On average, 191 days have measurable precipitation",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Airport 1991–2020 normal precipitation 1,785 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Astoria,_Oregon",
+    "quote": "Precipitation inches (mm) … Year 70.26 (1,785), NOAA 1991–2020 normals",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Chinook, Clatsop, Kathlamet, Klatskanie and Tillamook; trade network; smallpox from shipwrecked explorers and fur traders",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Astoria,_Oregon",
+    "quote": "Indigenous populations decreased dramatically due to the introduction of smallpox from shipwrecked explorers and non-native fur traders",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Fort Astoria 1811; North West Company renamed it Fort George; Oregon Treaty 1846; first post office west of Rockies 1847; incorporated 1876; about 30 canneries 1945; Bumble Bee 1980; plywood mill 1989; BNSF 1996",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Astoria,_Oregon",
+    "quote": "In 1945, about 30 canneries could be found along the Columbia River",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Nordic settlers in Uniontown; 22% Chinese; Sikhs; Ghadar Party founded 15 July 1913; tourism, art, light manufacturing; cruise ships since 1982; The Goonies 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Astoria,_Oregon",
+    "quote": "the Ghadar Party… was officially founded on July 15, 1913, in Astoria",
+    "via": "page"
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "Clatsop Community College; deepwater port",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Astoria,_Oregon",
+    "quote": "Clatsop Community College is the city's two-year college",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Coxcomb Hill about 180 m; Column dedicated 1926; Great Northern and Vincent Astor; Pusterla sgraffito frieze; 164 steps",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Astoria_Column",
+    "quote": "The 125-foot-tall (38 m) column stands atop 600-foot (180 m) Coxcomb Hill",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Bar about 5 km wide and 10 km long; Graveyard of the Pacific; about 2,000 ships since 1792; jetties 1884 and 1914; bar pilots in Astoria; National Motor Lifeboat School",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_Bar",
+    "quote": "Since 1792, approximately 2,000 large ships have sunk in and around the Columbia Bar",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3,5]",
+    "claim": "South Jetty platform most accessible place to watch ships cross; steep 1.2 km trail to Cape Disappointment Lighthouse for a more dramatic view",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_Bar",
+    "quote": "The most accessible place to watch ships cross the bar is at the South Jetty viewing platform at Fort Stevens State Park",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Fort Stevens built 1863–64; I-25 fired 17 shells 21–22 June 1942; only the baseball backstop damaged; decommissioned 1947; state park within Lewis and Clark NHP",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Stevens_(Oregon)",
+    "quote": "fired 17 shells… making Fort Stevens the first military installation in the contiguous United States to come under enemy fire",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Tonquin reached the Columbia 22 March 1811; eight men died at the bar; crossed 24 March; Clayoquot Sound; all but four killed; magazine detonated; Joseachal returned",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tonquin_(1807_ship)",
+    "quote": "Joseachal, a Quinault interpreter previously hired by Thorn, was the sole crew member to survive the entire incident and return to Fort Astoria",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Bridge opened 29 July 1966, completed US 101; 6,545 m; longest continuous truss in North America; built for 240 km/h gusts",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Astoria%E2%80%93Megler_Bridge",
+    "quote": "It was built to withstand 150 mph (240 km/h) wind gusts",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "December 2007 gusts above 160 km/h at Astoria; 36,000 Oregon customers lost power",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Coastal_Gale_of_2007",
+    "quote": "Locations which had gusts over 100 mph (160 km/h) included… Astoria, and Tillamook in Oregon",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Warrenton 6,277 (2020); built on tidal flats; dikes by Chinese labourers; airport in Warrenton; Fort Stevens",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Warrenton,_Oregon",
+    "quote": "Built on tidal flats, it relied on a system of dikes built by Chinese laborers",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Seaside 7,115 (2020); tsunami inundation zone; 2016 bonds to move schools",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Seaside,_Oregon",
+    "quote": "Seaside citizens voted 65% to 35% to issue $99.7 million in bonds to move the remaining three schools out of the tsunami inundation zone",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Seaside Oregon’s oldest ocean resort community; Clatsop County 23.8% vacant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clatsop_County,_Oregon",
+    "quote": "Seaside, Oregon, noted as Oregon's oldest ocean resort community",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Ilwaco 1,087 (2020); Baker Bay; named for Elwahko Jim, son-in-law of Chief Comcomly",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ilwaco,_Washington",
+    "quote": "named for the Lower Chinook leader Elwahko Jim… the son in law of Chief Comcomly",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Official state maritime museum; waterfront since 1982; bar rescue and salmon exhibits; Lightship Columbia; about 16 km SE of the river mouth",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_River_Maritime_Museum",
+    "quote": "located about ten miles (16 km) southeast of the mouth of the Columbia River in Astoria",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Peter Iredale, steel barque wrecked 1906 on Clatsop Spit; bow and ribs remain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peter_Iredale",
+    "quote": "All that remains is the bow, a few ribs, and a couple of masts",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "1913 streetcar; 4.8 km line; volunteers; daily May–September, sometimes spring break",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Astoria_Riverfront_Trolley",
+    "quote": "Since about 2005, it has typically run daily from May through September, and sometimes also during spring break",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Clatsop Plains dune lands from the river mouth south to Tillamook Head",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clatsop_Plains",
+    "quote": "The Clatsop Plains are an area of wetlands and sand dunes… stretch from near the mouth of the Columbia River south",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Wintered December 1805–March 1806; dried fish and roots; 131 elk; Gass twelve days without rain",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/lecl/learn/historyculture/fort-clatsop.htm",
+    "quote": "there were not more than twelve days in which it did not rain, and of these but six were clear",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "About 400 Clatsop to Tillamook Head; Chinook on north bank; fort given to Coboway",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/lewi/learn/historyculture/histcult-people-tribes.htm",
+    "quote": "some 400 Clatsop living in several villages on the southern side of the Columbia River and south down the Pacific Coast to Tillamook Head",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Coastal waters warmer and more acidic; shellfish and plankton young salmon eat; snowpack down 20% since 1950, melting 3–4 weeks earlier by 2050; less summer streamflow; burned area to more than double by 2100",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf",
+    "quote": "likely to more than double the area in the Northwest burned by forest fires during an average year by the end of the 21st century",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "CC BY 4.0 aerial drone photo, 28 June 2024, description ‘Astoria-Megler Bridge’, city shown Astoria",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Astoria-Megler_Bridge.jpg",
+    "quote": "English: Astoria-Megler Bridge… Date 28 June 2024… City shown Astoria… CC BY 4.0",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Zone 8b on the 2023 USDA Oregon map (map colour at Astoria matches the 8b swatch)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Oregon; 8b 15 to 20°F, −9.4 to −6.7°C",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Astoria 8b on 1990, 2012 and 2023 maps",
+    "verdict": "supported",
+    "sourceUrl": "https://chinookobserver.com/2023/11/28/new-plant-hardiness-map-shows-higher-temps",
+    "quote": "Oregon Astoria 1990 – 8b (15 to 20) 2012 – 8b (15 to 20) 2023 – 8b (15 to 20)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "About 55% of the city highly susceptible to shallow landslides (2013)",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.oregon.gov/dogami/nr/press-release-2013-10-16.pdf",
+    "quote": "about 55 percent of the city of Astoria is classified as highly susceptible to shallow landslides",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "January 2024 slide at 27th and Grand; five homes red-tagged",
+    "verdict": "supported",
+    "sourceUrl": "https://bendbulletin.com/?p=465215",
+    "quote": "five houses had been “red tagged,” meaning they are unsafe to occupy",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Slide part of a historical landslide dating to the 1950s",
+    "verdict": "supported",
+    "sourceUrl": "https://astoria.gov/27th_and_Grand_Landslide.aspx",
+    "quote": "this landslide is part of a historical landslide that dates back to the 1950s",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Relative sea level trend −0.14 ± 0.29 mm a year, 1925–2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf",
+    "quote": "Astoria… 1925 to 2024… -0.14 mm/yr… ±0.29",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "DOGAMI models Cascadia tsunami evacuation for Astoria including downtown",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.oregon.gov/dogami/ofr/O-22-01/p-O-22-01.htm",
+    "quote": "Pedestrian evacuation routes were evaluated for a local tsunami generated by an earthquake on the Cascadia Subduction Zone… in the City of Astoria",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "September 2020: unhealthy or hazardous air in all parts of Oregon",
+    "verdict": "supported",
+    "sourceUrl": "https://www.lrapa-or.gov/download/117/2020/4253/09-15-2020-wildfire-smoke-brings-record-poor-air-quality-to-oregon-new-data-shows",
+    "quote": "Oregon air reached “unhealthy” or “hazardous” levels in all parts of the state last week",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Advisory lifted on the coast before inland areas",
+    "verdict": "supported",
+    "sourceUrl": "https://apps.oregon.gov/oregon-newsroom/OR/DEQ/Posts/Post/air-quality-update--advisory-lifted-for-oregon-coast--smoke-to-remain-elsewhere-next-couple-of-days-71145",
+    "quote": "DEQ has lifted the air quality advisory for the Oregon Coast… extended through Monday for other areas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "Coastal crops: chard, endive and escarole, cauliflower, root crops in loose deep soil, bush beans tolerate wind; tomatoes earliest varieties with protection",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/gardening/vegetables/best-vegetables-grow-oregons-coastal-climate",
+    "quote": "bush varieties tolerate wind better than tall types",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "Raised beds drain better and warm earlier; compost for acidic soils; master gardener on tomatoes",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/news/coastal-gardening-how-succeed-wind-microclimates",
+    "quote": "There are some things you can't do very well on the coast, like tomatoes",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Coast scab pressure from very high humidity and low airflow; Akane, Chehalis, Liberty, Prima, Tydeman Red",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/news/how-manage-apple-scab-during-oregons-wet-spring-months",
+    "quote": "very high humidity and low airflow… Akane, Chehalis, Liberty, Prima, and Tydeman Red",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Low summer temperatures and rain limit fruit growing on the coast",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/catalog/pub/ec-819-growing-tree-fruits-nuts-home",
+    "quote": "Coastal region. Low summer temperatures and rain limit fruit growing",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Astoria series deep, well drained, from shale and siltstone, silt loam, Coast Range",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/A/ASTORIA.html",
+    "quote": "deep and very deep, well drained soils that formed in colluvium and residuum weathered mostly from shale and siltstone",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Astoria soils very strongly acid (competing-series note)",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/Q/QUARTZVILLE.html",
+    "quote": "Astoria soils are very strongly acid throughout",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Walluski moderately well drained, Knappa well drained, on terraces",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WALLUSKI.html",
+    "quote": "very deep, moderately well drained soils formed in moderately fine textured alluvium on terraces",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Chinook Indian Nation; Supreme Court denied review March 2026; continues to seek recognition",
+    "verdict": "supported",
+    "sourceUrl": "https://www.opb.org/article/2026/03/25/chinook-indian-nation-supreme-court-petition/",
+    "quote": "Supreme Court denies Chinook petition for federal recognition",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Clatsop-Nehalem terminated 1954; restoration act introduced",
+    "verdict": "supported",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-113hr5215ih/html/BILLS-113hr5215ih.htm",
+    "quote": "rescinding a 1954 termination act… including the Clatsop and the Nehalem",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone / thingsToDo / nearbyContrasts / residentFit",
+    "claim": "Warrenton 6 km WSW, Seaside 22 km SSW, Ilwaco 19 km NW, Fort Clatsop 7 km SSW, Peter Iredale 12 km W, Cape Disappointment 20 km WNW, Cannon Beach 34 km SSW, Hood River 187 km ESE, Forks 200 km NNW, Portland 117 km SE",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Astoria,_Oregon",
+    "quote": "Computed from place and Wikipedia coordinates: 6.4 km 247°, 22.3/197°, 18.9/311°, 7.1/212°, 11.6/265°, 19.6/300°, 34.4/197°, 186/106°, 200/348°, 116/129°",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "a sea breeze runs up the river each afternoon",
+    "now": "a sea breeze commonly runs up the river by early afternoon",
+    "why": "NWS says the sea breeze ‘commonly’ blows up the river by early afternoon, not every afternoon."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "and rising ground squeezes out more:",
+    "now": "and rainfall rises with the terrain:",
+    "why": "NWS gives the coast–Coast Range rainfall contrast as a terrain effect; the lifting mechanism is the editor’s inference, so the sentence now states only the published contrast."
+   },
+   {
+    "field": "history.why",
+    "was": "Fronts from the ocean bring nearly all the rain between October and May",
+    "now": "Fronts from the ocean bring nearly 90% of the rain between October and May",
+    "why": "NWS: nearly 90 percent of annual rainfall falls between early October and mid-May; ‘nearly all’ overstated it."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "March and April stay cool with few dry days",
+    "now": "March and April are often damp and cool, with only a few warm, dry days",
+    "why": "NWS wording is ‘only a few warm dry days’, not few dry days."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "the record of 38.3°C came on 27 June 2021",
+    "now": "the record, 38.3°C, was set on 1 July 1942 and tied on 27 June 2021",
+    "why": "NWS and Wikipedia give 101°F on both 1 July 1942 and 27 June 2021; naming only 2021 implied a new record."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "dense fog form on clear evenings",
+    "now": "dense fog form on clear nights",
+    "why": "NWS: fog forms on clear nights and is densest late at night and early morning."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "readings above 38°C have come only twice since 1890, most recently 38.3°C on 27 June 2021",
+    "now": "temperatures above 37.8°C have come only twice since 1890, both 38.3°C, on 1 July 1942 and 27 June 2021",
+    "why": "NWS threshold is 100°F (37.8°C); both record days named."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "lowland gusts often exceed 80 km/h",
+    "now": "winds across the lowlands often exceed 80 km/h",
+    "why": "NWS refers to surface winds exceeding gale force (50 mph), not gusts."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "Downtown and the waterfront lie within the area DOGAMI models",
+    "now": "Parts of downtown and the waterfront lie within the area DOGAMI models",
+    "why": "DOGAMI and OPB describe inundation clinging to the rivers and bays, with a short walk to high ground from downtown; not all of downtown is inside the zone."
+   },
+   {
+    "field": "experience.texture",
+    "was": "the low waterfront lies within the modelled Cascadia tsunami zone",
+    "now": "parts of the low waterfront lie within the modelled Cascadia tsunami zone",
+    "why": "Same as risks.coastal: only low ground near the water is modelled as inundated."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "Hillside streets in Astoria sit above that pooled air, but no local measurements compare them.",
+    "now": "Hillside streets in Astoria probably sit above that pooled air, an inference from terrain; no local measurements compare them.",
+    "why": "Inference from terrain is now stated as inference."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "Snow is rare: the airport averages about 3.6 cm a year",
+    "now": "Snow is rare: Astoria averages about 3.6 cm a year",
+    "why": "NWS gives 1.4 in for Astoria; the airport ASOS has not measured snowfall since 1993, and supplemental data came from Fort Clatsop."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "gusts across the lowlands between the ocean and Astoria often exceed 80 km/h",
+    "now": "winds across the lowlands between the ocean and Astoria often exceed 80 km/h",
+    "why": "NWS refers to surface winds, not gusts."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "and downtown lies within the area modelled for a Cascadia tsunami",
+    "now": "and parts of downtown lie within the area modelled for a Cascadia tsunami",
+    "why": "Only low ground near the water is modelled as inundated."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "Bush beans and other bush types stand up to wind better than tall ones. Cold rain, wind and cool nights can keep coastal soils cold well into summer, so raised beds, compost and covers make a real difference.",
+    "now": "Bush beans and other bush types stand up to wind better than tall ones. Extension suggests raised beds, which drain better and warm earlier, and compost for the coast’s acidic soils.",
+    "why": "No OSU source found for soils staying cold into summer; replaced with OSU’s stated reasons for raised beds and compost."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "Extension advises raising tomato and pepper transplants at home and choosing short-season varieties, and a master gardener near Tillamook says tomatoes are one thing the coast cannot do well.",
+    "now": "Extension advises the earliest-maturing tomato varieties, protection and the sunniest spot, and says cloches may be essential for tomatoes, cucumbers, basil and peppers; one OSU Master Gardener says tomatoes are one thing the coast cannot do well.",
+    "why": "Home-raised transplants and the gardener’s location near Tillamook were not found in OSU text; replaced with what OSU states."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "OSU Extension favours cool-season greens, brassicas, peas and root crops on the coast, and suggests raised beds, compost and covers, because cold rain, wind and cool nights can keep soils cold well into summer; tomatoes need short-season varieties.",
+    "now": "OSU Extension favours cool-season greens, brassicas, peas and root crops on the coast, and suggests raised beds, which drain better and warm earlier, and compost; tomatoes need the earliest-maturing varieties and protection.",
+    "why": "Cold-soil claim unsupported; OSU’s reasons for raised beds used instead."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "was": "Warm-season crops in soils that stay cold into summer",
+    "now": "Cucumbers and basil, which need warmth and shelter from wind",
+    "why": "OSU names cucumbers needing warmth and wind protection and cloches for basil; cold-soil claim unsupported."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Knappa and Walluski silt loams on river terraces",
+    "now": "Knappa and Walluski soils on terraces",
+    "why": "Series descriptions found give these as terrace soils from alluvium; the silt-loam texture and ‘river’ terraces were not confirmed."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "About 1.3 km southeast of downtown on Coxcomb Hill; 164 steps lead past a spiral frieze of regional history to a view over the river mouth.",
+    "now": "On Coxcomb Hill above downtown; 164 steps of an interior spiral stair climb to a deck overlooking the river mouth, and a spiral sgraffito frieze of regional history wraps the outside.",
+    "why": "The 164 steps are an interior staircase and the frieze is on the exterior, so the steps do not lead past it; the ‘1.3 km southeast of downtown’ distance is about 1.1 km south-southeast from the waterfront museum and was dropped."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "run by volunteers in spring break and from May through September.",
+    "now": "run by volunteers, typically daily from May through September and sometimes during spring break.",
+    "why": "Wikipedia: spring-break running is occasional (‘sometimes’)."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "Smallpox brought by traders and shipwrecked sailors later cut Indigenous populations sharply.",
+    "now": "Smallpox brought by shipwrecked explorers and fur traders cut Indigenous populations sharply.",
+    "why": "Source gives no ‘later’ timing; epidemics are not dated after the expedition."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "The Clatsop-Nehalem Confederated Tribes and the Chinook Indian Nation both continue to seek federal recognition.",
+    "now": "The Clatsop-Nehalem Confederated Tribes, terminated by Congress in 1954, have sought restoration bills, and the Chinook Indian Nation still seeks federal recognition after the Supreme Court declined to hear its case in March 2026.",
+    "why": "Current Clatsop-Nehalem effort found only to 2017; sentence now states what the sources give, with the 2026 Chinook ruling."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "lowering summer flow in Columbia basin streams.",
+    "now": "lowering summer streamflow.",
+    "why": "EPA says less water flows through streams in summer, statewide, not specifically the Columbia basin."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].variable",
+    "was": "Summer streamflow in the Columbia basin",
+    "now": "Summer streamflow",
+    "why": "Same as outlook2050."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the grid’s coldest night of an average year (−5.6°C) sits near the 8b/9a line.",
+    "now": "the grid’s coldest night of an average year (−5.6°C) would fall in zone 9a, and an OSU Extension page places the coast from Astoria south in 9a, so the town sits close to the 8b/9a line.",
+    "why": "−5.6°C lies inside zone 9a (−6.7 to −3.9°C), not near the line; the USDA 2023 map colour at Astoria matches 8b."
+   }
+  ],
+  "removed": []
  }
 }

@@ -10,22 +10,21 @@
   "name": "Felton & the Santa Cruz Redwood Belt",
   "lat": 37.0513,
   "lon": -122.0727,
-  "elevationM": 120,
-  "reliefContext": "San Lorenzo Valley in the Santa Cruz Mountains; dense coastal-fog-fed redwood forest.",
-  "biome": "Coast redwood forest",
+  "elevationM": 87,
+  "reliefContext": "Felton lies at an elevation of 87 m on the floor of the San Lorenzo River valley in the Santa Cruz Mountains, where Zayante Creek joins the river. Ben Lomond Mountain rises to the west, and the river runs on south through Henry Cowell Redwoods State Park to Monterey Bay at Santa Cruz.",
+  "biome": "Coast redwood forest in the canyons, with mixed evergreen forest, chaparral and the rare Santa Cruz sandhills on drier ridges",
   "koppen": "Csb",
   "archetypes": [
-   "fog-belt-coast",
    "mediterranean-pocket",
-   "cool-summer-maritime"
+   "canyon-sheltered"
   ],
   "drivers": [
-   "marine-layer",
-   "aspect-slope"
+   "aspect-slope",
+   "cold-air-drainage"
   ],
-  "summaryShort": "Fog drips feed coast redwoods — one of the most microclimate-dense small areas on the continent.",
-  "summaryImmersive": "Felton lies in the San Lorenzo Valley, among coast redwoods in the Santa Cruz Mountains, about 10 km inland from Monterey Bay. On summer evenings fog moves up the valley from the bay. Nights are cool, about 10°C, and the redwoods collect fog on their needles and drip it to the ground. Once the fog burns off, the sheltered valley heats up, and afternoons average about 30°C. Winter is wet: about 1060 mm of rain falls in a year, nearly all from November to March, and the river can flood. Summer is rainless. Wildfire is the serious risk. The CZU Lightning Complex fire burned through the mountains just to the north in 2020.",
-  "whyDistinct": "Redwoods require fog drip; the valley orientation feeds marine air inland; microclimates shift over tens of meters.",
+  "summaryShort": "A redwood town about 10 km inland from Monterey Bay, where summer afternoons run near 30 °C, winter storms swell the San Lorenzo, and wildfire is the gravest risk.",
+  "summaryImmersive": "Felton grew up on the old Rancho Zayante, where Zayante Creek meets the San Lorenzo River in the Santa Cruz Mountains, and the old-growth redwoods of Henry Cowell Redwoods State Park lie just south-southeast of town. Summer here is far warmer than on the bay shore at Santa Cruz: the station-corrected record puts June–August afternoons near 30 °C and nights near 10 °C, a daily swing of about 20 °C. Fog and low cloud are common at Santa Cruz on summer nights and mornings, but how often they reach this valley has not been measured. From June to September almost no rain falls. Then the storms come. About 1,060 mm falls in a year, most of it from November to March, and on 3–5 January 1982 up to 640 mm fell on the San Lorenzo Valley. In August 2020 the CZU Lightning Complex fire forced Felton to evacuate.",
+  "whyDistinct": "Felton sits on a valley floor in the Santa Cruz Mountains, roughly 10 km from Monterey Bay. The bay keeps Santa Cruz’s summers mild, but the August mean maximum here is about 7 °C higher than at the Santa Cruz station, and the Wikipedia article on nearby Ben Lomond credits the surrounding mountains and hills with trapping heat. Summer nights still fall to about 10 °C and frost comes on about 19 nights a year, which the same article puts down to elevation and the lack of a maritime effect. Cold air draining off the slopes into the valley may add to that chill, but this is an inference from terrain: no local measurement of air drainage or of fog frequency exists. Winter is the wet half: about 1,060 mm falls in a year, and the upper San Lorenzo basin generally gets more than the lower.",
   "climate": {
    "tempHighC": [
     14.8,
@@ -102,64 +101,79 @@
    "hardinessZone": "9b"
   },
   "soil": {
-   "texture": "Deep sandy loam over Santa Margarita Sandstone",
+   "texture": "Felton-series soils, deep and well drained, weathered from shale, sandstone or mica schist; sandy Zayante soils, weathered from Santa Margarita sandstone, in the sandhills",
    "drainage": "good",
    "phRange": [
-    5.4,
-    6.4
+    5.5,
+    6.5
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Santa Cruz County describes soils weathered from Santa Margarita sandstone as more than 90 % sand, so water drains through them quickly. The USDA description of the Zayante series puts its reaction as typically medium acid, ranging from very strongly acid to neutral, with one horizon at pH 5.5–6.0. No published pH for the valley-floor Felton series was read, so the range given is an editor’s estimate; sandy sandhill soils hold less water than the moderate rating suggests. Test before liming."
   },
   "growability": {
    "score": 72,
+   "hardinessZone": "9b",
    "growsWell": [
-    "Redwoods",
-    "Fuchsia",
-    "Coast perennials",
-    "Cool-climate salad greens",
-    "Figs"
+    "Blueberries in acidic, part-shaded beds",
+    "Tomatoes on sunny, open benches",
+    "Brassicas with afternoon shade",
+    "Wine grapes on sunny slopes (Pinot noir, Chardonnay, Cabernet Sauvignon)",
+    "Redwood understory natives such as ferns and redwood sorrel"
    ],
    "tricky": [
-    "Heat lovers in the dense canyon"
-   ]
+    "Sun-hungry vegetables under redwood canopy",
+    "Citrus in shaded canyon bottoms",
+    "Anything unfenced where deer browse",
+    "Beds in loose soil where gophers work"
+   ],
+   "orchard": "Vines have grown in the Santa Cruz Mountains since the 1860s, and the Ben Lomond Wine Co. was among the early wineries; the appellation, set up in 1981, now grows Pinot noir, Chardonnay and Cabernet Sauvignon among many others. Fruit trees, like vines, need the open, sunny ground rather than the shaded canyon floor.",
+   "homeGarden": "About 270 frost-free days and roughly 2,100 growing degree days (base 10 °C) suit summer vegetables where the sun reaches, but tall redwoods shade many lots, and fruiting crops such as tomatoes need full sun. Expect to fence against deer, line raised beds with hardware cloth against gophers (UC Master Gardeners advise this), and test the acidic soil before adding lime."
   },
   "risks": {
    "wildfire": {
     "level": "high",
     "trend": "worsening",
-    "note": "CZU Complex 2020."
+    "note": "Lightning started the CZU Lightning Complex on 16 August 2020; it burned about 35,000 ha in Santa Cruz and San Mateo counties and destroyed 1,490 buildings, and Felton was ordered to evacuate on 20 August. Almost all of Boulder Creek, up the valley, lies in a fire hazard severity zone."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "The San Lorenzo floods in atmospheric-river storms: floods in December 1955 led to flood-control works in Santa Cruz, up to 640 mm fell on the valley on 3–5 January 1982, and the weather service’s summary of the 2022–23 storms shows a Felton Grove resident marking a flood level. At the Big Trees gauge the highest flow on record (1937–2022) was more than 200 times the river’s annual mean."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Almost no rain falls from June to September and the typical longest dry spell is about 126 days; EPA expects drier soils and longer periods without rain to make California droughts more severe. Santa Cruz draws drinking water from Loch Lomond, a reservoir in this watershed."
    },
    "extremeHeat": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The station-corrected record averages about 17 days a year above 35 °C, and the Ben Lomond station averages about 54 days a year at or above 32 °C; EPA reports heat waves becoming more common in California."
    },
    "extremeCold": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −4 °C and frost comes on about 19 nights a year; the Ben Lomond station’s record low is −9 °C, set on 22 December 1990."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke comes with fire in these mountains: the 2020 CZU fires burned through Boulder Creek, Bonny Doon and Big Basin, to the north-northwest, west and northwest of town, and EPA notes that wildfire smoke reduces air quality and increases medical visits for chest pains, respiratory problems and heart problems."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Winter storms bring wind and falling trees as well as rain: the National Weather Service recorded tree damage in Ben Lomond during the storms of 26 December 2022 to 17 January 2023, when gusts above 160 km/h were reported in the region."
    },
    "landslide": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "On 5 January 1982 a rain-soaked hillside above Love Creek near Ben Lomond broke loose and killed 10 people; the same storm set off more than 18,000 landslides around the Bay Area. In the storms of 2022–23 the weather service reported several shallow landslides in the region and issued flash-flood watches for burn areas."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Felton stands inland at an elevation of 87 m, about 10 km from Monterey Bay, beyond the reach of storm surge and sea-level rise."
    }
   },
   "scores": {
@@ -173,104 +187,1277 @@
   "liveSignals": {
    "costPressure": 68,
    "accessFriction": 48,
-   "note": "San Lorenzo Valley housing tracks Santa Cruz–Monterey spillover; the CZU Complex (2020) burned adjacent ridges and keeps wildfire-insurance salient. Dominican Hospital and SJC access are a valley drive away — not walkable daily infrastructure.",
+   "note": "Felton is a census-designated place of 4,489 (2020) with no city government; the county seat is Santa Cruz, about 10 km south-southeast, and the nearest incorporated city is Scotts Valley, about 5 km east. In 2020, 70.8 % of occupied homes were owner-occupied and the rental vacancy rate was 1.0 %, so rentals are scarce. Up the valley, Boulder Creek’s fire hazard zoning makes fire insurance difficult to get or expensive.",
    "sources": [
     {
-     "label": "Santa Cruz County — CZU Lightning Complex recovery",
-     "url": "https://www.sccounty.us/Departments/Administrative-Office-County-Executive/Recovery/CZU-Lightning-Complex"
+     "label": "Wikipedia — Felton, California (2020 census)",
+     "url": "https://en.wikipedia.org/wiki/Felton,_California"
     },
     {
-     "label": "Dominican Hospital — Santa Cruz",
-     "url": "https://www.dominicanhospital.org/"
+     "label": "Wikipedia — Boulder Creek, California (fire insurance)",
+     "url": "https://en.wikipedia.org/wiki/Boulder_Creek,_California"
     }
    ]
   },
   "relocationFit": [
+   "remote workers",
    "redwood-forest lovers",
-   "remote workers"
+   "small-town seekers",
+   "hikers and river swimmers"
   ],
   "travelFit": [
-   "hiking",
-   "fog photography"
+   "redwood hiking",
+   "heritage railways",
+   "river swimming",
+   "wine tasting",
+   "day trips from Santa Cruz"
   ],
-  "whoWouldLove": "Those bewitched by cool, green, dripping Pacific forest.",
-  "whoMightNot": "Sun worshippers; fire-sensitive.",
-  "confidence": "moderate"
+  "whoWouldLove": "People who want hot, dry summer days with cool nights, old-growth redwoods and river trails within walking distance, a small-town main street, and Santa Cruz close by.",
+  "whoMightNot": "Anyone unwilling to live with wildfire evacuations, costly or hard-to-find fire insurance, winter floods and landslides, steep wooded lots, and gardens shaded by tall trees.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "placeId": "monterey-ca",
+    "label": "Monterey, CA",
+    "note": "About 52 km south-southeast, across Monterey Bay on the fog coast. Its station-corrected record gives a summer mean maximum about 11 °C below Felton’s, almost no frost, and about 480 mm of rain a year against Felton’s 1,060 mm."
+   },
+   {
+    "label": "Santa Cruz",
+    "note": "About 10 km south-southeast on the bay shore, where fog and low cloud are common on summer nights and mornings. The Santa Cruz station’s 1991–2020 August mean maximum is about 7 °C lower than Felton’s, and its January mean minimum about 2 °C higher."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Felton",
+    "role": "hub",
+    "population": "4,489 (2020)",
+    "note": "Named in 1868, probably after the former Oakland mayor John B. Felton; incorporated in 1878 and disincorporated in 1917, it is now a census-designated place with no city government."
+   },
+   {
+    "name": "Ben Lomond",
+    "role": "town",
+    "population": "6,337 (2020)",
+    "note": "About 3.6 km north-northwest, named for the mountain to its west, itself named after a peak in Scotland; the Ben Lomond #4 weather station used to correct this record is here."
+   },
+   {
+    "name": "Boulder Creek",
+    "role": "town",
+    "population": "5,429 (2020)",
+    "note": "About 10 km north-northwest; founded in 1868, later a lumber town, and the upper end of the 1875 flume to Felton. Homes burned here in the 2020 CZU fires, though the historic main street was spared."
+   },
+   {
+    "name": "Scotts Valley",
+    "role": "town",
+    "population": "12,224 (2020)",
+    "note": "About 5.3 km east on the upland slope of the range; a city since 1966, where archaeological digs dated human settlement to 9,000–12,000 years ago."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Redwood Grove Loop in Henry Cowell Redwoods State Park",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "A self-guided loop through about 16 ha of old-growth coast redwood, where the oldest trees are about 1,400–1,800 years old and stand up to about 91 m; one tree on the loop is known as the Giant, and Theodore Roosevelt visited the grove in 1903."
+   },
+   {
+    "label": "Ride the Roaring Camp steam train up Bear Mountain",
+    "kind": "historic",
+    "season": "summer",
+    "note": "A narrow-gauge tourist line, running since 1963, climbs 5.2 km from the Roaring Camp depot through redwoods to the top of Bear Mountain, using a switchback built after a 1976 fire."
+   },
+   {
+    "label": "Cross the Felton Covered Bridge",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Built over the San Lorenzo River in 1892, about 24 m long and considered the tallest covered bridge in the United States; it now stands in a small park open to pedestrians."
+   },
+   {
+    "label": "Find the lime kilns and winter cascades in the Fall Creek Unit",
+    "kind": "trail",
+    "season": "winter",
+    "note": "Henry Cowell’s separate northern unit has more than 30 km of trails beside year-round creeks that form small waterfalls from November to March, and the ruins of the I.X.L. lime works, founded in 1874; no dogs or bicycles."
+   },
+   {
+    "label": "Swim at the Garden of Eden on the San Lorenzo",
+    "kind": "water",
+    "season": "summer",
+    "note": "A river pool in Henry Cowell reached by a walk of about 2.4 km round trip from a parking area off Highway 9, about 1.2 km south of the park’s main entrance; diving is banned because sharp rocks lie under shallow water, and alcohol, dogs, fires and glass are prohibited."
+   },
+   {
+    "label": "See the recovering groves of Big Basin Redwoods State Park",
+    "kind": "nature",
+    "season": "spring",
+    "note": "California’s oldest state park, established in 1902, about 19 km northwest; the CZU fires burned more than 97 % of it in 2020, and it partly reopened in summer 2022, though its campgrounds were still closed in summer 2024."
+   },
+   {
+    "label": "Taste wine from the Santa Cruz Mountains appellation",
+    "kind": "food-drink",
+    "season": "autumn",
+    "note": "Set up in 1981 as one of the first American viticultural areas defined by mountain terrain; more than 60 wineries and about 600 ha of vines spread across ridges in three counties."
+   }
+  ]
  },
  "experience": {
-  "feel": "Felton feels like fog made forest — the San Lorenzo Valley where marine layer feeds coast redwoods, a sunny canyon bench can sit 5°C warmer than a fog-dripping grove a few hundred metres away, and the CZU fire scar still shapes insurance thinking.",
+  "feel": "Dry, warm days and cool nights under tall trees. August afternoons average about 31 °C and nights about 11 °C, January nights sit near 3 °C, and most of the year’s 1,060 mm of rain, about 86 %, comes between November and March.",
   "seasons": {
-   "winter": "Cool and wet — highs near 18°C, nights near 4°C, and storms that keep the redwood duff saturated through February.",
-   "spring": "Green explosion — highs climbing through the high teens, wildflowers on sunnier ridges, and fog still pouring up-valley most evenings.",
-   "summer": "Fog-drip season — dry Mediterranean statistics on paper, but marine layer most nights; highs near 30°C on clear afternoons, redwood coves dripping when the bench is sunny.",
-   "autumn": "First rains return — October storms green the forest again, fire anxiety easing, and the valley's microclimate contrasts at their most dramatic on hike days."
+   "winter": "Afternoons near 18 °C and nights near 3 °C, with frost on about 19 nights a year and snow on the ground on essentially no days. December to February brings about 645 mm, and the wettest five-day spell of an average year about 184 mm; this is when the San Lorenzo floods and hillsides slide.",
+   "spring": "Afternoons climb from about 21 °C in March to 26 °C in May and nights from about 4 °C to 7 °C, while rain tapers from about 145 mm in March to 26 mm in May. The Fall Creek cascades still run in March.",
+   "summer": "Hot by day and cool at night: afternoons near 30 °C and nights near 10 °C, a swing of about 20 °C. About 17 days a year pass 35 °C, and June to August together bring about 6 mm of rain. How often coastal fog reaches the valley is not measured.",
+   "autumn": "September is still summer, with afternoons about 31 °C, nights near 10 °C and about 5 mm of rain. October cools to about 28 °C by day, and November brings the first big rains, about 117 mm, with nights near 4 °C."
   },
-  "travelerFit": "Visitors come for redwood hikes, fog photography, and Santa Cruz Mountain trails.",
-  "residentFit": "It rewards redwood-forest lovers and remote workers who accept spillover housing costs and wildfire smoke from adjacent ridges.",
-  "texture": "It asks for a few compromises: wildfire on the 2020 CZU scar and landslide-prone canyon roads are the lived filter behind the green comfort."
+  "travelerFit": "Visitors come for the old-growth Redwood Grove Loop, the Roaring Camp steam train up Bear Mountain, the 1892 covered bridge, summer swimming in the San Lorenzo, and Big Basin’s recovering forest.",
+  "residentFit": "It suits people who want a small redwood town within reach of Santa Cruz, warm dry summers and trails at the door, and who accept fire evacuations, costly insurance, winter floods and slides, and scarce rentals.",
+  "texture": "The trees and steep canyons that make the valley beautiful are also what burns, floods and slides. Felton was evacuated in the 2020 CZU fires, the 1982 Love Creek landslide near Ben Lomond killed 10 people, and Felton Grove flooded in the storms of 2022–23."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Felton coop",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USC00040673 (Ben Lomond #4)",
+    "kind": "daymet",
+    "note": "Station 4 km away, 34 overlapping years; warmer afternoons and colder nights than the raw grid.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "USGS Santa Cruz Mtns climate",
-    "kind": "usgs",
-    "url": "https://www.usgs.gov/"
+    "label": "Wikipedia — Ben Lomond, California (NOAA 1991–2020 normals for Ben Lomond #4)",
+    "kind": "noaa",
+    "note": "About 1,260 mm of rain a year (1991–2020 normals); an average of about 54 days at or above 32 °C; record low −9 °C on 22 December 1990.",
+    "url": "https://en.wikipedia.org/wiki/Ben_Lomond,_California"
+   },
+   {
+    "label": "Wikipedia — Santa Cruz, California (NOAA 1991–2020 normals, Santa Cruz station)",
+    "kind": "noaa",
+    "url": "https://en.wikipedia.org/wiki/Santa_Cruz,_California"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
+    "kind": "usda",
+    "note": "Felton’s valley reads as zone 9b, with 9a patches on higher ground; the town label overlaps the spot, so the reading was cross-checked against nearby Aptos (9b on the 2023 map) and the datasheet’s coldest night (−3.7 °C, at the 9a/9b boundary).",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+   },
+   {
+    "label": "US EPA — What Climate Change Means for California (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+   },
+   {
+    "label": "NWS San Francisco Bay Area/Monterey — Atmospheric rivers, 26 December 2022 – 17 January 2023",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mtr/AtmosphericRivers_12_2022-01_2023"
+   },
+   {
+    "label": "Wikipedia — Felton, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Felton,_California"
+   },
+   {
+    "label": "Wikipedia — Henry Cowell Redwoods State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Henry_Cowell_Redwoods_State_Park"
+   },
+   {
+    "label": "Wikipedia — CZU Lightning Complex fires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/CZU_Lightning_Complex_fires"
+   },
+   {
+    "label": "Wikipedia — San Lorenzo River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Lorenzo_River"
+   },
+   {
+    "label": "Wikipedia — January 1982 California floods",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/January_1982_California_floods"
+   },
+   {
+    "label": "Wikipedia — Sequoia sempervirens (fog and redwood water use)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sequoia_sempervirens"
+   },
+   {
+    "label": "Wikipedia — Awaswas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Awaswas"
+   },
+   {
+    "label": "Wikipedia — Big Basin Redwoods State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Big_Basin_Redwoods_State_Park"
+   },
+   {
+    "label": "Wikipedia — Boulder Creek, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Boulder_Creek,_California"
+   },
+   {
+    "label": "Wikipedia — Scotts Valley, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Scotts_Valley,_California"
+   },
+   {
+    "label": "Wikipedia — Roaring Camp & Big Trees Narrow Gauge Railroad",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Roaring_Camp_%26_Big_Trees_Narrow_Gauge_Railroad"
+   },
+   {
+    "label": "Wikipedia — Felton Covered Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Felton_Covered_Bridge"
+   },
+   {
+    "label": "Wikipedia — Santa Cruz Mountains AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Cruz_Mountains_AVA"
+   },
+   {
+    "label": "Santa Cruz County — Sandhills Conservation and Management Plan (read through search results)",
+    "kind": "other",
+    "url": "https://cdi.santacruzcountyca.gov/Portals/35/CDI/UnifiedPermitCenter/EnvironmentalPlanning/Sandhills/sandhills%20conservation%20and%20management%20plan.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — “The Giant” at Henry Cowell Redwoods State Park, June 2022 (CC BY-SA 4.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:%22The_Giant%22_at_Henry_Cowell_Redwoods_State_Park,_CA_-_June_2022.jpg"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description: Zayante (read through search results)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/osd_docs/z/zayante.html"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description: Felton (read through search results)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FELTON.html"
+   },
+   {
+    "label": "National Gardening Association — 2023 zone for ZIP 95003, Aptos (read through search results)",
+    "kind": "other",
+    "url": "https://garden.org/nga/zipzone/?zip=95003"
+   },
+   {
+    "label": "American Presidency Project — Roosevelt’s remarks at the Big Tree Grove, 11 May 1903 (read through search results)",
+    "kind": "other",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-big-tree-grove-santa-cruz-california"
+   },
+   {
+    "label": "Calisphere — “Roosevelt” tree, Big Trees (read through search results)",
+    "kind": "other",
+    "url": "https://calisphere.org/item/f6191d636c25fe246f4e5d1e839153b0/"
+   },
+   {
+    "label": "Big Trees Grove blog — Roosevelt’s 1903 visit (read through search results)",
+    "kind": "other",
+    "url": "https://bigtreesgrove.blogspot.com/2021/04/most-enjoyable.html"
+   },
+   {
+    "label": "Santa Cruz Public Libraries — 1954 dedication of Henry Cowell Redwoods State Park (read through search results)",
+    "kind": "other",
+    "url": "https://history.santacruzpl.org/omeka/items/show/141316"
+   },
+   {
+    "label": "UC Master Gardeners — Preparing beds: hardware cloth against gophers (read through search results)",
+    "kind": "other",
+    "url": "https://ucanr.edu/node/128483"
+   },
+   {
+    "label": "Wikipedia — Monterey, California (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Monterey,_California"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, with temperature corrected to the Ben Lomond #4 station about 4 km away (34 overlapping years), which runs warmer afternoons and colder nights than the raw grid; the short Felton record agrees. Sunshine and fog frequency are not measured here, so fog’s role in the valley is described from sources, and the cold-air drainage driver is an inference from terrain. The hardiness zone is read from the USDA map image, the soil pH is an editor’s estimate, and risk levels are editorial.",
   "climateChange": {
-   "outlook2050": "Warmer, drier summers; continued fire pressure on upland flanks.",
-   "outlook2100": "Ecosystem stress on lower-elevation redwoods.",
+   "outlook2050": "EPA reports that California has warmed and heat waves are becoming more common, and it expects drier soils, longer rainless periods and more severe, frequent and extensive wildfires. Here that most likely means hotter summer afternoons in a valley that already averages about 17 days a year above 35 °C, and a longer fire season. No downscaled projection for Felton is used.",
+   "outlook2100": "Whether winter storms will grow heavier here is not settled in the sources consulted: EPA expects more heavy rainstorms in many places but drought in others. Redwoods draw part of their summer water from fog, which is estimated to have declined by about a third along the California coast since the early 20th century; if that continues, drought stress on the trees is likely to rise.",
    "keyShifts": [
     {
-     "variable": "Summer fog",
-     "direction": "mixed"
+     "variable": "Wildfire",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of California wildfires."
     },
     {
-     "variable": "Fire risk",
-     "direction": "up"
+     "variable": "Summer heat",
+     "direction": "up",
+     "note": "The 1996–2025 June–August mean maximum is already 0.5 °C above the 1991–2020 value, and EPA reports heat waves becoming more common in California."
+    },
+    {
+     "variable": "Drought",
+     "direction": "up",
+     "note": "EPA expects drier soils and longer periods without rain to make droughts more severe."
+    },
+    {
+     "variable": "Summer fog",
+     "direction": "mixed",
+     "note": "Summer fog frequency along the California coast is estimated to have fallen about 33 % since the early 20th century; how much fog reaches this valley is not measured."
+    },
+    {
+     "variable": "Annual rainfall",
+     "direction": "mixed",
+     "note": "The 1996–2025 record is only about 1 % wetter than the 1991–2020 one; EPA expects heavier storms in some places and drought in others."
     }
    ],
-   "resilienceNote": "Fog-dependent ecosystems face gradual drying."
-  }
- },
- "history": {
-  "why": "Felton sits in a north-facing redwood canyon where marine air and summer fog drip through the canopy while the San Lorenzo River drains a steep Santa Cruz Mountain catch. Redwoods require that fog drip; valley orientation feeds marine air inland; microclimates shift over tens of metres from sunny bench to dripping floor. The floor is darker and damper than Santa Cruz beach, a few kilometres and a climate class away. Winter is a different animal: atmospheric rivers hit the range, the canyon roars, and slide-prone slopes remind you that a temperate rainforest on a faulted range is not a spa.",
-  "immersive": "The San Lorenzo Valley carves through coast-redwood forest above Santa Cruz. Summer marine layer pours up the valley each evening, feeding the tallest trees on Earth. Walk fifteen minutes from a sunny canyon bench into a fog-dripping redwood cove and the temperature drops 5°C. Winter is another animal: atmospheric rivers hit the range, the canyon roars, and slide-prone slopes remind you that a temperate rainforest on a faulted range is not a spa. The 2020 CZU fire scar still sits on the upland flanks. Living here is a bet on canopy, slope, and a river that does not care about the café.",
-  "seasons": {
-   "winter": "Wet and green — afternoons near 17°C on clear days, nights near 5°C, and atmospheric-river storms that can drop a month's rain in a weekend, swelling the San Lorenzo and loosening hillsides. Between storms the redwoods steam in low sunshine, and frost settles in the canyon bottoms on clear, still nights while the ridges stay milder.",
-   "summer": "Two climates a few hundred metres apart: fog pours up the San Lorenzo valley most evenings and drips from the redwood needles until mid-morning, while sunny benches above the grey reach 27°C by afternoon. Nights fall to around 12°C. It almost never rains between June and September, so the fire watch runs all season."
+   "resilienceNote": "In Big Basin most of the ancient redwoods stayed standing after the 2020 fire, but studies cited by Wikipedia found only about 24 % of the forest still alive and regrowing, and the old growth may never fully recover. The weak points for people are homes among the trees, steep roads in narrow canyons, and slopes that slide when soaked."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Santa Cruz waterfront (≈10 km S)",
-    "note": "Right on the bay the marine layer holds summer afternoons cooler and greyer and keeps winter nights gentler; Felton's canyon heats more by day and chills more at night."
+    "id": "warm-valley-cool-bay",
+    "title": "A warm valley 10 km from a cool bay",
+    "paragraphs": [
+     "On the coast at Santa Cruz, fog and low cloud are common on summer nights and mornings, and the Santa Cruz station’s August mean maximum is about 7 °C below Felton’s. Up the San Lorenzo the picture changes. The station-corrected record for Felton gives June–August afternoons near 30 °C, and the Ben Lomond station, about 4 km up the valley, averages about 54 days a year at or above 32 °C. Its Wikipedia page credits the surrounding mountains and hills with trapping the heat.",
+     "Nights run the other way. Summer nights fall to about 10 °C, a daily swing of about 20 °C, and frost comes on about 19 nights a year. The Ben Lomond page puts its more frequent frost down to elevation and the lack of a maritime effect. Cold air sliding off the slopes onto the valley floor may add to it, but that is an inference from terrain: there is no local measurement of air drainage, nor of how often summer fog reaches Felton."
+    ]
    },
    {
-    "label": "San Jose & the Santa Clara Valley (≈40 km NE)",
-    "note": "Across the ridge the fog rarely arrives — summer afternoons run a few degrees hotter, and the year brings roughly a third of Felton's rain."
+    "id": "what-the-redwoods-drink",
+    "title": "What the redwoods drink",
+    "paragraphs": [
+     "Coast redwoods grow in a strip about 750 km long and 8–75 km wide along the Pacific coast, where rain falls mostly in winter. Fog is not required for them to grow, but their height is closely tied to it: taller trees become rarer where fog is less frequent. Summer fog cuts evaporation and transpiration, and fog that collects on the needles and drips to the ground may supply 30 % of a tree’s water in a year.",
+     "Henry Cowell’s Redwood Grove holds about 16 ha of old growth, with trees about 1,400–1,800 years old, surrounded by second growth on land logged in the 1800s for lumber and to fuel lime kilns. Higher and drier ground in the same park carries Pacific madrone, a stand of ponderosa pine rare at such a low elevation, chaparral called elfin forest, and the Santa Cruz sandhills community, habitats that change back and forth within short distances."
+    ]
+   },
+   {
+    "id": "floods-slides-and-fire",
+    "title": "Floods, slides and fire on steep ground",
+    "paragraphs": [
+     "The San Lorenzo drains about 360 km² from headwaters at an elevation of about 880 m near Castle Rock, and the tributaries of its lower basin are prone to floods in atmospheric-river storms. The river gauge at Big Trees has recorded a peak flow of 860 m³/s. Floods in December 1955 led the Army Corps of Engineers to build flood-control works through downtown Santa Cruz, and on 3–5 January 1982 up to 640 mm fell on the San Lorenzo Valley.",
+     "That 1982 storm set off more than 18,000 landslides around the Bay Area. On the night of 5 January, after the rain had stopped, a hillside above Love Creek near Ben Lomond broke loose and killed 10 people; 14 died in the valley in all. The CZU Lightning Complex of August 2020 added burned slopes to the picture: it covered about 35,000 ha and destroyed 1,490 buildings, and in the storms of 2022–23 the weather service issued flash-flood watches for burn areas."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Felton sits on the floor of the San Lorenzo valley, roughly 10 km from Monterey Bay but, sheltered by hills, far warmer in summer than the coast. The station-corrected record gives summer afternoons near 30 °C and nights near 10 °C, with almost no rain from June to September and about 1,060 mm a year, most of it from November to March. Those wet winters on steep ground grew the redwoods that drew loggers, lime burners and later tourists, and they still bring floods and landslides. The dry summers bring fire: in 2020 the CZU fires forced the town to evacuate.",
   "history": [
-   "In 1903 Theodore Roosevelt came to Felton to see the redwoods. The grove he walked through, then a private park called Big Trees, held trees that had been growing since before the Norman conquest, and the grove later became the heart of Henry Cowell Redwoods State Park. The president was lucky: by his time most of the old-growth forest in the San Lorenzo valley had already been cut, hauled out by flumes and narrow-gauge trains, or burned in kilns to make lime. The redwoods that survived owe their existence to fog, the sea mist that rolls up the valley on summer evenings and keeps the giants watered through a rainless season.",
-   "The valley's first people were Awaswas-speaking Ohlone, who lived in villages along the river and harvested acorns, salmon and steelhead. After Mission Santa Cruz was founded in 1791, missionaries and soldiers drew them down to the coast, where disease and forced labour took a terrible toll. In the 1850s the hills filled with loggers and lime burners. Limestone outcrops in the Santa Cruz Mountains fed kilns that produced much of the lime mortar used to build San Francisco, and in 1875 a narrow-gauge railroad and a long wooden flume began carrying lumber down the San Lorenzo from Boulder Creek to Felton and on to the sea.",
-   "When the timber and lime ran out, Felton turned to summer visitors and later to commuters. The Felton Covered Bridge, built in 1892 and one of the tallest of its kind in the country, still crosses the river, and since 1963 the Roaring Camp steam railroad has hauled tourists up Bear Mountain on the old logging grades. The valley has paid repeatedly for its steep, wet geography. In January 1982 a rain-soaked hillside above Ben Lomond collapsed and killed ten people; the 1989 Loma Prieta earthquake was centred in these mountains; and in August 2020 the CZU Lightning Complex fire burned nearly a thousand homes in the hills around Felton and gutted the headquarters of Big Basin, California's oldest state park."
+   "Felton lies in the traditional territory of the Sayanta, a small Awaswas-speaking group who lived around the Zayante Creek drainage and held kinship ties with the Achistaca of the upper San Lorenzo. After Mission Santa Cruz was founded in Awaswas territory in 1791, most Sayanta were taken to it, baptized and forced to labour, and the valley was left almost empty. The Awaswas are now represented by the Amah Mutsun Tribal Band, which counts documented descendants of Missions San Juan Bautista and Santa Cruz among its members.",
+   "In 1833 Rancho Zayante was granted to Joaquín Buelna at the meeting of the San Lorenzo River and Zayante Creek; in 1841 Joseph L. Majors acquired it on behalf of Isaac Graham, who ran a lumber mill there. Gold seekers, loggers and their families followed statehood, and after Graham’s death his estate was subdivided in 1868 and the town named Felton, probably after the former Oakland mayor John B. Felton. It incorporated in 1878 in a bid for better terms with the South Pacific Coast Railroad, which built its depot across the river anyway, and was disincorporated in 1917.",
+   "Lumber and lime made the town. From 1875 a logging flume carried wood down the valley from Boulder Creek to Felton, where a new railroad took it on to the wharf at Santa Cruz, and the I.X.L. lime works on Fall Creek, founded in 1874, were later bought by Henry Cowell. Many San Francisco buildings were raised with redwood and lime from these hills. Joseph Warren Welch had bought the Big Trees grove in 1867 to save it from logging; in 1930 his family sold part of it to Santa Cruz County, and it was joined with Cowell land and dedicated as Henry Cowell Redwoods State Park in 1954."
   ],
-  "deepTitle": "Lime and redwood",
+  "deepTitle": "Trains and big trees",
   "deep": [
-   "The Big Trees grove had been a tourist attraction since the 1870s, when the railroad stopped beside it and passengers climbed down to gaze at trees taller than a twenty-storey building. One hollow giant was named the Frémont Tree on the story that John C. Frémont camped inside it in 1846 — a tale historians treat with some suspicion. Henry Cowell's son Samuel Cowell donated land around the grove to the state in 1953, and the park took the family name.",
-   "Lime-making was hot, dangerous and hungry for wood. Quarrymen blasted limestone from the hillsides, burned it in stone kilns for days at a time, and fed the fires with redwood and oak cut from the surrounding slopes; one kiln could consume a small forest in a season. The ruins of the old kilns still stand in the woods of the Pogonip and the UC Santa Cruz campus, which was built on the former Cowell ranch in the 1960s.",
-   "The San Lorenzo flume was a feat of rough engineering: a wooden trough on trestles carrying water and sawn lumber down a steep canyon. The South Pacific Coast Railroad later pushed a line through tunnels to Los Gatos and the Santa Clara Valley, and Felton became a junction town with hotels and summer cabins until the automobile, and then the 1940 closure of the mountain tunnels, made the trains obsolete.",
-   "Fire is part of the redwood forest's life — the thick bark of old trees survives most burns, and many of the giants in Big Basin are resprouting from blackened trunks — but people living among those trees face a different calculation. After the CZU fire, insurers retreated, rebuilding costs soared, and residents of the San Lorenzo valley began organising their own neighbourhood evacuation and fuel-reduction groups. The atmospheric-river winters of 2017 and 2023 followed with floods and landslides on the same slopes."
+   "On 11 May 1903 Theodore Roosevelt visited the Big Trees grove, apparently his first chance to see coast redwoods. In his remarks he asked that the calling cards pinned to one tree be taken down, saying they gave “an air of the ridiculous to this solemn and majestic grove”. A tree in the grove was later named for him, and the John C. Frémont tree, hollowed by fire, was once used as a resort honeymoon room.",
+   "Steam returned to the grove as entertainment. In 1963 F. Norman Clark began running trains on the old Big Trees Ranch out of the Felton depot, with engines such as the Dixiana, which he had found abandoned near an Appalachian coal mine in 1958. A 1976 fire, alleged to be arson, destroyed the two trestles of the corkscrew loop at Spring Canyon; within six months a switchback with a grade of about 10.5 % replaced it, and in 1985 the company took over the old standard-gauge line to Santa Cruz.",
+   "The Felton Covered Bridge, a Brown truss span built in 1892, was the main way into town for 45 years. It became a California Historical Landmark in 1957, joined the National Register of Historic Places in 1973 and was restored in 1987, and today only pedestrians cross it.",
+   "In 2020 Big Basin, about 19 km northwest, had its first major fire since 1904. The CZU fires burned more than 97 % of California’s oldest state park and destroyed its historic headquarters; most of the ancient redwoods stayed standing, but some 15,000 charred trees, mainly Douglas fir, had fallen or threatened to. The park partly reopened in summer 2022, and its campgrounds were still closed in summer 2024."
   ]
  },
  "hero": {
   "file": "\"The Giant\" at Henry Cowell Redwoods State Park, CA - June 2022.jpg",
-  "alt": "The base of \"The Giant,\" a coast redwood in Henry Cowell Redwoods State Park at Felton, California"
+  "alt": "The base of the coast redwood known as the Giant in Henry Cowell Redwoods State Park, Santa Cruz County, California, June 2022"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "June–August afternoons near 30 °C, nights near 10 °C, swing about 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 30.3, meanLowC 10.2; summerDayNightSwingC 20.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,060 mm a year, most from November to March; almost none June–September",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1058.2; Nov–Mar 116.6+231.4+209.8+203.9+144.8; Jun–Sep 5.3, 0.1, 0.9, 4.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "August afternoons about 31 °C, nights about 11 °C; January nights near 3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Aug highC 31.3, lowC 10.6; Jan lowC 3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 18 °C, nights near 3 °C, about 645 mm Dec–Feb, wettest 5-day spell about 184 mm, no snow on the ground",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 17.6, meanLowC 3.2, precipMm 645.1; wettest5DayMm 183.5; snowpackDays 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March 21 °C to May 26 °C by day, 4 °C to 7 °C at night; rain 145 mm to 26 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Mar high 20.6, low 4.2, precip 144.8; May high 25.9, low 7.4, precip 26.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "About 17 days a year above 35 °C; June–August about 6 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 17.4; summer precipMm 6.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September 31 °C / 10 °C / 5 mm; October 28 °C; November 117 mm, nights near 4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep high 30.9, low 9.6, precip 4.9; Oct high 27.5; Nov precip 116.6, low 4.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Frost on about 19 nights; coldest night of an average year about −4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frostDays 19.3; coldest night of an average year −3.7 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 270 frost-free days and about 2,100 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frostFreeDays 270; growing degree days base 10 °C 2094",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Typical longest dry spell about 126 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longest dry spell 125.9 days",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "JJA high 0.5 °C above 1991–2020; precipitation about 1 % wetter",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "change since 1991–2020: JJA high +0.5 °C, annual precip +1.2 %",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csb: warmest month mean about 21.0 °C (<22), dry summer, coldest month mean about 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Aug high 31.3, low 10.6 (mean 20.95); Jul precip 0.1 mm vs Dec 231.4 mm; Jan mean (17.5+3)/2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Monterey summer mean high about 11 °C lower, almost no frost, about 480 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Monterey summer meanHighC 19.6; frostDays 0.4; annual precipMm 479.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Felton elevation 87 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Felton,_California",
+    "quote": "Elevation 285 ft (87 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 4,489 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Felton,_California",
+    "quote": "The population was 4,489 as of 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Most of the Sayant sent to Mission Santa Cruz; valley left unpopulated",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Felton,_California",
+    "quote": "Most of the Sayant were sent to Mission Santa Cruz and the area of the San Lorenzo Valley remained unpopulated except for occasional travelers.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Rancho Zayante granted 1833 to Joaquín Buelna at the confluence; Majors acquired it for Graham 1841",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Felton,_California",
+    "quote": "In 1833, Rancho Zayante was established at the confluence of the San Lorenzo River and Zayante Creek and granted to Joaquín Buelna.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Named Felton in 1868, probably after former Oakland mayor John B. Felton",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Felton,_California",
+    "quote": "In 1868, he or Stanly named the town Felton, probably after former Oakland mayor John B. Felton",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Incorporated 1878 to negotiate with the South Pacific Coast Railroad, which built its depot across the river; disincorporated 1917",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Felton,_California",
+    "quote": "the new railroad established a depot across the San Lorenzo River … In 1917, Felton was disincorporated",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "1875 flume from Boulder Creek to Felton; rail line to the Santa Cruz wharf",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Felton,_California",
+    "quote": "In 1875, it became the southern terminus of the San Lorenzo Valley Logging Flume from Boulder Creek … new rail line to transport logs to the wharf in Santa Cruz",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Roaring Camp began in 1963 on the Big Trees Ranch from the Felton depot; took over the line to Santa Cruz in 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Felton,_California",
+    "quote": "In 1963, the steam-powered Roaring Camp Railroad began tourist operations on the Big Trees Ranch out of the Old Felton Depot … in 1985, took over operations",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Felton ordered to evacuate on 20 August 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Felton,_California",
+    "quote": "On August 20, 2020 … due to the CZU Lightning Incident fires of 2020, Felton was ordered to evacuate",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "70.8 % owner-occupied; rental vacancy 1.0 % (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Felton,_California",
+    "quote": "Of occupied units, 70.8% were owner-occupied … the rental vacancy rate was 1.0%.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Ben Lomond population 6,337 (2020); named for the mountain to the west, named after the Scottish peak",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ben_Lomond,_California",
+    "quote": "The population was 6,337 at the 2020 census … residents voted to adopt the name of the mountain.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Surrounding mountains and hills trap heat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ben_Lomond,_California",
+    "quote": "The surrounding mountains and hills trapping heat allow for the summers to become considerably warmer than the surrounding locations",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Frost more common from elevation and lack of maritime effect",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ben_Lomond,_California",
+    "quote": "the higher elevation and lack of a maritime effect allow for cooler overnight temperatures to occur.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 54 days a year at or above 32 °C at Ben Lomond",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ben_Lomond,_California",
+    "quote": "There are an average of 53.6 days annually with highs of 90 °F (32 °C) or higher",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Ben Lomond record low −9 °C on 22 December 1990",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ben_Lomond,_California",
+    "quote": "the record low temperature was 15 °F (−9 °C) on December 22, 1990.",
+    "via": "page"
+   },
+   {
+    "field": "profile.citations[1]",
+    "claim": "Ben Lomond 1991–2020 normals about 1,260 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ben_Lomond,_California",
+    "quote": "Climate data for Ben Lomond, California, 1991–2020 normals … Average precipitation … 49.63 (1,261)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Ben Lomond Mountain to the west",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ben_Lomond,_California",
+    "quote": "Ben Lomond is a census-designated place … and also the name of the mountain to the west.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Love Creek is at Ben Lomond",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ben_Lomond,_California",
+    "quote": "Love Creek is on the east side of the business district of Ben Lomond, along Highway 9.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Fog and low overcast common at Santa Cruz on summer nights and mornings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Cruz,_California",
+    "quote": "fog and low overcast are common during the night and morning, especially in the summer.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Santa Cruz 1991–2020 August mean max 24.3 °C (7 °C below Felton’s 31.3); January mean min 5.2 °C (about 2 °C above Felton’s 3.0)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Cruz,_California",
+    "quote": "Mean daily maximum … Aug 75.8 (24.3) … Mean daily minimum … Jan 41.4 (5.2)",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Santa Cruz is the county seat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Cruz,_California",
+    "quote": "the largest city in, and the county seat of, Santa Cruz County",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "Old-growth grove about 16 ha; trees 1,400–1,800 years, about 91 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Henry_Cowell_Redwoods_State_Park",
+    "quote": "approximately 40 acres (16 ha) … oldest trees … approximately 1,400–1,800 years old and grow to approximately 300 feet (91 m) tall",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "A tree on the loop is known as the Giant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Henry_Cowell_Redwoods_State_Park",
+    "quote": "This large coast redwood, which is located on “the loop” at Henry Cowell Redwoods State Park, is known as “The Giant”",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Fall Creek Unit: over 30 km of trails, waterfalls Nov–Mar, I.X.L. lime works 1874, no dogs or bicycles",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Henry_Cowell_Redwoods_State_Park",
+    "quote": "over 20 miles (30 km) of hiking trails … mini waterfalls during the rainy season (November–March) … I.X.L. Lime Company (established in 1874)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "claim": "Garden of Eden: 1.5 mi round trip; parking 0.75 mi south of entrance; no diving, alcohol, dogs, fires, glass",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Henry_Cowell_Redwoods_State_Park",
+    "quote": "parking area located 0.75 miles south of the park's main entrance. This route requires approximately 1.5 miles of hiking, roundtrip",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Madrone, ponderosa pine rare at low elevation, elfin forest, sandhills; habitats change within short distances",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Henry_Cowell_Redwoods_State_Park",
+    "quote": "a stand of Ponderosa pine, rare at such a low elevation … “elfin forests” … Santa Cruz Sandhills community",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "I.X.L. lime works later acquired by Henry Cowell; San Francisco buildings from local redwood and limestone",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Henry_Cowell_Redwoods_State_Park",
+    "quote": "A significant number of buildings in San Francisco were built using the redwood and limestone products from this area.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "John C. Frémont tree hollowed by fire, once a resort honeymoon room",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Henry_Cowell_Redwoods_State_Park",
+    "quote": "the John C. Fremont tree (a tree hollowed out by fire that was once used as a resort honeymoon room)",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Redwood, mixed evergreen, chaparral and Santa Cruz sandhills communities",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Henry_Cowell_Redwoods_State_Park",
+    "quote": "riparian, sandhill community, mixed evergreen, and redwood forests",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Old-growth groves of Henry Cowell lie about 1.4 km south-southeast of town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Henry_Cowell_Redwoods_State_Park",
+    "quote": "Coordinates 37.0408599; -122.0649176 (bearing 149°, 1.35 km from 37.0513, −122.0727)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Began 16 August 2020 from lightning; 35,009 ha; 1,490 buildings destroyed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/CZU_Lightning_Complex_fires",
+    "quote": "The first fires started around 3:30 am on August 16, 2020 … covered 86,509 acres (35,009 ha) … destroyed 1,490 buildings",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Fires burned in Boulder Creek, Bonny Doon and Big Basin",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/CZU_Lightning_Complex_fires",
+    "quote": "destroyed 1,490 buildings, including in the communities of Boulder Creek, Bonny Doon, Swanton … Fires burned in both Butano and Big Basin",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Drains 360 km²; headwaters about 880 m near Castle Rock",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Lorenzo_River",
+    "quote": "With its headwaters at an elevation of approximately 2,900 feet (880 m) … drains 138 square miles (360 km2).",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Big Trees gauge: maximum peak 30,400 cfs against an annual mean of 128 cfs (1937–2022), more than 200 times",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Lorenzo_River",
+    "quote": "Big Trees, CA 128 [cfs annual mean] (3.63 m3/s) 30,400 cubic feet per second (860 m3/s) [maximum peak flow] … 1937–2022",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "December 1955 floods led to Army Corps flood-control works through downtown Santa Cruz",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Lorenzo_River",
+    "quote": "Following devastating floods in December 1955, the Army Corps of Engineers built flood control measures along the San Lorenzo River",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Lower-basin tributaries prone to atmospheric-river floods",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Lorenzo_River",
+    "quote": "Tributaries in the lower San Lorenzo are prone to atmospheric-river-caused floods",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Upper San Lorenzo basin generally gets more rain than the lower",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Lorenzo_River",
+    "quote": "The upper San Lorenzo generally receives more rainfall during the winter and early spring compared to the lower basin",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Loch Lomond, on Newell Creek in the watershed, supplies Santa Cruz’s drinking water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Lorenzo_River",
+    "quote": "The Newell Creek tributary was dammed to create Loch Lomond, a reservoir which supplies drinking water to Santa Cruz",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Up to 640 mm on the San Lorenzo Valley on 3–5 January 1982",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/January_1982_California_floods",
+    "quote": "In a three-day period on January 3–5, 1982 … the San Lorenzo Valley receiving up to 25 inches (640 mm).",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Love Creek slide on the night of 5 January killed 10; more than 18,000 landslides",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/January_1982_California_floods",
+    "quote": "On the night of January 5, just after rain had stopped … fall down on Love Creek, which destroyed 30 houses and killed 10 people",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "14 killed in the San Lorenzo Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/January_1982_California_floods",
+    "quote": "rainfall amounts of up to 25 inches (640 mm) fell in the San Lorenzo Valley, where 14 people were killed.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Range 750 km long, 8–75 km wide",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequoia_sempervirens",
+    "quote": "a narrow strip of land approximately 750 km (470 mi) in length and 8–75 km (5–47 mi) in width along the Pacific coast",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Fog not required but height tied to fog; fog drip may be 30 % of water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequoia_sempervirens",
+    "quote": "fog is not required for redwoods growth, the height … is closely tied to fog availability … fog drip may constitute 30% of the total water used",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Summer fog frequency declined 33 % since the early 20th century",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequoia_sempervirens",
+    "quote": "Summer fog frequency along the California coast is estimated to have declined 33% since the early 20th century",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Sayanta around Zayante Creek, kin of the Achistaca; Mission Santa Cruz 1791; Amah Mutsun",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Awaswas",
+    "quote": "The Sayanta tribe was a smaller Awaswas group that lived in the Santa Cruz Mountains around the Zayante Creek drainage … kinship ties with the Chaloctaca and Achistaca.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Most were baptized and forced into labour at Mission Santa Cruz",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Awaswas",
+    "quote": "Mission Santa Cruz (founded in 1791) built in their territory. Most were forced into slavery at this mission and were baptized",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "claim": "Oldest state park, 1902; over 97 % burned; reopened summer 2022; campgrounds closed as of summer 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Basin_Redwoods_State_Park",
+    "quote": "California's oldest state park, established in 1902 … burned over 97% … reopened in Summer 2022 … as of Summer 2024, none have re-opened.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "First major fire since 1904; 15,000 charred trees mainly Douglas fir; most ancient redwoods standing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Basin_Redwoods_State_Park",
+    "quote": "first major wildfire in Big Basin in over 100 years, which had previously burned in 1904 … 15,000 charred trees, mainly Douglas fir",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "Only 24 % of Big Basin’s forest still alive and regrowing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Basin_Redwoods_State_Park",
+    "quote": "studies have shown that only 24% of the forest in Big Basin is still alive and regrowing",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Boulder Creek 5,429 (2020); founded 1868; upper end of the 1875 flume; main street spared",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder_Creek,_California",
+    "quote": "with a population of 5,429 as of the 2020 census … The year 1868 was the founding year … sparing the town's historic main street.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Almost all of Boulder Creek in a fire hazard severity zone; insurance hard to get or expensive",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder_Creek,_California",
+    "quote": "almost all of the town is within a fire hazard severity zone, making fire insurance difficult to get or expensive.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Scotts Valley 12,224 (2020); incorporated 1966; settlement 9,000–12,000 years before present",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Scotts_Valley,_California",
+    "quote": "As of the 2020 census, the city population was 12,224 … incorporated in 1966 … between 9,000 and 12,000 years before present",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "5.23 km to the top of Bear Mountain from the Roaring Camp depot",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Roaring_Camp_%26_Big_Trees_Narrow_Gauge_Railroad",
+    "quote": "starts from the Roaring Camp depot in Felton and runs … to the top of nearby Bear Mountain, a distance of 3.25 miles (5.23 kilometers).",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Dixiana found 1958 near an Appalachian coal mine; 1976 fire alleged arson; switchback about 10.5 %",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Roaring_Camp_%26_Big_Trees_Narrow_Gauge_Railroad",
+    "quote": "In 1958, Clark found the engine Dixiana abandoned near a coal mine in the Appalachian Mountains … The switchback has an estimated 10.5% grade.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Welch bought Big Trees Ranch in 1867 to preserve the redwoods; sold part to the county in 1930",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Roaring_Camp_%26_Big_Trees_Narrow_Gauge_Railroad",
+    "quote": "bought in 1867 by San Francisco businessman Joseph Warren Welch to preserve the giant redwood trees … the Welch family sold part of the property to Santa Cruz County",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "1892 Brown truss, about 24 m; landmark 1957; NRHP 1973; restored 1987; main entry 45 years; tallest covered bridge; pedestrians only",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Felton_Covered_Bridge",
+    "quote": "Built in 1892, the bridge employs a Brown truss … approximately 80 feet long … California Historical Landmark in 1957 … National Register … 1973",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "claim": "AVA 1981, among the first defined by mountainous topography; 60+ wineries; about 607 ha; three counties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Cruz_Mountains_AVA",
+    "quote": "established … on December 4, 1981 … among the first to be defined by its mountainous topography … about 1,500 acres (607 ha)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Vines since the 1860s; Ben Lomond Wine Co. an early winery; Pinot noir, Chardonnay, Cabernet Sauvignon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Cruz_Mountains_AVA",
+    "quote": "goes back to the 1860s when George Jarvis first planted significant vineyards … Ben Lomond Wine Co., operated by William Coope",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Monterey about 52 km south-southeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Monterey,_California",
+    "quote": "Coordinates 36.60306; -121.89361 (52.3 km, bearing 162° from Felton)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Tree damage in Ben Lomond; gusts over 100 mph (about 160 km/h), 26 Dec 2022–17 Jan 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mtr/AtmosphericRivers_12_2022-01_2023",
+    "quote": "wind gusts over 100 mph … Tree Damage in Ben Lomond",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Felton Grove resident marking flood level, 2022–23 storms",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mtr/AtmosphericRivers_12_2022-01_2023",
+    "quote": "Felton Grove resident marking flood level",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Several shallow landslides; Flash Flood Watch for burn areas",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mtr/AtmosphericRivers_12_2022-01_2023",
+    "quote": "several reported shallow landslides … Flash Flood Watch for burn areas",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "California warming; heat waves more common; wildfires to increase",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "all of the state is becoming warmer. Heat waves are becoming more common … likely to increase the severity, frequency, and extent of wildfires",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Drier soils, longer rainless periods, more severe droughts",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Soils are likely to be drier, and periods without rain are likely to become longer, making droughts more severe.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Smoke reduces air quality and increases medical visits",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Wildfire smoke can reduce air quality and increase medical visits for chest pains, respiratory problems, and heart problems.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "More heavy rainstorms in many places, drought in others",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "increases humidity, average rainfall, and the frequency of heavy rainstorms in many places—but contributes to drought in others.",
+    "via": "page"
+   },
+   {
+    "field": "hero.file",
+    "claim": "Base of the redwood known as the Giant, Henry Cowell Redwoods State Park, Santa Cruz County; CC BY-SA 4.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22The_Giant%22_at_Henry_Cowell_Redwoods_State_Park,_CA_-_June_2022.jpg",
+    "quote": "Photograph of the base of a coast redwood tree known as “The Giant” located at Henry Cowell Redwoods State Park, in Santa Cruz County",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "2023 USDA map: Felton valley in zone 9b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png",
+    "quote": "Map legend: 9b = −3.9 to −1.1 °C; Felton area shaded 9b with 9a on ridges (town label overlaps)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Neighbouring Aptos (95003) is 9b on the 2023 map",
+    "verdict": "supported",
+    "sourceUrl": "https://garden.org/nga/zipzone/?zip=95003",
+    "quote": "Zone: 9b (According to the new 2023 map)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Zayante reaction typically medium acid, ranging very strongly acid to neutral; pH 5.5–6.0",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/osd_docs/z/zayante.html",
+    "quote": "Reaction is typically medium acid but ranges from very strongly acid to neutral",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Felton series deep, well drained, from shale, sandstone or mica schist",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FELTON.html",
+    "quote": "The Felton series consist of deep, well drained soils that formed in material weathered from shale, sandstone or mica schist.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Santa Margarita sandstone soils more than 90 % sand",
+    "verdict": "supported",
+    "sourceUrl": "https://cdi.santacruzcountyca.gov/Portals/35/CDI/UnifiedPermitCenter/EnvironmentalPlanning/Sandhills/sandhills%20conservation%20and%20management%20plan.pdf",
+    "quote": "soils weathered from the Santa Margarita formation are more than 90 percent sand",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Roosevelt at the Big Tree Grove on 11 May 1903 asked that cards pinned to a tree be removed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.presidency.ucsb.edu/documents/remarks-the-big-tree-grove-santa-cruz-california",
+    "quote": "Take those cards pinned up on that tree; they give an air of the ridiculous to this solemn and majestic grove.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "A redwood in the grove named for Roosevelt",
+    "verdict": "supported",
+    "sourceUrl": "https://calisphere.org/item/f6191d636c25fe246f4e5d1e839153b0/",
+    "quote": "The redwood tree was named in honor of President Theodore Roosevelt, who visited Big Trees on Monday, May 11, 1903.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Santa Cruz was his first chance to see redwoods",
+    "verdict": "supported",
+    "sourceUrl": "https://bigtreesgrove.blogspot.com/2021/04/most-enjoyable.html",
+    "quote": "His first opportunity to view the redwoods came with his stop at Santa Cruz.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Henry Cowell Redwoods State Park dedicated in 1954",
+    "verdict": "supported",
+    "sourceUrl": "https://history.santacruzpl.org/omeka/items/show/141316",
+    "quote": "The Henry Cowell Redwoods State Park Dedicated with impressive Ceremonies (1954)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Line raised beds with hardware cloth against gophers",
+    "verdict": "supported",
+    "sourceUrl": "https://ucanr.edu/node/128483",
+    "quote": "Line the bottom of your raised beds with hardware cloth and extend the lining halfway up the sides.",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "Clear, dry summer air then lets nights fall to about 10 °C, and frost comes on about 19 nights a year.",
+    "now": "Summer nights still fall to about 10 °C and frost comes on about 19 nights a year, which the same article puts down to elevation and the lack of a maritime effect.",
+    "why": "The cause “clear, dry summer air” had no source; the Ben Lomond article gives elevation and lack of maritime effect."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "and Felton Grove flooded again in January 2023. The Big Trees gauge in Henry Cowell park has recorded a peak of 860 m³/s.",
+    "now": "and the weather service’s summary of the 2022–23 storms shows a Felton Grove resident marking a flood level. The river gauge at Big Trees has recorded a peak flow of 860 m³/s.",
+    "why": "NWS caption gives no date within the 26 Dec–17 Jan series and does not say “again”; no source read places the gauge inside the park."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "the Ben Lomond station’s 1991–2020 normals count about 54 days a year at or above 32 °C",
+    "now": "the Ben Lomond station averages about 54 days a year at or above 32 °C",
+    "why": "The Wikipedia text gives the 53.6-day average without saying it is a 1991–2020 normal."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "burned through the hills northwest of town",
+    "now": "burned through Boulder Creek, Bonny Doon and Big Basin, to the north-northwest, west and northwest of town",
+    "why": "Bonny Doon lies west of Felton, not northwest; named the burned communities from the CZU article."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Shallow landslides came again in the 2023 storms, and the weather service issued flash-flood watches for burn areas that winter.",
+    "now": "In the storms of 2022–23 the weather service reported several shallow landslides in the region and issued flash-flood watches for burn areas.",
+    "why": "NWS reports landslides region-wide, not specifically here, and the series ran from December 2022."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "the county seat and the nearest city services are in Santa Cruz, about 10 km south-southeast.",
+    "now": "the county seat is Santa Cruz, about 10 km south-southeast, and the nearest incorporated city is Scotts Valley, about 5 km east.",
+    "why": "Scotts Valley, a city since 1966, is nearer than Santa Cruz."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "About 53 km south-southeast",
+    "now": "About 52 km south-southeast",
+    "why": "Straight-line distance between the Wikipedia coordinates is 52.3 km."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about ten degrees below Felton’s",
+    "now": "about 11 degrees below Felton’s",
+    "why": "Monterey datasheet JJA mean high 19.6 °C vs Felton 30.3 °C, a gap of 10.7 °C."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "founded in 1868 as a logging town and the upper end",
+    "now": "founded in 1868, later a lumber town, and the upper end",
+    "why": "The article dates the founding to 1868 (first school) and does not say it was founded as a logging town."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "; Theodore Roosevelt posed at the tree called the Giant in 1903.",
+    "now": "; one tree on the loop is known as the Giant, and Theodore Roosevelt visited the grove in 1903.",
+    "why": "No source read names the tree Roosevelt stood beside; his 11 May 1903 visit is documented."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "from a parking area on Highway 9",
+    "now": "from a parking area off Highway 9, about 1.2 km south of the park’s main entrance",
+    "why": "The article puts the parking area 0.75 mi south of the entrance, reached via Ox Fire Road off Highway 9."
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "and it reopened in summer 2022",
+    "now": "and it partly reopened in summer 2022",
+    "why": "The article says it reopened in July 2022 with some trails for day use."
+   },
+   {
+    "field": "place.growability.growsWell[4]",
+    "was": "sword fern and redwood sorrel",
+    "now": "ferns and redwood sorrel",
+    "why": "The park article names ferns generally and redwood sorrel, not sword fern."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Felton loam under the redwood forest",
+    "now": "Felton-series soils, deep and well drained, weathered from shale, sandstone or mica schist",
+    "why": "The USDA series description (via search) gives parent material and drainage but no loam texture or redwood cover."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Zayante soils … typically more than 90 % sand and less than 4 % clay, and moderately to strongly acidic; Felton loam nearby carries redwood forest. Local gardening guides call redwood soils acidic, typically pH 5.5–6.5",
+    "now": "More than 90 % sand; Zayante reaction typically medium acid (very strongly acid to neutral); pH range an editor’s estimate",
+    "why": "Clay figure and the gardening-guide pH could not be confirmed; acidity restated from the USDA series description."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "The Big Trees gauge in Henry Cowell park has recorded a peak of 860 m³/s.",
+    "now": "The river gauge at Big Trees has recorded a peak flow of 860 m³/s.",
+    "why": "No source read places the gauge inside the park."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "counts about 54 days a year at or above 32 °C",
+    "now": "averages about 54 days a year at or above 32 °C",
+    "why": "The 53.6-day figure is not labelled as a 1991–2020 normal."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "In Big Basin most of the ancient redwoods stayed standing after the 2020 fire, so the forest itself is resilient. The weak points",
+    "now": "In Big Basin most of the ancient redwoods stayed standing after the 2020 fire, but studies cited by Wikipedia found only about 24 % of the forest still alive and regrowing, and the old growth may never fully recover. The weak points for people",
+    "why": "The draft called the forest resilient; the Big Basin article reports only 24 % alive and regrowing."
+   },
+   {
+    "field": "experience.feel",
+    "was": "nearly all of the year’s 1,060 mm of rain comes between November and March",
+    "now": "most of the year’s 1,060 mm of rain, about 86 %, comes between November and March",
+    "why": "November–March totals 907 mm of 1,058 mm on the datasheet: most, not nearly all."
+   },
+   {
+    "field": "experience.texture",
+    "was": "and Felton Grove flooded again in January 2023.",
+    "now": "and Felton Grove flooded in the storms of 2022–23.",
+    "why": "The NWS caption is undated within the storm series and does not say “again”."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "by 1841 it had passed to Isaac Graham, who ran a lumber mill there.",
+    "now": "in 1841 Joseph L. Majors acquired it on behalf of Isaac Graham, who ran a lumber mill there.",
+    "why": "The Felton article says Majors acquired it on Graham’s behalf, after it passed through Francisco Moss."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "part of it became a county park in 1930 and then Henry Cowell Redwoods State Park, created in 1954.",
+    "now": "in 1930 his family sold part of it to Santa Cruz County, and it was joined with Cowell land and dedicated as Henry Cowell Redwoods State Park in 1954.",
+    "why": "Wikipedia gives 1953 in its lead and 1954 (citation needed) in the text; state park and Santa Cruz library sources found by search give a 1954 dedication."
+   },
+   {
+    "field": "history.why",
+    "was": "Those wet winters on steep, faulted ground grew",
+    "now": "Those wet winters on steep ground grew",
+    "why": "“Faulted” had no source in the material read."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "touring the West Coast by train … posed at the tree called the Giant. It was his first sight of redwoods, and he criticised the advertising signs and calling cards tacked to the trees; a local railway history says his remark effectively ended the practice.",
+    "now": "visited the grove, apparently his first chance to see redwoods; asked that calling cards pinned to a tree be taken down",
+    "why": "No source names the tree he stood by; the remarks mention cards, not advertising signs; the claim that the practice ended is contradicted by 1910s card-tree postcards in the Santa Cruz library."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "In 2020 fire returned to Big Basin, about 19 km northwest, for the first time since 1904.",
+    "now": "In 2020 Big Basin, about 19 km northwest, had its first major fire since 1904.",
+    "why": "The article says the first major wildfire in over 100 years, not the first fire of any kind."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "The park reopened in summer 2022",
+    "now": "The park partly reopened in summer 2022",
+    "why": "Reopened in July 2022 with some trails for day use."
+   },
+   {
+    "field": "hero.alt",
+    "was": "… Henry Cowell Redwoods State Park, Felton, California, June 2022",
+    "now": "… Henry Cowell Redwoods State Park, Santa Cruz County, California, June 2022",
+    "why": "The Commons description names Santa Cruz County, not Felton."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Local accounts differ on whether summer fog reaches Felton",
+    "why": "Supported only by a personal blog and a forum thread the checker could not open; the unmeasured status is kept."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Local accounts differ on fog reaching the valley",
+    "why": "Same as above: blog and forum only."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Local accounts disagree on how often summer fog reaches Felton",
+    "why": "Blog and forum only."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "A local guide advises Meyer lemons in containers on a sunny ridge",
+    "why": "Gardening-guide advice could not be opened or confirmed by search; kept as general advice."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "A local guide notes tomatoes need 6–8 hours of direct sun, which most redwood lots lack; deer fence at least 2.1 m high",
+    "why": "The gardening guide could not be opened and search did not confirm the hour count or fence height."
+   }
+  ]
  }
 }
