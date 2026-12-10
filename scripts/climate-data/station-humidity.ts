@@ -40,7 +40,9 @@ const ISD_CACHE = join(ROOT, ".cache/isd");
 const ANCHORS_PATH = join(ROOT, "data/climate-v2/anchors.json");
 const OUT_PATH = join(ROOT, "data/climate-v2/stations/humidity-bias-diagnostics.json");
 const ISD_HISTORY = "https://www.ncei.noaa.gov/pub/data/noaa/isd-history.csv";
-const ISD_LITE = "https://www.ncei.noaa.gov/pub/data/noaa/isd-lite";
+// NCEI's isd-lite path now answers with a 301 to an HTML index page (round 23); the files live on
+// NOAA's open-data mirror. A download that is not gzip is never cached (see isGzip).
+const ISD_LITE = "https://noaa-isd-pds.s3.amazonaws.com/isd-lite/data";
 const FIRST_YEAR = 2011;
 const LAST_YEAR = 2025;
 const MAX_CANDIDATES = 3;
@@ -85,18 +87,27 @@ function haversineKm(aLat: number, aLon: number, bLat: number, bLon: number): nu
   return 2 * 6371 * Math.asin(Math.sqrt(h));
 }
 
-/** Cached download; null when the file does not exist (404) or keeps failing. */
+const isGzip = (bytes: Buffer): boolean => bytes.length > 2 && bytes[0] === 0x1f && bytes[1] === 0x8b;
+
+/**
+ * Cached download; null when the file does not exist (404) or keeps failing. For .gz files the bytes
+ * must be gzip: an HTML page (a moved path, an error page) is neither returned nor cached, and a
+ * cached one from before this check is fetched again.
+ */
 async function cachedBytes(url: string, file: string): Promise<Buffer | null> {
   const path = join(ISD_CACHE, file);
+  const wantGzip = file.endsWith(".gz");
   if (existsSync(path)) {
     const bytes = readFileSync(path);
-    return bytes.length > 0 ? bytes : null; // empty marker = known missing
+    if (bytes.length === 0) return null; // empty marker = known missing
+    if (!wantGzip || isGzip(bytes)) return bytes;
   }
   for (let attempt = 0; attempt < 4; attempt++) {
     try {
       const res = await fetchBytes(url);
       if (res.status >= 200 && res.status < 300) {
         const bytes = res.bytes;
+        if (wantGzip && !isGzip(bytes)) throw new Error(`${url}: not gzip`);
         mkdirSync(join(path, ".."), { recursive: true });
         writeFileSync(path, bytes);
         return bytes;
