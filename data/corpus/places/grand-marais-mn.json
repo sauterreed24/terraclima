@@ -11,8 +11,8 @@
   "lat": 47.7506,
   "lon": -90.3343,
   "elevationM": 185,
-  "reliefContext": "North shore of Lake Superior at the base of the Sawtooth Mountains; lake ~300 m deep offshore.",
-  "biome": "Boreal–northern hardwood transition",
+  "reliefContext": "Grand Marais sits on a sheltered harbour of Lake Superior’s North Shore below Sawtooth Bluff. The Sawtooth Mountains extend about 48 km along the shore to Carlton Peak near Tofte, rising gently from the lake and dropping off steeply on their north sides; inland lies the lake country of the Boundary Waters.",
+  "biome": "North Woods forest of spruce, fir, pine, birch, aspen and cedar on thin, rocky soils over volcanic bedrock",
   "koppen": "Dfb",
   "archetypes": [
    "lake-moderated",
@@ -20,11 +20,11 @@
   ],
   "drivers": [
    "lake-effect",
-   "aspect-slope"
+   "sea-breeze"
   ],
-  "summaryShort": "A cool-summer maritime pocket on the Canadian Shield — Lake Superior acts as a giant inland ocean.",
-  "summaryImmersive": "Grand Marais sits on the north shore of Lake Superior, whose sheer thermal mass behaves like a small ocean. Summer highs along the immediate shore often run several degrees below inland Minnesota — July afternoons near 22°C are normal — while winters are milder than the surrounding Boundary Waters plateau. Inland just 20 km, the boreal forest stretches away into genuinely continental climate. Along the shore, fog belts drift, apples ripen late, and the rocky headlands feel closer to Nova Scotia than to Minneapolis.",
-  "whyDistinct": "Lake Superior's cold mass dominates everything. Summer shore highs are maritime-cool; winter shore lows are lake-moderated; fog forms offshore on warm days and drifts inland.",
+  "summaryShort": "A harbour town on Lake Superior’s North Shore where cold, deep water holds July afternoons near 22°C and softens winter, with lake-and-forest canoe country just inland.",
+  "summaryImmersive": "A breakwater runs out from the harbour to a small lighthouse, and behind the town Sawtooth Bluff rises out of spruce, birch and pine. Grand Marais takes its weather from Lake Superior, the largest freshwater lake in the world by surface area, whose deep water stays near 4°C all year. In the station-corrected record July afternoons average about 22°C and summer nights about 10°C, while winter brings afternoons near −3°C, nights near −13°C and snow on the ground on about 143 days. Fog can form over the cold water, autumn gales throw waves over the breakwater, and the Gunflint Trail climbs inland toward the Boundary Waters. It is a town of about 1,300 people with an art colony, a folk school and a fishing past, and its trade-offs are a long winter, a short growing season and a long drive to a city.",
+  "whyDistinct": "Lake Superior is deep and slow to change temperature: below about 200 m it stays near 4°C, and around 1970 its surface ranged only from about 0°C to 13°C through the year. Air crossing that water is chilled in summer and kept from the worst cold in winter, so the shore runs about 3–4°C cooler in summer and warmer in winter than inland parts of the region. The Grand Marais station has the coolest summers of any Minnesota station and a seasonal temperature range of about 26°C, against about 33°C at Tower, farther inland to the west.",
   "climate": {
    "tempHighC": [
     -6.6,
@@ -113,13 +113,13 @@
    "annualPrecipMm": 700,
    "frostFreeDays": 130,
    "gdd10": 1100,
-   "hardinessZone": "4a",
+   "hardinessZone": "5a",
    "chillHours": 2500,
    "diurnalSummerC": 9,
    "diurnalWinterC": 9
   },
   "soil": {
-   "texture": "Thin acidic loam on Canadian Shield granite/gneiss",
+   "texture": "Thin, very rocky soils formed in red glacial till over volcanic bedrock, with clay left by glacial lakes on some flats",
    "drainage": "good",
    "phRange": [
     5.2,
@@ -129,78 +129,96 @@
     4,
     8
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "The Minnesota DNR describes the North Shore Highlands as thin drift with bedrock exposed or close to the surface, and soils formed in red and brown rocky till of the Superior Lobe; local gardeners report rocky ground and clay. No published pH range was found: the range given is an editor’s estimate, as are drainage, organic matter and water holding."
   },
   "growability": {
    "score": 44,
-   "hardinessZone": "4a",
+   "hardinessZone": "5a",
    "growsWell": [
-    "Apples (hardy)",
-    "Blueberries",
-    "Native perennials",
-    "Cool-season vegetables"
+    "Short-season, cold-tolerant vegetable varieties",
+    "Cool-season greens and roots in raised beds",
+    "Hardy apples, which WTIP reports are being grown in orchards around Grand Marais",
+    "Native North Woods perennials"
    ],
    "tricky": [
-    "Most heat-loving crops",
-    "Long-season fruit"
+    "Heat-loving crops such as tomatoes, peppers and cucumbers, in the editor’s reading, given the cool shore summers",
+    "Anything needing a long, warm season: about 670 growing degree-days (base 10°C) a year",
+    "Deep-rooted plants on thin, rocky ground over bedrock"
    ],
-   "orchard": "Very limited; some apple cultivation."
+   "orchard": "WTIP has reported on apple orchards growing around Grand Marais and says apple growing has never been stronger in Cook County, despite the northern climate; a winery and cidery in Lutsen brings in grapes and apples to make its wines and ciders.",
+   "homeGarden": "Statewide, the 2023 USDA map shades the Grand Marais shore at the line between zones 4b and 5a, and Plantmaps lists the town as 5a; inland Cook County is colder, in zones 4b and 4a. Northern Wilds says most North Shore ground is rocky or clay and recommends raised beds, with more growers using greenhouses or hoophouses to extend the season."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The 2007 Ham Lake Fire burned more than 160 km² in the Boundary Waters and Quetico and claimed almost 200 structures along the upper Gunflint Trail; in July 2026 up to 19 fires burned in Superior National Forest, fed by drought, wind and spruce budworm-killed trees, and the Boundary Waters was closed."
    },
    "flood": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "In June 2008 about 125 mm of rain fell overnight in Grand Marais and flooded Highway 61 east of town; EPA reports rain on the four wettest days of the year in the Midwest has risen about 35%."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The Forest Service described drought conditions and very high fire danger from Duluth to the North Shore in July 2026; the station-corrected record’s longest dry spell averages about 20 days a year."
    },
    "extremeHeat": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The station-corrected record has no days above 35°C in an average year, though southerly winds can bring heat: the Grand Marais station has recorded 38°C."
    },
    "extremeCold": {
     "level": "high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −28°C in the station-corrected record, January nights average about −14°C, and the station has recorded −37°C."
    },
    "smoke": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Minnesota air-quality alerts for Canadian and local wildfire smoke have repeatedly covered the North Shore; in July 2026 readings above 500 on the air quality index were reported from Duluth to Grand Marais."
    },
    "storm": {
-    "level": "moderate",
-    "trend": "stable"
+    "level": "elevated",
+    "trend": "stable",
+    "note": "Lake Superior storms regularly raise waves over 6 m high; the 4 July 1999 derecho affected about 1,930 km² of forest in Superior National Forest, and a 2010 storm drove surf over the Grand Marais breakwater."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No landslide record was found for Grand Marais; slope failure on steep river gorges and clay bluffs is an editorial estimate, not a mapped hazard."
    },
    "coastal": {
-    "level": "low",
+    "level": "moderate",
     "trend": "mixed",
-    "note": "Superior lake-level oscillation."
+    "note": "The Duluth weather office tracks lakeshore flooding when storms drive Lake Superior onto land, usually with high water; in October 2018 waves carried rocks into the parking lots at Artist’s Point."
    }
   },
   "localContrast": [
    {
     "radiusKm": 25,
-    "summerHighDeltaC": -6,
+    "summerHighDeltaC": -4,
     "winterLowDeltaC": 4,
-    "note": "vs Gunflint Trail plateau inland."
+    "note": "The Judge C. R. Magney State Park description says Lake Superior keeps the shore about 3.3–4.4°C warmer in winter and cooler in summer than inland parts of the region; a regional generalisation, not a measured Gunflint Trail station."
    }
   ],
   "nearbyContrasts": [
    {
-    "label": "Ely / Gunflint plateau",
-    "note": "Continental; far colder winters, warmer summers."
+    "placeId": "ely-mn",
+    "label": "Ely, MN",
+    "note": "About 115 km west, away from the lake: the atlas record gives winter nights near −18°C and summer afternoons near 24°C, against about −13°C and 21°C at Grand Marais."
    },
    {
-    "label": "Thunder Bay (ON, shore)",
-    "note": "Similar lake-moderated."
+    "placeId": "duluth-mn",
+    "label": "Duluth, MN",
+    "note": "About 171 km southwest at the head of the lake: summer afternoons near 23°C and about 163 frost-free days in the atlas record, against about 21°C and 146 days at Grand Marais."
+   },
+   {
+    "placeId": "thunder-bay-on",
+    "label": "Thunder Bay, ON",
+    "note": "About 107 km northeast on the same shore: the atlas record gives winter nights near −17°C and about 120 frost-free days, colder than Grand Marais in winter despite the shared lake."
    }
   ],
   "scores": {
@@ -214,126 +232,1193 @@
   "liveSignals": {
    "costPressure": 44,
    "accessFriction": 64,
-   "note": "North Shore housing is modest by Twin Cities standards but the full-service hospital and major-airport run are long; winter road maintenance and seasonal tourism swings shape daily logistics.",
+   "note": "Highway 61 along the shore is the road into town, and the Gunflint Trail is the road inland. Duluth lies about 171 km southwest; for Grand Portage the National Park Service points air travellers to connecting flights to Duluth or Thunder Bay. Cook County had 5,600 people in 2020 and a median age of 53.1, and along the Gunflint Trail full-time residents number in the hundreds while thousands own cabins or part-time homes; the Census figures in the app show housing costs.",
    "sources": [
     {
-     "label": "Cook County Minnesota — community resources",
-     "url": "https://www.co.cook.mn.us/"
+     "label": "Wikipedia — Grand Marais, Minnesota (roads, geography)",
+     "url": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota"
     },
     {
-     "label": "City of Grand Marais — municipal services",
-     "url": "https://grandmarais.gov/"
+     "label": "Wikipedia — Cook County, Minnesota (2020 census)",
+     "url": "https://en.wikipedia.org/wiki/Cook_County,_Minnesota"
     },
     {
-     "label": "Minnesota Department of Health — rural health context",
-     "url": "https://www.health.state.mn.us/"
+     "label": "NPS — Grand Portage National Monument, directions",
+     "url": "https://www.nps.gov/grpo/planyourvisit/directions.htm"
+    },
+    {
+     "label": "Wikipedia — Gunflint Trail (residents and part-time properties)",
+     "url": "https://en.wikipedia.org/wiki/Gunflint_Trail"
     }
    ]
   },
   "relocationFit": [
-   "cool-summer lovers",
-   "writers/artists",
-   "boreal enthusiasts"
+   "cool summers",
+   "arts and craft community",
+   "wilderness at the door",
+   "small-town life"
   ],
   "travelFit": [
-   "summer shore escape",
-   "northern lights",
-   "boreal fall color"
+   "summer escape from heat",
+   "canoe country gateway",
+   "fur-trade history",
+   "storm watching",
+   "hiking and waterfalls"
   ],
-  "whoWouldLove": "Those who want cool dry summers, huge-lake atmosphere, and genuine boreal feel.",
-  "whoMightNot": "Gardeners needing warmth; those who dislike long hard winters.",
-  "confidence": "high"
+  "whoWouldLove": "People who want summer afternoons near 21°C, a working harbour, an art colony and folk school, and the Boundary Waters a drive up the Gunflint Trail.",
+  "whoMightNot": "Anyone who needs warm summer gardens, short winters, a big city’s hospitals and airport nearby, or air free of wildfire smoke in a bad fire year.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Grand Marais",
+    "role": "hub",
+    "population": "1,337 (2020)",
+    "note": "County seat and only city of Cook County, on a double harbour sheltered by Artist’s Point; the Gunflint Trail begins here."
+   },
+   {
+    "name": "Grand Portage",
+    "role": "tribal",
+    "population": "616 (2020)",
+    "note": "Unorganized territory about 54 km east-northeast that holds the Grand Portage Indian Reservation and the national monument; ferries leave here for Isle Royale."
+   },
+   {
+    "name": "Lutsen",
+    "role": "resort",
+    "population": "220 (2020)",
+    "note": "Census-designated place about 28 km west-southwest on Highway 61, near Lutsen Mountains ski area and Cascade River State Park."
+   },
+   {
+    "name": "Tofte",
+    "role": "village",
+    "note": "Founded in 1893 by Norwegian settlers, about 42 km west-southwest; home of the North Shore Commercial Fishing Museum, opened in 1996."
+   },
+   {
+    "name": "Hovland",
+    "role": "hamlet",
+    "note": "Small community on Chicago Bay about 29 km east-northeast, between Grand Marais and Grand Portage."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the breakwater and Artist’s Point",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "Artist’s Point is a lava island tied to shore by gravel, sheltering the harbour and holding an Arctic–alpine plant community; the breakwater leads to Grand Marais Light. Stay off it when storm waves break over it."
+   },
+   {
+    "label": "Hike to the Devil’s Kettle in Judge C. R. Magney State Park",
+    "kind": "trail",
+    "season": "summer",
+    "note": "About 23 km east-northeast on Highway 61; half the Brule River pours into a pothole about 2.4 km from the lake, and Minnesota DNR flow measurements above and below the falls were virtually identical, so the water rejoins the river."
+   },
+   {
+    "label": "Drive the Gunflint Trail",
+    "kind": "vista",
+    "season": "autumn",
+    "note": "A 92 km paved National Scenic Byway from Grand Marais to Saganaga Lake, past lodges, outfitters and entry points to the Boundary Waters Canoe Area Wilderness."
+   },
+   {
+    "label": "Grand Portage National Monument",
+    "kind": "historic",
+    "season": "summer",
+    "note": "About 52 km east-northeast: a reconstructed North West Company depot and the 13.7 km portage trail to the Pigeon River. The historic site opens from Memorial Day to Indigenous Peoples’ Day weekends; a rendezvous and pow wow fall on the second weekend of August."
+   },
+   {
+    "label": "Fisherman’s Picnic",
+    "kind": "food-drink",
+    "season": "summer",
+    "note": "Held the first weekend of August since the logging-and-fishing era, with fried Lake Superior herring from local commercial fishermen, a parade and fireworks over the harbour."
+   },
+   {
+    "label": "Take a class at North House Folk School",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Founded in 1997 in Grand Marais, the school teaches traditional northern crafts and hosts summer and winter solstice festivals."
+   },
+   {
+    "label": "Ski Lutsen Mountains",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "About 30 km west-southwest in the Sawtooth Mountains: 95 runs on four hills, with a season from November into mid-April and help from lake-effect snow at times."
+   },
+   {
+    "label": "Hike the Superior Hiking Trail",
+    "kind": "trail",
+    "season": "summer",
+    "note": "A 500 km footpath along the ridges above Lake Superior that passes near Grand Marais and Lutsen and ends just short of the Canadian border."
+   }
+  ]
  },
  "experience": {
-  "feel": "Grand Marais feels like Nova Scotia transplanted onto the Canadian Shield — a cool, fog-softened shore town where Lake Superior acts as an inland ocean, keeping July afternoons near 22°C while inland Minnesota bakes several degrees warmer.",
+  "feel": "Cool, damp and bright off the water. Lake Superior keeps July afternoons near 22°C and summer nights near 10°C, while winter afternoons hold near −3°C and snow lies on the ground for much of the cold season.",
   "seasons": {
-   "winter": "Long and luminous under low sun — afternoons near −3°C, nights near −13°C, but the lake keeps shore lows milder than the Boundary Waters plateau 20 km inland. Lake-effect snow and ice-fog mornings are part of the rhythm.",
-   "spring": "Slow and late — ice lingers on Superior into May, then the shore wakes in a rush of birch green and the first boat traffic on the harbor.",
-   "summer": "The payoff season — afternoons in the high teens to low 20s, fog belts drifting off cold water on warm mornings, rocky headlands and boreal forest within a short drive. This is why people drive hours from Minneapolis.",
-   "autumn": "Boreal color on the Sawtooth escarpment, the first gales on Superior, and a crisp return to single-digit afternoons by November."
+   "winter": "Afternoons near −3°C and nights near −13°C, with frost on about 170 nights a year and snow on the ground on about 143 days; the coldest night of an average year falls to about −28°C. Lutsen Mountains runs ski lifts from November into mid-April.",
+   "spring": "Slow to arrive because the lake is still cold: afternoons climb from about 2°C in March to 13°C in May, and nights stay near or below freezing into April.",
+   "summer": "Afternoons near 20–22°C and nights near 10°C, with June the wettest month at about 100 mm. Fog can form when warm, humid air crosses the cold lake, and satellite images have shown fog banks spreading across the western part of it.",
+   "autumn": "Afternoons ease from about 18°C in September to 4°C in November. The hills along the lake hold fog in autumn, and the gales of October and November can send waves over the breakwater."
   },
-  "travelerFit": "Visitors come for the North Shore drive, boreal fall color, storm-watching on Superior, and a cool summer escape from the Midwest heat.",
-  "residentFit": "It rewards writers, artists, and boreal enthusiasts who want a genuine lake-shore life — cool summers, strong community, and wilderness at the doorstep.",
-  "texture": "A rare cool-summer maritime pocket in the interior — the main things to weigh are a long, hard winter, limited growing warmth, and the remoteness of full-service care."
+  "travelerFit": "Visitors come for the harbour and Artist’s Point, the Gunflint Trail into canoe country, waterfalls along Highway 61, Grand Portage’s fur-trade history, Fisherman’s Picnic in August, and skiing at Lutsen in winter.",
+  "residentFit": "It suits people who want cool summers and wilderness close by, and a small town with an art colony and folk school; it asks residents to accept long winters, distance from cities and a short, cool growing season.",
+  "texture": "The same forest and water that draw people carry hazards: fire seasons like 2007 and 2026, smoke, gales and lakeshore flooding, and a single shore highway. Winters are long and the nearest city is a long drive away."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Grand Marais coop",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Grand Marais station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "MN State Climatology",
-    "kind": "academic"
+    "label": "Wikipedia — Grand Marais, Minnesota (geography, climate table from NOAA 1991–2020 normals for station USC00213282, history)",
+    "kind": "other",
+    "note": "Station normals 1991–2020: July mean high 20.7°C, annual snowfall about 129 cm; records 38°C and −37°C.",
+    "url": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota"
    },
    {
-    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "label": "Wikipedia — Judge C. R. Magney State Park (lake moderation, Devil’s Kettle)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Judge_C._R._Magney_State_Park"
+   },
+   {
+    "label": "Wikipedia — Lake Superior (depth, water temperature, storms, warming)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Superior"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Minnesota (EPA 430-F-16-025, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mn.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Minnesota",
+    "kind": "usda",
+    "note": "At statewide scale the shore band at Grand Marais is shaded mostly 4b (−31.7 to −28.9°C) with pockets of 5a (−28.9 to −26.1°C); inland Cook County 4b and 4a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MN300_HS.png"
+   },
+   {
+    "label": "USDA Forest Service, Superior National Forest — Emergency expanded closure for the Boundary Waters (July 2026)",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r09/superior/newsroom/releases/emergency-expanded-closure-boundary-waters-canoe-area-wilderness"
+   },
+   {
+    "label": "NWS Duluth — Lakeshore flooding on western Lake Superior",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "url": "https://www.weather.gov/dlh/lakeshoreflooding"
+   },
+   {
+    "label": "NPS — Grand Portage National Monument, directions and season",
+    "kind": "other",
+    "url": "https://www.nps.gov/grpo/planyourvisit/directions.htm"
+   },
+   {
+    "label": "Wikipedia — Grand Portage National Monument",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Portage_National_Monument"
+   },
+   {
+    "label": "Wikipedia — Gunflint Trail (County Road 12)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gunflint_Trail"
+   },
+   {
+    "label": "Wikipedia — Boundary Waters–Canadian derecho (1999)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Boundary_Waters%E2%80%93Canadian_derecho"
+   },
+   {
+    "label": "Wikipedia — Sawtooth Mountains (Minnesota)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sawtooth_Mountains_(Minnesota)"
+   },
+   {
+    "label": "Wikipedia — Lutsen Mountains",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lutsen_Mountains"
+   },
+   {
+    "label": "Plantmaps — Grand Marais, Minnesota climate data (2023 hardiness zone)",
+    "kind": "usda",
+    "url": "https://www.plantmaps.com/en/clim/c/us/minnesota/grand-marais/climate-data"
+   },
+   {
+    "label": "Wikipedia — Grand Marais Light",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Marais_Light"
+   },
+   {
+    "label": "Wikipedia — Grand Portage, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Portage,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Lutsen, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lutsen,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Tofte, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tofte,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Hovland, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hovland,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Superior Hiking Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Superior_Hiking_Trail"
+   },
+   {
+    "label": "Wikipedia — Cook County, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cook_County,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Grand Portage Indian Reservation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Portage_Indian_Reservation"
+   },
+   {
+    "label": "Wikipedia — Justine Kerfoot",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Justine_Kerfoot"
+   },
+   {
+    "label": "Minnesota DNR — North Shore Highlands Subsection (soils)",
+    "kind": "other",
+    "url": "https://dnr.state.mn.us/ecs/212Lb/index.html"
+   },
+   {
+    "label": "Northern Wilds — The challenge of northern gardening",
+    "kind": "other",
+    "url": "https://northernwilds.com/challenge-northern-gardening/"
+   },
+   {
+    "label": "WTIP — Growing apple orchards in Grand Marais",
+    "kind": "other",
+    "url": "https://archive.wtip.org/growing-apple-orchards-grand-marais"
+   },
+   {
+    "label": "Visit Cook County — Breweries and wineries",
+    "kind": "other",
+    "url": "https://www.visitcookcounty.com/things-to-do/restaurants/breweries-wineries/"
+   },
+   {
+    "label": "MPR News — Cook County flooding, 6 June 2008",
+    "kind": "other",
+    "url": "https://www.mprnews.org/story/2008/06/06/cook_county_flooding"
+   },
+   {
+    "label": "MPR News — Grand Marais “Landicane ’10” storm photos",
+    "kind": "other",
+    "url": "https://www.mprnews.org/story/2010/10/29/grand-marais-amazing-landicane-10-storm-photos"
+   },
+   {
+    "label": "Star Tribune — Wind, waves batter Duluth shore (October 2018)",
+    "kind": "other",
+    "url": "https://www.startribune.com/wind-waves-batter-duluth-shore-forcing-road-beach-closures/496623921/"
+   },
+   {
+    "label": "KTTC — What is behind the unprecedented wildfire smoke in Minnesota (16 July 2026)",
+    "kind": "other",
+    "url": "https://www.kttc.com/2026/07/16/heres-whats-behind-unprecedented-wildfire-smoke-minnesota/"
+   },
+   {
+    "label": "MNopedia via MinnPost — Grand Marais, home of Minnesota’s longest-lived art colony",
+    "kind": "other",
+    "url": "https://www.minnpost.com/mnopedia/2013/03/grand-marais-home-minnesotas-longest-lived-art-colony/"
+   },
+   {
+    "label": "Minnesota Sea Grant — Lake Superior lake trout recovery (2024)",
+    "kind": "academic",
+    "url": "https://seagrant.umn.edu/news-info/featured-stories/lake-superior-trout-recovery-2024"
+   },
+   {
+    "label": "CIMSS Satellite Blog — Advection of fog/stratus across western Lake Superior",
+    "kind": "academic",
+    "url": "https://cimss.ssec.wisc.edu/satellite-blog/archives/20011"
+   },
+   {
+    "label": "Wikimedia Commons — BreakwaterGrandMaraisMN.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:BreakwaterGrandMaraisMN.jpg"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025 with temperature corrected to the Grand Marais station (GHCN-Daily USC00213282, 0.5 km away, 34 overlapping years); two Grand Marais stations agree. Station normals for 1991–2020 and records come from NOAA as tabulated by Wikipedia. The 3–4°C shore-versus-inland contrast is a regional generalisation from a state-park description, not a paired measurement. The fog mechanism comes from satellite case studies of western Lake Superior. Hazard levels, scores, soil pH, drainage and water holding are editorial estimates. The 2023 hardiness zone is borderline: Plantmaps lists 5a, while the statewide USDA map shows the shore at the 4b/5a line.",
   "climateChange": {
-   "outlook2050": "Warmer summers on the shore; reduced lake ice.",
-   "outlook2100": "Boreal forest transition begins; ecosystem northward shift.",
+   "outlook2050": "EPA reports that Minnesota has warmed by about 0.6–1.7°C over the last century, with the north warming more than twice as much as the south, and that Great Lakes ice cover has fallen by 63% since the early 1970s. Against 1991–2020, the station-corrected record shows summer afternoons little changed and January nights about 0.6°C milder.",
+   "outlook2100": "EPA expects the Great Lakes to warm by another 1.7–3.9°C over the next 70 years, heavier rainstorms to grow more intense, and paper birch, aspen, balsam fir and black spruce to decline in the North Woods while oak, hickory and pine become more common.",
    "keyShifts": [
     {
-     "variable": "Lake ice",
-     "direction": "down"
+     "variable": "Lake Superior ice and water temperature",
+     "direction": "up",
+     "note": "Summer surface water warmed about 2.5°C from 1979 to 2007, faster than the air, as winter ice cover declined (University of Minnesota Duluth study, via Wikipedia)."
     },
     {
-     "variable": "Boreal forest stress",
-     "direction": "up"
+     "variable": "Heavy rainstorms",
+     "direction": "up",
+     "note": "EPA: rain on the four wettest days of the year in the Midwest has risen about 35%, and storms are likely to intensify."
     },
     {
-     "variable": "Growing season",
-     "direction": "up"
+     "variable": "North Woods tree mix",
+     "direction": "mixed",
+     "note": "EPA expects birch, aspen, fir and spruce to decline and oak, hickory and pine to increase."
+    },
+    {
+     "variable": "Snow season",
+     "direction": "down",
+     "note": "EPA expects a shorter season with snow on the ground, though snowfall has increased in much of the Great Lakes region."
     }
    ],
-   "resilienceNote": "Lake moderation weakens as Superior warms but remains the dominant climate signal."
+   "resilienceNote": "In the editor’s reading, the lake will keep the shore cooler in summer than inland country as long as its water stays cold, but less ice and warmer water could change winter storms and lake-effect snow; fire, smoke and heavy rain look like the hazards most likely to grow."
   },
   "deepSections": [
    {
-    "id": "grand-marais-mn-superior-mass",
-    "title": "Lake Superior as inland ocean — summer chill and winter moderation",
+    "id": "grand-marais-mn-cold-water",
+    "title": "A lake that sets the thermostat",
     "paragraphs": [
-     "Superior’s immense volume and depth keep summer afternoon highs along the shore near 22°C while inland Minnesota climbs toward the high twenties. In winter, open-water heat flux and cloud cover raise minimums relative to the Boundary Waters plateau — the classic maritime versus continental split within one county."
+     "Lake Superior is the largest freshwater lake in the world by surface area, and its deepest point lies about 223 m below sea level. Below about 200 m the water stays near 4°C all year, and twice a year the whole column reaches that temperature and mixes. Around 1970 the surface ranged only from about 0°C to 13°C through the seasons, so the lake changes far more slowly than the air above it.",
+     "That slow water is why the Grand Marais station has the coolest summers of any Minnesota station, with a July mean high of about 21°C in the 1991–2020 normals, and why its difference between the warmest and coldest months is about 26°C against about 33°C at Tower, farther inland to the west. The atlas record, corrected to the same station, gives July afternoons near 22°C and January nights near −14°C.",
+     "The moderation has limits. When winds blow from the south, off the land rather than the lake, heat can reach the shore: the station has recorded 38°C. Winter still brings a coldest night of about −28°C in an average year, and the lake does not stop snow from lying on the ground on about 143 days."
     ]
    },
    {
-    "id": "grand-marais-mn-fog",
-    "title": "Fog belts, sea breeze analogs, and the Sawtooth escarpment",
+    "id": "grand-marais-mn-fog-and-gales",
+    "title": "Fog, gales and a harbour behind a lava island",
     "paragraphs": [
-     "Warm air over cold water produces stratus and fog that can linger mornings — a Nova-Scotia rhythm on Minnesota bedrock. Local topography channels drainage winds and fog penetration; trail runners learn micro-variation by cove."
+     "Fog over western Lake Superior is often advection fog: warm, moist air moving over the cold lake is chilled until it reaches saturation, and the wind can then carry the bank across the water. Satellite analysts have tracked such fog sheets drifting across the western lake. The hills along the shore also hold moisture and fog, particularly in autumn.",
+     "The harbour itself is a product of the rock. Artist’s Point is a lava island joined to the mainland by gravel the lake currents laid down, forming a tombolo that shelters the bay and holds a community of Arctic–alpine plants. The Sawtooth Mountains behind town are tilted layers of volcanic rock that rise gently from the lake and drop steeply on their north sides.",
+     "Storms test that shelter. Lake Superior storms regularly raise waves over 6 m high, and waves over 9 m have been recorded. A 2010 storm sent surf over the Grand Marais breakwater, and in October 2018 waves threw rocks into the parking lots at Artist’s Point. The Duluth weather office now documents lakeshore flooding to improve its warnings."
     ]
    },
    {
-    "id": "grand-marais-mn-boreal-edge",
-    "title": "Boreal transition, lake ice, and changing seasonality",
+    "id": "grand-marais-mn-fire-and-wind",
+    "title": "Fire, wind and a changing North Woods",
     "paragraphs": [
-     "The north shore is an ecological tension zone between boreal forest and northern hardwoods. Ice-cover decline on Superior shifts spring onset and storm tracks — with uncertain long-term effects on lake-effect snow that skiers and loggers both depend on."
+     "The forest behind Grand Marais has been reshaped twice in a generation. On 4 July 1999 a derecho with straight-line winds above 145 km/h crossed the Boundary Waters and Superior National Forest, killing one person and with more than 1,930 km² of forest affected in Superior National Forest. In spring 2007 the Ham Lake Fire, started by an unattended campfire, burned more than 160 km² in the Boundary Waters and Ontario’s Quetico Provincial Park and claimed almost 200 structures along the upper Gunflint Trail.",
+     "In July 2026 the Forest Service reported up to 19 wildfires across Superior National Forest in hot, dry and windy weather it called far outside normal summer conditions, with trees killed by spruce budworm adding fuel. It closed the Boundary Waters from 14 July, and smoke from these and Canadian fires pushed air quality index readings above 500 from Duluth to Grand Marais on 16 July.",
+     "EPA expects the North Woods to change as the climate warms, with paper birch, aspen, balsam fir and black spruce likely to decline and oak and pine to increase. In the editor’s reading, the lake will continue to cool the shore in summer, but the forest that frames the town, and the fire and smoke it can produce, are where change is most likely to be felt."
     ]
    }
   ]
  },
  "history": {
-  "why": "Grand Marais faces the longest fetch of cold water in the Lower 48: Lake Superior delays spring, knocks the top off summer heat, and can throw fog and gales on a schedule that inland Minnesota never sees. Summer highs along the immediate shore often sit on the order of 10 °C below inland counties. The highland behind town is boreal. The harbor is a climate machine. Fog forms offshore on warm days and drifts inland; gales and seiches remind a small town that the lake is also a hazard, not only a view.",
+  "why": "Grand Marais exists because of a harbour. Two bays, sheltered by a lava island and natural rock breakwalls, made a natural safe harbour on an exposed shore, and the Ojibwe name Gichi-biitoobiig, “great duplicate water” or “double body of water”, describes them. The same lake makes the climate: deep, cold water holds July afternoons near 22°C and takes the edge off winter, so the shore is cooler in summer and milder in winter than the country inland. Behind the town a footpath to the inland lakes became the Gunflint Trail, tying a small harbour to the Boundary Waters.",
   "history": [
-   "Every summer in the late 1700s, the shore 50 km east of Grand Marais became the busiest place in the North American interior. At Grand Portage, voyageurs paddling birchbark freight canoes up from Montreal met the northern crews who had wintered in the fur country beyond Lake Superior, and for a few frantic weeks the North West Company's stockade swarmed with clerks, traders, Ojibwe families and partners dining on wine and beef in the great hall. Then everyone shouldered packs of 40 kg and carried the trade goods up a 13-km trail around the falls of the Pigeon River — the grand portage itself.",
-   "Grand Marais was a smaller stop on that world, a sheltered double harbour whose Ojibwe name is usually translated as great double water; the French name — great marsh — came from the wetland behind the beach. After the treaties of the 1850s opened the North Shore to settlement, Norwegian and Swedish fishermen built shacks along the harbour and hauled herring and lake trout from water so cold that bodies of the drowned rarely surface. Logging camps stripped the pine from the hills, and in the 1890s a rough wagon road began pushing inland toward the lakes along the Canadian border. It became the Gunflint Trail, named for the flinty chert along its route, and it opened the canoe country that is now the Boundary Waters.",
-   "In 1947 a painter named Birney Quick started a summer art school on the harbour, now the Grand Marais Art Colony, the oldest in Minnesota, and artists have been chasing the North Shore light ever since. The North House Folk School, founded in 1997 in a row of old fishing buildings, teaches boatbuilding, timber framing and other northern crafts. The lake and forest still write the town's calendar: on 4 July 1999 a derecho flattened hundreds of thousands of acres of forest along the border, and in 2007 the Ham Lake Fire roared down the Gunflint Trail and burned well over a hundred homes, cabins and outbuildings."
+   "The Ojibwe lived on this shore before French Canadian traders arrived, and their village at the harbour became a fur-trade station in the 1700s. Voyageurs called it Grand Marais, the great marsh, after a small wetland near lake level at the head of the bay. About 52 km east-northeast, at Grand Portage, the North West Company kept its summer headquarters until its partners voted in July 1802 to move north to the mouth of the Kaministiquia River.",
+   "In the 1854 Treaty of La Pointe the Grand Portage reservation was set aside, and Cook County was founded in 1874. Grand Marais grew as a centre for logging and commercial fishing, and Scandinavian immigrants were central to North Shore commercial fishing from the 1880s to the 1940s. In the 1890s the county improved a footpath from the inland lakes into a dirt road to serve the Paulson Mine; paved to Hungry Jack Lake by 1957 and to its end in 1979, it became the Gunflint Trail.",
+   "Tourism followed the cool summers and the lakes. In 1947 Birney Quick, a teacher at the Minneapolis School of Art, started a summer painting school in Grand Marais that became the Grand Marais Art Colony, the longest-lived in Minnesota. North House Folk School was founded in 1997 to teach northern crafts. Today Grand Marais is the county seat and Cook County’s only city, with 1,337 people in 2020."
   ],
   "deepTitle": "Harbour and portage",
   "deep": [
-   "The Grand Portage Band of Lake Superior Chippewa has lived on this shore throughout every one of those chapters, and its reservation still surrounds the old fur post, which is now a national monument staffed partly by band members. The band kept its land in the 1854 treaty by insisting on it, and today its lodge, casino and businesses are much of the economy at the tip of the state. The reconstructed great hall and canoe warehouse sit beside a living community, not a ghost town.",
-   "Commercial fishing on the North Shore boomed until the 1950s, when overfishing and the arrival of the parasitic sea lamprey through the shipping canals crashed the lake trout population. Fisheries managers spent decades poisoning lamprey larvae and restocking trout before the native populations recovered. A few licensed families still set nets for herring off Grand Marais, and smoked fish is sold from the same harbour where the old net houses stood.",
-   "The Gunflint Trail made legends of a few people who refused to leave. Justine Kerfoot ran Gunflint Lodge on the border lakes for most of the twentieth century, guiding, trapping and dog-sledding through winters when the road was impassable for weeks. Canoe outfitters along the trail still send thousands of paddlers into the Boundary Waters every summer, and Grand Marais is where they buy their last groceries.",
-   "Lake Superior holds about 10 percent of the world's fresh surface water and stays cold enough at depth that its shore feels like the sea. On summer mornings fog can sit on the harbour while the hills behind town bake in sunshine; in November, gales build waves several metres high that break over the breakwall to the lighthouse. Ice cover on the lake has become less reliable in recent decades, which changes winter storms and the fishing season — and the town watches the lake the way coastal towns watch the ocean."
+   "The Grand Portage itself is a 13.7 km footpath that climbs through two notches in the Sawtooth range to bypass the falls and rapids of the lower Pigeon River. Voyageurs from the interior brought furs to Fort Charlotte at its upper end and carried them down to the lake, where they met traders from Montreal. The route linked the Hudson Bay drainage with the St. Lawrence and the Atlantic.",
+   "The monument’s 2.9 km² lie entirely within the Grand Portage Indian Reservation, home of the Grand Portage Band of Lake Superior Chippewa, one of six bands of the Minnesota Chippewa Tribe since 1934. Its Heritage Center, opened in 2007, was built in collaboration between the National Park Service and the band, and each August the monument’s rendezvous coincides with the band’s pow wow.",
+   "Lake trout in Lake Superior began to decline in the 1940s through commercial overfishing, and the invasive sea lamprey cut their numbers further in the 1950s. Lamprey control, restrictive harvest rules and stocking brought the fish back, and in 2024 the Lake Superior Committee declared lake trout fully recovered in most of the lake. Local fishermen still supply the herring fried at Fisherman’s Picnic.",
+   "Up the Gunflint Trail, Justine Kerfoot moved to Gunflint Lake in the late 1920s, helped establish Gunflint Lodge, which her mother bought,, and learned wilderness skills from Chippewa families who lived along the border. She wrote a column, “On the Gunflint Trail,” that ran weekly for 42 years in the Cook County News Herald."
   ]
  },
  "hero": {
   "file": "BreakwaterGrandMaraisMN.jpg",
-  "alt": "Grand Marais breakwater on the Lake Superior north shore"
+  "alt": "The breakwater at the entrance to the harbour of Grand Marais on Lake Superior, Minnesota"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons about 22°C, summer nights about 10°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Jul 22.0; seasonal summer meanLowC 10.2 (Daymet corrected to USC00213282)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near −3°C, nights near −13°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal winter meanHighC −3.0, meanLowC −12.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Frost on about 170 nights; snow on the ground on about 143 days; coldest night about −28°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 170.3; snowpackDays 142.8 (snow on the ground, not snowfall); coldestNightOfAnAverageYearC −28.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 20–22°C, nights near 10°C; June wettest at about 100 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 20.5, meanLowC 10.2; precipMm Jun 102.5, the highest month",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March afternoons about 2°C, May about 13°C; April nights near freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 2.1, May 13.1; lowC Apr −1.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September afternoons about 18°C easing to 4°C in November",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 18.3, Nov 4.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "About 670 growing degree-days (base 10°C)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual growingDegreeDaysBase10C 671 in the generated record",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "No days above 35°C; longest dry spell about 20 days; January nights about −14°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 0; longestDrySpellDays 20.2; lowC Jan −14.0",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer afternoons little changed and January nights about 0.6°C milder than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.1, janLowDeltaC 0.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb: warmest month mean about 17°C (<22), four months ≥10°C, coldest month mean below −3°C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul 22.0/11.2, Aug 21.9/12.5, Jun and Sep means above 10; Jan −4.4/−14.0; driest month Feb 25.6 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Ely winter nights near −18°C, summer afternoons near 24°C; Duluth summer near 23°C, 163 frost-free days; Thunder Bay winter nights near −17°C, 120 frost-free days; Grand Marais 146",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "ely-mn winter meanLowC −17.8, summer meanHighC 24.1; duluth-mn 22.9, ff 163; thunder-bay-on −17.1, ff 120; grand-marais ff 146",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Grand Marais is classified Dfb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota",
+    "quote": "Grand Marais has a warm-summer humid continental climate (Köppen Dfb), like the rest of northern Minnesota.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Coolest summers of any Minnesota station; seasonal range 26.4°C against 32.7°C at Tower to the west",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota",
+    "quote": "Grand Marais has the coolest summer temperatures of any weather station in Minnesota. The difference … is only 47.6 °F (26.4 °C)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "July mean high about 21°C in 1991–2020 normals",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota",
+    "quote": "Mean daily maximum … Jul 69.2 (20.7)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Station record high 38°C; south winds can bring heat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota",
+    "quote": "When winds come from the south, hot temperatures can sometimes hit Grand Marais … The warmest temperature recorded is 100 °F (38 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Station record low −37°C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota",
+    "quote": "The coldest temperature measured is −35 °F (−37 °C) from 1934.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Grand Marais population 1,337 (2020); county seat and only municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota",
+    "quote": "county seat of Cook County … of which it is the only municipality … Grand Marais had a population of 1,337 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "history.why",
+    "claim": "Ojibwe name Gichi-biitoobiig refers to two bays; natural breakwall outcrops gave a safe harbour",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota",
+    "quote": "The Ojibwe name for the area is Gichi-biitoobiig, which means “great duplicate water,” … a reference to the two bays",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Fur-trade station in the 1700s; Grand Marais means great marsh, a small marsh near lake level at the head of the bay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota",
+    "quote": "The area was a bustling fur trading station in the 1700s, and the French Canadian Voyageurs termed the settled village “Grand Marais” (“Great Marsh”)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Artist’s Point: lava island joined by gravel (tombolo), Arctic–alpine community",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota",
+    "quote": "Artist’s Point, a barrier island formed by lava that was connected to the mainland by gravel … forming a tombolo. An Arctic–alpine disjunct community",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Fisherman’s Picnic first weekend of August; herring from local commercial fishermen; fireworks and parade",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota",
+    "quote": "Fisherman’s Picnic is held in Grand Marais during the first weekend in August. … Herring, still provided by local commercial fishermen",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "North House Folk School founded 1997; summer and winter solstice festivals",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota",
+    "quote": "North House Folk School was founded in 1997 and teaches traditional northern crafts.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Highway 61 gives road access; the Gunflint Trail heads inland",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota",
+    "quote": "Road access to Grand Marais is by Minnesota Highway 61 … The Gunflint Trail (Cook County Road 12) begins in Grand Marais",
+    "via": "page"
+   },
+   {
+    "field": "place.drivers",
+    "claim": "Lake-effect snow and lake moderation at Grand Marais",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota",
+    "quote": "Due to the pleasant summer climate with Lake Superior’s cooling and temperature moderating effect, and due to the lake-effect snow in winter",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Lighthouse at the outer end of the breakwater",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais_Light",
+    "quote": "Grand Marais Light is located on the outer end of a breakwater on the shore of Lake Superior",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Lake keeps the shore 3.3–4.4°C warmer in winter and cooler in summer than inland",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Judge_C._R._Magney_State_Park",
+    "quote": "moderated by Lake Superior, which keeps the shore areas 6 to 8 °F (3.3 to 4.4 °C …) warmer in winter and cooler in summer",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Devil’s Kettle 2.4 km from the Brule River mouth; DNR flow readings above and below virtually identical",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Judge_C._R._Magney_State_Park",
+    "quote": "The two readings were virtually identical, suggesting no water was being lost to another outlet.",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Clay-bearing red sediment from Glacial Lake Duluth on flat inland areas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Judge_C._R._Magney_State_Park",
+    "quote": "A layer of red sediment with clay minerals remains from this time on the park’s flat, inland areas.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Largest freshwater lake by surface area",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Superior",
+    "quote": "It is the largest freshwater lake in the world by surface area",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Below about 200 m water stays near 4°C; column mixes twice a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Superior",
+    "quote": "the temperature below 110 fathoms (660 ft; 200 m) is an almost constant 39 °F (4 °C). … Twice per year",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Deepest point about 223 m below sea level; surface 0–13°C around 1970",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Superior",
+    "quote": "733 ft or 223 m) below sea level … seasonally ranging between 32 and 55 °F (0 and 13 °C) around 1970",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Storm waves regularly over 6 m; over 9 m recorded",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Superior",
+    "quote": "Annual storms on Lake Superior regularly feature wave heights of over 20 feet (6.1 m). Waves well over 30 feet (9 m) have been recorded.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Summer surface water warmed about 2.5°C 1979–2007 (UMD study)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Superior",
+    "quote": "Summer surface temperatures in the lake appeared to have increased by about 4.5 °F (2.5 °C) between 1979 and 2007",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Hills along the lake hold fog, particularly in autumn; frequent lake breezes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Superior",
+    "quote": "cooler with frequent sea breeze formations … The hills and mountains that border the lake hold moisture and fog, particularly in the fall.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Sawtooths extend about 48 km from Carlton Peak near Tofte to Grand Marais; rise from the lake at 8–20° and drop steeply north",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sawtooth_Mountains_(Minnesota)",
+    "quote": "extending about 30 miles (48 km) from Carlton Peak near Tofte on the west to Grand Marais on the east",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Gunflint Trail: 92 km paved National Scenic Byway, Grand Marais to Saganaga Lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunflint_Trail",
+    "quote": "is a 57-mile (92 km) paved roadway and National Scenic Byway … that begins in Grand Marais and ends at Saganaga Lake",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Ham Lake Fire 2007: over 160 km², almost 200 structures, upper Gunflint Trail, unattended campfire",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunflint_Trail",
+    "quote": "burning over 40,000 acres (160 km2) in the Boundary Waters Canoe Area and Ontario’s Quetico Provincial Park. The fire … claimed almost 200 structures",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Footpath improved to dirt road in 1890s for Paulson Mine; paved to Hungry Jack Lake by 1957; last section 1979",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunflint_Trail",
+    "quote": "The footpath was improved into a dirt road by Cook County in the 1890s to support the Paulson Mine. … by 1957, it was paved",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Forest of spruce, fir, pine, birch and aspen",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunflint_Trail",
+    "quote": "the surrounding forest which comprises spruces, fir, pines, birch and aspen",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Hundreds of full-time residents, thousands of part-time properties on the Gunflint Trail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunflint_Trail",
+    "quote": "A small number of people, numbering in the hundreds, have full-time residences … though thousands have cabins or other part-time residential properties.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "13.7 km portage through two notches in the Sawtooths to Fort Charlotte; Hudson Bay–St. Lawrence link; traders from Montreal",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Portage_National_Monument",
+    "quote": "rising as it moves westward through two notches in the Sawtooth Mountain range",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "North West Company partners voted in mid-July 1802 to move summer headquarters to the Kaministiquia River",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Portage_National_Monument",
+    "quote": "In mid-July 1802, partners of the North West Company … voted to move their summer headquarters … to the mouth of the Kaministiquia River.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Monument’s 2.9 km² within the reservation; Heritage Center opened 2007 with the band; rendezvous and pow wow second weekend of August",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Portage_National_Monument",
+    "quote": "The monument’s 710 acres (2.9 km2) lie entirely within the boundaries of the Grand Portage Indian Reservation.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Historic site open Memorial Day to Indigenous Peoples’ Day weekends",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grpo/planyourvisit/directions.htm",
+    "quote": "The historic site is open from Memorial to Indigenouse People’s (Columbus) Day weekends.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Connecting flights to Duluth or Thunder Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grpo/planyourvisit/directions.htm",
+    "quote": "Connecting flights can be accessed from Minneapolis to Duluth, Minnesota or Thunder Bay, Ontario, Canada.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Grand Portage unorganized territory 616 (2020); Isle Royale ferries",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Portage,_Minnesota",
+    "quote": "The population was 616 at the 2020 census. … Grand Portage is home to passenger ferries that provides access … to Isle Royale National Park",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Lutsen CDP 220 (2020), near Cascade River State Park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lutsen,_Minnesota",
+    "quote": "As of the 2020 census, its population was 220. … Cascade River State Park and the Superior Hiking Trail are both nearby.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Tofte founded 1893 by Norwegian settlers; fishing museum opened 1996; Scandinavian fishing 1880s–1940s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tofte,_Minnesota",
+    "quote": "Tofte was founded in 1893 by Norwegian settlers … In 1996, the North Shore Commercial Fishing Museum opened in Tofte.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Hovland on Chicago Bay between Grand Marais and Grand Portage",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hovland,_Minnesota",
+    "quote": "The community is located on Chicago Bay of the North Shore of Lake Superior.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Lutsen Mountains: 95 runs on four mountains, season November to mid-April, lake-effect snow at times",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lutsen_Mountains",
+    "quote": "It is home to 95 runs across 4 mountains … The ski season extends from November into mid-April",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Superior Hiking Trail 500 km, passes near Lutsen and Grand Marais, ends just before the border",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Superior_Hiking_Trail",
+    "quote": "This section of the SHT passes near the towns of Lutsen and Grand Marais, and ends just before the Canada–United States border.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Cook County 5,600 (2020), median age 53.1",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cook_County,_Minnesota",
+    "quote": "As of the 2020 census, the county had a population of 5,600. The median age was 53.1 years.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Cook County created 1874",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cook_County,_Minnesota",
+    "quote": "The county was created on March 9, 1874.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Reservation set aside in 1854 Treaty of La Pointe; one of six bands since 1934",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Portage_Indian_Reservation",
+    "quote": "The reservation was established as part of the 1854 Treaty of La Pointe. Since 1934, Grand Portage has been one of the six bands",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Justine Kerfoot moved to Gunflint Lake late 1920s, helped establish Gunflint Lodge, learned skills from Chippewa families, 42-year column",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Justine_Kerfoot",
+    "quote": "wrote a column, “On the Gunflint Trail”, that ran weekly for 42 years in the Cook County News Herald.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "1999 derecho: winds over 145 km/h, one killed, 1,930 km² of Superior NF forest affected",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boundary_Waters%E2%80%93Canadian_derecho",
+    "quote": "In total, more than 477,000 acres (1,930 km²) of forest was affected in the Superior National Forest",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "July 2026: up to 19 wildfires, hot dry windy weather far outside normal, spruce budworm fuels, BWCAW closed from 14 July",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r09/superior/newsroom/releases/emergency-expanded-closure-boundary-waters-canoe-area-wilderness",
+    "quote": "Since Tuesday, July 7, Superior National Forest has experienced up to 19 wildfires … far outside our normal summer conditions",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Very high fire danger from Duluth to the North Shore due to drought, July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r09/superior/newsroom/releases/emergency-expanded-closure-boundary-waters-canoe-area-wilderness",
+    "quote": "Fire danger is very high from Duluth through Arrowhead to the North Shore due to drought conditions, warm weather and high winds.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "NWS Duluth documents lakeshore flooding, usually with high water",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dlh/lakeshoreflooding",
+    "quote": "for the Great Lakes, usually (but not always) in conjunction with high water levels",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Minnesota warmed 1–3°F; north more than twice the south; Great Lakes ice cover down 63%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mn.pdf",
+    "quote": "The state has warmed one to three degrees (F) in the last century. … Since the early 1970s, winter ice coverage in the Great Lakes has decreased by 63 percent.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Four wettest days up about 35% in the Midwest; storms likely to intensify",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mn.pdf",
+    "quote": "rainfall during the four wettest days of the year has increased about 35 percent … severe rainstorms are likely to intensify",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Great Lakes to warm 3–7°F in 70 years; birch, aspen, fir, spruce decline; oak, hickory, pine increase",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mn.pdf",
+    "quote": "The Great Lakes are likely to warm another 3° to 7°F in the next 70 years",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Shorter snow-covered season though snowfall has increased",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mn.pdf",
+    "quote": "Warmer temperatures are likely to shorten the season when the ground is covered by snow … Nevertheless, annual snowfall has increased",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "North Shore Highlands soils in red and brown rocky till, shallow, thin drift with bedrock near surface",
+    "verdict": "supported",
+    "sourceUrl": "https://dnr.state.mn.us/ecs/212Lb/index.html",
+    "quote": "soils are formed in red and brown glacial till and are very rocky … glacial drift is thin over the entire subsection",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "North Shore ground mostly rocky or clay; raised beds; greenhouses or hoophouses extend the season",
+    "verdict": "supported",
+    "sourceUrl": "https://northernwilds.com/challenge-northern-gardening/",
+    "quote": "more folks are using a greenhouse or hoophouse to extend their season",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Apple growing has never been stronger in Cook County",
+    "verdict": "supported",
+    "sourceUrl": "https://archive.wtip.org/growing-apple-orchards-grand-marais",
+    "quote": "despite our northern climate, apple growing has never been stronger in Cook County",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Lutsen winery and cidery brings in grapes and apples",
+    "verdict": "supported",
+    "sourceUrl": "https://www.visitcookcounty.com/things-to-do/restaurants/breweries-wineries/",
+    "quote": "brings in hand selected grapes and apples to make their wines and ciders on location",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "2023 USDA zone 5a for Grand Marais (Plantmaps); USDA state map shows shore at 4b/5a",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/minnesota/grand-marais/climate-data",
+    "quote": "Grand Marais is located in USDA Plant Hardiness Zone 5a",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "June 2008: nearly 5 inches (about 125 mm) overnight; Highway 61 flooded just east of Grand Marais",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mprnews.org/story/2008/06/06/cook_county_flooding",
+    "quote": "nearly 5 inches of rain fell on Grand Marais overnight … just east of Grand Marais",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "July 2026 AQI above 500 from Duluth to Grand Marais",
+    "verdict": "supported",
+    "sourceUrl": "https://www.kttc.com/2026/07/16/heres-whats-behind-unprecedented-wildfire-smoke-minnesota/",
+    "quote": "from Duluth to Grand Marais, AQI readings were above 500 for most of the day on Thursday",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "October 2010 storm surf overran the Grand Marais breakwater",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mprnews.org/story/2010/10/29/grand-marais-amazing-landicane-10-storm-photos",
+    "quote": "Waves pound and overrun the breakwater at Grand Marais Wednesday.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "October 2018 waves carried rocks into Artists’ Point parking lots",
+    "verdict": "supported",
+    "sourceUrl": "https://www.startribune.com/wind-waves-batter-duluth-shore-forcing-road-beach-closures/496623921/",
+    "quote": "waves crashed into the parking lots at Artists’ Point, carrying rocks with them, according to Mayor Jay Arrowsmith DeCoux",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Birney Quick of the Minneapolis School of Art started a summer painting school in 1947; longest-lived art colony in Minnesota",
+    "verdict": "supported",
+    "sourceUrl": "https://www.minnpost.com/mnopedia/2013/03/grand-marais-home-minnesotas-longest-lived-art-colony/",
+    "quote": "opened in 1947, the Grand Marais Art Colony is the longest-lived art colony in Minnesota",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Lake trout decline from 1940s overfishing and 1950s sea lamprey; recovery declared 2024 for most of the lake",
+    "verdict": "supported",
+    "sourceUrl": "https://seagrant.umn.edu/news-info/featured-stories/lake-superior-trout-recovery-2024",
+    "quote": "Beginning in the 1940s, the Lake Trout population began to decline from commercial overfishing. By the 1950s, non-native Sea Lamprey decreased",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Advection fog and stratus moved across western Lake Superior, tracked by satellite",
+    "verdict": "supported",
+    "sourceUrl": "https://cimss.ssec.wisc.edu/satellite-blog/archives/20011",
+    "quote": "Advection of fog/stratus across western Lake Superior",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file shows the entrance to the harbour at Grand Marais; GFDL 1.2",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BreakwaterGrandMaraisMN.jpg",
+    "quote": "The entrance to the harbor on the north shore of Lake Superior at Grand Marais, Cook County, Minnesota, United States",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Distances computed from Wikipedia coordinates: Ely 115 km at 279°, Duluth 171 km at 232°, Thunder Bay 107 km at 49°",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota",
+    "quote": "Coordinates: 47°45′01″N 90°20′04″W / 47.75028; −90.33444 (Grand Marais infobox); Ely 47.90222, −91.85583; Duluth 46.78444, −92.10528; Thunder Bay 48.38222, −89.24611 from their pages",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "Fog can drift in off the cold water,",
+    "now": "Fog can form over the cold water,",
+    "why": "Satellite case studies show advection fog forming and moving over western Lake Superior; no source found for fog drifting onto the Grand Marais shore."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "and its surface warms only a little through summer.",
+    "now": "and around 1970 its surface ranged only from about 0°C to 13°C through the year.",
+    "why": "Lake Superior article gives a seasonal surface range of 0–13°C around 1970; “warms only a little” was vague and unsourced."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Hardy apples on sheltered ground, where new orchards have been planted around Grand Marais",
+    "now": "Hardy apples, which WTIP reports are being grown in orchards around Grand Marais",
+    "why": "“Sheltered ground” and “new orchards have been planted” were not in the WTIP source; it reports orchards and that apple growing has never been stronger."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "Tomatoes, peppers and cucumbers, which want more summer heat than the shore gives",
+    "now": "Heat-loving crops such as tomatoes, peppers and cucumbers, in the editor’s reading, given the cool shore summers",
+    "why": "No checked source names these crops for Grand Marais; stated as the editor’s reading of the low growing degree-days."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "WTIP has reported new apple orchards around Grand Marais and says apple growing has never been stronger in Cook County, despite the northern climate; a cidery in Lutsen brings in apples and grapes from elsewhere for its cider and wine.",
+    "now": "WTIP has reported on apple orchards growing around Grand Marais and says apple growing has never been stronger in Cook County, despite the northern climate; a winery and cidery in Lutsen brings in grapes and apples to make its wines and ciders.",
+    "why": "Visit Cook County says the winery and cidery “brings in hand selected grapes and apples”, not that it brings them “from elsewhere”; WTIP wording aligned to source."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 2023 USDA map puts the Grand Marais shore in zone 5a, with colder zones a short way inland. Local growers start seeds indoors, choose short-season varieties, and use raised beds, greenhouses or hoophouses; Cook County Extension keeps a list of recommended vegetable varieties.",
+    "now": "Statewide, the 2023 USDA map shades the Grand Marais shore at the line between zones 4b and 5a, and Plantmaps lists the town as 5a; inland Cook County is colder, in zones 4b and 4a. Northern Wilds says most North Shore ground is rocky or clay and recommends raised beds, with more growers using greenhouses or hoophouses to extend the season.",
+    "why": "At town scale the USDA Minnesota map shows the shore band mostly in 4b with 5a pockets, so a flat “5a” overstated it; no Cook County Extension variety list or seed-starting advice could be found and both were removed."
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "was": "the Grand Marais station reached 38°C in July 1930.",
+    "now": "the Grand Marais station has recorded 38°C.",
+    "why": "Wikipedia’s text says July 1930 but its NOAA table puts the 38°C record in August; the month is dropped."
+   },
+   {
+    "field": "place.risks.storm",
+    "was": "the 4 July 1999 derecho blew down trees across about 1,930 km² of Superior National Forest",
+    "now": "the 4 July 1999 derecho affected about 1,930 km² of forest in Superior National Forest",
+    "why": "Source says 1,930 km² of forest was “affected”; the blowdown area in the wilderness was about 1,500 km²."
+   },
+   {
+    "field": "place.risks.flood",
+    "was": "nearly 125 mm of rain",
+    "now": "about 125 mm of rain",
+    "why": "DNR total 4.96 in (about 126 mm) at Grand Marais Airport; “nearly 125 mm” understated it."
+   },
+   {
+    "field": "place.nearbyContrasts.ely-mn",
+    "was": "About 116 km west",
+    "now": "About 115 km west",
+    "why": "Wikipedia coordinates give 115 km at 279°."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "the National Park Service routes air travellers through Duluth or Thunder Bay",
+    "now": "for Grand Portage the National Park Service points air travellers to connecting flights to Duluth or Thunder Bay",
+    "why": "NPS directions are for Grand Portage National Monument, not Grand Marais."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Gunflint Trail lodges and cabins are largely part-time homes",
+    "now": "along the Gunflint Trail full-time residents number in the hundreds while thousands own cabins or part-time homes",
+    "why": "Source says hundreds of full-time residences against thousands of part-time properties; lodges are businesses, not part-time homes."
+   },
+   {
+    "field": "place.thingsToDo.northHouse",
+    "was": "Founded in 1997,",
+    "now": "Founded in 1997 in Grand Marais,",
+    "why": "Clarifies location; founding year per Wikipedia."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Fog can form when warm, humid air crosses the cold lake and drift onto the shore.",
+    "now": "Fog can form when warm, humid air crosses the cold lake, and satellite images have shown fog banks spreading across the western part of it.",
+    "why": "CIMSS case studies show fog moving across the western lake; drifting onto the shore at Grand Marais was not sourced."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "warmed by about 0.5–1.5°C over the last century",
+    "now": "warmed by about 0.6–1.7°C over the last century",
+    "why": "EPA gives 1–3°F, which is 0.6–1.7°C."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "warm by about 1.5–4°C over the next seventy years",
+    "now": "warm by another 1.7–3.9°C over the next 70 years",
+    "why": "EPA gives 3–7°F, which is 1.7–3.9°C."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "while oak and pine become more common",
+    "now": "while oak, hickory and pine become more common",
+    "why": "EPA lists oak, hickory and pine."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "heat can reach the shore: the station recorded 38°C in July 1930.",
+    "now": "heat can reach the shore: the station has recorded 38°C.",
+    "why": "Wikipedia’s prose says July 1930 but its NOAA table puts the 100°F record in August; the month is dropped."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "Fog over western Lake Superior is usually advection fog: moist air moving over the cold lake is chilled until it condenses, and onshore winds or a lake breeze can carry the bank toward the coast.",
+    "now": "Fog over western Lake Superior is often advection fog: warm, moist air moving over the cold lake is chilled until it reaches saturation, and the wind can then carry the bank across the water.",
+    "why": "CIMSS posts describe advection fog moved by winds over the western lake; “usually” and the onshore lake-breeze mechanism were not sourced."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "affecting forest across about 1,930 km²",
+    "now": "with more than 1,930 km² of forest affected in Superior National Forest",
+    "why": "Aligned with the derecho article’s wording."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "pushed air quality readings above 500 along the North Shore",
+    "now": "pushed air quality index readings above 500 from Duluth to Grand Marais on 16 July",
+    "why": "KTTC (via search) reports AQI above 500 from Duluth to Grand Marais on Thursday 16 July; date and extent made specific."
+   },
+   {
+    "field": "history.why",
+    "was": "the Ojibwe name Gichi-biitoobiig, often given as great double water, describes them",
+    "now": "the Ojibwe name Gichi-biitoobiig, “great duplicate water” or “double body of water”, describes them",
+    "why": "Wikipedia gives “great duplicate water”, “parallel body of water” or “double body of water”; “great double water” was a blend."
+   },
+   {
+    "field": "history.why",
+    "was": "gave canoes and later fishing boats a safe landing on an exposed shore",
+    "now": "made a natural safe harbour on an exposed shore",
+    "why": "Wikipedia: natural breakwall outcrops gave “a natural safe harbor for early Lake Superior explorers”; canoes and fishing boats were not in the source."
+   },
+   {
+    "field": "history.why",
+    "was": "deep, cold water holds summer afternoons near 22°C",
+    "now": "deep, cold water holds July afternoons near 22°C",
+    "why": "22°C is July’s value; the summer mean is 20.5°C."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "About 52 km east-northeast, the North West Company made Grand Portage its inland headquarters until 1802, when its partners voted to move north to the Kaministiquia River.",
+    "now": "About 52 km east-northeast, at Grand Portage, the North West Company kept its summer headquarters until its partners voted in July 1802 to move north to the mouth of the Kaministiquia River.",
+    "why": "Wikipedia: the partners voted in mid-July 1802 to move their summer headquarters; the move itself followed in 1803."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "North House Folk School opened in 1997",
+    "now": "North House Folk School was founded in 1997",
+    "why": "Wikipedia says “founded in 1997”."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "Commercial fishing on the lake collapsed in the middle of the twentieth century, when overfishing and the invasive sea lamprey cut lake trout harvests to a fraction of their former size. Lamprey control, stricter rules and stocking brought the fish back, and in 2024 managers declared Lake Superior’s lake trout fully recovered.",
+    "now": "Lake trout in Lake Superior began to decline in the 1940s through commercial overfishing, and the invasive sea lamprey cut their numbers further in the 1950s. Lamprey control, restrictive harvest rules and stocking brought the fish back, and in 2024 the Lake Superior Committee declared lake trout fully recovered in most of the lake.",
+    "why": "Sea Grant/WPR (via search): decline from the 1940s by overfishing, worsened by lamprey in the 1950s; recovery declared for “most of Lake Superior”. “A fraction of their former size” was unsourced."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "helped build Gunflint Lodge",
+    "now": "helped establish Gunflint Lodge, which her mother bought,",
+    "why": "Wikipedia: she “helped establish the Gunflint Lodge”; her mother bought it in 1927 or 1928."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Cook County Extension keeps a list of recommended vegetable varieties; local growers start seeds indoors and choose short-season varieties",
+    "why": "No such Extension list found by search (results were Cook County, Illinois); the Northern Wilds snippets mention raised beds and hoophouses only."
+   }
+  ]
  }
 }

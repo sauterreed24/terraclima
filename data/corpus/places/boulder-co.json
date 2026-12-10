@@ -10,21 +10,22 @@
   "name": "Boulder",
   "lat": 40.015,
   "lon": -105.2705,
-  "elevationM": 1655,
-  "reliefContext": "Base of the Colorado Front Range foothills; a classic chinook-zone city.",
-  "biome": "Mixed-grass prairie transition",
-  "koppen": "Dfb / BSk",
+  "elevationM": 1606,
+  "reliefContext": "Boulder lies in the Boulder Valley at an elevation of 1,606 m, where the Rocky Mountains meet the Great Plains. The Flatirons, slabs of sedimentary rock tilted up against the foothills, rise west of the city, and Boulder Creek, fed mainly by snowmelt, runs through its centre toward the plains.",
+  "biome": "Plains grassland at the foot of the Front Range, with protected forest on the foothills west of the city",
+  "koppen": "Cfa",
   "archetypes": [
    "chinook-corridor",
    "mild-winter-foothills"
   ],
   "drivers": [
    "chinook-foehn",
-   "elevation-lapse-rate"
+   "rain-shadow",
+   "orographic-lift"
   ],
-  "summaryShort": "Chinook-zone foothill city — sunny, dry, and warmer in winter than its elevation implies.",
-  "summaryImmersive": "Boulder sits at 1655 m where the Great Plains meet the foothills of the Colorado Front Range. When westerly winds cross the Continental Divide, the air warms as it comes down the eastern slope, and a winter day can warm by 20°C in a few hours. Snow rarely lasts more than a few days in town. Winter afternoons average about 9°C and nights about −5°C. Summer is warm and dry, with afternoons near 30°C, cool nights and thunderstorms building over the mountains. About 490 mm of precipitation falls in a year, most of it in April and May. The downslope winds can be destructive, and wildfire and smoke are real risks.",
-  "whyDistinct": "Chinook/foehn winds off the Front Range moderate winters; dry continental air keeps humidity low; elevation tempers summer.",
+  "summaryShort": "A university city where the Flatirons meet the plains: chinook winds bring sudden winter warm-ups and damaging gusts, and wind-driven grass fire is a real risk.",
+  "summaryImmersive": "The Flatirons, slabs of sedimentary rock tilted up against the foothills, stand over the west side of town. Boulder sits at an elevation of 1,606 m where those mountains meet the plains, and the mountain wall sets its weather. In winter, chinook winds come down the slope warm and dry and bring rapid warm-ups that clear snow from the streets; winter afternoons average about 9 °C and nights about −5 °C. The same winds can be violent: in January 1982 a gust of about 220 km/h was measured on the roof of the National Center for Atmospheric Research. Summers are warm and dry, with afternoons near 30 °C, nights near 14 °C and frequent thunderstorms. About 490 mm of precipitation falls in a year, and spring is the wettest season. Fire and flood are the costs: the floods of September 2013 poured down the canyons, and the Marshall Fire of December 2021 burned through suburbs southeast of the city.",
+  "whyDistinct": "Westerly air that crosses the Front Range sinks down its eastern slope and arrives warm and dry. NOAA describes these chinook winds as bringing extreme temperature rises in winter, with gusts sometimes as strong as a tornado’s. The mountains also dry out winter storms before they reach town, so snow cover is usually shallow and strong sun at this elevation melts it quickly. The 2023 USDA hardiness map shades a strip of foothills around Boulder zone 6a, a half-zone milder than the 5b plains to the east. In the editor’s reading, wind-mixed air along the foot of the range keeps the coldest nights a little milder there; no local measurement of that effect was found.",
   "climate": {
    "tempHighC": [
     6.7,
@@ -115,74 +116,86 @@
    "hardinessZone": "6a"
   },
   "soil": {
-   "texture": "Mixed alluvial loam",
-   "drainage": "good",
+   "texture": "Clayey soils that compact readily, common along the Front Range; texture for Boulder itself not confirmed from a soil survey",
+   "drainage": "moderate",
    "phRange": [
     7,
-    7.8
+    8.3
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "CSU Extension says many Colorado soils are alkaline, with a pH of 7.0 to 8.3, and that where free lime is abundant it is often impractical to lower the pH. It also describes many Front Range soils as clayey, quick to compact and low in organic matter. The 7.0–8.3 range is CSU’s statewide figure; no Boulder-specific range was found."
   },
   "growability": {
    "score": 60,
+   "hardinessZone": "6a",
    "growsWell": [
-    "Hardy apples",
-    "Native prairie plants",
-    "Grapes (cold-hardy)"
+    "Apples, which bloom late and so meet fewer spring frosts",
+    "Tart cherries, whose swollen buds tolerate frost better than most fruit",
+    "Plants rated for zone 6a or colder that tolerate alkaline soil"
    ],
    "tricky": [
-    "Humidity lovers",
-    "Long-season heat crops"
+    "Apricots and peaches, which bloom early and are often nipped by frost",
+    "Acid-loving plants such as blueberries, azaleas and rhododendrons",
+    "Apples and pears in warm, wet springs, when fire blight spreads"
    ],
-   "homeGarden": "Dry-climate gardening with strong irrigation discipline."
+   "orchard": "CSU Extension notes that apricots often flower early enough for frost to kill the buds and that peach buds are also easily killed once in bloom, while tart-cherry buds that are only swollen survive hard frosts with little damage. Fire blight is a risk for apples and pears in warm, wet springs along the Front Range.",
+   "homeGarden": "The 2023 USDA map puts Boulder in zone 6a, and the atlas record gives about 167 frost-free days a year. CSU Extension says Front Range soils are often clayey, alkaline and low in organic matter: add well-aged compost in the recommended amounts, since compost can be high in salts, and choose plants that tolerate high pH."
   },
   "risks": {
    "wildfire": {
-    "level": "elevated",
+    "level": "high",
     "trend": "worsening",
-    "note": "Marshall Fire 2021."
+    "note": "The Marshall Fire of 30 December 2021 began as a grass fire in Boulder County and, with gusts reported near 185 km/h, destroyed 1,084 structures in and around Louisville and Superior; the 2010 Fourmile Canyon Fire west of town burned 162 homes on its first day. EPA expects wildfire risk in Colorado to keep rising."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "In September 2013 Boulder County received 231 mm of rain on 12 September and up to 460 mm by 15 September; Boulder Creek ran at more than 25 times its usual flow, and the county lost 262 homes. A flood in 1894 also came down Boulder Canyon into downtown."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Boulder Creek and the Arapahoe Glacier, both fed by mountain snow, supply water to the city. EPA reports April snowpack down 20–60% at most Colorado sites and expects longer dry periods and more severe droughts; the atlas record’s longest dry spell averages about 34 days."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The atlas record averages about 12 days a year above 35 °C but almost no nights above 20 °C, and the station record high is 40 °C. EPA notes that heat waves are becoming more common across the western United States."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −21 °C in the atlas record; the Boulder station averages 4.6 nights a year at or below −18 °C and set its record low of −36 °C on 17 January 1930."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In 2020, Colorado’s largest fire season on record, the CalWood Fire burned about 4,090 ha in Boulder County and the Cameron Peak Fire to the north about 84,500 ha; Boulder County reported over 45 unhealthy air-quality days that summer against 32 in 2019."
    },
    "storm": {
-    "level": "moderate",
-    "trend": "stable"
+    "level": "elevated",
+    "trend": "stable",
+    "note": "Downslope windstorms are the signature hazard: on 17 January 1982 NCAR measured a gust of about 220 km/h, and an estimated 40% of Boulder’s buildings suffered at least minor damage. Afternoon thunderstorms are frequent in summer."
    },
    "landslide": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The September 2013 storm set off more than 1,100 debris flows on the Front Range; debris flows killed two people in Pinebrook Hills just west of the city; USGS warns that burned slopes such as the 2020 CalWood burn area can produce debris flows in modest storms."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland, at the foot of the Rocky Mountains; no coastal exposure."
    }
   },
   "nearbyContrasts": [
    {
-    "label": "Denver and the plains",
-    "note": "East off the foothills the plains warm faster in summer, see less spring snow, and miss the upslope storms that bank against the Front Range."
+    "label": "Denver, CO",
+    "note": "About 39 km southeast, at an official elevation of 1,609 m, with its downtown about 19 km east of the foothills. Wikipedia’s summaries of NOAA records give Denver about 38 days a year at or above 32 °C, against roughly 30 at the Boulder station, and class it as cool semi-arid (BSk)."
    },
    {
-    "label": "Front Range high country",
-    "note": "West and far higher, the Indian Peaks stay alpine year-round, the snow reservoir that feeds Boulder Creek."
+    "label": "Niwot Ridge",
+    "note": "High on the Front Range in Roosevelt National Forest, at an elevation of about 2,900 m: alpine tundra, glacial lakes, patterned ground and permafrost under a subalpine (Dfc) climate. It has been a long-term ecological research site since 1980."
    }
   ],
   "scores": {
@@ -196,120 +209,1096 @@
   "liveSignals": {
    "costPressure": 82,
    "accessFriction": 32,
-   "note": "Front Range foothill housing runs well above Colorado medians; the Marshall Fire (2021) sharpened wildfire-insurance and rebuild friction. Daily care is strong at Foothills Hospital and RTD/Denver International access is routine, but smoke-season air quality and water-right stress on the plains fringe are seasonal relocation realities.",
+   "note": "Residential growth limits since 1976 have held back new housing while jobs kept growing, so many people who work in Boulder commute from Longmont, Lafayette, Louisville and other towns; in 2024 the City Council repealed the 1 percent annual cap on new homes. Denver International Airport is about 54 km east-southeast, and the Flatiron Flyer bus rapid transit runs to Denver.",
    "sources": [
     {
-     "label": "City of Boulder — Housing & Human Services",
-     "url": "https://bouldercolorado.gov/housing"
+     "label": "Wikipedia — Boulder, Colorado (growth limits, commuting, 2024 repeal, transit)",
+     "url": "https://en.wikipedia.org/wiki/Boulder,_Colorado"
     },
     {
-     "label": "Boulder County Public Health — community health",
-     "url": "https://www.bouldercounty.org/departments/public-health/"
-    },
-    {
-     "label": "Boulder Community Health — Foothills Hospital",
-     "url": "https://www.uchealth.org/locations/uchealth-foothills-hospital/"
+     "label": "Wikipedia — Denver International Airport (location)",
+     "url": "https://en.wikipedia.org/wiki/Denver_International_Airport"
     }
    ]
   },
   "relocationFit": [
-   "outdoor recreationists",
-   "tech workers"
-  ],
-  "travelFit": [
-   "mountain access",
+   "outdoor recreation",
+   "university town",
+   "science and research work",
    "climbing"
   ],
-  "whoWouldLove": "Dry-air enthusiasts who want mountain-city life.",
-  "whoMightNot": "Humidity-seekers; fire-sensitive.",
-  "confidence": "high"
+  "travelFit": [
+   "hiking",
+   "rock climbing",
+   "summer concerts",
+   "college town"
+  ],
+  "whoWouldLove": "People who want a university and science town at the foot of the mountains, trailheads and climbing on the city’s own open space, and dry air with winter warm spells.",
+  "whoMightNot": "Anyone who needs easy housing, calm winter weather or low wildfire exposure: windstorms, smoke seasons and a tight, growth-limited housing market are part of life here.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Boulder",
+    "role": "hub",
+    "population": "108,250 (2020)",
+    "note": "Boulder County seat and home of the University of Colorado Boulder, which accounts for roughly 46,000 students, faculty and staff."
+   },
+   {
+    "name": "Lafayette",
+    "role": "town",
+    "population": "30,411 (2020)",
+    "note": "About 14 km east; founded in 1888 by Mary E. Miller and named for her husband, Lafayette Miller."
+   },
+   {
+    "name": "Louisville",
+    "role": "town",
+    "population": "21,226 (2020)",
+    "note": "About 13 km east-southeast; grew from the Welch coal mine of 1877 in the Northern Coalfield, and was one of the towns struck by the 2021 Marshall Fire."
+   },
+   {
+    "name": "Superior",
+    "role": "town",
+    "population": "13,094 (2020)",
+    "note": "About 13 km southeast; a former coal town on Coal Creek, also hit hard by the Marshall Fire."
+   },
+   {
+    "name": "Niwot",
+    "role": "village",
+    "population": "4,306 (2020)",
+    "note": "About 14 km northeast; an unincorporated community named for the Arapaho leader Niwot."
+   },
+   {
+    "name": "Lyons",
+    "role": "town",
+    "population": "2,209 (2020)",
+    "note": "About 23 km north; a red-sandstone quarry town founded in 1880, cut off by the St. Vrain Creek flood of 2013."
+   },
+   {
+    "name": "Eldorado Springs",
+    "role": "hamlet",
+    "population": "559 (2020)",
+    "note": "About 8 km south at the mouth of Eldorado Canyon; a resort from 1905, now known for its bottled spring water and for climbing in the state park next door."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Hike from Chautauqua Park below the Flatirons",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Trailheads for many of Boulder’s popular hikes start at Chautauqua Park, on city open space below the Flatirons."
+   },
+   {
+    "label": "Climb or walk in Eldorado Canyon State Park",
+    "kind": "nature",
+    "season": "spring and autumn",
+    "note": "A 358 ha state park about 10 km south, established in 1978, with walls such as the Redgarden Wall; some climbing areas close seasonally for wildlife."
+   },
+   {
+    "label": "Summer concerts in the Chautauqua Auditorium",
+    "kind": "culture",
+    "season": "summer",
+    "note": "The Colorado Music Festival, founded in 1976, plays a summer series in the Chautauqua Auditorium, built in 1898."
+   },
+   {
+    "label": "Walk the Pearl Street Mall",
+    "kind": "urban",
+    "season": "year-round",
+    "note": "A four-block pedestrian mall from 11th to 15th Street in the historic downtown, with the Boulder County Courthouse on its 1300 block."
+   },
+   {
+    "label": "Visit the NCAR Mesa Laboratory and Weather Trail",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "I. M. Pei’s lab on Table Mesa has a free visitor centre with exhibits, and the unpaved Walter Orr Roberts Weather Trail behind it explains Front Range weather."
+   },
+   {
+    "label": "Run or watch the Bolder Boulder",
+    "kind": "seasonal",
+    "season": "late spring (Memorial Day)",
+    "note": "A 10 km road race held every Memorial Day since 1979, finishing at the university’s Folsom Field, with more than 50,000 entrants."
+   },
+   {
+    "label": "Tea at the Dushanbe Tea House",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "A gift from Boulder’s sister city Dushanbe, built in Tajikistan, shipped to Boulder and opened in 1998, just south of the Pearl Street Mall."
+   }
+  ]
  },
  "experience": {
-  "feel": "Boulder feels like descent made habitable — a Front Range foothill city where chinook winds can spike temperatures 20°C mid-winter, snow vanishes within a day, and dry air at 1655 m keeps summers warm but never swampy.",
+  "feel": "Dry and changeable. Winter afternoons near 9 °C can turn on a chinook wind, summer afternoons near 30 °C cool to about 14 °C after dark, and the air stays dry for most of the year.",
   "seasons": {
-   "winter": "Chinook season — baseline afternoons near 7°C and nights near −5°C, but foehn events can replace cold with warmth in hours; snow rarely lasts on south-facing slopes.",
-   "spring": "Windy and variable — afternoon thunderstorms building against the Flatirons, snow retreating up the Indian Peaks, and the first patio days when highs climb through the teens.",
-   "summer": "Dry and warm — highs near 31°C, afternoon convection climbing the range, low humidity, and open-window evenings that cool into the low teens.",
-   "autumn": "Golden and crisp — cottonwoods along Boulder Creek, the first upslope snow on the peaks, and a crisp return to single-digit afternoons by November."
+   "winter": "Afternoons near 9 °C and nights near −5 °C, with snow on the ground on about 55 days a year. The Boulder station averages about 220 cm of snowfall a season, but snow cover is usually shallow, and strong sun and chinook winds clear it fast.",
+   "spring": "The wettest season, with about 71 mm in April and 77 mm in May. Afternoons climb from about 14 °C in March to 22 °C in May, and nights from about −1 °C to 7 °C.",
+   "summer": "Afternoons near 30 °C and nights near 14 °C, a day–night swing of about 16 °C in dry air. About 12 days a year pass 35 °C, and afternoon thunderstorms are frequent.",
+   "autumn": "Afternoons ease from about 27 °C in September to 13 °C in November, and nights from 10 °C to −1 °C. September brings about 50 mm of precipitation, more than any summer month."
   },
-  "travelerFit": "Visitors come for Flatirons climbing, Pearl Street culture, and mountain access about 45 minutes from a major airport.",
-  "residentFit": "It rewards outdoor recreationists and tech workers who want dry mountain-city life — if they accept Marshall Fire-era wildfire insurance friction and housing well above Colorado medians.",
-  "texture": "A classic chinook-zone foothill city — the main things to weigh are wildfire and smoke on the urban-wildland edge, water-right stress, and cost pressure among the highest in the state."
+  "travelerFit": "Visitors come for the trailheads at Chautauqua Park below the Flatirons, climbing in Eldorado Canyon, summer concerts in the 1898 Chautauqua Auditorium, the Pearl Street Mall and the NCAR Mesa Lab visitor centre.",
+  "residentFit": "It suits people tied to the university and the federal laboratories, and runners, climbers and hikers who want open space at the edge of town, provided they can live with tight housing, wildfire and smoke seasons, and winter windstorms.",
+  "texture": "The wind that softens winter is also the hazard. A chinook gust once unroofed a house here, and a December windstorm drove the Marshall Fire through Louisville and Superior. Check any property’s flood zone along the creeks and its wildfire exposure at the western edge of town."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Boulder",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
-   },
-   {
-    "label": "City of Boulder — climate and hazard planning",
+    "label": "Wikipedia — Boulder, Colorado (GNIS elevation, history, climate summary of NOAA records, housing)",
     "kind": "other",
-    "url": "https://bouldercolorado.gov/services/climate"
+    "url": "https://en.wikipedia.org/wiki/Boulder,_Colorado"
+   },
+   {
+    "label": "NOAA NCEI — Weather History: Chinook Winds of Winter 1982",
+    "kind": "noaa",
+    "note": "NCAR roof gust of about 220 km/h on 17 January 1982, about 180 m above the city; an estimated 40% of Boulder buildings damaged.",
+    "url": "https://www.ncei.noaa.gov/node/282"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Colorado",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Colorado (EPA 430-F-16-008, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf"
+   },
+   {
+    "label": "USDA Forest Service — Fourmile Canyon Fire findings (RMRS-GTR-289)",
+    "kind": "other",
+    "note": "162 homes destroyed and about 2,300 ha burned on the first day, 6 September 2010.",
+    "url": "https://www.fs.usda.gov/rm/pubs/rmrs_gtr289.pdf"
+   },
+   {
+    "label": "USGS — CalWood Fire “Heil Ranch” landslide monitoring site near Boulder",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/programs/landslide-hazards/science/calwood-fire-heil-ranch-landslide-monitoring-site-near-boulder"
+   },
+   {
+    "label": "Wikipedia — Marshall Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Marshall_Fire"
+   },
+   {
+    "label": "Wikipedia — 2013 Colorado floods",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2013_Colorado_floods"
+   },
+   {
+    "label": "Wikipedia — 2020 Colorado wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2020_Colorado_wildfires"
+   },
+   {
+    "label": "Wikipedia — Chief Niwot",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chief_Niwot"
+   },
+   {
+    "label": "National Park Service — Sand Creek Massacre National Historic Site, history and culture",
+    "kind": "other",
+    "url": "https://www.nps.gov/sand/learn/historyculture/index.htm"
+   },
+   {
+    "label": "Wikipedia — Mary Rippon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mary_Rippon"
+   },
+   {
+    "label": "Wikipedia — Colorado Chautauqua",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Colorado_Chautauqua"
+   },
+   {
+    "label": "Wikipedia — Mesa Laboratory (NCAR)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mesa_Laboratory"
+   },
+   {
+    "label": "Wikipedia — Denver (elevation, climate summary)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Denver"
+   },
+   {
+    "label": "Wikipedia — Niwot Ridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Niwot_Ridge"
+   },
+   {
+    "label": "Wikimedia Commons — File:Flatirons Sunrise.jpg (hero photo, CC BY-SA 4.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Flatirons_Sunrise.jpg"
+   },
+   {
+    "label": "Wikipedia — Lafayette, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lafayette,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Louisville, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Louisville,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Superior, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Superior,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Niwot, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Niwot,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Lyons, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lyons,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Eldorado Springs, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eldorado_Springs,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Eldorado Canyon State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eldorado_Canyon_State_Park"
+   },
+   {
+    "label": "Wikipedia — Pearl Street Mall",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pearl_Street_Mall"
+   },
+   {
+    "label": "Wikipedia — Denver International Airport (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Denver_International_Airport"
+   },
+   {
+    "label": "USGS — Landslides in the northern Colorado Front Range caused by rainfall, September 11–13, 2013 (Fact Sheet 2013–3114)",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/publications/landslides-northern-colorado-front-range-caused-rainfall-september-11-13-2013"
+   },
+   {
+    "label": "GSA Today — New insights into debris-flow hazards from an extraordinary event in the Colorado Front Range",
+    "kind": "academic",
+    "url": "https://www.geosociety.org/gsatoday/archive/24/10/abstract/i1052-5173-24-10-4.htm"
+   },
+   {
+    "label": "Boulder County — OSCAR newsletter, October 2020 (smoke days)",
+    "kind": "other",
+    "url": "https://bouldercounty.gov/news/oscar-newsletter-october-2020"
+   },
+   {
+    "label": "NSF NCAR — Mesa Lab public tours and visitor centre",
+    "kind": "other",
+    "url": "https://scied.ucar.edu/visit/ncar-tours"
+   },
+   {
+    "label": "Plantmaps — Boulder, Colorado hardiness zone (2023 map)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/colorado/boulder/climate-data"
+   },
+   {
+    "label": "CSU Extension — Soil pH",
+    "kind": "other",
+    "url": "https://extension.colostate.edu/resource/soil-ph/"
+   },
+   {
+    "label": "CSU Extension — Soil compaction",
+    "kind": "other",
+    "url": "https://extension.colostate.edu/resource/soil-compaction/"
+   },
+   {
+    "label": "CSU Extension Boulder County CO-Horts blog — Spring frosts and fruit tree buds (2022)",
+    "kind": "other",
+    "url": "https://csuhort.blogspot.com/2022/04/spring-frosts-and-fruit-tree-buds.html"
+   },
+   {
+    "label": "CSU PlantTalk — Apricots",
+    "kind": "other",
+    "url": "https://planttalk.colostate.edu/topics/fruits/1209-apricots"
+   },
+   {
+    "label": "CSU PlantTalk — Fireblight",
+    "kind": "other",
+    "url": "https://planttalk.colostate.edu/topics/insects-diseases/1411-fireblight"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the generated record is grid-only, station validation is pending, and the sheet rates its own confidence low. The grid cell sits at an elevation of 1,631 m against the town’s published 1,606 m. The sheet supports Köppen Cfa, but Boulder lies near the semi-arid (BSk) boundary, and Wikipedia gives both. Snowfall, record temperatures and the Denver comparison are station figures quoted from Wikipedia’s summaries of NOAA records. The milder 6a foothill strip is read from the USDA map; its cause is the editor’s inference. Risk levels are editorial.",
   "climateChange": {
-   "outlook2050": "Warmer, drier; more wildfire on foothill flanks.",
-   "outlook2100": "Sustained aridification.",
+   "outlook2050": "EPA reports that most of Colorado has warmed by about 0.5–1 °C over the last century, that April snowpack has fallen by 20–60% at most monitoring sites, and that snow is melting earlier. It expects less dependable water and a higher wildfire risk. The atlas record shows little change yet: its 1996–2025 summer afternoons run only 0.3 °C warmer than the 1991–2020 normals.",
+   "outlook2100": "No downscaled projection for Boulder is held in this atlas. In the editor’s cautious reading of EPA’s state summary, later decades bring earlier snowmelt into Boulder Creek, longer dry spells in summer and more fire weather on the grass and forest around the city.",
    "keyShifts": [
     {
-     "variable": "Fire risk",
-     "direction": "up"
+     "variable": "Mountain snowpack and runoff",
+     "direction": "down",
+     "note": "April snowpack has fallen 20–60% at most Colorado monitoring sites, and more late-winter precipitation falls as rain (EPA)."
     },
     {
-     "variable": "Snowpack",
-     "direction": "down"
+     "variable": "Wildfire and smoke",
+     "direction": "up",
+     "note": "EPA expects the changing climate to further increase the risk of wildfires in Colorado."
+    },
+    {
+     "variable": "Summer dry spells and drought",
+     "direction": "up",
+     "note": "EPA judges summer rain more likely to decrease than increase, with longer periods without rain."
+    },
+    {
+     "variable": "Summer afternoons",
+     "direction": "up",
+     "note": "June–August highs in the atlas record are 0.3 °C warmer than the 1991–2020 normals; EPA notes heat waves are becoming more common across the West."
     }
    ],
-   "resilienceNote": "Elevation helps; water is tight."
+   "resilienceNote": "In the editor’s reading the mild winters are durable, since they come from the shape of the range and the winds over it. The fragile parts are water from mountain snow and the grass and forest around the city, which dry out as the climate warms."
   },
   "deepSections": [
    {
-    "id": "boulder-front-range-chinook-and-basin-air",
-    "title": "Downslope winds and mild winter days",
+    "id": "boulder-chinooks-and-the-mountain-wall",
+    "title": "Chinooks and the mountain wall",
     "paragraphs": [
-     "Boulder sits where the Front Range drops to the plains. When westerly winds cross the Continental Divide and come down the eastern slope, the air warms as it sinks. A winter day can warm by 10 to 15°C within hours, and snow in town usually melts within a few days. The same winds can reach damaging speeds, with gusts above 150 km/h in the strongest events.",
-     "On calm nights cold air drains out of the canyons and across the lower parts of town toward the plains. Neighbourhoods on the mesas and in the foothills are cooler in summer and get more snow, and they are also closer to forest and grass that can burn."
+     "Boulder’s winter is set by the Front Range to its west. When strong westerly winds cross the mountains, the air sinks down the eastern slope and arrives warm and dry. NOAA calls these chinook winds common in winter and notes that they can bring extreme rises in temperature. Wikipedia’s summary of station records adds that the mountains dry out much of the air passing over them, so heavy snow is occasional, snow cover is usually shallow, and strong sun at this elevation melts it within the day.",
+     "The atlas record gives winter afternoons near 9 °C and nights near −5 °C, with snow on the ground on about 55 days a year. The 2023 USDA hardiness map shades a narrow band along the foothills around Boulder zone 6a, while the plains to the east are 5b. In the editor’s reading, air kept moving along the foot of the range stops the coldest nights from settling as deeply as on the open plains, but no local study of that effect was found.",
+     "The same winds can be destructive. On 17 January 1982 the National Center for Atmospheric Research measured a gust of about 220 km/h on its roof on Table Mesa, about 180 m above the city, and twenty gusts above 190 km/h in eight hours. NOAA estimates that 40% of Boulder’s buildings were damaged that night; about 50 homes were left uninhabitable and around 20 small planes were wrecked at the municipal airport."
     ]
    },
    {
-    "id": "boulder-wildfire-flood-and-cost-pressure",
-    "title": "House prices, wildfire and flood",
+    "id": "boulder-fire-on-grass-and-forest",
+    "title": "Fire on grass and forest",
     "paragraphs": [
-     "The university, federal laboratories and a ring of protected open space have made Boulder one of the most expensive housing markets in Colorado. Medical care is good, with a community hospital in town and larger systems nearby. Denver International Airport is about 45 minutes away.",
-     "Fire and flood are the climate risks. The Marshall Fire of December 2021, driven by a windstorm across dry grass, destroyed more than a thousand homes in Superior and Louisville, just southeast of the city. In September 2013, days of rain sent floods down Boulder Creek and the other canyons. Check the flood zone and the wildfire exposure of any property, especially at the western edge of town."
+     "Fire comes to Boulder in two forms. In the forested canyons to the west, the Fourmile Canyon Fire started on 6 September 2010 in very dry air, under downslope winds gusting to about 66 km/h. The Forest Service reports that it burned about 2,300 ha and 162 homes on its first day, and about 2,500 ha in all. In October 2020 the CalWood Fire burned about 4,090 ha in the county’s foothills.",
+     "On the grassland below the foothills, the Marshall Fire of 30 December 2021 showed a newer danger. A wet spring had grown heavy grass, a warm, dry summer and autumn cured it, and almost no snow had fallen. With gusts reported near 185 km/h, the fire ran into Louisville and Superior, destroyed 1,084 structures, killed two people and forced 37,500 to evacuate before snow ended it the next night. Smoke is the wider cost: Boulder County reported over 45 unhealthy air-quality days in the summer of 2020."
+    ]
+   },
+   {
+    "id": "boulder-when-the-canyons-flood",
+    "title": "When the canyons flood",
+    "paragraphs": [
+     "Boulder Creek runs out of its canyon and through the centre of the city, and the flood history follows it. The earliest recorded flood, in 1894, came down Boulder Canyon and covered most of downtown. In September 2013 a stalled front pulled humid air against the mountains, and upslope winds wrung out rain for days. Boulder County recorded 231 mm on 12 September and up to 460 mm by 15 September, and several places in the city measured 380–510 mm.",
+     "Boulder Creek, which usually carries 4–6 m³/s, ran above 140 m³/s. The county lost 262 homes, Lyons was cut off by St. Vrain Creek, and more than 1,100 debris flows slid off steep slopes across the Front Range, killing two people in Pinebrook Hills just west of the city. USGS now monitors the 2020 CalWood burn area, where it warns that even modest storms can trigger debris flows."
+    ]
+   },
+   {
+    "id": "boulder-the-blue-line-and-the-view",
+    "title": "The Blue Line and the price of a view",
+    "paragraphs": [
+     "Boulder chose its shape by vote. In 1959 residents approved the Blue Line, which limited city water service to land below an elevation of about 1,750 m and kept houses off the mountain backdrop. A sales tax for buying open space followed in 1967, a height limit to keep the Flatirons in view in 1972, and a residential growth ordinance in 1976. Wikipedia counts about 24,900 ha of open space around the city, about 60% of it open to the public.",
+     "The policies kept the mountain front open but squeezed housing. Since 1976 growth controls have held new homebuilding down while jobs kept growing, so traffic flows in each morning from Longmont, Lafayette, Louisville, Broomfield and Denver. In 2024 the City Council repealed the rule that had limited new housing units to 1 percent a year; how much that changes prices is not yet known."
     ]
    }
   ]
  },
  "history": {
-  "why": "Boulder leans on the first steep rise of the Front Range: west winds drop, compress, and warm as chinooks, while the Flatirons wring storms and throw a sharp lee. Sudden 20 °C warm-ups can erase snow in a day; summer hail and winter grass can share a week. Elevation near 1,655 m tempers afternoon heat, and dry continental air keeps humidity low. The mountain wall is the climate. Chinooks still melt snow in a day. Grass fires under the same wind can undo a neighborhood in an afternoon.",
-  "seasons": {
-   "summer": "Hot, dry mornings climbing toward 30°C, then — on many afternoons — thunderheads boiling up over the Flatirons and a short, violent storm with hail and lightning before the sky clears for sunset. Dry air at 1,655 m lets nights drop to around 14°C, so windows open after dark. Early summer brings snowmelt high and cold down Boulder Creek; later, fire watch in the foothills is part of the season."
-  },
+  "why": "Boulder sits where the Front Range drops to the plains, and the mountain wall shapes its weather. Westerly winds that cross the range sink down the eastern slope warm and dry; these chinooks bring rapid winter warm-ups and, at their worst, gusts that damage roofs across town. The mountains also dry out winter storms before they arrive, so snow cover is usually shallow and the strong sun clears it fast. Summer afternoons near 30 °C cool to about 14 °C at night in dry air, and thunderstorms are frequent. The wind that softens winter can also drive fire across dry grass, as the Marshall Fire showed in December 2021.",
   "history": [
-   "There is a story, still told in Boulder, about the Curse of Niwot. Niwot — Left Hand, in English — was a leader of the Southern Arapaho who wintered his band in the Boulder Valley and greeted the first gold seekers in 1858 peacefully, even though they were trespassing on land guaranteed by treaty. People who see the beauty of this valley, the legend has him saying, will want to stay, and their staying will be the undoing of the beauty. The real history is grimmer than the legend: Niwot was at Sand Creek in November 1864, when Colorado militia massacred a peaceful Cheyenne and Arapaho camp, and is believed to have died of his wounds.",
-   "Gold seekers founded Boulder City in 1859 as a supply town for the mines in the mountains above, and it soon became a farming centre too, watered by ditches from Boulder Creek. The University of Colorado opened in 1877 with a single building, and in 1878 hired Mary Rippon, one of the first women to hold a professorship at a state university in the country. In 1898 Texas teachers looking for a cool summer retreat helped launch the Colorado Chautauqua at the foot of the Flatirons, where the dining hall and auditorium still host summer concerts.",
-   "Boulder's modern identity began with a series of votes. In 1959 residents drew a 'Blue Line' along the mountain front above which the city would not supply water, and in 1967 they became the first city in the United States to tax themselves to buy open space; later rules capped building heights so the mountains stayed in view. Federal science arrived at the same time — the National Bureau of Standards, NOAA, and the National Center for Atmospheric Research, whose mesa laboratory was designed by I.M. Pei — giving the town an unusual density of meteorologists. Two disasters have since tested it: the September 2013 flood, and the Marshall Fire of December 2021, which was driven by winds of more than 160 km/h and destroyed over a thousand homes in neighbouring towns."
+   "Archaeological evidence shows people living in the Boulder Valley for more than 13,000 years, moving between plains and mountains and sheltering in winter along the foot of the range. By the 1500s the Ute held the valley, and in the early 1800s the Arapaho arrived. In 1858 gold seekers led by Thomas Aikins camped by Boulder Creek, close to the winter camp of the Southern Arapaho leader Niwot, or Left Hand, near Valmont Butte; accounts differ on whether he let them stay. The 1861 Treaty of Fort Wise pushed the Arapaho out, and Niwot was mortally wounded at Sand Creek in November 1864.",
+   "After gold was found along Boulder Creek, the Boulder City Town Company formed in February 1859 at the mouth of the canyon, and the town became seat of the new Boulder County in 1861. The territorial legislature placed the University of Colorado here that year, and it opened in 1877. In 1898 a Texas association seeking a cooler summer school for its teachers opened the Colorado Chautauqua on a ranch south of town; its auditorium and dining hall still stand. Later votes set the city’s edges: the Blue Line of 1959, an open-space sales tax in 1967 and a building height limit in 1972.",
+   "Mary Rippon joined the university in January 1878 to teach French and German and is believed to have been the first woman to teach at a state university. In 1960 the University Corporation for Atmospheric Research chose Table Mesa below the Flatirons for its new National Center for Atmospheric Research, and NIST and NOAA also have laboratories in the city. Boulder had 108,250 people in 2020, and the university accounts for roughly 46,000 students and staff. Two disasters have tested the area since: the floods of September 2013 and the Marshall Fire of December 2021."
   ],
-  "deepTitle": "Blue Line town",
+  "deepTitle": "Behind the names",
   "deep": [
-   "Niwot spoke English and travelled widely, and he believed that peace with the Americans was possible. He visited Denver and even wintered near Boulder with miners nearby, and the town of Niwot north of Boulder and Left Hand Canyon carry his name. The Sand Creek Massacre, in which some 230 people, mostly women, children and elderly, were killed, is now a national historic site in eastern Colorado; Arapaho and Cheyenne descendants travel there each year for a healing run.",
-   "Mary Rippon taught German and French at the university for decades and became one of its best-loved figures; an outdoor theatre on campus is named for her. She also kept a secret that would have ended her career had it come out: a marriage to a former student and a daughter raised far from Boulder. The story only came to light long after her death and is now part of the university's own telling of its history.",
-   "The Blue Line and the open-space tax changed the look of the whole Front Range. The city now owns or protects more than 18,000 hectares of grassland, mesa and mountain around Boulder, and the Flatirons rise above public land instead of subdivisions. The policies also made the town famously expensive, since housing has nowhere to spread, and many people who work in Boulder live in towns to the east.",
-   "The Marshall Fire was a new kind of disaster for Colorado. It started in dry grass on the edge of open space on 30 December, a day with almost no snow on the ground, and a downslope windstorm drove it into suburban streets in Louisville and Superior faster than people could evacuate. It burned through neighbourhoods rather than forest, and it showed that the same winter chinooks that make Boulder's climate famously mild can turn a grass fire into a firestorm."
+   "Niwot learned English from his brother-in-law John Poisal, a trader from Bent’s Fort, and became the Southern Arapaho’s translator in talks with settlers. He did not sign the Treaty of Fort Wise, saying the signing had been timed for when he could not attend. When Colonel John Chivington’s troops attacked the Cheyenne and Arapaho camp at Sand Creek at dawn on 29 November 1864, killing about 230 people, most of them women, children and elderly people, he was wounded and died a few days later. No photograph of him is known; a bronze sculpture stands in front of the Boulder County Courthouse, and a saying attributed to him, known as Niwot’s Curse, still circulates in the county.",
+   "Rippon kept a secret for the rest of her life. In 1887 she began a relationship with Will Housel, a student in her German class twelve years younger, and when she became pregnant she took a year off, married him quietly in St. Louis on the way to Europe, and returned to teach alone. Their daughter, Miriam, was raised elsewhere and later taught at the university herself without the tie being known. It came out only in the 1970s, when Miriam’s son revealed it. The campus theatre named for Rippon hosts the Colorado Shakespeare Festival each summer.",
+   "In 1960 UCAR named Walter Orr Roberts NCAR’s founding director and chose Table Mesa as its site; the state bought the 229 ha site on condition that it be kept from development. I. M. Pei designed the laboratory from 1961, basing it on the cliff dwellings of Mesa Verde. He used bush-hammered concrete made with a local pinkish aggregate so that the towers would blend into the Flatirons, and the building was completed in 1966 and dedicated in 1967. It now hosts a free visitor centre and the Walter Orr Roberts Weather Trail.",
+   "The first Chautauqua season opened on 4 July 1898 at Texado Park, on the former Bachelder Ranch. The auditorium and dining hall had gone up in under two months, but no cottages were ready and the streetcar from town had not been built, so the first visitors lived in tents and came on foot or in horse-drawn vehicles along dirt roads. The site has run ever since and became a National Historic Landmark in 2006."
   ]
  },
  "hero": {
   "file": "Flatirons Sunrise.jpg",
-  "alt": "Sunrise light on the Flatirons above Boulder",
+  "alt": "The Flatirons at sunrise, seen from Chautauqua in Boulder in February 2017",
   "focusY": 22
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.koppen",
+    "claim": "Cfa: coldest month mean about 1.7 °C, warmest about 23.8 °C, annual 492 mm above the dry threshold (about 370 mm), no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high 8.5, low −5.2; Jul high 31.9, low 15.6; annual 492.2 mm; driest month 20.6 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 9 °C, nights near −5 °C; snow on the ground on about 55 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 8.7, meanLowC −5.1; snowpackDays 54.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 30 °C, nights near 14 °C, swing about 16 °C, about 12 days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 30.3, meanLowC 14.1; summerDayNightSwingC 16.3; daysAbove35C 12.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Spring wettest; April 71 mm, May 77 mm; highs 14 to 22 °C, lows −1 to 7 °C March–May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "spring precip 194.5 mm; Apr 71, May 76.5 mm; Mar high 13.7, May 21.7; Mar low −1.2, May 6.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September 27 °C to November 13 °C highs; lows 10 to −1 °C; September 50 mm, more than any summer month",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep high 26.5, Nov 13.3; Sep low 10.4, Nov −1; Sep 49.6 mm vs Jun 42.9, Jul 44, Aug 35.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 490 mm of precipitation a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipitation 492.2 mm a year",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 167 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frost-free days: 167 on average",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −21 °C; longest dry spell about 34 days; almost no nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC −21; longestDrySpellDays 33.6; nightsAbove20C 0.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer afternoons 0.3 °C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "June–August high change since 1991–2020: +0.3 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Boulder’s published elevation 1,606 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "Elevation 5,269 ft (1,606 m) … GNIS city ID",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Boulder Valley where the Rockies meet the plains; Flatirons tilted slabs west of the city; creek fed mainly by snowmelt",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "located in the Boulder Valley, where the Rocky Mountains meet the Great Plains. The Flatirons, slabs of sedimentary stone tilted up on the foothills",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Boulder is described as BSk or Cfa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "Boulder is considered semi-arid (Köppen: BSk) or humid subtropical (Köppen: Cfa)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Mountains dry out winter storms; shallow snow; strong sun and chinooks melt it",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "the mountains to the west often dry out the air passing over the Front Range … Snow depth is usually shallow",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Station snowfall about 220 cm a season",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "Snowfall averages 88 inches (220 cm) per season.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "4.6 nights at or below −18 °C; record low −36 °C on 17 January 1930; record high 40 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "There are 4.6 nights annually when the temperature drops to 0 °F (−18 °C) … record low was −33 °F (−36 °C) on January 17, 1930",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Boulder station about 30 days a year at or above 32 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "There are roughly 30 days of 90 °F (32 °C) or above each year.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Boulder 108,250 (2020); county seat; CU contributes about 46,000 residents",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "With a population of 108,250 at the 2020 census … contributes roughly 46,000 residents",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Arapahoe Glacier and Boulder Creek supply water to the city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "Arapahoe Glacier provides water for the city, along with Boulder Creek",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Blue Line 1959 below about 1,750 m; open-space tax 1967; height limit 1972; growth ordinance 1976",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "In 1959, city voters approved the “Blue Line” … below 5,750 feet (1,750 m)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "About 24,900 ha of open space, about 60% public",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "Almost 60%, 35,584 acres (144.00 km2), of open space totaling 61,529 acres (249.00 km2) is open to the public.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Growth control since 1976, jobs outgrew housing, commuters from Longmont, Lafayette, Louisville; 2024 repeal of 1% cap",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "In 2024, the City Council of Boulder repealed a long-standing law that prevented Boulder from increasing new residential units by more than 1% in a year.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Flatiron Flyer bus rapid transit to Denver",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "Denver (Flatiron Flyer, a bus rapid transit route)",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "13,000 years of habitation; Ute by 1500s; Arapaho early 1800s; Aikins party 1858",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "Boulder Valley has been continuously inhabited by Native American tribes for over 13,000 years",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Town company February 1859; county seat 1861; university legislated 1861, opened 1877",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "The Boulder City Town Company was formed in February 1859 to establish a settlement at the canyon mouth.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Bolder Boulder each Memorial Day since 1979, over 50,000 entrants, finishing at Folsom Field",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "a 10 km road run, the Bolder Boulder, on Memorial Day every year since 1979. The race involves over 50,000 runners",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Colorado Music Festival founded 1976 plays in Chautauqua Auditorium",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "Founded in 1976 by Giora Bernstein, the Colorado Music Festival presents a summer series of concerts in Chautauqua Auditorium.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Dushanbe Tea House gift from Dushanbe, built in Tajikistan, opened 1998, south of the mall",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "completed in Tajikistan in 1990 and then shipped to Boulder, where it was reassembled and opened to the public in 1998",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Trailheads at Chautauqua Park; climbing areas close seasonally for wildlife",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boulder,_Colorado",
+    "quote": "Trailheads for many popular hikes are located at Chautauqua Park.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Chinooks bring extreme winter temperature rises, gusts as strong as tornadoes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/node/282",
+    "quote": "These winds often bring extreme increases in temperatures … gusts sometimes as strong as those produced by tornadoes",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "NCAR gust 137 mph (about 220 km/h) on 17 January 1982; 40% of buildings damaged; 50 homes uninhabitable; 20 planes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/node/282",
+    "quote": "recorded a maximum wind gust of 137 mph … An estimated 40% of all buildings in Boulder suffered at least minor damage",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "claim": "Roof about 180 m above the city; 20 gusts over 190 km/h in eight hours",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/node/282",
+    "quote": "on the roof, 600 feet above the city … 20 gusts of over 120 mph were clocked at NCAR between 1:00 a.m. and 9:00 a.m.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "2023 USDA map: Boulder in the 6a foothill strip; plains to the east 5b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png",
+    "quote": "Map legend 6a −23.3 to −20.6 °C; Boulder label sits in the 6a band along the foothills",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Boulder is zone 6a on the 2023 map (second source)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/colorado/boulder/climate-data",
+    "quote": "Boulder | 6a - -10°F to -5°F, on the 2023 map",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Colorado warmed one or two °F; April snowpack down 20–60%; wildfire risk up",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "The amount of snowpack measured in April has declined by 20 to 60 percent at most monitoring sites in Colorado.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2]",
+    "claim": "Summer rain more likely to decrease; longer dry periods; more severe droughts",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "is more likely to decrease than increase in Colorado, and periods without rain are likely to become longer",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Fourmile Canyon Fire: about 2,300 ha and 162 homes on first day, 2,500 ha in all, gusts to 66 km/h",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/rm/pubs/rmrs_gtr289.pdf",
+    "quote": "for most of the first day when the fire burned approximately 5,700 acres and destroyed 162 homes",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Marshall Fire 30 December 2021, grass fire, gusts 185 km/h, 1,084 structures, two killed, 37,500 evacuated",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marshall_Fire",
+    "quote": "started on December 30, 2021 … as a grass fire in Boulder County … An estimated 1,084 structures",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Wet spring, dry summer and autumn, little snow; snow ended the fire",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marshall_Fire",
+    "quote": "An unusually wet spring with above average growth of grass … followed by an unusually warm and dry summer and fall",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Louisville 21,226 (2020); Welch Mine 1877; Marshall Fire",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Louisville,_Colorado",
+    "quote": "The fire impacted City of Louisville, Town of Superior and unincorporated Boulder County areas.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "231 mm on 12 Sept, 460 mm by 15 Sept; Boulder Creek above 5,000 cfs vs a usual 150–200 (more than 25 times); 262 homes; 1894 flood",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2013_Colorado_floods",
+    "quote": "9.08 inches (231 mm) recorded September 12 and up to 18 inches (460 mm) of rain recorded by September 15 … On September 12, Boulder Creek was reported to have exceeded 5,000 cubic feet (140 m3) of water per second. … Boulder Creek regularly flows around 150–200 cubic feet … 262 homes destroyed",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Stalled front with humid monsoonal air, upsloping; city sites 380–510 mm; Lyons isolated",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2013_Colorado_floods",
+    "quote": "several locations in the city of Boulder recording 15 to 20 inches (380 to 510 mm) of rain",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Two debris-flow deaths in Pinebrook Hills just west of Boulder",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/landslides-northern-colorado-front-range-caused-rainfall-september-11-13-2013",
+    "quote": "One fatality occurred in Jamestown, and two occurred in the community of Pinebrook Hills immediately west of the City of Boulder",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "More than 1,100 debris flows in September 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://www.geosociety.org/gsatoday/archive/24/10/abstract/i1052-5173-24-10-4.htm",
+    "quote": "rainfall on 9–13 September 2013 triggered at least 1,138 debris flows",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "CalWood burn area: modest storms can produce debris flows",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/programs/landslide-hazards/science/calwood-fire-heil-ranch-landslide-monitoring-site-near-boulder",
+    "quote": "even a modest rainstorm is capable of producing deadly and destructive flash flooding and debris flows",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "2020 Colorado’s largest season; CalWood 10,106 acres in Boulder County; Cameron Peak 208,913 acres",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2020_Colorado_wildfires",
+    "quote": "With a total of 665,454 acres (269,300 ha) burned … it is Colorado's largest",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Over 45 unhealthy air days in summer 2020 vs 32 in 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://bouldercounty.gov/news/oscar-newsletter-october-2020",
+    "quote": "Boulder County recorded over 45 unhealthy air quality days this summer compared to 32 in 2019",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Denver official elevation 1,609 m; downtown 19 km east of foothills; 38 days ≥32 °C; BSk",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Denver",
+    "quote": "high temperatures reaching 90 °F (32 °C) on 38 days annually",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Niwot Ridge 2,900 m, Roosevelt NF, tundra, permafrost, Dfc, LTER 1980",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Niwot_Ridge",
+    "quote": "Niwot Ridge is 2,900 meters (9,500 ft) high … Niwot Ridge has a subalpine climate (Köppen Dfc).",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Lafayette 30,411 (2020); founded 1888 by Mary E. Miller",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lafayette,_Colorado",
+    "quote": "Lafayette was founded in 1888 by Mary E. Miller (née Foote).",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Superior 13,094 (2020); coal town on Coal Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Superior,_Colorado",
+    "quote": "Superior had a population of 13,094",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Niwot 4,306 (2020), census-designated place named for Chief Niwot",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Niwot,_Colorado",
+    "quote": "Niwot is named for Arapaho Chief Niwot, a tribal leader in the Boulder area",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[5]",
+    "claim": "Lyons 2,209 (2020); founded 1880 for red sandstone; cut off in 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lyons,_Colorado",
+    "quote": "The town of Lyons was founded in 1880 by Edward S. Lyon.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[6]",
+    "claim": "Eldorado Springs 559 (2020); resort 1905; spring water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eldorado_Springs,_Colorado",
+    "quote": "The Moffat Lakes Resort opened on July 4, 1905.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Eldorado Canyon State Park 885 acres (358 ha), established 1978, south of Boulder",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eldorado_Canyon_State_Park",
+    "quote": "It was established in 1978 and is located in Boulder County south of the city of Boulder.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Pearl Street Mall four blocks 11th–15th St; courthouse on 1300 block",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pearl_Street_Mall",
+    "quote": "a four-block pedestrian mall … The pedestrian area stretches from 11th Street to 15th Street",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Denver International Airport about 54 km east-southeast (computed from coordinates)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Denver_International_Airport",
+    "quote": "Denver International Airport coordinates: 39°51′42″N 104°40′23″W",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Mesa Lab visitor centre free; unpaved Weather Trail",
+    "verdict": "supported",
+    "sourceUrl": "https://scied.ucar.edu/visit/ncar-tours",
+    "quote": "The NSF NCAR Mesa Lab Visitor Center is free to visit",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Niwot’s camp near Valmont Butte; accounts differ on whether he let the prospectors stay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chief_Niwot",
+    "quote": "Niwot and other prominent members left their encampment near Valmont Butte to meet the prospectors. Accounts of the encounter … differ.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Poisal taught Niwot English; did not sign Fort Wise; mortally wounded at Sand Creek; no known photographs; bronze sculpture",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chief_Niwot",
+    "quote": "Chief Niwot was mortally wounded and died a few days later.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "About 230 killed at Sand Creek on 29 November 1864, mostly women, children and elderly",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/sand/learn/historyculture/index.htm",
+    "quote": "the American troops killed around 230 Cheyenne and Arapaho people composed mostly of women, children, and the elderly",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Rippon joined CU in January 1878 teaching French and German; first woman at a state university",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mary_Rippon",
+    "quote": "She joined the University of Colorado faculty in January 1878.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Relationship with Will Housel from 1887; secret marriage in St. Louis; revealed in the 1970s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mary_Rippon",
+    "quote": "In the 1970s, Miriam's son revealed that he was Rippon's descendant.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "UCAR chose Table Mesa in 1960; 565-acre (229 ha) site; Pei design after Mesa Verde; completed 1966, dedicated 1967",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mesa_Laboratory",
+    "quote": "The building was completed in 1966 and dedicated in 1967.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "First season 4 July 1898 at Texado Park on Bachelder Ranch; tents; no streetcar; NHL 2006",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Colorado_Chautauqua",
+    "quote": "Both buildings were completed in time for the opening of the first Chautauqua season on July 4, 1898.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Texas association sought a cooler summer school for its teachers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Colorado_Chautauqua",
+    "quote": "summer school and lecture series for Texas school teachers … A cooler summer climate than Texas was desired.",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Flatirons Sunrise.jpg: Flatirons from Chautauqua at sunrise, February 2017, CC BY-SA 4.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flatirons_Sunrise.jpg",
+    "quote": "View of Flatirons from Chautauqua at Sunrise in February 2017",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.phRange",
+    "claim": "Many Colorado soils pH 7.0–8.3; free lime makes lowering pH impractical",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.colostate.edu/resource/soil-ph/",
+    "quote": "In Colorado, many of our soils are alkaline with a pH of 7.0 to 8.3.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Front Range soils often clayey, compact readily, low organic matter",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.colostate.edu/resource/soil-compaction/",
+    "quote": "Along Colorado's Front Range, many soils are clayey and compact readily.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Swollen tart cherry buds lose only 10% of blooms at −9 °C; peach buds vulnerable in bloom",
+    "verdict": "supported",
+    "sourceUrl": "https://csuhort.blogspot.com/2022/04/spring-frosts-and-fruit-tree-buds.html",
+    "quote": "the further along in bloom, the more susceptible the buds are to being killed by a spring frost",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Apricots flower early and frost kills the buds",
+    "verdict": "supported",
+    "sourceUrl": "https://planttalk.colostate.edu/topics/fruits/1209-apricots",
+    "quote": "apricots are not dependable when it comes to fruit production because they often flower early and frost will kill the buds",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Fire blight worst in warm, wet springs on the Front Range",
+    "verdict": "supported",
+    "sourceUrl": "https://planttalk.colostate.edu/topics/insects-diseases/1411-fireblight",
+    "quote": "Warm rainy springs speed up the pathogen's development and spread",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.soil.texture",
+    "was": "Clay-rich, compaction-prone soils typical of the Front Range; texture for Boulder itself not confirmed from a soil survey",
+    "now": "Clayey soils that compact readily, common along the Front Range; texture for Boulder itself not confirmed from a soil survey",
+    "why": "Reworded to CSU Extension’s own description (many Front Range soils are clayey and compact readily)."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "CSU Extension describes many Front Range soils as clayey, low in organic matter and quick to compact, with moderate to high alkalinity (pH above 7.5) and free lime that makes lowering pH impractical. No published pH range for Boulder was found; 7.0–8.3 is an editor’s estimate.",
+    "now": "CSU Extension says many Colorado soils are alkaline, with a pH of 7.0 to 8.3, and that where free lime is abundant it is often impractical to lower the pH. It also describes many Front Range soils as clayey, quick to compact and low in organic matter. The 7.0–8.3 range is CSU’s statewide figure; no Boulder-specific range was found.",
+    "why": "CSU Extension publishes a 7.0–8.3 range for many Colorado soils, so the range is a published statewide figure, not an editor’s estimate; “pH above 7.5” was not found in the source."
+   },
+   {
+    "field": "place.growability.growsWell[0]",
+    "was": "Apples, which bloom last among the tree fruits and so meet fewer spring frosts",
+    "now": "Apples, which bloom late and so meet fewer spring frosts",
+    "why": "Sources found say apples and pears bloom late; “last among the tree fruits” not confirmed."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "CSU Extension notes that apricots bloom first and apples last, so spring freezes in Boulder County take apricot and peach crops most often, while apples, plums and tart cherries are more dependable. Fire blight is a risk for apples and pears in warm, moist springs.",
+    "now": "CSU Extension notes that apricots often flower early enough for frost to kill the buds and that peach buds are also easily killed once in bloom, while tart-cherry buds that are only swollen survive hard frosts with little damage. Fire blight is a risk for apples and pears in warm, wet springs along the Front Range.",
+    "why": "The full bloom order and the claim that plums are more dependable were not confirmed; kept only what CSU sources state."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "add compost in moderation, since large doses can build up salts",
+    "now": "add well-aged compost in the recommended amounts, since compost can be high in salts",
+    "why": "Matches CSU wording (compost may be high in salts; do not add more than recommended)."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The city’s water comes from Boulder Creek and the Arapahoe Glacier, both fed by mountain snow.",
+    "now": "Boulder Creek and the Arapahoe Glacier, both fed by mountain snow, supply water to the city.",
+    "why": "The source says these supply water for the city; it does not say they are its only sources."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "more than 1,100 debris flows on the Front Range, two of them fatal in Pinebrook Hills just west of the city",
+    "now": "more than 1,100 debris flows on the Front Range; debris flows killed two people in Pinebrook Hills just west of the city",
+    "why": "USGS reports two fatalities in Pinebrook Hills, not two fatal debris flows."
+   },
+   {
+    "field": "place.settlementsWithinZone[6].note",
+    "was": "About 8 km south at the mouth of Eldorado Canyon; an early-1900s resort with warm artesian springs, now known for rock climbing.",
+    "now": "About 8 km south at the mouth of Eldorado Canyon; a resort from 1905, now known for its bottled spring water and for climbing in the state park next door.",
+    "why": "Wikipedia gives a resort opening in 1905 and spring water; “warm artesian springs” is not supported."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "in the wooden auditorium built in 1898",
+    "now": "in the Chautauqua Auditorium, built in 1898",
+    "why": "“Wooden” not stated in the sources read."
+   },
+   {
+    "field": "experience.texture",
+    "was": "Chinook gusts have unroofed houses here",
+    "now": "A chinook gust once unroofed a house here",
+    "why": "NOAA reports one Boulder home unroofed in January 1982."
+   },
+   {
+    "field": "profile.citations[2].note",
+    "was": "NCAR roof gust of 137 mph (about 220 km/h) on 17 January 1982; about 40% of Boulder buildings damaged.",
+    "now": "NCAR roof gust of about 220 km/h on 17 January 1982, about 180 m above the city; an estimated 40% of Boulder buildings damaged.",
+    "why": "Imperial figure removed from citation note per house rule."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "on its roof on Table Mesa, which rises about 180 m above the city",
+    "now": "on its roof on Table Mesa, about 180 m above the city",
+    "why": "NOAA gives the roof’s height above the city (600 ft), not the mesa’s rise."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "more than 1,100 debris flows slid off steep slopes across the Front Range, two of them fatal in Pinebrook Hills just west of the city",
+    "now": "more than 1,100 debris flows slid off steep slopes across the Front Range, killing two people in Pinebrook Hills just west of the city",
+    "why": "USGS reports two fatalities in Pinebrook Hills, not two fatal debris flows."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "NCAR’s founding director, Walter Orr Roberts, picked Table Mesa, and the state bought",
+    "now": "In 1960 UCAR named Walter Orr Roberts NCAR’s founding director and chose Table Mesa as its site; the state bought",
+    "why": "Wikipedia says UCAR designated the site; it does not say Roberts personally picked it."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "came on foot or by horse along dusty roads",
+    "now": "came on foot or in horse-drawn vehicles along dirt roads",
+    "why": "Source: on foot or in horse-drawn vehicles, via dirt roads that were alternately dusty and muddy."
+   },
+   {
+    "field": "hero.alt",
+    "was": "The Flatirons above Boulder at sunrise, seen from Chautauqua in February 2017",
+    "now": "The Flatirons at sunrise, seen from Chautauqua in Boulder in February 2017",
+    "why": "Matched to the Commons description (“View of Flatirons from Chautauqua at Sunrise in February 2017”)."
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "was": "Apples and pears in warm, moist springs, when fire blight infects",
+    "now": "Apples and pears in warm, wet springs, when fire blight spreads",
+    "why": "Matched to CSU wording (warm rainy springs speed spread)."
+   },
+   {
+    "field": "place.growability.growsWell[1]",
+    "was": "Tart cherries, whose swelling buds tolerate frost better than most fruit",
+    "now": "Tart cherries, whose swollen buds tolerate frost better than most fruit",
+    "why": "CSU’s figure applies to buds that are swollen but not yet open."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.growsWell[2]",
+    "claim": "Plums, which CSU rates more dependable than peaches on the high plains",
+    "why": "No CSU source found rating plums more dependable than peaches on the high plains."
+   }
+  ]
  }
 }

@@ -4,6 +4,13 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### The older places, upgraded: third six (Driggs, Traverse City, Ithaca, Grand Marais MN, Highlands, Boulder)
+
+- **Six more places brought up to the flagship standard:** **Driggs** in Teton Valley, **Traverse City**, **Ithaca**, **Grand Marais** on Minnesota’s North Shore, **Highlands** in North Carolina and **Boulder**. Each was rewritten from opened sources and checked claim by claim by a second, independent pass (453 statements; 161 corrected, 16 removed), with all 34 stated distances and directions recomputed from coordinates. 73 of the 275 places are now at this depth.
+- **Errors in the old text, now fixed,** include Driggs described as a closed basin (the Teton River drains it through Teton Canyon), Grand Targhee put 1,000 m above town (its base is about 520 m higher), the town named for a church leader (the Driggs brothers founded it in 1888), and Driggs’ elevation (now the published 1,873 m). Driggs is no longer tagged a high-desert escape (it gets about 450 mm a year and is farm country); its cold nights are now described as a valley cold-air pool.
+- **Honest limits:** Highlands keeps its “cloud forest” name, which is the region’s other name in the sources, but its profile now says the measured cloud immersion is on the high peaks above town. Garden zones near a line say so (Traverse City 6a to 6b, Grand Marais on the 4b/5a line, Ithaca at 6a with 6b by the lake).
+- **Checked a third time:** a separate pass re-verified 36 randomly chosen statements and found all 36 correct. The checks also caught Boulder’s 2013 flood given in cubic metres per second (now “more than 25 times its usual flow”) and Traverse City’s hospital date, which two sources give differently (now left out).
+
 ### The older places, upgraded: next six (Flagstaff, Silver City, Hood River, Ashland, Santa Fe, Santa Barbara)
 
 - **Six more places brought up to the flagship standard:** **Flagstaff**, **Silver City**, **Hood River**, **Ashland**, **Santa Fe** and **Santa Barbara**. Each was rewritten from opened sources and checked claim by claim by a second, independent pass (519 statements; 105 corrected, 20 removed), with every stated distance and direction recomputed from coordinates (35 checked, none off). 67 of the 275 places are now at this depth.

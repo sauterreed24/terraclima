@@ -11,22 +11,21 @@
   "lat": 42.444,
   "lon": -76.5019,
   "elevationM": 125,
-  "reliefContext": "South end of Cayuga Lake; deep glacial lakes amid unusual northeastern relief.",
-  "biome": "Appalachian plateau mixed hardwood",
-  "koppen": "Dfb",
+  "reliefContext": "Ithaca sits on silt flats at the shallow south end of Cayuga Lake, a glacial trough about 61 km long and 133 m deep. The city has spread up East, West and South Hills toward the Finger Lakes uplands, and Fall, Cascadilla and Six Mile Creeks drop through gorges and waterfalls to the flats.",
+  "biome": "Northern temperate broadleaf forest of maple, oak, birch and black walnut, with white pine, Norway spruce and eastern hemlock among the conifers",
+  "koppen": "Dfa",
   "archetypes": [
    "lake-moderated",
-   "orchard-valley",
-   "driftless-relief"
+   "orchard-valley"
   ],
   "drivers": [
    "lake-effect",
-   "river-moderation",
-   "aspect-slope"
+   "cold-air-drainage",
+   "elevation-lapse-rate"
   ],
-  "summaryShort": "Eleven long glacial lakes fingering the rolling plateau — each one a fruit-belt climate unto itself.",
-  "summaryImmersive": "The Finger Lakes were carved by ice into deep narrow troughs oriented roughly north-south. The largest, Cayuga and Seneca, run some 60 km and plunge well over 100 m — enough thermal mass to keep its shores frost-free weeks longer than the surrounding uplands. West-facing slopes on the lakes' east shores catch the afternoon sun; the lakes hold that heat. It's the reason one of North America's premier cool-climate wine regions persists at a latitude that should be too cold. Ithaca itself sits at the south end of Cayuga Lake, with waterfalls, deep gorges, and a climate that swings dramatically between lake-moderated lowland and colder plateau just a few miles up.",
-  "whyDistinct": "Deep glacial lakes provide year-round thermal buffering; slopes oriented to the winter sun add warmth; the Appalachian plateau above stays colder and snowier.",
+  "summaryShort": "A university city on silt flats at the south end of Cayuga Lake, where creeks drop through shale gorges and waterfalls from the plateau into town.",
+  "summaryImmersive": "Three creeks run west through Ithaca, and each one arrives by falling. Fall, Cascadilla and Six Mile Creeks leave hanging valleys on the plateau, cut narrow gorges through Devonian shale and sandstone, and spill onto the flat silt plain at the head of Cayuga Lake. The lake beyond is about 61 km long and 133 m deep, its floor below sea level. Downtown sits on the flats; the city has climbed East, West and South Hills, and Cornell’s campus lies on the hill east of downtown, between Fall and Cascadilla Creeks. The 1 km climate grid gives the valley floor July afternoons near 28 °C, January nights near −8 °C and about 860 mm of precipitation a year, with snow on the ground on about 80 days. Winters are mostly cloudy, the snows mostly light to moderate. The grid gives the valley floor about 167 days between frosts; Cornell’s station on the hill east of town has a median of 145 freeze-free days (1991–2020).",
+  "whyDistinct": "Cayuga Lake holds about 9.4 km³ of water in a trough 133 m deep, and deep Finger Lakes carry summer warmth into autumn and winter cold into spring, damping frosts at both ends of the growing season. On calm nights cold air drains off the steep lakeside slopes instead of settling, the mechanism cited for the Cayuga Lake wine appellation. Ithaca’s flats lie low at the lake’s south end, below hills that are measurably cooler: the Cornell station on the hill east of town averages fewer freeze-free days than the grid gives the valley. How much of the valley’s longer frost-free season comes from the lake, from its low elevation or from the city itself has not been measured.",
   "climate": {
    "tempHighC": [
     -2,
@@ -121,89 +120,92 @@
    "diurnalWinterC": 8
   },
   "soil": {
-   "texture": "Silt loam on glacial till; shale-derived on slopes",
+   "texture": "Silt loams on glacial till over shale, siltstone and sandstone on the hills; lake-laid silt on the valley flats",
    "drainage": "moderate",
    "phRange": [
-    6,
-    7.2
+    5.5,
+    7.0
    ],
-   "organicMatterPct": [
-    3,
-    5
-   ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Downtown stands on silt that filled the south end of the lake. Upland till soils include Lordstown, moderately deep and well drained over siltstone and sandstone, with associated Mardin soils, which have a dense fragipan, and very deep, somewhat poorly drained Volusia soils. The pH range is an editor’s estimate."
   },
   "growability": {
    "score": 76,
    "hardinessZone": "6a",
    "growsWell": [
-    "Cool-climate grapes (Riesling signature)",
-    "Apples",
-    "Hops",
-    "Berries",
-    "Dairy pasture"
+    "Riesling, Chardonnay and Cabernet Franc on lake slopes",
+    "Cold-hardy hybrids such as Cayuga, Seyval blanc and Vidal blanc",
+    "Cool-season vegetables",
+    "Dairy pasture and hay"
    ],
    "tricky": [
-    "Heat crops",
-    "Long-season melons",
-    "Citrus"
+    "Tender crops set out before late May",
+    "Cold-sensitive vinifera such as Gewürztraminer",
+    "Long-season heat crops on upland sites"
    ],
-   "orchard": "Finger Lakes viticulture is among the finest for aromatic whites globally."
+   "orchard": "Vineyards on the Cayuga Lake slopes lean on the lake and on cold air draining downhill, yet cold nights in mid-January 2022 fell below −23 °C in parts of the Finger Lakes; Cornell’s grape program found bud injury varied greatly by site and variety, up to half or more in some places, with Gewürztraminer among the hardest hit.",
+   "homeGarden": "Tompkins County’s average last frost is about 14 May and its first fall frost about 1 October, and extension staff warn that frosts quite often come late in May. The 2023 USDA map shades Ithaca zone 6a, a strip along the lake 6b and the hills to the east 5b."
   },
   "risks": {
    "wildfire": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "Precipitation falls in every month, about 47–90 mm on average in the grid record, in humid hardwood country; no recurring local fire pattern was found, so this level is editorial."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "USGS calls flooding in Ithaca an annual problem: snowmelt and rain, ice jams and summer thunderstorm flash floods, made worse by high lake levels and storm sewers, without backflow covers, that can let creek water out through manholes behind the banks and floodwalls."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "In the 2016 drought the Finger Lakes reached extreme drought, Taughannock Creek nearly stopped and the Ithaca water-supply reservoir came within a month of running dry; EPA expects summer and autumn drought to intensify."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid record averages about one day a year above 35 °C and six or seven nights above 20 °C; the Cornell station’s record is 39 °C, set on 9 July 1936."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −21 °C in the grid record; the Cornell station has fallen to −32 °C, most recently on 2 February 1961."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Smoke from Quebec fires pushed Tompkins County’s air quality index above 301, the hazardous range, on 7 June 2023, and the county issued a very-unhealthy alert again in July 2026."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "A microburst on 24 July 2023 brought winds near 160 km/h from Enfield to about 3 km northwest of Ithaca, destroying two barns and uprooting trees; summer thunderstorms are frequent."
    },
    "landslide": {
     "level": "moderate",
     "trend": "stable",
-    "note": "Gorge landslides on shale bedrock."
+    "note": "Gorge trails cut through layered shale, siltstone and sandstone turn hazardous: most Treman trails close in winter for snow and ice, the Cascadilla Gorge Trail closes for the winter, and part of the Fall Creek gorge trail has been closed as unstable."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland, with no sea exposure; Cayuga Lake is regulated at Mud Lock and drawn down before winter, but high lake levels worsen creek flooding at the south end."
    }
   },
-  "localContrast": [
-   {
-    "radiusKm": 25,
-    "winterLowDeltaC": 4,
-    "note": "Lake shore vs plateau above — lake shore is measurably milder in winter."
-   }
-  ],
   "nearbyContrasts": [
    {
-    "label": "Syracuse (lake-effect snowbelt)",
-    "note": "Farther north; vastly more snow."
+    "placeId": "syracuse-ny",
+    "label": "Syracuse, NY",
+    "note": "About 73 km north-northeast on the plain toward Lake Ontario; NOAA’s 1991–2020 normals give Syracuse Hancock airport about 325 cm of snowfall a year, roughly double the 160 cm at the Cornell station."
    },
    {
-    "label": "Pennsylvania plateau above Ithaca",
-    "note": "Colder and snowier just 150 m higher."
+    "label": "Cornell weather station, on the hill east of town",
+    "note": "About 4.4 km east of downtown at an elevation of about 293 m, the station averages January nights near −10 °C, July afternoons near 27 °C and about 145 freeze-free days (1991–2020), all cooler than the grid’s valley figures; periods and methods differ."
+   },
+   {
+    "label": "Uplands east of Ithaca",
+    "note": "The 2023 USDA map shades the plateau in eastern Tompkins and Cortland counties zone 5b, half a zone colder than Ithaca’s 6a: its coldest night of an average year runs about 2.8 °C lower."
    }
   ],
   "scores": {
@@ -217,129 +219,1204 @@
   "liveSignals": {
    "costPressure": 66,
    "accessFriction": 22,
-   "note": "Ithaca has a rare small-city service base for its size - university employers, airport, medical system, transit, and culture - but the 2026 reality is housing-cost pressure and student-market competition, not service scarcity.",
+   "note": "Ithaca is more than half an hour’s drive from any interstate, but its airport, partly within the village of Lansing, has scheduled regional flights, intercity buses run to New York City and Binghamton, and TCAT runs 34 bus routes. In 2013 about 17.5% of commuters in the metro area walked to work. Collegetown, next to the Cornell campus and frequented mostly by students, has a growing number of high-rise apartments; the app’s Census figures show how housing compares.",
    "sources": [
     {
-     "label": "Tompkins County - housing data and strategy",
-     "url": "https://www.tompkinscountyny.gov/All-Departments/Planning-and-Sustainability/Housing"
+     "label": "Wikipedia — Ithaca, New York (transportation and economy)",
+     "url": "https://en.wikipedia.org/wiki/Ithaca,_New_York"
     },
     {
-     "label": "Ithaca Tompkins International Airport - regional gateway",
-     "url": "https://www.flyithaca.com/about/"
-    },
-    {
-     "label": "Tompkins County - Ithaca Tompkins International Airport",
-     "url": "https://www.tompkinscountyny.gov/Resident-Services/Ithaca-Tompkins-International-Airport"
+     "label": "Wikipedia — Lansing (village), New York (airport location)",
+     "url": "https://en.wikipedia.org/wiki/Lansing_(village),_New_York"
     }
    ]
   },
   "relocationFit": [
-   "academics",
-   "winemakers",
-   "cool-climate gardeners"
+   "university staff and researchers",
+   "walkers and transit riders",
+   "cool-climate gardeners",
+   "winemakers"
   ],
   "travelFit": [
-   "wine trails",
-   "waterfalls",
-   "fall color"
+   "waterfall and gorge hikes",
+   "Cayuga Lake wineries",
+   "birding",
+   "summer lake swimming",
+   "farmers market"
   ],
-  "whoWouldLove": "People who want cultural depth, elegant cold-climate wine country, and four real seasons.",
-  "whoMightNot": "Anyone sensitive to gray winters or gorge-country cloud cover.",
-  "confidence": "high"
+  "whoWouldLove": "People who want a walkable university city with gorge trails and waterfalls inside town, a deep lake for summer swimming and boating, and wineries within a short drive.",
+  "whoMightNot": "Anyone who needs sunny winters, an interstate close at hand or a big airport; Ithaca lies more than half an hour from any interstate, and its creeks flood.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Ithaca",
+    "role": "hub",
+    "population": "32,108 (2020)",
+    "note": "City at the head of Cayuga Lake, incorporated as a village in 1821 and as a city in 1888; home of Cornell University and Ithaca College."
+   },
+   {
+    "name": "Cayuga Heights",
+    "role": "village",
+    "population": "4,114 (2020)",
+    "note": "Village north of Cornell’s main campus, about 2.7 km north-northeast of downtown; it grew once trolley bridges crossed the Fall Creek gorge."
+   },
+   {
+    "name": "Lansing",
+    "role": "village",
+    "population": "3,648 (2020)",
+    "note": "Suburban village about 5 km north-northeast of downtown, incorporated in 1974; Ithaca Tompkins International Airport lies partly within its eastern edge."
+   },
+   {
+    "name": "Trumansburg",
+    "role": "village",
+    "population": "1,714 (2020)",
+    "note": "Village about 17 km northwest, built around a creek cascade that powered grain mills; Robert Moog built synthesizers in a downtown storefront in the 1960s."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Gorge Trail to Taughannock Falls",
+    "kind": "trail",
+    "season": "spring",
+    "note": "About 14 km northwest of Ithaca; a trail of about 1.2 km leads to the base of a 66 m single drop, about 10 m taller than Niagara. In the 2016 drought the creek nearly stopped."
+   },
+   {
+    "label": "Hike Enfield Glen in Robert H. Treman State Park",
+    "kind": "trail",
+    "season": "late spring to autumn",
+    "note": "Twelve waterfalls along a round trip of about 7.2 km, including the 35 m Lucifer Falls; swimming below Lower Falls. Most trails close in winter because of snow and ice."
+   },
+   {
+    "label": "Loop the Gorge and Rim trails at Buttermilk Falls",
+    "kind": "trail",
+    "season": "summer",
+    "note": "About 5 km south-southwest of downtown; ten waterfalls, with the creek dropping about 180 m along a loop of about 2.4 km, and a swimming beach."
+   },
+   {
+    "label": "Shop the Ithaca Farmers Market at Steamboat Landing",
+    "kind": "food-drink",
+    "season": "Saturdays",
+    "note": "A cooperative market open on Saturdays since 1973, on the inlet where Cayuga Lake steamboats once docked."
+   },
+   {
+    "label": "Taste along the Cayuga Lake Wine Trail",
+    "kind": "food-drink",
+    "season": "summer to autumn",
+    "note": "Founded in 1981 by four wineries as New York’s first wine-touring venture; most vineyards sit on shale hillsides along the lake’s west side."
+   },
+   {
+    "label": "Watch birds at the Cornell Lab of Ornithology",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "The Lab’s visitors’ center and observation areas are open to the public, with bird-sound displays and a surround-sound theater."
+   },
+   {
+    "label": "See Devonian fossils at the Museum of the Earth",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Opened in 2003 by the Paleontological Research Institution, founded in Ithaca in 1932; the region’s shale is rich in fossils north of town."
+   },
+   {
+    "label": "Go to the GrassRoots Festival in Trumansburg",
+    "kind": "seasonal",
+    "season": "July",
+    "note": "Music and dance festival hosted by Donna the Buffalo on the second-to-last weekend of July, with more than 60 acts."
+   }
+  ]
  },
  "experience": {
-  "feel": "Ithaca feels like eleven glacial fingers holding warmth — deep Finger Lakes that keep shores frost-free weeks longer than the plateau above, south-facing slopes catching afternoon sun, and a university town where waterfalls, gorges, and cool-climate Riesling coexist at a latitude that should be too cold for wine.",
+  "feel": "Damp, green and four-season: July afternoons near 28 °C on the valley floor, January nights near −8 °C, mostly cloudy winters, and creeks falling through gorges a short walk from downtown.",
   "seasons": {
-   "winter": "Gray but lake-moderated — afternoons near freezing, nights near −6°C, and gorge-country cloud cover that makes the plateau above feel like a different season entirely.",
-   "spring": "Late bloom and waterfall season — Cayuga warming slowly, gorges running full, and the first wine-trail weekends when afternoons climb into the low teens.",
-   "summer": "Warm lake days — highs near 26°C, cool evenings, long afternoons on the water, and the Finger Lakes viticulture scene at its most accessible.",
-   "autumn": "The wine-country payoff — Riesling harvest on sun-warmed slopes, hardwood color above the lakes, and a crisp return to single-digit afternoons by November."
+   "winter": "Afternoons near 3 °C and nights near −6 °C, colder in January, under mostly cloudy skies. Snow lies on the ground on about 80 days a year, and the Cornell station averages about 160 cm of snowfall; residents call the mix of rain, wind and snow that hits in late autumn and early spring “ithacation”.",
+   "spring": "Afternoons climb from about 8 °C in March to 22 °C in May and nights from −4 °C to 8 °C. Snowmelt and rain fill the gorges, and the same mix can jam ice and flood the creeks. The county’s average last frost is about 14 May.",
+   "summer": "Warm and humid, with afternoons near 27–28 °C, nights near 15 °C and frequent afternoon thunderstorms. Swimming opens below Lower Falls in Treman and at Buttermilk Falls, and boats head out from Allan H. Treman State Marine Park at the lake’s south end.",
+   "autumn": "Afternoons ease from about 24 °C in September to 10 °C in November, nights from 11 °C to near 0 °C. September is the wettest month, at about 90 mm, and the first frost comes around the start of October; the city holds an apple festival in the fall."
   },
-  "travelerFit": "Visitors come for waterfall gorges, Finger Lakes wine trails, Cornell culture, and fall color above deep glacial lakes.",
-  "residentFit": "It rewards academics, winemakers, and cool-climate gardeners who want cultural depth and four real seasons — if they accept gray winters and housing pressure.",
-  "texture": "Elegant cold-climate wine country with university services — the main things to weigh are gorge-country cloud cover, student-market housing competition, and lake ice decline shifting bloom timing."
+  "travelerFit": "Visitors come for the gorge trails and waterfalls at Taughannock, Treman and Buttermilk Falls, the Cayuga Lake wineries, Cornell’s museums and Lab of Ornithology, and the Saturday farmers market at Steamboat Landing.",
+  "residentFit": "It suits university staff and researchers, people who would rather walk or ride the bus than drive, and gardeners content with a mid-May to early-October frost-free season, if they accept cloudy winters and a rental market shared with students.",
+  "texture": "The gorges that make Ithaca beautiful also shape its risks: creeks rise fast in thaws and summer storms, snow and ice close most gorge trails each winter, and storm sewers can back up behind the floodwalls. The 2016 drought brought the city’s reservoir within a month of running dry."
  },
  "profile": {
   "citations": [
    {
-    "label": "Cornell NRCC — Ithaca Cornell",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Validation status: reviewed exception, awaiting a reviewed station mapping; grid cell at an elevation of 115 m.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Cornell Extension viticulture",
-    "kind": "academic"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Ithaca Cornell Univ (USC00304174)",
+    "kind": "noaa",
+    "note": "Snowfall normal 62.9 in (about 160 cm); median freeze-free season 145 days, last freeze 11 May, first freeze 3 October; station at an elevation of 292.6 m.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00304174&format=csv&includeStationLocation=1"
    },
    {
-    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Ithaca Cornell Univ (USC00304174)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "note": "January mean high 31.0 °F and low 14.6 °F (about −0.6 °C and −9.7 °C); July mean high 79.9 °F (about 26.6 °C).",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00304174&format=json"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Syracuse Hancock Intl AP (USW00014771)",
+    "kind": "noaa",
+    "note": "Snowfall normal 127.8 in (about 325 cm).",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00014771&format=json"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New York",
+    "kind": "usda",
+    "note": "Ithaca and the Cayuga Lake valley shaded 6a; uplands to the east 5b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NY300_HS.png"
+   },
+   {
+    "label": "USGS — Flood-Inundation Maps for Four Stream Reaches, Ithaca",
+    "kind": "usgs",
+    "note": "Flood causes, floodwalls and storm-sewer backflow on Fall, Cascadilla and Sixmile Creeks and Cayuga Inlet.",
+    "url": "https://www.usgs.gov/centers/new-york-water-science-center/science/flood-inundation-maps-four-stream-reaches-ithaca"
+   },
+   {
+    "label": "EPA — What Climate Change Means for New York (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/production/files/2016-09/documents/climate-change-ny.pdf"
+   },
+   {
+    "label": "NWS Binghamton — 24 July 2023 microburst, Enfield to Ithaca",
+    "kind": "noaa",
+    "note": "Straight-line winds to 100 mph (about 160 km/h).",
+    "url": "https://www.weather.gov/bgm/pastSevereJuly242023"
+   },
+   {
+    "label": "NWS Binghamton — Canadian wildfire smoke, 5–7 June 2023",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/bgm/pastNonPrecipJune05072023"
+   },
+   {
+    "label": "Wikipedia — Ithaca, New York",
+    "kind": "other",
+    "note": "History, geography, climate summary and transport.",
+    "url": "https://en.wikipedia.org/wiki/Ithaca,_New_York"
+   },
+   {
+    "label": "Wikipedia — Cayuga Lake",
+    "kind": "other",
+    "note": "Length 61.4 km in the infobox, maximum depth 133 m, surface at an elevation of about 116 m.",
+    "url": "https://en.wikipedia.org/wiki/Cayuga_Lake"
+   },
+   {
+    "label": "Wikipedia — Cayuga Lake AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cayuga_Lake_AVA"
+   },
+   {
+    "label": "Wikipedia — 2016 New York drought",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2016_New_York_drought"
+   },
+   {
+    "label": "Wikipedia — Cayuga Heights, New York",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cayuga_Heights,_New_York"
+   },
+   {
+    "label": "Wikipedia — Lansing (village), New York",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lansing_(village),_New_York"
+   },
+   {
+    "label": "Wikipedia — Trumansburg, New York",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Trumansburg,_New_York"
+   },
+   {
+    "label": "Wikipedia — Taughannock Falls State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Taughannock_Falls_State_Park"
+   },
+   {
+    "label": "Wikipedia — Robert H. Treman State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Robert_H._Treman_State_Park"
+   },
+   {
+    "label": "Wikipedia — Buttermilk Falls State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Buttermilk_Falls_State_Park"
+   },
+   {
+    "label": "Wikipedia — Finger Lakes",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Finger_Lakes"
+   },
+   {
+    "label": "Wikipedia — Cornell University",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cornell_University"
+   },
+   {
+    "label": "Wikipedia — Ezra Cornell",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ezra_Cornell"
+   },
+   {
+    "label": "Wikipedia — Wharton Studio",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wharton_Studio"
+   },
+   {
+    "label": "Wikipedia — Moosewood Restaurant",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Moosewood_Restaurant"
+   },
+   {
+    "label": "Wikipedia — Ithaca Hours",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ithaca_Hours"
+   },
+   {
+    "label": "Wikipedia — Ithaca Gun Company",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ithaca_Gun_Company"
+   },
+   {
+    "label": "Wikipedia — Konstantin Frank",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Konstantin_Frank"
+   },
+   {
+    "label": "Wikipedia — Finger Lakes GrassRoots Festival of Music and Dance",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Finger_Lakes_GrassRoots_Festival_of_Music_and_Dance"
+   },
+   {
+    "label": "NY State Parks — Allan H. Treman State Marine Park",
+    "kind": "other",
+    "url": "https://parks.ny.gov/parks/35/details.aspx"
+   },
+   {
+    "label": "Cornell Cooperative Extension Tompkins — vegetable planting dates Q&A",
+    "kind": "other",
+    "url": "https://ccetompkins.org/gardening/home-gardening/publications/veggie-planting-dates-q-a"
+   },
+   {
+    "label": "Cornell Finger Lakes Grape Program — 2022 crop update (winter bud injury)",
+    "kind": "academic",
+    "url": "https://nygpadmin.cce.cornell.edu/pdf/newsletter_update/pdf657_pdf.pdf"
+   },
+   {
+    "label": "Tompkins County Whole Health — air quality alerts, June 2023",
+    "kind": "other",
+    "url": "https://tompkinscountyny.gov/node/3828"
+   },
+   {
+    "label": "Tompkins County Whole Health — air quality very unhealthy, July 2026",
+    "kind": "other",
+    "url": "https://www.tompkinscountyny.gov/All-Departments/Whole-Health/Whole-Health-Press-Room/2026-07-July/Air-Quality-Increases-to-very-unhealthy"
+   },
+   {
+    "label": "Ithaca Trails — Cascadilla Gorge Trail",
+    "kind": "other",
+    "url": "https://ithacatrails.org/experience/cascadilla-gorge-trail/"
+   },
+   {
+    "label": "Finger Lakes 1 — Cascadilla Gorge Trail closes for winter (2024)",
+    "kind": "other",
+    "url": "https://fingerlakes1.com/2024/11/27/cascadilla-gorge-trail-closes-for-winter"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Lordstown",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//L/LORDSTOWN.html"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Volusia",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/V/VOLUSIA.html"
+   },
+   {
+    "label": "Wikimedia Commons — Fall Reflection in Beebe Lake (Ithaca, New York), CC BY 2.0",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Fall_Reflection_in_Beebe_Lake_(Ithaca,_New_York)_(4015202262).jpg"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Climate figures are a Daymet V4 R1 1 km grid estimate for 1996–2025; the record is a reviewed exception awaiting a station mapping, with moderate confidence. The grid cell lies on the valley floor; the Cornell station, about 4.4 km east and some 175 m above the lake, runs about 1.5–2 °C cooler, so the valley figures should not be read for the hills. On the grid’s figures the class is Dfa, just over the 22 °C line for July; the hill station’s normals give Dfb. Snowfall comes from NOAA station normals. The longer frost-free season in the valley comes from comparing a grid with a station over different periods, not from a measurement of the lake’s effect; the pH range is an editor’s estimate, and risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Longer growing season; increased heavy rainfall; lake-effect snow evolves.",
-   "outlook2100": "Grape varieties shift; Riesling may yield to warmer analogs.",
+   "outlook2050": "EPA expects heavy downpours in New York to keep becoming more frequent, with precipitation rising mainly in winter and spring while warmer temperatures dry soils in summer and autumn. For Ithaca that points to more thaw-and-rain floods on its creeks and more dry summers like 2016. No downscaled projection for Ithaca is used here.",
+   "outlook2100": "EPA expects warmer winters to bring more rain and less snow to upstate New York, and longer frost-free seasons that help some crops while hotter summers cut corn yields and milk output. How the Finger Lakes vineyards and the lake’s heat storage will respond is not known from the sources consulted.",
    "keyShifts": [
     {
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "Precipitation from extremely heavy storms in the Northeast rose 70% from 1958 (EPA)."
+    },
+    {
+     "variable": "Summer and autumn drought",
+     "direction": "up",
+     "note": "EPA expects earlier snowmelt and more evaporation to dry soils in summer and autumn."
+    },
+    {
+     "variable": "Snow cover",
+     "direction": "down",
+     "note": "EPA: warmer winters may bring more rain and less snow to upstate New York."
+    },
+    {
      "variable": "Growing season",
-     "direction": "up"
+     "direction": "up",
+     "note": "EPA expects longer frost-free growing seasons across the state."
     },
     {
-     "variable": "Heavy rain",
-     "direction": "up"
-    },
-    {
-     "variable": "Lake ice",
-     "direction": "down"
+     "variable": "Recent temperatures",
+     "direction": "mixed",
+     "note": "The grid record for 1996–2025 differs little from 1991–2020: summer highs 0.1 °C lower, January lows 0.3 °C higher."
     }
    ],
-   "resilienceNote": "Climate warming is a mixed bag for the wine economy."
+   "resilienceNote": "In the editor’s reading, the deep lake and the low valley should keep buffering frost and deep cold better than the surrounding plateau, but they offer no protection from the creek floods, gorge hazards, drought and smoke that the sources show are the more pressing risks."
   },
   "deepSections": [
    {
-    "id": "ithaca-finger-lakes-fetch",
-    "title": "Deep glacial lakes as north–south thermal batteries",
+    "id": "ithaca-deep-lake",
+    "title": "A deep lake at the head of the valley",
     "paragraphs": [
-     "Cayuga and neighboring lakes store summer heat into autumn and blunt midwinter cold near shore — lengthening frost-free periods relative to the upland plateau only kilometres away. Fetch length along the lake axis organizes local wind fields and cloud streets during unstable outbreaks."
+     "Cayuga Lake fills a glacial trough about 61 km long. Its surface lies at an elevation of about 116 m and its deepest water reaches 133 m, so the floor is below sea level; the lake holds about 9.4 km³ and takes about 18 years to flush. Deep Finger Lakes carry summer warmth into early winter and winter cold into spring, which shields lakeside vines from spring frost at budbreak and early frost before harvest. Cornell has drawn cold water from the depths since 2000 to cool campus buildings.",
+     "Ithaca does not sit on that deep water but at the shallow south end, which often freezes in winter, on silt that filled the lake’s head. What reaches town from the lake is hard to separate from elevation and city warmth. The 1 km grid gives the valley floor about 167 frost-free days; the Cornell station on the hill east of town, about 175 m above the lake, has a median of 145 days between freezes in 1991–2020. The methods and periods differ, so the gap is a rough guide to what low ground gains, not a measure of the lake’s effect."
     ]
    },
    {
-    "id": "ithaca-slope-viticulture",
-    "title": "Slope aspect, drainage air, and Finger Lakes Riesling",
+    "id": "ithaca-gorges-floods",
+    "title": "Hanging valleys, gorges and floods on the flats",
     "paragraphs": [
-     "West- and southwest-facing slopes above the eastern lakeshores capture afternoon sun while cold air drains toward the lake — a combination that preserves acidity in aromatic whites. Seneca and Cayuga AVAs exploit these mesoscale geometries explicitly."
+     "Ice sheets deepened the Cayuga valley across the grain of older streams and left their side valleys hanging. In the twenty or thirty thousand years since, Fall, Cascadilla and Six Mile Creeks, Buttermilk Creek and Enfield Creek have cut back through flat-lying Devonian shale and sandstone in narrow gorges and waterfalls. Buttermilk Creek falls about 180 m along its gorge trail, and near Lucifer Falls Enfield Creek abandoned its old, drift-filled bed and carved a new, steep-walled course.",
+     "The creeks end on a developed floodplain, which USGS says floods every year: snowmelt and rain in winter and spring, ice jams in slow thaws, flash floods from summer thunderstorms. Storm sewers drain to the creeks below the tops of the banks and have no backflow covers, so creek water can run back through them and out of manholes behind the banks and floodwalls before the creeks overtop. A high Cayuga Lake slows the creeks further, and when USGS began new mapping the federal flood maps in force dated from 1981 and 1984."
     ]
    },
    {
-    "id": "ithaca-gorge-cloud",
-    "title": "Gorge microclimate and campus–upland gradients",
+    "id": "ithaca-vineyard-slopes",
+    "title": "Vineyard slopes and the limits of lake warmth",
     "paragraphs": [
-     "Ithaca’s incised gorges create shaded microclimates with shorter effective growing seasons in cove bottoms versus ridgetops. Hikers notice temperature and humidity shifts within hundreds of steps — the same relief that challenges winter road maintenance also diversifies wildflower phenology."
+     "The Cayuga Lake appellation, approved on 24 March 1988 as the nation’s 100th, runs north from Ithaca along both shores. Most of its vineyards stand on shale hillsides on the west side, where steep slopes let cold air slide off instead of pooling and the lake damps frost. Growers plant Riesling, Chardonnay, Cabernet Franc and Pinot noir alongside hardy hybrids, including the Cayuga grape bred by Cornell researchers. Vinifera took hold in the Finger Lakes only after Konstantin Frank, who came to work at the state agricultural experiment station at Geneva in 1951, grafted it onto hardy rootstock and proved it by opening Vinifera Wine Cellars in Hammondsport in 1962.",
+     "The lake moderates cold but cannot stop it. On a couple of nights in mid-January 2022 temperatures fell below −23 °C in parts of the Finger Lakes. Cornell’s grape program found that bud injury varied greatly by location and variety, reaching half or more at some sites, and Gewürztraminer was among the varieties hit hardest. Site choice, not just nearness to the lake, decides which varieties survive."
     ]
    }
   ]
  },
  "history": {
-  "why": "Cayuga Lake is a long heat reservoir in a steep glacial trough: autumn stays open, spring comes late, and gorges cut into the plateau dump cold air and waterfalls into town. The largest Finger Lakes are some 60 km long and more than 100 m deep — enough thermal mass to keep shores frost-free weeks longer than the plateau above. Cornell's hill is a different climate from the inlet. Slopes oriented to winter sun add warmth the uplands do not get. The lakes are doing the work, not the latitude alone.",
+  "why": "Ithaca sits where three creeks finish falling. Ice deepened the Cayuga trough and left side valleys hanging high on the plateau; since the glaciers melted, Fall, Cascadilla and Six Mile Creeks have cut gorges back through shale and sandstone to reach the silt flats at the lake’s head. Cayuga Lake, 133 m deep, carries summer warmth into autumn and winter cold into spring. The valley floor has a longer frost-free season than the hills: the Cornell station east of town counts fewer freeze-free days than the grid gives downtown. The same gorges that frame the town pour snowmelt and storm water onto the flats.",
   "seasons": {
-   "summer": "Warm, green, and thundery — afternoons near 27°C, nights near 15°C, and humid air that makes the gorges the best place in town. Waterfalls thin to lace by August, swimming opens at the state-park pools below the falls, and storms build over the hills most weeks. Cayuga Lake keeps the shore a degree or two cooler than the plateau, and the farmers' market on the inlet runs at full tilt."
+   "summer": "Warm and humid, with afternoons near 27–28 °C, nights near 15 °C and frequent afternoon thunderstorms. Swimming opens below Lower Falls in Treman and at Buttermilk Falls, and boats head out from Allan H. Treman State Marine Park at the lake’s south end. Dry summers can still the falls: in July 2016 Taughannock Creek ran so low that hikers were allowed to walk its bed."
   },
   "history": [
-   "In September 1779, an American army under General John Sullivan marched through the Finger Lakes on George Washington's orders to destroy the towns of the Haudenosaunee nations allied with Britain. At the south end of Cayuga Lake the soldiers burned Coreorgonel, a village where Cayuga families had taken in refugee Tutelo and Saponi people from the south, along with its orchards and cornfields. The campaign broke the Cayuga hold on their homeland. After the war New York surveyed the region into lots for veterans, and a clerk in the surveyor general's office, Robert Harpur, is credited with sprinkling it with classical names — Ovid, Ulysses, Homer, Hector — while the surveyor general himself, Simeon De Witt, named Ithaca, so the frontier still reads like a Greek atlas.",
-   "Ithaca grew as a lake port at the foot of steep hills, shipping salt, gypsum and timber north by boat toward the Erie Canal. In 1865 Ezra Cornell, who had made his fortune building telegraph lines that became Western Union, joined with the scholar Andrew Dickson White to found a university on the hill above town, with the declared aim of offering instruction to any person in any study. Cornell admitted women from its early years and taught engineering and agriculture alongside the classics. In the 1910s the town briefly became a film capital: the Wharton brothers shot silent serials such as The Exploits of Elaine on location in Ithaca's gorges, parks and lake shore.",
-   "The twentieth century gave Ithaca its reputation as an outpost of independent thought. Vladimir Nabokov wrote much of Lolita while teaching at Cornell, Carl Sagan made the university his home, and the Moosewood Restaurant, founded as a collective in 1973, turned vegetarian cooking into a national bestseller. In 1991 the town even printed its own local currency, Ithaca Hours. The bumper-sticker slogan Ithaca Is Gorges points at the landscape that underlies all of it: more than a hundred waterfalls within a short drive, carved by streams falling off the plateau into a lake that glaciers dug so deep its floor lies below sea level."
+   "Before the Revolution the south end of Cayuga Lake was Cayuga country, the Gayogo̱hó꞉nǫʼ, one of the founding nations of the Haudenosaunee. In 1753 Tutelo people, driven north from Virginia and North Carolina and taken into the League under the Cayuga, settled at Coreorgonel just south of the present city. In 1779 the Sullivan Expedition destroyed more than forty Haudenosaunee villages and their stored crops, Coreorgonel among them. By the Treaty of Canandaigua in 1794 the Cayuga ceded their claim to what is now Tompkins County for a reservation at the north end of the lake.",
+   "The land was surveyed into the Central New York Military Tract to pay Revolutionary War veterans. Surveyor General Simeon De Witt, or his clerk Robert Harpur, named the settlement after Ulysses’ island home, in keeping with neighboring place names such as Ulysses, Ovid and Aurelius. Ithaca grew as a lake port, shipping salt and Cayuga gypsum; the first steamboat on the lake was launched in 1820, the village was incorporated in 1821, and a horse-drawn railroad to Owego linked the Erie Canal trade with the Susquehanna from 1834.",
+   "On 27 April 1865 Ezra Cornell and Andrew Dickson White founded Cornell University on the hill above town, under the motto “I would found an institution where any person can find instruction in any study.” From 1914 to 1919 the Wharton brothers ran a film studio on the lakeshore where Stewart Park is now. Later decades brought the Moosewood Restaurant, opened as a collective in 1973, and Ithaca HOURS, a local currency that circulated from 1991 into the 2010s."
   ],
   "deepTitle": "Gorges and gown",
   "deep": [
-   "The Sullivan campaign destroyed some forty Haudenosaunee towns and thousands of acres of crops in a single season, and the Seneca and Cayuga called Washington Town Destroyer for generations afterward. The Cayuga Nation lost almost all of its land in later dealings with New York State, and its people scattered to Seneca and Six Nations communities. A small Cayuga land base has since been bought back near the north end of the lake, and the nation's claims are still being argued.",
-   "Ezra Cornell was a self-taught carpenter and mechanic who got into the telegraph business by designing a trenching plough for buried wire — it failed, so he strung wire on poles instead and made a fortune. His campus on East Hill sits above deep gorges cut by Fall Creek and Cascadilla Creek, and students have been crossing them on footbridges, and occasionally falling into them, ever since. The university's chimes have rung across the valley since 1868, from McGraw Tower since 1891.",
-   "The Wharton studio operated from 1914 to about 1919 in what is now Stewart Park on the lake shore, and the gorges gave its cliffhanger serials their cliffs. Stars rode horses along the lake, staged rescues in the creeks and tumbled over waterfalls; the industry eventually left for the reliable sun of southern California, taking with it the cloudy Finger Lakes' brief claim to be Hollywood.",
-   "Taughannock Falls, just north of town, drops about 65 m in a single plunge — taller than Niagara — and Cayuga Lake itself is more than 130 m deep, its bottom below sea level. That deep water stores summer heat and releases it in autumn, which is why vineyards and orchards line the lake slopes and why the shore can stay frost-free weeks longer than the plateau above. The Cayuga Lake Wine Trail, founded in 1983, is often described as the oldest in the United States."
+   "The Cayuga call themselves Gayogo̱hó꞉nǫʼ, often translated as People of the Great Swamp. Today Cayuga descendants belong to several recognized communities. The Cayuga Nation of New York still points to the 1794 Treaty of Canandaigua, which promised a reservation of about 260 km² at the north end of the lake, as evidence of its sovereignty.",
+   "Ezra Cornell came to Ithaca as a mill mechanic and overhauled Jeremiah Beebe’s mills on Fall Creek, where he built the stone dam that formed Beebe Lake; he later made his fortune as an associate of Samuel Morse in the telegraph. For F.O.J. Smith’s first attempt to bury telegraph lines he devised a plow that dug a ditch about 76 cm deep and laid wire in lead pipe, failed because moisture and poor insulation weakened the current; stringing wire on poles worked, and Cornell used glass insulators at the poles to stop lines shorting out. The campus he founded is bounded by the Fall Creek and Cascadilla gorges, and trolley bridges across Fall Creek later opened Cayuga Heights.",
+   "Theodore Wharton first filmed in Ithaca in 1912, shooting a Cornell–Penn football game, and returned in 1913 with Essanay stars including Francis X. Bushman. With his brother Leopold he set up a studio on the lakeshore, shooting serials in the campus gorges and at natural sites around town. By late 1919 the brothers were in financial trouble and the industry had settled in southern California; in 1929 hundreds of their nitrate reels burned in a storage shed.",
+   "Industry also used the falling water. The Ithaca Gun Company, founded in 1883, built its factory in the Fall Creek neighborhood, on a slope later called Gun Hill, where a nearby waterfall powered the plant, and test-fired its shotguns so the shot fell into the gorge at the base of Ithaca Falls. Lead built up in the soil around the factory and gorge until a Superfund cleanup in 2002–2004; the factory has been dismantled, but its smokestack still stands."
   ]
  },
  "hero": {
   "file": "Fall Reflection in Beebe Lake (Ithaca, New York) (4015202262).jpg",
-  "alt": "Autumn trees reflected in Beebe Lake on the Cornell campus in Ithaca, New York"
+  "alt": "Trees in early fall color reflected in Beebe Lake, Ithaca, New York"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons near 28 °C, January nights near −8 °C, about 860 mm a year, snow on the ground about 80 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "warmestMonthHighC 28.5; coldestMonthLowC −8; precipMm 858.5; snowpackDays 80.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 3 °C, nights near −6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 2.6, meanLowC −6.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Afternoons 8 °C in March to 22 °C in May; nights −4 °C to 8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 7.6, May 21.5; lowC Mar −3.6, May 8.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 27–28 °C, nights near 15 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 27.4, meanLowC 15",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Afternoons 24 °C in September to 10 °C in November; nights 11 °C to near 0 °C; September wettest at about 90 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 23.8, Nov 9.9; lowC Sep 11.3, Nov 0.2; precip Sep 89.7 (max)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Precipitation about 47–90 mm in every month",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly precipMm 47.2 to 89.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About one day a year above 35 °C; six or seven nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 0.9; nightsAbove20C 6.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −21 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC is −21.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Grid gives the valley about 167 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frostFreeDays is 167 days",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Summer highs 0.1 °C lower, January lows 0.3 °C higher than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC −0.1; janLowDeltaC 0.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfa: July mean 22.3 °C ≥ 22, January mean −3.5 °C < −3, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul high 28.5, low 16.1; Jan high 1.1, low −8; every month ≥ 47 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Cornell station 4.4 km east at about 293 m; January nights near −10 °C, July afternoons near 27 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00304174&format=json",
+    "quote": "ITHACA CORNELL UNIV 42.4492 −76.4492 292.6; Jan TMIN 14.6 °F; Jul TMAX 79.9 °F",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "About 145 freeze-free days; snowfall about 160 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00304174&format=csv&includeStationLocation=1",
+    "quote": "ANN-TMIN-PRBGSL-T32FP50 145.0; ANN-SNOW-NORMAL 62.9; last 05/11, first 10/03",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Syracuse Hancock about 325 cm of snowfall a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00014771&format=json",
+    "quote": "SYRACUSE HANCOCK INTL AP, ANN-SNOW-NORMAL 127.8",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "About 73 km north-northeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse,_New_York",
+    "quote": "Coordinates 43.0469 −76.1444: 73 km at 23° from the place",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA map: Ithaca 6a, lake strip 6b, uplands east 5b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NY300_HS.png",
+    "quote": "Map: Ithaca dot in 6a (−23.3 to −20.6 °C); blue 5b east in Tompkins and Cortland",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Ithaca, population 32,108 (2020); village 1821, city 1888",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "With a population of 32,108 as of the 2020 census … incorporated as a city in 1888",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Published elevation 404 ft (123 m); stored 125 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "Elevation 404 ft (123 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Founded on silt flats; East, West and South Hills",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "land that formed … when silt filled the southern end of the lake … East Hill, West Hill, and South Hill",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Northern temperate broadleaf forest; maple, black walnut, birch, oak; white pine, Norway spruce, eastern hemlock",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "northern temperate broadleaf forest … maple, sycamore, black walnut, birch, and oak; coniferous trees include white pine",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Hanging valleys, gorges through Devonian shale and sandstone",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "These ice sheets gouged the land crosswise to preexisting streams, producing hanging valleys … predominantly Devonian shale and sandstone",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Fall, Cascadilla and Sixmile Creeks flow west from hanging valleys through gorges and over waterfalls",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/centers/new-york-water-science-center/science/flood-inundation-maps-four-stream-reaches-ithaca",
+    "quote": "All lateral tributaries flow from hanging valleys, through narrow gorges, and over waterfalls … westward-flowing tributaries",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Cornell campus bounded by Fall and Cascadilla Creeks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "The Cornell campus is loosely bounded to the north and south by Fall and Cascadilla Creeks",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Cloudy winters, light-to-moderate snows",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "Winter is typically characterized by freezing temperatures, cloudy skies and light-to-moderate snows",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Cayuga Lake 61.4 km long, 133 m deep, 9.4 km³, residence 18.2 years, surface 116.4 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cayuga_Lake",
+    "quote": "Max. length 61.4 km … Max. depth 133 m … 9.4 km3 … Residence time 18.2 years … 116.4 m",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Lake floor below sea level",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Finger_Lakes",
+    "quote": "Cayuga and Seneca Lakes … 133 and 188 m, respectively, with bottoms well below sea level",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Lakes retain summer warmth into winter and winter cold into spring",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Finger_Lakes",
+    "quote": "the region retains residual summer warmth in the winter and winter's cold in the spring",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Steep hillsides prevent cold air from settling",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cayuga_Lake_AVA",
+    "quote": "The steep hillsides and the lake together form a unique micro-climate … preventing cold air from settling and producing frost",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "South end often freezes; Cornell lake source cooling since 2000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cayuga_Lake",
+    "quote": "The southern end is also shallow and often freezes during the winter … operated by Cornell University and began operation in 2000",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Lake regulated at Mud Lock and drawn down before winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cayuga_Lake",
+    "quote": "The water level is regulated by the Mud Lock … The lake is drawn down as winter approaches",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "AVA established 24 March 1988 as nation’s 100th; shale hillsides on west side; Cayuga grape by Cornell",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cayuga_Lake_AVA",
+    "quote": "established as the nation's 100th … on March 24, 1988 … shale soils on hillsides along the lake's western side",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Konstantin Frank at Geneva 1951; Vinifera Wine Cellars 1962",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cayuga_Lake_AVA",
+    "quote": "came to work for the Cornell University Geneva Experiment Station in 1951 … opening Vinifera Wine Cellars in Hammondsport",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Cayuga Lake Wine Trail 1981, four wineries, first in New York",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cayuga_Lake_AVA",
+    "quote": "In 1981, four wineries in the region created the Cayuga Lake Wine Trail, the first enotourism venture in New York state",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Finger Lakes varieties include Chardonnay, Riesling, Cabernet Franc, Vidal blanc, Seyval blanc",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Finger_Lakes",
+    "quote": "The main grape varieties grown are Chardonnay, Riesling, Gewürztraminer, Pinot noir, Cabernet Franc, Vidal blanc, Seyval blanc",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Average last frost 14 May, first fall frost 1 October; frosts often late in May",
+    "verdict": "supported",
+    "sourceUrl": "https://ccetompkins.org/gardening/home-gardening/publications/veggie-planting-dates-q-a",
+    "quote": "our average last spring frost is May 14, so we quite often have frosts late in May",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "January 2022: below −10 °F in parts of the Finger Lakes; injury up to 50% or more; Gewürztraminer near 50%",
+    "verdict": "supported",
+    "sourceUrl": "https://nygpadmin.cce.cornell.edu/pdf/newsletter_update/pdf657_pdf.pdf",
+    "quote": "in some locations bud injury is up to 50% or more",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Lordstown moderately deep, well drained, till from siltstone and sandstone; Mardin and Volusia associated",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs//L/LORDSTOWN.html",
+    "quote": "moderately deep, well drained soils formed in till and cryoturbated material derived from siltstone and sandstone",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Volusia very deep, somewhat poorly drained",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/V/VOLUSIA.html",
+    "quote": "very deep, somewhat poorly drained soils formed in loamy till",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Annual flooding: snowmelt and rain, ice jams, summer flash floods; sewers and lake level compound",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/centers/new-york-water-science-center/science/flood-inundation-maps-four-stream-reaches-ithaca",
+    "quote": "Flooding in the City is an annual problem … compounded by two factors: the storm-sewer system in the City and the elevation of Cayuga Lake",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Flood maps dated 1981 and 1984; sewers lack backflow covers",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/centers/new-york-water-science-center/science/flood-inundation-maps-four-stream-reaches-ithaca",
+    "quote": "these maps are dated (FEMA, 1981; 1984) … storm sewers do not have backflow covers",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "2016: Finger Lakes in D3; Taughannock bed walkable; reservoir within a month of running dry",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2016_New_York_drought",
+    "quote": "the Ithaca water supply reservoir was critically low, within a month of running dry",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Heavy storms +70% since 1958; more winter–spring rain; drier summer–fall soils; less snow; longer frost-free seasons; corn and milk",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/production/files/2016-09/documents/climate-change-ny.pdf",
+    "quote": "precipitation from extremely heavy storms has increased 70 percent since 1958",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Station record 39 °C on 9 July 1936; −32 °C on 2 February 1961",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "from −25 °F (−32 °C) as recently as February 2, 1961, up to 103 °F (39 °C) on July 9, 1936",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "AQI above 301 in Tompkins County on 7 June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://tompkinscountyny.gov/node/3828",
+    "quote": "the AQI had climbed past 301 as of 9:00 AM",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Very Unhealthy alert, July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.tompkinscountyny.gov/All-Departments/Whole-Health/Whole-Health-Press-Room/2026-07-July/Air-Quality-Increases-to-very-unhealthy",
+    "quote": "Health Alert Update: Air Quality for Tompkins at Very Unhealthy Levels",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Quebec smoke over central New York, June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/bgm/pastNonPrecipJune05072023",
+    "quote": "The smoke was from fires in Quebec, Canada",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Microburst 24 July 2023, 100 mph (about 160 km/h), Enfield to 2 NW Ithaca, two barns destroyed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/bgm/pastSevereJuly242023",
+    "quote": "Peak Wind: 100 mph estimated … End Location: 2 NW Ithaca … destroyed two barns, uprooted trees",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Most Treman trails closed in winter for snow and ice",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Robert_H._Treman_State_Park",
+    "quote": "Because of dangerous conditions created by snow and ice, most of the park's trails are inaccessible in the winter",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Cascadilla Gorge Trail closes for winter; Fall Creek gorge section unstable and closed",
+    "verdict": "supported",
+    "sourceUrl": "https://ithacatrails.org/experience/cascadilla-gorge-trail/",
+    "quote": "the section of trail in Fall Creek Gorge west of the suspension bridge to Chi Psi is unstable and closed",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Taughannock 66 m, 10 m taller than Niagara; Gorge Trail 1.21 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taughannock_Falls_State_Park",
+    "quote": "making it 33 feet (10 m) taller than Niagara Falls … The 0.75-mile-long (1.21 km) Gorge Trail",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Taughannock about 14 km northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taughannock_Falls_State_Park",
+    "quote": "42.545; −76.606: 14 km at 323° from the place",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Treman: 12 waterfalls, 7.2 km round trip, Lucifer Falls 35 m, swimming at Lower Falls",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Robert_H._Treman_State_Park",
+    "quote": "It has 12 waterfalls along a 4.5-mile (7.2 km) round-trip hike … Lucifer Falls, a 115-foot-tall (35 m)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Lucifer Falls: creek left drift-filled interglacial bed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Robert_H._Treman_State_Park",
+    "quote": "the current streambed completely deviates from its now drift-filled interglacial streambed",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Buttermilk: 10 waterfalls, drop about 180 m, 2.4 km loop, beach; about 5 km south-southwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Buttermilk_Falls_State_Park",
+    "quote": "10 waterfalls … dropping about 600 feet (180 m) … a loop of about 1.5 miles (2.4 km); 42.40 −76.53: 5.4 km at 205°",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Farmers Market cooperative, Saturdays since 1973, Steamboat Landing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "The Ithaca Farmers Market, a cooperative, first opened for business on Saturdays in 1973. It is located at Steamboat Landing",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Lab of Ornithology visitors’ center, surround-sound theater",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "The Lab's Visitors' Center and observation areas are open to the public. Displays include a surround-sound theater",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Museum of the Earth 2003, PRI founded 1932; fossil-rich north of Ithaca",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "created in 2003 by the Paleontological Research Institution (PRI). The PRI was founded in Ithaca in 1932",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "GrassRoots hosted by Donna the Buffalo, second-to-last weekend of July, more than 60 acts",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Finger_Lakes_GrassRoots_Festival_of_Music_and_Dance",
+    "quote": "annual festival held the second-to-last weekend of July in Trumansburg",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Cayuga Heights 4,114 (2020), north of Cornell, trolley bridges; 2.7 km NNE",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cayuga_Heights,_New_York",
+    "quote": "The population was 4,114 at the 2020 census … Two trolley bridges were built across the gorge",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Lansing 3,648 (2020), 1974, airport partly in village; 5 km NNE",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lansing_(village),_New_York",
+    "quote": "The population was 3,648 at the 2020 census … Ithaca Tompkins International Airport is located partially in the eastern part of the village",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Trumansburg 1,714 (2020); cascade powering grain mills; Moog 1961–1970; 17 km NW",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Trumansburg,_New_York",
+    "quote": "built around a cascade on the creek that provided power for grain mills … Between 1961 and 1970, Robert Moog",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Half an hour to any interstate; TCAT 34 routes; 17.5% walked in 2013; intercity buses; Collegetown",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "Ithaca lies at over a half-hour's drive from any interstate highway … TCAT operates 34 routes … 17.5 percent of commuters",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "“Ithacation” for mixed rain, wind and snow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "mixed precipitation (rain, wind, and snow), common in the late fall and early spring, is known tongue-in-cheek as ithacation",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Frequent afternoon thunderstorms",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "Summers usually bring sunshine, along with moderate heat and humidity, but also frequent afternoon thunderstorms",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Allan H. Treman State Marine Park at the south end of the lake",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.ny.gov/parks/35/details.aspx",
+    "quote": "The park is located at the south end of Cayuga Lake",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Apple Festival in the fall",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "The city and town also sponsor The Apple Festival in the fall",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Tutelo at Coreorgonel 1753–1779",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Finger_Lakes",
+    "quote": "in 1753, the Tutelo moved to the town of Coreorgonel at the south end of Cayuga Lake near present-day Ithaca",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Sullivan Expedition destroyed 40+ villages and Coreorgonel; Treaty of Canandaigua cession",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "destroying more than 40 villages and stored winter crops … It destroyed the Tutelo village of Coreorgonel",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "De Witt or clerk Harpur named Ithaca; salt, gypsum; Enterprise 1820; village 1821; Owego railroad 1834",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "in 1820, launched the first steamboat on Cayuga Lake … In 1821, the village was incorporated … In 1834, the Ithaca and Owego Railroad",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Cornell founded 27 April 1865; motto",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cornell_University",
+    "quote": "Cornell University was founded on April 27, 1865, by Ezra Cornell … and Andrew Dickson White",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Wharton studio 1914–1919 at Stewart Park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wharton_Studio",
+    "quote": "from 1914 to 1919 … on the shores of Cayuga Lake at the site of what is now Stewart Park",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Moosewood collective 1973; Ithaca HOURS 1991 into the 2010s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca_Hours",
+    "quote": "having operated from 1991 into the 2010s",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "People of the Great Swamp; several recognized communities",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cayuga_Lake",
+    "quote": "The Cayuga, whose name translates to “People of the Great Swamp” … part of several recognized communities",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Cayuga Nation points to Treaty of Canandaigua; about 64,000-acre (about 260 km²) reservation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "an approximately 64,000 acre reservation at the north end of Cayuga Lake",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Beebe mills, stone dam forming Beebe Lake; 76 cm ditch plow; glass insulators",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ezra_Cornell",
+    "quote": "a stone dam on Fall Creek (which formed Beebe Lake) … a 2 feet 6 inches (76 cm) ditch",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Wharton: 1912 Cornell–Penn game, 1913 Essanay with Bushman, 1929 nitrate fire",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wharton_Studio",
+    "quote": "Theodore filmed a Cornell-Penn college football game for Essanay … in 1929, when hundreds of their nitrate-based film reels spontaneously combusted",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Ithaca Gun 1883, waterfall power, shot into gorge, Superfund 2002–2004, smokestack",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "quote": "A major lead clean-up effort sponsored by the United States Superfund took place from 2002 to 2004 … its iconic smokestack remains standing",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file CC BY 2.0, titled Beebe Lake (Ithaca, New York)",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fall_Reflection_in_Beebe_Lake_(Ithaca,_New_York)_(4015202262).jpg",
+    "quote": "Fall Reflection in Beebe Lake (Ithaca, New York) … Creative Commons Attribution 2.0 Generic",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.biome",
+    "was": "with white pine and eastern hemlock in the gorges and on cooler slopes",
+    "now": "with white pine, Norway spruce and eastern hemlock among the conifers",
+    "why": "Wikipedia lists the conifers but says nothing about where in the landscape they grow."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "How much of downtown’s extra frost-free time comes from the lake, from its low elevation or from the city itself has not been measured.",
+    "now": "How much of the valley’s longer frost-free season comes from the lake, from its low elevation or from the city itself has not been measured.",
+    "why": "The sentence assumed a measured downtown gain that no source supports; reworded to the grid–station difference."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Upland till soils include Lordstown, moderately deep and well drained over siltstone and sandstone, deeper Mardin, moderately well drained, and somewhat poorly drained Volusia. The pH range is an editor’s estimate; one published Mardin profile reads slightly acid, at pH 6.3.",
+    "now": "Upland till soils include Lordstown, moderately deep and well drained over siltstone and sandstone, with associated Mardin soils, which have a dense fragipan, and very deep, somewhat poorly drained Volusia soils. The pH range is an editor’s estimate.",
+    "why": "Sources found disagree on Mardin depth and drainage; the Mardin pH 6.3 figure could not be confirmed."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "Cold-sensitive vinifera such as Syrah and Gewürztraminer",
+    "now": "Cold-sensitive vinifera such as Gewürztraminer",
+    "why": "Cornell grape program reports found Gewürztraminer bud damage near 50% in January 2022; no Syrah figure was found."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "cold nights in January 2022 killed about 15–30% of buds in many Riesling and Cabernet Franc blocks and closer to half in Syrah and Gewürztraminer",
+    "now": "bud injury varied greatly by site and variety, up to half or more in some places, with Gewürztraminer among the hardest hit",
+    "why": "The 15–30% Riesling/Cabernet Franc and Syrah figures were not found in Cornell grape program reports; the reachable snippets give below −10 °F (about −23 °C) and up to 50% or more injury."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Extension staff warn that rural gardens can still see Memorial Day frosts, while gardens downtown or near the lake gain about two weeks at each end.",
+    "now": "extension staff warn that frosts quite often come late in May",
+    "why": "CCE Tompkins says frosts often come late in May; the rural/downtown two-week contrast was not found."
+   },
+   {
+    "field": "place.risks.flood",
+    "was": "storm sewers that let creek water back up behind the floodwalls",
+    "now": "storm sewers, without backflow covers, that can let creek water out through manholes behind the banks and floodwalls",
+    "why": "USGS wording: water flows through the sewers and out manholes on the landward side of streambanks or floodwalls."
+   },
+   {
+    "field": "place.risks.storm",
+    "was": "from Enfield to about 2 km northwest of Ithaca",
+    "now": "from Enfield to about 3 km northwest of Ithaca",
+    "why": "NWS gives the end point as “2 NW Ithaca”, which is 2 miles (about 3 km), not 2 km."
+   },
+   {
+    "field": "place.risks.landslide",
+    "was": "Cascadilla Gorge closes for icy conditions, and part of the Fall Creek gorge trail has been closed as unstable",
+    "now": "the Cascadilla Gorge Trail closes for the winter, and part of the Fall Creek gorge trail has been closed as unstable",
+    "why": "Cornell and Ithaca Trails notices describe a seasonal winter closure of Cascadilla Gorge."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "half a zone colder than Ithaca’s 6a, and Cornell extension advises rural gardeners to wait longer before setting out tender plants.",
+    "now": "half a zone colder than Ithaca’s 6a: its coldest night of an average year runs about 2.8 °C lower.",
+    "why": "No extension advice for rural gardeners was found; replaced with the zone definition from the USDA map legend."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Collegetown, next to the Cornell campus, keeps adding high-rise apartments used mostly by students;",
+    "now": "Collegetown, next to the Cornell campus and frequented mostly by students, has a growing number of high-rise apartments;",
+    "why": "Wikipedia says Collegetown is frequented by students and has an increasing number of high-rises; it does not say who lives in them."
+   },
+   {
+    "field": "place.thingsToDo GrassRoots",
+    "was": "in the third week of July, with more than 60 acts.",
+    "now": "on the second-to-last weekend of July, with more than 60 acts.",
+    "why": "Sources describe the festival as held on the second-to-last weekend of July."
+   },
+   {
+    "field": "experience.texture",
+    "was": "ice and loose shale close gorge trails each winter",
+    "now": "snow and ice close most gorge trails each winter",
+    "why": "Sources give snow and ice as the reason for winter closures; loose shale is not cited."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "boats fill the state marine park at the lake’s south end",
+    "now": "boats head out from Allan H. Treman State Marine Park at the lake’s south end",
+    "why": "Named the park; “fill” was unsupported."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Downtown’s extra frost-free time is an extension rule of thumb, not a measurement",
+    "now": "The longer frost-free season in the valley comes from comparing a grid with a station over different periods",
+    "why": "The extension rule of thumb could not be found."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "Floodwalls and levees hold most high flows, but much of the land beside them lies below the top of the banks, and storm sewers without backflow covers can carry creek water out through manholes.",
+    "now": "Storm sewers drain to the creeks below the tops of the banks and have no backflow covers, so creek water can run back through them and out of manholes behind the banks and floodwalls before the creeks overtop.",
+    "why": "USGS describes the storm-sewer backflow but not floodwalls holding most flows or land lying below the banks."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "who joined Cornell’s Geneva station in 1951",
+    "now": "who came to work at the state agricultural experiment station at Geneva in 1951",
+    "why": "Name the institution as it was in 1951; Frank came to work there in 1951 (Wikipedia, Cayuga Lake AVA)."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "−23 °C or lower for several hours … about −26 °C … 15–30% of buds … Syrah, Sauvignon blanc",
+    "now": "below −23 °C in parts of the Finger Lakes; injury up to half or more at some sites, Gewürztraminer among the hardest hit",
+    "why": "Only the below −10 °F (−23 °C) reading and the up-to-50% injury, with Gewürztraminer near 50%, were found in Cornell grape program reports; the −26 °C and variety percentages were not."
+   },
+   {
+    "field": "history.why",
+    "was": "the county extension office reckons downtown gains about two frost-free weeks at each end of the season",
+    "now": "The valley floor has a longer frost-free season than the hills",
+    "why": "Extension statement not found; grid (167 days) and station (145 days) support the contrast."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "boats head out from the state marine park at the lake’s south end",
+    "now": "boats head out from Allan H. Treman State Marine Park at the lake’s south end",
+    "why": "Named the park, a state marina at the south end of Cayuga Lake."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Moosewood Restaurant, opened as a worker collective in 1973",
+    "now": "Moosewood Restaurant, opened as a collective in 1973",
+    "why": "Sources say “founded as a collective in 1973”."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "The Cayuga call themselves Gayogo̱hó꞉nǫʼ, often translated as People of the Great Swamp, for the marshes at the lake’s north end. After the land cessions their descendants scattered, and today they belong to several recognized communities.",
+    "now": "The Cayuga call themselves Gayogo̱hó꞉nǫʼ, often translated as People of the Great Swamp. Today Cayuga descendants belong to several recognized communities.",
+    "why": "The link to the north-end marshes and the scattering were unsourced."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "Ezra Cornell first worked in Ithaca rebuilding Jeremiah Beebe’s mills",
+    "now": "Ezra Cornell came to Ithaca as a mill mechanic and overhauled Jeremiah Beebe’s mills",
+    "why": "Wikipedia: his first Ithaca job was at Otis Eddy’s cotton mill on Cascadilla Creek."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "on Gun Hill beside Fall Creek",
+    "now": "in the Fall Creek neighborhood, on a slope later called Gun Hill",
+    "why": "Wikipedia places it in the Fall Creek neighborhood; “beside” the creek is not stated."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Autumn trees reflected in Beebe Lake on the Cornell campus in Ithaca, New York",
+    "now": "Trees in early fall color reflected in Beebe Lake, Ithaca, New York",
+    "why": "The Commons description says the colours were not yet full and does not mention the campus."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "opened his own vinifera winery in 1962",
+    "now": "proved it by opening Vinifera Wine Cellars in Hammondsport in 1962",
+    "why": "Named the winery and its place, as in Wikipedia’s Cayuga Lake AVA article."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Extension says downtown gains about two frost-free weeks at each end of the season",
+    "why": "Two searches of Cornell Cooperative Extension Tompkins pages found the 14 May / 1 October frost dates but no downtown or two-week statement."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "County extension says low ground gains about two frost-free weeks at each end",
+    "why": "Not found in CCE Tompkins pages after two searches."
+   }
+  ]
  }
 }

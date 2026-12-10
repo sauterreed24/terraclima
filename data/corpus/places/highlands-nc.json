@@ -10,22 +10,20 @@
   "name": "Highlands (Southern Appalachian Cloud Forest)",
   "lat": 35.0526,
   "lon": -83.1969,
-  "elevationM": 1230,
-  "reliefContext": "Southern Blue Ridge escarpment; sits at the 'Wall' where moist Gulf air first rises.",
-  "biome": "Southern Appalachian montane / temperate rainforest pocket",
+  "elevationM": 1175,
+  "reliefContext": "Highlands sits on a plateau near the crest of the southern Blue Ridge, astride the Eastern Continental Divide. Whiteside Mountain, about 6 km east-northeast, rises to an elevation of about 1,500 m, and to the northwest the Cullasaja River drops through a gorge of waterfalls toward Franklin.",
+  "biome": "Appalachian temperate rainforest at its deciduous level: hardwood forest with American rhododendron as the dominant understory shrub, below the spruce–fir belt of the higher peaks",
   "koppen": "Cfb",
   "archetypes": [
-   "cloud-forest",
-   "cool-summer-maritime",
-   "mild-winter-foothills"
+   "cloud-forest"
   ],
   "drivers": [
    "orographic-lift",
    "elevation-lapse-rate"
   ],
-  "summaryShort": "One of the wettest places in the eastern US — a southern-Appalachian cloud-forest pocket.",
-  "summaryImmersive": "Highlands sits atop the Blue Ridge escarpment at 1230 m — the first high terrain moist Gulf air encounters as it rides north. Annual precipitation regularly tops 2000 mm, with summer afternoons marked by cool orographic showers and evenings that dip into the teens even in July. It is one of the only true temperate rainforest pockets in eastern North America, and the microclimate is dramatic: mountain laurel, rhododendron, and dense hemlock understory coexist with clouds that rest on the ridges most mornings.",
-  "whyDistinct": "The Blue Ridge escarpment creates a steep climatic gradient — Gulf moisture ascending the wall yields some of the highest rainfall totals east of the Rockies. Elevation keeps summers astonishingly cool for the southeast.",
+  "summaryShort": "A plateau town at an elevation of 1,175 m on the southern Blue Ridge, where rain falls in every month and summer afternoons stay near 25°C.",
+  "summaryImmersive": "Highlands is far wetter than the lowlands around it. The town sits on a plateau at an elevation of 1,175 m, high on the southern Blue Ridge, and moist southerly air forced up these mountains drops much of its water here: the Highlands station averages about 2,240 mm of precipitation a year, and no month in the grid record gets less than about 165 mm. Height keeps summer mild, with afternoons near 25°C and nights near 15°C, and the forest answers with rhododendron, ferns, moss and some of the highest salamander diversity in the world. Streams leave the plateau in a hurry, so the roads out run past waterfalls: Dry Falls and Bridal Veil Falls on the way to Franklin, Whiteside Mountain’s cliffs on the way to Cashiers. The same wet, steep ground washes out roads in big storms, and Helene’s winds did major damage in town in 2024.",
+  "whyDistinct": "Southerly winds carry moisture from the Gulf of Mexico and the western Atlantic into the southern Appalachians, and where the mountains force that air upward it cools and gives up its water; accounts of the Appalachian rainforest put the region’s highest totals in southwestern North Carolina. Highlands sits near the crest at an elevation of 1,175 m, so it gets both the lift and the cooling of height: the station normal is about 2,240 mm a year, summer afternoons average near 25°C, and the grid record has no day above 35°C in an average year. No measured transect shows how fast rainfall falls off away from the plateau edge here; that gradient is inferred from terrain and the regional pattern.",
   "climate": {
    "tempHighC": [
     4.9,
@@ -120,8 +118,8 @@
    "diurnalWinterC": 9
   },
   "soil": {
-   "texture": "Deep leached acidic loam over gneiss; organic layers in coves",
-   "drainage": "moderate",
+   "texture": "Forested upland soils formed from igneous and high-grade metamorphic rock, such as the Plott series of the Southern Blue Ridge; texture not confirmed for individual lots",
+   "drainage": "good",
    "phRange": [
     4.8,
     5.8
@@ -130,81 +128,97 @@
     5,
     12
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "The official NRCS series description, read through search results, places the Plott series on cool, shaded north- to east-facing ridges and slopes of the Southern Blue Ridge, very deep and well drained, formed in residuum from igneous or high-grade metamorphic rock. Its pH and water-holding figures could not be opened for this check, so the pH range of 4.8–5.8, organic matter and water holding are an editor’s estimate; test before planting."
   },
   "growability": {
    "score": 62,
    "hardinessZone": "7a",
    "growsWell": [
-    "Rhododendron/azalea",
-    "Blueberries",
-    "Apples (cool-summer types)",
-    "Hosta",
-    "Ferns",
-    "Native Appalachian flora"
+    "American rhododendron and other acid-loving shrubs of the forest understory",
+    "Ferns and mosses on shaded, damp ground",
+    "Cool-season vegetables, which suit summer afternoons near 25°C (editor’s reading)",
+    "Blueberries in acid soil (editor’s reading)"
    ],
    "tricky": [
-    "Mediterranean herbs",
-    "Heat-loving vegetables"
+    "Heat-loving crops such as melons and sweet potatoes: about 1,450 growing degree days (base 10°C) is a short supply of warmth",
+    "Mediterranean herbs and other plants that dislike wet winters (editor’s reading)",
+    "Anything planted in low frost pockets, which NC State Extension warns are prone to late frosts",
+    "Sun-loving plants on shaded, north-facing lots"
    ],
-   "orchard": "Cool-summer apple suitability; limited stone fruit."
+   "orchard": "With about 187 frost-free days and roughly 1,450 growing degree days (base 10°C) in the grid record, the plateau suits late-blooming, cool-summer apples better than peaches, in the editor’s reading. NC State Extension notes that frost dates in the mountains vary with elevation and slope and that low spots are prone to late frosts, so set fruit trees on slopes where cold air can drain away.",
+   "homeGarden": "The 2023 USDA map shades the Highlands area mostly zone 7a, and the grid’s coldest night of an average year, about −17°C, agrees. Rain falls in every month, so drainage matters more than watering, and a local Plateau rule of thumb from Cashiers is to hold tender plants until after Mother’s Day."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "In autumn 2016 Macon County was in exceptional drought as wildfires burned across the Nantahala National Forest; a man was arrested for setting two Macon County fires."
    },
    "flood": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "Tropical remnants (e.g., Helene) devastating."
+    "note": "The wettest five days of an average year bring about 208 mm. On 26 September 2024, in the heavy rain ahead of Helene, a fill slope failed under NC 106 near the Blue Valley Overlook and closed the road for months, and in Helene itself the Cullasaja community had the county’s worst flooding."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "mixed",
+    "note": "Rain averages about 165–212 mm in every month, but Macon County reached exceptional drought in November 2016, when wildfires spread across the region."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid record has no day above 35°C and no night above 20°C in an average year; EPA expects more hot days statewide."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −17°C, with about 97 frost days and snow on the ground on about 37 days."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The 2016 Southern Appalachian fires brought poor air quality to Asheville and other parts of the region; no recurring local smoke source was found."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Helene reached the western Carolinas in 2024 with frequent gusts of about 90–110 km/h, and the Highlands area sustained major wind damage."
    },
    "landslide": {
-    "level": "high",
+    "level": "elevated",
     "trend": "worsening",
-    "note": "Among the highest landslide-risk towns in the Southeast."
+    "note": "In January 2024 a landslide damaged US 64 in the Cullasaja Gorge between Highlands and Franklin, closing it for nearly a month; steep roads off the plateau are the weak point."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland mountain plateau; no coastal exposure."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 50,
-    "summerHighDeltaC": -7,
-    "precipDeltaPct": 30,
-    "note": "vs Piedmont below escarpment."
+    "radiusKm": 27,
+    "summerHighDeltaC": -4.4,
+    "precipDeltaPct": 27,
+    "note": "vs Clayton, Georgia, about 27 km southwest on the Blue Ridge front (atlas grid records)."
    }
   ],
   "nearbyContrasts": [
    {
-    "label": "Asheville basin",
-    "note": "Warmer summers, drier, lower elevation."
+    "placeId": "clayton-ga",
+    "label": "Clayton, GA",
+    "note": "About 27 km southwest and lower, at an elevation of about 590 m: the atlas record makes its summer days about 4°C warmer and gives it about 1,810 mm of precipitation a year, against 2,295 mm at Highlands."
    },
    {
-    "label": "Brevard / Cashiers",
-    "note": "Similar cloud-forest character."
+    "placeId": "asheville-nc",
+    "label": "Asheville, NC",
+    "note": "About 84 km northeast and far lower, at an elevation of about 650 m: summer days about 4°C warmer and about 1,170 mm of precipitation a year in the atlas record, roughly half the plateau’s."
+   },
+   {
+    "placeId": "tryon-nc",
+    "label": "Tryon, NC",
+    "note": "About 88 km east-northeast at the foot of the escarpment, where a thermal belt keeps winter nights milder; its station-corrected record makes January nights about 4°C milder than here."
    }
   ],
   "scores": {
@@ -218,126 +232,1059 @@
   "liveSignals": {
    "costPressure": 58,
    "accessFriction": 40,
-   "note": "Resort-town housing in Highlands runs above rural NC norms; Highlands has a small hospital; Asheville, about an hour and a half away, is the usual specialist-care and airport anchor.",
+   "note": "Highlands-Cashiers Hospital is in town, but there is no public transport, and the nearest municipal airport is Macon County Airport, near Franklin. At the 2000 census the town had 1,713 housing units for 445 households, which suggests that most homes are second or seasonal homes.",
    "sources": [
     {
-     "label": "NOAA — Highlands cooperative climate normals",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
-    },
-    {
-     "label": "Town of Highlands — municipal services",
-     "url": "https://www.highlandsnc.org/"
+     "label": "Wikipedia — Highlands, North Carolina (services, transport, 2000 census)",
+     "url": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina"
     }
    ]
   },
   "relocationFit": [
    "cool-summer retirees",
    "naturalists",
-   "writers"
+   "second-home owners",
+   "writers and artists"
   ],
   "travelFit": [
    "waterfalls",
-   "fall color",
-   "summer escape"
+   "summer escape",
+   "hiking",
+   "autumn drives",
+   "trout fishing"
   ],
-  "whoWouldLove": "People who want a mountain-cool, deeply wooded, gentle-summer retreat in the eastern US.",
-  "whoMightNot": "Sun lovers; gardeners needing heat or sun; those intolerant of fog and rain.",
-  "confidence": "high"
+  "whoWouldLove": "Walkers, waterfall-chasers and naturalists who want summer afternoons near 25°C, wet green forest, and a small town that still has a hospital and theatres.",
+  "whoMightNot": "People who want sun and dry air, gardeners after heat-loving crops, and anyone uneasy driving steep, narrow mountain roads in storms or ice.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Highlands",
+    "role": "hub",
+    "population": "1,072 (2020)",
+    "note": "Founded in 1875 and named for its height; mostly in Macon County, with a sliver in Jackson County, and home to Highlands-Cashiers Hospital."
+   },
+   {
+    "name": "Cashiers",
+    "role": "village",
+    "population": "657 (2020)",
+    "note": "Unincorporated Jackson County village about 11 km east-northeast, at an elevation of 1,062 m; the Chattooga River rises nearby."
+   },
+   {
+    "name": "Scaly Mountain",
+    "role": "hamlet",
+    "note": "Unincorporated Macon County community on NC 106 about 12 km west-southwest, near the Georgia line; its former ski slope is now a snow-tubing park."
+   },
+   {
+    "name": "Sky Valley, GA",
+    "role": "resort",
+    "population": "482 (2020)",
+    "note": "Rabun County city about 14 km west-southwest on the slopes of Rabun Bald; its ski slopes, once Georgia’s only ones, closed for good after a 2004 change of ownership."
+   },
+   {
+    "name": "Franklin",
+    "role": "town",
+    "population": "4,175 (2020)",
+    "note": "Macon County seat about 22 km northwest and far lower, at an elevation of 624 m, home to the Cherokee mound of Nikwasi."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Whiteside Mountain loop",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "A loop of about 3 km climbs above cliffs about 230 m high and is rated “more difficult”. From Highlands, take US 64 east for about 8 km, then turn onto SR 1680 (Forest Service directions); parking is extremely limited from 9 am to 4 pm, especially on weekends and holidays."
+   },
+   {
+    "label": "Walk behind Dry Falls",
+    "kind": "water",
+    "season": "year-round",
+    "note": "A waterfall about 23 m high by the Forest Service’s figure (Wikipedia gives about 20 m) on the Cullasaja River beside US 64, with parking about 3 km by road west of Highlands, an accessible walkway to an overlook and a trail behind the water; the Forest Service warns the rocks are coated in ice in winter."
+   },
+   {
+    "label": "Stop at Bridal Veil Falls",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "A waterfall about 14 m high beside US 64 northwest of town; the old road curve still runs behind it."
+   },
+   {
+    "label": "Drive the Mountain Waters Scenic Byway through the Cullasaja Gorge",
+    "kind": "vista",
+    "season": "autumn",
+    "note": "US 64 follows the Cullasaja River down to Franklin past a chain of waterfalls; at Cullasaja Falls there is only one small pull-off on blind curves, so do not walk on the road."
+   },
+   {
+    "label": "Fish for trout at Cliffside Lake",
+    "kind": "water",
+    "season": "summer",
+    "note": "Cliffside Lake Recreation Area, in the Nantahala National Forest near Highlands, is stocked with rainbow, brown and brook trout."
+   },
+   {
+    "label": "See a summer play at the Highlands Playhouse",
+    "kind": "culture",
+    "season": "summer",
+    "note": "A summer play was first staged in the Playhouse building, built in 1931 as the school auditorium, in 1938; the town also has the Martin-Lipscomb Performing Arts Center and The Bascom visual arts center."
+   },
+   {
+    "label": "Snow tubing at Scaly Mountain",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Highlands Outpost runs snow tubing on the old Scaly Mountain ski slope from late October to late March on machine-made snow."
+   }
+  ]
  },
  "experience": {
-  "feel": "Highlands feels like a southern-Appalachian cloud forest — wet, cool, and draped in rhododendron at 1230 m, where Gulf moisture hits the Blue Ridge wall and summer evenings still dip into the mid-teens even in July.",
+  "feel": "Wet, green and mild for the South: rain catches on the plateau, rhododendron fills the understory, and summer afternoons stay near 25°C at an elevation of 1,175 m.",
   "seasons": {
-   "winter": "Cool and damp — afternoons near 5°C, nights near −4°C, with occasional snow that melts quickly on south slopes. Fog rests on the ridges most mornings.",
-   "spring": "Late and lush — dogwoods and mountain laurel bloom into a green tunnel, afternoon showers build against the escarpment, and the town fills with waterfall hikers.",
-   "summer": "The Southeast's secret cool season — highs near 24°C but evenings in the mid-teens, orographic showers most afternoons, and clouds that settle on the ridges like a blanket.",
-   "autumn": "Brilliant and brief — hardwood color on the escarpment, the first hard frosts in October, and tropical-remnant rains that can turn steep slopes into debris-flow hazards."
+   "winter": "From December to February afternoons are near 8°C and nights near −3°C. Snow lies on the ground on about 37 days in the grid record, but the station’s normal snowfall is only about 26 cm a year, so most of the winter’s roughly 600 mm comes as cold rain. Spray and wet rock at the waterfalls freeze; the Forest Service warns that the rocks at Dry Falls are coated with ice that is hard to see.",
+   "spring": "From March to May afternoons average about 17°C and nights about 5°C, and rain keeps coming at close to 190 mm a month. The frost-free season averages about 187 days, so tender planting waits; a Plateau rule of thumb is not before Mother’s Day. From mid-January to mid-August the Forest Service closes climbing routes on Whiteside Mountain’s cliffs while peregrine falcons nest.",
+   "summer": "Afternoons near 25°C and nights near 15°C, with no day above 35°C in an average year of the grid record. About 575 mm of rain falls from June to August, so the waterfalls along US 64 run full and the forest stays damp. Parking at Dry Falls and Whiteside Mountain is tight through the middle of the day, especially on weekends and holidays.",
+   "autumn": "September is the wettest month in the grid record, at about 210 mm, and it falls in the Atlantic tropical-storm season: Helene’s rain and wind reached the plateau in late September 2024. Afternoons cool from about 22°C in September to about 12°C in November, and frost returns as the 187-day frost-free season closes."
   },
-  "travelerFit": "Visitors come for waterfall hikes, fall color, a cool summer escape from Piedmont heat, and one of the wettest temperate-rainforest pockets in eastern North America.",
-  "residentFit": "It rewards naturalists, cool-summer retirees, and writers who want a deeply wooded mountain retreat without Rocky Mountain isolation.",
-  "texture": "A genuine cloud-forest climate in the eastern US — the main things to weigh are persistent rain and fog, limited sun for gardening, and among the highest landslide risk in the Southeast."
+  "travelerFit": "Visitors come for waterfalls on the Cullasaja River, the Whiteside Mountain loop above some of the tallest cliffs in the East, trout lakes, summer theater, and afternoons near 25°C when the lowlands are hot.",
+  "residentFit": "It suits naturalists, retirees and second-home owners who value cool summers, forest and a small-town center, and who accept rain in every month, steep roads and a small year-round population.",
+  "texture": "Rain is the price of the cool: about 2,240 mm a year at the station, wet roads, and storms that wash out or block the few roads off the plateau. At the 2000 census most housing units were not anyone’s main home, and the nearest airport is the small Macon County Airport near Franklin."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Highlands coop",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "USFS Southern Appalachian studies",
-    "kind": "academic"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Highlands, NC (USC00314055), annual and seasonal normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of 1,173.5 m; annual precipitation 88.28 in (about 2,242 mm), snowfall 10.2 in (about 26 cm), June–August mean high 76.2°F (about 24.6°C).",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00314055&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,JJA-TMAX-NORMAL,DJF-TMIN-NORMAL&includeStationName=true&includeStationLocation=1"
    },
    {
-    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "label": "NWS Greenville-Spartanburg — 26–27 September 2024 flood event summary (Helene)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "url": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, North Carolina",
+    "kind": "usda",
+    "note": "Southeastern Macon County around Highlands shaded mostly zone 7a, with patches of 6b on higher ground (editor’s reading of the state map).",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NC300_HS.png"
+   },
+   {
+    "label": "US EPA — What Climate Change Means for North Carolina (EPA 430-F-16-035, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf"
+   },
+   {
+    "label": "USDA Forest Service — Whiteside Mountain, Nantahala Ranger District",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/whiteside-mountain"
+   },
+   {
+    "label": "USDA Forest Service — Dry Falls, Nantahala Ranger District",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/dry-falls"
+   },
+   {
+    "label": "Wikipedia — Highlands, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Appalachian temperate rainforest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Appalachian_temperate_rainforest"
+   },
+   {
+    "label": "Wikipedia — Nikwasi",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nikwasi"
+   },
+   {
+    "label": "Wikipedia — Franklin, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Franklin,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Cashiers, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cashiers,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Sky Valley, Georgia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sky_Valley,_Georgia"
+   },
+   {
+    "label": "Wikipedia — Scaly Mountain, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Scaly_Mountain,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Whiteside Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Whiteside_Mountain"
+   },
+   {
+    "label": "Wikipedia — 2016 Southeastern United States wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires"
+   },
+   {
+    "label": "Wikipedia — Hemlock woolly adelgid",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hemlock_woolly_adelgid"
+   },
+   {
+    "label": "Wikipedia — Shortia galacifolia (Oconee bell)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shortia_galacifolia"
+   },
+   {
+    "label": "Wikimedia Commons — View from Whiteside Mountain Trail, Whiteside Mountain, Highlands, NC (CC BY-SA 2.0, Warren LeMay)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:View_from_Whiteside_Mountain_Trail,_Whiteside_Mountain,_Highlands,_NC_-_53044659188.jpg"
+   },
+   {
+    "label": "Wikipedia — Hutchinson, Kansas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hutchinson,_Kansas"
+   },
+   {
+    "label": "USDA Forest Service — Seasonal restriction near peregrine falcon nesting areas (January 2025)",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r08/northcarolina/newsroom/releases/seasonal-restriction-near-peregrine-falcon-nesting-areas"
+   },
+   {
+    "label": "PlantMaps — Highlands, North Carolina climate data (hardiness zone)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/north-carolina/highlands/climate-data"
+   },
+   {
+    "label": "Zoller Hardware, Cashiers — Gardening on the Plateau",
+    "kind": "other",
+    "url": "https://www.doitbest.com/zoller-hardware/resources/blog/gardening-on-the-plateau/"
+   },
+   {
+    "label": "NC State Extension, Buncombe County — Last frost in the garden?",
+    "kind": "other",
+    "url": "https://buncombe.ces.ncsu.edu/2025/03/last-frost-in-the-garden"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description: Plott",
+    "kind": "other",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PLOTT.html"
+   },
+   {
+    "label": "NCDOT — NC 106 closure in Macon County (26 September 2024)",
+    "kind": "other",
+    "url": "https://www.ncdot.gov/news/press-releases/Pages/2024/2024-09-26-macon-county-closure.aspx"
+   },
+   {
+    "label": "The Franklin Press — Macon County recovering from Hurricane Helene",
+    "kind": "other",
+    "url": "https://www.thefranklinpress.com/news-newsletter/macon-county-recovering-hurricane-helene"
+   },
+   {
+    "label": "The Highlander — Gorge road reopens (US 64, 2024)",
+    "kind": "other",
+    "url": "https://www.highlandsnews.com/local-news/gorge-road-reopens"
+   },
+   {
+    "label": "Highlands Chamber of Commerce — A legacy of theatre in Highlands",
+    "kind": "other",
+    "url": "https://www.highlandschamber.org/articles/post/a-legacy-of-theatre-in-highlands/"
+   },
+   {
+    "label": "Franklin County (Kansas) Historical Society — C. C. Hutchinson and S. T. Kelsey",
+    "kind": "other",
+    "url": "https://www.franklincokshistory.org/?p=1343"
+   },
+   {
+    "label": "NC State Historic Preservation Office — Highlands North Historic District nomination",
+    "kind": "other",
+    "url": "https://files.nc.gov/ncdcr/nr/MA0554.pdf"
+   },
+   {
+    "label": "Western Carolina University — Highlands Biological Station becomes formal unit of WCU (2019)",
+    "kind": "other",
+    "url": "https://www.wcu.edu/stories/posts/News/2019/02/highlands-biological-station-becomes-formal-unit-of-wcu/index.aspx"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the datasheet marks the record as a reviewed exception awaiting station mapping, with moderate confidence. The grid cell sits at an elevation of 1,182 m, close to the town’s published 1,175 m, and its summer afternoon mean matches the Highlands station’s 1991–2020 normal of about 24.6°C; the station’s precipitation normal, about 2,240 mm, is a little below the grid’s 2,295 mm. Snowfall is the station normal. How fast rainfall drops away from the plateau edge is inferred from terrain and regional accounts, not measured here. Hazard levels, scores, the hardiness reading of the state map, soil pH and organic matter are editorial estimates. The atlas files Highlands under the Appalachian cloud forest, the other name Wikipedia gives this temperate rainforest; the cloud immersion it reports (clouds on about 65% of growing-season days) is measured in the high-elevation forests, above the town’s deciduous level, so the town itself is wet rather than routinely in cloud.",
   "climateChange": {
-   "outlook2050": "Warming tempered by elevation; heavier rain events; some spruce stress on highest ridges.",
-   "outlook2100": "Southern Appalachian cloud forest identified as a regional biodiversity refugium.",
+   "outlook2050": "EPA expects North Carolina to see more hot days and heavier rainstorms as the climate warms. It reports that most of the state warmed by about 0.3–0.6°C over the last century, less than most of the country, and that rain falling in heavy storms in the Southeast has risen 27% since 1958, a trend it expects to continue. The grid record here shows little change yet against 1991–2020.",
+   "outlook2100": "Later in the century EPA expects most of North Carolina to see about 20–40 days a year above 35°C, against about 10 now; Highlands has none in an average year of the grid record and is likely to stay far cooler than the state as a whole. EPA also expects hurricane wind speeds and rainfall rates to rise, which matters on a plateau that catches tropical rain.",
    "keyShifts": [
     {
      "variable": "Heavy rainfall",
-     "direction": "up"
+     "direction": "up",
+     "note": "Southeastern heavy-rainstorm totals rose 27% from 1958, and EPA expects the trend to continue."
     },
     {
-     "variable": "Fog regime",
-     "direction": "mixed"
+     "variable": "Hurricane wind and rain",
+     "direction": "up",
+     "note": "EPA expects hurricane wind speeds and rainfall rates to increase as the climate warms."
     },
     {
-     "variable": "Warming",
-     "direction": "up"
+     "variable": "Hot days",
+     "direction": "up",
+     "note": "EPA expects many more days above 35°C statewide; at this height the change is expected to stay small, in the editor’s reading."
+    },
+    {
+     "variable": "Forest pests",
+     "direction": "mixed",
+     "note": "A 2009 Forest Service study found the hemlock woolly adelgid killing southern Appalachian hemlocks faster than expected, and a Great Smoky Mountains forester has warned that warm winters and dry summers could favor a resurgence of the balsam woolly adelgid on the high peaks."
     }
    ],
-   "resilienceNote": "Elevation + precipitation abundance make this a relatively resilient climate."
+   "resilienceNote": "In the editor’s reading, height and abundant rain make the plateau one of the cooler, wetter refuges of the Southeast as the region warms, but the same steep, wet terrain means heavier storms arrive as washouts, fallen trees and closed roads."
   },
   "deepSections": [
    {
     "id": "highlands-escarpment-lift",
-    "title": "Blue Ridge escarpment and Gulf moisture ascent",
+    "title": "Rain wrung from southerly air",
     "paragraphs": [
-     "Moist southerly flow rides up the abrupt escarpment west of the Piedmont, yielding some of the highest orographic rainfall totals in the eastern US. Summer convection is frequent but cool — cloud bases low, rain rates high — producing the cloud-forest feel that distinguishes Highlands from nearby Asheville."
+     "In the southern Appalachians the wettest ground is where moist air from the Gulf of Mexico and the western Atlantic meets the first high mountains and is forced to rise. Accounts of the Appalachian rainforest place the highest totals in southwestern North Carolina, and the Highlands station, at an elevation of 1,173.5 m on the plateau, has a 1991–2020 normal of about 2,240 mm a year. Wikipedia reports that 2013 brought about 2,690 mm.",
+     "The rain is spread through the year rather than packed into one season. The grid record gives every month between about 165 and 212 mm, with September wettest, and the longest dry spell of an average year is only about 17 days. No dense network of gauges measures how quickly totals fall off to the north and west of the plateau, so the shape of that gradient here is inference from terrain, though the comparison with Asheville’s record, about 1,170 mm, shows its size."
     ]
    },
    {
     "id": "highlands-temperate-rainforest",
-    "title": "Temperate rainforest ecology on Appalachian bedrock",
+    "title": "A rainforest at a southern address",
     "paragraphs": [
-     "Dense hemlock–hardwood understory, massive rhododendron thickets, and leached acidic soils mirror Pacific Northwest structure at a smaller scale. Endemic salamander diversity and bryophyte loads signal persistently high humidity — a system tuned to fog drip as much as gauge rainfall."
+     "Ecologists define a temperate rainforest by at least about 1,400 mm of precipitation a year and a mean annual temperature of roughly 4–12°C. The grid record for Highlands, about 2,295 mm and a yearly mean near 11°C, fits that definition, and the Appalachian temperate rainforest is described as including the Nantahala National Forest around the town. At this height the forest is deciduous, with American rhododendron as its dominant understory shrub; the spruce–fir belt starts higher, on the region’s tallest peaks.",
+     "The constant damp is what the wildlife depends on. With about 30 species, the Appalachian rainforest has the highest salamander diversity in the world, and many of them have no lungs and breathe through their skin. The Oconee bell, a rare wildflower of riverbanks and gorges, is concentrated in the border region of Georgia, North Carolina and South Carolina, though it grows well below the plateau. Hemlocks that shade the streams are being killed by the hemlock woolly adelgid, faster than expected, according to a 2009 Forest Service study."
     ]
    },
    {
     "id": "highlands-helene-hydro",
-    "title": "Tropical remnant rainfall and landslide hydrology",
+    "title": "Helene, washouts and the roads off the plateau",
     "paragraphs": [
-     "Remnant tropical systems can deliver multi-day rainfall on already saturated steep slopes — the recipe for debris slides that sever roads and threaten structures. Climate projections emphasize heavier sub-daily extremes; here, that translates directly into slope hazard rather than abstract averages."
+     "On 25–26 September 2024 a plume of moisture from Helene met a slow-moving cold front and set off a band of heavy “predecessor” rain over the southern Appalachians before the storm itself arrived. On 26 September a fill slope failed under NC 106, the road toward Dillard, near the Blue Valley Overlook, and when Helene’s wind field reached the western Carolinas the Weather Service recorded frequent gusts of about 90–110 km/h, likely stronger on high ground. Local reports describe major wind damage in Highlands and flooding in the Cullasaja community.",
+     "The roads off the plateau are where storms do lasting harm. US 64 toward Franklin clings to the Cullasaja Gorge, and in January 2024, months before Helene, a landslide damaged an embankment there and closed the road for nearly a month while it was repaired. With the wettest five days of an average year bringing about 208 mm, anyone who lives here should expect detours, fallen trees and power cuts after big storms."
     ]
    }
   ]
  },
  "history": {
-  "why": "Highlands sits on a southern Blue Ridge plateau high enough that orographic cloud and a nearly temperate-rainforest wetness replace Piedmont heat. The escarpment is the first high wall moist Gulf air meets riding north, so annual precipitation regularly tops 2,000 mm. Elevation near 1,230 m keeps summer afternoons human; winter can glaze. The plateau is a climate island at southern latitude, which is the whole point. Lush is not the same as safe: landslides, wet roads, and a fire risk that surprises people who think rainforest cannot burn are the fine print.",
-  "immersive": "On the Highlands plateau the air often feels washed. Clouds snag on the Blue Ridge escarpment, drip through rhododendron, and keep July from turning into Atlanta. Streets stay damp after storms that never reached the foothills. Winter is not northern-severe, but it is real: glaze, a little snow, woodsmoke in the coves. Afternoon light through wet forest can feel like a higher latitude wearing a southern address. People came here in the 1870s for exactly this, and the forest still makes that bargain audible in every dripping afternoon.",
+  "why": "Highlands sits on a plateau near the crest of the southern Blue Ridge, at an elevation of 1,175 m, where moist southerly air is forced upward and gives up its water. The town’s station averages about 2,240 mm of precipitation a year, with rain in every month, and summer afternoons near 25°C in a region known for heat. Height and wet slopes together put Highlands inside the Appalachian temperate rainforest, with waterfalls along the roads that leave it. They also bring costs: steep roads that wash out or slide in big storms, wind damage like Helene’s in 2024, and a coldest night of about −17°C in an average year.",
+  "immersive": "On the Highlands plateau the air often feels washed. Rain arrives in every month, the streams leave town in a rush of waterfalls, and rhododendron and ferns crowd the shade. Summer afternoons settle near 25°C, which is why Southerners come up the mountain for the summer season. Winter is real but not severe: cold rain, hard frosts, and snow on the ground on about 37 days of an average year. The forest makes its bargain plain: the wet that keeps it green also brings down trees and roads in the big storms.",
   "seasons": {
-   "summer": "The South's natural air-conditioning — afternoons near 25°C while the Piedmont below swelters in the 30s, and nights near 15°C that call for a light blanket. The price is rain: clouds pile against the escarpment most afternoons and close to 600 mm can fall across the summer, so the waterfalls roar, ferns and rhododendron drip, and fog often fills the hollows by evening."
+   "summer": "Afternoons near 25°C and nights near 15°C, and about 575 mm of rain from June to August, so the waterfalls run full and the forest drips. Parking at Dry Falls and Whiteside Mountain is tight through the middle of the day, especially on weekends and holidays."
   },
   "history": [
-   "According to local lore, Highlands was founded with a ruler. In 1875 two Kansas developers, Samuel Kelsey and Clinton Hutchinson, drew a line on a map from New York to New Orleans and another from Chicago to Savannah, noticed that they crossed on a high plateau in the North Carolina mountains, and concluded that it was bound to become a great crossroads of commerce. It never did — the railroads went elsewhere — but the plateau they bought turned out to have something rarer than trade: cool, wet, healthy air at 1,230 m in a region where lowland summers brought heat, humidity and malaria.",
-   "The land had belonged to the Cherokee, whose towns lined the Little Tennessee valley below; the great mound at Nikwasi in nearby Franklin still marks the heart of one of them. Removal in 1838 forced most Cherokee west on the Trail of Tears, though some families stayed hidden in the mountains and became the ancestors of today's Eastern Band. Kelsey's town grew instead as a summer refuge for wealthy families from Atlanta, Augusta, Charleston and New Orleans, who built shingled cottages along the ridges and hiked to waterfalls like Cullasaja and Bridal Veil. Golfer Bobby Jones helped found the Highlands Country Club in 1928.",
-   "Scientists came for the rain. The plateau sits on the Blue Ridge escarpment where moist air from the Gulf of Mexico is forced suddenly upward, and it catches well over 2,000 mm of precipitation a year — temperate rainforest in the southern United States. The Highlands Biological Station, founded in 1927, turned the dripping forests into a laboratory for salamanders, mosses and rare plants found almost nowhere else. The same geography carries risk: in 2024 Hurricane Helene's rains triggered landslides and floods across the southern mountains, and steep roads down the escarpment can close for weeks after a big storm."
+   "Highlands was founded in 1875 by Samuel Truman Kelsey and Clinton Carter Hutchinson, promoters who had met in Kansas, where Hutchinson had laid out the town of Hutchinson in 1871. The often-told story, which local historians treat as a legend, is that they drew lines from Chicago to Savannah and from New Orleans to New York and expected a great trading center where the lines crossed. They bought about 340 ha from William B. Dobson in March 1875, named the town for its height and saw it incorporated in 1879. The crossroads never came: the 1880 census counted 82 people.",
+   "The plateau lay in the homeland of the Cherokee. About 22 km northwest, in what is now Franklin, the town of Nikwasi kept its sacred fire in a townhouse on a platform mound built around 1000 CE; it was one of the Cherokee mother towns. In 1819 the federal government forced the Cherokee of this area to cede their lands, and removal followed in the 1830s. Franklin transferred the mound to the Nikwasi Initiative, a non-profit set up by the Eastern Band of Cherokee Indians, in 2019, and on 26 February 2026 the Eastern Band regained ownership of the mound. Whiteside Mountain keeps a Cherokee name, Sanigilâ’gĭ.",
+   "Highlands grew as a summer town for Southerners escaping lowland heat. In the 1930s Atlanta golfer Bobby Jones and his friends founded the Highlands Country Club, summer plays began at the Highlands Playhouse in 1938, and many residents and visitors still come from metro Atlanta. Scientists came for the wet forest: the Highlands Biological Station opened in 1927 as a small private research facility, joined the University of North Carolina system in the 1970s and is now a center of Western Carolina University. The 2020 census counted 1,072 people in 639 households."
   ],
-  "deepTitle": "Town in the clouds",
+  "deepTitle": "Plateau of falls",
   "deep": [
-   "Kelsey and Hutchinson were promoters from the Kansas prairie who had already founded a town out west; Highlands was their bet on the mountains. They advertised widely, sold lots to New Englanders and southerners alike, and within a few years the town had a hotel, a school and summer residents from across the country. The legend of the two crossing lines may be too neat to be entirely true, but it captures their optimism — and the plateau's stubborn isolation, which kept Highlands small while the crossroads they imagined grew up somewhere else.",
-   "Bridal Veil Falls, just west of town, once had a highway running behind it: the old road passed beneath the overhang so that drivers motored through the spray. The highway was later rerouted, and the old loop behind the falls is now open only to people on foot. Farther down the Cullasaja gorge the road clings to cliffs above a series of cascades, and Whiteside Mountain's sheer granite face, where peregrine falcons nest, rises nearly 230 m above the trees.",
-   "The southern Appalachians are the world's capital of salamanders, and the wet forests around Highlands are a hotspot within that hotspot. Biologists at the station have documented species that live on single mountains and breathe entirely through their skin, needing the constant moisture that the escarpment provides. Rare plants like the Oconee bell grow in shaded coves nearby, and the old-growth hemlocks that once shaded the streams have been battling an invasive insect, the hemlock woolly adelgid.",
-   "The summer colony that Kelsey dreamed of has become a luxury retreat, with second homes worth millions on ridges where cattle once grazed. Most of the people who work in Highlands's restaurants and shops commute up from lower, cheaper towns. The population roughly swells several times over between winter and summer, and on a foggy November weekday the main street can feel almost empty."
+   "Bridal Veil Falls, a waterfall about 14 m high beside US 64 northwest of town, once had the highway itself running behind it: all traffic passed under the overhang. Ice on the road in freezing weather forced a reroute in front of the falls, and the old curve survives beside the highway, where visitors can walk behind the water when the flow is low. In 2003 a large boulder fell from the left side of the falls and blocked part of the drive-under until a local developer removed it in 2007.",
+   "Whiteside Mountain, about 6 km east-northeast, rises to an elevation of about 1,500 m on the Eastern Continental Divide, and its pale cliffs, about 230 m high, are rock some 390–460 million years old. Climbing routes on its cliffs close each year while peregrine falcons, endangered in North Carolina, nest there. A Spanish inscription on the overhang, once claimed for Hernando de Soto’s men, was confessed in 1946 by a minister who had carved it himself.",
+   "The town’s numbers show how seasonal it is. At the 2000 census Highlands had 909 residents in 445 households but 1,713 housing units, so most homes were not anyone’s main residence. The town is one of the highest incorporated municipalities east of the Mississippi, and its busy season runs roughly from March to November, which leaves the off-season town quiet."
   ]
  },
  "hero": {
   "file": "View from Whiteside Mountain Trail, Whiteside Mountain, Highlands, NC - 53044659188.jpg",
-  "alt": "Southern Appalachian ridges from the Whiteside Mountain cliffs near Highlands"
+  "alt": "View from the Whiteside Mountain Trail near Highlands, North Carolina"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 1,175 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina",
+    "quote": "Elevation 3,855 ft (1,175 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Town coordinates near 35.053, −83.197",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina",
+    "quote": "Coordinates: 35°03′13″N 83°11′51″W / 35.05361°N 83.19750°W",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Plateau astride the Eastern Continental Divide",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina",
+    "quote": "Astride the Eastern Continental Divide, at just over 4,100 ft (1,200 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Whiteside Mountain rises to about 1,500 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r08/northcarolina/recreation/whiteside-mountain",
+    "quote": "Whiteside Mountain rises to an elevation of 4,930 feet.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Whiteside Mountain about 6 km east-northeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Whiteside_Mountain",
+    "quote": "35.0809°N 83.1382°W (6.2 km at 59° from the town’s coordinates)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "US 64 runs northwest to Franklin along the Cullasaja River",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina",
+    "quote": "going briefly west and then northwest to Franklin, along the Mountain Waters Scenic Byway alongside the Cullasaja River",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Deciduous forest below about 1,200 m with American rhododendron as dominant understory shrub",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Appalachian_temperate_rainforest",
+    "quote": "at around 1,200 meters (3,900 ft), forest composition shifts in favor of deciduous trees ... American rhododendron is the dominant understory shrub",
+    "via": "page"
+   },
+   {
+    "field": "place.archetypes",
+    "claim": "Appalachian temperate rainforest, also called Appalachian cloud forest, includes Nantahala National Forest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Appalachian_temperate_rainforest",
+    "quote": "The Appalachian temperate rainforest or Appalachian cloud forest ... the rainforest includes Pisgah National Forest, Nantahala National Forest",
+    "via": "page"
+   },
+   {
+    "field": "place.drivers",
+    "claim": "Orographic lift of Gulf and western Atlantic moisture; highest totals in southwest North Carolina",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Appalachian_temperate_rainforest",
+    "quote": "with the highest precipitation in southwest North Carolina ... moist air originating in the Gulf of Mexico and western Atlantic Ocean is forced upwards",
+    "via": "page"
+   },
+   {
+    "field": "place.drivers",
+    "claim": "Cool summers due to altitude",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina",
+    "quote": "this cooling is caused by its altitude",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Köppen Cfb: coldest month mean about 1.1°C, warmest about 20.4°C, seven months at or above 10°C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high 6.2, low −4.1; Jul high 25.2, low 15.5; precipitation 165–212 mm every month",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Wikipedia classifies Highlands as Cfb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina",
+    "quote": "Highlands has a subtropical highland climate (Köppen Cfb)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Station 1991–2020 normal about 2,240 mm; snowfall about 26 cm; JJA high about 24.6°C; station elevation 1,173.5 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00314055&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,JJA-TMAX-NORMAL,DJF-TMIN-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "\"1173.5\",\"   88.28\",\"    10.2\" ... JJA-TMAX-NORMAL 76.2",
+    "via": "page"
+   },
+   {
+    "field": "climate",
+    "claim": "Annual precipitation about 2,295 mm; monthly 165–212 mm; September wettest about 212 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm 2295.4; Sep 211.6; Oct 164.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "climate",
+    "claim": "Summer afternoons near 25°C, nights near 15°C; winter afternoons near 8°C, nights near −3°C; spring 17°C/5°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 24.6, meanLowC 14.7; winter 7.7, −2.7; spring 16.9, 5.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "climate",
+    "claim": "No day above 35°C; no night above 20°C; coldest night about −17°C; 97 frost days; 187 frost-free days; about 1,450 GDD; snow on the ground about 37 days; wettest 5 days about 208 mm; longest dry spell about 17 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 0; coldestNight −16.6; frostDays 97; frostFreeDays 187; GDD 1454; snowpackDays 36.6; wettest5DayMm 208.1; dry spell 17.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "climate",
+    "claim": "Season totals: winter about 600 mm, summer about 575 mm; Sept high about 22°C, Nov about 12°C; mean annual temperature near 11°C; little change against 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter precip 595.6; summer 575.1; Sep high 21.8; Nov 12.2; jjaHighDelta 0.1; precip −1.3%",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.localContrast",
+    "claim": "Clayton about 27 km southwest; summer highs 4.4°C warmer, about 1,810 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "clayton-ga summer meanHighC 29, precip 1810; bearing 224°, 27.1 km",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Asheville about 84 km northeast, summer about 4°C warmer, about 1,170 mm; Tryon about 88 km east-northeast, January nights about 4°C milder",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "asheville-nc summer high 28.3, precip 1169.7; tryon-nc Jan low 0.2 vs −4.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "2023 USDA map shades the Highlands area zone 7a, patches of 6b on higher ground",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NC300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map North Carolina; 7a 0 to 5 °F (−17.8 to −15 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Second source: Highlands in zone 7a",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/north-carolina/highlands/climate-data",
+    "quote": "Highlands is located in USDA Plant Hardiness Zone 7a",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Plateau rule of thumb: plant after Mother’s Day",
+    "verdict": "supported",
+    "sourceUrl": "https://www.doitbest.com/zoller-hardware/resources/blog/gardening-on-the-plateau/",
+    "quote": "the rule of thumb is don’t plant anything until after Mother’s Day",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Frost dates vary with elevation; low-lying areas prone to late frosts",
+    "verdict": "supported",
+    "sourceUrl": "https://buncombe.ces.ncsu.edu/2025/03/last-frost-in-the-garden",
+    "quote": "Cold air settles in low ground, so low-lying areas are prone to late frosts",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Plott series: Southern Blue Ridge, very deep, well drained, residuum from igneous or high-grade metamorphic rock",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PLOTT.html",
+    "quote": "very deep and well drained ... residuum weathered from felsic to mafic igneous or high-grade metamorphic rock",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Macon County in exceptional drought in 2016; fires in Nantahala National Forest; man arrested for two Macon County fires",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires",
+    "quote": "these three counties ... were in exceptional drought ... On November 30 a man was arrested for setting two Macon County fires.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Poor air quality in Asheville and western North Carolina in 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires",
+    "quote": "Poor air quality was an issue in Asheville and other parts of western North Carolina.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "NC 106 closed near the Blue Valley Overlook after a fill slope failed on 26 September 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncdot.gov/news/press-releases/Pages/2024/2024-09-26-macon-county-closure.aspx",
+    "quote": "NC 106 closed in both directions near the Blue Valley Overlook ... heavy rains had caused a fill slope failure",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Cullasaja community worst flooding; Highlands major wind damage in Helene",
+    "verdict": "supported",
+    "sourceUrl": "https://www.thefranklinpress.com/news-newsletter/macon-county-recovering-hurricane-helene",
+    "quote": "Highlands sustained major wind damage and Cullasaja, significant flooding",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Helene gusts 55–70 mph (about 90–110 km/h), likely higher at elevation",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+    "quote": "Frequent wind gusts of 55 to 70 mph ... likely as high as 100 mph across the higher elevations",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Predecessor rain from Helene moisture and a slow-moving cold front on 25–26 September",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+    "quote": "A plume of moisture ... interacted with a slow-moving cold front to produce a band of widespread heavy rain ... on the 25th and 26th",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Landslide on 9 January 2024 closed US 64 in the Cullasaja Gorge for nearly a month",
+    "verdict": "supported",
+    "sourceUrl": "https://www.highlandsnews.com/local-news/gorge-road-reopens",
+    "quote": "compromised by a landslide on Jan. 9 ... reopened to vehicle traffic ... following nearly a month of repairs",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "EPA: 20–40 days above 95°F (35°C) later in the century vs about 10 now; more hot days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf",
+    "quote": "temperatures are likely to rise above 95°F approximately 20 to 40 days per year in most of the state, compared with about 10 days per year today",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "NC warmed one-half to one degree F; heavy-rain totals up 27% since 1958; hurricane winds and rainfall rates likely to rise",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf",
+    "quote": "Most of the state has warmed one-half to one degree (F) ... increased by 27 percent in the Southeast ... hurricane wind speeds and rainfall rates are likely to increase",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Hemlock woolly adelgid killing southern Appalachian hemlocks faster than expected (2009 Forest Service study)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hemlock_woolly_adelgid",
+    "quote": "A 2009 study ... suggests the hemlock woolly adelgid is killing hemlock trees faster than expected in the southern Appalachians",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Warm winters and dry summers could support balsam woolly adelgid resurgence",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Appalachian_temperate_rainforest",
+    "quote": "warm winters and dry summers could support a resurgence of balsam woolly adelgid outbreaks",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Temperate rainforest: at least 140 cm and mean annual temperature 4–12°C; 30 salamander species, many lungless",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Appalachian_temperate_rainforest",
+    "quote": "at least 140 cm ... between 4 and 12 degrees Celsius ... With 30 identified species ... do not have lungs",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Oconee bell concentrated in the Georgia–North Carolina–South Carolina border region, along rivers and in gorges, at about 185–625 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shortia_galacifolia",
+    "quote": "concentrated in the tri-state border region of Georgia, North Carolina, and South Carolina ... found along rivers and in gorges",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "2013 brought 106 inches (about 2,690 mm)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina",
+    "quote": "In 2013 Highlands received 106 inches of rainfall.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Highlands 1,072 (2020), 639 households; mostly Macon, slightly Jackson; Highlands-Cashiers Hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina",
+    "quote": "there were 1,072 people, 639 households ... mostly in southeastern Macon County and slightly in southwestern Jackson County",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Cashiers CDP 657 (2020), 1,062 m, Chattooga rises nearby, about 11 km east-northeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cashiers,_North_Carolina",
+    "quote": "total population of 657 ... 3,484 ft (1,062 m) ... The Chattooga River also rises near Cashiers.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Scaly Mountain on NC 106 southwest of Highlands; skiing until 2004, now snow tubing late October–late March with snowmaking",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Scaly_Mountain,_North_Carolina",
+    "quote": "used for skiing until early 2004 ... Snow tubing is open from the last weekend in October to late March",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Sky Valley 482 (2020), on slopes of Rabun Bald; Georgia’s only ski area closed after 2004 change of ownership",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sky_Valley,_Georgia",
+    "quote": "482 as of 2020 ... formerly had the only winter ski area in Georgia, but after changing ownership in 2004",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Franklin 4,175 (2020), county seat, 624 m, about 22 km northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Franklin,_North_Carolina",
+    "quote": "county seat of Macon County ... 4,175 in the 2020 census ... 2,047 ft (624 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Whiteside loop two miles above 750-ft cliffs, more difficult; US 64 east about 5 miles then SR 1680; parking limited 9–4",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r08/northcarolina/recreation/whiteside-mountain",
+    "quote": "A two-mile loop trail climbs above the sheer 750-foot high cliffs ... From Highlands take US 64E about 5 miles. Turn right on SR1680.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Dry Falls 75 ft, accessible walkway and trail behind falls, ice in winter, parking about 2 miles west",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r08/northcarolina/recreation/dry-falls",
+    "quote": "Dry Falls is a 75-foot waterfall ... During winter the rocks do not look icy, but beware they are coated with ice",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Bridal Veil Falls 45 ft beside US 64 northwest; road behind; rerouted for icing; boulder 2003 removed 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina",
+    "quote": "Bridal Veil Falls is a 45-foot (14 m) waterfall ... In 2003, a massive boulder slid off ... in July 2007, that boulder was removed",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Cullasaja Falls one small pull-off on blind curves; Cliffside Lake stocked with rainbow, brown and brook trout",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina",
+    "quote": "There is only one small pull-off near the falls ... Cliffside Lake, in particular, is stocked with Rainbow, Brown and Brook Trout.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Highlands Playhouse founded 1938; Martin-Lipscomb PAC; The Bascom",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina",
+    "quote": "The Highlands Playhouse (founded in 1938) ... the Martin-Lipscomb Performing Arts Center ... The Bascom",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Playhouse building built 1931; summer seasons since 1938",
+    "verdict": "supported",
+    "sourceUrl": "https://www.highlandschamber.org/articles/post/a-legacy-of-theatre-in-highlands/",
+    "quote": "Every summer since 1938 ... there has been a season of plays here at the Playhouse",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Annual peregrine nesting closure of Whiteside Mountain climbing routes, mid-January to mid-August",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r08/northcarolina/newsroom/releases/seasonal-restriction-near-peregrine-falcon-nesting-areas",
+    "quote": "Whiteside Mountain All climbing routes between and including Southwest Arete and Mainline are closed ... fully lifted on Aug. 15",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "No public transport; nearest municipal airport Macon County Airport; 2000 census 909 people, 445 households, 1,713 housing units",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina",
+    "quote": "There is no public transportation within or through the town. The nearest municipal airport is Macon County Airport",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "One of the highest incorporated municipalities east of the Mississippi; summer season generally March through November",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina",
+    "quote": "one of the highest incorporated municipalities east of the Mississippi River ... The summer season (generally March through November)",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Founded 1875 by Kelsey and Hutchinson; lines from Chicago to Savannah and New Orleans to New York; named for elevation; 82 in 1880",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina",
+    "quote": "Highlands was founded in 1875 ... drew lines from Chicago to Savannah and from New Orleans to New York City ... named for its lofty elevation",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Hutchinson founded Hutchinson, Kansas in 1871",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hutchinson,_Kansas",
+    "quote": "The city of Hutchinson was founded in 1871 when frontiersman Clinton \"C.C.\" Hutchinson contracted with the Santa Fe Railway",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Founders met in Kansas (Ottawa University)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.franklincokshistory.org/?p=1343",
+    "quote": "Hutchinson established Ottawa University in Kansas, where the two men met",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history",
+    "claim": "839 acres from William Dobson in March 1875; incorporated 1879; crossroads story a legend",
+    "verdict": "supported",
+    "sourceUrl": "https://files.nc.gov/ncdcr/nr/MA0554.pdf",
+    "quote": "All of the district’s approximately sixty acres lie within the 839 acres purchased by the founders",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history",
+    "claim": "Nikwasi mound c. 1000 CE, sacred fire, mother town; 1819 cession; 2019 transfer; EBCI regained ownership 26 February 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nikwasi",
+    "quote": "On February 26, 2026, the Eastern Band of Cherokee Indians officially regained ownership of the Nikwasi Mound",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Whiteside Mountain Cherokee name Sanigilâ’gĭ; inscription confessed in 1946 by Rev. Herman Miles Alley",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Whiteside_Mountain",
+    "quote": "The Cherokee name for Whiteside mountain is Sanigilâ'gĭ ... In 1946, Rev. Herman Miles Alley confessed to carving the engraving.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Bobby Jones and friends founded Highlands Country Club in the 1930s; metro Atlanta visitors",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina",
+    "quote": "In the 1930s ... Bobby Jones of Atlanta and some of his well-heeled golfing buddies founded the Highlands Country Club",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Highlands Biological Station 1927, private; UNC system mid-1970s; WCU center since 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://www.wcu.edu/stories/posts/News/2019/02/highlands-biological-station-becomes-formal-unit-of-wcu/index.aspx",
+    "quote": "It began as a small private research facility ... part of the University of North Carolina system in the mid-1970s",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Whiteside cliffs 750 ft, rock 390–460 million years old, Eastern Continental Divide",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r08/northcarolina/recreation/whiteside-mountain",
+    "quote": "This magnificent rock is about 390 to 460 million years old.",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file names Highlands, North Carolina; CC BY-SA 2.0; Warren LeMay",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_Whiteside_Mountain_Trail,_Whiteside_Mountain,_Highlands,_NC_-_53044659188.jpg",
+    "quote": "English: Highlands, North Carolina ... Creative Commons Attribution-Share Alike 2.0 Generic license",
+    "via": "page"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Appalachian temperate rainforest also called Appalachian cloud forest; high-elevation forests in cloud on 65% of growing-season days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Appalachian_temperate_rainforest",
+    "quote": "The Appalachian temperate rainforest or Appalachian cloud forest is located in the southern Appalachian Mountains … High elevation forests are immersed in clouds on 65% of growth-season days",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "Main Street in Highlands is often wet when the valleys below are dry.",
+    "now": "Highlands is far wetter than the lowlands around it.",
+    "why": "No source compares wet streets in town with dry valleys on the same days; the atlas records (about 2,295 mm here against 1,170–1,810 mm at Asheville and Clayton) support the general contrast only."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Helene’s winds brought down trees across town in 2024.",
+    "now": "Helene’s winds did major damage in town in 2024.",
+    "why": "Local reporting says Highlands sustained major wind damage; no source describes trees down across the whole town."
+   },
+   {
+    "field": "place.soil.drainage",
+    "was": "moderate",
+    "now": "good",
+    "why": "The official Plott series description calls the soil very deep and well drained with moderate permeability; “moderate” drainage understated it."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The official NRCS description places the Plott series in the Southern Blue Ridge, formed in residuum on upper slopes from igneous or high-grade metamorphic rock and mostly in forest. The series pages and the Macon County soil survey could not be opened for this check, so the pH range of 4.8–5.8, organic matter and water holding are an editor’s estimate; test before planting.",
+    "now": "The official NRCS series description, read through search results, places the Plott series on cool, shaded north- to east-facing ridges and slopes of the Southern Blue Ridge, very deep and well drained, formed in residuum from igneous or high-grade metamorphic rock. Its pH and water-holding figures could not be opened for this check, so the pH range of 4.8–5.8, organic matter and water holding are an editor’s estimate; test before planting.",
+    "why": "The series description gives the setting and drainage; “mostly in forest” could not be confirmed, so it was replaced with what the description states."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "The wettest five days of an average year bring about 208 mm; in September 2024 the rain ahead of Helene washed out NC 106 near Blue Valley Falls, and the Cullasaja community flooded.",
+    "now": "The wettest five days of an average year bring about 208 mm. On 26 September 2024, in the heavy rain ahead of Helene, a fill slope failed under NC 106 near the Blue Valley Overlook and closed the road for months, and in Helene itself the Cullasaja community had the county’s worst flooding.",
+    "why": "NCDOT and local reports describe a fill-slope failure near the Blue Valley Overlook, not a washout near “Blue Valley Falls”, a name no source uses."
+   },
+   {
+    "field": "place.settlementsWithinZone[Franklin].note",
+    "was": "built around the Cherokee mound of Nikwasi",
+    "now": "home to the Cherokee mound of Nikwasi",
+    "why": "The Nikwasi page places the mound in Franklin but does not say the town was built around it."
+   },
+   {
+    "field": "place.thingsToDo[Whiteside].note",
+    "was": "A loop of about 3 km climbs above cliffs about 230 m high; rated more difficult. About 8 km by road east of Highlands on US 64 (Forest Service directions); parking is very limited at midday.",
+    "now": "A loop of about 3 km climbs above cliffs about 230 m high and is rated “more difficult”. From Highlands, take US 64 east for about 8 km, then turn onto SR 1680 (Forest Service directions); parking is extremely limited from 9 am to 4 pm, especially on weekends and holidays.",
+    "why": "The Forest Service gives about 5 miles on US 64 and then a turn onto SR 1680, so the trailhead is not 8 km by road; parking hours added from the same page."
+   },
+   {
+    "field": "place.thingsToDo[Dry Falls].note",
+    "was": "A waterfall about 23 m high on the Cullasaja River beside US 64, with an accessible overlook and a path behind the water; the Forest Service warns the rocks are coated in ice in winter.",
+    "now": "A waterfall about 23 m high by the Forest Service’s figure (Wikipedia gives about 20 m) on the Cullasaja River beside US 64, with parking about 3 km by road west of Highlands, an accessible walkway to an overlook and a trail behind the water; the Forest Service warns the rocks are coated in ice in winter.",
+    "why": "Sources differ on the height (75 ft Forest Service, 65 ft Wikipedia); the Forest Service gives the parking area as about 2 miles west of Highlands."
+   },
+   {
+    "field": "place.thingsToDo[Cliffside Lake].note",
+    "was": "Cliffside Lake Recreation Area, near town,",
+    "now": "Cliffside Lake Recreation Area, in the Nantahala National Forest near Highlands,",
+    "why": "No source gives the lake’s distance; the wording now says only what the sources support."
+   },
+   {
+    "field": "place.thingsToDo[Playhouse].label",
+    "was": "See a show at the Highlands Playhouse",
+    "now": "See a summer play at the Highlands Playhouse",
+    "why": "The Playhouse has staged a summer season since 1938; no source gives a March–November season for it."
+   },
+   {
+    "field": "place.thingsToDo[Playhouse].season",
+    "was": "March to November",
+    "now": "summer",
+    "why": "The March–November figure is Wikipedia’s description of the town’s busy season, not the theater’s."
+   },
+   {
+    "field": "place.thingsToDo[Playhouse].note",
+    "was": "A theater founded in 1938; the town also has the Martin-Lipscomb Performing Arts Center and The Bascom visual arts center.",
+    "now": "A summer play was first staged in the Playhouse building, built in 1931 as the school auditorium, in 1938; the town also has the Martin-Lipscomb Performing Arts Center and The Bascom visual arts center.",
+    "why": "The 1938 date is when plays began, not when the theater was built (1931, per the Chamber of Commerce history)."
+   },
+   {
+    "field": "experience.feel",
+    "was": "cloud and rain catch on the plateau",
+    "now": "rain catches on the plateau",
+    "why": "No source measures cloud immersion at the town’s height; the cloud-forest figures in the sources are for the higher spruce–fir peaks."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "From March to May afternoons average about 17°C and nights about 5°C, and rain keeps coming at close to 190 mm a month. The frost-free season averages about 187 days, so tender planting waits; a Plateau rule of thumb is not before Mother’s Day. Peregrine falcons can be seen above Whiteside Mountain’s cliffs in spring and summer, when nesting closures shut its climbing routes.",
+    "now": "From March to May afternoons average about 17°C and nights about 5°C, and rain keeps coming at close to 190 mm a month. The frost-free season averages about 187 days, so tender planting waits; a Plateau rule of thumb is not before Mother’s Day. From mid-January to mid-August the Forest Service closes climbing routes on Whiteside Mountain’s cliffs while peregrine falcons nest.",
+    "why": "No source says the falcons “can be seen” in spring and summer; the Forest Service closure runs from mid-January to mid-August."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "and it falls in the tail of the tropical season",
+    "now": "and it falls in the Atlantic tropical-storm season",
+    "why": "September is the height of the hurricane season, not its tail."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "a walkable small-town center",
+    "now": "a small-town center",
+    "why": "No source rates the town as walkable."
+   },
+   {
+    "field": "experience.texture",
+    "was": "Rain is the price of the cool: about 2,240 mm a year at the station, fog and wet roads, and storms that wash out or block the few roads off the plateau. Most housing units stand empty in the off-season, and specialist care and airline service are far away.",
+    "now": "Rain is the price of the cool: about 2,240 mm a year at the station, wet roads, and storms that wash out or block the few roads off the plateau. At the 2000 census most housing units were not anyone’s main home, and the nearest airport is the small Macon County Airport near Franklin.",
+    "why": "Fog frequency, “empty in the off-season” and distance to specialist care were not sourced; the census housing figures and Wikipedia’s airport note are."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "The Oconee bell, a rare wildflower of streambanks and gorges, is concentrated in the border region of Georgia, North Carolina and South Carolina.",
+    "now": "The Oconee bell, a rare wildflower of riverbanks and gorges, is concentrated in the border region of Georgia, North Carolina and South Carolina, though it grows well below the plateau.",
+    "why": "Wikipedia gives its range as about 185–625 m, far below the town, so the sentence now says so."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "faster than expected according to Forest Service researchers.",
+    "now": "faster than expected, according to a 2009 Forest Service study.",
+    "why": "Date the study the claim rests on."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "In late September 2024 a band of heavy rain fed by moisture from Helene stalled over the southern Appalachians before the storm itself arrived. On 26 September NC 106, the road toward Dillard, washed out near Blue Valley Falls,",
+    "now": "On 25–26 September 2024 a plume of moisture from Helene met a slow-moving cold front and set off a band of heavy “predecessor” rain over the southern Appalachians before the storm itself arrived. On 26 September a fill slope failed under NC 106, the road toward Dillard, near the Blue Valley Overlook,",
+    "why": "The Weather Service describes moisture meeting a slow-moving front, not a stalled band; NCDOT describes a fill-slope failure near the Blue Valley Overlook."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[Forest pests]",
+    "was": "The hemlock woolly adelgid is killing southern Appalachian hemlocks faster than expected, and scientists warn that warm winters could favour another balsam woolly adelgid outbreak on the high peaks.",
+    "now": "A 2009 Forest Service study found the hemlock woolly adelgid killing southern Appalachian hemlocks faster than expected, and a Great Smoky Mountains forester has warned that warm winters and dry summers could favor a resurgence of the balsam woolly adelgid on the high peaks.",
+    "why": "Date the hemlock study and attribute the balsam woolly adelgid warning as the source gives it."
+   },
+   {
+    "field": "history.immersive",
+    "was": "snow that lies for a few days at a time",
+    "now": "snow on the ground on about 37 days of an average year",
+    "why": "The grid record gives snow on the ground on about 37 days; no source gives how long each snow lies."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "promoters who had known each other in Kansas",
+    "now": "promoters who had met in Kansas",
+    "why": "Local accounts say the two met at Ottawa University in Kansas."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "The plateau lay in the homeland of the Cherokee. About 22 km northwest, in what is now Franklin, the town of Nikwasi kept its sacred fire in a townhouse on a platform mound built around 1000 CE; it was one of the Cherokee mother towns. In 1819 the federal government forced the Cherokee of this area to cede their lands, and removal followed in the 1830s. The Eastern Band of Cherokee Indians has since worked to regain sacred sites, and Franklin has transferred the mound to the Nikwasi Initiative, in which the Eastern Band is a partner. Whiteside Mountain keeps a Cherokee name, Sanigilâ’gĭ.",
+    "now": "The plateau lay in the homeland of the Cherokee. About 22 km northwest, in what is now Franklin, the town of Nikwasi kept its sacred fire in a townhouse on a platform mound built around 1000 CE; it was one of the Cherokee mother towns. In 1819 the federal government forced the Cherokee of this area to cede their lands, and removal followed in the 1830s. Franklin transferred the mound to the Nikwasi Initiative, a non-profit set up by the Eastern Band of Cherokee Indians, in 2019, and on 26 February 2026 the Eastern Band regained ownership of the mound. Whiteside Mountain keeps a Cherokee name, Sanigilâ’gĭ.",
+    "why": "Out of date: the Eastern Band regained ownership of the Nikwasi mound on 26 February 2026, after the 2019 transfer to the Nikwasi Initiative."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "the Highlands Playhouse opened in 1938",
+    "now": "summer plays began at the Highlands Playhouse in 1938",
+    "why": "The Playhouse building dates from 1931; 1938 is when the summer plays began."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Atlanta golfer Bobby Jones and his friends founded the Highlands Country Club",
+    "now": "In the 1930s Atlanta golfer Bobby Jones and his friends founded the Highlands Country Club",
+    "why": "Add the decade Wikipedia gives."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "Peregrine falcons were reintroduced there in 1985 under the endangered species program, and climbing routes on its cliffs close each year during nesting season.",
+    "now": "Climbing routes on its cliffs close each year while peregrine falcons, endangered in North Carolina, nest there.",
+    "why": "No source found for a 1985 reintroduction at Whiteside; the Forest Service confirms the annual nesting closure and the state endangered listing."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Southern Appalachian ridges seen from the Whiteside Mountain Trail near Highlands, North Carolina",
+    "now": "View from the Whiteside Mountain Trail near Highlands, North Carolina",
+    "why": "The Commons description says only “View from Whiteside Mountain Trail … Highlands, North Carolina”; it does not name the ridges."
+   }
+  ],
+  "removed": [
+   {
+    "field": "history.deep[1]",
+    "claim": "Peregrine falcons were reintroduced to Whiteside Mountain in 1985 under the endangered species program",
+    "why": "No source found for a 1985 release at Whiteside; searches found only undated mention of releases there."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Peregrine falcons can be seen above Whiteside Mountain’s cliffs in spring and summer",
+    "why": "No source states sightings; replaced with the Forest Service closure dates."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Plott series mostly in forest",
+    "why": "Not confirmed from the series description excerpts."
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Fog, empty housing in the off-season, specialist care far away",
+    "why": "Unsourced; replaced with census housing figures and the airport note."
+   }
+  ]
  }
 }

@@ -1,0 +1,336 @@
+{
+ "results": [
+  {
+   "place": "driggs-id",
+   "field": "history.history[2]",
+   "claim": "Shoshone likely called the range Teewinot, “many pinnacles”",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Teton Range': 'it is likely that the local Shoshone people once called the whole range Teewinot, meaning many pinnacles.' Also checked in the same text: Fort Hall Reservation was founded by the Fort Bridger Treaty of 1868, Shoshone name Pohoko'ikkatee, 132 km SW of Driggs by computation; Driggs 1,984 people in 2020, 28.7% Hispanic or Latino.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Teton_Range",
+   "fix": ""
+  },
+  {
+   "place": "driggs-id",
+   "field": "place.thingsToDo[3]",
+   "claim": "Summer chairlift rides and more than 110 km of bike trails; reached only from the west through Driggs",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Grand Targhee Resort': summer brings 'scenic chairlift rides' and '70+ miles of cross-country and downhill bike trails' (70 mi = 113 km, so 'more than 110 km' holds).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Targhee_Resort",
+   "fix": ""
+  },
+  {
+   "place": "driggs-id",
+   "field": "place.growability.homeGarden",
+   "claim": "Teton County zones from 5a in the valley to 3a at higher elevations",
+   "verdict": "correct",
+   "evidence": "UI Extension Teton County horticulture page, via search snippet because uidaho.edu does not resolve from this session: 'USDA hardiness zones for Teton County range from Zone 5a in the valley to 3a in higher elevations'; gardening 'can be rewarding, but there can be some challenges, with our short, high-elevation climate'; it lists BUL 859 on short-season, high-altitude gardening. The frost-day figure comes from the grid and was not judged.",
+   "sourceUrl": "https://www.uidaho.edu/extension/county/teton/horticulture",
+   "fix": ""
+  },
+  {
+   "place": "driggs-id",
+   "field": "place.settlementsWithinZone[3]",
+   "claim": "Alta CDP 429 (2020), between Driggs and Grand Targhee",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Alta, Wyoming': a CDP with 429 people in the 2020 census, at 43.7539, -111.0036, east of the Idaho line and between Driggs and Grand Targhee. Computed from Driggs (43.7232, -111.1111): 9.3 km on a bearing of 68 degrees, which is ENE.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Alta,_Wyoming",
+   "fix": ""
+  },
+  {
+   "place": "driggs-id",
+   "field": "place.growability.orchard",
+   "claim": "BYU–Idaho orchard: 1984 winter below −40 °F killed most trees except those on Antonovka",
+   "verdict": "correct",
+   "evidence": "BYU-Idaho 'Our Orchard' page, via search snippet because byui.edu does not resolve from this session: 'in 1984 Rexburg experienced a severe winter with temperatures dropping below -40 F ... many of the apple trees died except those that had Antinovka rootstock, a hardy, Russian rootstock.' Since -40 F equals -40 C, the text's '-40 °C' is exact. UI BUL 867 names Antonovka ('Antanovka') as a standard rootstock for short-season, high-altitude Idaho. I could not see McIntosh in the bulletin's variety table excerpt.",
+   "sourceUrl": "https://www.byui.edu/agriculture-and-food-science/plant-sciences/our-orchard",
+   "fix": ""
+  },
+  {
+   "place": "driggs-id",
+   "field": "profile.deepSections[2]",
+   "claim": "Tetonia centre produces all seed potatoes for Northwest growers through the Foundation Seed Program",
+   "verdict": "correct",
+   "evidence": "UI Tetonia R&E Center page, via search snippet: Tetonia 'produces all of the seed potatoes and 80% of the oat, wheat and barley seed available to northwest growers through the Idaho Foundation Seed Program' and is 'the primary breeding location for new varieties of spring barley, oat, hard red winter and spring wheats'. Edible Idaho describes the Teton Seed Potato Management Area as 3,800 acres, which is about 1,540 ha and matches 'about 1,500 ha'.",
+   "sourceUrl": "https://www.uidaho.edu/cals/tetonia-research-and-extension-center",
+   "fix": ""
+  },
+  {
+   "place": "traverse-city-mi",
+   "field": "place.settlementsWithinZone",
+   "claim": "GTB pow-wow at Peshawbestown each August",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Peshawbestown, Michigan': the community is on M-22, at 45.0242, -85.6008; 'the tribe holds the Peshawbestown Pow-Wow each August'; it grew from a Catholic mission begun around 1850. The GTB Wikipedia article puts the tribal offices in Peshawbestown. Computed from Traverse City: 29.1 km at 3 degrees, which is N. Suttons Bay is 23.7 km N (613 people in 2020, founded 1854).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Peshawbestown,_Michigan",
+   "fix": ""
+  },
+  {
+   "place": "traverse-city-mi",
+   "field": "history.deep",
+   "claim": "Recognition sought 1934 and 1943; Dodie Harris Chambers from 1978",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Grand Traverse Band of Ottawa and Chippewa Indians': 'they applied for federal recognition in 1934 and 1943 and were denied ... in 1978 Dodie Harris Chambers led an effort for recognition ... on May 27, 1980, the tribe was formally recognized'. The reservation was established by the Secretary of the Interior on 27 May 1980, and the tribal offices are in Peshawbestown.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Traverse_Band_of_Ottawa_and_Chippewa_Indians",
+   "fix": ""
+  },
+  {
+   "place": "traverse-city-mi",
+   "field": "place.growability.growsWell",
+   "claim": "Suttons Bay grows sweet and tart cherries",
+   "verdict": "correct",
+   "evidence": "The field is a list: Montmorency tart cherries, sweet cherries, apples, and Riesling, Chardonnay, Pinot gris and Pinot noir. Wikipedia 'Old Mission Peninsula AVA' lists all four grapes and the peninsula's 'extensive cherry orchards'. Wikipedia 'Suttons Bay' says the village produces sweet and tart cherries.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Old_Mission_Peninsula_AVA",
+   "fix": ""
+  },
+  {
+   "place": "traverse-city-mi",
+   "field": "place.risks.storm.note",
+   "claim": "2 August 2015: straight-line winds of about 95–130 km/h, locally 145–160 km/h; thousands of trees and power lines down; Glen Arbor damage",
+   "verdict": "correct",
+   "evidence": "NWS Gaylord recap of 2 Aug 2015: '60-80 mph (locally 90-100 mph) straight-line winds', which is 97-129 km/h and locally 145-161 km/h; 'Thousands of downed trees and power lines were reported'; the page shows damage in Glen Arbor.",
+   "sourceUrl": "https://www.weather.gov/apx/2015aug2recap",
+   "fix": ""
+  },
+  {
+   "place": "traverse-city-mi",
+   "field": "place.summaryImmersive",
+   "claim": "Michigan leads US tart cherry production; 2012 frost lost over 90% of crop",
+   "verdict": "correct",
+   "evidence": "Michigan Public reported 11.6 million lb of Michigan tart cherries in 2012 against 157.5 million in 2011, a 92% drop, and called Michigan 'usually the nation's top producer'. Coverage describes a warm March followed by April freezes. Also checked in the same text: the Old Mission Peninsula is 17 mi (27 km) long (Wikipedia), and the Leelanau AVA petition comment says the lake 'delays fruit development in the spring generally beyond the most serious frost period'.",
+   "sourceUrl": "https://www.michiganpublic.org/economy/2013-01-29/its-official-2012-worst-year-on-record-for-michigan-cherry-growers",
+   "fix": ""
+  },
+  {
+   "place": "traverse-city-mi",
+   "field": "place.risks.coastal.note",
+   "claim": "October 2019 water over Clinch Park; Marina Drive closed; Boardman River wall undermined",
+   "verdict": "correct",
+   "evidence": "Traverse Ticker and the NWS Gaylord storm report for 16 Oct 2019: high water washed over the Clinch Park Marina lot and waves flooded Clinch Park sidewalks; the east end of Marina Drive was closed. A city document and Traverse Ticker report the Boardman River wall from Union to Park Street being undermined by high water, with scouring on three occasions in spring 2020.",
+   "sourceUrl": "https://www.traverseticker.com/news/weather-wreaks-havoc-locally",
+   "fix": ""
+  },
+  {
+   "place": "ithaca-ny",
+   "field": "place.summaryImmersive",
+   "claim": "Cornell campus bounded by Fall and Cascadilla Creeks",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Cornell University': the campus is on East Hill and 'bordered by two gorges, Fall Creek Gorge and Cascadilla Gorge.' Wikipedia 'Cayuga Lake': 61.4 km long and 133 m deep, with a surface at 116 m, so the floor is below sea level.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Cornell_University",
+   "fix": ""
+  },
+  {
+   "place": "ithaca-ny",
+   "field": "place.risks.landslide",
+   "claim": "Most Treman trails closed in winter for snow and ice",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Robert H. Treman State Park': 'Because of dangerous conditions created by snow and ice, most of the park's trails are inaccessible in the winter.' Cornell Botanic Gardens' Dec 2025 update, via search snippet: the Cascadilla Gorge trail is closed for the winter. Ithaca Trails: a Fall Creek Gorge trail section west of the suspension bridge 'is unstable and closed'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Robert_H._Treman_State_Park",
+   "fix": ""
+  },
+  {
+   "place": "ithaca-ny",
+   "field": "place.municipality",
+   "claim": "Ithaca, population 32,108 (2020); village 1821, city 1888",
+   "verdict": "correct",
+   "evidence": "The field holds only 'Ithaca', which is correct. The facts in the summary also check out: Wikipedia gives 32,108 people in 2020, a village in 1821 and a city in 1888.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+   "fix": ""
+  },
+  {
+   "place": "ithaca-ny",
+   "field": "place.risks.extremeHeat",
+   "claim": "Station record 39 °C on 9 July 1936; −32 °C on 2 February 1961",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Ithaca, New York' climate table (Cornell University station, NOAA): record high 103 F (39 C) on 9 July 1936. The text claims only the record high; the -32 C low in the summary is not in the field, though Wikipedia gives -25 F (-32 C) on 2 Feb 1961.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+   "fix": ""
+  },
+  {
+   "place": "ithaca-ny",
+   "field": "place.thingsToDo",
+   "claim": "Museum of the Earth 2003, PRI founded 1932; fossil-rich north of Ithaca",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Museum of the Earth': opened in 2003 (29 Sept 2003) as part of PRI, with Devonian of Central New York exhibits. Wikipedia 'Paleontological Research Institution': founded in 1932 by Gilbert Harris. Earth@Home and Museum of the Earth: fossils are rare in the gorges at the south end of Cayuga Lake, while the rich Hamilton Group exposures at Salmon Creek lie about 16 km north of campus.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Paleontological_Research_Institution",
+   "fix": ""
+  },
+  {
+   "place": "ithaca-ny",
+   "field": "place.risks.storm",
+   "claim": "Microburst 24 July 2023, 100 mph (about 160 km/h), Enfield to 2 NW Ithaca, two barns destroyed",
+   "verdict": "correct",
+   "evidence": "NWS Binghamton survey for 24 July 2023: peak '100 mph estimated' (161 km/h), path from 3 NE Enfield to 2 NW Ithaca (2 mi is about 3.2 km), 'destroyed two barns', with uprooted trees.",
+   "sourceUrl": "https://www.weather.gov/bgm/pastSevereJuly242023",
+   "fix": ""
+  },
+  {
+   "place": "grand-marais-mn",
+   "field": "place.summaryImmersive",
+   "claim": "Lighthouse at the outer end of the breakwater",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Grand Marais Light': on the outer end of a breakwater, with a 34 ft (10 m) skeletal steel tower, so 'small lighthouse' fits. Grand Marais had 1,337 people in 2020.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais_Light",
+   "fix": ""
+  },
+  {
+   "place": "grand-marais-mn",
+   "field": "place.soil.notes",
+   "claim": "North Shore Highlands soils in red and brown rocky till, shallow, thin drift with bedrock near surface",
+   "verdict": "correct",
+   "evidence": "Minnesota DNR ECS, North Shore Highlands subsection (via search snippets): 'Soils are formed in red and brown glacial till and are very rocky' and 'commonly shallow'; 'glacial drift is thin over the entire subsection and bedrock is exposed or near the surface'; the tills are of the Superior Lobe.",
+   "sourceUrl": "https://dnr.state.mn.us/ecs/212Lb/index.html",
+   "fix": ""
+  },
+  {
+   "place": "grand-marais-mn",
+   "field": "history.history[2]",
+   "claim": "Birney Quick of the Minneapolis School of Art started a summer painting school in 1947; longest-lived art colony in Minnesota",
+   "verdict": "correct",
+   "evidence": "MNopedia/MinnPost: Birney Quick, an instructor at the Minneapolis School of Art, opened the Outdoor School of Painting in Grand Marais in 1947 (an eight-week summer session); the colony is 'Minnesota's longest-lived art colony'. Wikipedia 'Grand Marais': North House Folk School founded in 1997; 1,337 people in 2020.",
+   "sourceUrl": "https://www.minnpost.com/mnopedia/2013/03/grand-marais-home-minnesotas-longest-lived-art-colony/",
+   "fix": ""
+  },
+  {
+   "place": "grand-marais-mn",
+   "field": "place.settlementsWithinZone",
+   "claim": "Tofte founded 1893 by Norwegian settlers; fishing museum opened 1996; Scandinavian fishing 1880s–1940s",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Tofte, Minnesota': founded in 1893 by Norwegian settlers (the Tofte brothers and others); the North Shore Commercial Fishing Museum opened in 1996; coordinates 47.5739, -90.8364. Computed from Grand Marais: 42.4 km on a bearing of 243 degrees, which is WSW.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tofte,_Minnesota",
+   "fix": ""
+  },
+  {
+   "place": "grand-marais-mn",
+   "field": "place.thingsToDo",
+   "claim": "Fisherman’s Picnic first weekend of August; herring from local commercial fishermen; fireworks and parade",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Grand Marais, Minnesota': Fisherman's Picnic is held 'during the first weekend in August'; it began when the economy depended on logging and commercial fishing; the fish fry serves Lake Superior herring 'still supplied by local commercial fishermen'; there are 'fireworks over the harbor, contests, and a parade'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Marais,_Minnesota",
+   "fix": ""
+  },
+  {
+   "place": "grand-marais-mn",
+   "field": "place.liveSignals.note",
+   "claim": "Hundreds of full-time residents, thousands of part-time properties on the Gunflint Trail",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Gunflint Trail': year-round residents number 'in the hundreds' and 'thousands have cabins or other part-time residential properties'. Wikipedia 'Cook County': 5,600 people in 2020, median age 53.1. Duluth computed at 171 km SW.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Gunflint_Trail",
+   "fix": ""
+  },
+  {
+   "place": "highlands-nc",
+   "field": "place.risks.storm",
+   "claim": "Helene gusts 55–70 mph (about 90–110 km/h), likely higher at elevation",
+   "verdict": "correct",
+   "evidence": "NWS GSP Helene summary: 'Frequent wind gusts of 55 to 70 mph [89-113 km/h], with occasional gusts of 80 mph...and likely as high as 100 mph across the higher elevations.' A Macon County Emergency Services press release (8 Oct 2024) names Highlands as 'sustaining major wind damage'.",
+   "sourceUrl": "https://www.weather.gov/media/gsp/TropicalEventSummary/PSHGSP_2024AL09_Helene_Summary.pdf",
+   "fix": ""
+  },
+  {
+   "place": "highlands-nc",
+   "field": "history.history",
+   "claim": "839 acres from William Dobson in March 1875; incorporated 1879; crossroads story a legend",
+   "verdict": "correct",
+   "evidence": "Highlands Historical Society newsletters and Laurel Magazine (via search): Kelsey and Hutchinson bought 839 acres (340 ha) from William Dobson on 26 March 1875; the Society's timeline gives 1879 for incorporation. The Highlands Chamber calls the map-lines story an 'often-told legend' whose 'veracity ... is doubtful'. Wikipedia: 82 people in 1880 and 1,072 in 2020; Bobby Jones founded the Highlands Country Club in the 1930s.",
+   "sourceUrl": "https://www.highlandschamber.org/articles/post/x-marks-the-spot/",
+   "fix": ""
+  },
+  {
+   "place": "highlands-nc",
+   "field": "place.risks.smoke",
+   "claim": "Poor air quality in Asheville and western North Carolina in 2016",
+   "verdict": "correct",
+   "evidence": "Wikipedia '2016 Southeastern United States wildfires': 'Poor air quality was an issue in Asheville and other parts of western North Carolina.' NC DEQ and the WNC air agency issued Code Red and unhealthy particle forecasts in November 2016.",
+   "sourceUrl": "https://deq.nc.gov/news/press-releases/2016/11/17/air-quality-officials-expand-health-notice-related-wildfires",
+   "fix": ""
+  },
+  {
+   "place": "highlands-nc",
+   "field": "place.reliefContext",
+   "claim": "Whiteside Mountain about 6 km east-northeast",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Whiteside Mountain': 35.0809, -83.1382. Computed from Highlands (35.0526, -83.1969): 6.2 km on a bearing of 59 degrees, which is ENE.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Whiteside_Mountain",
+   "fix": ""
+  },
+  {
+   "place": "highlands-nc",
+   "field": "place.settlementsWithinZone",
+   "claim": "Scaly Mountain on NC 106 southwest of Highlands; skiing until 2004, now snow tubing late October–late March with snowmaking",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Scaly Mountain, North Carolina': on NC 106 SW of Highlands, near the Georgia line; skiing ended in early 2004 and the slope reopened for snow tubing (late October to late March, with snowmaking); coordinates 35.0117, -83.3164. Computed from Highlands: 11.8 km on a bearing of 247 degrees, which is WSW.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Scaly_Mountain,_North_Carolina",
+   "fix": ""
+  },
+  {
+   "place": "highlands-nc",
+   "field": "place.reliefContext",
+   "claim": "Whiteside Mountain rises to about 1,500 m",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Whiteside Mountain': summit at 4,930 ft (1,500 m).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Whiteside_Mountain",
+   "fix": ""
+  },
+  {
+   "place": "boulder-co",
+   "field": "place.thingsToDo[1]",
+   "claim": "Eldorado Canyon State Park 885 acres (358 ha), established 1978, south of Boulder",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Eldorado Canyon State Park': 885 acres (3.58 km², which is 358 ha), established in 1978, at 39.9306, -105.2917; a photo caption shows the Redgarden Wall. Computed from Boulder: 9.6 km on a bearing of 191 degrees, which is S. CPW issues seasonal raptor closures, for example the Redgarden Wall wildlife closure notice.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Eldorado_Canyon_State_Park",
+   "fix": ""
+  },
+  {
+   "place": "boulder-co",
+   "field": "place.risks.smoke.note",
+   "claim": "Over 45 unhealthy air days in summer 2020 vs 32 in 2019",
+   "verdict": "correct",
+   "evidence": "Boulder County OSCAR newsletter, Oct 2020 (via search snippet, since bouldercounty.gov does not resolve from this session): the county recorded 'over 45 unhealthy air quality days this summer compared to 32 in 2019'. Also checked: CalWood about 10,100 acres (about 4,090 ha) and Cameron Peak 208,913 acres (about 84,500 ha).",
+   "sourceUrl": "https://bouldercounty.gov/news/oscar-newsletter-october-2020",
+   "fix": ""
+  },
+  {
+   "place": "boulder-co",
+   "field": "place.liveSignals.note",
+   "claim": "Flatiron Flyer bus rapid transit to Denver",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Flatiron Flyer': an RTD express service along US 36 between Boulder and Denver Union Station, opened in 2016 and still running. RTD and CDOT brand it bus rapid transit, though ITDP rates it 'Not BRT'. DIA computed at 53.7 km ESE. Boulder Reporting Lab (Jan 2024) reports the repeal of the growth cap.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Flatiron_Flyer",
+   "fix": ""
+  },
+  {
+   "place": "boulder-co",
+   "field": "place.thingsToDo[2]",
+   "claim": "Colorado Music Festival founded 1976 plays in Chautauqua Auditorium",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Colorado Music Festival': founded in 1976 by Giora Bernstein, with the Chautauqua Auditorium as its principal venue. Wikipedia 'Colorado Chautauqua': the auditorium was built in 1898.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Colorado_Music_Festival",
+   "fix": ""
+  },
+  {
+   "place": "boulder-co",
+   "field": "place.thingsToDo[3]",
+   "claim": "Pearl Street Mall four blocks 11th–15th St; courthouse on 1300 block",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Pearl Street Mall': 'a four-block pedestrian mall' between 11th and 15th Streets in a historic district; the Boulder County Courthouse is on the north side 'in the 1300 block'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Pearl_Street_Mall",
+   "fix": ""
+  },
+  {
+   "place": "boulder-co",
+   "field": "place.settlementsWithinZone[2]",
+   "claim": "Louisville 21,226 (2020); Welch Mine 1877; Marshall Fire",
+   "verdict": "correct",
+   "evidence": "Wikipedia 'Louisville, Colorado': 21,226 people in 2020; the town grew from the Welch Mine (1877), the first coal mine in the Northern Coalfield; 553 homes were destroyed in the December 2021 Marshall Fire; coordinates 39.9706, -105.1306. Computed from Boulder: 12.9 km on a bearing of 112 degrees, which is ESE.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Louisville,_Colorado",
+   "fix": ""
+  }
+ ],
+ "counts": {
+  "correct": 36,
+  "wrong": 0,
+  "framing": 0,
+  "unverifiable": 0,
+  "total": 36
+ },
+ "notes": "Upgrade batch 3 (Driggs, Traverse City, Ithaca, Grand Marais, Highlands, Boulder): 36 claims drawn at random (6 per place, seed 20261215, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block. 36 correct, 0 wrong, 0 framing, 0 unverifiable; every distance and direction recomputed (10 checked). Close calls tightened by the owner: Driggs' BYU–Idaho orchard now says 'many' trees died, as the source does. Separately, the quality gate's livability test found Traverse City's living-costs note with one source; it now has three, and the hospital's opening year was dropped (1915 in its own article, 1925 in the city's)."
+}
