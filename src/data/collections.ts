@@ -79,7 +79,7 @@ export const COLLECTIONS: Collection[] = [
     subtitle: "Slopes that stay above the valley frost",
     description: "Hillside towns that sit above the pool of cold air on the valley floor on clear nights. Spring frost ends earlier and autumn frost comes later than in the bottomland nearby, which is why orchards and old farmhouses are found on these slopes. The effect is local: it can change within a few hundred metres up or down the hill, so check the exact site.",
     tone: "ochre",
-    placeIds: ["black-mountain-nc", "hood-river-or", "ashland-or", "sedona-az", "viroqua-wi", "gatlinburg-tn"],
+    placeIds: ["tryon-nc", "hood-river-or", "ashland-or", "sedona-az", "viroqua-wi", "gatlinburg-tn"],
   },
   {
     id: "chinook-country",

@@ -238,16 +238,32 @@ function searchField(parts: readonly string[]): string {
  * Cached fields carry the version they were built at, so every copy of a
  * place (scenario-projected ones included) picks the text up.
  */
-interface DeferredSearchProse { experience: readonly string[]; chapters: readonly string[] }
+interface DeferredSearchProse {
+  experience: readonly string[];
+  chapters: readonly string[];
+  /** One-line notes of settlements, things to do and nearby contrasts, index by index (round 19). */
+  notes?: DeferredSearchNotes;
+}
+export interface DeferredSearchNotes {
+  settlement?: readonly (string | null)[];
+  activity?: readonly (string | null)[];
+  contrast?: readonly string[];
+}
 const DEFERRED_SEARCH_PROSE = new Map<string, DeferredSearchProse>();
 let deferredProseVersion = 0;
 /** Bumps whenever deferred text arrives; consumers that memoise search results depend on it. */
 export function deferredSearchProseVersion(): number {
   return deferredProseVersion;
 }
-export function addDeferredSearchProse(id: string, experience: readonly string[], chapters: readonly string[]): void {
-  if ((experience.length === 0 && chapters.length === 0) || DEFERRED_SEARCH_PROSE.has(id)) return;
-  DEFERRED_SEARCH_PROSE.set(id, { experience, chapters });
+export function addDeferredSearchProse(
+  id: string,
+  experience: readonly string[],
+  chapters: readonly string[],
+  notes?: DeferredSearchNotes,
+): void {
+  const hasNotes = Boolean(notes?.settlement?.length || notes?.activity?.length || notes?.contrast?.length);
+  if ((experience.length === 0 && chapters.length === 0 && !hasNotes) || DEFERRED_SEARCH_PROSE.has(id)) return;
+  DEFERRED_SEARCH_PROSE.set(id, { experience, chapters, ...(hasNotes ? { notes } : {}) });
   deferredProseVersion++;
 }
 
@@ -308,13 +324,13 @@ export function getPlaceSearchFields(place: Place): PlaceSearchFields {
       ...place.travelFit,
       place.whoWouldLove,
       place.whoMightNot,
-      ...settlements.map(s => s.note ?? ""),
-      ...activities.map(a => `${a.label} ${a.note ?? ""}`),
+      ...settlements.map((s, i) => s.note ?? deferred?.notes?.settlement?.[i] ?? ""),
+      ...activities.map((a, i) => `${a.label} ${a.note ?? deferred?.notes?.activity?.[i] ?? ""}`),
       ...(place.experience ? experienceSearchParts(place.experience) : deferred?.experience ?? []),
       ...(place.deepSections ?? []).map(s => `${s.title} ${s.paragraphs.join(" ")}`),
       ...(place.deepSections ? [] : deferred?.chapters ?? []),
     ]),
-    crossReference: searchField((place.nearbyContrasts ?? []).map(c => `${c.label} ${c.note}`)),
+    crossReference: searchField((place.nearbyContrasts ?? []).map((c, i) => `${c.label} ${c.note || deferred?.notes?.contrast?.[i] || ""}`)),
   };
   PLACE_SEARCH_FIELDS.set(place, fields);
   FIELDS_VERSION.set(fields, deferredProseVersion);

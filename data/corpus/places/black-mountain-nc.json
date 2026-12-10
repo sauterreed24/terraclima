@@ -7,26 +7,24 @@
   "country": "USA",
   "region": "North Carolina",
   "municipality": "Black Mountain",
-  "name": "Black Mountain & the Swannanoa Thermal Belt",
+  "name": "Black Mountain & the Swannanoa Valley",
   "lat": 35.6176,
   "lon": -82.3217,
-  "elevationM": 700,
-  "reliefContext": "East-facing flank of the Blue Ridge, with the Black Mountains (including Mt. Mitchell, 2037 m) rising sharply to the north.",
-  "biome": "Southern Appalachian mixed mesophytic forest",
-  "koppen": "Cfa / Cfb transition",
+  "elevationM": 711,
+  "reliefContext": "Black Mountain lies on the floor of the upper Swannanoa valley, at an elevation of 711 m. The river rises near Swannanoa Gap, about 5 km east, where waters part for the Gulf and the Atlantic, and north of town the Black Mountains climb to Mount Mitchell, at an elevation of 2,037 m, about 17 km north-northeast.",
+  "biome": "Blue Ridge hardwood forest in the valley, rising to Southern Appalachian red spruce–Fraser fir forest on the Black Mountains crest",
+  "koppen": "Cfa",
   "archetypes": [
-   "thermal-belt",
-   "mild-winter-foothills",
-   "piedmont-transition"
+   "cold-air-pool"
   ],
   "drivers": [
    "cold-air-drainage",
-   "aspect-slope",
+   "orographic-lift",
    "elevation-lapse-rate"
   ],
-  "summaryShort": "A classic Southern-Appalachian thermal belt — mid-slope homes dodge both the frost pockets below and the ridge cold above.",
-  "summaryImmersive": "Generations of orchardists and tobacco farmers settled mid-slope in the Swannanoa Valley on purpose. On clear calm autumn nights, cold air drains past the 700–900 m thermal belt into the valley floor, and the ridge above loses heat to space — but the thermal belt itself stays mild enough to save an apple crop. Summers are temperate rather than sweltering: even in late July, a 2000 m Black Mountains crest less than 20 km away sits near 18–19°C. The landscape stacks climates vertically: rhododendron-bay coves at the valley floor, oak-hickory on mid-slopes, spruce-fir on Mitchell's summit. Fog and cloud caps are common on upper ridges while the thermal belt basks in sun. Winter here is real but merciful — three to four proper snow events a year, most of which melt within days thanks to radiational warming on south-facing slopes.",
-  "whyDistinct": "The Southern Appalachians produce pronounced cold-air-drainage patterns on still nights. The Swannanoa Valley is a textbook example: mid-slope homes at 700–900 m enjoy a band that stays 3–7°C warmer than the valley floor in radiative winter mornings, with a growing season typically 2–4 weeks longer. The nearby Black Mountains add lapse-rate cooling and orographic precipitation enhancement.",
+  "summaryShort": "A railroad and church-retreat town on the Swannanoa River, below the highest peak east of the Mississippi; the warm slope band in its name is inferred from terrain, not measured.",
+  "summaryImmersive": "State Street runs along the floor of the upper Swannanoa valley, and the river that drains it rises near Swannanoa Gap, only about 5 km east, where waters part for the Gulf and the Atlantic. North of town the Black Mountains climb to Mount Mitchell, about 17 km north-northeast, whose summit station records a July normal maximum of about 19°C, some 9°C cooler than the valley. The 1 km grid record gives Black Mountain frost on about 93 nights a year, snow on the ground on about 17 days, and about 1,440 mm of precipitation, roughly 270 mm more than Asheville, 21 km west. The old orchard idea of a thermal belt, mild slopes above a frosty valley floor, fits this terrain, but no local measurements of it were found. September 2024 showed the other face of the geography, when Helene’s flood ran down the Swannanoa from Black Mountain to Asheville.",
+  "whyDistinct": "Two pieces of terrain shape the valley. On clear, calm nights the ground cools, the chilled air grows dense and drains downhill, so frost gathers on low ground while slopes a little higher can stay milder; orchard advice in these mountains rests on that drainage, but no slope-and-valley measurements for the Swannanoa were found, so the town’s thermal belt is inferred from terrain. The second is height: the Black Mountains rise about 1,300 m above town within 17 km, and in the editor’s reading the climb that moist air makes over the escarpment and the range helps explain why the 1 km grid gives Black Mountain about 270 mm more precipitation a year than Asheville at nearly the same temperatures.",
   "climate": {
    "tempHighC": [
     7.6,
@@ -121,107 +119,94 @@
    "diurnalWinterC": 11
   },
   "soil": {
-   "texture": "Sandy clay loam over weathered gneiss/schist; cove soils are deep and fertile",
+   "texture": "Deep, well-drained loamy soils on cove benches, fans and toe slopes (such as the Tate series), formed in colluvium from high-grade metamorphic rocks such as gneiss; thinner soils on the steeper ridges",
    "drainage": "good",
    "phRange": [
-    5,
-    6.2
-   ],
-   "organicMatterPct": [
-    3,
-    8
+    4.5,
+    5.5
    ],
    "waterHolding": "moderate",
-   "notes": "Appalachian cove soils are among the most fertile forest soils in eastern North America. Slopes vary in depth; ridge-top soils are thinner and more acidic."
+   "notes": "The NRCS series description places Tate soils on benches, fans and toe slopes of Blue Ridge coves. The pH range is NC State Extension’s statewide figure for native North Carolina soils, not a local measurement; most garden plants need lime, applied as a soil test advises."
   },
   "growability": {
    "score": 80,
    "hardinessZone": "7b",
    "growsWell": [
-    "Apples (heritage varieties)",
-    "Pears",
-    "Grapes (hybrids)",
-    "Blueberries",
-    "Rhododendron and azalea",
-    "Paw-paw",
-    "Shiitake mushrooms on oak",
-    "Cool-season brassicas"
+    "Apples on sloping ground that lets cold air drain away",
+    "Pears, in fire-blight-resistant varieties",
+    "Plums",
+    "Chestnuts",
+    "Cool-season vegetables, sown before tender crops go out around Mother’s Day"
    ],
    "tricky": [
-    "Citrus (no)",
-    "Mediterranean herbs (winter wet kills rosemary)",
-    "Tender perennials from zones warmer than 8a"
+    "Tender vegetables and annuals set out before mid-May, while a hard frost is still possible",
+    "Fruit trees on the valley floor, or upslope of trees, houses and brush that dam cold air",
+    "Apples and pears in wet springs, when fire blight infection alerts go out",
+    "Plants that want near-neutral soil, unless lime is applied by soil test"
    ],
-   "orchard": "Historic apple and pear belt. Thermal-belt siting on mid-slopes extends bloom safety by weeks.",
-   "homeGarden": "The eastern US mix of summer humidity and winter variability is a real variable, but the cove-soil fertility and long shoulder seasons reward serious gardeners richly."
+   "orchard": "NC State Extension lists apples, pears, plums and chestnuts for western North Carolina and notes that a small difference in elevation can mean a full crop or none after a spring frost; its small-orchard production guide favours a site that slopes downhill without obstructions, since trees, houses and brush can hold cold air in a frost pocket.",
+   "homeGarden": "The 2023 USDA map shades the valley zone 7b, but the calendar matters more than the zone: Buncombe’s Master Gardeners wait until about Mother’s Day for tender crops and keep row cover handy, and acid soils take lime only as a soil test advises."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening",
-    "note": "Rare historically but the 2016 Chimney Tops fire changed expectations."
+    "trend": "mixed",
+    "note": "During the autumn 2016 drought the Party Rock Fire burned about 2,900 ha and forced about 1,000 people to evacuate around Bat Cave, Chimney Rock and Lake Lure; forested slopes ring the town."
    },
    "flood": {
-    "level": "elevated",
+    "level": "high",
     "trend": "worsening",
-    "note": "Remnant tropical systems and convective rainbombs are the primary flood drivers (cf. 2024 Helene)."
+    "note": "Helene’s flood in September 2024 killed dozens and destroyed hundreds of structures along the Swannanoa from Black Mountain to Asheville; the Biltmore Village gauge crested at a stage of about 8.3 m, some 2 m above the 1916 record."
    },
    "drought": {
-    "level": "low",
-    "trend": "mixed"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Rain falls in every month, but in October 2016 Asheville’s airport went ten days without rain and the area slid into severe drought ahead of that autumn’s fires."
    },
    "extremeHeat": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The grid record averages a day above 35°C only about one year in ten and almost no nights above 20°C; EPA expects hot days to increase across North Carolina."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "Frost comes on about 93 nights a year and the coldest night of an average year is about −15°C; Mount Mitchell, about 17 km north-northeast, holds the state record low."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Poor air quality affected Asheville and other parts of western North Carolina during the November 2016 wildfires."
    },
    "storm": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "Tropical system tails; winter ice storms."
+    "note": "Helene brought frequent gusts of about 90–110 km/h, occasionally 130 km/h and likely near 160 km/h on high ground, dropping trees onto houses and power lines across the mountains."
    },
    "landslide": {
-    "level": "elevated",
+    "level": "high",
     "trend": "worsening",
-    "note": "Saturated slopes + intense rainfall are the classic Appalachian landslide recipe."
+    "note": "The USGS mapped more than 2,200 landslides after Helene and names Black Mountain among the towns where homes were buried under debris."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland on the Blue Ridge, with no exposure to sea-level rise or storm surge."
    }
   },
-  "localContrast": [
-   {
-    "radiusKm": 25,
-    "winterLowDeltaC": 4,
-    "growingSeasonDeltaDays": 20,
-    "note": "vs valley-floor Swannanoa — mid-slope stays 3–5°C warmer on radiative nights."
-   },
-   {
-    "radiusKm": 50,
-    "summerHighDeltaC": -3,
-    "note": "vs Asheville basin — thermal-belt ridges are cooler in summer afternoons."
-   }
-  ],
   "nearbyContrasts": [
    {
-    "label": "Asheville basin floor",
-    "note": "Asheville's lower basin is a cold pocket; thermal belt above stays milder."
+    "placeId": "asheville-nc",
+    "label": "Asheville, NC",
+    "note": "About 21 km west, where the Swannanoa joins the French Broad, at an elevation of about 650 m: its atlas record gives nearly the same winter nights (near −2°C) and summer afternoons (near 28°C) as Black Mountain’s, but about 1,170 mm of precipitation a year against about 1,440 mm."
    },
    {
-    "label": "Mt. Mitchell summit (2037 m)",
-    "note": "The highest point east of the Mississippi; July mean high ~18°C, annual precip ~2000 mm, spruce-fir forest."
+    "label": "Mount Mitchell summit",
+    "note": "About 17 km north-northeast and some 1,300 m higher: the summit station’s 1991–2020 normals give a July mean maximum of 19.3°C, about 2,060 mm of precipitation a year and a Köppen Dfb climate, and it holds North Carolina’s record low, −36.7°C on 21 January 1985."
    },
    {
-    "label": "Highlands / Cashiers (cloud-forest uplift)",
-    "note": "Wetter, foggier, cooler — a different subalpine microclimate some 100 km southwest."
+    "label": "Montreat, NC",
+    "note": "About 3.8 km north-northeast, at an elevation of 830 m in the valley of Flat Creek, which feeds the Swannanoa; mountains close it in on three sides and NC 9 is its only road."
    }
   ],
   "scores": {
@@ -235,154 +220,954 @@
   "liveSignals": {
    "costPressure": 48,
    "accessFriction": 22,
-   "note": "Asheville-metro housing has tightened post-2020 but remains well below coastal-California medians; Mission Hospital + Asheville Regional Airport are 20 minutes away.",
+   "note": "Interstate 40 runs just south of downtown, about 24 km by road to Asheville. In 2020 the town’s median age was 51.6 and 12.7% of its 4,476 housing units stood vacant; Helene cut its power, water and sewer for days in 2024.",
    "sources": [
     {
-     "label": "Niche — Black Mountain NC",
-     "url": "https://www.niche.com/places-to-live/black-mountain-buncombe-nc/"
+     "label": "Wikipedia — Black Mountain, North Carolina (geography, 2020 census, Helene)",
+     "url": "https://en.wikipedia.org/wiki/Black_Mountain,_North_Carolina"
     },
     {
-     "label": "NOAA — Black Mountain climate normals",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "NWS Greenville-Spartanburg — Helene flood event summary, 26–27 September 2024",
+     "url": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum"
     }
    ]
   },
   "relocationFit": [
-   "families",
+   "retirees",
    "gardeners",
-   "retirees wanting four mild seasons",
    "remote workers",
-   "creative rural transplants"
+   "four-season living",
+   "arts community"
   ],
   "travelFit": [
-   "leaf-peeping",
-   "thermal-belt orchard tours",
+   "autumn colour",
+   "Blue Ridge Parkway drives",
    "Black Mountains hikes",
-   "shoulder-season getaways"
+   "Black Mountain College history",
+   "small-town base near Asheville"
   ],
-  "whoWouldLove": "Those wanting genuine four-season variety without brutal winter or swampy summer. Eastern-US gardeners. Lovers of layered mountain landscapes.",
-  "whoMightNot": "Those intolerant of humidity, deep shoulder-season cloudiness, or infrequent but real ice storms.",
-  "confidence": "high"
+  "whoWouldLove": "People who want four real seasons without deep cold, a small walkable town 21 km from Asheville, mountain trails and the Blue Ridge Parkway close by, and an arts history that still shapes the place.",
+  "whoMightNot": "Anyone who needs warm winters or dry air, cannot accept a flood and landslide history as recent as 2024, or wants a large city’s jobs and services within the town itself.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Black Mountain",
+    "role": "hub",
+    "population": "8,426 (2020)",
+    "note": "Town incorporated in 1893 and named for its railway depot, with US 70 (State Street) through the centre and Interstate 40 just south of downtown; the Ingles supermarket chain has its headquarters here."
+   },
+   {
+    "name": "Montreat",
+    "role": "town",
+    "population": "901 (2020)",
+    "note": "About 3.8 km north-northeast in the Flat Creek valley; home of Montreat Conference Center and Montreat College, and long the home of Billy Graham and Ruth Bell Graham."
+   },
+   {
+    "name": "Swannanoa",
+    "role": "town",
+    "population": "5,021 (2020)",
+    "note": "Census-designated place about 4.7 km west-southwest, site of the former Beacon Blanket Mill, with Warren Wilson College just to its west."
+   },
+   {
+    "name": "Ridgecrest",
+    "role": "hamlet",
+    "note": "Unincorporated community about 3.5 km east, home of Ridgecrest Conference Center, established in 1907 and affiliated with the Southern Baptist Convention; the Swannanoa Tunnel marker stands on Old US 70 here."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Lake Tomahawk loop",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "A flat path of about 0.9 km around the town lake, with views of Graybeard Mountain and the Seven Sisters ridge."
+   },
+   {
+    "label": "Hike Montreat’s Lookout Trail",
+    "kind": "vista",
+    "season": "autumn",
+    "note": "A short, steep climb of about 1.8–2.3 km round trip, with a scramble near the top and views of the Seven Sisters ridge and the Black Mountains; check trail status after Helene."
+   },
+   {
+    "label": "Drive the Blue Ridge Parkway to Mount Mitchell State Park",
+    "kind": "vista",
+    "season": "summer",
+    "note": "Mount Mitchell, at an elevation of 2,037 m, is reached by a 7.4 km spur road (NC 128) from the Parkway and a steep paved path of about 300 m; the park reopened on 15 September 2025 and the last Helene-closed Parkway stretch near it on 21 November 2026."
+   },
+   {
+    "label": "Visit the Swannanoa Valley Museum & History Center",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "On West State Street downtown; it also leads history hikes, including on the Seven Sisters ridge."
+   },
+   {
+    "label": "See the Blue Ridge Assembly Historic District",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "YMCA conference grounds south of town whose main building went up in 1911–1912 as Robert E. Lee Hall and was renamed Eureka Hall in 2015; Black Mountain College rented these buildings from 1933 to 1941."
+   },
+   {
+    "label": "Find the Swannanoa Tunnel marker",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A state highway marker on Old US 70 in Ridgecrest recalls the 558 m railway tunnel dug by prisoners, whose headings met on 11 March 1879."
+   },
+   {
+    "label": "Walk downtown State Street",
+    "kind": "urban",
+    "season": "year-round",
+    "note": "The Black Mountain Downtown Historic District is listed on the National Register of Historic Places."
+   }
+  ]
  },
  "experience": {
-  "feel": "Black Mountain feels like the Blue Ridge at its most forgiving. Settle mid-slope in the Swannanoa thermal belt and you dodge both the frost that pools on the valley floor and the cold that clings to the ridges — a band warm enough to save an apple crop, with the Black Mountains stacking spruce-fir coolness just overhead.",
+  "feel": "Green, damp and four-seasoned. Winter afternoons near 10°C give way to frosty nights near −2°C, summer afternoons reach about 28°C with nights near 16°C, and rain falls in every month, while the Black Mountains hold cooler air just to the north.",
   "seasons": {
-   "winter": "Real but merciful — afternoons near 8°C, frosty nights near −3°C, and three or four proper snows a year that mostly melt within days as south-facing slopes catch the sun.",
-   "spring": "Long and luxuriant: dogwood and rhododendron climb the slopes, afternoons warm through the teens into the 20s, and the cove forests leaf out from the valley up.",
-   "summer": "Temperate rather than sweltering — afternoons near 28°C with cool, humid nights, and a 2,000 m crest 20 km north running a full 10°C cooler when the lowlands wilt. Afternoon mountain storms are common.",
-   "autumn": "The headline season: crisp, luminous, and famous for color, with warm days, cool nights, and the thermal belt holding off the first frost weeks longer than the valley floor."
+   "winter": "Afternoons near 10°C and nights near −2°C, with January the coldest month at about 8°C by day and −3.5°C by night. Frost comes on about 93 nights a year, snow lies on the ground on only about 17 days, and the coldest night of an average year is about −15°C.",
+   "spring": "Afternoons climb from about 15°C in March to 24°C in May, and nights from about 1.5°C to 10.5°C. Buncombe County’s extension office puts Asheville’s average last frost around 20 April, with a hard frost possible ten days either side, so tender crops wait for mid-May. Spring brings about 365 mm of rain.",
+   "summer": "Warm rather than hot: afternoons near 28°C and nights near 16°C, with a day above 35°C only about one year in ten and almost no nights above 20°C. About 390 mm of rain falls in summer, and July is among the wettest months.",
+   "autumn": "Afternoons ease from about 25°C in September to 15°C in November, and nights from about 13°C to 1°C. September is the wettest month in the grid record, at about 158 mm, and in the editor’s reading tropical remnants stalling against the mountains are part of the reason, as Helene showed in 2024; October is the driest, at about 90 mm."
   },
-  "travelerFit": "Visitors come for Blue Ridge leaf season, Mount Mitchell and the Black Mountains, and an easy mountain-town base just east of Asheville.",
-  "residentFit": "It rewards four-season people, gardeners, and retirees who want genuine mountain living with a long growing season and a merciful winter.",
-  "texture": "A gentle, well-watered place to settle: the main things to weigh are humid, wet stretches, occasional Appalachian flooding and slope failure after big rains, and rising newcomer demand around Asheville."
+  "travelerFit": "Visitors come for the walk around Lake Tomahawk, Montreat’s Lookout Trail, Mount Mitchell by the Blue Ridge Parkway, the Black Mountain College story, and a small-town base about 24 km by road east of Asheville.",
+  "residentFit": "It suits retirees, gardeners willing to wait out late frosts, remote workers and people drawn to the arts, provided they choose ground above the Swannanoa’s flood reach and away from the foot of steep, saturated slopes.",
+  "texture": "The steep, wet watershed that keeps the valley green also concentrates water. Helene in September 2024 sent the Swannanoa through town, cut power, water and sewer for days and washed out roads and bridges; where a house sits relative to the river and the slopes above it now weighs as heavily as the autumn colour."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA Climate Normals 1991–2020 — Asheville Regional AP",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "Wikipedia — Black Mountain, North Carolina (elevation 711 m, 2020 census, geography, Helene)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Black_Mountain,_North_Carolina"
+   },
+   {
+    "label": "NWS Greenville-Spartanburg — 26–27 September 2024 flood event summary (Helene)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "note": "Swannanoa River at Biltmore Village crested at a stage of about 8.33 m on 27 September 2024; previous record about 6.31 m, 16 July 1916.",
+    "url": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum"
    },
    {
-    "label": "USDA Plant Hardiness Zone Map 2023",
+    "label": "USGS — Hurricane Helene’s Deadly Landslide Legacy",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/news/featured-story/hurricane-helenes-landslide-legacy"
+   },
+   {
+    "label": "Wikipedia — Mount Mitchell (summit climate, 1991–2020 normals; Cherokee name; spruce–fir forest)",
+    "kind": "other",
+    "note": "July mean daily maximum 19.3°C; annual precipitation about 2,060 mm; 2018 total about 3,555 mm.",
+    "url": "https://en.wikipedia.org/wiki/Mount_Mitchell"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, North Carolina",
     "kind": "usda",
-    "url": "https://planthardiness.ars.usda.gov/"
+    "url": "https://planthardiness.ars.usda.gov/system/files/NC300_HS.png"
    },
    {
-    "label": "Cogbill, C. et al. — Southern Appalachian cold-air drainage studies",
-    "kind": "academic"
+    "label": "U.S. EPA — What Climate Change Means for North Carolina (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf"
    },
    {
-    "label": "FEMA National Risk Index (Buncombe County)",
-    "kind": "fema",
-    "url": "https://www.fema.gov/flood-maps"
+    "label": "NPS — Blue Ridge Parkway reopens final 11-mile stretch closed by Hurricane Helene (21 November 2026)",
+    "kind": "other",
+    "url": "https://www.nps.gov/blri/learn/news/blue-ridge-parkway-reopens-final-11-mile-stretch-closed-by-hurricane-helene.htm"
+   },
+   {
+    "label": "Wikipedia — Swannanoa Gap (Cherokee name, Rutherford 1776, railway and tunnel)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Swannanoa_Gap"
+   },
+   {
+    "label": "Wikipedia — Black Mountain College",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Black_Mountain_College"
+   },
+   {
+    "label": "Wikipedia — Elisha Mitchell",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Elisha_Mitchell"
+   },
+   {
+    "label": "Wikipedia — 2016 Southeastern United States wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires"
+   },
+   {
+    "label": "Wikipedia — Montreat, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Montreat,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Swannanoa River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Swannanoa_River"
+   },
+   {
+    "label": "Wikipedia — Blue Ridge Assembly Historic District",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Blue_Ridge_Assembly_Historic_District"
+   },
+   {
+    "label": "NC State Extension, Buncombe County — Last Frost in the Garden? (Asheville last frost about 20 April)",
+    "kind": "other",
+    "url": "https://buncombe.ces.ncsu.edu/2025/03/last-frost-in-the-garden"
+   },
+   {
+    "label": "NC State Extension Gardener — Soil Testing and Choices of Amendments (native soil pH 4.5–5.5)",
+    "kind": "other",
+    "url": "https://extensiongardener.ces.ncsu.edu/news/soil-testing-and-choices-of-amendments/"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Tate series",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TATE.html"
+   },
+   {
+    "label": "NC State Extension Gardener Handbook — Tree Fruit and Nuts",
+    "kind": "other",
+    "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/15-tree-fruit-and-nuts/"
+   },
+   {
+    "label": "NC State Extension — North Carolina Production Guide for Smaller Orchard Plantings",
+    "kind": "other",
+    "url": "https://content.ces.ncsu.edu/north-carolina-production-guide-for-smaller-orchard-plantings"
+   },
+   {
+    "label": "NC State Extension apple disease alerts — 2026 blossom blight infection alert",
+    "kind": "other",
+    "url": "https://apples.ces.ncsu.edu/news/2026-blossom-blight-infection-alert/"
+   },
+   {
+    "label": "Plantmaps — Black Mountain, North Carolina (2023 USDA zone 7b)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/north-carolina/black-mountain/climate-data"
+   },
+   {
+    "label": "NC DNCR — Swannanoa Tunnel highway marker P-46",
+    "kind": "other",
+    "url": "https://dncr.nc.gov/blog/2024/01/22/swannanoa-tunnel-p-46"
+   },
+   {
+    "label": "NC DNCR — Mount Mitchell State Park reopens (15 September 2025)",
+    "kind": "other",
+    "url": "https://www.dncr.nc.gov/news/press-releases/2025/09/15/mount-mitchell-state-park-reopens"
+   },
+   {
+    "label": "Komoot — Lake Tomahawk loop",
+    "kind": "other",
+    "url": "https://blog.komoot.de/smarttour/e1190350170/lake-tomahawk-loop"
+   },
+   {
+    "label": "Explore Asheville — Lookout Trail hike, Montreat",
+    "kind": "other",
+    "url": "https://www.exploreasheville.com/article/lookout-trail-hike-montreat"
+   },
+   {
+    "label": "Explore Asheville — Swannanoa Valley Museum Seven Sisters hike",
+    "kind": "other",
+    "url": "https://www.exploreasheville.com/black-mountain/events/trails-less-traveled-seven-sisters-hike"
+   },
+   {
+    "label": "Wikipedia — Swannanoa, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Swannanoa,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Ridgecrest, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ridgecrest,_North_Carolina"
+   },
+   {
+    "label": "Wikimedia Commons — Black Mountain NC downtown.jpg (hero photo, CC BY-SA 4.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Black_Mountain_NC_downtown.jpg"
    }
   ],
-  "confidenceNotes": "Excellent station coverage (Asheville Regional, Mt. Mitchell, Black Mountain coop). Thermal-belt deltas are well-documented in Southern Appalachian horticultural literature.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the record’s validation is a reviewed exception awaiting a station mapping, with moderate confidence, and its grid cell sits at about 738 m against the town’s 711 m. Mount Mitchell figures are that station’s 1991–2020 normals. The thermal belt is inferred from terrain and orchard practice, not measured, and the grid cannot separate slope from valley floor. Hazard levels and the reading of orographic rain are editorial.",
   "climateChange": {
-   "outlook2050": "Warmer winters, hotter summers (with more overnight minima above 20°C), and heavier convective rainfall. Growing season lengthens but disease pressure rises.",
-   "outlook2100": "Southern Appalachians identified as a relative climate refuge within the eastern US: warming is moderate and water is not limiting. Ecosystem migration (spruce-fir decline on ridges) is a key signal.",
+   "outlook2050": "EPA expects North Carolina to see more unpleasantly hot days and heavier rainstorms as the climate warms, and notes that the Southeast has warmed less than most of the nation. The local grid record shows almost no change yet: summer afternoons 0.1°C warmer and January nights 0.2°C cooler than the 1991–2020 means.",
+   "outlook2100": "EPA expects most of North Carolina to pass 35°C on about 20–40 days a year within roughly seventy years, against about 10 now; at Black Mountain’s height such days are rare today, about one year in ten. It also expects hurricane wind speeds and rainfall rates to rise, which matters most here for floods and slope failures.",
    "keyShifts": [
     {
-     "variable": "Heavy rain events",
-     "direction": "up"
+     "variable": "Heavy rainstorms",
+     "direction": "up",
+     "note": "Rain falling in the Southeast’s heaviest storms rose 27% from 1958, and EPA expects the trend to continue."
     },
     {
-     "variable": "Cold-night frequency",
-     "direction": "down"
+     "variable": "Days above 35°C",
+     "direction": "up",
+     "note": "EPA: about 20–40 a year across most of the state within seventy years; rare at this height today."
     },
     {
-     "variable": "Fungal disease pressure",
-     "direction": "up"
+     "variable": "Hurricane rainfall and wind",
+     "direction": "up",
+     "note": "EPA expects both to increase, the combination behind Helene’s floods and landslides here."
     },
     {
-     "variable": "Spruce-fir range",
-     "direction": "down",
-     "note": "Mt. Mitchell forests under stress."
+     "variable": "Drought severity",
+     "direction": "mixed",
+     "note": "EPA notes that more severe droughts could cause crop failures, even as heavy downpours increase."
     }
    ],
-   "resilienceNote": "Among the eastern US's better climate refuges. Elevation provides thermal flexibility; rainfall is abundant; relief buffers extreme single-event heat."
+   "resilienceNote": "In the editor’s reading, height keeps summer heat in check and water is rarely short, but the valley’s main climate exposure is water itself: heavier tropical rain on steep, saturated slopes above a narrow river."
   },
   "deepSections": [
    {
-    "id": "black-mountain-drainage",
-    "title": "Cold-air drainage and the mid-slope thermal belt",
+    "id": "black-mountain-inferred-belt",
+    "title": "A thermal belt read from the terrain",
     "paragraphs": [
-     "On clear, calm nights the Swannanoa Valley behaves like a shallow lake of dense air. Katabatic flow slides off surrounding slopes and accumulates on the floor; the coldest pockets sit where topography blocks exit drainage. Mid-slope benches between roughly 650 and 900 m often sit above that pool — not because they are warmer in absolute energy terms, but because they exchange air with the broader slope circulation and avoid the deepest stagnation.",
-     "Orchardists learned this empirically: bloom dates on mid-slopes can run one to three weeks ahead of the floor, enough to dodge a late frost that would wipe out valley apples. The same geometry repeats across the Southern Appalachians, but the Black Mountains add a second control — proximity to very high relief just to the north steepens lapse-rate gradients and sharpens fog/cloud caps on ridges while leaving thermal-belt afternoons comparatively sunny."
+     "On a clear, calm night the ground loses heat to the sky, the air touching it cools and grows dense, and that air slides downhill like water. Frost collects in hollows and along valley floors while slopes a little above them can stay milder. Growers in these mountains work with it: NC State Extension’s production guide for small orchards favours a site that slopes downhill without obstructions, and warns that trees, houses and brush can hold cold air in a frost pocket.",
+     "The idea of a Swannanoa thermal belt holds that the slopes above Black Mountain sit in that milder band, and the terrain fits: a narrow valley floor, ridges on both sides, and side valleys such as Montreat’s draining into it. But no slope-and-valley temperature measurements for the Swannanoa were found, and the 1 km grid behind the climate record cannot separate a hillside bench from the river flat below it. The belt here is an inference from terrain and orchard practice, not a measured band; anyone choosing a site for fruit or a house should test it with a season of thermometer readings."
     ]
    },
    {
     "id": "black-mountain-orographic",
-    "title": "Orographic rain and the Black Mountains wall",
+    "title": "Rain off the Black Mountains",
     "paragraphs": [
-     "Southwesterly flow ahead of mid-latitude systems and moisture tongues from the Gulf stream moisture up the Blue Ridge escarpment. The Black Mountains include the highest summits east of the Mississippi; windward slopes and convex terrain can receive substantially more annual precipitation than leeward valleys only kilometres away.",
-     "For a resident, the signature is experiential: it can be raining on the flank of Mitchell while Black Mountain town stays in broken sun — not magic, just geometry and wind direction interacting with a very rough surface."
+     "The 1 km grid gives Black Mountain about 1,440 mm of precipitation a year, roughly 270 mm more than Asheville 21 km west, at almost the same temperatures. Higher still the totals climb: the Mount Mitchell summit station averages about 2,060 mm a year under its 1991–2020 normals, with no month below about 127 mm, and in 2018 it logged about 3,555 mm, a state record and the highest calendar-year total recorded east of the Cascades in the contiguous United States.",
+     "In the editor’s reading, much of that gradient comes from moist air forced up the Blue Ridge escarpment and over the Black Mountains, the range that holds the highest summit east of the Mississippi. Helene showed the effect at its extreme. The National Weather Service reports storm totals of about 180–330 mm across much of the mountains, about 360–510 mm along and near the escarpment, and a little over 760 mm at Celo, in the South Toe Valley below Mount Mitchell’s eastern slopes."
     ]
    },
    {
-    "id": "black-mountain-hydro",
-    "title": "Heavy rain, saturated slopes, and landslide hydrology",
+    "id": "black-mountain-helene",
+    "title": "The Swannanoa in September 2024",
     "paragraphs": [
-     "Warm-season convection and remnant tropical moisture are both efficient at loading Appalachian soils past their shear strength. Intense bursts on already wet antecedent conditions translate into rapid stream rises and debris movement on steep colluvium — the classic Blue Ridge recipe for road closures and hillside failures.",
-     "Climate projections for the region emphasize heavier sub-daily rainfall extremes even when seasonal totals shift modestly. That matters more for hazard than for annual averages: landslide recurrence is driven by rare combinations of rain rate and soil moisture, not by mean precipitation alone."
+     "Helene’s rain fell on soils already soaked by a predecessor event, when a plume of tropical moisture met a slow-moving front over the southern Appalachians on 25–26 September; early on the 27th the storm’s rainbands swept over the mountains. The National Weather Service counts the Swannanoa among the most devastating floods of the storm: dozens of people were killed and hundreds of structures destroyed from Black Mountain downstream to Asheville, and at Biltmore Village the river crested at a stage of about 8.3 m, some 2 m above the record set in July 1916.",
+     "In Black Mountain the power, water and sewer systems were down for days, roads and bridges washed away, and the flooding of local facilities of the Ingles supermarket chain, which is based in the town, led to closures and shortages across its stores. Hillsides failed too: the USGS mapped more than 2,200 landslides across the region, names Black Mountain among the towns where homes were buried under debris, and counts 43 deaths in Buncombe County alone.",
+     "Recovery has been slow where the ground is steepest. The National Park Service has restored more than 60 landslide sites along the Blue Ridge Parkway; Mount Mitchell State Park reopened on 15 September 2025, and the last Helene-closed stretch of the Parkway, from milepost 344 to milepost 355 near the park, reopened on 21 November 2026. For anyone choosing a house, the practical lessons are height above the river and distance from the foot of steep slopes."
     ]
    },
    {
-    "id": "black-mountain-horticulture",
-    "title": "Cove soils, heritage orchards, and modern gardeners",
+    "id": "black-mountain-gardening",
+    "title": "Gardening between late frost and acid soil",
     "paragraphs": [
-     "North-facing coves accumulate deep, organic-rich soil washed from upslope; south-facing benches warm earlier in spring. The thermal belt is not a single line on a map — it is a stack of aspect × slope × soil packages that competent growers read the way sailors read wind.",
-     "Contemporary gardeners inherit that knowledge through plant societies, county extension trials, and hardiness-zone maps — but the first-order control remains local cold pooling on radiative nights. The best sites trade a little midsummer heat for spring frost insurance — the defining trade of Appalachian fruit culture."
-    ]
-   },
-   {
-    "id": "black-mountain-asheville-metro",
-    "title": "Asheville metro, tourism pressure, and ridge–valley air quality",
-    "paragraphs": [
-     "The Swannanoa corridor sits immediately east of Asheville’s growing basin — close enough that commuter traffic and wood-smoke episodes occasionally pool under winter inversions alongside natural cold drainage. Ozone and fine-particle pollution in mountain valleys is rarely as severe as in major basins, but terrain channeling still matters for sensitive populations on still January mornings.",
-     "Tourism and second-home development push housing onto steeper, forested slopes where landslide risk rises when tropical remnants saturate soils — the same Helene-class events that define modern Appalachian hazard planning. The thermal belt’s climatic advantages come with explicit land-use trade-offs."
+     "Buncombe County’s extension office gives Asheville, at an elevation of about 645 m, an average last frost around 20 April, and warns that a hard frost can come at least ten days either side; the county’s Master Gardeners hold warm-season vegetables and tender annuals until Mother’s Day. Black Mountain’s grid record, with about 188 frost-free days and frost on about 93 nights, sits very close to Asheville’s, so the same calendar is a sensible start.",
+     "Soil needs more attention than the calendar. NC State Extension notes that native North Carolina soils generally run about pH 4.5–5.5, below the 6–6.5 that most garden plants prefer, so lime applied by soil test is routine. Cove soils such as the Tate series, deep and well drained on benches and toe slopes in colluvium from high-grade metamorphic rocks, are the better ground, and in wet springs NC State’s western North Carolina apple specialists issue fire blight infection alerts."
     ]
    }
   ]
  },
  "history": {
-  "why": "On still nights the Southern Appalachians drain cold air into cove bottoms, and the Swannanoa is a textbook case. Mid-slope homes near 700–900 m often stay several degrees warmer than the valley floor on radiative winter mornings, with a growing season a few weeks longer — the thermal belt orchardists settled on purpose. The Black Mountains, including Mount Mitchell, add lapse-rate cooling and extra orographic rain just to the north. Summer is still humid Carolina, not New England. The difference is a slope that can hold bloom when the hollow frosts, and a river that can still flood the same town.",
+  "why": "On clear, calm nights cold air drains off the Black Mountains and the ridges around the Swannanoa and settles along the valley floor, which is why orchard advice in these mountains favours sloping ground. Whether Black Mountain’s own slopes form a true thermal belt has not been measured; the 1 km grid record gives the town nearly the same temperatures as Asheville, 21 km west, but about 270 mm more precipitation a year. Height does the rest: Mount Mitchell, about 17 km north-northeast, is the highest summit east of the Mississippi. The same steep, wet watershed sent Helene’s flood through town in 2024.",
   "history": [
-   "In June 1857 Elisha Mitchell, a stubborn professor from the University of North Carolina, set out alone across the Black Mountains to settle an argument. He had measured the range's highest summit years earlier and declared it the tallest peak east of the Mississippi; a former student turned congressman, Thomas Clingman, claimed the honour for himself and a different peak. Mitchell slipped at a waterfall in the dark and drowned in the pool below. His body was later reburied on the summit of the mountain that now bears his name, and he lies there still, at 2,037 m, in the spruce-fir forest that gives the Black Mountains their name and their colour.",
-   "Long before the surveyors, the Swannanoa valley was a Cherokee route east, and its name is usually traced to a trail toward the country of the Suwali people. In 1776 General Griffith Rutherford's militia came through the gap to burn Cherokee towns, and treaties soon pushed the boundary west. The real change came with the railroad. Convict labourers, many of them Black men leased from the state, blasted the Swannanoa Tunnel through the Blue Ridge in 1879 at a terrible cost in lives, and once trains could climb the escarpment, Black Mountain grew up around the depot selling the one thing the lowlands lacked — cool summer air.",
-   "Churches bought that air in bulk. A Congregationalist-led assembly founded Montreat in 1897 (the Presbyterians took it over a decade later), the YMCA opened its Blue Ridge Assembly in 1906, and the Baptists built Ridgecrest soon after, turning the valley into a kind of Protestant Chautauqua. Billy Graham made his home in Montreat for more than seventy years. In 1933 something entirely different arrived: Black Mountain College, an experimental school where Josef and Anni Albers taught design, John Cage staged what is often called the first happening, and Buckminster Fuller tried to raise his first geodesic dome. It closed in 1957 but its influence on American art is enormous. In September 2024, Hurricane Helene's rains sent the Swannanoa through the valley in a flood that tore away homes and roads, a reminder that a mild mountain town still sits in a steep, wet watershed."
+   "The Cherokee called the pass at the head of the valley Suwali Nûⁿnâhi; the ethnographer James Mooney recorded it as the gap where the trail ran from the Cherokee to the Suwali, or Ani-Suwali, living east of the mountains, and the name Swannanoa comes from it. The Cherokee name for Mount Mitchell was Attakulla. In September 1776 General Griffith Rutherford passed through the gap on a scorched-earth campaign against the Cherokee, who had sided with the British. The old trail became the first road into Buncombe County from the east; a road was built through the area in 1850, and the railway followed.",
+   "The Western North Carolina Railroad climbed the Blue Ridge over Old Fort Mountain with the labour of prisoners, most of them African American, broke through the Swannanoa Tunnel in March 1879 and was completed across the gap in 1880. Black Mountain, named for its railway stop, was incorporated in 1893, and church retreats followed the tracks: the Mountain Retreat Association, formed in 1897 by the Congregationalist minister John Collins, built Montreat and passed to the Presbyterian Church in 1907; the Baptists’ Ridgecrest Conference Center dates from 1907; and the YMCA’s Blue Ridge Assembly raised its main hall in 1911–1912.",
+   "In 1933 teachers dismissed from Rollins College founded Black Mountain College in the Blue Ridge Assembly’s buildings. Josef and Anni Albers came from Germany after the Nazis shut the Bauhaus that year, and the faculty and students who passed through included John Cage, Merce Cunningham, Buckminster Fuller, Ruth Asawa, Robert Rauschenberg and Willem and Elaine de Kooning. The college closed in 1957. Montreat became the home of Billy Graham and Ruth Bell Graham, and in 2020 Black Mountain counted 8,426 people with a median age of 51.6."
   ],
-  "deepTitle": "Assembly and college",
+  "deepTitle": "Summit, rails, art",
   "deep": [
-   "The Mitchell–Clingman feud was a very Victorian fight — about barometric readings, priority and pride. Mitchell had first climbed into the range in 1835 and used a barometer to estimate heights; Clingman, a politician with a talent for publicity, claimed a higher measurement in the 1850s. Mitchell's fatal trip was meant to prove his original route. Later surveys confirmed that the summit he had measured was indeed the highest, and Clingman got a consolation prize in the Smokies: Clingmans Dome. Mitchell Falls, where he died, is still marked on trail maps below the crest.",
-   "The Swannanoa Tunnel was the hardest piece of the Western North Carolina Railroad. Work crews of convicts dug from both ends through hard rock, sometimes by candlelight, and collapses and disease killed many of them; the exact toll was never properly recorded. When the headings met in 1879 the railway could finally reach Asheville, and Black Mountain's boarding houses, inns and later its summer conference grounds all trace back to that hole in the mountain.",
-   "Black Mountain College began in 1933 in borrowed buildings at the YMCA's Blue Ridge Assembly, then moved to its own campus at Lake Eden in 1941, where students helped build the classrooms and grow the food. The roster reads like a history of postwar American culture: Robert Rauschenberg, Ruth Asawa, Cy Twombly, Willem de Kooning for a summer, the poet Charles Olson as rector in the final years. Fuller's first dome, built from venetian-blind slats in 1948, famously sagged instead of rising — students called it the supine dome — but he was back the following summer with a version that stood.",
-   "The orchards and truck farms that once used the thermal belt — the band of mid-slope ground where frost on still nights slides past to the valley floor — have mostly given way to houses, galleries and breweries, and the town now functions as Asheville's quieter neighbour. Helene's flood in 2024 showed the other side of the valley's geography: a short, steep river that can rise metres in hours. Recovery, insurance and the price of a cottage above the flood line are now as much a part of local conversation as the autumn colour."
+   "Elisha Mitchell, a University of North Carolina professor and Presbyterian minister, first measured the peak then called Black Dome in 1835 and, with further readings in 1838 and 1844, showed it stood higher than New Hampshire’s Mount Washington. His former student Thomas Clingman, by then a state senator, challenged the measurements and favoured Smoky Dome. Mitchell went back in 1857 to verify his work and on 27 June fell to his death at Mitchell Falls. Buried first in Asheville, he was moved to a tomb on the summit in 1858, and in 1881–82 the U.S. Geological Survey upheld his figures and named the peak for him; Smoky Dome, long Clingmans Dome, has been Kuwohi since September 2024.",
+   "Building the railway over the Blue Ridge took an estimated 3,000 to 3,500 prisoners. Records are incomplete, but at least 139 died from various causes, including disease, and oral history holds that 19 died building the Swannanoa Tunnel itself. Superintendent James Wilson had crews dig from both ends, hauling blasted rock with oxen and a steam locomotive of about 11 tonnes, and the headings met in the 558 m bore on 11 March 1879. A work song from those crews, “Swannanoa Tunnel”, outlived them.",
+   "Black Mountain College was built around John Dewey’s ideas, with art at the centre and students sharing farm work, construction and kitchen duty. In 1937 it bought about 270 ha across the valley at Lake Eden, a summer resort developed by E. W. Grove, and moved there in May 1941, when its lease at the Blue Ridge Assembly ended; faculty and students put up the Studies Building and ran a working farm. Buckminster Fuller and his students made the first large-scale geodesic dome there, Merce Cunningham formed his dance company there, and John Cage staged his first happening. Debts closed the school in 1957, and Camp Rockmont for Boys now occupies the campus."
   ]
  },
  "hero": {
-  "file": "Lookout Mountain Overlook, North Carolina.jpg",
-  "alt": "Blue Ridge ridgelines from the Lookout Mountain overlook above Black Mountain"
+  "file": "Black Mountain NC downtown.jpg",
+  "alt": "A view down State Street in Black Mountain, North Carolina"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 10°C, nights near −2°C; January about 8°C and −3.5°C; frost on about 93 nights; snow on the ground about 17 days; coldest night of an average year about −15°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 9.9, meanLowC −2.2; Jan high 8.4, low −3.5; frostDays 92.6; snowpackDays 17; coldest night −14.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March–May afternoons about 15–24°C, nights about 1.5–10.5°C; spring precipitation about 365 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Mar high 14.9, May 23.6; lows 1.5 to 10.5; spring precipMm 367.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 28°C, nights near 16°C; a day above 35°C about one year in ten; almost no nights above 20°C; about 390 mm; July among the wettest",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 27.8, meanLowC 15.9; daysAbove35C 0.1; nightsAbove20C 0.7; summer precipMm 390.6; Jul 145.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September about 25°C/13°C to November about 15°C/1°C; September wettest at about 158 mm; October driest at about 90 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep 24.8/12.9; Nov 14.7/1.2; Sep precip 157.8 (max); Oct 90.9 (min)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,440 mm a year, roughly 270 mm more than Asheville’s atlas record (about 1,170 mm)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "black-mountain annual precipMm 1438.9; asheville-nc annual precipMm 1169.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Asheville record: winter nights near −2°C, summer afternoons near 28°C, frost-free days and frost nights close to Black Mountain’s",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "asheville-nc winter meanLowC −2.1; summer meanHighC 28.3; frostFreeDays 188; frostDays 93.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer afternoons 0.1°C warmer and January nights 0.2°C cooler than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.1; janLowDeltaC −0.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa: coldest month mean above 0°C, warmest month mean at least 22°C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan (8.4+−3.5)/2 = 2.5°C; Jul (28.5+16.8)/2 = 22.7°C; every month above 90 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "USDA 2023 zone 7b (−15 to −12.2°C)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/north-carolina/black-mountain/climate-data",
+    "quote": "Black Mountain … Zone 7b : 5°F to 10°F (2023 map)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "2023 USDA North Carolina map shades the eastern Buncombe valley along I-40 in the 7b colour; grid coldest night of an average year −14.7°C",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NC300_HS.png",
+    "quote": "7b: 5 to 10 °F, −15 to −12.2 °C (Average Annual Extreme Minimum Temperature 1991–2020)",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 711 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Mountain,_North_Carolina",
+    "quote": "Elevation 2,333 ft (711 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 8,426 (2020); incorporated 1893; named for the Black Mountain Depot stop; US 70 (State Street); I-40 just south; Ingles headquarters",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Mountain,_North_Carolina",
+    "quote": "named for the old train stop at the Black Mountain Depot … Interstate 40 passes just to the south of downtown",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "About 24 km by road to Asheville; median age 51.6; 4,476 housing units, 12.7% vacant; power, water and sewer down for days after Helene",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Mountain,_North_Carolina",
+    "quote": "Via I-40, it is 15 miles (24 km) west to Asheville … There were 4,476 housing units, of which 12.7% were vacant.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "River rises near Swannanoa Gap about 5 km east; waters west go to the Gulf, east of the gap to the Atlantic",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Mountain,_North_Carolina",
+    "quote": "rising just 3 miles (5 km) to the east at Swannanoa Gap … reaching the Atlantic Ocean north of Charleston",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Black Mountain Downtown Historic District is on the National Register",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Mountain,_North_Carolina",
+    "quote": "Black Mountain Downtown Historic District … are listed on the National Register of Historic Places",
+    "via": "page"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Helene: power, water and sewer down for days; roads and bridges washed away; Ingles facilities flooded",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Mountain,_North_Carolina",
+    "quote": "The town's power, water, and sewer systems went down for days. Roads and bridges were washed away.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Road built through the area in 1850, railroad 1879",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Mountain,_North_Carolina",
+    "quote": "A road was built through the area in 1850 and a railroad followed in 1879.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Mitchell 2,037 m, highest peak east of the Mississippi",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mitchell",
+    "quote": "Mount Mitchell's elevation is 6,684 feet (2,037 m) … the highest mountain in the United States east of the Mississippi River",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Summit 1991–2020 July mean max 19.3°C; about 2,060 mm a year; Köppen Dfb; record low −36.7°C on 21 January 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mitchell",
+    "quote": "averaging 81.09 inches (2,060 mm) … January 21, 1985, when it fell to −34 °F (−36.7 °C)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "No month below about 127 mm; 2018 total about 3,555 mm, a state record and highest east of the Cascades",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mitchell",
+    "quote": "no month receiving less than 5 in (127 mm) … 139.94 inches (3,554.5 mm) of precipitation in 2018",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "NC 128, 7.4 km, from the Parkway; steep paved trail of about 300 m to the summit",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mitchell",
+    "quote": "A 4.6-mile (7.4 km) road (NC 128) connects the scenic Blue Ridge Parkway to a parking lot where a steep paved 980-foot (300 m) trail leads",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Red spruce–Fraser fir forest on the summit",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mitchell",
+    "quote": "coated in a dense stand of Southern Appalachian spruce-fir forest … the red spruce and the Fraser fir",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Cherokee name for the mountain Attakulla",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mitchell",
+    "quote": "The Cherokee people … called the mountain Attakulla.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Swannanoa flood killed dozens, destroyed hundreds of structures from Black Mountain to Asheville; Biltmore Village crest 27.33 ft (about 8.3 m) vs 20.7 ft (about 6.3 m) in 1916",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+    "quote": "the Swannanoa River, where dozens of people were killed and hundreds of structures destroyed from Black Mountain downstream to Asheville",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Helene gusts about 90–110 km/h, occasionally 130 km/h, likely near 160 km/h on high ground",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+    "quote": "Frequent wind gusts of 55 to 70 mph, with occasional gusts of 80 mph...and likely as high as 100 mph across the higher elevations",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Helene totals about 180–330 mm west of US 321, 360–510 mm near the escarpment, a little over 760 mm at Celo",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+    "quote": "Celo, located in the South Toe Valley below the eastern slopes of Mt. Mitchell … reported a little over 30 inches",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Predecessor rain on 25–26 September; rainbands over saturated soils early on the 27th",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+    "quote": "a “predecessor” heavy rainfall … on the 25th and 26th … during the early morning of the 27th",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "More than 2,200 landslides; Black Mountain among towns with homes buried; 43 deaths in Buncombe County",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/news/featured-story/hurricane-helenes-landslide-legacy",
+    "quote": "In Buncombe County alone, 43 people lost their lives … in towns like Fairview, Bat Cave, and Black Mountain were buried under debris.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Final Parkway stretch, milepost 344 to 355 near Mount Mitchell State Park, reopened 21 November 2026; more than 60 landslide sites restored",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/blri/learn/news/blue-ridge-parkway-reopens-final-11-mile-stretch-closed-by-hurricane-helene.htm",
+    "quote": "The 11-mile stretch extends from milepost 344 at NC-80 to milepost 355 near Mount Mitchell State Park.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Mount Mitchell State Park reopened 15 September 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.dncr.nc.gov/news/press-releases/2025/09/15/mount-mitchell-state-park-reopens",
+    "quote": "Mount Mitchell State Park reopened on September 15, 2025, its first opening since Hurricane Helene.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Cherokee name Suwali Nûⁿnâhi; Mooney’s trail to the Suwali; Rutherford passed through in September 1776; first road into Buncombe County from the east",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Swannanoa_Gap",
+    "quote": "The gap was passed through by general Griffith Rutherford in September 1776 while on his scorched-earth warfare campaign",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Majority of labour African American prisoners; tunnel holed through March 1879; railway completed through the gap 1880",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Swannanoa_Gap",
+    "quote": "In 1880 the Western North Carolina Railroad's railway was completed after passing through the Swannanoa Gap and over Old Fort Mountain.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "3,000–3,500 prisoners; at least 139 died; oral history 19 in the tunnel; James Wilson; oxen and 12-ton locomotive; met in the 558 m tunnel on 11 March 1879; song “Swannanoa Tunnel”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Swannanoa_Gap",
+    "quote": "Workers from the two sides met in the 1,832-foot tunnel on March 11, 1879.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "State marker P-46 on Old US 70 at Ridgecrest; tunnel built by convict labour 1877–79",
+    "verdict": "supported",
+    "sourceUrl": "https://dncr.nc.gov/blog/2024/01/22/swannanoa-tunnel-p-46",
+    "quote": "P-46, Swannanoa Tunnel, on Old US 70 in Ridgecrest … built by convict labor, 1877-79",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "BMC founded 1933 by teachers dismissed from Rollins; Bauhaus shut 1933; Alberses; Cage, Cunningham, Fuller, Asawa, Rauschenberg, de Koonings; closed 1957",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Mountain_College",
+    "quote": "founded in 1933 by John Andrew Rice, Theodore Dreier, Frederick Georgia, and Ralph Lounsbury, who were dismissed as faculty from Rollins College",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Black Mountain College at the YMCA Blue Ridge Assembly 1933–1941",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Mountain_College",
+    "quote": "From 1933 to 1941, Black Mountain College was located at the YMCA Blue Ridge Assembly.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Dewey; farm, construction, kitchen duty; 270 ha at Lake Eden 1937, developed by E. W. Grove; moved May 1941; Studies Building; first large-scale geodesic dome; Cunningham’s company; Cage’s happening; Camp Rockmont",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Mountain_College",
+    "quote": "In 1937, it purchased a 667-acre (270 ha) property across the valley at Lake Eden.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Mitchell measured Black Dome 1835, 1838, 1844; Clingman; died at Mitchell Falls 27 June 1857; reinterred 1858; USGS 1881–82; Kuwohi since September 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Elisha_Mitchell",
+    "quote": "In 1881–82 the U.S. Geological Survey upheld Mitchell's measurements and officially named his peak Mt. Mitchell.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Party Rock Fire 2016: about 2,900 ha, 1,000 evacuated around Bat Cave, Chimney Rock and Lake Lure",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires",
+    "quote": "burned 2,900 hectares (7,200 acres), resulting in the evacuation of 1,000 people in the areas of Bat Cave, Chimney Rock and Lake Lure",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Asheville airport ten days without rain from 8 October 2016; severe drought",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires",
+    "quote": "The Asheville Regional Airport reported no rain for ten days after October 8, 2016, after which the area was considered to be in severe drought",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Poor air quality in Asheville and western NC during the 2016 fires",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires",
+    "quote": "Poor air quality was an issue in Asheville and other parts of western North Carolina.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Montreat 901 (2020); conference center and college; Billy and Ruth Bell Graham; Flat Creek valley; mountains on three sides; NC 9 only road; 830 m; 3.8 km NNE",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Montreat,_North_Carolina",
+    "quote": "The town is located in the valley of Flat Creek and is surrounded by mountains on three sides. The only road access is via North Carolina Highway 9",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Mountain Retreat Association formed 1897 by Congregationalist John Collins; passed to the Presbyterian Church 1907",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Montreat,_North_Carolina",
+    "quote": "the Mountain Retreat Association, formed in 1897 by John Collins, a Congregationalist minister from Connecticut … In 1907, control … passed to the Presbyter",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Flat Creek feeds the Swannanoa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Swannanoa_River",
+    "quote": "it also has a major tributary near its headwaters: Flat Creek, which begins on the slopes of Mount Mitchell",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Blue Ridge Assembly south of town; main building built 1911–1912 as Robert E. Lee Hall, renamed Eureka Hall in 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blue_Ridge_Assembly_Historic_District",
+    "quote": "The main building is Eureka Hall (originally named Robert E. Lee Hall, but renamed in 2015) … It was built in 1911–1912",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Swannanoa CDP 5,021 (2020); former Beacon Blanket Mill; Warren Wilson College west of the CDP; 4.7 km WSW",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Swannanoa,_North_Carolina",
+    "quote": "The area hosts the former Beacon Blanket Mill. … Warren Wilson College is located west of the Swannanoa CDP.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Ridgecrest about 3.5 km east; conference center established 1907, affiliated with the Southern Baptist Convention",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ridgecrest,_North_Carolina",
+    "quote": "Ridgecrest Conference Center (established 1907) … affiliated with the Southern Baptist Convention",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Heavy-rainstorm precipitation up 27% in the Southeast since 1958; hurricane wind and rain rates likely up; 20–40 days above 35°C in seventy years vs about 10; more severe droughts; Southeast warmed less",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf",
+    "quote": "Seventy years from now, temperatures are likely to rise above 95°F approximately 20 to 40 days per year in most of the state, compared with about 10 days per year today.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Asheville (about 645 m) last frost about 20 April, hard frost possible at least 10 days either way; Master Gardeners wait until Mother’s Day",
+    "verdict": "supported",
+    "sourceUrl": "https://buncombe.ces.ncsu.edu/2025/03/last-frost-in-the-garden",
+    "quote": "for an Asheville elevation of 2117 feet the last frost date is April 20 … at least 10 days either way",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.phRange",
+    "claim": "Native NC soils generally pH 4.5–5.5; most plants 6–6.5; lime by soil test",
+    "verdict": "supported",
+    "sourceUrl": "https://extensiongardener.ces.ncsu.edu/news/soil-testing-and-choices-of-amendments/",
+    "quote": "native soil pH generally falls in the 4.5 to 5.5 range … we aim for a pH of 6 to 6.5",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Tate: very deep, well drained, on benches, fans and toe slopes in Blue Ridge coves; colluvium from high-grade metamorphic rocks",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TATE.html",
+    "quote": "very deep, well drained, moderately permeable soils on benches, fans, and toe slopes in coves in the Blue Ridge",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Apples, pears, plums, chestnuts for western NC; small elevation difference decides crop after spring frost; pears need fire-blight resistance",
+    "verdict": "supported",
+    "sourceUrl": "https://content.ces.ncsu.edu/extension-gardener-handbook/15-tree-fruit-and-nuts/",
+    "quote": "a small difference in elevation can mean the difference between a full crop and no crop at all",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Site sloping downhill without obstructions; trees, houses and brush cause frost pockets",
+    "verdict": "supported",
+    "sourceUrl": "https://content.ces.ncsu.edu/north-carolina-production-guide-for-smaller-orchard-plantings",
+    "quote": "trees, houses, and brush can cause cold air to build up causing a frost pocket",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Fire blight infection alerts for western NC apples",
+    "verdict": "supported",
+    "sourceUrl": "https://apples.ces.ncsu.edu/news/2026-blossom-blight-infection-alert/",
+    "quote": "fire blight, mostly in the shoot blight stage, has emerged throughout western NC",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Lake Tomahawk loop about 0.55 mi (0.89 km), views of Graybeard Mountain and the Seven Sisters",
+    "verdict": "supported",
+    "sourceUrl": "https://blog.komoot.de/smarttour/e1190350170/lake-tomahawk-loop",
+    "quote": "a 0.55-mile (0.89-kilometer) crushed granite path … spectacular views of the nearby Graybeard Mountain",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Lookout Trail in Montreat about 1.1–1.4 mi round trip, steep, scramble at top, views of the Seven Sisters",
+    "verdict": "supported",
+    "sourceUrl": "https://www.exploreasheville.com/article/lookout-trail-hike-montreat",
+    "quote": "about 1.1 to 1.4 miles round trip … great views of the Montreat Valley and the Seven Sisters",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Swannanoa Valley Museum at 223 West State Street; history hikes including a Seven Sisters hike",
+    "verdict": "supported",
+    "sourceUrl": "https://www.exploreasheville.com/black-mountain/events/trails-less-traveled-seven-sisters-hike",
+    "quote": "Trails Less Traveled: Seven Sisters Hike … starting at the museum",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file CC BY-SA 4.0; description ‘A view down State Street in Black Mountain, NC’",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Mountain_NC_downtown.jpg",
+    "quote": "English: A view down State Street in Black Mountain, NC … Creative Commons Attribution-Share Alike 4.0 International",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "The river rises about 2.5 km east, just below Swannanoa Gap, where",
+    "now": "The river rises near Swannanoa Gap, about 5 km east, where",
+    "why": "The Swannanoa River infobox puts the source 0.25 mi south of the gap but gives coordinates about 2 km west of it; the gap’s own GNIS coordinates are 4.7 km east of the place, and the Black Mountain article says the river rises about 5 km east at the gap."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "rises only about 2.5 km east, just below Swannanoa Gap, where",
+    "now": "rises near Swannanoa Gap, only about 5 km east, where",
+    "why": "Same source conflict as reliefContext; distance now matches the gap’s coordinates and the Black Mountain article (about 5 km)."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "formed in colluvium from gneiss, schist and granite",
+    "now": "formed in colluvium from high-grade metamorphic rocks such as gneiss",
+    "why": "The Tate series description reads ‘colluvium weathered from felsic to mafic high-grade metamorphic rocks’; granite is not metamorphic and was not confirmed."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Asian and European pears",
+    "now": "Pears, in fire-blight-resistant varieties",
+    "why": "The NC State handbook result names pears for western NC and says they need fire-blight-resistant varieties; the Asian/European split was not confirmed."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "Fruit trees on the valley floor, or above woods and fences that dam cold air",
+    "now": "Fruit trees on the valley floor, or upslope of trees, houses and brush that dam cold air",
+    "why": "Matched to NC State’s small-orchard guide, which names trees, houses and brush as causes of frost pockets."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "NC State Extension lists apples, Asian and European pears, plums and chestnuts for western North Carolina, and its Yancey County office advises siting trees near the top of a slope so cold air drains away; in these mountains a small difference in height can decide whether a crop survives a spring frost.",
+    "now": "NC State Extension lists apples, pears, plums and chestnuts for western North Carolina and notes that a small difference in elevation can mean a full crop or none after a spring frost; its small-orchard production guide favours a site that slopes downhill without obstructions, since trees, houses and brush can hold cold air in a frost pocket.",
+    "why": "No opened page or search result confirmed the Yancey County office’s top-of-slope advice; replaced with the NC State small-orchard guide’s wording, which a search result states."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "burned about 2,900 ha north of Lake Lure and forced about 1,000 people to evacuate",
+    "now": "burned about 2,900 ha and forced about 1,000 people to evacuate around Bat Cave, Chimney Rock and Lake Lure",
+    "why": "Wikipedia places the evacuations in the areas of Bat Cave, Chimney Rock and Lake Lure; ‘north of Lake Lure’ is not stated."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "A flat path of about 0.9 km around the town lake, with views of Graybeard Mountain and, from the bridge, the Seven Sisters ridge; no fee, dogs on leash.",
+    "now": "A flat path of about 0.9 km around the town lake, with views of Graybeard Mountain and the Seven Sisters ridge.",
+    "why": "‘From the bridge’, ‘no fee’ and ‘dogs on leash’ were not stated in any source found; length and views are."
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "was": "Hike the Lookout Mountain Trail in Montreat — The trail leads to the Lookout Mountain Overlook, with views across the ridges around the Swannanoa valley; check trail status after Helene.",
+    "now": "Hike Montreat’s Lookout Trail — A short, steep climb of about 1.8–2.3 km round trip, with a scramble near the top and views of the Seven Sisters ridge and the Black Mountains; check trail status after Helene.",
+    "why": "The trail is published as the Lookout Trail; ‘Lookout Mountain Overlook’ came only from a Commons file title. Length (1.1–1.4 mi) and views from trail guides."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "whose main building, Eureka Hall, was built in 1911–1912",
+    "now": "whose main building went up in 1911–1912 as Robert E. Lee Hall and was renamed Eureka Hall in 2015",
+    "why": "House rule: name at the date written about; Wikipedia gives the original name and the 2015 renaming."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "Montreat’s Lookout Mountain Trail",
+    "now": "Montreat’s Lookout Trail",
+    "why": "Published trail name is the Lookout Trail."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "NC State Extension’s office in neighbouring Yancey County advises planting fruit trees near the top of a slope so cold air can drain away, and keeping fences, buildings and woods off the downhill side.",
+    "now": "NC State Extension’s production guide for small orchards favours a site that slopes downhill without obstructions, and warns that trees, houses and brush can hold cold air in a frost pocket.",
+    "why": "The Yancey County advice could not be confirmed; the small-orchard guide’s wording was."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "in colluvium from gneiss and schist",
+    "now": "in colluvium from high-grade metamorphic rocks",
+    "why": "Matched to the Tate series description."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "General Griffith Rutherford led militia through the gap",
+    "now": "General Griffith Rutherford passed through the gap",
+    "why": "The Swannanoa Gap article says Rutherford passed through the gap; ‘led militia’ is not on the page."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "The railway climbed the Blue Ridge from Old Fort with the labour of prisoners",
+    "now": "The Western North Carolina Railroad climbed the Blue Ridge over Old Fort Mountain with the labour of prisoners",
+    "why": "Source says the railway was completed through the gap and over Old Fort Mountain; railroad named as it was then."
+   },
+   {
+    "field": "hero.alt",
+    "was": "A view down State Street in downtown Black Mountain, North Carolina",
+    "now": "A view down State Street in Black Mountain, North Carolina",
+    "why": "Commons description reads ‘A view down State Street in Black Mountain, NC’; ‘downtown’ is only in the file name."
+   },
+   {
+    "field": "place.name",
+    "was": "Black Mountain & the Swannanoa Thermal Belt",
+    "now": "Black Mountain & the Swannanoa Valley",
+    "why": "Owner decision (round 19): the town sits on the valley floor, and no local source documents a Swannanoa thermal belt (the checker found thermal-belt literature only for Polk and Rutherford counties); the name no longer asserts one."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "thermal-belt, cold-air-pool",
+    "now": "cold-air-pool",
+    "why": "Owner decision (round 19): a thermal belt is the band partway up the slopes, not the valley floor the town occupies; cold-air pooling on the floor stays as the labelled inference the prose gives."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[Drought severity].note",
+    "was": "EPA warns of more severe droughts even as heavy downpours increase.",
+    "now": "EPA notes that more severe droughts could cause crop failures, even as heavy downpours increase.",
+    "why": "Third pass (round 19): EPA's North Carolina sheet states drought as a conditional ('could cause crop failures'), not a forecast."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "No fee; dogs on leash; Seven Sisters view from the bridge",
+    "why": "Not stated in any page or search result found."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "NC State’s Yancey County office advises siting trees near the top of a slope",
+    "why": "The Yancey page’s indexed text did not include slope advice; replaced with the small-orchard guide."
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Rutherford ‘led militia’ through the gap",
+    "why": "Source says only that he passed through on the campaign."
+   }
+  ]
  }
 }

@@ -319,8 +319,11 @@ function buildScoutNextStep(
   };
 }
 
-function buildFieldCheck(leader: Place): ExplorerScoutBrief["fieldCheck"] {
-  const nearby = leader.nearbyContrasts?.find(contrast => contrast.note.trim());
+function buildFieldCheck(leader: Place, notedLeader?: Place): ExplorerScoutBrief["fieldCheck"] {
+  // Settlement and contrast notes load with the profile files (round 19). App passes the leader with
+  // its notes once they have arrived; until then the brief reads the lists alone.
+  const noted = notedLeader?.id === leader.id ? notedLeader : leader;
+  const nearby = noted.nearbyContrasts?.find(contrast => contrast.note.trim());
   if (nearby) {
     return {
       label: "Check in person",
@@ -344,7 +347,7 @@ function buildFieldCheck(leader: Place): ExplorerScoutBrief["fieldCheck"] {
     };
   }
 
-  const anchor = leader.settlementsWithinZone?.find(settlement => settlement.name.trim());
+  const anchor = noted.settlementsWithinZone?.find(settlement => settlement.name.trim());
   if (anchor) {
     return {
       label: "Check in person",
@@ -447,6 +450,8 @@ export function buildExplorerScoutBrief(
   rankingLabel: string,
   liveFitFilters: LiveFitFilters = {},
   scenario: ScenarioId = "now",
+  /** The leader with its profile-file notes (settlement and contrast notes), when they have arrived. */
+  notedLeader?: Place,
 ): ExplorerScoutBrief | null {
   if (ranked.length === 0) return null;
 
@@ -460,7 +465,7 @@ export function buildExplorerScoutBrief(
   const decisionSignals = buildDecisionSignals(places);
   const decisionRows = buildShortlistDecisionRows(shortlist, liveFitFilters);
   const nextStep = buildScoutNextStep(leader, decisionRows);
-  const fieldCheck = buildFieldCheck(leader.place);
+  const fieldCheck = buildFieldCheck(leader.place, notedLeader);
   const scoutPlan = buildScoutPlan(leader, nextStep, fieldCheck, decisionRows);
   const advisorRead = buildAdvisorRead(leader, decisionRows, decisionSignals, nextStep, fieldCheck);
 

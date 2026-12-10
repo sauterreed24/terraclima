@@ -10,6 +10,14 @@ export interface PlaceNotes {
   soil?: string;
   homeGarden?: string;
   liveSources?: NonNullable<LivedSignals["sources"]>;
+  /**
+   * The one-line notes of the zone's settlements, things to do and nearby contrasts, index by index
+   * (null where an entry has none). The lists themselves (names, kinds, seasons, labels) stay on
+   * first load for counts, chips and search names (round 19).
+   */
+  settlementNotes?: (string | null)[];
+  activityNotes?: (string | null)[];
+  contrastNotes?: string[];
 }
 
 /** A place's profile-only fields as written in its corpus file (`data/corpus/places/<id>.json`). */

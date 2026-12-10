@@ -776,12 +776,27 @@ export default function App() {
   }, [quickSearchSlot]);
   useEffect(() => {
     if (!quickSearchRow || !quickSearchSlot || typeof IntersectionObserver === "undefined") return;
-    const io = new IntersectionObserver(([entry]) => {
-      quickSearchInViewRef.current = Boolean(entry?.isIntersecting);
+    // Decide from the row's position now, not from the observer's entry: after a search the results
+    // can change twice (text arriving with the profile files), and an entry computed while the row was
+    // on screen arrived after a jump had moved it off, docking the button below a small phone's screen
+    // (S2l, round 19). The observer and scrolling only prompt the check.
+    const recheck = () => {
+      const r = quickSearchRow.getBoundingClientRect();
+      quickSearchInViewRef.current = r.bottom > 0 && r.top < window.innerHeight;
       applyFilterTriggerDock();
-    });
+    };
+    const io = new IntersectionObserver(recheck);
     io.observe(quickSearchRow);
-    return () => { io.disconnect(); quickSearchInViewRef.current = false; setFilterTriggerDock(null); };
+    let frame = 0;
+    const onScroll = () => {
+      if (frame) return;
+      frame = requestAnimationFrame(() => { frame = 0; recheck(); });
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      io.disconnect(); window.removeEventListener("scroll", onScroll); cancelAnimationFrame(frame);
+      quickSearchInViewRef.current = false; setFilterTriggerDock(null);
+    };
   }, [quickSearchRow, quickSearchSlot, applyFilterTriggerDock]);
   useEffect(() => {
     filterSheetOpenRef.current = filterSheetOpen;
@@ -1106,9 +1121,32 @@ export default function App() {
     }),
     [scenarioRankingLabel, activeDossierFitBundle],
   );
+  // The brief's field check quotes the leader's nearby-contrast or settlement note, which loads with the
+  // leader's profile file. Read it once the 5 s warm-up has loaded the files (searchEpoch), or fetch the
+  // leader's file when the scout panels that show the check are open; never on first load.
+  const scoutLeader = ranked[0]?.place ?? null;
+  const [scoutNotedLeader, setScoutNotedLeader] = useState<Place | null>(null);
+  useEffect(() => {
+    if (!scoutLeader || (!scoutToolsOpen && searchEpoch === 0)) return;
+    let live = true;
+    void import("./data/profile-extras/registry").then(registry => {
+      const apply = () => {
+        const noted = registry.withProfileExtras(scoutLeader);
+        if (live && noted !== scoutLeader) setScoutNotedLeader(prev => (prev === noted ? prev : noted));
+      };
+      apply();
+      if (scoutToolsOpen && registry.withProfileExtras(scoutLeader) === scoutLeader) {
+        void registry.loadProfileExtras(scoutLeader).then(ok => { if (ok) apply(); });
+      }
+    }).catch(() => {});
+    return () => { live = false; };
+  }, [scoutLeader, scoutToolsOpen, searchEpoch]);
   const scoutBrief = useMemo(
-    () => buildExplorerScoutBrief(ranked, scenarioRankingLabel, deferredFilters, climateScenario),
-    [ranked, scenarioRankingLabel, deferredFilters, climateScenario],
+    () => buildExplorerScoutBrief(
+      ranked, scenarioRankingLabel, deferredFilters, climateScenario,
+      scoutNotedLeader && scoutNotedLeader.id === scoutLeader?.id ? scoutNotedLeader : undefined,
+    ),
+    [ranked, scenarioRankingLabel, deferredFilters, climateScenario, scoutNotedLeader, scoutLeader],
   );
   const mapStageContext = useMemo(
     () => buildMapStageContext({

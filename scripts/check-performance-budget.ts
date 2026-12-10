@@ -8,7 +8,7 @@
  * Run after `npm run build`.
  */
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
-import { basename, join } from "node:path";
+import { basename, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
 
@@ -178,6 +178,38 @@ if (largestEntry && largestEntry.gz > BUDGETS.largestEntryJsGzip) {
   );
 }
 
+// Every chunk an initial script imports statically is first load too: the browser finds it only after
+// parsing the importer (a hidden round trip) unless it is preloaded, and the preload total above would
+// not count it. Count it, and fail on any new one (round 19 review). Two are known and older: the
+// bundler places React's JSX runtime inside atlas-relief and a shared helper inside site-history-index,
+// so both load at start without a preload (IMPROVE.md backlog 0d).
+const KNOWN_HIDDEN_INITIAL = ["atlas-relief", "site-history-index"];
+const hiddenInitial: Array<{ href: string; gz: number }> = [];
+{
+  const initial = new Set(initialJsHrefs.map(href => resolveAssetPath(href)));
+  const queue = [...initial];
+  const seen = new Set(initial);
+  while (queue.length) {
+    const file = queue.pop()!;
+    const code = readFileSync(file, "utf8");
+    for (const m of code.matchAll(/(?:^|[;\s}])import\s*(?:[\w${}*,\s]+from\s*)?["'](\.\/[^"']+\.js)["']/g)) {
+      const dep = join(dirname(file), m[1]!);
+      if (seen.has(dep)) continue;
+      seen.add(dep);
+      queue.push(dep);
+      hiddenInitial.push({ href: basename(dep), gz: gzipSize(dep) });
+    }
+  }
+  const unknown = hiddenInitial.filter(h => !KNOWN_HIDDEN_INITIAL.some(stem => h.href.startsWith(`${stem}-`)));
+  if (unknown.length) {
+    violations.push(`Initial chunks import chunks that are not preloaded (a hidden round trip): ${unknown.map(h => h.href).join(", ")}`);
+  }
+  const loadedTotal = totalInitialJsGzip + hiddenInitial.reduce((sum, h) => sum + h.gz, 0);
+  if (loadedTotal > BUDGETS.totalInitialJsGzip) {
+    violations.push(`First-load JS actually downloaded (preloads + statically imported chunks) ${loadedTotal} > budget ${BUDGETS.totalInitialJsGzip}`);
+  }
+}
+
 // Experience copy (feel, seasons, fit, texture) is profile-only. The byte
 // ceiling alone would not notice it riding in first load again, so look for it.
 {
@@ -268,6 +300,8 @@ console.log(
     `  CSS gzip: ${cssGzip} / ${BUDGETS.initialCssGzip}`,
     `  Initial JS gzip: ${totalInitialJsGzip} / ${BUDGETS.totalInitialJsGzip}` +
       (largestEntry ? ` (entry ${largestEntry.gz} / ${BUDGETS.largestEntryJsGzip})` : ""),
+    `  First-load JS including statically imported chunks: ${totalInitialJsGzip + hiddenInitial.reduce((sum, h) => sum + h.gz, 0)} / ${BUDGETS.totalInitialJsGzip}` +
+      (hiddenInitial.length ? ` (not preloaded: ${hiddenInitial.map(h => `${h.href} ${h.gz}`).join(", ")})` : ""),
     atlasData ? `  atlas-data raw: ${statSync(atlasData).size} / ${BUDGETS.atlasDataRaw}` : null,
     atlasHydro ? `  atlas-hydro raw: ${statSync(atlasHydro).size} / ${BUDGETS.atlasHydroRaw}` : null,
     atlasRelief ? `  atlas-relief raw: ${statSync(atlasRelief).size} / ${BUDGETS.atlasReliefRaw}; overview images: ${reliefOverviewBytes} / ${BUDGETS.reliefOverviewBytes}` : null,

@@ -143,7 +143,7 @@ export const CONCEPTS: Concept[] = [
     short: "A band partway up a slope that stays warmer on frosty nights than the valley floor below it.",
     long: "On clear, calm nights cold air drains off the slopes and pools in the valley. The hillside above the pool sits in the warmer air of the inversion, so it can be several degrees milder at dawn than the bottomland. Higher still, the air turns colder again with altitude and the wind is stronger. Fruit growers have long planted orchards and vineyards on these mid-slopes, where spring frost comes less often and the frost-free season can be weeks longer.",
     mechanism: "Cold air drains away downslope and is replaced by warmer air from the inversion layer above the valley's cold pool.",
-    exampleIds: ["black-mountain-nc", "hood-river-or"],
+    exampleIds: ["tryon-nc", "hood-river-or"],
   },
   {
     id: "chinook",
