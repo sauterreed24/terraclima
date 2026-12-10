@@ -182,7 +182,7 @@
    "coastal": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "The city’s sea-level rise plan, adopted in 2021, maps areas exposed to seas up to about 2 m higher; a 2026 city staff report says high-wave events already cause erosion and flooding at the waterfront and are narrowing East Beach. The 1812 earthquake’s tsunami reached present-day Anapamu Street, and EPA expects seas about 0.3–1.2 m higher within a century."
+    "note": "The city’s sea-level rise plan, adopted in 2021, maps areas exposed to seas up to about 2 m higher; a 2026 city staff report says high-wave events already cause erosion and flooding at the waterfront and are narrowing East Beach. Accounts of the 1812 earthquake’s tsunami vary; tsunami catalogues list the water reaching about 2 m above sea level at Santa Barbara, and EPA expects seas about 0.3–1.2 m higher within a century."
    }
   },
   "localContrast": [
@@ -534,7 +534,7 @@
   "why": "Santa Barbara’s weather comes from two facts of geography. The shore here runs east–west, so the city faces south across the Santa Barbara Channel and the prevailing westerlies slide along the coast, leaving sideshore and light onshore breezes to temper the heat. Behind the city the Santa Ynez Mountains rise straight from the coastal plain, with several peaks above an elevation of 1,200 m. The sea keeps summer afternoons near 24 °C and winter nights near 8 °C. The mountains lift winter storms and wring extra rain from them, and on some evenings they send the sundowner down their south face, hot and dry, toward the foothill neighbourhoods. The weather is gentle; the ground is steep and flammable.",
   "history": [
    "People have lived on this coast for at least 13,000 years, and at least 25,000 Chumash lived in the region before Spanish contact. Five Chumash villages stood where the city now is, among them Mispu, on the site of Santa Barbara City College; Syukhtun, the large village of the chief Yanonalit, between today’s Bath and Chapala streets; and Amolomol, at the mouth of Mission Creek. Juan Rodríguez Cabrillo sailed through the channel in 1542, and Sebastián Vizcaíno named it for Saint Barbara in 1602. Spanish soldiers built the presidio in 1782, and on 4 December 1786 the Franciscans founded the mission, the tenth in California; Chumash labourers built its dam and aqueduct, and many died of introduced diseases such as smallpox.",
-   "The earthquake and tsunami of 1812 destroyed the mission and the town, and the mission was rebuilt in grander form by 1820. After the missions were secularised in the 1830s, Mexican governors granted the land as ranchos for cattle, the world Richard Henry Dana described in Two Years Before the Mast (1840); the drought of 1863 killed most of the cattle and ended that era. Stearns Wharf was built in 1872, the writer Charles Nordhoff promoted the town as a health resort, and the railroad reached Los Angeles in 1887. Oil came next: in 1896 piers at nearby Summerland carried the world’s first offshore wells, and from 1910 to 1922 the Flying A studio, the world’s largest of the silent era, filmed here.",
+   "The earthquake of 1812 cracked every building of the mission and the presidio and destroyed a chapel, and the mission church was rebuilt in grander form by 1820. After the missions were secularised in the 1830s, Mexican governors granted the land as ranchos for cattle, the world Richard Henry Dana described in Two Years Before the Mast (1840); the drought of 1863 killed most of the cattle and ended that era. Stearns Wharf was built in 1872, the writer Charles Nordhoff promoted the town as a health resort, and the railroad reached Los Angeles in 1887. Oil came next: in 1896 piers at nearby Summerland carried the world’s first offshore wells, and from 1910 to 1922 the Flying A studio, the world’s largest of the silent era, filmed here.",
    "At 6:44 a.m. on 29 June 1925 a magnitude 6.3 earthquake damaged much of downtown and killed 13 people. A movement to unify the town in Spanish Colonial style was already under way, and the rebuilding gave Santa Barbara its white walls and red tile, crowned by the county courthouse dedicated in 1929. After the Second World War the population grew fast, and from the 1950s Cachuma Lake water arrived through a tunnel in the mountains. On 28 January 1969 a blowout on Union Oil’s Platform A, about 10 km offshore, fouled the coast from Goleta to Ventura with an estimated 80,000 to 100,000 barrels of crude, the largest spill in US waters at the time. In 1975 the city cut zoning density to cap its population near 85,000."
   ],
   "deepTitle": "Canoes, revolt, fire",
@@ -842,10 +842,10 @@
    },
    {
     "field": "place.risks.coastal",
-    "claim": "1812 earthquake and tsunami destroyed mission and town; water reached Anapamu Street",
+    "claim": "1812 earthquake cracked every mission and presidio building and destroyed a chapel; tsunami run-up about 2 m at Santa Barbara, larger reports likely exaggerated",
     "verdict": "supported",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
-    "quote": "1812 earthquake, and tsunami ... destroyed the Mission as well as the rest of the town; water reached as high as present-day Anapamu Street",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1812_Ventura_earthquake",
+    "quote": "Every building of Mission Santa Barbara and the fort were cracked, and a chapel was destroyed. … compared to 6.7 ft (2.0 m) at Santa Barbara and Ventura. … Wave height reports of 50 ft (15 m) at Gaviota, 30–35 ft (9.1–10.7 m) at Santa Barbara, and over 10 ft (3.0 m) at Ventura are likely exaggerated.",
     "via": "page"
    },
    {
