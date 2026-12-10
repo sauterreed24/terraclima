@@ -151,7 +151,28 @@ export default defineConfig({
         //      doesn't invalidate the Canada / Mexico payloads.
         //   3. Parse/compile each chunk on a separate task, which keeps the
         //      main thread free for React hydration on the Surface Pro 5.
-        manualChunks(id) {
+        // rolldown's native grouping (manualChunks is its deprecated shim). The
+        // React group runs first at a higher priority: with manualChunks alone the
+        // CommonJS JSX runtime was captured as a dependency of the lazy relief layer,
+        // which then had to load at start-up (IMPROVE.md backlog 0d).
+        codeSplitting: {
+          groups: [
+            { name: "react", test: /[\\/]node_modules[\\/](?:react|react-dom|scheduler)[\\/]/, priority: 2 },
+            // The map projection is shared by the first-paint atlas and the lazy relief
+            // layer; claim it for the geometry chunk before the relief group can.
+            { name: "geo", test: /[\\/]src[\\/]lib[\\/]atlas-map-projection\.ts$|[\\/]node_modules[\\/](?:d3-geo|d3-array|topojson-client)[\\/]/, priority: 2 },
+            // Vite's preload helper is used by the entry itself; left ungrouped it was
+            // captured into the lazy site-history index, which then loaded at start-up.
+            { name: "preload-helper", test: /vite[\\/]preload-helper/, priority: 3 },
+            { name: (id: string) => chunkName(id) ?? null, priority: 1 },
+          ],
+        },
+      },
+    },
+  },
+});
+
+function chunkName(id: string): string | undefined {
           // Place data — per country, so we get three parallel downloads
           // instead of one 500 kB blob.
           const atlasCountry = /\/data\/generated\/corpus\/atlas-(usa|canada|mexico)\.json$/.exec(id)?.[1];
@@ -195,8 +216,4 @@ export default defineConfig({
           if (id.includes("lucide-react")) return "icons";
           if (id.includes("react-dom") || id.includes("scheduler") || id.includes("/react/")) return "react";
           return "vendor";
-        },
-      },
-    },
-  },
-});
+}
