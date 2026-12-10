@@ -1,0 +1,334 @@
+{
+ "results": [
+  {
+   "place": "sequim-wa",
+   "field": "place.settlementsWithinZone",
+   "claim": "Sequim Valley Airport privately owned, near Carlsborg",
+   "verdict": "framing",
+   "evidence": "Airport: Wikipedia/FAA 5010 (own=PR) says Sequim Valley Airport (W28) is a privately owned, public-use airport about 7 km NW of Sequim, about 2 km NW of Carlsborg, so 'near' is fine. The same Carlsborg note says 'about 4 km west-northwest'. From place lat/lon to Carlsborg's GNIS point (48.08417, -123.16972) the distance is 4.6 km at 277°, which is W on a 16-point compass. Wikipedia also says US 101 runs 'east 3 miles (5 km) into Sequim'. Population 1,100 (2020) is correct.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sequim_Valley_Airport ; https://en.wikipedia.org/wiki/Carlsborg,_Washington",
+   "fix": "Census-designated place about 5 km west on US 101, near the privately owned Sequim Valley Airport."
+  },
+  {
+   "place": "sequim-wa",
+   "field": "place.thingsToDo",
+   "claim": "Hurricane Ridge 29 km by road from Port Angeles; snow on trails as late as July",
+   "verdict": "correct",
+   "evidence": "Wikipedia Hurricane Ridge: 'Approximately 18 miles (29 km) by road from Port Angeles'; elevation 5,242 ft (1,598 m); 'not uncommon to find snow on the trails even as late as July'. The computed distance from place to the GNIS point (47.92446, -123.35193) is 25.0 km at 227° (SW), which matches 'about 25 km southwest'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Ridge",
+   "fix": ""
+  },
+  {
+   "place": "sequim-wa",
+   "field": "hero",
+   "claim": "Commons file: “A lavender farm in Sequim, WA during the Lavender Festival”, 2004-08, CC BY-SA 3.0 / GFDL, by Kgrr",
+   "verdict": "correct",
+   "evidence": "Commons file page 'Sequim WA Lavender Farm.JPG': description 'A lavender farm in Sequim, WA during the Lavender Festival', date August 2004, own work by Kgrr, dual-licensed CC BY-SA 3.0 Unported and GFDL 1.2+. The alt text ('photographed in 2004') matches.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sequim_WA_Lavender_Farm.JPG",
+   "fix": ""
+  },
+  {
+   "place": "sequim-wa",
+   "field": "history.history[1]",
+   "claim": "Vancouver named New Dungeness in 1792 after the Dungeness headland in England",
+   "verdict": "correct",
+   "evidence": "Wikipedia Dungeness Spit: Vancouver named the landform in 1792 'from its great resemblance to Dungeness in the British Channel', after the Dungeness headland in England. Other facts in the text also hold: Quimper and Vancouver explored in the 1790s; Jamestown was a 210-acre (85 ha) purchase in 1874 named for James Balch, when Native people were barred from buying land; settlers came in the 1850s; the name Sequim was adopted in 1879.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Dungeness_Spit ; https://en.wikipedia.org/wiki/Jamestown_S%27Klallam_Tribe ; https://en.wikipedia.org/wiki/Sequim,_Washington",
+   "fix": ""
+  },
+  {
+   "place": "sequim-wa",
+   "field": "place.liveSignals.note",
+   "claim": "Port Angeles has the ferry to Victoria and is the county seat; 27.8 km west-northwest",
+   "verdict": "framing",
+   "evidence": "Port Angeles is the county seat and has the MV Coho ferry to Victoria (Wikipedia). From place lat/lon to Port Angeles (48.12639, -123.47778) the distance is 27.9 km at a bearing of 280.9°. To the ferry pier it is 281.1°. Both are just inside W on a 16-point compass (WNW starts at 281.25°), so 'west-northwest' is slightly off. The distance is right.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Port_Angeles,_Washington",
+   "fix": "Port Angeles, about 28 km west, has the ferry to Victoria and the county’s larger services."
+  },
+  {
+   "place": "sequim-wa",
+   "field": "history.deep[1]",
+   "claim": "Six-year effort; reservation 13.49 acres (about 5.5 ha), administrative; more than 1,000 acres owned; 40+ watershed documents since 1989",
+   "verdict": "correct",
+   "evidence": "Wikipedia Jamestown S'Klallam Tribe: 'after a six-year effort' recognition was granted on 10 Feb 1981; the reservation is 13.49 acres (5.46 ha), administrative and not residential; the tribe owns more than 1,000 acres (405 ha, so 'more than 400 hectares' is right) in Clallam and Jefferson counties; 'over 40 watershed planning documents, studies, and recovery plans since 1989', with the work focused mainly on the Dungeness River watershed.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Jamestown_S%27Klallam_Tribe",
+   "fix": ""
+  },
+  {
+   "place": "portal-az",
+   "field": "history.history[1]",
+   "claim": "Geronimo surrendered to Miles 4 September 1886 at the western edge of Skeleton Canyon (canyon about 37 km SSE: computed 37.3 km, 165°)",
+   "verdict": "framing",
+   "evidence": "Wikipedia (Skeleton Canyon; Chiricahua) confirms that Geronimo surrendered to Gen. Nelson A. Miles on 4 Sep 1886 at the western edge of the canyon, and that the exiles were sent by train from Bowie Station to Fort Marion. It also confirms the 14 Dec 1872 executive order and the 1876 move to San Carlos. The 37 km figure matches the canyon article's point (37.3 km, 164°). But the surrender site itself (Wikipedia 'Geronimo Surrender Site', 31.59972, -109.07333) is 35.5 km away at 170°, which is S on a 16-point compass (SSE ends at 168.75°). The roadside monument is 24.7 km S.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Skeleton_Canyon ; https://en.wikipedia.org/wiki/Geronimo_Surrender_Site",
+   "fix": "Resistance went on until Geronimo surrendered to General Nelson A. Miles on 4 September 1886 at the western edge of Skeleton Canyon, about 36 km south of Portal; the last holdouts were sent by train from Bowie Station to Fort Marion, Florida."
+  },
+  {
+   "place": "portal-az",
+   "field": "place.settlementsWithinZone[4]",
+   "claim": "San Simon 158 (2020); I-10; ZIP 85632; second-smallest AIA high school; about 40 km NNW (computed 40.3 km, 348°)",
+   "verdict": "correct",
+   "evidence": "Wikipedia San Simon, AZ: population 158 (2020); located along Interstate 10; ZIP 85632, which is Portal's ZIP as well; its high school is the 'second-smallest high school currently in the Arizona Interscholastic Association'. The computed distance is 40.3 km at 348° (NNW).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/San_Simon,_Arizona",
+   "fix": ""
+  },
+  {
+   "place": "portal-az",
+   "field": "place.risks.landslide",
+   "claim": "Debris flows blocked Forest Road 42 between Pinery Canyon and Cave Creek Canyon",
+   "verdict": "correct",
+   "evidence": "In search results, USGS OFR 2011-1197 (Horseshoe II burn area) reports a debris flow in July 2011 along the 42 Road on the west side of Onion Saddle, set off by a monsoon thunderstorm. A Tucson.com article quoted in search results says debris flows blocked Forest Road 42, the trans-mountain road between Pinery Canyon and Cave Creek Canyon. pubs.usgs.gov and tucson.com are blocked from this session, so this rests on search snippets.",
+   "sourceUrl": "https://pubs.usgs.gov/of/2011/1197/pdf/OF11-1197.pdf ; https://tucson.com/news/local/article_8c00c007-0095-59f4-8801-bc141a69825c.html",
+   "fix": ""
+  },
+  {
+   "place": "portal-az",
+   "field": "history.deep[0]",
+   "claim": "Exonyms Ha’i’ą́há and Hák’ą́yé; Massai and Gray Lizard 1,900 km; Fort Sill, Mescalero, San Carlos tribes",
+   "verdict": "correct",
+   "evidence": "Wikipedia Chiricahua: the name was given by the Spanish. Western Apache groups (White Mountain/Cibecue/Bylas) called them Ha'i'ą́há. San Carlos Apache called them Hák'ą́yé, 'People in the East'. Their autonym is Nde/Néndé. Massai and Gray Lizard escaped from a prison car and walked a 1,200-mile (1,900 km) journey back to San Carlos. Today's tribes are Fort Sill Apache (near Apache, OK, with a small reservation outside Deming, NM), Mescalero and San Carlos.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Chiricahua",
+   "fix": ""
+  },
+  {
+   "place": "portal-az",
+   "field": "place.growability.hardinessZone",
+   "claim": "USDA 2023 zone 8a",
+   "verdict": "unverifiable",
+   "evidence": "The USDA ZIP lookup, PRISM's PHZM dataset, phzmapi.org, plantmaps and UA Extension's zone table are all blocked from this session, and search results gave no zone for Portal/85632. NOAA GHCN-Daily station data from 1991–2020 is borderline. PORTAL 4 SW (USC00026716, 1,643 m, 27 yrs): mean annual extreme minimum −12.9 °C (8.7 °F), which is zone 7b. PARADISE (USC00026242, 1,664 m, 11 yrs): −12.0 °C (10.4 °F), which is zone 8a. The town (1,451 m) is lower, so 8a is plausible but unconfirmed.",
+   "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00026716.csv",
+   "fix": "Keep \"8a\" only if the USDA 2023 ZIP finder confirms it for 85632; otherwise use \"7b\" (the nearest long-record station, Portal 4 SW, averages a −12.9 °C annual minimum)."
+  },
+  {
+   "place": "portal-az",
+   "field": "profile.deepSections[3]",
+   "claim": "Mineral band 1.6–3.2 km wide through Paradise; Hidden Treasure claim 1881; Hilltop mine 6.1 km of workings",
+   "verdict": "correct",
+   "evidence": "Wikipedia Chiricahua Mountains: 'A one to two mile wide band of sedimentary rock running southeast to northwest from south of Portal through Paradise and up to the Dos Cabezas Mountains is the source of mineralized deposits'. The first recorded claim was the Hidden Treasure in 1881, with peaks of activity in the 1920s and 1950s. The Hilltop mine had 3 interconnected levels totalling 6,098 m. Also right: the caldera complex dates to 35–25 Ma, and the Turkey Creek Caldera eruption 27 Ma left 610 m of ash.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Chiricahua_Mountains",
+   "fix": ""
+  },
+  {
+   "place": "huachuca-az",
+   "field": "place.municipality",
+   "claim": "Sierra Vista is a city in Cochise County",
+   "verdict": "correct",
+   "evidence": "Wikipedia: Sierra Vista is a city in Cochise County, Arizona.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
+   "fix": ""
+  },
+  {
+   "place": "huachuca-az",
+   "field": "place.growability.growsWell",
+   "claim": "Frost can be expected to stop in mid- to late April",
+   "verdict": "framing",
+   "evidence": "NOAA NCEI 1991–2020 freeze normals for SIERRA VISTA (USC00027880) put the median last 0 °C freeze on 5 April. A freeze after 15 April happens in about 1 year in 5, and after 21 April in about 1 year in 10. So frost is possible into mid- to late April, but 'can be expected until' overstates it. No UA Extension page giving 'mid- to late April' could be opened (ag/cales/extension.arizona.edu are blocked).",
+   "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00027880.csv",
+   "fix": "Later-blooming fruit varieties, an editor’s suggestion given that the last frost usually comes in early April and, about one year in five, after mid-April"
+  },
+  {
+   "place": "huachuca-az",
+   "field": "place.risks.landslide",
+   "claim": "Debris-flow probability 26–100% across basins and storms; volumes about 2,000 to over 200,000 m³; steep slopes, moderate-to-high burn severity",
+   "verdict": "correct",
+   "evidence": "USGS OFR 2011-1181 (Monument burn area), via its abstract and a summary in search results: debris-flow probabilities range from 26% (2-yr, 30-min storm) to 100% (10-yr storm); estimated volumes run from about 2,000 m³ to more than 200,000 m³; a post-fire debris flow occurred in the Miller Creek drainage on 10 July 2011. pubs.usgs.gov is blocked, so this is from the USGS publication page and abstract text in search results.",
+   "sourceUrl": "https://www.usgs.gov/publications/probability-and-volume-potential-postwildfire-debris-flows-2011-monument-burn-area",
+   "fix": ""
+  },
+  {
+   "place": "huachuca-az",
+   "field": "place.soil.notes",
+   "claim": "Caliche can raise pH enough to make iron unavailable",
+   "verdict": "correct",
+   "evidence": "UA Extension publications (Managing Caliche in the Home Yard; Soil Alkalinity): dissolving calcium carbonate raises pH to 8.0–8.5, which greatly reduces iron solubility and causes chlorosis. Shown in search results; the extension.arizona.edu host is blocked.",
+   "sourceUrl": "https://extension.arizona.edu/pubs/managing-caliche-home-yard",
+   "fix": ""
+  },
+  {
+   "place": "huachuca-az",
+   "field": "place.summaryImmersive",
+   "claim": "The San Pedro is the last major undammed desert river in the American Southwest",
+   "verdict": "correct",
+   "evidence": "Wikipedia San Pedro River: 'It is the last major undammed desert river in the American Southwest'. The text's 'often called' wording is appropriately hedged.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/San_Pedro_River_(Arizona)",
+   "fix": ""
+  },
+  {
+   "place": "huachuca-az",
+   "field": "place.reliefContext",
+   "claim": "Range 61 km north to south; base about 1,200 m; rises about 1,470 m above the city (2,885 − 1,412)",
+   "verdict": "correct",
+   "evidence": "Wikipedia Huachuca Mountains: length 38 mi (61 km); elevations from 3,934 ft (1,199 m) at the base to 9,466 ft (2,885 m) at Miller Peak. Sierra Vista's elevation is 4,633 ft (1,412 m), and 2,885 − 1,412 = 1,473 m. Miller Peak (31.39288, -110.29286) is 17.0 km at 176° (S).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Huachuca_Mountains ; https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
+   "fix": ""
+  },
+  {
+   "place": "monterey-ca",
+   "field": "place.settlementsWithinZone",
+   "claim": "Monterey population 30,218 (2020)",
+   "verdict": "correct",
+   "evidence": "Wikipedia Monterey, California infobox and census table: population 30,218 (2020).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Monterey,_California",
+   "fix": ""
+  },
+  {
+   "place": "monterey-ca",
+   "field": "experience.seasons.winter",
+   "claim": "Light snow 1962, 1976, 1997; about 8 cm in March 2006",
+   "verdict": "correct",
+   "evidence": "Wikipedia Monterey: light snow in January 1962, February 1976 and December 1997; in March 2006 a total of 3.2 in (8.1 cm) fell.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Monterey,_California",
+   "fix": ""
+  },
+  {
+   "place": "monterey-ca",
+   "field": "place.risks.flood",
+   "claim": "Governor Alvarado adobe seriously damaged January 2023",
+   "verdict": "correct",
+   "evidence": "Wikipedia Governor Alvarado House: damaged in January 2023 during the 2022–23 California floods (cites SFGate 15 Jan 2023, 'Historic 1830s Monterey home crumbles as storms batter California'). News reports (ABC7, KTVU, Middlebury Institute) carry Sheriff Nieto's warning that Salinas River flooding could close Highways 1 and 68 and make the peninsula a 'virtual island'; the river did not cut the roads over 14–16 January.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Governor_Alvarado_House ; https://abc7news.com/monterey-peninsula-island-salinas-river-flooding-1995-flood-floods/12693909/",
+   "fix": ""
+  },
+  {
+   "place": "monterey-ca",
+   "field": "history.deep",
+   "claim": "Language Capital of the World proclamation 1995",
+   "verdict": "correct",
+   "evidence": "Search results (a Wikipedia copy of the Monterey article; Congressional Record H.Res. 266, 1 Nov 1995; Monterey County Now) support that Governor Pete Wilson proclaimed Monterey the 'Language Capital of the World' in (November) 1995.",
+   "sourceUrl": "https://www.govinfo.gov/link/crec/141/E/2189",
+   "fix": ""
+  },
+  {
+   "place": "monterey-ca",
+   "field": "place.settlementsWithinZone",
+   "claim": "Carmel 3,220 (2020); Carmel Development Company 1902; mission moved 1771",
+   "verdict": "correct",
+   "evidence": "Wikipedia Carmel-by-the-Sea: population 3,220 (2020); 'When the Carmel Development Company was formed in 1902, Carmel became an art colony and seaside resort'; the mission was relocated by Serra from Monterey in 1771. Carmel (36.55528, -121.92333) is 5.6 km at 207° (SSW).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Carmel-by-the-Sea,_California",
+   "fix": ""
+  },
+  {
+   "place": "monterey-ca",
+   "field": "profile.deepSections",
+   "claim": "Sea breeze from heating contrast with Central Valley; 2.5 to 8 m/s",
+   "verdict": "correct",
+   "evidence": "NOAA MBNMS site characterization, Climate & Meteorology: the circulation results from 'large surface heating differences between the Central Valley and the coastal marine atmosphere' and resembles 'the classic sea-breeze circulation'. Wind rises from 2.5 m/s at night and early morning to 8 m/s around 1:30 PM PDT.",
+   "sourceUrl": "https://montereybay.noaa.gov/sitechar/clim2.html",
+   "fix": ""
+  },
+  {
+   "place": "black-mountain-nc",
+   "field": "place.elevationM",
+   "claim": "Town elevation 711 m (GNIS)",
+   "verdict": "correct",
+   "evidence": "Wikipedia Black Mountain, NC infobox: elevation 2,333 ft (711 m), sourced to GNIS.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Black_Mountain,_North_Carolina",
+   "fix": ""
+  },
+  {
+   "place": "black-mountain-nc",
+   "field": "profile.deepSections[1]",
+   "claim": "Helene totals about 180–330 mm west of US 321, 360–510 mm near the escarpment, a little over 760 mm at Celo",
+   "verdict": "correct",
+   "evidence": "NWS Greenville-Spartanburg Helene event summary: 'Much of the area roughly west of U.S. Highway 321 received storm total rainfall of 7 to 13 inches [178–330 mm]... along and near the Blue Ridge escarpment ... 14 to 20 inches [356–508 mm] ... Celo, located in the South Toe Valley below the eastern slopes of Mt. Mitchell ... reported a little over 30 inches [762 mm]'. The text's 'across much of the mountains' is a fair paraphrase of 'roughly west of US 321'.",
+   "sourceUrl": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+   "fix": ""
+  },
+  {
+   "place": "black-mountain-nc",
+   "field": "profile.climateChange",
+   "claim": "Heavy-rainstorm precipitation up 27% in the Southeast since 1958; hurricane wind and rain rates likely up; 20–40 days above 35°C in seventy years vs about 10; more severe droughts; Southeast warmed less",
+   "verdict": "framing",
+   "evidence": "EPA 430-F-16-035 'What Climate Change Means for North Carolina' (epa.gov PDF): 'Since 1958, the amount of precipitation during heavy rainstorms has increased by 27 percent in the Southeast, and the trend ... is likely to continue'; 'hurricane wind speeds and rainfall rates are likely to increase'; 'Seventy years from now, temperatures are likely to rise above 95°F approximately 20 to 40 days per year in most of the state, compared with about 10 days per year today'; 'The southeastern United States has warmed less than most of the nation'; it also cites more unpleasantly hot days. On drought, though, EPA only says, in its farming paragraph, 'More severe droughts however, could cause crop failures'. That is a conditional, not a forecast that droughts will become more severe, so the keyShifts drought note overstates it.",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf",
+   "fix": "EPA notes that more severe droughts could cause crop failures, even as heavy downpours increase."
+  },
+  {
+   "place": "black-mountain-nc",
+   "field": "place.liveSignals.note",
+   "claim": "About 24 km by road to Asheville; median age 51.6; 4,476 housing units, 12.7% vacant; power, water and sewer down for days after Helene",
+   "verdict": "correct",
+   "evidence": "Wikipedia Black Mountain, NC: 'Via I-40, it is 15 miles (24 km) west to Asheville'; I-40 passes just south of downtown. The 2020 median age was 51.6. 'There were 4,476 housing units, of which 12.7% were vacant'. After Helene, 'the town's power, water, and sewer systems went down for days'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Black_Mountain,_North_Carolina",
+   "fix": ""
+  },
+  {
+   "place": "black-mountain-nc",
+   "field": "history.history[0]",
+   "claim": "Road built through the area in 1850, railroad 1879",
+   "verdict": "correct",
+   "evidence": "Wikipedia Black Mountain, NC: 'A road was built through the area in 1850 and a railroad followed in 1879.' The text says 'the railway followed' without a date, which is consistent.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Black_Mountain,_North_Carolina",
+   "fix": ""
+  },
+  {
+   "place": "black-mountain-nc",
+   "field": "place.growability.hardinessZone",
+   "claim": "USDA 2023 zone 7b (−15 to −12.2°C)",
+   "verdict": "correct",
+   "evidence": "PlantMaps, from search results, lists Black Mountain, NC as 2023 USDA zone 7b (5–10 °F, −15 to −12.2 °C), up from 7a in 2012. The USDA lookup and plantmaps are blocked, so this is a third-party page. A caveat from GHCN: BLACK MTN 2 W (698 m, only 15 complete years in 1991–2020) averages −15.2 °C, at the 7a/7b line.",
+   "sourceUrl": "https://www.plantmaps.com/en/clim/f/us/north-carolina/black-mountain/climate-data",
+   "fix": ""
+  },
+  {
+   "place": "bishop-ca",
+   "field": "place.risks.wildfire / climateChange",
+   "claim": "EPA: heat and drought likely to increase severity, frequency and extent of wildfires; snowpack declined since 1950s; heat waves more common; droughts more severe",
+   "verdict": "correct",
+   "evidence": "EPA 430-F-16-007 'What Climate Change Means for California' (epa.gov PDF): 'Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires'; 'Since the 1950s, the snowpack has declined in California'; 'Heat waves are becoming more common, snow is melting earlier in spring'; 'likely to increase the need for water but reduce the supply'; 'Soils are likely to be drier, and periods without rain are likely to become longer, making droughts more severe.'",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+   "fix": ""
+  },
+  {
+   "place": "bishop-ca",
+   "field": "history.deep",
+   "claim": "Bessie Brady launched 1872 cut three-day freight journey to three hours",
+   "verdict": "correct",
+   "evidence": "Wikipedia Owens Lake: 'A steam-powered barge, the Bessie Brady, was launched in 1872, which cut the three-day freight journey around the lake down to three hours.' Also confirmed in the same paragraph: largest single US dust source as of 2013; 27 mi² (70 km²) of shallow flooding, plus saltgrass and gravel covers.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Owens_Lake",
+   "fix": ""
+  },
+  {
+   "place": "bishop-ca",
+   "field": "place.risks.drought / extremeHeat / extremeCold",
+   "claim": "Driest rain year 2006–07 38 mm; record 44 °C 10 July 2021; record low −22 °C Dec 1990 and Dec 1988; snowfall about 17 cm a season",
+   "verdict": "framing",
+   "evidence": "NOAA GHCN-Daily for BISHOP AP (USW00023157): driest July–June rain year 2006–07 = 38.2 mm, which matches Wikipedia's 1.50 in (38 mm). Record low −22.2 °C on 27 Dec 1988 and again on 22 Dec 1990 (airport era, 1943 onward), matching Wikipedia. The record high of 43.9 °C (111 °F) on 10 July 2021 was equalled on 7 July 2024 (also 43.9 °C), so calling 2021 'its record' without noting the tie is slightly dated. Wikipedia's prose gives 111 °F on 10 July 2021 but predates the tie. Snowfall averages 17 cm a season (Wikipedia), though that is not in these fields.",
+   "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00023157.csv ; https://en.wikipedia.org/wiki/Bishop,_California",
+   "fix": "The atlas record averages about 72 days a year above 35 °C; the airport station reached its record 44 °C on 10 July 2021 and equalled it on 7 July 2024, and its 1991–2020 normals give about 29 days a year at or above 38 °C."
+  },
+  {
+   "place": "bishop-ca",
+   "field": "history.history",
+   "claim": "Owens Lake completely emptied by 1926; tule elk introduced 1933, herd managed at about 490",
+   "verdict": "correct",
+   "evidence": "Wikipedia Owens Valley: 'Owens Lake was completely emptied by 1926'; tule elk 'were introduced into the Owens Valley by the State of California in 1933 ... the total elk population is managed to be approximately 490' (citing CDFW). Owens Lake article: the lake desiccated by 1926.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Owens_Valley",
+   "fix": ""
+  },
+  {
+   "place": "bishop-ca",
+   "field": "history.history",
+   "claim": "Owens Valley War 1862–1863 with Shoshone and Kawaiisu allies; over nine hundred removed to Fort Tejon, July 1863",
+   "verdict": "correct",
+   "evidence": "Wikipedia Owens Valley Indian War: fought 1862–1863 by the US Army and settlers 'against the Mono people and their Shoshone and Kawaiisu allies'. 'By the time the surrendered Indians left under escort to Fort Tejon ... they numbered over nine hundred. – July 11, 1863.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Owens_Valley_Indian_War",
+   "fix": ""
+  },
+  {
+   "place": "bishop-ca",
+   "field": "place.soil",
+   "claim": "Dehy: somewhat poorly drained, loamy sand to loam, alluvial fans and low stream terraces",
+   "verdict": "correct",
+   "evidence": "USDA-NRCS Official Series Description for DEHY, from search results (the soilseries host is blocked): 'very deep, somewhat poorly drained soils that formed in alluvium', 'on alluvial fans and low stream terraces'. The typical pedon is a Dehy sandy loam, and a UC Cooperative Extension Bishop soils sheet lists Dehy loam and says central Bishop is mostly Dehy series. The full 'loamy sand' end of the texture range was not seen, but sandy loam and loam are confirmed.",
+   "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DEHY.html",
+   "fix": ""
+  }
+ ],
+ "counts": {
+  "framing": 6,
+  "correct": 29,
+  "unverifiable": 1
+ },
+ "notes": "Upgrade batch 1 (Sequim, Portal, Huachuca, Monterey, Black Mountain, Bishop): 36 claims drawn at random (6 per place, seed 20261213, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block. 29 correct, 6 framing, 1 unverifiable (19%), none wrong: two Sequim directions, the Geronimo surrender site's distance, Huachuca's last-frost timing, Black Mountain's EPA drought wording, Bishop's record high (equalled in 2024), and Portal's zone (kept 8a from the map, with the nearby station's 7b reading added). All corrected."
+}

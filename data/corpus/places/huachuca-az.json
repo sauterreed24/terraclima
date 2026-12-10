@@ -139,8 +139,8 @@
    "hardinessZone": "8b",
    "growsWell": [
     "Native and desert-adapted landscape plants on the University of Arizona’s Sierra Vista list, which with a few exceptions are hardy to about −9°C",
-    "Later-blooming fruit varieties, an editor’s suggestion given that frost can be expected until mid- to late April",
-    "Warm-season vegetables over a frost-free season of about 238 days"
+    "Later-blooming fruit varieties, an editor’s suggestion given that the last frost usually comes in early April and, about one year in five, after mid-April",
+    "Warm-season vegetables over a frost-free season of about 238 days in the atlas record"
    ],
    "tricky": [
     "Fruit trees that wake in a brief late-winter warm spell and then meet a cold snap, a pattern Cochise County Master Gardeners say happens frequently here",
@@ -1484,6 +1484,18 @@
     "was": "with volumes up to more than 200,000 m³",
     "now": "with volumes of more than 200,000 cubic metres",
     "why": "Unit check (round 19): written out so imperial display does not leave a bare metre figure."
+   },
+   {
+    "field": "place.growability.growsWell[1]",
+    "was": "an editor’s suggestion given that frost can be expected until mid- to late April",
+    "now": "an editor’s suggestion given that the last frost usually comes in early April and, about one year in five, after mid-April",
+    "why": "Third pass (round 19): NOAA 1991–2020 freeze normals for Sierra Vista give a median last frost on 5 April, after 15 April about one year in five."
+   },
+   {
+    "field": "place.growability.growsWell[2]",
+    "was": "over a frost-free season of about 238 days",
+    "now": "over a frost-free season of about 238 days in the atlas record",
+    "why": "Third pass (round 19): NOAA's station median is 216 days; 238 is the grid record's figure, now attributed."
    }
   ],
   "removed": [

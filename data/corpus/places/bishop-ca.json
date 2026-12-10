@@ -166,7 +166,7 @@
    "extremeHeat": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "The atlas record averages about 72 days a year above 35 °C; the airport station reached its record 44 °C on 10 July 2021, and its 1991–2020 normals give about 29 days a year at or above 38 °C."
+    "note": "The atlas record averages about 72 days a year above 35 °C; the airport station reached its record 44 °C on 10 July 2021 and equalled it on 7 July 2024, and its 1991–2020 normals give about 29 days a year at or above 38 °C."
    },
    "extremeCold": {
     "level": "moderate",
@@ -1328,6 +1328,12 @@
     "was": "pH span, drainage and water holding are editorial estimates; no zone caveat",
     "now": "pH from published values; adds 2023 map 8a vs station 7b caveat",
     "why": "Soil fields now follow published values; the zone evidence is split"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "reached its record 44 °C on 10 July 2021,",
+    "now": "reached its record 44 °C on 10 July 2021 and equalled it on 7 July 2024,",
+    "why": "Third pass (round 19): NOAA daily records show 111 °F equalled on 7 July 2024."
    }
   ],
   "removed": [

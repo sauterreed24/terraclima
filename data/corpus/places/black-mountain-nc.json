@@ -509,7 +509,7 @@
     {
      "variable": "Drought severity",
      "direction": "mixed",
-     "note": "EPA warns of more severe droughts even as heavy downpours increase."
+     "note": "EPA notes that more severe droughts could cause crop failures, even as heavy downpours increase."
     }
    ],
    "resilienceNote": "In the editor’s reading, height keeps summer heat in check and water is rarely short, but the valley’s main climate exposure is water itself: heavier tropical rain on steep, saturated slopes above a narrow river."
@@ -1144,6 +1144,12 @@
     "was": "thermal-belt, cold-air-pool",
     "now": "cold-air-pool",
     "why": "Owner decision (round 19): a thermal belt is the band partway up the slopes, not the valley floor the town occupies; cold-air pooling on the floor stays as the labelled inference the prose gives."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[Drought severity].note",
+    "was": "EPA warns of more severe droughts even as heavy downpours increase.",
+    "now": "EPA notes that more severe droughts could cause crop failures, even as heavy downpours increase.",
+    "why": "Third pass (round 19): EPA's North Carolina sheet states drought as a conditional ('could cause crop failures'), not a forecast."
    }
   ],
   "removed": [

@@ -243,7 +243,7 @@
   "liveSignals": {
    "costPressure": 48,
    "accessFriction": 32,
-   "note": "A retirement town: at the 2020 census the median age was 63.7 and 47.6% of residents were 65 or older, and 7.0% of housing units stood vacant. Clallam Transit runs fare-free buses to Port Angeles and a fare route to the Bainbridge Island ferry; a Greyhound-run line continues to Seattle. Port Angeles, about 28 km west-northwest, has the ferry to Victoria and the county’s larger services.",
+   "note": "A retirement town: at the 2020 census the median age was 63.7 and 47.6% of residents were 65 or older, and 7.0% of housing units stood vacant. Clallam Transit runs fare-free buses to Port Angeles and a fare route to the Bainbridge Island ferry; a Greyhound-run line continues to Seattle. Port Angeles, about 28 km west, has the ferry to Victoria and the county’s larger services.",
    "sources": [
     {
      "label": "Wikipedia — Sequim, Washington (2020 census; transportation)",
@@ -284,7 +284,7 @@
     "name": "Carlsborg",
     "role": "village",
     "population": "1,100 (2020)",
-    "note": "Census-designated place about 4 km west-northwest on US 101, near the privately owned Sequim Valley Airport."
+    "note": "Census-designated place about 5 km west on US 101, near the privately owned Sequim Valley Airport."
    },
    {
     "name": "Blyn",
@@ -1578,6 +1578,18 @@
     "was": "55",
     "now": "51",
     "why": "Owner decision (round 19): the atlas uses the published elevation; GNIS 2411868 gives 167 ft (51 m), as in the Wikipedia infobox."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "about 4 km west-northwest on US 101",
+    "now": "about 5 km west on US 101",
+    "why": "Third pass (round 19): Carlsborg is 4.6 km at 277° (west); Wikipedia gives 5 km."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Port Angeles, about 28 km west-northwest,",
+    "now": "Port Angeles, about 28 km west,",
+    "why": "Third pass (round 19): 28 km at 281°, just inside west on the 16-point compass."
    }
   ],
   "removed": []

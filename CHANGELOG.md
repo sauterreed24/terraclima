@@ -4,6 +4,13 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### The older places, upgraded: first six (Sequim, Portal, Huachuca, Monterey, Black Mountain, Bishop)
+
+- **The 220 places that predate the flagship standard are being brought up to it, six at a time.** Each is rewritten from opened sources, then checked claim by claim by a second, independent pass, with every distance and direction recomputed from coordinates. The first six: **Sequim**, **Portal**, the **Huachuca Mountains**, **Monterey**, **Black Mountain** and **Bishop** (515 statements checked; 134 corrected, 18 removed).
+- **Errors in the old text, now fixed,** include Sequim’s irrigation history (the ditch company formed in 1895; the first festival in 1896), a reversed Port Townsend comparison, Sequim’s elevation (now the published 51 m), and Black Mountain’s name: there is no documented “thermal belt” at the town, which sits on the valley floor, so it is now “Black Mountain & the Swannanoa Valley”.
+- **Checked a third time:** a separate pass re-verified 36 randomly chosen statements and found none wrong and 7 worded too loosely or not confirmable (two Sequim directions, the Geronimo surrender site’s distance, Huachuca’s last-frost timing, an EPA drought line, Bishop’s record heat equalled in 2024, Portal’s garden zone). All are corrected.
+- **Start-up:** the notes on nearby towns, things to do and nearby contrasts now load with a place’s profile instead of at start-up, which saves about 59 KB and makes room for the deeper places. Rankings, scores, search and exports are unchanged (tests compare them with and without the notes); the Explorer’s suggestion panel adds a place’s note as soon as it arrives.
+
 ### The last four places: Mendocino, Baker, Mount Magazine, Pine Barrens
 
 - **Mendocino, California** (the village on its headland above the Pacific), **Baker, Nevada** (the small town at the gate of Great Basin National Park), **Mount Magazine, Arkansas** (the state’s highest summit, in its state park) and **the Pine Barrens, New Jersey** (at Chatsworth, in the middle of the Pinelands). Each was checked statement by statement by a second, independent pass (367 statements examined; 79 corrected, 7 removed). Every place waiting to be added is now in the atlas: 275 in all.

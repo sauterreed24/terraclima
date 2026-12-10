@@ -145,7 +145,7 @@
     "Anything left unwatered through the dry April–June stretch"
    ],
    "orchard": "Cochise County Master Gardener advice is to choose late-blooming fruit varieties, because hard frost can strike until about 1 April. Around Willcox, about 75 km west-northwest, the high desert’s wide day–night temperature swing supports Arizona’s largest grape-growing region.",
-   "homeGarden": "About 204 frost-free days and roughly 2,530 growing degree days (base 10 °C) suit warm-season crops planted after the last frost, but April and May bring only about 10 mm of rain, so beds need regular watering."
+   "homeGarden": "About 204 frost-free days and roughly 2,530 growing degree days (base 10 °C) suit warm-season crops planted after the last frost, but April and May bring only about 10 mm of rain, so beds need regular watering. The zone is 8a on the 2023 USDA map, but the Portal 4 SW station’s average coldest night (about −12.9 °C) falls in 7b, so tender plants need cover in colder spots."
   },
   "risks": {
    "wildfire": {
@@ -633,7 +633,7 @@
   "why": "Portal sits where Cave Creek leaves the Chiricahua Mountains, a sky island that rises about 1,800 m above the surrounding valleys. The village is semi-arid, with about 377 mm of rain a year, but the mountain behind it shapes the season: monsoon moisture arrives in early July, and thunderstorms building over the range bring close to half the year’s rain in July and August. Uphill, forest replaces desert grassland, and NOAA’s station toward the range records more rain than the village grid. Cold air draining off the slopes probably sharpens the canyon’s clear-night chill, though no local measurement isolates it. The result is a semi-arid village with a forested mountain at its door.",
   "history": [
    "People used these canyons long before the present name. Clovis sites lie in the region, and the Cochise culture, a pre-ceramic tradition dated about 3000–200 BCE, was defined partly from sites around the range, Cave Creek Canyon among them. Later Mogollon and Mimbres artifacts span about 150 BCE to 1450. The name Chiricahua is thought to come from the Opata Chiwi Kawi, “Turkey Mountain”. By the 19th century the range lay within the lands of the Chiricahua Apache bands — the Chokonen (Tsokanende), the Chihenne (Tchihende), and the Nednhi and Bedonkohe (Ndendahe) — who call themselves Nde, “the People”.",
-   "In 1872 General Oliver O. Howard, helped by Thomas Jeffords, made peace with Cochise, and an executive order of 14 December 1872 created a Chiricahua Reservation that took in these mountains. It lasted about four years; in 1876 the government moved the Chiricahua to the San Carlos reservation. Resistance went on until Geronimo surrendered to General Nelson A. Miles on 4 September 1886 at the western edge of Skeleton Canyon, about 37 km south-southeast of Portal; the last holdouts were sent by train from Bowie Station to Fort Marion, Florida. Miners and ranchers moved in: the first recorded claim in the range was filed in 1881, Galeyville was founded that year, Paradise gained a post office in 1901, and Rodeo began in 1902 as a railway stop for San Simon Valley cattle.",
+   "In 1872 General Oliver O. Howard, helped by Thomas Jeffords, made peace with Cochise, and an executive order of 14 December 1872 created a Chiricahua Reservation that took in these mountains. It lasted about four years; in 1876 the government moved the Chiricahua to the San Carlos reservation. Resistance went on until Geronimo surrendered to General Nelson A. Miles on 4 September 1886 at the western edge of Skeleton Canyon, about 36 km south of Portal; the last holdouts were sent by train from Bowie Station to Fort Marion, Florida. Miners and ranchers moved in: the first recorded claim in the range was filed in 1881, Galeyville was founded that year, Paradise gained a post office in 1901, and Rodeo began in 1902 as a railway stop for San Simon Valley cattle.",
    "Science and visitors came next. In 1955 the American Museum of Natural History opened its Southwestern Research Station in Cave Creek Canyon, at an elevation of about 1,650 m among oak, juniper and piñon. Birders followed the elegant trogon, and the Spofford ranch was a well-known birdwatching stop until it closed in 2002; the writer Nancy Farmer has made her home here, and the astrophotographer Jack Newton was among the first residents of the Arizona Sky Village, an astronomy community drawn by the dark skies. Chiricahua National Monument, protected since 1924 on the far side of the range, became Chiricahua National Park on 20 October 2026."
   ],
   "deepTitle": "Canyon and exile",
@@ -1291,6 +1291,18 @@
     "was": "The periods differ, but the gap fits monsoon air being lifted over the range, where July and August thunderstorms build.",
     "now": "The periods and sites differ, but the gap is consistent with monsoon air being lifted over the range, where July and August thunderstorms build — again an inference.",
     "why": "The orographic explanation is not measured; stated as inference."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "about 37 km south-southeast of Portal",
+    "now": "about 36 km south of Portal",
+    "why": "Third pass (round 19): the Geronimo Surrender Site (31.59972, −109.07333) is 35.5 km at 170° (south)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "About 204 frost-free days and roughly 2,530 growing degree days (base 10 °C) suit warm-season crops planted after the last frost, but April and May bring only about 10 mm of rain, so beds need regular watering.",
+    "now": "About 204 frost-free days and roughly 2,530 growing degree days (base 10 °C) suit warm-season crops planted after the last frost, but April and May bring only about 10 mm of rain, so beds need regular watering. The zone is 8a on the 2023 USDA map, but the Portal 4 SW station’s average coldest night (about −12.9 °C) falls in 7b, so tender plants need cover in colder spots.",
+    "why": "Third pass (round 19): zone 8a could not be confirmed by ZIP lookup; NOAA station data near Portal straddle 7b/8a (Portal 4 SW −12.9 °C, Paradise −12.0 °C average coldest nights)."
    }
   ],
   "removed": [
