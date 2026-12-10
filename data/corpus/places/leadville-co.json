@@ -11,20 +11,19 @@
   "lat": 39.2508,
   "lon": -106.2925,
   "elevationM": 3094,
-  "reliefContext": "Upper Arkansas Valley at the foot of the Sawatch Range, the highest incorporated city in the US.",
-  "biome": "Subalpine / alpine transition",
-  "koppen": "Dfc (alpine edge)",
+  "reliefContext": "At an elevation of 3,094 m in the headwaters of the Arkansas River, between the Mosquito Range to the east and the Sawatch Range to the west; Colorado’s timberline lies at an elevation of about 3,400–3,700 m, and the peaks around town rise bare above it.",
+  "biome": "Subalpine forest just below timberline, with treeless peaks above and an open valley floor along the upper Arkansas River",
+  "koppen": "Dfc",
   "archetypes": [
-   "alpine-tundra",
-   "cold-air-pool"
+   "subarctic-continental"
   ],
   "drivers": [
    "elevation-lapse-rate",
-   "cold-air-drainage"
+   "continentality"
   ],
-  "summaryShort": "The highest incorporated city in North America — thin air, long winter, brilliant UV, summer frost any month.",
-  "summaryImmersive": "Leadville perches at 3094 m in the upper Arkansas Valley between the Sawatch and Mosquito Ranges. The air carries only 70% of sea-level oxygen. Summer highs average only about 21°C; nights fall to 2°C even in July, and frost is possible any month. Winters are long and deep; skiing conditions around the town are among the most reliable in the Rockies. The old mining downtown exists because silver was worth living this cold for.",
-  "whyDistinct": "Extreme elevation dominates every climate variable; basin geometry adds secondary cold-pool effect.",
+  "summaryShort": "The highest incorporated city in the United States, at an elevation of 3,094 m, where July afternoons reach about 22 °C and frost can come in any month.",
+  "summaryImmersive": "Harrison Avenue is named for the smelter builder Edwin Harrison, and many of the boom town’s business blocks were built of brick hauled in by wagon. To the west the Sawatch Range fills the sky: Mount Massive about 17 km west-southwest and Mount Elbert about 20 km southwest, the two highest peaks in Colorado. Leadville lies at an elevation of 3,094 m in the headwaters of the Arkansas River, between the Sawatch and the Mosquito Range, close to timberline. The height sets the terms. The climate record gives July afternoons near 22 °C and nights near 5 °C, January afternoons just below freezing and nights near −14 °C, and only about 354 mm of precipitation a year. Snow lies on the ground on about 250 days, and the airport station about 3 km southwest has recorded freezing mornings in every month. It is a working town of 2,633 people (2020), with a mining museum, a famous trail race and a long memory of boom and bust.",
+  "whyDistinct": "Height does most of the work. At an elevation of 3,094 m the air is thin and dry, so it warms quickly in sunshine and loses heat quickly at night: in the climate record summer afternoons run about 16 °C warmer than summer nights, and the airport station has recorded freezing mornings in every month. Precipitation is modest, about 354 mm a year, with July and August the wettest months as afternoon thunderstorms build over the peaks. Winter nights, though, are milder than in lower Colorado basins that trap cold air: Gunnison, about 750 m lower, averages January nights near −21 °C against about −14 °C here. No study explaining the difference was found; the editor’s reading is that Leadville’s open headwaters valley does not hold a deep pool of cold air the way the Gunnison basin does.",
   "climate": {
    "tempHighC": [
     -0.2,
@@ -112,63 +111,80 @@
    ],
    "annualPrecipMm": 398,
    "frostFreeDays": 25,
-   "hardinessZone": "3b"
+   "hardinessZone": "5a"
   },
   "soil": {
-   "texture": "Glacial till, rocky",
-   "drainage": "excessive",
+   "texture": "Gravelly, stony loams formed in glacial debris, outwash and slope deposits (the Leadville soil series)",
+   "drainage": "good",
    "phRange": [
-    6,
+    5.5,
     7
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "The Leadville soil series, described from a site about 1.6 km south of town, is very deep, well drained and loamy-skeletal, formed in colluvium, alluvium or glacial debris from gneiss, schist and sedimentary rock. No published pH range was found, so the range of 5.5–7.0 and low water holding are an editor’s estimate. EPA says mining byproducts left heavy metals in soils around town; test before growing food."
   },
   "growability": {
    "score": 14,
-   "hardinessZone": "3b",
+   "hardinessZone": "5a",
    "growsWell": [
-    "Alpine natives only"
+    "Root vegetables such as radishes, carrots and beets, which CSU Extension says grow well even at high elevation",
+    "Cool-season greens such as lettuce and spinach, with frost cloth on clear nights",
+    "Short-season potatoes",
+    "Native subalpine shrubs and wildflowers"
    ],
    "tricky": [
-    "Virtually everything cultivated"
-   ]
+    "Tomatoes, peppers, squash and other warm-season crops, which lack the summer heat",
+    "Tree fruit, which may survive but seldom gets a frost-free season long enough to set fruit",
+    "Tender plants left uncovered on clear nights, since frost can come in any month"
+   ],
+   "orchard": "Tree fruit is not a realistic crop here. CSU Extension notes that in mountain areas some trees and shrubs survive but may not flower or fruit because the frost-free period is short, and the climate record gives about 89 frost-free days and only about 247 growing degree days (base 10 °C) a year. CSU rates its hardiest flowering crabapples only to an elevation of about 2,440 m, well below Leadville, so even ornamental trees are a gamble; a warm, south-facing spot gives the best chance.",
+   "homeGarden": "CSU Extension favours cool-season vegetables in mountain gardens, and root crops do well even at high elevation. Raised beds, frost blankets, cold frames and low tunnels stretch a season that the climate record puts at about 89 frost-free days. The 2023 USDA map and a ZIP lookup place Leadville in zone 5a. Old mine waste left lead in some soils, so test before growing food; as of 2019 EPA still encouraged pregnant women, nursing mothers and young children to have their blood-lead levels checked."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The human-caused Willow Fire of 2026 burned about 3,000 ha west of town, emptied the Turquoise Lake campgrounds and put western Leadville on pre-evacuation notice; in June 2024 the Interlaken Fire, blamed on an unattended campfire, burned about 285 ha near Twin Lakes."
    },
    "flood": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Rain is light: the wettest 5-day total in an average year is about 31 mm in the climate record, and the station’s wettest day on record brought about 43 mm in February 1986."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Only about 354 mm of precipitation falls in a year; in June 2026 Colorado declared a statewide drought emergency after record-low snowpack, EPA reports that soils have grown drier, especially in summer, and expects periods without rain to grow longer."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The climate record shows no days above 35 °C; the airport station’s record high is 30.0 °C, set on 17 July 2023."
    },
    "extremeCold": {
     "level": "very-high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −26 °C; the airport station averages about 272 mornings at or below freezing a year and recorded −38.9 °C on 1 February 1985."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "State wildfire-smoke advisories named Leadville and Lake County twice in August 2025, for smoke from fires in Rio Blanco County and from the Derby Fire, and smoke from the 2026 Willow Fire pushed Leadville’s air-quality index to an unhealthy 196."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The airport station averages about 399 cm of snowfall a year and recorded about 197 cm in May 1995 alone; summer afternoon thunderstorms with lightning are common on the surrounding peaks."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Steep slopes rise on both sides of the valley, but no landslide or avalanche affecting the town itself was found in the sources checked; this level is an editorial estimate."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Leadville lies in the interior Rocky Mountains, far from any coast, so sea-level rise and storm surge do not reach it."
    }
   },
   "scores": {
@@ -182,100 +198,1273 @@
   "liveSignals": {
    "costPressure": 38,
    "accessFriction": 64,
-   "note": "North America's highest incorporated city trades altitude clarity for thin-air daily life and a small service base; St. Vincent Hospital covers acute care but Denver handles most specialty needs. Winter isolation on US-24 is a seasonal relocation reality.",
+   "note": "St. Vincent Health, founded in the boom years, is an eight-bed critical access hospital that opened a new building in September 2021; it nearly closed in 2022 and needed state and county help. US 24 crosses the Continental Divide to Interstate 70 at Minturn, about 50 km by road, and Colorado 91 reaches I-70 at Copper Mountain in about 35 km by road. At the 2020 census 26.2% of the city’s housing units stood vacant.",
    "sources": [
     {
-     "label": "City of Leadville — community profile",
-     "url": "https://www.leadville-co.gov/"
+     "label": "Wikipedia — St. Vincent Health (Leadville, Colorado) (beds, 2021 building)",
+     "url": "https://en.wikipedia.org/wiki/St._Vincent_Health_(Leadville,_Colorado)"
     },
     {
-     "label": "St. Vincent Hospital — Leadville",
-     "url": "https://www.svhealthcare.org/locations/st-vincent-hospital-leadville"
+     "label": "Wikipedia — Leadville North, Colorado (US 24 and Colorado 91 road distances)",
+     "url": "https://en.wikipedia.org/wiki/Leadville_North,_Colorado"
+    },
+    {
+     "label": "Wikipedia — Leadville, Colorado (2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Leadville,_Colorado"
+    },
+    {
+     "label": "Denver Gazette — Leadville hospital faces financial trouble, averts closure for now (December 2022)",
+     "url": "https://www.denvergazette.com/2022/12/14/leadville-hospital-faces-financial-trouble-averts-closure-for-now/"
     }
    ]
   },
   "relocationFit": [
-   "extreme-sport athletes",
-   "altitude trainers"
+   "altitude trainers",
+   "endurance athletes",
+   "cold-climate lovers",
+   "mountain-town workers"
   ],
   "travelFit": [
-   "climbing fourteeners",
-   "mining history"
+   "fourteener hiking",
+   "mining history",
+   "Leadville Trail 100 races",
+   "Mineral Belt Trail cycling",
+   "winter skijoring"
   ],
-  "whoWouldLove": "People who thrive at altitude.",
-  "whoMightNot": "Anyone oxygen-limited.",
-  "confidence": "high"
+  "whoWouldLove": "Runners, cyclists and climbers who want to live and train at altitude beneath Colorado’s highest peaks, and people who enjoy long snowy winters, cool summers and mining-town history.",
+  "whoMightNot": "Anyone prone to altitude sickness or with a medical reason to avoid thin air, gardeners who want warm-season crops, and people who need a large hospital close by.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "label": "Climax, Colorado",
+    "note": "A razed company town about 16 km northeast, at an elevation of 3,457 m on Fremont Pass: its station gives a mean annual temperature of −0.7 °C and snowfall averaging about 750 cm a year, yet its record low of −36.1 °C is milder than the −38.9 °C recorded at Leadville’s airport."
+   },
+   {
+    "placeId": "gunnison-co",
+    "label": "Gunnison, CO",
+    "note": "About 96 km southwest and about 750 m lower, in a basin where winter air pools: the atlas record gives January nights near −21 °C, against about −14 °C at Leadville, and about 286 mm of precipitation a year."
+   },
+   {
+    "placeId": "crested-butte-co",
+    "label": "Crested Butte, CO",
+    "note": "About 74 km southwest, at an elevation of 2,720 m: the atlas record gives about 644 mm of precipitation a year, nearly twice Leadville’s, and January nights near −21 °C."
+   },
+   {
+    "label": "Buena Vista, CO",
+    "note": "Down the Arkansas valley about 48 km south-southeast, at an elevation of 2,428 m, about 670 m lower; the valley there was first settled in 1864 by people drawn by water plentiful enough for farming."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Leadville",
+    "role": "hub",
+    "population": "2,633 (2020)",
+    "note": "County seat and the only incorporated municipality in Lake County; founded in 1877 and incorporated in 1878, with a National Historic Landmark district designated in 1961."
+   },
+   {
+    "name": "Leadville North",
+    "role": "town",
+    "population": "1,892 (2020)",
+    "note": "Census-designated place about 2 km west-northwest of downtown, where Colorado State Highway 91 begins its 35 km run by road to Interstate 70 at Copper Mountain."
+   },
+   {
+    "name": "Twin Lakes",
+    "role": "village",
+    "population": "204 (2020)",
+    "note": "About 16 km south, beside two glacier-carved lakes at the foot of Mount Elbert; the lakes now store water for the Front Range, and gave Lake County its name."
+   },
+   {
+    "name": "Climax",
+    "role": "ghost-town",
+    "note": "Molybdenum company town on Fremont Pass, razed in 1962 for the expanding mine; its houses were moved to Leadville’s West Park subdivision."
+   },
+   {
+    "name": "Oro City",
+    "role": "ghost-town",
+    "note": "The gold camp in California Gulch where placer gold was found in 1859–60; it emptied once attention shifted to the silver-lead lodes at Leadville."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk or ride the Mineral Belt Trail",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "An 18.7 km paved, non-motorized loop around Leadville and through the historic mining district, partly on old railbeds, with interpretive signs; it opened in 2000 as part of the reuse of the California Gulch cleanup site."
+   },
+   {
+    "label": "Visit the National Mining Hall of Fame and Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "On West 9th Street in the former high school; exhibits include a walk-through replica of an underground hardrock mine and a room of native gold, and the museum also takes in Baby Doe Tabor’s cabin at the Matchless Mine."
+   },
+   {
+    "label": "Climb Mount Elbert",
+    "kind": "trail",
+    "season": "summer",
+    "note": "Colorado’s highest summit, at an elevation of 4,400 m, about 20 km southwest; the easiest routes are walk-ups, but afternoon thunderstorms are common in summer and hail or snow can fall in any month."
+   },
+   {
+    "label": "Ride the Leadville, Colorado & Southern Railroad",
+    "kind": "vista",
+    "season": "summer",
+    "note": "A tourist train on the former Colorado & Southern line toward Climax, stopping at an overlook of the Climax molybdenum mine and Fremont Pass; check the railroad for this year’s schedule."
+   },
+   {
+    "label": "Leadville National Fish Hatchery and the Mount Massive Wilderness",
+    "kind": "wildlife",
+    "season": "summer",
+    "note": "Established in 1889 by executive order, the hatchery is run by the U.S. Fish and Wildlife Service and sits at a main trailhead into the Mount Massive Wilderness."
+   },
+   {
+    "label": "Turquoise Lake",
+    "kind": "water",
+    "season": "summer",
+    "note": "A Bureau of Reclamation reservoir about 7 km west, part of the Fryingpan-Arkansas Project that brings West Slope water under the Continental Divide; its campgrounds were evacuated during the Willow Fire in 2026."
+   },
+   {
+    "label": "Watch skijoring on Harrison Avenue",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Skiers towed by galloping horses race down the main street, an event held since 1949 and staged in March alongside the Crystal Carnival."
+   },
+   {
+    "label": "Boom Days",
+    "kind": "seasonal",
+    "season": "August",
+    "note": "A three-day tribute to the mining past with mining competitions, burro racing and a parade, honoured by Congress as a Local Legacy Event."
+   }
+  ]
  },
  "experience": {
-  "feel": "Leadville feels like altitude made municipal — North America's highest incorporated city at 3094 m where the air carries 70% of sea-level oxygen, summer highs average only about 21°C, frost is possible any month, and the old mining downtown exists because silver was worth living this cold for.",
+  "feel": "Thin, dry, bright air. July afternoons reach about 22 °C and nights fall to about 5 °C, while January afternoons stay just below freezing and nights average about −14 °C. Walking uphill at an elevation of 3,094 m takes effort for anyone not used to altitude.",
   "seasons": {
-   "winter": "Long and deep — highs near 0°C, nights near −15°C, reliable valley snow around town, and skiing conditions among the most dependable in the Rockies.",
-   "spring": "Slow thaw — snow lingers on north faces, afternoons climb through the single digits, and the first warm day feels like a festival.",
-   "summer": "Brilliant but thin — highs near 21°C with UV that burns fast, nights falling to 2°C even in July, and afternoon thunderstorms building over the Sawatch.",
-   "autumn": "First frost and first snow — highs retreating into the teens, aspen gold on the slopes, and the valley reminding everyone the frost-free season is measured in weeks."
+   "winter": "The long season. From December to February afternoons sit near −1 °C and nights near −14 °C, and the coldest night of an average year falls to about −26 °C. The airport station averages about 399 cm of snowfall a year, and snow lies on the ground on about 250 days.",
+   "spring": "Mostly a continuation of winter. April afternoons average about 7 °C and nights about −7 °C; May reaches about 13 °C by day but still freezes at night, and the station’s snowiest month on record was May 1995, with about 197 cm.",
+   "summer": "Short and cool. From June to August afternoons average about 20 °C and nights about 4 °C, and the station has recorded freezing mornings even in July. June is the driest month; in July and August afternoon thunderstorms build over the peaks.",
+   "autumn": "Brief. September afternoons average about 17 °C with nights near 1 °C, and by October afternoons are down to about 10 °C and nights about −4 °C. The town holds a St. Patrick’s Day “practice parade” in September, when the weather is milder than in March."
   },
-  "travelerFit": "Visitors come for fourteeners, mining history, and the surreal experience of America's highest city.",
-  "residentFit": "It rewards extreme-sport athletes and altitude trainers who accept Denver as the specialty-care anchor and US-24 winter isolation.",
-  "texture": "A real-tradeoff place: extreme cold and thin-air daily life dominate — oxygen-limited people need a different pin."
+  "travelerFit": "Visitors come to climb Mount Elbert and Mount Massive, ride or walk the Mineral Belt Trail, tour the mining museum and historic district, and run or ride in the Leadville races.",
+  "residentFit": "It suits people who want to live and train at altitude near big mountains and who accept a small town, an eight-bed critical access hospital and long drives to larger cities.",
+  "texture": "The silver that built Leadville also left lead and acid mine drainage, and EPA has finished cleanup across more than 80% of the California Gulch site, including the city. The town is small, cold for most of the year and a long climb from Denver, about 124 km east-northeast in a straight line."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Leadville Lake County AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Leadville Lake County Airport station (generated climate record)",
+    "kind": "daymet",
+    "note": "Validated against GHCN-Daily USW00093009 (3.3 km, 35 overlapping years); the raw grid overstated precipitation.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Leadville Lake County Airport (USW00093009), annual normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of 3,027 m; precipitation 13.52 in (about 343 mm); snowfall 156.9 in (about 399 cm); 271.7 mornings at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00093009&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-AVGNDS-LSTH032&includeStationName=true&includeStationLocation=1"
+   },
+   {
+    "label": "Wikipedia — Leadville, Colorado (history, geography, station climate table, 2020 census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Leadville,_Colorado"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Colorado",
+    "kind": "usda",
+    "note": "Lake County shaded in zone 4b and 5a bands; a ZIP-code lookup for Leadville gives 5a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Colorado (August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf"
+   },
+   {
+    "label": "EPA — Superfund Sites in Reuse in Colorado: California Gulch",
+    "kind": "epa",
+    "url": "https://www.epa.gov/superfund-redevelopment/superfund-sites-reuse-colorado"
+   },
+   {
+    "label": "Wikipedia — Climax, Colorado (station climate and history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climax,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Camp Hale",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Camp_Hale"
+   },
+   {
+    "label": "USDA Forest Service — Camp Hale–Continental Divide National Monument",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r02/whiteriver/recreation/camp-hale-continental-divide-national-monument"
+   },
+   {
+    "label": "Wikipedia — Ute people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ute_people"
+   },
+   {
+    "label": "Wikipedia — Mount Elbert",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Elbert"
+   },
+   {
+    "label": "Wikipedia — Mount Massive",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Massive"
+   },
+   {
+    "label": "Wikipedia — Sugar Loaf Dam / Turquoise Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Turquoise_Lake"
+   },
+   {
+    "label": "Wikipedia — Lake County, Colorado (communities, protected areas)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_County,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Twin Lakes, Lake County, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Twin_Lakes,_Lake_County,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Leadville North, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Leadville_North,_Colorado"
+   },
+   {
+    "label": "Wikipedia — St. Vincent Health (Leadville, Colorado)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/St._Vincent_Health_(Leadville,_Colorado)"
+   },
+   {
+    "label": "Wikimedia Commons — Mount Massive and Leadville from 7th Street (hero photo, CC BY 2.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Mount_Massive_and_Leadville_from_7th_Street.jpg"
+   },
+   {
+    "label": "Wikipedia — Buena Vista, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Buena_Vista,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Fryingpan–Arkansas Project",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fryingpan-Arkansas_Project"
+   },
+   {
+    "label": "Wikipedia — Interlaken Fire (2024)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Interlaken_Fire"
+   },
+   {
+    "label": "Wikipedia — Denver (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Denver"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Leadville National Fish Hatchery",
+    "kind": "other",
+    "url": "https://www.fws.gov/fish-hatchery/leadville"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Leadville series",
+    "kind": "other",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LEADVILLE.html"
+   },
+   {
+    "label": "Colorado State University Extension — Vegetable Gardening in the Mountains",
+    "kind": "other",
+    "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains"
+   },
+   {
+    "label": "Colorado State University Extension — Trees and Shrubs for Mountain Areas",
+    "kind": "other",
+    "url": "https://extension.colostate.edu/resource/trees-and-shrubs-for-mountain-areas/"
+   },
+   {
+    "label": "CSU PlantTalk — Root vegetables",
+    "kind": "other",
+    "url": "https://planttalk.colostate.edu/topics/vegetables/1813-root-vegetables"
+   },
+   {
+    "label": "Plantmaps — Leadville, Colorado climate data (2023 hardiness zone)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/colorado/leadville/climate-data"
+   },
+   {
+    "label": "Leadville Twin Lakes — Native American history in Leadville and Twin Lakes",
+    "kind": "other",
+    "url": "https://www.leadvilletwinlakes.com/native-american-history-in-leadville-and-twin-lakes/"
+   },
+   {
+    "label": "Colorado Encyclopedia — Leadville strike of 1880",
+    "kind": "other",
+    "url": "https://encyclopediastg.exemplifi.io/article/leadville-strike-1880"
+   },
+   {
+    "label": "Legends of America — Leadville’s Crystal Carnival and Ice Palace",
+    "kind": "other",
+    "url": "https://www.legendsofamerica.com/co-icepalace/"
+   },
+   {
+    "label": "Camp Hale exhibit — Life at Camp Hale",
+    "kind": "other",
+    "url": "https://camphale.omeka.net/exhibits/show/camphale/life"
+   },
+   {
+    "label": "Colorado Public Radio — Willow Fire grows west of Leadville (30 June 2026)",
+    "kind": "other",
+    "url": "https://www.cpr.org/2026/06/30/willow-fire-leadville/"
+   },
+   {
+    "label": "Denver Gazette — Willow Fire human-caused (14 July 2026)",
+    "kind": "other",
+    "url": "https://www.denvergazette.com/2026/07/14/officials-reveal-fire-burning-near-colorado-mountain-town-was-human-caused/"
+   },
+   {
+    "label": "Denver7 — Lake County airport closes to all but medical flights (Willow Fire)",
+    "kind": "other",
+    "url": "https://www.denver7.com/news/wildfire/willow-fire-lake-county-regional-airport-in-leadville-closes-to-all-flights-other-than-for-medical-transport"
+   },
+   {
+    "label": "Colorado smoke outlook — August 2025 air quality advisory",
+    "kind": "other",
+    "url": "https://colosmokeoutlook.blogspot.com/2025/08/air-quality-advisory-issued-downwind-of.html"
+   },
+   {
+    "label": "Vail Daily — Where wildfires are creating the most smoke on the Western Slope",
+    "kind": "other",
+    "url": "https://www.vaildaily.com/news/where-are-wildfires-creating-the-most-smoke-on-colorados-western-slope/"
+   },
+   {
+    "label": "The Colorado Sun — Colorado declares statewide drought emergency (4 June 2026)",
+    "kind": "other",
+    "url": "https://coloradosun.com/2026/06/04/colorado-declares-statewide-drought-emergency/"
+   },
+   {
+    "label": "Denver Gazette — Leadville hospital averts closure for now (December 2022)",
+    "kind": "other",
+    "url": "https://www.denvergazette.com/2022/12/14/leadville-hospital-faces-financial-trouble-averts-closure-for-now/"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, with precipitation corrected to the Leadville Lake County Airport station (GHCN-Daily USW00093009, 3.3 km away, 35 overlapping years) because the raw grid overstated it; snowfall, freezing-morning counts and record extremes are the station’s own. Why Leadville’s winter nights are milder than those of lower basins is the editor’s inference from terrain, not a measurement. Hazard levels, scores, the soil pH range and water holding are editorial estimates.",
   "climateChange": {
-   "outlook2050": "Warming measurable; treeline rising.",
-   "outlook2100": "Alpine ecosystem shift.",
+   "outlook2050": "EPA reports that Colorado has warmed, that snow melts earlier and that soils have grown drier, and it expects more wildfire. The local record has so far changed little: 1996–2025 summer afternoons average about 0.3 °C warmer than the 1991–2020 means, with precipitation about the same.",
+   "outlook2100": "EPA expects trees to climb higher as snowpack shrinks, squeezing the alpine tundra above town, and summer rain in Colorado is more likely to decrease than increase, which would make droughts more severe.",
    "keyShifts": [
     {
-     "variable": "Winter warmth",
-     "direction": "up"
+     "variable": "April snowpack",
+     "direction": "down",
+     "note": "April snowpack has declined 20–60% at most monitoring sites in Colorado since the 1950s (EPA)."
+    },
+    {
+     "variable": "Tree line",
+     "direction": "up",
+     "note": "Diminishing snowpack lets subalpine fir and other trees grow higher, shrinking alpine tundra (EPA)."
+    },
+    {
+     "variable": "Wildfire",
+     "direction": "up",
+     "note": "EPA expects heat and drought to increase the severity, frequency and extent of Colorado wildfires; the Willow Fire burned about 3,000 ha west of town in 2026."
+    },
+    {
+     "variable": "Summer rainfall",
+     "direction": "down",
+     "note": "EPA judges summer rain more likely to decrease than increase, with longer periods without rain."
     }
    ],
-   "resilienceNote": "Extreme elevation buys decades of buffer."
-  }
- },
- "history": {
-  "why": "Leadville occupies the upper Arkansas Valley at 3094 m, between the Sawatch and Mosquito ranges, so every climate variable starts with thin air. Oxygen is about seventy percent of sea level; UV is intense; summer nights freeze easily because the basin still radiates under clear skies. Snow lasts. The surrounding fourteeners make their own weather, but the town's daily feel is elevation first, cold-air drainage second. Nothing about this is a typical Colorado ski-town climate — it is alpine-edge inhabited.",
-  "immersive": "Harrison Avenue's brick cornices sit under a sky that always feels closer than in Denver. Walking two blocks at 3094 m is a lung lesson; July shade can still bite after sundown. The Sawatch wall to the west holds snow into summer while the valley floor tries to grow a lawn and mostly fails. Winter is the default season, long and bright. People lived here because silver and molybdenum paid for the thin air. The downtown is a mining ledger in masonry, not a resort invented for the altitude. Afternoon UV on brick can feel like a high desert even when the peaks still hold snow.",
-  "seasons": {
-   "winter": "Long, bright, and brutally cold at night — afternoons barely reaching freezing, nights near −14°C and far lower on still mornings, and a sun at 3,100 m strong enough to melt a south-facing step while the shade stays frozen. Snow falls in steady instalments from October into May, the passes in and out ice over, and the brick storefronts on Harrison Avenue wear icicles for months.",
-   "summer": "Brief and brilliant — afternoons near 20°C, nights near 4°C with frost possible in any month, and monsoon thunderstorms building over the Sawatch fourteeners nearly every afternoon. The thin air makes a stroll up Harrison Avenue feel like exercise, and by late August the aspens are already thinking about autumn."
+   "resilienceNote": "Height keeps heat away, with no day above 35 °C in the record and a station high of 30 °C, but the town depends on snowpack and forest, both of which EPA expects warming to stress."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Denver (≈120 km E, ≈1,500 m lower)",
-    "note": "Down on the plains summer afternoons run about 10°C hotter, winters are milder, and every breath carries noticeably more oxygen."
+    "id": "thin-air-cold-mornings",
+    "title": "Thin air, warm afternoons, freezing mornings",
+    "paragraphs": [
+     "At an elevation of 3,094 m there is less air above the town to hold heat, and the air that is there is dry. Sunshine warms the ground quickly, and clear nights let the heat escape just as fast. In the climate record summer afternoons run about 16 °C warmer than summer nights, and July, the warmest month, still averages nights near 5 °C.",
+     "The airport station about 3 km southwest averages about 272 mornings a year at or below freezing, and freezing temperatures have been recorded in every month. Its record high is only 30.0 °C, set on 17 July 2023; its record low is −38.9 °C, on 1 February 1985. Those two numbers frame a climate in which heat is never the problem and cold almost always is.",
+     "Leadville’s winter nights are nonetheless milder than those of some lower places. In the atlas records Gunnison and Crested Butte, both lower, average January nights near −21 °C against about −14 °C here, and the Climax station on Fremont Pass, about 360 m higher, has a record low milder than Leadville’s airport. No study explaining this was found; the editor’s reading is that the open upper Arkansas valley does not trap cold air as deeply as enclosed basins do."
+    ]
    },
    {
-    "label": "Climax & Fremont Pass (≈20 km NE)",
-    "note": "Higher still on the Continental Divide, the molybdenum mine at Climax sits in one of the coldest and snowiest spots in Colorado."
+    "id": "snow-and-water",
+    "title": "Snow that lasts, water that leaves",
+    "paragraphs": [
+     "The airport station averages about 399 cm of snowfall a year, and the grid record puts snow on the ground on about 250 days. Yet total precipitation is modest, about 354 mm a year, spread across the months, from about 18 mm in June, the driest month, to about 40 mm in July and August, the thunderstorm months. Snow lasts mainly because winter afternoons stay below freezing, not because the town is especially wet.",
+     "Leadville sits among the headwaters of the Arkansas River, and its reservoirs serve people far away. Turquoise Lake, about 7 km west, and Twin Lakes to the south belong to the Fryingpan-Arkansas Project, which carries water from the Fryingpan basin under the Continental Divide through the Boustead Tunnel, about 8.9 km long, to farms and cities on the plains such as Pueblo and Colorado Springs.",
+     "That makes snowpack the region’s water bank. EPA reports that April snowpack has fallen by 20–60% at most Colorado monitoring sites since the 1950s and that soils have grown drier, especially in summer. In June 2026, after a winter of record-low snowpack, Colorado activated the third phase of its drought plan, in effect a statewide drought emergency."
+    ]
+   },
+   {
+    "id": "mining-legacy",
+    "title": "A mining district under cleanup",
+    "paragraphs": [
+     "Silver, lead, zinc and later molybdenum paid for Leadville, and they left their mark. The California Gulch Superfund site, about 47 km² including the city and its surroundings, was added to the National Priorities List in 1983 because mining waste had contaminated soils and waterways, including the Arkansas River. EPA reports cleanup complete across more than 80% of the site, including the city, and has taken those areas off the list.",
+     "Some of the cleanup became part of town life. The Mineral Belt Trail, opened in 2000, loops through the old mining district on a railroad grade and uses mining byproducts in its design, and state and local governments bought more than 930 ha of ranch land along the Arkansas River for wildlife and recreation. EPA still encourages pregnant women, nursing mothers and young children to have their blood-lead levels checked.",
+     "Mining has not ended. The Climax molybdenum mine on Fremont Pass, which once supplied about three-quarters of the world’s output, was hit hard when the market dropped in 1981, and many local jobs went with it. It reopened in 2008, resumed production in 2010 and is expected to run for about thirty years."
+    ]
+   },
+   {
+    "id": "fire-at-the-edge",
+    "title": "Fire at the edge of town",
+    "paragraphs": [
+     "The forests around Leadville burned close to town in 2026. The Willow Fire started west of Leadville in late June, forced the evacuation of the Turquoise Lake campgrounds, put western neighbourhoods on pre-evacuation notice and closed the Lake County airport to all but medical flights. Officials later said it was human-caused; it had grown to about 3,000 ha and was about 80% contained by September, and it was expected to smoulder into winter.",
+     "It was not the first warning. In June 2024 the Interlaken Fire, blamed on an unattended campfire, burned about 285 ha near Twin Lakes and forced evacuations along the south side of the lakes, and state smoke advisories named Leadville and Lake County twice in August 2025. EPA expects higher temperatures and drought to make Colorado wildfires more severe, more frequent and larger, so fire and smoke belong in any decision to move here."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Leadville’s climate starts with its height. At an elevation of 3,094 m, close to timberline, the thin dry air warms quickly under the sun and cools quickly at night, so July afternoons near 22 °C give way to nights near 5 °C, and freezing mornings have been recorded in every month. Precipitation is modest, about 354 mm a year, but with winter afternoons below freezing snow lies on the ground on about 250 days. The town sits in the open headwaters valley of the Arkansas River between the Sawatch and Mosquito ranges, and its winter nights are milder than those of lower Colorado basins that trap cold air.",
   "history": [
-   "In April 1882 Oscar Wilde, on a lecture tour of America, came to Leadville and talked about art to a hall full of silver miners. They took him down a mine shaft in a bucket, he ate supper at the bottom with the miners, and in a saloon afterwards he saw a sign over the piano that he later claimed was the most rational art criticism he had ever met: Please do not shoot the pianist. He is doing his best. Leadville in 1882 was the wildest town in America — a silver city of perhaps thirty thousand people at more than 3,000 m, with dozens of saloons, a brand-new opera house, and Doc Holliday soon to arrive.",
-   "It had started with gold. Prospectors found placer gold in California Gulch in 1860 and built a camp called Oro City, but the gold ran out and miners cursed the heavy black sand that clogged their sluices. In 1877 someone thought to have the sand assayed: it was lead carbonate laced with silver. Within two years the most famous boom in Colorado history had built Leadville. A shopkeeper named Horace Tabor, who had grubstaked two prospectors in exchange for a share of whatever they found, became one of the richest men in America when they struck the Little Pittsburg mine. He built the Tabor Opera House, divorced his wife Augusta, and married a young divorcée known as Baby Doe in a wedding attended by the President.",
-   "When Congress stopped propping up the silver price in 1893, the fortunes vanished. Tabor died broke in 1899; Baby Doe moved into a cabin beside his played-out Matchless Mine and lived there in poverty for more than thirty years, until she was found frozen to death in 1935. Leadville survived on zinc, lead and later molybdenum from the vast Climax mine on Fremont Pass, which supplied much of the world's molybdenum until a price collapse shut it down in 1982 and threw thousands out of work. In the Second World War the army's ski troops of the 10th Mountain Division trained at nearby Camp Hale, and after the war its veterans went on to found much of the American ski industry. Today the town calls itself the highest incorporated city in the United States and hosts a famously brutal hundred-mile mountain race."
+   "The upper Arkansas lies in the homeland of the Ute people, who call themselves Núuchi-u; local accounts say the river’s source near Leadville was a regular stop on the seasonal round of the Tabeguache band. In 1863 Tabeguache leaders signed a treaty giving up land east of the Continental Divide, and in 1881 the Colorado Utes were forced onto reservations. Prospectors had found placer gold in California Gulch in 1859–60 and built Oro City; in 1874 the heavy black sand that clogged their sluices proved to be cerussite, a silver-rich lead ore. Leadville was founded in 1877 by Horace Tabor and August Meyer, by 1880 it held 14,820 people, and in the late nineteenth century it was second in Colorado only to Denver.",
+   "Mining and smelting made the town. More than thirty mines and ten large smelters were working by 1880, and the district is credited with about 240 million troy ounces of silver, along with gold, lead, zinc and copper. The repeal of the Sherman Silver Purchase Act in 1893 broke the silver economy, and mining turned to lead and zinc. In the twentieth century the Climax mine on Fremont Pass, at one time the source of three-quarters of the world’s molybdenum, supported Leadville until the market fell in 1981; tourism, the Superfund cleanup and recreation followed.",
+   "Tabor became the town’s first mayor and one of Colorado’s richest men, then lost his fortune in 1893 and died destitute in 1899; his second wife, Baby Doe, spent her last three decades in a cabin at the Matchless Mine and was found frozen there in March 1935. Margaret Brown married here in 1886 and later survived the Titanic as the “Unsinkable Molly Brown”, and Meyer Guggenheim began the family fortune in Leadville mining and smelting. Today 2,633 people (2020) live in the city, about a quarter of them Hispanic or Latino."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Boom, ice and war",
   "deep": [
-   "Margaret Tobin arrived in Leadville in 1886 as a teenager from Missouri, married a mining engineer named J.J. Brown, and became rich when his mine struck gold in 1893. Years later, as Molly Brown, she survived the sinking of the Titanic, helped row and rally the passengers of Lifeboat 6, and organised aid for other survivors once they reached New York — earning the nickname the Unsinkable Molly Brown. Her small house in Leadville is a reminder that the town made more than one legend.",
-   "Doc Holliday drifted to Leadville in 1882 after the gunfight at the O.K. Corral, dealing faro and sinking deeper into tuberculosis and debt. In 1884 he shot a bartender who had threatened him over a five-dollar loan, and was acquitted of attempted murder. The thin, cold air did his lungs no favours; he left for the hot springs at Glenwood Springs, where he died in 1887.",
-   "In the winter of 1895–96, desperate to revive the town after the silver crash, Leadville's businessmen built an ice palace: a castle of blocks cut from frozen lakes, with towers nearly 30 m high, an indoor skating rink and a ballroom. It opened on New Year's Day 1896 to great fanfare, but a warm spell in March began to melt it, the crowds never matched the hopes, and by summer it was gone.",
-   "Camp Hale, built in 1942 in a valley north of town, housed some fifteen thousand soldiers training to fight on skis and climb in the mountains. The 10th Mountain Division later fought in the Apennines in Italy; its veterans returned to build ski areas such as Vail and Arapahoe Basin and to found ski schools across the country. In 2022 the camp and surrounding mountains became a national monument. A century of mining, meanwhile, left acid drainage and metals in the gulches around Leadville, and the cleanup of California Gulch as a federal Superfund site has run since 1983."
+   "In April 1882 Oscar Wilde lectured at the Tabor Opera House on his American tour; the mayor invited him to tour the Matchless Mine and name a new lode “The Oscar”, and Wilde later recalled a saloon sign over the piano: “Please do not shoot the pianist. He is doing his best.” Doc Holliday arrived the same year to deal faro, and in 1884 he shot a former policeman over a five-dollar debt and was acquitted.",
+   "Labour conflict came early. A strike from May 1880 shut most of the district, and a bitter strike in 1896–97 left at least five dead and the Coronado Mine burned. The winter before that strike, hoping to revive the town after the silver crash, Leadville built an ice palace with towers about 27 m high; it opened on 1 January 1896, drew its last crowds at the end of March as the walls melted, and what remained was torn down that autumn.",
+   "In 1942 the Army built Camp Hale, about 21 km north at an elevation of 2,815 m, to train what became the 10th Mountain Division; about 15,000 soldiers lived there at its peak. The camp burned coal, and its smoke hung in the shallow valley under inversions; Leadville, the nearest town, was at times declared off limits to the troops. The camp closed in 1945. One trainee, Pete Seibert, founded Vail in 1962, and in October 2022 the camp and part of the Tenmile Range became a national monument of about 21,800 ha.",
+   "Older still is the Leadville National Fish Hatchery below Mount Massive, created by executive order in 1889 and now run by the U.S. Fish and Wildlife Service. In town, horse-drawn skijoring has run down Harrison Avenue since 1949, and the St. Patrick’s Day “practice parade” is held in September because March here is usually too snowy and cold."
   ]
  },
  "hero": {
   "file": "Mount Massive and Leadville from 7th Street.jpg",
-  "alt": "Leadville, Colorado, beneath snow-covered Mount Massive"
+  "alt": "Mount Massive and Leadville, Colorado, seen from 7th Street near the ASARCO mine in May 2009"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.koppen",
+    "claim": "Dfc: warmest month mean about 13.6 °C, three months with means ≥10 °C (Jun–Aug), coldest month below −3 °C; 354 mm is above the dry threshold of about 183 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jun 19.2/2.3, Jul 21.9/5.3, Aug 20.1/4.5, Sep 16.6/1.1; Jan −0.9/−14.3; annual 354.1 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Wikipedia classes Leadville as Dfc",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "Leadville has an alpine subarctic climate (Dfc) with cold winters and mild summers, bordering on a cold semi-arid climate (Bsk).",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "July afternoons about 22 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July mean high (highC) is 21.9 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July nights near 5 °C; January afternoons just below freezing, nights near −14 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul lowC 5.3; Jan highC −0.9, lowC −14.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 354 mm of precipitation a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipitation (precipMm) is 354.1 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Snow on the ground on about 250 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "snow on the ground (snowpackDays) on 251.3 days",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Summer afternoons about 16 °C warmer than nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer day–night swing is 16.4 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "July and August wettest, June driest",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Jun 17.7, Jul 40.5, Aug 40.4 (all others ≤38.8)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Dec–Feb afternoons near −1 °C, nights near −14 °C; coldest night of an average year about −26 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC −0.6, meanLowC −14; coldestNightOfAnAverageYearC −26.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "April about 7 °C / −7 °C; May about 13 °C by day and below freezing at night",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Apr 7.1/−6.8; May 12.6/−2.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Jun–Aug afternoons about 20 °C, nights about 4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 20.4, meanLowC 4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September about 17 °C / 1 °C; October about 10 °C / −4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep 16.6/1.1; Oct 10.1/−3.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "About 89 frost-free days and 247 growing degree days (base 10 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 89; growingDegreeDaysBase10C 247",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Wettest 5-day total of an average year about 31 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wettest 5-day total of an average year is 30.9 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "No days above 35 °C in the record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "days above 35 °C per year: 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "1996–2025 summer afternoons about 0.3 °C warmer than 1991–2020; precipitation about the same",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.3; annualPrecipDeltaPct −0.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts.gunnison-co",
+    "claim": "Gunnison January nights near −21 °C, about 286 mm a year, about 750 m lower",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Gunnison datasheet: Jan lowC −21.2; annual 285.7 mm; elevation 2,347 m vs 3,094 m",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts.crested-butte-co",
+    "claim": "Crested Butte about 644 mm a year and January nights near −21 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Crested Butte datasheet: annual precipMm 644.2; Jan lowC −21.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Highest incorporated city in the United States",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "Leadville is the highest incorporated city in the United States and is surrounded by the two tallest peaks in the state, Mount Elbert and Mount Massive.",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation (GNIS) 10,154 ft",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "Elevation 10,154 ft (3,095 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Headwaters of the Arkansas between the Mosquito Range (east) and Sawatch Range (west)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "lies in a valley at the headwaters of the Arkansas River, situated between two mountain ranges, the Mosquito Range to the east and the Sawatch Range to the west",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Colorado timberline about 3,400–3,700 m; surrounding peaks bare",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "timberline, which in Colorado is from 11,000 to 12,000 feet (3,400 to 3,700 m). The surrounding peaks are all well above 12,000 feet, and are thus bare of trees.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Harrison Avenue named for smelter entrepreneur Edwin Harrison; business buildings of wagon-hauled brick",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "Edwin Harrison, after whom the famed Harrison Avenue is named ... Many business buildings were constructed with bricks hauled in by wagons.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Population 2,633 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "The city population was 2,633 at the 2020 United States census.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Freezing mornings recorded in every month; about 272 a year at the airport station",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "There are an average of 271.7 mornings annually with freezing temperatures, which can occur in any month of the year.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Station record high 30.0 °C on 17 July 2023; record low −38.9 °C on 1 February 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "The record high temperature was 86 °F (30.0 °C) on July 17, 2023. The record low temperature was −38 °F (−38.9 °C) on February 1, 1985.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Wettest day about 43 mm on 13 February 1986",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "The most precipitation in 24 hours was 1.70 inches (43.2 mm) on February 13, 1986.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Snowiest month about 197 cm in May 1995",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "The most snowfall in one month was 77.6 inches (1.97 m) in May 1995.",
+    "via": "page"
+   },
+   {
+    "field": "profile.citations.noaa",
+    "claim": "Airport station normals 1991–2020: 13.52 in precipitation, 156.9 in snowfall, 271.7 freezing mornings, elevation 3,027 m, at 39.2292, −106.3169",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00093009&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-AVGNDS-LSTH032&includeStationName=true&includeStationLocation=1",
+    "quote": "USW00093009, LEADVILLE LAKE CO AP, 39.2292, −106.3169, 3027.3, 13.52, 156.9, 48.1, 271.7, 21.1",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Mount Massive about 17 km west-southwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Massive",
+    "quote": "10.6 mi (17.1 km) west-southwest (bearing 247°) of the City of Leadville",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Mount Elbert about 20 km southwest; Colorado’s highest peak at 4,400 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Elbert",
+    "quote": "With an elevation of 14,440 ft (4,400 m), it is also the highest point in the U.S. state of Colorado",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo.Mount Elbert",
+    "claim": "Easiest routes Class 1–2; summer afternoon thunderstorms; hail and snow year-round",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Elbert",
+    "quote": "afternoon thunderstorms are common in the summertime; hailstorms and snow are possible year-round",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts.Climax",
+    "claim": "Climax town site at 3,457 m on Fremont Pass, about 16 km northeast (coordinates 39.369, −106.184)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climax,_Colorado",
+    "quote": "The town site is located at an elevation of 11,341 feet (3,457 m) at Fremont Pass on the Continental Divide",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts.Climax",
+    "claim": "Mean annual temperature −0.7 °C; snowfall 294.7 in (about 750 cm); record low −33 °F (−36.1 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climax,_Colorado",
+    "quote": "With a mean annual temperature of 30.7 °F or −0.7 °C, Climax is not only the highest but also the coldest settlement",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone.Climax",
+    "claim": "Razed in 1962; houses moved to West Park, Leadville",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climax,_Colorado",
+    "quote": "the town was razed in 1962 to make room for the expansion of the Climax Molybdenum Mine ... houses were all transported to the West Park subdivision of Leadville",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo.Railroad",
+    "claim": "Leadville, Colorado & Southern tourist line to Climax mine overview",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climax,_Colorado",
+    "quote": "operated as a tourist line by Leadville, Colorado & Southern Railroad. The line stops at an overview of the Climax Molybdenum Mine and Fremont Pass.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone.Leadville",
+    "claim": "County seat, only incorporated municipality; founded 1877; incorporated 18 February 1878; NHL district 1961",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "Founded 1877; Incorporated February 18, 1878 ... designated a National Historic Landmark in 1961",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone.Leadville North",
+    "claim": "1,892 (2020); SH 91 begins there and runs 35 km by road to I-70 at Copper Mountain; US 24 50 km to Minturn",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville_North,_Colorado",
+    "quote": "Colorado State Highway 91 has its southern terminus in Leadville North and leads north-northeast 22 miles (35 km) to I-70 at Copper Mountain.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone.Twin Lakes",
+    "claim": "204 (2020); glacier-carved lakes storing Front Range water; Lake County named for them; Elbert rises west",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Twin_Lakes,_Lake_County,_Colorado",
+    "quote": "Twin Lakes is a pair of glacier-carved alpine lakes ... serve as a reservoir to store water for use in the Front Range.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone.Oro City",
+    "claim": "Placer gold in California Gulch 1859–60; Oro City emptied when attention shifted to Leadville",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "attention shifted to nearby Leadville, and Oro City became a ghost town.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts.Buena Vista",
+    "claim": "Elevation 2,428 m; area first settled 1864 for plentiful water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Buena_Vista,_Colorado",
+    "quote": "first settled in 1864 by settlers drawn to the area by the plentiful water which made the land suitable for agriculture.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo.Mineral Belt Trail",
+    "claim": "18.7 km paved non-motorized loop on old railbeds with interpretive signs",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "an 11.6-mile (18.7 km) all-season biking/walking trail that loops around Leadville and through its historic mining district. In part it follows old mining-camp railbeds.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo.Mineral Belt Trail",
+    "claim": "Opened 2000; mining byproducts in its design; part of California Gulch reuse",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/superfund-redevelopment/superfund-sites-reuse-colorado",
+    "quote": "The community has incorporated the reuse of mining byproducts into the design of the Mineral Belt Trail, which opened in 2000.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections.mining-legacy",
+    "claim": "California Gulch 18 sq mi (about 47 km²), NPL 1983, over 80% cleaned up incl. the city; 2,300 acres (about 930 ha) of ranch land bought",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/superfund-redevelopment/superfund-sites-reuse-colorado",
+    "quote": "The 18-square-mile California Gulch Superfund site ... EPA added the site to the National Priorities List in 1983. Cleanup actions across over 80% of the site",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "EPA (2019) encourages pregnant women, nursing mothers and young children to check blood-lead levels",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "Pregnant women, nursing mothers and young children are still encouraged to have their blood-lead levels checked.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo.National Mining Hall of Fame",
+    "claim": "West 9th Street; replica hardrock mine; Gold Rush Room; Matchless Mine and Baby Doe cabin; former high school",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "a walk-through replica of an underground hardrock mine, the Gold Rush Room ... The site also includes the Matchless Mine and cabin",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo.Fish Hatchery",
+    "claim": "Established 1889; at the main trailhead into the Mount Massive Wilderness; run by USFWS",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/fish-hatchery/leadville",
+    "quote": "Leadville is located at the main trailhead access into the Mt. Massive Wilderness Area ... Established in 1889",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Hatchery created by executive order in 1889",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "Created by Executive Order in 1889 to increase the supply of fish for inland waters, the Leadville National Fish Hatchery was established.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo.Turquoise Lake",
+    "claim": "Reclamation reservoir of the Fryingpan-Arkansas Project, dam 6.4 km west; lake centre about 7 km west",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Turquoise_Lake",
+    "quote": "Sugar Loaf Dam is a dam in Lake County, Colorado, 4 miles (6.4 km) west of Leadville ... completed from 1965 to 1968 by the United States Bureau of Reclamation",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections.snow-and-water",
+    "claim": "Boustead Tunnel 8.9 km under the Divide into Turquoise Lake; water to Pueblo and Colorado Springs; Twin Lakes in the project",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fryingpan-Arkansas_Project",
+    "quote": "The Boustead conveys water underneath the Continental Divide 5.5 miles (8.9 km) before discharging it into Turquoise Lake just west of Leadville.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo.Skijoring",
+    "claim": "Horse-drawn skijoring on Harrison Avenue since 1949, in March with the Crystal Carnival",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "The annual skijoring event and Crystal Carnival take place in March. This is a horse-drawn skiing event held on Harrison Avenue since 1949.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo.Boom Days",
+    "claim": "Three days, mining competitions, burro racing, parade; Congress Local Legacy Event; August",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "Boom Days, held on the first full weekend of August ... honored by Congress as a Local Legacy Event.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "St. Patrick’s Day Practice Parade in September because of March snow and cold",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "Practice Parade on or around September 17 ... due to the combined factors of the city experiencing heavy snowfall and cold temperatures in March",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "St. Vincent Health: critical access hospital, 8 beds, founded 1879, new building September 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Vincent_Health_(Leadville,_Colorado)",
+    "quote": "St. Vincent Health is a critical access hospital ... The hospital has 8 beds ... opened a new, $26 million hospital building in September 2021",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Hospital needed state and county money to stay open in late 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://www.denvergazette.com/2022/12/14/leadville-hospital-faces-financial-trouble-averts-closure-for-now/",
+    "quote": "By the end of 2022, the health system needed cash bailouts from the state and Lake County to keep its doors open.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "1,693 housing units in 2020, 26.2% vacant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "There were 1,693 housing units, of which 26.2% were vacant.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Ute self-name Núuchi-u; 1863 Tabeguache Treaty gave up land east of the Divide; Colorado Utes forced onto reservation in 1881",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ute_people",
+    "quote": "The Tabeguache relinquished all land east of the Continental Divide and Middle Park ... Colorado Utes were forced onto a reservation in 1881.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Local accounts: Arkansas source near Leadville a regular stop for the Tabeguache band",
+    "verdict": "supported",
+    "sourceUrl": "https://www.leadvilletwinlakes.com/native-american-history-in-leadville-and-twin-lakes/",
+    "quote": "The source of the Arkansas River lies near Leadville, and it was a regular stop in the Tabegauche band’s annual migration.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "1874 black sand identified as cerussite; founded 1877 by Tabor and Meyer; 14,820 in 1880; second to Denver",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "in 1874 it was discovered that the heavy sand that impeded gold recovery was the lead mineral cerussite, which has a high silver content.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Thirty mines, ten smelters by 1880; 240 million troy ounces of silver; Sherman Act repeal 1893; lead and zinc",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "The district is credited with producing over 2.9 million troy ounces of gold, 240 million troy ounces of silver",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Climax once produced 75% of world molybdenum; market dropped 1981; reopened 2008, production 2010, about thirty-year life",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "Climax mine, which at one time produced 75 percent of the world’s output ... Climax reopened in 2008 and started production in 2010",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Tabor first mayor; lost fortune 1893; died destitute 1899; Baby Doe found frozen in March 1935",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "He died on April 10, 1899, of appendicitis, destitute ... On March 7, 1935, after a snowstorm, she was found frozen in her cabin",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Margaret Brown married in Leadville 1886; Guggenheim began in Leadville; 24.8% Hispanic or Latino",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "In 1886 she married a mining engineer ... James Joseph Brown at the Church of Annunciation.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Wilde April 1882 at Tabor Opera House; “The Oscar”; pianist sign; Holliday 1882, shot Billy Allen in 1884 over $5 debt, acquitted",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "Mayor David H. Dougan invited Wilde to tour the Matchless Mine and name its new lode “The Oscar”.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "1880 strike from May shut most of the district",
+    "verdict": "supported",
+    "sourceUrl": "https://encyclopediastg.exemplifi.io/article/leadville-strike-1880",
+    "quote": "the strike began May 26, 1880, and shut down most of the district’s mining operations",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "1896–97 strike: at least five dead, Coronado Mine burned",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+    "quote": "A bitter strike by Leadville’s hard rock miners in 1896–97 led to bloodshed, at least five deaths, and the burning of the Coronado Mine.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Ice palace opened 1 January 1896 with towers about 90 ft (27 m); last crowds end of March; demolished October 1896",
+    "verdict": "supported",
+    "sourceUrl": "https://www.legendsofamerica.com/co-icepalace/",
+    "quote": "two octagonal ice towers, each 90 feet tall ... The rest of the palace structure was demolished in October 1896.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Camp Hale 1942, 2,815 m, about 15,000 soldiers, coal-smoke inversions, closed November 1945, Seibert founded Vail 1962, monument 12 October 2022 of 53,804 acres",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Camp_Hale",
+    "quote": "the shallow valley created polluted inversion layers, as the primary energy source was coal.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Leadville at times declared off limits to Camp Hale troops",
+    "verdict": "supported",
+    "sourceUrl": "https://camphale.omeka.net/exhibits/show/camphale/life",
+    "quote": "Leadville ... was placed off limits because of prevalent prostitution (the town was opened back up a few months before the soldiers left Camp Hale).",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Willow Fire 2026 west of Leadville: Turquoise Lake campground evacuations, pre-evacuation for parts of town",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cpr.org/2026/06/30/willow-fire-leadville/",
+    "quote": "Blaze continues to grow west of Leadville, parts of the town remain on pre-evacuation alert",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Willow Fire human-caused; 7,389 acres (about 3,000 ha) and 80% contained by September",
+    "verdict": "supported",
+    "sourceUrl": "https://www.denvergazette.com/2026/07/14/officials-reveal-fire-burning-near-colorado-mountain-town-was-human-caused/",
+    "quote": "Officials reveal fire burning near Colorado mountain town was human-caused",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections.fire-at-the-edge",
+    "claim": "Lake County airport closed to all but medical flights during the Willow Fire",
+    "verdict": "supported",
+    "sourceUrl": "https://www.denver7.com/news/wildfire/willow-fire-lake-county-regional-airport-in-leadville-closes-to-all-flights-other-than-for-medical-transport",
+    "quote": "Willow Fire: Lake County Regional Airport in Leadville closes to all flights other than for medical transport",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Interlaken Fire June 2024: 704 acres (285 ha), unattended campfire, evacuations on the south side of Twin Lakes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Interlaken_Fire",
+    "quote": "It burned a total of 704 acres (285 ha) and was declared 100% contained on June 24.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "August 2025 state smoke advisories named Leadville/Lake County",
+    "verdict": "supported",
+    "sourceUrl": "https://colosmokeoutlook.blogspot.com/2025/08/air-quality-advisory-issued-downwind-of.html",
+    "quote": "Locations include, but are not limited to Gypsum, Eagle, Vail, ... Breckenridge, and Leadville.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Willow Fire smoke drove Leadville’s AQI to 196",
+    "verdict": "supported",
+    "sourceUrl": "https://www.vaildaily.com/news/where-are-wildfires-creating-the-most-smoke-on-colorados-western-slope/",
+    "quote": "In Leadville, the air quality index hit 196 on Monday morning, a level considered “unhealthy.”",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Colorado activated Phase 3 of its drought plan, a statewide drought emergency, on 4 June 2026 after record-low snowpack",
+    "verdict": "supported",
+    "sourceUrl": "https://coloradosun.com/2026/06/04/colorado-declares-statewide-drought-emergency/",
+    "quote": "Polis announced the activation of Phase 3 of Colorado’s Drought Response Plan June 4, 2026, effectively declaring a statewide drought emergency.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "April snowpack down 20–60% at most Colorado sites; tree line rising shrinks tundra",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "The amount of snowpack measured in April has declined by 20 to 60 percent at most monitoring sites in Colorado.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Wildfire severity, frequency and extent likely to increase; summer rain more likely to decrease; longer rainless periods",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires in Colorado",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "2023 USDA zone 5a for Leadville (4b on the 2012 map); consistent with a coldest night of an average year near −26.4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/colorado/leadville/climate-data",
+    "quote": "Leadville is located in USDA Plant Hardiness Zone 5a ... Zone 5a : -28.9°C to -26.1°C",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Leadville series: very deep, well drained, loamy-skeletal, from colluvium, alluvium or glacial debris of gneiss, schist and sedimentary rock; type location about a mile south of Leadville",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LEADVILLE.html",
+    "quote": "Loamy-skeletal, mixed, superactive Ustic Glossocryalfs ... Lake County, Colorado, roughly one mile south of Leadville",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Root vegetables grow very well even at higher elevations",
+    "verdict": "supported",
+    "sourceUrl": "https://planttalk.colostate.edu/topics/vegetables/1813-root-vegetables",
+    "quote": "Root vegetables grow very well in Colorado, even in higher elevations where long-season vegetables have little chance of success.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Cool-season vegetables most successful in mountain gardens",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains",
+    "quote": "cool-season vegetables are the most successful ... much shorter growing season, cool nights, wind, critters",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Some trees and shrubs survive but may not flower or fruit; crabapples hardy to 8,000 ft",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.colostate.edu/resource/trees-and-shrubs-for-mountain-areas/",
+    "quote": "some shrubs may survive at a given elevation but may not produce flowers or fruit due to a short frost-free period",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Denver about 124 km east-northeast (39.74, −104.99)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Denver",
+    "quote": "Denver infobox coordinates: 39°44′24″N 104°59′24″W",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Camp Hale about 21 km north (39.4430, −106.3228)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Camp_Hale",
+    "quote": "Camp Hale infobox coordinates: 39.4430; -106.3228",
+    "via": "page"
+   },
+   {
+    "field": "hero.file",
+    "claim": "CC BY 2.0; “Mount Massive and Leadville”, taken from 7th Street near the ASARCO Mine, 12 May 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Massive_and_Leadville_from_7th_Street.jpg",
+    "quote": "Photo taken from 7th Street, near the ASARCO Mine. Date 12 May 2009 ... Creative Commons Attribution 2.0 Generic",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "Harrison Avenue, named for the smelter builder Edwin Harrison, is lined with brick from the silver boom, and to the west",
+    "now": "Harrison Avenue is named for the smelter builder Edwin Harrison, and many of the boom town’s business blocks were built of brick hauled in by wagon. To the west",
+    "why": "The source says many business buildings were built with bricks hauled in by wagon; it does not say Harrison Avenue is lined with boom-era brick."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "in 2024 the Interlaken fire burned about 66 ha near Twin Lakes.",
+    "now": "in June 2024 the Interlaken Fire, blamed on an unattended campfire, burned about 285 ha near Twin Lakes.",
+    "why": "The Interlaken Fire’s final size was 704 acres (285 ha); 164 acres was an early figure."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "and EPA expects longer dry spells and drier summer soils.",
+    "now": "EPA reports that soils have grown drier, especially in summer, and expects periods without rain to grow longer.",
+    "why": "EPA describes drier summer soils as an observed trend and longer rainless periods as the expectation."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "State wildfire-smoke advisories named Leadville or Lake County in June 2024, August 2025 and July 2026, the last during the Willow Fire burning just west of town.",
+    "now": "State wildfire-smoke advisories named Leadville and Lake County twice in August 2025, for smoke from fires in Rio Blanco County and from the Derby Fire, and smoke from the 2026 Willow Fire pushed Leadville’s air-quality index to an unhealthy 196.",
+    "why": "June 2024 and July 2026 advisories naming Leadville were not found; the August 2025 advisories and the Willow Fire air-quality reading were."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "and Colorado 91 reaches I-70 at Copper Mountain in about 35 km.",
+    "now": "and Colorado 91 reaches I-70 at Copper Mountain in about 35 km by road.",
+    "why": "Road distance from the source, so marked “by road”."
+   },
+   {
+    "field": "place.liveSignals.sources",
+    "was": "https://coloradosun.com/2021/09/19/leadville-hospital-closure-reopens/",
+    "now": "https://www.denvergazette.com/2022/12/14/leadville-hospital-faces-financial-trouble-averts-closure-for-now/",
+    "why": "A September 2021 article cannot report the hospital’s 2022 near-closure; replaced with December 2022 reporting."
+   },
+   {
+    "field": "place.nearbyContrasts.3.note",
+    "was": "it was settled in 1864 by farmers drawn by plentiful water.",
+    "now": "the valley there was first settled in 1864 by people drawn by water plentiful enough for farming.",
+    "why": "The source says settlers were drawn by plentiful water suited to agriculture, not that they were farmers."
+   },
+   {
+    "field": "place.thingsToDo.6.note",
+    "was": "an event held since 1949 and now part of the Crystal Carnival.",
+    "now": "an event held since 1949 and staged in March alongside the Crystal Carnival.",
+    "why": "The source says skijoring and the Crystal Carnival take place in March; it does not say one is part of the other."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Hardy flowering crabapples, which CSU says some gardeners grow at lower mountain elevations, can be tried as ornamentals on a sunny, sheltered spot, but do not count on fruit.",
+    "now": "CSU rates its hardiest flowering crabapples only to an elevation of about 2,440 m, well below Leadville, so even ornamental trees are a gamble; a warm, south-facing spot gives the best chance.",
+    "why": "CSU lists hardy crabapples to 8,000 ft (about 2,440 m), far below Leadville; the draft implied they suit the town."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "EPA still advises young children and pregnant women to have their blood-lead levels checked.",
+    "now": "as of 2019 EPA still encouraged pregnant women, nursing mothers and young children to have their blood-lead levels checked.",
+    "why": "The EPA statement is dated 2019 in the source."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Old mine waste left lead in some soils around town; test before growing food.",
+    "now": "EPA says mining byproducts left heavy metals in soils around town; test before growing food.",
+    "why": "EPA describes heavy metals from mining byproducts; lead is implied by EPA’s blood-lead advice but tied here to EPA’s wording."
+   },
+   {
+    "field": "history.history.0",
+    "was": "and by 1880 it held 14,820 people, second in Colorado only to Denver.",
+    "now": "by 1880 it held 14,820 people, and in the late nineteenth century it was second in Colorado only to Denver.",
+    "why": "The source ranks Leadville second to Denver in the late 19th century, not specifically in 1880."
+   },
+   {
+    "field": "history.deep.1",
+    "was": "That same winter, hoping to revive the town after the silver crash, Leadville built an ice palace with towers about 27 m high; it opened on 1 January 1896, an early thaw began melting it by March, and what remained was dismantled that October.",
+    "now": "The winter before that strike, hoping to revive the town after the silver crash, Leadville built an ice palace with towers about 27 m high; it opened on 1 January 1896, drew its last crowds at the end of March as the walls melted, and what remained was torn down that autumn.",
+    "why": "The ice palace stood in the winter of 1895–96, before the strike began in 1896, not the same winter; the “early thaw” is not in the sources found."
+   },
+   {
+    "field": "history.deep.2",
+    "was": "Coal smoke from the camp collected in the shallow valley under winter inversions, and Leadville, the trainees’ only nearby recreation, was pressed to clean up its reputation.",
+    "now": "The camp burned coal, and its smoke hung in the shallow valley under inversions; Leadville, the nearest town, was at times declared off limits to the troops.",
+    "why": "Wikipedia says the inversions were polluted by coal but not that they were winter-only; accounts say the Army at times put Leadville off limits, not that the town was pressed to clean up."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.0",
+    "was": "Officials later said it was human-caused, and it grew to about 3,000 ha before crews held it.",
+    "now": "Officials later said it was human-caused; it had grown to about 3,000 ha and was about 80% contained by September, and it was expected to smoulder into winter.",
+    "why": "No report says crews held the fire at 3,000 ha; the September figure was 7,389 acres at 80% containment."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.1",
+    "was": "In June 2024 the Interlaken fire burned about 66 ha near Twin Lakes and prompted evacuations of hikers and campers, and state smoke advisories have named Leadville and Lake County in several recent summers.",
+    "now": "In June 2024 the Interlaken Fire, blamed on an unattended campfire, burned about 285 ha near Twin Lakes and forced evacuations along the south side of the lakes, and state smoke advisories named Leadville and Lake County twice in August 2025.",
+    "why": "Final size 704 acres (285 ha); evacuations were of the Interlaken historic district and County Road 25, not described as hikers and campers."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "shut down after the market dropped in 1981 and took many local jobs with it.",
+    "now": "was hit hard when the market dropped in 1981, and many local jobs went with it.",
+    "why": "The source says Leadville’s economy suffered when the market dropped in 1981; the shutdown itself is not dated there."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "spread fairly evenly through the months, with June the driest",
+    "now": "spread across the months, from about 18 mm in June, the driest month, to about 40 mm",
+    "why": "Monthly totals range from 17.7 to 40.5 mm, more than a twofold spread; “fairly evenly” overstated it."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "and July and August, the thunderstorm months, the wettest.",
+    "now": "in July and August, the thunderstorm months.",
+    "why": "Wording follows the inserted monthly figures."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "Snow lasts because winter afternoons stay below freezing, not because the town is especially wet.",
+    "now": "Snow lasts mainly because winter afternoons stay below freezing, not because the town is especially wet.",
+    "why": "Softened: a reading of the record, not a measured cause."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "EPA expects a warmer Colorado with earlier snowmelt, drier soils and more wildfire.",
+    "now": "EPA reports that Colorado has warmed, that snow melts earlier and that soils have grown drier, and it expects more wildfire.",
+    "why": "Earlier snowmelt and drier soils are observed trends in the EPA source; increased wildfire risk is its expectation."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Snow-covered Mount Massive above the rooftops of Leadville, Colorado, seen from 7th Street in May 2009",
+    "now": "Mount Massive and Leadville, Colorado, seen from 7th Street near the ASARCO mine in May 2009",
+    "why": "The Commons description says only “Mount Massive and Leadville”, taken from 7th Street near the ASARCO Mine on 12 May 2009; snow cover and rooftops are not described."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.soil.notes",
+    "claim": " The 1975 county soil survey notes that slowly decomposing conifer litter favours acid soils.",
+    "why": "The 1975 soil survey could not be opened or found quoted."
+   }
+  ]
  }
 }

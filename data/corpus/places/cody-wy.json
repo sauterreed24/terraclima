@@ -10,22 +10,21 @@
   "name": "Cody (Chinook Foothills)",
   "lat": 44.5263,
   "lon": -109.0565,
-  "elevationM": 1555,
-  "reliefContext": "Bighorn Basin east of the Absarokas; a classic chinook-swept foothill city.",
-  "biome": "Sage steppe / cottonwood riparian",
+  "elevationM": 1544,
+  "reliefContext": "Cody sits at an elevation of 1,544 m on the western edge of the Bighorn Basin, where the Shoshone River leaves its canyon between Rattlesnake Mountain and Cedar Mountain. The Absaroka Range rises to the west, Heart Mountain stands to the north and the Carter Mountain massif to the south.",
+  "biome": "Sagebrush and grass steppe on dry benches, with irrigated farmland on the basin floor",
   "koppen": "BSk",
   "archetypes": [
    "chinook-corridor",
-   "high-desert-escape",
-   "mild-winter-foothills"
+   "high-desert-escape"
   ],
   "drivers": [
    "chinook-foehn",
    "rain-shadow"
   ],
-  "summaryShort": "The northern Rockies' driest chinook city — Yellowstone's east gate where winter gets interrupted 30+ times a year.",
-  "summaryImmersive": "Cody lies at 1555 m at the western edge of the Bighorn Basin, in the rain shadow of the Absaroka Range. Only about 270 mm of precipitation falls in a year, most of it in May and June, and the country around town is sagebrush. Winter is sunny and windy. Chinook winds coming down off the Absarokas can raise the temperature 25°C in a day and clear the snow overnight, and winter afternoons average about 3°C. Summer is warm and dry, with afternoons near 28°C and nights near 11°C. Yellowstone's east entrance is about 85 km up the Shoshone River. Drought and wildfire smoke are the main risks.",
-  "whyDistinct": "Deep rain-shadow position plus persistent chinook regime produces warm, dry, sun-drenched winter.",
+  "summaryShort": "Buffalo Bill’s town where the Shoshone River leaves the Absarokas: a dry, windy sagebrush basin edge about 80 km from Yellowstone’s east entrance.",
+  "summaryImmersive": "The Shoshone River comes out of a granite canyon on the west side of town, past the hot springs, steam vents and old spring cones of Colter’s Hell, named for John Colter, who passed through in the winter of 1807–1808. East of it the Bighorn Basin opens out, a semi-arid plain ringed by mountains, and Cody sits on its edge at an elevation of 1,544 m. The grid estimate gives about 265 mm of precipitation a year, with May the wettest month, so the green fields here are irrigated by Buffalo Bill Dam’s reservoir. Winter afternoons average about 3°C and nights about −9°C, with snow on the ground on about 79 days a year. Downslope winds off the Absarokas can bring gales and sudden warmth; the National Weather Service has logged gusts of over 130 km/h in the Cody area. Summer afternoons run near 28°C and nights cool to about 11°C. The costs are wind, drought, wildfire smoke and distance from a big city.",
+  "whyDistinct": "Cody lies where the Absaroka Range meets the Bighorn Basin, a semi-arid basin walled in by mountains. Westerly air drops much of its moisture on the ranges, and in the editor’s reading that leaves the basin edge in a rain shadow, with about 265 mm a year in the grid estimate. When strong westerlies cross the Absarokas, air sinks down the eastern slope and warms as it is compressed, arriving dry and fast: the Weather Service has recorded downslope gusts of about 130 km/h in the Cody area, with record warmth in the same event. How often such chinooks break the winter at Cody has not been measured.",
   "climate": {
    "tempHighC": [
     2.1,
@@ -113,64 +112,80 @@
    ],
    "annualPrecipMm": 308,
    "frostFreeDays": 120,
-   "hardinessZone": "5b"
+   "hardinessZone": "5a"
   },
   "soil": {
-   "texture": "Sandy loam over clay",
+   "texture": "Basin and bench soils of varying texture; not confirmed from a soil survey",
    "drainage": "good",
    "phRange": [
     7.2,
     8.2
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "University of Wyoming Extension held a 2024 seminar in Cody on managing high-pH, alkaline soils, the usual problem here. The pH range shown is an editor’s estimate, not a published survey figure, and drainage and water holding are editorial too. Crops depend on Shoshone Project irrigation water rather than rain."
   },
   "growability": {
    "score": 52,
-   "hardinessZone": "5b",
+   "hardinessZone": "5a",
    "growsWell": [
-    "Hardy fruit",
-    "Cold-tolerant cultivars"
+    "Sugar beets, barley and pinto beans, the main cash crops on Powell’s irrigated land",
+    "Alfalfa, oats and corn under Shoshone Project irrigation",
+    "Cherries and plums in varieties chosen for Wyoming’s short season"
    ],
    "tricky": [
-    "Humidity crops"
-   ]
+    "Anything that must live on rain alone: about 265 mm falls in an average year",
+    "Tender crops in a frost-free season of about 143 days",
+    "Plants rated only for zone 5b or warmer",
+    "Tall or leafy plants exposed to strong wind and hail"
+   ],
+   "orchard": "University of Wyoming Extension’s fruit pages cover cherries and plums picked to cope with Wyoming’s short season. At Cody, frost on about 167 days a year, an average-year low near −26.5°C and strong wind mean hardy varieties, a sheltered spot and irrigation.",
+   "homeGarden": "The 2023 USDA map puts Cody in zone 5a. Extension guidance for Wyoming lists a short season, untimely frosts, steady high winds, hail, poor soils and low humidity as the main obstacles, so windbreaks, drip irrigation and a soil test for alkaline ground come first."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The Clearwater Fire on the Shoshone National Forest in July 2024 forced evacuations of Wapiti campground and the Wapiti Ranger Station west of town; EPA expects hotter, drier conditions to increase the severity, frequency and extent of Wyoming’s fires."
    },
    "flood": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The river runs in a canyon below the town and Buffalo Bill Dam regulates it; after the June 2022 floods some North Fork campgrounds did not fully reopen for about two months, and in January 2023 ice build-up threatened homes and a bridge on the South Fork."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 265 mm of precipitation falls in an average year and the longest dry spell averages 39 days; the Cody station’s driest year, 1956, brought about 91 mm. EPA expects drier soils and longer rainless spells."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Only about two days a year pass 35°C on average and nights stay cool, but the station record is 41°C and EPA expects Wyoming to have twice as many days above 38°C by 2050."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −26.5°C and the Cody station’s record low is −43°C; EPA expects cold-related illness and deaths to decline as winters warm."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "EPA notes that wildfire smoke pollutes the air and raises medical visits for chest, breathing and heart problems; fires such as 2024’s Clearwater Fire burn on the national forest west of town."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The Weather Service recorded downslope gusts of over 130 km/h in the Cody area in November 2014 and 188 km/h at Clark, farther north; Extension guidance lists hailstorms among Wyoming gardeners’ hazards."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No landslide record for the town turned up in the sources read; the highway west runs through the narrow granite walls of Shoshone Canyon."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland in the northern Rockies, with no coastal exposure of any kind."
    }
   },
   "scores": {
@@ -182,103 +197,979 @@
    "tradeoff": 38
   },
   "relocationFit": [
-   "Yellowstone-adjacent lifestyle"
+   "dry four-season climate",
+   "Yellowstone gateway",
+   "small-town western life",
+   "outdoor recreation"
   ],
   "travelFit": [
-   "Yellowstone gate"
+   "Yellowstone east entrance",
+   "western museums",
+   "rodeo",
+   "scenic drives",
+   "Japanese American history"
   ],
-  "whoWouldLove": "Dry sun lovers.",
-  "whoMightNot": "Those put off by wind.",
-  "confidence": "high",
+  "whoWouldLove": "People who want dry air, open country and long summer evenings, who like western history and rodeo, and who want Yellowstone’s east entrance within a morning’s drive.",
+  "whoMightNot": "Anyone who hates wind, wants a mild winter or a garden that thrives without irrigation, or needs a big city’s hospitals, flights and jobs close at hand.",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 48,
    "accessFriction": 42,
+   "note": "A town of about 10,000 handles 300,000–400,000 visitors a year and relies on J-1 visa workers for its hotels and restaurants. Yellowstone Regional Airport has commercial flights all year; there are no passenger trains, and the nearest depots are far away in Idaho, Utah and northern Montana.",
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Cody",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Cody, Wyoming (economy and transport)",
+     "url": "https://en.wikipedia.org/wiki/Cody,_Wyoming"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "National Park Service — Yellowstone directions (airports, trains)",
+     "url": "https://www.nps.gov/yell/planyourvisit/directions.htm"
+    },
+    {
+     "label": "USDA Forest Service — Shoshone National Forest, Cody",
+     "url": "https://www.fs.usda.gov/r02/shoshone/recreation/cody"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Powell, WY",
+    "note": "About 35 km northeast of Cody and lower on the basin floor, at an elevation of 1,339 m, among the Shoshone Project’s irrigated beet, barley and bean fields; Wikipedia classes its climate as cold desert (BWk), against Cody’s semi-arid steppe."
+   },
+   {
+    "placeId": "jackson-wy",
+    "label": "Jackson, WY",
+    "note": "About 179 km southwest of Cody, beyond the Absaroka Range: the atlas record gives winter afternoons near −1°C, about 470 mm of precipitation and snow on the ground on about 205 days, against Cody’s 3°C, 265 mm and 79 days."
+   },
+   {
+    "placeId": "lander-sinks-canyon-wy",
+    "label": "Lander, WY",
+    "note": "About 190 km south of Cody, on the far side of the Owl Creek Mountains: the atlas record gives similar dryness, about 316 mm a year, but colder winter nights near −12°C and snow on the ground on about 129 days."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Cody",
+    "role": "hub",
+    "population": "10,028 (2020)",
+    "note": "Park County seat, founded in 1896 and incorporated in 1901 when the railroad spur arrived; served by Yellowstone Regional Airport."
+   },
+   {
+    "name": "Powell",
+    "role": "town",
+    "population": "6,419 (2020)",
+    "note": "About 35 km northeast of Cody on the irrigated basin floor; home to Northwest College."
+   },
+   {
+    "name": "Meeteetse",
+    "role": "town",
+    "population": "309 (2020)",
+    "note": "About 44 km south-southeast of Cody on the Greybull River; Otto Franc began the Pitchfork Ranch nearby around 1878."
+   },
+   {
+    "name": "Wapiti",
+    "role": "hamlet",
+    "note": "Unincorporated community about 31 km west-southwest of Cody on the North Fork of the Shoshone, in Shoshone National Forest; site of the Wapiti Ranger Station."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Buffalo Bill Center of the West",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Five museums and a research library: the Buffalo Bill, Plains Indian, Whitney Western Art, Draper Natural History and Cody Firearms museums; a Smithsonian Affiliate since 2008."
+   },
+   {
+    "label": "Cody Nite Rodeo",
+    "kind": "seasonal",
+    "season": "summer",
+    "note": "An evening rodeo begun in 1938 as the Pup Rodeo; the bigger Cody Stampede dates from 1919."
+   },
+   {
+    "label": "Buffalo Bill Dam and State Park",
+    "kind": "vista",
+    "season": "summer",
+    "note": "About 10 km west-southwest of town in Shoshone Canyon; the arch-gravity dam, finished in 1910, has a visitor center at the north end of its crest, and Buffalo Bill State Park surrounds the reservoir."
+   },
+   {
+    "label": "Heart Mountain Interpretive Center",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "About 18 km north-northeast of Cody, on the site of the World War II camp where Japanese Americans were held; run by the Heart Mountain Wyoming Foundation since 2011."
+   },
+   {
+    "label": "Drive the North Fork to Yellowstone’s east entrance",
+    "kind": "vista",
+    "season": "summer",
+    "note": "US 14/16/20 follows the North Fork of the Shoshone about 80 km to the park, past the Wapiti Ranger Station, built in 1903 and the oldest in the Forest Service; check the Park Service site for this year’s road status."
+   },
+   {
+    "label": "Old Trail Town",
+    "kind": "historic",
+    "season": "summer",
+    "note": "A restoration of more than 25 historic western buildings and artifacts in Cody."
+   },
+   {
+    "label": "Colter’s Hell",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "Hot springs, steam vents and extinct spring cones up to 9 m high on the Shoshone at the mouth of its canyon, just north of US 14/16/20 on the west side of Cody."
+   }
+  ]
  },
  "experience": {
-  "feel": "Cody feels like the dry gateway to Yellowstone: a high basin in the Absaroka rain shadow with big sun, little rain and strong winds, where a winter chinook can melt the snow in an afternoon and summer days run hot and clear.",
+  "feel": "Dry, bright and often windy. Winter days hover just above freezing and nights fall well below it; summer afternoons are warm, the air is dry, and nights cool off fast.",
   "seasons": {
-   "winter": "Sunny, dry and windy. Afternoons average 3°C and nights −9°C, but the averages hide the pattern: cold snaps broken again and again by chinook winds off the Absarokas that strip the snow from the sagebrush.",
-   "spring": "Wind season. Afternoons average about 14°C, snow squalls alternate with warm days into May, and May brings the most moisture of the year, such as it is.",
-   "summer": "Hot, dry afternoons near 28°C and cool nights near 11°C at this elevation. Thunderstorms are brief, and smoke from regional fires can dull the Absaroka skyline in August.",
-   "autumn": "Clear, calm weeks in September, with cottonwoods yellowing along the Shoshone River. Afternoons average 15°C, and the road into Yellowstone closes for the winter in early November."
+   "winter": "Afternoons near 3°C and nights near −9°C, with only about 27 mm of precipitation from December to February and snow on the ground on about 79 days a year. Wind is the season’s weather: downslope gales off the Absarokas can bring sudden warmth.",
+   "spring": "Afternoons climb from about 9°C in March to about 19°C in May, and nights from about −4°C to 5°C. May is the wettest month, at about 55 mm, and the Cody station’s normals still show about 15 cm of snowfall in April.",
+   "summer": "Afternoons near 28°C, about 30°C in July, and nights near 11°C. July humidity averages only about 37%, and on average about two days a year pass 35°C.",
+   "autumn": "Afternoons fall from about 23°C in September to about 8°C in November, and nights from about 7°C to −5°C. Autumn brings about 60 mm of precipitation, more than twice winter’s total."
   },
-  "travelerFit": "Most visitors are on their way to Yellowstone's east entrance, about an hour up the North Fork, and stop for the Buffalo Bill Center of the West and the summer rodeo.",
-  "residentFit": "Life here suits people who like sun, wind and open country, and who can make peace with a small town whose economy runs on a short summer.",
-  "texture": "Water and wind are the constraints. Annual precipitation is about 265 mm, so everything green is irrigated, and wildfire smoke is now a regular part of late summer."
+  "travelerFit": "Visitors come for Yellowstone’s east entrance, about 80 km up the North Fork, the Buffalo Bill Center of the West, the summer evening rodeo, Buffalo Bill Dam and the Heart Mountain Interpretive Center.",
+  "residentFit": "It suits people who like open country, dry air and four distinct seasons, and who can live with wind, a tourist economy that swells each summer, and long drives to a large city.",
+  "texture": "Water sets the limits. About 265 mm falls in a year, so lawns, fields and orchards depend on the Shoshone Project, and the same dry ground carries fire and summer smoke."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Cody WY",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record, grid-only)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Cody, WY (USC00481840), annual normals",
+    "kind": "noaa",
+    "note": "Annual precipitation 11.51 in (about 292 mm); annual snowfall 45.0 in (about 114 cm).",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00481840&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL"
+   },
+   {
+    "label": "Wikipedia — Cody, Wyoming (history, geography, NOAA climate table, economy)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cody,_Wyoming"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Wyoming",
+    "kind": "usda",
+    "note": "Cody area shaded zone 5a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/WY300_HS.png"
+   },
+   {
+    "label": "US EPA — What Climate Change Means for Wyoming (EPA 430-F-16-052, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wy.pdf"
+   },
+   {
+    "label": "NWS Riverton — Black Friday 2014: peak wind gusts and record temperatures",
+    "kind": "noaa",
+    "note": "Downslope gusts over 80 mph (about 130 km/h) in the Cody area and 117 mph (about 188 km/h) at Clark.",
+    "url": "https://www.weather.gov/riw/20141128_windandtemps"
+   },
+   {
+    "label": "NWS Riverton — High Wind Warning for the Cody Foothills",
+    "kind": "noaa",
+    "note": "Gusts to 65 mph (about 105 km/h) expected in the Cody Foothills, 75 mph (about 120 km/h) near the Chief Joseph Highway.",
+    "url": "https://www.weather.gov/riw/HighWindWarningforCodyFoothills"
+   },
+   {
+    "label": "Wikipedia — Buffalo Bill Dam",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Buffalo_Bill_Dam"
+   },
+   {
+    "label": "Wikipedia — Shoshone Project",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shoshone_Project"
+   },
+   {
+    "label": "Wikipedia — Heart Mountain Relocation Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Heart_Mountain_Relocation_Center"
+   },
+   {
+    "label": "Wikipedia — Bighorn Basin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bighorn_Basin"
+   },
+   {
+    "label": "Wikipedia — Chinook wind",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chinook_wind"
+   },
+   {
+    "label": "USDA Forest Service — Shoshone National Forest, Cody",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r02/shoshone/recreation/cody"
+   },
+   {
+    "label": "Wikipedia — Colter’s Hell",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Colter%27s_Hell"
+   },
+   {
+    "label": "Wikipedia — Powell, Wyoming",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Powell,_Wyoming"
+   },
+   {
+    "label": "Wikipedia — Meeteetse, Wyoming",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Meeteetse,_Wyoming"
+   },
+   {
+    "label": "Wikipedia — Wapiti, Wyoming",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wapiti,_Wyoming"
+   },
+   {
+    "label": "Wikipedia — Wapiti Ranger Station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wapiti_Ranger_Station"
+   },
+   {
+    "label": "Wikipedia — Buffalo Bill Center of the West",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Buffalo_Bill_Center_of_the_West"
+   },
+   {
+    "label": "Wikipedia — Shoshone River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shoshone_River"
+   },
+   {
+    "label": "Wikipedia — Absaroka Range",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Absaroka_Range"
+   },
+   {
+    "label": "Wikipedia — Crow people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Crow_people"
+   },
+   {
+    "label": "Wikipedia — Jackson Pollock",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jackson_Pollock"
+   },
+   {
+    "label": "National Park Service — Yellowstone directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/yell/planyourvisit/directions.htm"
+   },
+   {
+    "label": "Wikimedia Commons — File:Cody.jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Cody.jpg"
+   },
+   {
+    "label": "Wyoming Public Media — Fires force evacuations (30 July 2024)",
+    "kind": "other",
+    "url": "https://www.wyomingpublicmedia.org/natural-resources-energy/2024-07-30/fires-force-evacuations-and-claim-two-homes-in-wyoming"
+   },
+   {
+    "label": "Cowboy State Daily — Campgrounds near Cody reopened after June flood (25 August 2022)",
+    "kind": "other",
+    "url": "https://cowboystatedaily.com/2022/08/25/two-months-later-campgrounds-near-cody-fully-opened-after-june-flood/"
+   },
+   {
+    "label": "Cowboy State Daily — Ice build-up threatens bridge near Cody (26 January 2023)",
+    "kind": "other",
+    "url": "https://cowboystatedaily.com/2023/01/26/ice-build-up-threatens-to-flood-break-though-bridge-near-cody/"
+   },
+   {
+    "label": "University of Wyoming — Seminar on crop production in alkaline soils (2024)",
+    "kind": "other",
+    "url": "https://www.uwyo.edu/news/2024/01/uw-extension-offers-seminar-on-crop-production-in-alkaline-soils-feb-14-15.html"
+   },
+   {
+    "label": "University of Wyoming Extension — Barnyards & Backyards gardening resources",
+    "kind": "other",
+    "url": "https://www.uwyo.edu/barnbackyard/resources/gardening.html"
+   },
+   {
+    "label": "University of Wyoming Extension — Barnyards & Backyards fruit resources",
+    "kind": "other",
+    "url": "https://www.uwyo.edu/barnbackyard/resources/fruit.html"
+   },
+   {
+    "label": "Cody Stampede Rodeo — History of Cody and Rodeo",
+    "kind": "other",
+    "url": "https://codystampederodeo.com/p/about/214"
+   },
+   {
+    "label": "Heart Mountain Wyoming Foundation — Mineta-Simpson Institute",
+    "kind": "other",
+    "url": "https://www.heartmountain.org/mineta-simpson-institute-at-heart-mountain/"
+   },
+   {
+    "label": "Wyoming State Water Plan — Bighorn/Wind River Basin final report (2003)",
+    "kind": "other",
+    "url": "https://waterplan.state.wy.us/plan/bighorn/2003/finalrept/final_report-text.html"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are a Daymet V4 R1 1 km grid estimate for 1996–2025; the record is grid-only, station validation is pending and its own confidence is low. The NOAA 1991–2020 normals for the Cody station (USC00481840) give about 292 mm of precipitation and 114 cm of snowfall a year, and the station’s extremes come from the same normals table. Downslope winds at Cody are documented by Weather Service event pages, but how often chinooks break the winter here is not measured, and the rain shadow is the editor’s inference from terrain. The hardiness zone is read from the 2023 USDA map; soil pH, drainage, risk levels and scores are editorial estimates. Fire, flood and garden facts partly rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer; drought pressure.",
-   "outlook2100": "Grazing-land stress.",
+   "outlook2050": "EPA reports that most of Wyoming has warmed by about 0.5–1.7°C over the past century, faster than most of the contiguous states, and expects the state to have twice as many days above 38°C by 2050. Cody’s grid record already shows summer afternoons about 0.5°C warmer than the 1991–2020 average. No downscaled projection for Cody is used here.",
+   "outlook2100": "EPA expects less water to be available relative to demand: warmer air draws more water from soils and crops, rainless spells may lengthen, and the mountain snowpack that fills Buffalo Bill Reservoir has been declining since the 1950s. Wildfire is expected to grow in severity, frequency and extent.",
    "keyShifts": [
     {
-     "variable": "Drought",
-     "direction": "up"
+     "variable": "Days above 38°C",
+     "direction": "up",
+     "note": "EPA expects Wyoming to have twice as many by 2050."
+    },
+    {
+     "variable": "Mountain snowpack",
+     "direction": "down",
+     "note": "April snowpack has declined at most Wyoming monitoring sites since the 1950s (EPA)."
+    },
+    {
+     "variable": "Wildfire",
+     "direction": "up",
+     "note": "EPA expects more severe, frequent and extensive fires; about 1.4% of the state burned per decade since 1984."
+    },
+    {
+     "variable": "Irrigation demand",
+     "direction": "up",
+     "note": "EPA: rising temperatures increase evaporation, so irrigated farmland would need more water."
     }
    ],
-   "resilienceNote": "Dry climate buffer; water access is key."
-  }
- },
- "history": {
-  "why": "Cody sits on the east foot of the Absaroka Range, in the Bighorn Basin's rain shadow, so annual moisture is scant and sun is abundant. Chinook winds descending the Absarokas can erase snow in hours, which is why winter here is interrupted rather than continuous. Elevation near 1555 m cools the nights; the basin still warms in summer. The Shoshone River is the irrigated exception in a sage sea. Dry, windy, and bright is the mechanism — foehn plus shadow — not a Yellowstone climate copied downhill.",
-  "immersive": "A January chinook arrives as a wall of warm dust off the Absarokas and the packed snow on Sheridan Avenue turns to running water by supper. Sage on the benches looks silver in that wind; cottonwoods along the Shoshone roar. Summer is a different dryness: bright, irrigated lawns against basin tawny, with Yellowstone's mountains a blue rumor to the west. That interruption of winter is foehn physics, air forced down the range and heated by compression. People who hate wind will hate the gift. People who want sun in January will understand why Buffalo Bill sited a town here.",
-  "feel": "Cody feels like the Old West with a mountain wind at its back. Buffalo Bill's town sits on a high, dry sagebrush plain where the Shoshone River bursts out of a canyon in the Absaroka Range, about 80 km from the east gate of Yellowstone, under a sky that is huge and usually blue. At about 1,550 m, the air is thin and dry; summers are warm and bright with cool nights, and winters are cold but strangely interrupted, as chinook winds roar down from the mountains and melt the snow in a day.",
-  "seasons": {
-   "winter": "Cold, dry, and constantly interrupted — afternoons near 3°C, nights near −9°C, and light snow that rarely lasts, because a chinook roaring down off the Absarokas can lift the temperature 15°C in a few hours and turn the streets to slush by supper. Wind is the real winter weather, scouring the benches and stacking drifts against fences; between blows the sky over the basin is clear and very blue.",
-   "spring": "The wettest and most unsettled season — afternoons climbing from about 8°C in March to about 20°C by late May, with upslope storms that can still drop wet snow into May and soak the foothills green. The east gate to Yellowstone opens in early May, and on the warm days between storms the cottonwoods along the Shoshone leaf out almost overnight.",
-   "summer": "Dry heat and long light — afternoons near 28°C, nights cooling to about 11°C, low humidity, and short thunderstorms that blow in off the mountains with more wind and lightning than rain. The rodeo runs every night, the road to Yellowstone fills with traffic, and smoke from distant fires sometimes turns the evening sun copper.",
-   "autumn": "Golden and quickly cooling — September afternoons near 23°C fading to about 8°C by November, nights dropping below freezing by October, cottonwoods turning gold along the Shoshone River, and the first real snows in late October. Elk bugle in the high country, and hunting season fills the motels."
+   "resilienceNote": "Buffalo Bill Reservoir stores mountain runoff for the basin’s farms, which buffers dry years, but the reservoir has lost more than a quarter of its original capacity to silt, and its supply depends on a snowpack that EPA reports is shrinking."
   },
-  "travelerFit": "Visitors come for the east gate of Yellowstone, the nightly summer rodeo, the five museums of the Buffalo Bill Center of the West, and the wild drive up the Wapiti Valley through red-rock hoodoos.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Yellowstone Lake (≈80 km W, ≈800 m higher)",
-    "note": "Up on the park plateau, winter is far snowier and colder, the lake stays frozen into late spring, and summer nights can drop to near freezing."
+    "id": "wind-off-the-absarokas",
+    "title": "Wind off the Absarokas",
+    "paragraphs": [
+     "Cody’s weather often arrives from the west, over the Absaroka Range. In the interior of North America a chinook is a warm, dry föhn wind blowing down the eastern side of a range, and the Blackfoot name for it is the snow eater. A strong one can make snow about 30 cm deep almost vanish in a day, and can lift winter temperatures from below −20°C to 10–20°C for a few hours or days before they drop back.",
+     "The Weather Service’s Riverton office has documented the effect here. Over the Thanksgiving weekend of 2014, strong downslope winds produced gusts of about 130 km/h in the Cody area and 188 km/h at Clark, farther north, with record or near-record warmth. Its high-wind warnings single out the Cody Foothills, where one forecast called for gusts of about 105 km/h. How many times a winter a chinook reaches the town has not been counted, so treat the pattern as real but its frequency as unknown."
+    ]
    },
    {
-    "label": "Powell (≈35 km NE, basin floor)",
-    "note": "Out on the irrigated floor of the Bighorn Basin, the year brings only about two-thirds of Cody's precipitation, with fewer of the chinook gales that rake the foothills."
+    "id": "dry-basin-green-fields",
+    "title": "A dry basin made green by a dam",
+    "paragraphs": [
+     "The Bighorn Basin is semi-arid, ringed by the Absaroka, Pryor, Bighorn, Owl Creek and Bridger ranges, and state and federal planning reports put precipitation on its floor at roughly 150–250 mm a year. The grid estimate for Cody, on the higher western edge, is about 265 mm, with May the wettest month and the longest dry spell of an average year lasting 39 days. Sagebrush and grass cover the benches that are not watered.",
+     "Buffalo Bill wanted to turn that plain into farms, but his private canal schemes could not raise the money, and in 1904 the federal government took the scheme over as the Shoshone Project. Its dam in Shoshone Canyon, finished in 1910, now waters about 430 km² of the basin, where the chief crops are sugar beets, alfalfa, barley, oats, corn and beans. The river’s heavy silt load has cost the reservoir more than a quarter of its original capacity, and when it is drawn down, the exposed silt can blow as dust."
+    ]
+   },
+   {
+    "id": "fire-smoke-high-water",
+    "title": "Fire, smoke and high water",
+    "paragraphs": [
+     "Dry ground and wind make fire the main hazard. In July 2024 the Clearwater Fire on the Shoshone National Forest forced evacuations along the North Fork, including Wapiti campground and the Wapiti Ranger Station. EPA reports that about 1.4% of Wyoming has burned per decade since 1984 and expects fires to become more severe, frequent and extensive, with smoke that raises medical visits for breathing and heart problems.",
+     "Floods come mostly from snowmelt and ice upstream rather than in town, since the Shoshone runs in a canyon below Cody and Buffalo Bill Dam controls its flow. The June 2022 floods that hit the Yellowstone region kept some North Fork campgrounds west of town from fully reopening for about two months, and in January 2023 ice building up on the South Fork threatened homes and a bridge for the second time in four years."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Cody sits where the Shoshone River leaves the Absaroka Range for the Bighorn Basin, a semi-arid plain walled in by mountains. The grid estimate gives about 265 mm of precipitation a year, so sagebrush covers the unwatered benches and the farm fields depend on Buffalo Bill Dam. At an elevation of 1,544 m, summer nights cool to about 11°C after afternoons near 28°C. In winter, westerly air sometimes pours down the Absarokas as a dry, warming downslope wind, bringing gales and sudden thaws. How often that happens at Cody has not been measured, but the Weather Service has recorded gusts of about 130 km/h in the Cody area.",
   "history": [
-   "On 28 January 1912, a baby named Paul Jackson Pollock was born in a house in Cody. His family moved away before he was a year old, and he grew up to drip paint across canvases on the floor of a barn on Long Island and become the most famous American painter of his century. Cody did not exactly claim him at first — this was a town built on the paintings of cowboys and horses, not abstract splatter — but the Buffalo Bill Center of the West now owns one of his works, a western homecoming for a man who left as an infant.",
-   "The town owed its existence to an even more famous showman. In 1896 William F. Cody — Buffalo Bill, then touring the world with his Wild West show — joined a group of investors to buy water rights on the Shoshone River and lay out a town in the sagebrush at the foot of the Absaroka Range. The river was then called the Stinking Water, for the sulphur springs that boiled up along its banks, the same steaming ground that the trapper John Colter had stumbled through in 1807 and that skeptical easterners mocked as Colter's Hell. The Crow, whose name for themselves gave the Absarokas their name, had hunted here for generations. Cody had the river renamed, brought in the railroad in 1901, built the Irma Hotel for his daughter, and promoted the road up the valley to Yellowstone's east entrance as the most scenic route in America.",
-   "His canal company could not raise enough money to water the basin, so in 1904 he turned the rights over to the new federal Reclamation Service, which built the Shoshone Dam in the canyon west of town; when it was finished in 1910, it was among the tallest dams in the world. Cody died broke in Denver in 1917, and to Wyoming's lasting irritation he was buried on Lookout Mountain in Colorado rather than above his town. During the Second World War, some 14,000 Japanese Americans passed through the Heart Mountain camp on the irrigated land northeast of town — among them a boy named Norman Mineta, who met a Cody boy named Alan Simpson at a Scout jamboree there. Both grew up to serve in Congress, and remained friends for life."
+   "The Shoshone and the Crow, who call themselves Apsáalooke, lived in this country before settlers came; the Absaroka Range takes its name from a Hidatsa name for the Crow. Mummy Cave, on the North Fork of the Shoshone, holds evidence of about 9,000 years of occupation. John Colter passed through in the winter of 1807–1808 and described the hot springs at the canyon mouth, on what was then called the Stinkingwater River. The 1851 Fort Laramie Treaty set this area in Crow territory; the 1868 treaties put the Crow Reservation to the north and the Wind River Reservation, home of the Eastern Shoshone, to the south.",
+   "William F. Cody, Buffalo Bill, helped found the town that bears his name in 1896; his Shoshone Irrigation Company, through George T. Beck, laid it out. He owned the livery stable, blacksmith shop and newspaper, and built the Irma Hotel, named for his daughter, in 1902 to draw Yellowstone travelers. The Chicago, Burlington and Quincy Railroad finished its spur in 1901, the year Cody was incorporated, and the town became the seat of the new Park County in 1909. The irrigation schemes Buffalo Bill promoted were taken over by the federal Shoshone Project, authorized in 1904.",
+   "Oil and tourism followed water. In 1938 Glenn Nielsen and other investors bought the Park Refining Company, which by 1952 traded publicly as Husky Oil, headquartered in Cody. Jackson Pollock was born here on 28 January 1912. From 1942 to 1945 nearly 14,000 Japanese Americans were held at the Heart Mountain camp between Cody and Powell. Today the town of about 10,000 hosts 300,000–400,000 visitors a year, and health care, retail and schools are its largest employers."
   ],
-  "deepTitle": "Buffalo Bill's town",
+  "deepTitle": "Dam, camp, rodeo",
   "deep": [
-   "Buffalo Bill Cody was one of the most recognised people on earth at the turn of the twentieth century, a former scout and buffalo hunter who staged reenactments of the frontier for audiences that included Queen Victoria. His Wild West show, with Lakota performers, sharpshooters like Annie Oakley and mock stagecoach attacks, toured Europe for years. He poured much of the money into Wyoming ventures — the town, a hunting lodge called Pahaska Tepee near the park, ranches and mines — and lost most of it.",
-   "Shoshone Dam, renamed Buffalo Bill Dam in 1946, was built between 1905 and 1910 by crews working in a narrow granite canyon through brutal winters; the first contractor gave up partway through. At about 99 m high it was briefly the tallest concrete dam on earth, and its water turned the basin floor around Powell into farms of beans, barley and sugar beets. In the 1990s it was raised 7.6 m higher.",
-   "Heart Mountain held its incarcerated families in tarpaper barracks on a windswept bench, where winter temperatures fell far below freezing. In 1944 sixty-three young men from the camp refused to be drafted until their families' rights as citizens were restored; they were convicted in the largest mass trial in Wyoming history, and pardoned by President Truman in 1947. The camp's interpretive centre tells their story, and Mineta and Simpson helped build it.",
-   "Cody still calls itself the Rodeo Capital of the World and has held a rodeo every summer night since 1938, along with the big Cody Stampede around the Fourth of July since 1919. The Buffalo Bill Center of the West, grown from a memorial association founded in 1917 and a log-cabin museum of 1927, now holds five museums under one roof, including one devoted to the Plains Indians. On summer evenings a staged gunfight still breaks out in front of the Irma, and Buffalo Bill would surely approve of the ticket sales."
+   "Shoshone Dam, as Buffalo Bill Dam was called until 1946, was one of the first high concrete dams in the United States. Work began in 1905, but a June 1906 flood destroyed the diversion flume, the Reclamation Service suspended the first contractor, and little was done until 1907. New contractors took over in 1908, a threatened strike was broken, and the last concrete was poured in January 1910. Seven workers died. Originally 99 m high, it was the tallest dam in the world when it opened, and its crest was raised about 7.6 m between 1985 and 1993.",
+   "In 1942 the Army gave the camp’s chief engineer sixty days to put up Heart Mountain’s 650 barracks, and the first prisoners arrived that August from Los Angeles County, Santa Clara County, San Francisco and Washington’s Yakima County. At its peak the camp held 10,767 people, making it Wyoming’s third-largest town. In July 1944, in the largest mass trial in Wyoming history, 63 young men who had refused induction until their families’ rights were restored were convicted of draft evasion, while about 650 others served in the Army, two of them awarded the Medal of Honor after their deaths.",
+   "In 1943 a Cody Boy Scout named Alan Simpson went with his troop to a jamboree inside the camp’s fence and shared a pup tent with an incarcerated Scout named Norman Mineta. Both later served in Congress and stayed friends for life. The site became a National Historic Landmark in 2006, and the Heart Mountain Wyoming Foundation opened its interpretive center there in 2011.",
+   "Cody calls itself the Rodeo Capital of the World. The Cody Stampede dates from 1919, and in 1938 a former Wild West show performer, Carly Downing, started an evening rodeo first called the Pup Rodeo. The Buffalo Bill Center of the West grew from the memorial association founded after Buffalo Bill’s death in 1917 and a log-cabin museum opened in 1927; its Plains Indian Museum’s first curator was George Horse-Capture, an enrolled member of the A’aninin tribe."
   ]
  },
  "hero": {
   "file": "Cody.jpg",
-  "alt": "Cody, Wyoming, beside the Shoshone River canyon with snow-dusted mountains beyond"
+  "alt": "Cody, Wyoming, and its surroundings, photographed in 2005"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Cody elevation 1,544 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cody,_Wyoming",
+    "quote": "Elevation 5,066 ft (1,544 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cool semi-arid climate (BSk); sheet supports BSk: 264.5 mm with summer-weighted rain, mean near 8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cody,_Wyoming",
+    "quote": "Cody has a typical Western US cool semi-arid climate ( Köppen BSk )",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Western edge of the Bighorn Basin; canyon mouth between Rattlesnake and Cedar mountains; Heart Mountain north, Carter Mountain massif south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cody,_Wyoming",
+    "quote": "rising above Cody are Rattlesnake Mountain on the north side and Cedar Mountain on the south side",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Colter’s Hell hot springs and steam vents; Colter passed through in winter 1807–1808",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Colter%27s_Hell",
+    "quote": "passed through the region in the winter of 1807–1808",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 265 mm a year, May wettest; winter 3 °C / −9 °C; snow on the ground about 79 days; summer 28 °C / 11 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 264.5; May 54.8; winter meanHighC 3.1, meanLowC −9.2; snowpackDays 79.2; summer 27.8 / 11.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "About 80 km from Yellowstone’s east entrance",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r02/shoshone/recreation/cody",
+    "quote": "Cody is located about 50 miles from the East Entrance to Yellowstone National Park",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Downslope gusts over 130 km/h in the Cody area with record or near-record warmth (Nov 2014)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/riw/20141128_windandtemps",
+    "quote": "Strong downslope winds resulted in wind gusts over 80 mph in the Cody area today with a gust to 117 mph at Clark",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "High-wind warning: gusts to 65 mph (about 105 km/h) in the Cody Foothills",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/riw/HighWindWarningforCodyFoothills",
+    "quote": "Wind speeds of 40 mph with gusts to 65 mph are expected in the Cody Foothills",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Chinook called snow eater by the Blackfoot; 30 cm of snow can vanish in a day; −20 °C to 10–20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chinook_wind",
+    "quote": "A strong föhn wind can make snow one foot (30 cm) deep almost vanish in one day",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March 9 °C to May 19 °C; nights −4 °C to 5 °C; May about 55 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "March high 9.3, May high 18.5; March low −4.4, May low 4.5; May precip 54.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Cody station normals about 15 cm of snowfall in April",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cody,_Wyoming",
+    "quote": "Average snowfall inches (cm) ... Apr 5.9 (15)",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 28 °C, July 30 °C, nights 11 °C, July humidity 37%, about two days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 27.8, meanLowC 11.4; July high 30.1; July humidity 36.7; daysAbove35C 2.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September 23 °C to November 8 °C; nights 7 °C to −5 °C; autumn about 60 mm, more than twice winter’s 27 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep high 23.1, Nov high 7.9; Sep low 7.3, Nov low −4.7; autumn precip 60.2; winter 27",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "Frost-free about 143 days, frost on about 167 days, coldest night of an average year −26.5 °C, longest dry spell 39 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 143; frostDays 167.3; coldestNightOfAnAverageYearC −26.5; longestDrySpellDays 39",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "USDA zone 5a",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cody,_Wyoming",
+    "quote": "is in USDA plant hardiness zone 5a ( −20 to −15 °F; −29 to −26 °C )",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Driest year 1956 with about 91 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cody,_Wyoming",
+    "quote": "the driest 1956 with 3.58 inches (90.9 mm)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Record high 41 °C; record low −43 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cody,_Wyoming",
+    "quote": "Record high °F (°C) ... 106 (41) ... Record low ... −46 (−43)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "EPA: twice as many days above 38 °C (100 °F) by 2050",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wy.pdf",
+    "quote": "By 2050, Wyoming is likely to have twice as many days above 100°F as it has today.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "EPA: severity, frequency and extent of fires to increase; 1.4% burned per decade since 1984; smoke raises medical visits",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wy.pdf",
+    "quote": "Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires in Wyoming",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "EPA: most of the state warmed 1–3 °F (about 0.5–1.7 °C); snowpack declining since the 1950s; irrigated farmland would need more water",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wy.pdf",
+    "quote": "In the past century, most of the state has warmed by one to three degrees (F).",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Clearwater Fire, July 2024, evacuated Wapiti campground and Wapiti Ranger Station",
+    "verdict": "supported",
+    "sourceUrl": "https://www.wyomingpublicmedia.org/natural-resources-energy/2024-07-30/fires-force-evacuations-and-claim-two-homes-in-wyoming",
+    "quote": "evacuations of Elk Fork campground, Wapiti campground, the Wapiti Ranger Station, and Pagoda Summer Homes",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "June 2022 flood: North Fork campgrounds fully reopened about two months later",
+    "verdict": "supported",
+    "sourceUrl": "https://cowboystatedaily.com/2022/08/25/two-months-later-campgrounds-near-cody-fully-opened-after-june-flood/",
+    "quote": "campgrounds east of Yellowstone National Park have finally fully reopened after sustaining heavy damage during the historic flood event of June 13",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "January 2023 ice threatened South Fork bridge and homes, second time in four years",
+    "verdict": "supported",
+    "sourceUrl": "https://cowboystatedaily.com/2023/01/26/ice-build-up-threatens-to-flood-break-though-bridge-near-cody/",
+    "quote": "threatened by rising ice for the second time in four years",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "UW Extension seminar on crop production in alkaline soils held in Cody, February 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uwyo.edu/news/2024/01/uw-extension-offers-seminar-on-crop-production-in-alkaline-soils-feb-14-15.html",
+    "quote": "UW Extension offers seminar on crop production in alkaline soils Feb. 14-15, held in Cody",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Wyoming gardening hazards: short season, untimely frosts, winds, hail, poor soils, low humidity",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uwyo.edu/barnbackyard/resources/gardening.html",
+    "quote": "short growing season and varying temperatures along with untimely frosts, steady and high winds, hailstorms, poor soils, and low humidity",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "UW fruit pages on cherries and plums for Wyoming’s short season",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uwyo.edu/barnbackyard/resources/fruit.html",
+    "quote": "Plums can Weather Wyoming's Short Growing Season",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Sugar beets, barley and pinto beans Powell’s main cash crops",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Powell,_Wyoming",
+    "quote": "sugar beets, barley, and pinto beans being the most commonly grown cash crops",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Chief crops sugar beets, alfalfa, barley, oats, corn, beans; about 430 km² irrigated",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shoshone_Project",
+    "quote": "Chief crops in the Big Horn Basin are sugar beets , alfalfa , barley , oats , corn, and beans.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Powell 1,339 m, BWk, 6,419 (2020), Northwest College; about 35 km northeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Powell,_Wyoming",
+    "quote": "The population was 6,419 at the 2020 census . Powell is an All-America City and home to Northwest College",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Jackson winter highs −1 °C, 470 mm, 205 snow days; Lander 316 mm, nights −12 °C, 129 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jackson-wy winter meanHighC −1, precip 469.7, snowpackDays 204.9; lander precip 315.6, meanLowC −11.5, snowpackDays 129",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Cody 10,028 (2020), county seat, incorporated 1901, Yellowstone Regional Airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cody,_Wyoming",
+    "quote": "The population was 10,028 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Meeteetse 309 (2020); Greybull River; Otto Franc began Pitchfork Ranch around 1878",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Meeteetse,_Wyoming",
+    "quote": "As of the 2020 census , Meeteetse had a population of 309.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Wapiti unincorporated, on the North Fork in Shoshone National Forest, location of the ranger station",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wapiti,_Wyoming",
+    "quote": "situated along the North Fork of the Shoshone River in Shoshone National Forest",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Wapiti Ranger Station built 1903, oldest in the Forest Service",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wapiti_Ranger_Station",
+    "quote": "The station, the oldest in the United States Forest Service , has been used continuously since it was built in 1903.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Buffalo Bill Center of the West: five museums, research library, Smithsonian Affiliate since 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Buffalo_Bill_Center_of_the_West",
+    "quote": "Since 2008, the center has been part of the Smithsonian Affiliates program",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Cody Nite Rodeo begun 1938 as the Pup Rodeo by Carly Downing; Stampede from 1919",
+    "verdict": "supported",
+    "sourceUrl": "https://codystampederodeo.com/p/about/214",
+    "quote": "Carly Downing, a former Wild West show performer, founded the Cody Nite Rodeo, originally called the Pup Rodeo",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Buffalo Bill Dam finished 1910; visitor center at north end of crest; Buffalo Bill State Park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Buffalo_Bill_Dam",
+    "quote": "The project also included a visitor center, located at the north end of the dam's crest.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Old Trail Town: more than 25 historic western buildings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cody,_Wyoming",
+    "quote": "Old Trail Town is a restoration of more than 25 historic Western buildings and artifacts.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Colter’s Hell cones up to 9 m high, just north of US 14/16/20 on the west side of Cody",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Colter%27s_Hell",
+    "quote": "Colter's Hell is just to the north of US 14 - 16 - 20 on the west side of Cody.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Heart Mountain Interpretive Center opened 2011, run by the Heart Mountain Wyoming Foundation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Heart_Mountain_Relocation_Center",
+    "quote": "The Foundation runs the Heart Mountain Interpretive Center , opened in 2011",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "300,000–400,000 visitors to a town of about 10,000; relies on J-1 visas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cody,_Wyoming",
+    "quote": "the 300,000 to 400,000 people who visit the town of only around 10,000 residents",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Commercial flights to Cody all year; no train service; nearest depots southeast Idaho, Salt Lake City, northern Montana",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yell/planyourvisit/directions.htm",
+    "quote": "The nearest train depots are in southeast Idaho, Salt Lake City, Utah and northern Montana.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Shoshone and Crow lived here; 1851 Fort Laramie Treaty Crow territory; 1868 reservations north and south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cody,_Wyoming",
+    "quote": "The 1851 Fort Laramie Treaty set this area in Crow territory.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Absaroka named from the Hidatsa name for the Crow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Absaroka_Range",
+    "quote": "The name is derived from the Hidatsa name for the Crow people",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Crow call themselves Apsáalooke",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crow_people",
+    "quote": "Crow Tribe of Montana Apsáalooke",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Mummy Cave on the North Fork: 9,000 years of occupation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shoshone_River",
+    "quote": "Mummy Cave , an alcove eroded into a cliff face by the North Fork of the Shoshone that has yielded evidence of 9000 years of occupation",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Founded 1896; laid out through George T. Beck; livery, blacksmith, newspaper; Irma Hotel 1902; CB&Q spur and incorporation 1901; county seat 1909",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cody,_Wyoming",
+    "quote": "His Shoshone Irrigation Company, through George T. Beck , laid out the town.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Park Refining bought 1938 by Glenn Nielsen; Husky Oil headquartered in Cody by 1952; largest employers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cody,_Wyoming",
+    "quote": "By 1952 it was publicly traded as Husky Oil Company headquartered in Cody.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Jackson Pollock born in Cody on 28 January 1912",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jackson_Pollock",
+    "quote": "Paul Jackson Pollock was born in Cody, Wyoming , on January 28, 1912",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Heart Mountain held 13,997 Japanese Americans, 1942–1945",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Heart_Mountain_Relocation_Center",
+    "quote": "The camp would hold a total of 13,997 Japanese Americans over the next three years",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Shoshone Dam until 1946; finished 1910; 99 m, tallest in the world",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shoshone_Project",
+    "quote": "Buffalo Bill Dam (known as Shoshone Dam until 1946) was completed in 1910",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "1906 flood destroyed flume; contractor suspended; new contractors 1908; strike broken; final concrete January 1910; seven killed; raised 7.6 m 1985–1993",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Buffalo_Bill_Dam",
+    "quote": "Final concrete was poured in January 1910, with a final cost of $1.4 million. Seven construction workers were killed on the project.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Reservoir lost more than a quarter of capacity to silt; exposed silt blows as dust",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Buffalo_Bill_Dam",
+    "quote": "the material deposited at the head of the reservoir continued to blow when the reservoir was drawn down",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Bighorn Basin bounded by Absaroka, Pryor, Bighorn, Owl Creek and Bridger ranges",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bighorn_Basin",
+    "quote": "bounded by the Absaroka Range on the west, the Pryor Mountains on the north, the Bighorn Mountains on the east",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Basin floor precipitation roughly 150–250 mm a year (state and federal reports)",
+    "verdict": "supported",
+    "sourceUrl": "https://waterplan.state.wy.us/plan/bighorn/2003/finalrept/final_report-text.html",
+    "quote": "Annual precipitation runs from 6 to 8 inches in the basin interiors",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Sixty days; 650 barracks; first arrivals from LA, Santa Clara, San Francisco, Yakima; peak 10,767; 63 convicted; about 650 served",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Heart_Mountain_Relocation_Center",
+    "quote": "with a peak population of 10,767, making it the third-largest \"town\" in Wyoming",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "National Historic Landmark 2006",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Heart_Mountain_Relocation_Center",
+    "quote": "Designated NHL September 20, 2006",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Simpson and Mineta shared a pup tent at a 1943 jamboree inside the camp",
+    "verdict": "supported",
+    "sourceUrl": "https://www.heartmountain.org/mineta-simpson-institute-at-heart-mountain/",
+    "quote": "Once at the camp, Simpson and Mineta were paired up to share a pup tent.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Memorial association 1917; log-cabin museum 1927; first curator George Horse-Capture, A’aninin",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Buffalo_Bill_Center_of_the_West",
+    "quote": "The first curator was George Horse-Capture , an enrolled member of the A'aninin tribe.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Cody calls itself the Rodeo Capital of the World",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cody,_Wyoming",
+    "quote": "Cody calls itself the \"Rodeo Capital of the World\"",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons File:Cody.jpg depicts Cody, Wyoming, 1 December 2005; GFDL / CC BY-SA 3.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cody.jpg",
+    "quote": "English: The city of Cody, Wyoming , USA ... Date 1 December 2005",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort",
+    "was": "about 80 km by road from",
+    "now": "about 80 km from",
+    "why": "The Forest Service gives about 50 miles from the East Entrance without saying it is a road distance."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "past old hot-spring cones and steam vents that a fur trapper described in 1807",
+    "now": "past the hot springs, steam vents and old spring cones of Colter’s Hell, named for John Colter, who passed through in the winter of 1807–1808",
+    "why": "Colter was a former member of the Lewis and Clark Expedition who passed through in the winter of 1807–1808 (Wikipedia, Colter’s Hell)."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "has logged gusts of about 130 km/h",
+    "now": "has logged gusts of over 130 km/h",
+    "why": "NWS Riverton: gusts over 80 mph in the Cody area."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "gusts of about 130 km/h",
+    "now": "gusts of over 130 km/h",
+    "why": "NWS Riverton: gusts over 80 mph in the Cody area."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "June 2022 floodwaters closed North Fork campgrounds for about two months",
+    "now": "after the June 2022 floods some North Fork campgrounds did not fully reopen for about two months",
+    "why": "Campgrounds reopened in stages (parts of Wapiti and Clearwater reopened in late June); full reopening came in late August."
+   },
+   {
+    "field": "place.thingsToDo[Buffalo Bill Dam].note",
+    "was": "the arch dam",
+    "now": "the arch-gravity dam",
+    "why": "Wikipedia describes it as a concrete arch-gravity dam."
+   },
+   {
+    "field": "place.thingsToDo[Drive the North Fork].note",
+    "was": "about 80 km by road to the park",
+    "now": "about 80 km to the park",
+    "why": "No agency road distance was found; the Forest Service gives about 50 miles from Cody to the East Entrance."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "a little more than winter’s total",
+    "now": "more than twice winter’s total",
+    "why": "Datasheet: autumn 60.2 mm against winter 27 mm."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "about 80 km by road up the North Fork",
+    "now": "about 80 km up the North Fork",
+    "why": "No agency road distance found; Forest Service figure is about 50 miles."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "and its floor receives only about 150–250 mm of rain a year",
+    "now": "and state and federal planning reports put precipitation on its floor at roughly 150–250 mm a year",
+    "why": "The Bighorn Basin Wikipedia page does not state a figure; the Wyoming State Water Plan (6–8 in, about 150–200 mm, in the interior) and BLM (under 10 in, about 250 mm) were read only as search results, so the figure is attributed."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "and in 1904 the rights passed to the federal Shoshone Project",
+    "now": "and in 1904 the federal government took the scheme over as the Shoshone Project",
+    "why": "Wikipedia: the federal Shoshone Project was authorized in 1904 based on the 1899 Cody–Salsbury permit."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "closed North Fork campgrounds west of town for about two months",
+    "now": "kept some North Fork campgrounds west of town from fully reopening for about two months",
+    "why": "Campgrounds reopened in stages; Cowboy State Daily reported them fully reopened in late August 2022."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "The irrigation schemes Buffalo Bill promoted passed to the federal Shoshone Project in 1904.",
+    "now": "The irrigation schemes Buffalo Bill promoted were taken over by the federal Shoshone Project, authorized in 1904.",
+    "why": "Wikipedia (Shoshone Project): authorized in 1904 by the Secretary of the Interior on the basis of the Cody–Salsbury permit."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "Heart Mountain’s 650 barracks went up in about sixty days in 1942",
+    "now": "In 1942 the Army gave the camp’s chief engineer sixty days to put up Heart Mountain’s 650 barracks",
+    "why": "Wikipedia says the engineer was given sixty days; it does not say the barracks were finished in that time."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "two of them winning the Medal of Honor",
+    "now": "two of them awarded the Medal of Honor after their deaths",
+    "why": "Joe Hayashi and James K. Okubo received it posthumously."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "The site became a National Historic Landmark in 2007",
+    "now": "The site became a National Historic Landmark in 2006",
+    "why": "Wikipedia infobox: Designated NHL September 20, 2006."
+   }
+  ],
+  "removed": []
  }
 }

@@ -26720,8 +26720,8 @@
     },
     {
       "placeId": "cody-wy",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "cody-wy-src-daymet-v4r1",
@@ -26729,7 +26729,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=44.5263 lon=-109.0565 placeId=cody-wy",
@@ -26742,7 +26742,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for cody-wy",
@@ -26754,7 +26754,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Cody (Chinook Foothills) · Wyoming · 44.5263,-109.0565",
           "geography": "municipality"
         },
@@ -26764,7 +26764,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 44.5263,-109.0565",
           "geography": "point"
         },
@@ -26774,36 +26774,319 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Wyoming National Risk Index context for cody-wy",
           "geography": "county"
         },
         {
           "id": "cody-wy-src-cite-0",
-          "title": "NOAA — Cody WY",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record, grid-only)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
           "id": "cody-wy-src-cite-1",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Cody, WY (USC00481840), annual normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00481840&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Annual precipitation 11.51 in (about 292 mm); annual snowfall 45.0 in (about 114 cm).",
           "geography": "region"
         },
         {
-          "id": "cody-wy-src-lived-0",
-          "title": "U.S. Census Bureau — QuickFacts search for Cody",
-          "publisher": "Lived indicator source",
-          "url": "https://www.census.gov/quickfacts/",
+          "id": "cody-wy-src-cite-2",
+          "title": "Wikipedia — Cody, Wyoming (history, geography, NOAA climate table, economy)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cody,_Wyoming",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Wyoming",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/WY300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Cody area shaded zone 5a.",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-4",
+          "title": "US EPA — What Climate Change Means for Wyoming (EPA 430-F-16-052, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wy.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-5",
+          "title": "NWS Riverton — Black Friday 2014: peak wind gusts and record temperatures",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/riw/20141128_windandtemps",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Downslope gusts over 80 mph (about 130 km/h) in the Cody area and 117 mph (about 188 km/h) at Clark.",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-6",
+          "title": "NWS Riverton — High Wind Warning for the Cody Foothills",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/riw/HighWindWarningforCodyFoothills",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Gusts to 65 mph (about 105 km/h) expected in the Cody Foothills, 75 mph (about 120 km/h) near the Chief Joseph Highway.",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-7",
+          "title": "Wikipedia — Buffalo Bill Dam",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Bill_Dam",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-8",
+          "title": "Wikipedia — Shoshone Project",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Shoshone_Project",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-9",
+          "title": "Wikipedia — Heart Mountain Relocation Center",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Heart_Mountain_Relocation_Center",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-10",
+          "title": "Wikipedia — Bighorn Basin",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bighorn_Basin",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-11",
+          "title": "Wikipedia — Chinook wind",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chinook_wind",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-12",
+          "title": "USDA Forest Service — Shoshone National Forest, Cody",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r02/shoshone/recreation/cody",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-13",
+          "title": "Wikipedia — Colter’s Hell",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Colter%27s_Hell",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-14",
+          "title": "Wikipedia — Powell, Wyoming",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Powell,_Wyoming",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-15",
+          "title": "Wikipedia — Meeteetse, Wyoming",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Meeteetse,_Wyoming",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-16",
+          "title": "Wikipedia — Wapiti, Wyoming",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wapiti,_Wyoming",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-17",
+          "title": "Wikipedia — Wapiti Ranger Station",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wapiti_Ranger_Station",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-18",
+          "title": "Wikipedia — Buffalo Bill Center of the West",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Bill_Center_of_the_West",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-19",
+          "title": "Wikipedia — Shoshone River",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Shoshone_River",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-20",
+          "title": "Wikipedia — Absaroka Range",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Absaroka_Range",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-21",
+          "title": "Wikipedia — Crow people",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Crow_people",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-22",
+          "title": "Wikipedia — Jackson Pollock",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Jackson_Pollock",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-23",
+          "title": "National Park Service — Yellowstone directions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/yell/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-24",
+          "title": "Wikimedia Commons — File:Cody.jpg",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Cody.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-25",
+          "title": "Wyoming Public Media — Fires force evacuations (30 July 2024)",
+          "publisher": "OTHER",
+          "url": "https://www.wyomingpublicmedia.org/natural-resources-energy/2024-07-30/fires-force-evacuations-and-claim-two-homes-in-wyoming",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-26",
+          "title": "Cowboy State Daily — Campgrounds near Cody reopened after June flood (25 August 2022)",
+          "publisher": "OTHER",
+          "url": "https://cowboystatedaily.com/2022/08/25/two-months-later-campgrounds-near-cody-fully-opened-after-june-flood/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-27",
+          "title": "Cowboy State Daily — Ice build-up threatens bridge near Cody (26 January 2023)",
+          "publisher": "OTHER",
+          "url": "https://cowboystatedaily.com/2023/01/26/ice-build-up-threatens-to-flood-break-though-bridge-near-cody/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-28",
+          "title": "University of Wyoming — Seminar on crop production in alkaline soils (2024)",
+          "publisher": "OTHER",
+          "url": "https://www.uwyo.edu/news/2024/01/uw-extension-offers-seminar-on-crop-production-in-alkaline-soils-feb-14-15.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-29",
+          "title": "University of Wyoming Extension — Barnyards & Backyards gardening resources",
+          "publisher": "OTHER",
+          "url": "https://www.uwyo.edu/barnbackyard/resources/gardening.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-30",
+          "title": "University of Wyoming Extension — Barnyards & Backyards fruit resources",
+          "publisher": "OTHER",
+          "url": "https://www.uwyo.edu/barnbackyard/resources/fruit.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-31",
+          "title": "Cody Stampede Rodeo — History of Cody and Rodeo",
+          "publisher": "OTHER",
+          "url": "https://codystampederodeo.com/p/about/214",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-32",
+          "title": "Heart Mountain Wyoming Foundation — Mineta-Simpson Institute",
+          "publisher": "OTHER",
+          "url": "https://www.heartmountain.org/mineta-simpson-institute-at-heart-mountain/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cody-wy-src-cite-33",
+          "title": "Wyoming State Water Plan — Bighorn/Wind River Basin final report (2003)",
+          "publisher": "OTHER",
+          "url": "https://waterplan.state.wy.us/plan/bighorn/2003/finalrept/final_report-text.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -26822,7 +27105,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -26837,7 +27120,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -26856,7 +27139,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -26869,7 +27152,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -26885,7 +27168,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "cody-wy-claim-risks",
@@ -26905,7 +27188,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "cody-wy-claim-lived",
@@ -26915,12 +27198,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "cody-wy-src-gnis-or-census",
-            "cody-wy-src-lived-0"
+            "cody-wy-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -26938,7 +27220,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -26948,12 +27230,11 @@
           ],
           "sourceIds": [
             "cody-wy-src-gnis-or-census",
-            "cody-wy-src-daymet-v4r1",
-            "cody-wy-src-lived-0"
+            "cody-wy-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -26963,12 +27244,11 @@
           ],
           "sourceIds": [
             "cody-wy-src-gnis-or-census",
-            "cody-wy-src-daymet-v4r1",
-            "cody-wy-src-lived-0"
+            "cody-wy-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -26978,12 +27258,11 @@
           ],
           "sourceIds": [
             "cody-wy-src-gnis-or-census",
-            "cody-wy-src-daymet-v4r1",
-            "cody-wy-src-lived-0"
+            "cody-wy-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -26993,12 +27272,11 @@
           ],
           "sourceIds": [
             "cody-wy-src-gnis-or-census",
-            "cody-wy-src-daymet-v4r1",
-            "cody-wy-src-lived-0"
+            "cody-wy-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -27008,12 +27286,11 @@
           ],
           "sourceIds": [
             "cody-wy-src-gnis-or-census",
-            "cody-wy-src-daymet-v4r1",
-            "cody-wy-src-lived-0"
+            "cody-wy-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -27023,12 +27300,11 @@
           ],
           "sourceIds": [
             "cody-wy-src-gnis-or-census",
-            "cody-wy-src-daymet-v4r1",
-            "cody-wy-src-lived-0"
+            "cody-wy-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -27038,12 +27314,11 @@
           ],
           "sourceIds": [
             "cody-wy-src-gnis-or-census",
-            "cody-wy-src-daymet-v4r1",
-            "cody-wy-src-lived-0"
+            "cody-wy-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -27053,12 +27328,11 @@
           ],
           "sourceIds": [
             "cody-wy-src-gnis-or-census",
-            "cody-wy-src-daymet-v4r1",
-            "cody-wy-src-lived-0"
+            "cody-wy-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -27068,12 +27342,11 @@
           ],
           "sourceIds": [
             "cody-wy-src-gnis-or-census",
-            "cody-wy-src-daymet-v4r1",
-            "cody-wy-src-lived-0"
+            "cody-wy-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -27083,12 +27356,11 @@
           ],
           "sourceIds": [
             "cody-wy-src-gnis-or-census",
-            "cody-wy-src-daymet-v4r1",
-            "cody-wy-src-lived-0"
+            "cody-wy-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -27098,12 +27370,11 @@
           ],
           "sourceIds": [
             "cody-wy-src-gnis-or-census",
-            "cody-wy-src-daymet-v4r1",
-            "cody-wy-src-lived-0"
+            "cody-wy-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -27113,12 +27384,11 @@
           ],
           "sourceIds": [
             "cody-wy-src-gnis-or-census",
-            "cody-wy-src-daymet-v4r1",
-            "cody-wy-src-lived-0"
+            "cody-wy-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -27128,13 +27398,51 @@
           ],
           "sourceIds": [
             "cody-wy-src-gnis-or-census",
-            "cody-wy-src-daymet-v4r1",
-            "cody-wy-src-lived-0"
+            "cody-wy-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cody-wy-claim-deep-wind-off-the-absarokas",
+          "fieldPaths": [
+            "deepSections.wind-off-the-absarokas"
+          ],
+          "sourceIds": [
+            "cody-wy-src-gnis-or-census",
+            "cody-wy-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "cody-wy-claim-deep-dry-basin-green-fields",
+          "fieldPaths": [
+            "deepSections.dry-basin-green-fields"
+          ],
+          "sourceIds": [
+            "cody-wy-src-gnis-or-census",
+            "cody-wy-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "cody-wy-claim-deep-fire-smoke-high-water",
+          "fieldPaths": [
+            "deepSections.fire-smoke-high-water"
+          ],
+          "sourceIds": [
+            "cody-wy-src-gnis-or-census",
+            "cody-wy-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -28518,8 +28826,8 @@
     },
     {
       "placeId": "crested-butte-co",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "crested-butte-co-src-daymet-v4r1",
@@ -28527,7 +28835,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=38.8697 lon=-106.9878 placeId=crested-butte-co",
@@ -28540,7 +28848,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for crested-butte-co",
@@ -28552,7 +28860,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Crested Butte · Colorado · 38.8697,-106.9878",
           "geography": "municipality"
         },
@@ -28562,7 +28870,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 38.8697,-106.9878",
           "geography": "point"
         },
@@ -28572,45 +28880,343 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Colorado National Risk Index context for crested-butte-co",
           "geography": "county"
         },
         {
           "id": "crested-butte-co-src-cite-0",
-          "title": "NOAA — Crested Butte 3W coop",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USC00051959, Crested Butte (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Town station 1 km away, 35 overlapping years; station nights run 3–6 °C colder than the grid.",
           "geography": "region"
         },
         {
           "id": "crested-butte-co-src-cite-1",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Crested Butte (USC00051959)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00051959&format=csv",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Snowfall normal 203.0 in (about 516 cm); precipitation 23.76 in (about 605 mm); snow depth of 1 in (2.5 cm) or more on about 164 days.",
           "geography": "region"
         },
         {
-          "id": "crested-butte-co-src-lived-0",
-          "title": "Town of Crested Butte — housing",
-          "publisher": "Lived indicator source",
-          "url": "https://www.crestedbutte-co.gov/170/Housing",
+          "id": "crested-butte-co-src-cite-2",
+          "title": "Wikipedia — Crested Butte, Colorado (history, 2020 census, GNIS elevation, station climate table)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "GNIS elevation 8,924 ft (2,720 m); January mean minimum −21.4 °C; record low −44 °C; record high 33 °C.",
+          "geography": "region"
         },
         {
-          "id": "crested-butte-co-src-lived-1",
-          "title": "Gunnison Valley Health",
-          "publisher": "Lived indicator source",
-          "url": "https://www.gunnisonvalleyhealth.org/",
+          "id": "crested-butte-co-src-cite-3",
+          "title": "Wikipedia — Gunnison, Colorado (1991–2020 station climate table)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "January mean minimum −21.3 °C; precipitation about 269 mm and snowfall about 115 cm a year.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-4",
+          "title": "EPA — What Climate Change Means for Colorado (EPA 430-F-16-008, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-5",
+          "title": "Wikipedia — Rocky Mountain Biological Laboratory",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Rocky_Mountain_Biological_Laboratory",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-6",
+          "title": "Wikipedia — Gothic, Colorado",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Gothic,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-7",
+          "title": "Wikipedia — Crested Butte Mountain Resort",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Summit 12,162 ft (3,707 m); vertical 3,055 ft (931 m).",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-8",
+          "title": "Wikipedia — Mount Crested Butte, Colorado",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Crested_Butte,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-9",
+          "title": "Wikipedia — Gunnison Valley Health",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Gunnison_Valley_Health",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-10",
+          "title": "Wikipedia — Kebler Pass",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kebler_Pass",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Pass elevation 10,007 ft (3,050 m).",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-11",
+          "title": "Wikimedia Commons — File:Crested Butte.jpg (CC0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Crested_Butte.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-12",
+          "title": "Town of Crested Butte — Floodplain information",
+          "publisher": "OTHER",
+          "url": "https://townofcrestedbutte.colorado.gov/floodplain-information",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-13",
+          "title": "Town of Crested Butte — Wildfire Ready Action Plan",
+          "publisher": "OTHER",
+          "url": "https://townofcrestedbutte.colorado.gov/wildfire-ready-action-plan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-14",
+          "title": "Crested Butte News — CO wildfires bring smoke and its negative impacts to area (August 2020)",
+          "publisher": "OTHER",
+          "url": "https://crestedbuttenews.com/2020/08/co-wildfires-bring-smoke-and-its-negative-impacts-to-area/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-15",
+          "title": "Colorado Sun — Backcountry skier killed in avalanche near Crested Butte (February 2024)",
+          "publisher": "OTHER",
+          "url": "https://coloradosun.com/2024/02/11/backcountry-skier-killed-avalanche-crested-butte/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-16",
+          "title": "Colorado Public Radio — Crested Butte celebrates permanent protections for its Red Lady (October 2024)",
+          "publisher": "OTHER",
+          "url": "https://cpr.org/2024/10/08/crested-butte-celebrates-permanent-protections-for-its-red-lady-a-victory-47-years-in-the-making",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-17",
+          "title": "ScienceDaily — summary of Inouye (2008), Ecology, on frost damage to Rocky Mountain wildflowers",
+          "publisher": "ACADEMIC",
+          "url": "https://www.sciencedaily.com/releases/2008/03/080305105157.htm",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result: 36.1% of buds frosted in 1992–1998, 73.9% in 1999–2006.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-18",
+          "title": "USDA NRCS — Official Series Description, Gateview series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GATEVIEW.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result; type location 2 miles (about 3 km) south of Crested Butte.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-19",
+          "title": "Plantmaps — Crested Butte climate data (USDA 2023 zone 4a)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/colorado/crested-butte/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result; agrees with the grid’s coldest night of an average year (−32.2 °C).",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-20",
+          "title": "Colorado State University Extension — Vegetable gardening in the mountains",
+          "publisher": "OTHER",
+          "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-21",
+          "title": "Colorado Encyclopedia — Jokerville Mine Explosion",
+          "publisher": "OTHER",
+          "url": "https://encyclopediastg.exemplifi.io/article/jokerville-mine-explosion",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result: methane blamed; mine closed about a year; new entrance about half a mile (800 m) west.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-22",
+          "title": "Crested Butte News — Jokerville memorial (“These are guys who built America”)",
+          "publisher": "OTHER",
+          "url": "https://crestedbuttenews.com/?p=20547",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result: 59 killed; worst at the time, now third deadliest in Colorado.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-23",
+          "title": "The Columbian (Colorado Springs Gazette) — Crested Butte got its start in mining (February 2024)",
+          "publisher": "OTHER",
+          "url": "https://columbian.com/news/2024/feb/10/outdoor-recreation-mecca-crested-butte-colo-got-its-start-in-mining",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result: CF&I Big Mine closed in 1952, ending the coal era.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-24",
+          "title": "drgw.net — Crested Butte Branch history",
+          "publisher": "OTHER",
+          "url": "https://drgw.net/info/CrestedButteBranch",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result: built 1881 to tap the coal fields; track pulled up in 1955 (a state register entry gives 1954 for abandonment).",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-25",
+          "title": "NRHP — Town of Crested Butte (NRIS 74002279), listed 29 May 1974",
+          "publisher": "OTHER",
+          "url": "https://historypointer.com/nris/resource/74002279",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result; the 2002 boundary increase and decrease is NRIS 01000738.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-26",
+          "title": "Freehub — 40 Pearls Later",
+          "publisher": "OTHER",
+          "url": "https://freehub.com/articles/40-pearls-later",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result: 15 started in 1976 and all but seven dropped out before base camp; Marin riders came in 1978.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-27",
+          "title": "Crested Butte Land Trust — Saving Red Lady",
+          "publisher": "OTHER",
+          "url": "https://cblandtrust.org/saving-red-lady/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result: land exchange, easement and mineral extinguishment completed 29 August 2024.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-28",
+          "title": "Colorado Sun — Crested Butte’s Red Lady mine fight (July 2024)",
+          "publisher": "OTHER",
+          "url": "https://coloradosun.com/2024/07/12/crested-butte-red-lady-mine-fight-2/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result: the company keeps the parcels with the Keystone Mine water treatment plant; state, county and town keep safeguarding the water.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-29",
+          "title": "Colorado Avalanche Information Center — Statistics and reporting",
+          "publisher": "OTHER",
+          "url": "https://avalanche.state.co.us/accidents/statistics-and-reporting",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result: Colorado leads U.S. states in avalanche deaths since 1950–51.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-30",
+          "title": "InciWeb — Lowline Fire smoke outlook, 6 August 2023",
+          "publisher": "OTHER",
+          "url": "https://inciweb.wildfire.gov/incident-publication/cogmf-lowline-fire/smoke-outlook-august-6-2023",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-31",
+          "title": "CSU Extension, Gilpin County — Vegetables that grow well over 7,000 ft",
+          "publisher": "OTHER",
+          "url": "https://gilpin.extension.colostate.edu/programs/mtn-hort/vegetables-over-7000/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result: direct sow around late May; potatoes, green beans and some squash under floating row covers.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-32",
+          "title": "Crested Butte Mountain Heritage Museum — The Evolution of 331 Elk Ave",
+          "publisher": "OTHER",
+          "url": "https://crestedbuttemuseum.com/?p=15873",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "crested-butte-co-src-cite-33",
+          "title": "Uncover Colorado — Kebler Pass aspen grove",
+          "publisher": "OTHER",
+          "url": "https://www.uncovercolorado.com/kebler-pass-aspen-grove",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result: peak colour usually late September into early October.",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -28629,7 +29235,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -28644,7 +29250,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -28663,7 +29269,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -28676,7 +29282,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -28692,7 +29298,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "crested-butte-co-claim-risks",
@@ -28712,7 +29318,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "crested-butte-co-claim-lived",
@@ -28722,13 +29328,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "crested-butte-co-src-gnis-or-census",
-            "crested-butte-co-src-lived-0",
-            "crested-butte-co-src-lived-1"
+            "crested-butte-co-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -28746,7 +29350,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -28756,13 +29360,11 @@
           ],
           "sourceIds": [
             "crested-butte-co-src-gnis-or-census",
-            "crested-butte-co-src-daymet-v4r1",
-            "crested-butte-co-src-lived-0",
-            "crested-butte-co-src-lived-1"
+            "crested-butte-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -28772,13 +29374,11 @@
           ],
           "sourceIds": [
             "crested-butte-co-src-gnis-or-census",
-            "crested-butte-co-src-daymet-v4r1",
-            "crested-butte-co-src-lived-0",
-            "crested-butte-co-src-lived-1"
+            "crested-butte-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -28788,13 +29388,11 @@
           ],
           "sourceIds": [
             "crested-butte-co-src-gnis-or-census",
-            "crested-butte-co-src-daymet-v4r1",
-            "crested-butte-co-src-lived-0",
-            "crested-butte-co-src-lived-1"
+            "crested-butte-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -28804,13 +29402,11 @@
           ],
           "sourceIds": [
             "crested-butte-co-src-gnis-or-census",
-            "crested-butte-co-src-daymet-v4r1",
-            "crested-butte-co-src-lived-0",
-            "crested-butte-co-src-lived-1"
+            "crested-butte-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -28820,13 +29416,11 @@
           ],
           "sourceIds": [
             "crested-butte-co-src-gnis-or-census",
-            "crested-butte-co-src-daymet-v4r1",
-            "crested-butte-co-src-lived-0",
-            "crested-butte-co-src-lived-1"
+            "crested-butte-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -28836,13 +29430,11 @@
           ],
           "sourceIds": [
             "crested-butte-co-src-gnis-or-census",
-            "crested-butte-co-src-daymet-v4r1",
-            "crested-butte-co-src-lived-0",
-            "crested-butte-co-src-lived-1"
+            "crested-butte-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -28852,13 +29444,11 @@
           ],
           "sourceIds": [
             "crested-butte-co-src-gnis-or-census",
-            "crested-butte-co-src-daymet-v4r1",
-            "crested-butte-co-src-lived-0",
-            "crested-butte-co-src-lived-1"
+            "crested-butte-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -28868,13 +29458,11 @@
           ],
           "sourceIds": [
             "crested-butte-co-src-gnis-or-census",
-            "crested-butte-co-src-daymet-v4r1",
-            "crested-butte-co-src-lived-0",
-            "crested-butte-co-src-lived-1"
+            "crested-butte-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -28884,13 +29472,11 @@
           ],
           "sourceIds": [
             "crested-butte-co-src-gnis-or-census",
-            "crested-butte-co-src-daymet-v4r1",
-            "crested-butte-co-src-lived-0",
-            "crested-butte-co-src-lived-1"
+            "crested-butte-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -28900,13 +29486,11 @@
           ],
           "sourceIds": [
             "crested-butte-co-src-gnis-or-census",
-            "crested-butte-co-src-daymet-v4r1",
-            "crested-butte-co-src-lived-0",
-            "crested-butte-co-src-lived-1"
+            "crested-butte-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -28916,13 +29500,11 @@
           ],
           "sourceIds": [
             "crested-butte-co-src-gnis-or-census",
-            "crested-butte-co-src-daymet-v4r1",
-            "crested-butte-co-src-lived-0",
-            "crested-butte-co-src-lived-1"
+            "crested-butte-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -28932,13 +29514,11 @@
           ],
           "sourceIds": [
             "crested-butte-co-src-gnis-or-census",
-            "crested-butte-co-src-daymet-v4r1",
-            "crested-butte-co-src-lived-0",
-            "crested-butte-co-src-lived-1"
+            "crested-butte-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -28948,14 +29528,51 @@
           ],
           "sourceIds": [
             "crested-butte-co-src-gnis-or-census",
-            "crested-butte-co-src-daymet-v4r1",
-            "crested-butte-co-src-lived-0",
-            "crested-butte-co-src-lived-1"
+            "crested-butte-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "crested-butte-co-claim-deep-high-town-holds-the-cold",
+          "fieldPaths": [
+            "deepSections.high-town-holds-the-cold"
+          ],
+          "sourceIds": [
+            "crested-butte-co-src-gnis-or-census",
+            "crested-butte-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "crested-butte-co-claim-deep-snow-meltwater-coal-creek",
+          "fieldPaths": [
+            "deepSections.snow-meltwater-coal-creek"
+          ],
+          "sourceIds": [
+            "crested-butte-co-src-gnis-or-census",
+            "crested-butte-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "crested-butte-co-claim-deep-wildflowers-and-frost",
+          "fieldPaths": [
+            "deepSections.wildflowers-and-frost"
+          ],
+          "sourceIds": [
+            "crested-butte-co-src-gnis-or-census",
+            "crested-butte-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -36663,8 +37280,8 @@
     },
     {
       "placeId": "durango-co",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "durango-co-src-daymet-v4r1",
@@ -36672,7 +37289,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=37.2753 lon=-107.8801 placeId=durango-co",
@@ -36685,7 +37302,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for durango-co",
@@ -36697,7 +37314,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Durango · Colorado · 37.2753,-107.8801",
           "geography": "municipality"
         },
@@ -36707,7 +37324,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 37.2753,-107.8801",
           "geography": "point"
         },
@@ -36717,45 +37334,308 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Colorado National Risk Index context for durango-co",
           "geography": "county"
         },
         {
           "id": "durango-co-src-cite-0",
-          "title": "NOAA — Durango La Plata County AP",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
           "id": "durango-co-src-cite-1",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Durango, CO (USC00052441), annual normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00052441&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Annual snowfall normal 63.7 in (about 162 cm); precipitation 19.62 in (about 498 mm).",
           "geography": "region"
         },
         {
-          "id": "durango-co-src-lived-0",
-          "title": "City of Durango — housing",
-          "publisher": "Lived indicator source",
-          "url": "https://www.durangogov.org/166/Housing",
+          "id": "durango-co-src-cite-2",
+          "title": "Wikipedia — Durango, Colorado (history, 1991–2020 station normals and extremes, 2020 census)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Durango,_Colorado",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "durango-co-src-lived-1",
-          "title": "Mercy Hospital — Durango",
-          "publisher": "Lived indicator source",
-          "url": "https://www.mercy.net/locations/colorado/mercy-hospital/",
+          "id": "durango-co-src-cite-3",
+          "title": "US Forest Service — 416 Fire Burned Area Emergency Response executive summary, San Juan National Forest (2019)",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/media/73485",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-4",
+          "title": "Wikipedia — 416 Fire",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/416_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-5",
+          "title": "National Weather Service Grand Junction — The Southwest Monsoon",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/gjt/monsoon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-6",
+          "title": "US EPA — What Climate Change Means for Colorado (EPA 430-F-16-008, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-7",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Colorado",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Durango’s town dot sits where 6a meets lighter 6b shading along the Animas valley.",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-8",
+          "title": "National Park Service — Mesa Verde directions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/meve/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-9",
+          "title": "Wikipedia — Durango and Silverton Narrow Gauge Railroad",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Durango_and_Silverton_Narrow_Gauge_Railroad",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-10",
+          "title": "Wikipedia — 2015 Gold King Mine waste water spill",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/2015_Gold_King_Mine_waste_water_spill",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-11",
+          "title": "Wikipedia — Animas River",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Animas_River",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-12",
+          "title": "Wikipedia — Fort Lewis College",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fort_Lewis_College",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-13",
+          "title": "Wikipedia — Silverton, Colorado (1991–2020 station normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Silverton,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-14",
+          "title": "Wikipedia — Southern Ute Indian Reservation",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Southern_Ute_Indian_Tribe_of_the_Southern_Ute_Reservation",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-15",
+          "title": "Romme et al. — The Forests of Southwestern Colorado and the South Central Highlands (Colorado Forest Restoration Institute)",
+          "publisher": "OTHER",
+          "url": "https://cfri.colostate.edu/wp-content/uploads/sites/22/2018/03/Romme_ForestsSouthCentral-Highlands.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-16",
+          "title": "Wikipedia — Purgatory Resort",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Purgatory_Resort",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-17",
+          "title": "Wikipedia — Bayfield, Colorado",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bayfield,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-18",
+          "title": "Wikipedia — Ignacio, Colorado",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ignacio,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-19",
+          "title": "USDA NRCS — Official Series Description, Durango series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DURANGO.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-20",
+          "title": "The Journal (Cortez) — Animas River, once again, sets record low flow",
+          "publisher": "OTHER",
+          "url": "https://the-journal.com/?p=23694",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-21",
+          "title": "Fort Lewis College Center of Southwest Studies — Animas City records finding aid",
+          "publisher": "OTHER",
+          "url": "https://swcenter.fortlewis.edu/learn/our-collections/finding-aids/animas-city-colo-records",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-22",
+          "title": "Durango Herald — And the West is History: Animas City aerial photo, ca. 1920",
+          "publisher": "OTHER",
+          "url": "https://dh.durangoherald.com/articles/southwest-life/and-the-west-is-history-animas-city-aerial-photo-ca-1920/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-23",
+          "title": "US Department of Energy — Durango, Colorado, Disposal and Processing Sites fact sheet",
+          "publisher": "OTHER",
+          "url": "https://www.energy.gov/lm/articles/durango-colorado-disposal-and-processing-sites-fact-sheet",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-24",
+          "title": "Fort Lewis College — Move to Durango (history of the Old Fort)",
+          "publisher": "OTHER",
+          "url": "https://www.fortlewis.edu/about-flc/Initiatives/The-Old-Fort/History/Move-to-Durango",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-25",
+          "title": "Colorado Public Radio — Bike vs. train: the story behind Durango’s Iron Horse Bicycle Classic (2022)",
+          "publisher": "OTHER",
+          "url": "https://cpr.org/2022/05/26/bike-vs-train-the-story-behind-durangos-iron-horse-bicycle-classic",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-26",
+          "title": "Rocky Mountain PBS — After 2020’s COVID cancellation, Durango’s Iron Horse race climbs back",
+          "publisher": "OTHER",
+          "url": "https://www.rmpbs.org/news/rocky-mountain-pbs/after-2020s-covid-cancellation-durangos-iron-horse-race-climbs-back",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-27",
+          "title": "KOAA — Flash flooding causes mudslides near 416 Fire burn scar (17 July 2018)",
+          "publisher": "OTHER",
+          "url": "https://koaa.com/news/2018/07/17/flash-flooding-causes-mudslides-near-416-fire-burn-scar",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-28",
+          "title": "Durango Magazine — Red Apple Flyer history",
+          "publisher": "OTHER",
+          "url": "https://www.durangomagazine.com/red-apple-flyer-history",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-29",
+          "title": "New Mexico State University — Guide H-310, fruit for New Mexico orchards",
+          "publisher": "OTHER",
+          "url": "https://pubs.nmsu.edu/_h/H310.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-30",
+          "title": "New Mexico State University — Guide H-171, Iron Chlorosis",
+          "publisher": "OTHER",
+          "url": "https://pubs.nmsu.edu/_h/H171/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-31",
+          "title": "Colorado State University Extension — Vegetable Gardening in the Mountains",
+          "publisher": "OTHER",
+          "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "durango-co-src-cite-32",
+          "title": "Visit Durango — Animas River Trail",
+          "publisher": "OTHER",
+          "url": "https://www.durango.org/places/trail-systems/animas-river-trail/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -36774,7 +37654,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -36789,7 +37669,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -36808,7 +37688,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -36821,7 +37701,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -36837,7 +37717,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "durango-co-claim-risks",
@@ -36857,7 +37737,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "durango-co-claim-lived",
@@ -36867,13 +37747,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "durango-co-src-gnis-or-census",
-            "durango-co-src-lived-0",
-            "durango-co-src-lived-1"
+            "durango-co-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -36891,7 +37769,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -36901,13 +37779,11 @@
           ],
           "sourceIds": [
             "durango-co-src-gnis-or-census",
-            "durango-co-src-daymet-v4r1",
-            "durango-co-src-lived-0",
-            "durango-co-src-lived-1"
+            "durango-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -36917,13 +37793,11 @@
           ],
           "sourceIds": [
             "durango-co-src-gnis-or-census",
-            "durango-co-src-daymet-v4r1",
-            "durango-co-src-lived-0",
-            "durango-co-src-lived-1"
+            "durango-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -36933,13 +37807,11 @@
           ],
           "sourceIds": [
             "durango-co-src-gnis-or-census",
-            "durango-co-src-daymet-v4r1",
-            "durango-co-src-lived-0",
-            "durango-co-src-lived-1"
+            "durango-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -36949,13 +37821,11 @@
           ],
           "sourceIds": [
             "durango-co-src-gnis-or-census",
-            "durango-co-src-daymet-v4r1",
-            "durango-co-src-lived-0",
-            "durango-co-src-lived-1"
+            "durango-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -36965,13 +37835,11 @@
           ],
           "sourceIds": [
             "durango-co-src-gnis-or-census",
-            "durango-co-src-daymet-v4r1",
-            "durango-co-src-lived-0",
-            "durango-co-src-lived-1"
+            "durango-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -36981,13 +37849,11 @@
           ],
           "sourceIds": [
             "durango-co-src-gnis-or-census",
-            "durango-co-src-daymet-v4r1",
-            "durango-co-src-lived-0",
-            "durango-co-src-lived-1"
+            "durango-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -36997,13 +37863,11 @@
           ],
           "sourceIds": [
             "durango-co-src-gnis-or-census",
-            "durango-co-src-daymet-v4r1",
-            "durango-co-src-lived-0",
-            "durango-co-src-lived-1"
+            "durango-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -37013,13 +37877,11 @@
           ],
           "sourceIds": [
             "durango-co-src-gnis-or-census",
-            "durango-co-src-daymet-v4r1",
-            "durango-co-src-lived-0",
-            "durango-co-src-lived-1"
+            "durango-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -37029,13 +37891,11 @@
           ],
           "sourceIds": [
             "durango-co-src-gnis-or-census",
-            "durango-co-src-daymet-v4r1",
-            "durango-co-src-lived-0",
-            "durango-co-src-lived-1"
+            "durango-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -37045,13 +37905,11 @@
           ],
           "sourceIds": [
             "durango-co-src-gnis-or-census",
-            "durango-co-src-daymet-v4r1",
-            "durango-co-src-lived-0",
-            "durango-co-src-lived-1"
+            "durango-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -37061,13 +37919,11 @@
           ],
           "sourceIds": [
             "durango-co-src-gnis-or-census",
-            "durango-co-src-daymet-v4r1",
-            "durango-co-src-lived-0",
-            "durango-co-src-lived-1"
+            "durango-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -37077,13 +37933,11 @@
           ],
           "sourceIds": [
             "durango-co-src-gnis-or-census",
-            "durango-co-src-daymet-v4r1",
-            "durango-co-src-lived-0",
-            "durango-co-src-lived-1"
+            "durango-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -37093,14 +37947,51 @@
           ],
           "sourceIds": [
             "durango-co-src-gnis-or-census",
-            "durango-co-src-daymet-v4r1",
-            "durango-co-src-lived-0",
-            "durango-co-src-lived-1"
+            "durango-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "durango-co-claim-deep-a-monsoon-that-starts-in-july",
+          "fieldPaths": [
+            "deepSections.a-monsoon-that-starts-in-july"
+          ],
+          "sourceIds": [
+            "durango-co-src-gnis-or-census",
+            "durango-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "durango-co-claim-deep-fire-then-mud",
+          "fieldPaths": [
+            "deepSections.fire-then-mud"
+          ],
+          "sourceIds": [
+            "durango-co-src-gnis-or-census",
+            "durango-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "durango-co-claim-deep-a-river-that-runs-orange-and-low",
+          "fieldPaths": [
+            "deepSections.a-river-that-runs-orange-and-low"
+          ],
+          "sourceIds": [
+            "durango-co-src-gnis-or-census",
+            "durango-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -49957,8 +50848,8 @@
     },
     {
       "placeId": "gunnison-co",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "gunnison-co-src-daymet-v4r1",
@@ -49966,7 +50857,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=38.5458 lon=-106.9253 placeId=gunnison-co",
@@ -49979,7 +50870,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for gunnison-co",
@@ -49991,7 +50882,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Gunnison (Cold Pool) · Colorado · 38.5458,-106.9253",
           "geography": "municipality"
         },
@@ -50001,7 +50892,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 38.5458,-106.9253",
           "geography": "point"
         },
@@ -50011,54 +50902,289 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Colorado National Risk Index context for gunnison-co",
           "geography": "county"
         },
         {
           "id": "gunnison-co-src-cite-0",
-          "title": "NOAA — Gunnison 1991–2020",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USC00053662 (Gunnison 3SW) (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Gunnison 3SW, CO (USC00053662), annual normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00053662&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Station at an elevation of 2,323 m; annual precipitation normal about 269 mm and snowfall normal about 116 cm.",
           "geography": "region"
         },
         {
           "id": "gunnison-co-src-cite-2",
-          "title": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+          "title": "NWS Grand Junction — January 2025 climate summary (Gunnison valley cold pools; first Extreme Cold warnings)",
           "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+          "url": "https://www.weather.gov/media/gjt/January2025_ClimateSummary.pdf",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
-          "id": "gunnison-co-src-lived-0",
-          "title": "City of Gunnison — municipal services",
-          "publisher": "Lived indicator source",
-          "url": "https://www.cityofgunnison.com/",
+          "id": "gunnison-co-src-cite-3",
+          "title": "Wikipedia — Gunnison, Colorado (history, 2020 census, NOAA 1991–2020 normals and extremes)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "gunnison-co-src-lived-1",
-          "title": "Gunnison Valley Health — hospital services",
-          "publisher": "Lived indicator source",
-          "url": "https://www.gunnisonvalleyhealth.org/",
+          "id": "gunnison-co-src-cite-4",
+          "title": "Wikipedia — Gunnison County, Colorado (Ute history, ranching, geography, 2020 census)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Gunnison_County,_Colorado",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "gunnison-co-src-lived-2",
-          "title": "Western Colorado University — community profile",
-          "publisher": "Lived indicator source",
-          "url": "https://www.western.edu/",
+          "id": "gunnison-co-src-cite-5",
+          "title": "National Park Service — Drought at Curecanti",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/articles/000/drought-at-curecanti.htm",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-6",
+          "title": "National Park Service — Curecanti National Recreation Area directions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/cure/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-7",
+          "title": "National Park Service — Black Canyon of the Gunnison directions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/blca/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-8",
+          "title": "Bureau of Land Management — Hartman Rocks Recreation Area",
+          "publisher": "OTHER",
+          "url": "https://www.blm.gov/visit/hartman-rocks-recreation-area",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-9",
+          "title": "EPA — What Climate Change Means for Colorado (EPA 430-F-16-008, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-10",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Colorado",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-11",
+          "title": "Wikipedia — Blue Mesa Reservoir",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Blue_Mesa_Reservoir",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-12",
+          "title": "Wikipedia — John W. Gunnison",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/John_W._Gunnison",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-13",
+          "title": "Wikipedia — Gunnison sage-grouse",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Gunnison_grouse",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-14",
+          "title": "Wikipedia — Marshall Pass (Denver and Rio Grande line, 1881)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Marshall_Pass",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-15",
+          "title": "Wikipedia — Rocky Mountain Biological Laboratory",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Rocky_Mountain_Biological_Laboratory",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-16",
+          "title": "Wikipedia — Crested Butte, Colorado",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-17",
+          "title": "Wikipedia — Pitkin, Colorado",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pitkin,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-18",
+          "title": "Wikipedia — Almont, Colorado",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Almont,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-19",
+          "title": "Gunnison County Emergency Management — Gold Mountain Fire, 2026 (read via search results)",
+          "publisher": "OTHER",
+          "url": "https://emergency.gunnisoncounty.org/gold-mountain-fire/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-20",
+          "title": "Gunnison County — Community Wildfire Protection Plan, 2025 (read via search results)",
+          "publisher": "OTHER",
+          "url": "https://gunnisoncounty.org/DocumentCenter/View/16302/01_Gunnison-County-CWPP_Final_2025",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-21",
+          "title": "Colorado Sun — Blue Mesa about a quarter full, August 2026 (read via search results)",
+          "publisher": "OTHER",
+          "url": "https://coloradosun.com/2026/08/07/blue-mesa-largest-reservoir-colorado-quarter-full-official-actions/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-22",
+          "title": "City of Gunnison — Flood preparedness (read via search results)",
+          "publisher": "OTHER",
+          "url": "https://www.gunnisonco.gov/departments/building/flood_preparedness/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-23",
+          "title": "CSU Extension — Vegetable gardening in the mountains (read via search results)",
+          "publisher": "OTHER",
+          "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-24",
+          "title": "Utah Department of Cultural and Community Engagement — Chief Ouray (Ute removal, 1881; read via search results)",
+          "publisher": "OTHER",
+          "url": "https://historytogo.utah.gov/ouray-chief/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-25",
+          "title": "Wikimedia Commons — File:Main Street of Gunnison, CO.jpg (Mshuang2, CC BY-SA 4.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Main_Street_of_Gunnison,_CO.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-26",
+          "title": "InciWeb — Lowline Fire incident updates, July–August 2023 (read via search results)",
+          "publisher": "OTHER",
+          "url": "https://inciweb.wildfire.gov/incident-information/cogmf-lowline-fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-27",
+          "title": "Wikipedia — Uncompahgre Ute (Tabeguache band, Gunnison and Uncompahgre valleys)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Uncompahgre_Ute",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-28",
+          "title": "Wikipedia — Western Colorado University (names 1901–2018)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Western_Colorado_University",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-29",
+          "title": "Colorado DRMS archive — Soil Survey of Gunnison Area, Colorado (1975), Evanston loam pages (read via search results)",
+          "publisher": "OTHER",
+          "url": "https://dnrweblink.state.co.us/DRMSSearch/0/doc/518260/Page8.aspx",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "gunnison-co-src-cite-30",
+          "title": "PlantMaps — Gunnison, Colorado climate data and hardiness zone (read via search results)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/colorado/gunnison/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -50077,7 +51203,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -50092,7 +51218,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -50111,7 +51237,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -50124,7 +51250,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -50140,7 +51266,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "gunnison-co-claim-risks",
@@ -50160,7 +51286,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "gunnison-co-claim-lived",
@@ -50170,14 +51296,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "gunnison-co-src-gnis-or-census",
-            "gunnison-co-src-lived-0",
-            "gunnison-co-src-lived-1",
-            "gunnison-co-src-lived-2"
+            "gunnison-co-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -50195,7 +51318,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -50205,13 +51328,11 @@
           ],
           "sourceIds": [
             "gunnison-co-src-gnis-or-census",
-            "gunnison-co-src-daymet-v4r1",
-            "gunnison-co-src-lived-0",
-            "gunnison-co-src-lived-1"
+            "gunnison-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50221,13 +51342,11 @@
           ],
           "sourceIds": [
             "gunnison-co-src-gnis-or-census",
-            "gunnison-co-src-daymet-v4r1",
-            "gunnison-co-src-lived-0",
-            "gunnison-co-src-lived-1"
+            "gunnison-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50237,13 +51356,11 @@
           ],
           "sourceIds": [
             "gunnison-co-src-gnis-or-census",
-            "gunnison-co-src-daymet-v4r1",
-            "gunnison-co-src-lived-0",
-            "gunnison-co-src-lived-1"
+            "gunnison-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50253,13 +51370,11 @@
           ],
           "sourceIds": [
             "gunnison-co-src-gnis-or-census",
-            "gunnison-co-src-daymet-v4r1",
-            "gunnison-co-src-lived-0",
-            "gunnison-co-src-lived-1"
+            "gunnison-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50269,13 +51384,11 @@
           ],
           "sourceIds": [
             "gunnison-co-src-gnis-or-census",
-            "gunnison-co-src-daymet-v4r1",
-            "gunnison-co-src-lived-0",
-            "gunnison-co-src-lived-1"
+            "gunnison-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50285,13 +51398,11 @@
           ],
           "sourceIds": [
             "gunnison-co-src-gnis-or-census",
-            "gunnison-co-src-daymet-v4r1",
-            "gunnison-co-src-lived-0",
-            "gunnison-co-src-lived-1"
+            "gunnison-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50301,13 +51412,11 @@
           ],
           "sourceIds": [
             "gunnison-co-src-gnis-or-census",
-            "gunnison-co-src-daymet-v4r1",
-            "gunnison-co-src-lived-0",
-            "gunnison-co-src-lived-1"
+            "gunnison-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50317,13 +51426,11 @@
           ],
           "sourceIds": [
             "gunnison-co-src-gnis-or-census",
-            "gunnison-co-src-daymet-v4r1",
-            "gunnison-co-src-lived-0",
-            "gunnison-co-src-lived-1"
+            "gunnison-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50333,13 +51440,11 @@
           ],
           "sourceIds": [
             "gunnison-co-src-gnis-or-census",
-            "gunnison-co-src-daymet-v4r1",
-            "gunnison-co-src-lived-0",
-            "gunnison-co-src-lived-1"
+            "gunnison-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50349,13 +51454,11 @@
           ],
           "sourceIds": [
             "gunnison-co-src-gnis-or-census",
-            "gunnison-co-src-daymet-v4r1",
-            "gunnison-co-src-lived-0",
-            "gunnison-co-src-lived-1"
+            "gunnison-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50365,13 +51468,11 @@
           ],
           "sourceIds": [
             "gunnison-co-src-gnis-or-census",
-            "gunnison-co-src-daymet-v4r1",
-            "gunnison-co-src-lived-0",
-            "gunnison-co-src-lived-1"
+            "gunnison-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50381,13 +51482,11 @@
           ],
           "sourceIds": [
             "gunnison-co-src-gnis-or-census",
-            "gunnison-co-src-daymet-v4r1",
-            "gunnison-co-src-lived-0",
-            "gunnison-co-src-lived-1"
+            "gunnison-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50397,13 +51496,11 @@
           ],
           "sourceIds": [
             "gunnison-co-src-gnis-or-census",
-            "gunnison-co-src-daymet-v4r1",
-            "gunnison-co-src-lived-0",
-            "gunnison-co-src-lived-1"
+            "gunnison-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -50413,28 +51510,37 @@
           ],
           "sourceIds": [
             "gunnison-co-src-gnis-or-census",
-            "gunnison-co-src-daymet-v4r1",
-            "gunnison-co-src-lived-0",
-            "gunnison-co-src-lived-1"
+            "gunnison-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "gunnison-co-claim-deep-gunnison-brief-summer",
+          "id": "gunnison-co-claim-deep-gunnison-water-and-drought",
           "fieldPaths": [
-            "deepSections.gunnison-brief-summer"
+            "deepSections.gunnison-water-and-drought"
           ],
           "sourceIds": [
             "gunnison-co-src-gnis-or-census",
-            "gunnison-co-src-daymet-v4r1",
-            "gunnison-co-src-lived-0",
-            "gunnison-co-src-lived-1"
+            "gunnison-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "gunnison-co-claim-deep-gunnison-short-season",
+          "fieldPaths": [
+            "deepSections.gunnison-short-season"
+          ],
+          "sourceIds": [
+            "gunnison-co-src-gnis-or-census",
+            "gunnison-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -68312,8 +69418,8 @@
     },
     {
       "placeId": "leadville-co",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "leadville-co-src-daymet-v4r1",
@@ -68321,7 +69427,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=39.2508 lon=-106.2925 placeId=leadville-co",
@@ -68334,7 +69440,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for leadville-co",
@@ -68346,7 +69452,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Leadville (Highest City) · Colorado · 39.2508,-106.2925",
           "geography": "municipality"
         },
@@ -68356,7 +69462,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 39.2508,-106.2925",
           "geography": "point"
         },
@@ -68366,45 +69472,363 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Colorado National Risk Index context for leadville-co",
           "geography": "county"
         },
         {
           "id": "leadville-co-src-cite-0",
-          "title": "NOAA — Leadville Lake County AP",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Leadville Lake County Airport station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Validated against GHCN-Daily USW00093009 (3.3 km, 35 overlapping years); the raw grid overstated precipitation.",
           "geography": "region"
         },
         {
           "id": "leadville-co-src-cite-1",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Leadville Lake County Airport (USW00093009), annual normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00093009&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-AVGNDS-LSTH032&includeStationName=true&includeStationLocation=1",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Station at an elevation of 3,027 m; precipitation 13.52 in (about 343 mm); snowfall 156.9 in (about 399 cm); 271.7 mornings at or below freezing.",
           "geography": "region"
         },
         {
-          "id": "leadville-co-src-lived-0",
-          "title": "City of Leadville — community profile",
-          "publisher": "Lived indicator source",
-          "url": "https://www.leadville-co.gov/",
+          "id": "leadville-co-src-cite-2",
+          "title": "Wikipedia — Leadville, Colorado (history, geography, station climate table, 2020 census)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "leadville-co-src-lived-1",
-          "title": "St. Vincent Hospital — Leadville",
-          "publisher": "Lived indicator source",
-          "url": "https://www.svhealthcare.org/locations/st-vincent-hospital-leadville",
+          "id": "leadville-co-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Colorado",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Lake County shaded in zone 4b and 5a bands; a ZIP-code lookup for Leadville gives 5a.",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-4",
+          "title": "EPA — What Climate Change Means for Colorado (August 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-5",
+          "title": "EPA — Superfund Sites in Reuse in Colorado: California Gulch",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/superfund-redevelopment/superfund-sites-reuse-colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-6",
+          "title": "Wikipedia — Climax, Colorado (station climate and history)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Climax,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-7",
+          "title": "Wikipedia — Camp Hale",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Camp_Hale",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-8",
+          "title": "USDA Forest Service — Camp Hale–Continental Divide National Monument",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r02/whiteriver/recreation/camp-hale-continental-divide-national-monument",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-9",
+          "title": "Wikipedia — Ute people",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ute_people",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-10",
+          "title": "Wikipedia — Mount Elbert",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Elbert",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-11",
+          "title": "Wikipedia — Mount Massive",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Massive",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-12",
+          "title": "Wikipedia — Sugar Loaf Dam / Turquoise Lake",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Turquoise_Lake",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-13",
+          "title": "Wikipedia — Lake County, Colorado (communities, protected areas)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lake_County,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-14",
+          "title": "Wikipedia — Twin Lakes, Lake County, Colorado",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Twin_Lakes,_Lake_County,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-15",
+          "title": "Wikipedia — Leadville North, Colorado",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Leadville_North,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-16",
+          "title": "Wikipedia — St. Vincent Health (Leadville, Colorado)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/St._Vincent_Health_(Leadville,_Colorado)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-17",
+          "title": "Wikimedia Commons — Mount Massive and Leadville from 7th Street (hero photo, CC BY 2.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Mount_Massive_and_Leadville_from_7th_Street.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-18",
+          "title": "Wikipedia — Buena Vista, Colorado",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Buena_Vista,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-19",
+          "title": "Wikipedia — Fryingpan–Arkansas Project",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fryingpan-Arkansas_Project",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-20",
+          "title": "Wikipedia — Interlaken Fire (2024)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Interlaken_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-21",
+          "title": "Wikipedia — Denver (coordinates)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Denver",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-22",
+          "title": "U.S. Fish and Wildlife Service — Leadville National Fish Hatchery",
+          "publisher": "OTHER",
+          "url": "https://www.fws.gov/fish-hatchery/leadville",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-23",
+          "title": "USDA NRCS — Official Series Description, Leadville series",
+          "publisher": "OTHER",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LEADVILLE.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-24",
+          "title": "Colorado State University Extension — Vegetable Gardening in the Mountains",
+          "publisher": "OTHER",
+          "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-25",
+          "title": "Colorado State University Extension — Trees and Shrubs for Mountain Areas",
+          "publisher": "OTHER",
+          "url": "https://extension.colostate.edu/resource/trees-and-shrubs-for-mountain-areas/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-26",
+          "title": "CSU PlantTalk — Root vegetables",
+          "publisher": "OTHER",
+          "url": "https://planttalk.colostate.edu/topics/vegetables/1813-root-vegetables",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-27",
+          "title": "Plantmaps — Leadville, Colorado climate data (2023 hardiness zone)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/colorado/leadville/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-28",
+          "title": "Leadville Twin Lakes — Native American history in Leadville and Twin Lakes",
+          "publisher": "OTHER",
+          "url": "https://www.leadvilletwinlakes.com/native-american-history-in-leadville-and-twin-lakes/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-29",
+          "title": "Colorado Encyclopedia — Leadville strike of 1880",
+          "publisher": "OTHER",
+          "url": "https://encyclopediastg.exemplifi.io/article/leadville-strike-1880",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-30",
+          "title": "Legends of America — Leadville’s Crystal Carnival and Ice Palace",
+          "publisher": "OTHER",
+          "url": "https://www.legendsofamerica.com/co-icepalace/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-31",
+          "title": "Camp Hale exhibit — Life at Camp Hale",
+          "publisher": "OTHER",
+          "url": "https://camphale.omeka.net/exhibits/show/camphale/life",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-32",
+          "title": "Colorado Public Radio — Willow Fire grows west of Leadville (30 June 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.cpr.org/2026/06/30/willow-fire-leadville/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-33",
+          "title": "Denver Gazette — Willow Fire human-caused (14 July 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.denvergazette.com/2026/07/14/officials-reveal-fire-burning-near-colorado-mountain-town-was-human-caused/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-34",
+          "title": "Denver7 — Lake County airport closes to all but medical flights (Willow Fire)",
+          "publisher": "OTHER",
+          "url": "https://www.denver7.com/news/wildfire/willow-fire-lake-county-regional-airport-in-leadville-closes-to-all-flights-other-than-for-medical-transport",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-35",
+          "title": "Colorado smoke outlook — August 2025 air quality advisory",
+          "publisher": "OTHER",
+          "url": "https://colosmokeoutlook.blogspot.com/2025/08/air-quality-advisory-issued-downwind-of.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-36",
+          "title": "Vail Daily — Where wildfires are creating the most smoke on the Western Slope",
+          "publisher": "OTHER",
+          "url": "https://www.vaildaily.com/news/where-are-wildfires-creating-the-most-smoke-on-colorados-western-slope/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-37",
+          "title": "The Colorado Sun — Colorado declares statewide drought emergency (4 June 2026)",
+          "publisher": "OTHER",
+          "url": "https://coloradosun.com/2026/06/04/colorado-declares-statewide-drought-emergency/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "leadville-co-src-cite-38",
+          "title": "Denver Gazette — Leadville hospital averts closure for now (December 2022)",
+          "publisher": "OTHER",
+          "url": "https://www.denvergazette.com/2022/12/14/leadville-hospital-faces-financial-trouble-averts-closure-for-now/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -68423,7 +69847,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -68438,7 +69862,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -68457,7 +69881,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -68470,7 +69894,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -68486,7 +69910,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "leadville-co-claim-risks",
@@ -68506,7 +69930,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "leadville-co-claim-lived",
@@ -68516,13 +69940,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "leadville-co-src-gnis-or-census",
-            "leadville-co-src-lived-0",
-            "leadville-co-src-lived-1"
+            "leadville-co-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -68540,7 +69962,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -68550,13 +69972,11 @@
           ],
           "sourceIds": [
             "leadville-co-src-gnis-or-census",
-            "leadville-co-src-daymet-v4r1",
-            "leadville-co-src-lived-0",
-            "leadville-co-src-lived-1"
+            "leadville-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -68566,13 +69986,11 @@
           ],
           "sourceIds": [
             "leadville-co-src-gnis-or-census",
-            "leadville-co-src-daymet-v4r1",
-            "leadville-co-src-lived-0",
-            "leadville-co-src-lived-1"
+            "leadville-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -68582,13 +70000,11 @@
           ],
           "sourceIds": [
             "leadville-co-src-gnis-or-census",
-            "leadville-co-src-daymet-v4r1",
-            "leadville-co-src-lived-0",
-            "leadville-co-src-lived-1"
+            "leadville-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -68598,13 +70014,11 @@
           ],
           "sourceIds": [
             "leadville-co-src-gnis-or-census",
-            "leadville-co-src-daymet-v4r1",
-            "leadville-co-src-lived-0",
-            "leadville-co-src-lived-1"
+            "leadville-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -68614,13 +70028,11 @@
           ],
           "sourceIds": [
             "leadville-co-src-gnis-or-census",
-            "leadville-co-src-daymet-v4r1",
-            "leadville-co-src-lived-0",
-            "leadville-co-src-lived-1"
+            "leadville-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -68630,13 +70042,11 @@
           ],
           "sourceIds": [
             "leadville-co-src-gnis-or-census",
-            "leadville-co-src-daymet-v4r1",
-            "leadville-co-src-lived-0",
-            "leadville-co-src-lived-1"
+            "leadville-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -68646,13 +70056,11 @@
           ],
           "sourceIds": [
             "leadville-co-src-gnis-or-census",
-            "leadville-co-src-daymet-v4r1",
-            "leadville-co-src-lived-0",
-            "leadville-co-src-lived-1"
+            "leadville-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -68662,13 +70070,11 @@
           ],
           "sourceIds": [
             "leadville-co-src-gnis-or-census",
-            "leadville-co-src-daymet-v4r1",
-            "leadville-co-src-lived-0",
-            "leadville-co-src-lived-1"
+            "leadville-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -68678,13 +70084,11 @@
           ],
           "sourceIds": [
             "leadville-co-src-gnis-or-census",
-            "leadville-co-src-daymet-v4r1",
-            "leadville-co-src-lived-0",
-            "leadville-co-src-lived-1"
+            "leadville-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -68694,13 +70098,11 @@
           ],
           "sourceIds": [
             "leadville-co-src-gnis-or-census",
-            "leadville-co-src-daymet-v4r1",
-            "leadville-co-src-lived-0",
-            "leadville-co-src-lived-1"
+            "leadville-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -68710,13 +70112,11 @@
           ],
           "sourceIds": [
             "leadville-co-src-gnis-or-census",
-            "leadville-co-src-daymet-v4r1",
-            "leadville-co-src-lived-0",
-            "leadville-co-src-lived-1"
+            "leadville-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -68726,13 +70126,11 @@
           ],
           "sourceIds": [
             "leadville-co-src-gnis-or-census",
-            "leadville-co-src-daymet-v4r1",
-            "leadville-co-src-lived-0",
-            "leadville-co-src-lived-1"
+            "leadville-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -68742,14 +70140,64 @@
           ],
           "sourceIds": [
             "leadville-co-src-gnis-or-census",
-            "leadville-co-src-daymet-v4r1",
-            "leadville-co-src-lived-0",
-            "leadville-co-src-lived-1"
+            "leadville-co-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "leadville-co-claim-deep-thin-air-cold-mornings",
+          "fieldPaths": [
+            "deepSections.thin-air-cold-mornings"
+          ],
+          "sourceIds": [
+            "leadville-co-src-gnis-or-census",
+            "leadville-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "leadville-co-claim-deep-snow-and-water",
+          "fieldPaths": [
+            "deepSections.snow-and-water"
+          ],
+          "sourceIds": [
+            "leadville-co-src-gnis-or-census",
+            "leadville-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "leadville-co-claim-deep-mining-legacy",
+          "fieldPaths": [
+            "deepSections.mining-legacy"
+          ],
+          "sourceIds": [
+            "leadville-co-src-gnis-or-census",
+            "leadville-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "leadville-co-claim-deep-fire-at-the-edge",
+          "fieldPaths": [
+            "deepSections.fire-at-the-edge"
+          ],
+          "sourceIds": [
+            "leadville-co-src-gnis-or-census",
+            "leadville-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -81976,8 +83424,8 @@
     },
     {
       "placeId": "missoula-mt",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "missoula-mt-src-daymet-v4r1",
@@ -81985,7 +83433,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=46.8721 lon=-113.9940 placeId=missoula-mt",
@@ -81998,7 +83446,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for missoula-mt",
@@ -82010,7 +83458,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Missoula (Valley Inversion) · Montana · 46.8721,-113.9940",
           "geography": "municipality"
         },
@@ -82020,7 +83468,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 46.8721,-113.9940",
           "geography": "point"
         },
@@ -82030,45 +83478,294 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Montana National Risk Index context for missoula-mt",
           "geography": "county"
         },
         {
           "id": "missoula-mt-src-cite-0",
-          "title": "NOAA — Missoula AP",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Grid-only; station validation pending.",
           "geography": "region"
         },
         {
           "id": "missoula-mt-src-cite-1",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "Wikipedia — Missoula, Montana (geography, soils, climate, history, infrastructure)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Missoula,_Montana",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "GNIS elevation 966 m; 2020 population 73,489; Missoula Airport 1991–2020 normals give about 100 cm of snowfall a year; record 42 °C most recently on 30 June 2021 and −36 °C on 26 January 1957.",
           "geography": "region"
         },
         {
-          "id": "missoula-mt-src-lived-0",
-          "title": "Providence — St. Patrick Hospital",
-          "publisher": "Lived indicator source",
-          "url": "https://www.providence.org/locations/mt/st-patrick",
+          "id": "missoula-mt-src-cite-2",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Montana",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/MT300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "The city marker sits on 5b shading with 6a patches nearby.",
+          "geography": "region"
         },
         {
-          "id": "missoula-mt-src-lived-1",
-          "title": "Missoula City-County Air Quality",
-          "publisher": "Lived indicator source",
-          "url": "https://www.ci.missoula.mt.us/",
+          "id": "missoula-mt-src-cite-3",
+          "title": "EPA — What Climate Change Means for Montana (EPA 430-F-16-028, August 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mt.pdf",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "About 1.1 °C of warming in a century; snowpack declining since the 1950s; days above 38 °C likely to double in 70 years; wildfires likely more severe, frequent and extensive.",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-4",
+          "title": "NWS WFO Missoula — Petrescu (2003), forecasting an arctic front through western Montana",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/wrh/online_publications/talite/talite0311.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Cold air must be deeper than the lowest gaps to cross the Divide; valleys act as conduits and fronts often arrive faster than models predict.",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-5",
+          "title": "Wikipedia — Glacial Lake Missoula",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Glacial_Lake_Missoula",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Existed between 15,000 and 13,000 years ago behind an ice dam on the Clark Fork.",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-6",
+          "title": "Wikipedia — Lolo Peak Fire (2017)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lolo_Peak_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-7",
+          "title": "Wikipedia — Hellgate Treaty (1855)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hellgate_Treaty",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-8",
+          "title": "Wikipedia — Fort Missoula",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fort_Missoula",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-9",
+          "title": "Wikipedia — Mann Gulch fire",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mann_Gulch_fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-10",
+          "title": "Wikipedia — Milltown Reservoir Superfund Site",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Milltown_Reservoir_Superfund_Site",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-11",
+          "title": "Wikipedia — Smokejumper (first fire jumps, 1940)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Smokejumper",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-12",
+          "title": "USDA Forest Service — Missoula Smokejumper Visitor Center",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/science-technology/fire/smokejumpers/missoula/center",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-13",
+          "title": "Selimovic et al. (2019), Atmospheric Chemistry and Physics 19: 3905 — smoke measured in Missoula, 2017",
+          "publisher": "ACADEMIC",
+          "url": "https://acp.copernicus.org/articles/19/3905/2019/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result: about 500 heavy-smoke hours in August–September 2017.",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-14",
+          "title": "MSU Western Agricultural Research Center — apple cultivars recommended for Montana",
+          "publisher": "ACADEMIC",
+          "url": "https://agresearch.montana.edu/warc/guides/apples/apple_cultivars_grown_in_Montana.html",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result: choose apples that bloom and ripen like McIntosh, Wealthy and Honeycrisp.",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-15",
+          "title": "Missoula County — history of Missoula’s air quality regulations",
+          "publisher": "OTHER",
+          "url": "https://www.missoulacounty.gov/news/new-podcast-episode-something-in-the-air-the-history-behind-missoulas-air-quality-regulations/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result: woodstoves and fireplaces are the main source of winter particle pollution.",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-16",
+          "title": "Montana Public Radio — inversions prompt Montana air quality alerts (December 2015)",
+          "publisher": "OTHER",
+          "url": "https://www.mtpr.org/montana-news/2015-12-01/inversions-prompt-montana-air-quality-alerts",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-17",
+          "title": "Washington Times (AP) — Clark Fork reaches major flood level near Missoula (10 May 2018)",
+          "publisher": "OTHER",
+          "url": "https://www.washingtontimes.com/news/2018/may/10/clark-fork-reaches-major-flood-level-near-missoula/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-18",
+          "title": "Montana Public Radio — Montana flood news roundup, 10 May 2018",
+          "publisher": "OTHER",
+          "url": "https://www.mtpr.org/montana-news/2018-05-10/montana-flood-news-roundup-for-may-10-2018",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result: orders for 60 Orchard Homes houses; about 820 homes under a warning.",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-19",
+          "title": "Boise State Public Radio — urban avalanche levels Montana home (March 2014)",
+          "publisher": "OTHER",
+          "url": "https://www.boisestatepublicradio.org/environment/2014-03-01/urban-avalanche-levels-montana-home-one-person-killed",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-20",
+          "title": "MSU Extension fruit research sites (WARC)",
+          "publisher": "ACADEMIC",
+          "url": "https://agresearch.montana.edu/warc/research_current/msu-ext-fruit-research-sites/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from a search result: Zestar! best survival as of spring 2019.",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-21",
+          "title": "Wikipedia — East Missoula, Montana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/East_Missoula,_Montana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-22",
+          "title": "Wikipedia — Bonner-West Riverside, Montana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bonner-West_Riverside,_Montana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-23",
+          "title": "Wikipedia — Lolo, Montana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lolo,_Montana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-24",
+          "title": "Wikipedia — Frenchtown, Montana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Frenchtown,_Montana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-25",
+          "title": "Wikipedia — Rattlesnake National Recreation Area",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Rattlesnake_National_Recreation_Area",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-26",
+          "title": "Wikipedia — Montana Snowbowl",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Montana_Snowbowl",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-27",
+          "title": "Wikipedia — Travelers’ Rest State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Travelers%27_Rest_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-28",
+          "title": "Wikipedia — Jeannette Rankin",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Jeannette_Rankin",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "missoula-mt-src-cite-29",
+          "title": "Wikimedia Commons — University Mountain from Higgins Avenue, Missoula, MT.jpg",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:University_Mountain_from_Higgins_Avenue,_Missoula,_MT.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "CC BY-SA 2.0, by w_lemay.",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -82087,7 +83784,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -82102,7 +83799,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -82121,7 +83818,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -82134,7 +83831,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -82150,7 +83847,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "missoula-mt-claim-risks",
@@ -82170,7 +83867,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "missoula-mt-claim-lived",
@@ -82180,13 +83877,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "missoula-mt-src-gnis-or-census",
-            "missoula-mt-src-lived-0",
-            "missoula-mt-src-lived-1"
+            "missoula-mt-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -82204,7 +83899,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -82214,13 +83909,11 @@
           ],
           "sourceIds": [
             "missoula-mt-src-gnis-or-census",
-            "missoula-mt-src-daymet-v4r1",
-            "missoula-mt-src-lived-0",
-            "missoula-mt-src-lived-1"
+            "missoula-mt-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -82230,13 +83923,11 @@
           ],
           "sourceIds": [
             "missoula-mt-src-gnis-or-census",
-            "missoula-mt-src-daymet-v4r1",
-            "missoula-mt-src-lived-0",
-            "missoula-mt-src-lived-1"
+            "missoula-mt-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -82246,13 +83937,11 @@
           ],
           "sourceIds": [
             "missoula-mt-src-gnis-or-census",
-            "missoula-mt-src-daymet-v4r1",
-            "missoula-mt-src-lived-0",
-            "missoula-mt-src-lived-1"
+            "missoula-mt-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -82262,13 +83951,11 @@
           ],
           "sourceIds": [
             "missoula-mt-src-gnis-or-census",
-            "missoula-mt-src-daymet-v4r1",
-            "missoula-mt-src-lived-0",
-            "missoula-mt-src-lived-1"
+            "missoula-mt-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -82278,13 +83965,11 @@
           ],
           "sourceIds": [
             "missoula-mt-src-gnis-or-census",
-            "missoula-mt-src-daymet-v4r1",
-            "missoula-mt-src-lived-0",
-            "missoula-mt-src-lived-1"
+            "missoula-mt-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -82294,13 +83979,11 @@
           ],
           "sourceIds": [
             "missoula-mt-src-gnis-or-census",
-            "missoula-mt-src-daymet-v4r1",
-            "missoula-mt-src-lived-0",
-            "missoula-mt-src-lived-1"
+            "missoula-mt-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -82310,13 +83993,11 @@
           ],
           "sourceIds": [
             "missoula-mt-src-gnis-or-census",
-            "missoula-mt-src-daymet-v4r1",
-            "missoula-mt-src-lived-0",
-            "missoula-mt-src-lived-1"
+            "missoula-mt-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -82326,13 +84007,11 @@
           ],
           "sourceIds": [
             "missoula-mt-src-gnis-or-census",
-            "missoula-mt-src-daymet-v4r1",
-            "missoula-mt-src-lived-0",
-            "missoula-mt-src-lived-1"
+            "missoula-mt-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -82342,13 +84021,11 @@
           ],
           "sourceIds": [
             "missoula-mt-src-gnis-or-census",
-            "missoula-mt-src-daymet-v4r1",
-            "missoula-mt-src-lived-0",
-            "missoula-mt-src-lived-1"
+            "missoula-mt-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -82358,13 +84035,11 @@
           ],
           "sourceIds": [
             "missoula-mt-src-gnis-or-census",
-            "missoula-mt-src-daymet-v4r1",
-            "missoula-mt-src-lived-0",
-            "missoula-mt-src-lived-1"
+            "missoula-mt-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -82374,13 +84049,11 @@
           ],
           "sourceIds": [
             "missoula-mt-src-gnis-or-census",
-            "missoula-mt-src-daymet-v4r1",
-            "missoula-mt-src-lived-0",
-            "missoula-mt-src-lived-1"
+            "missoula-mt-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -82390,13 +84063,11 @@
           ],
           "sourceIds": [
             "missoula-mt-src-gnis-or-census",
-            "missoula-mt-src-daymet-v4r1",
-            "missoula-mt-src-lived-0",
-            "missoula-mt-src-lived-1"
+            "missoula-mt-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -82406,14 +84077,51 @@
           ],
           "sourceIds": [
             "missoula-mt-src-gnis-or-census",
-            "missoula-mt-src-daymet-v4r1",
-            "missoula-mt-src-lived-0",
-            "missoula-mt-src-lived-1"
+            "missoula-mt-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "missoula-mt-claim-deep-a-lakebed-that-holds-the-cold",
+          "fieldPaths": [
+            "deepSections.a-lakebed-that-holds-the-cold"
+          ],
+          "sourceIds": [
+            "missoula-mt-src-gnis-or-census",
+            "missoula-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "missoula-mt-claim-deep-smoke-in-the-bowl",
+          "fieldPaths": [
+            "deepSections.smoke-in-the-bowl"
+          ],
+          "sourceIds": [
+            "missoula-mt-src-gnis-or-census",
+            "missoula-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "missoula-mt-claim-deep-river-slope-and-forest-edge",
+          "fieldPaths": [
+            "deepSections.river-slope-and-forest-edge"
+          ],
+          "sourceIds": [
+            "missoula-mt-src-gnis-or-census",
+            "missoula-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []

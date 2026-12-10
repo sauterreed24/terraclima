@@ -11,14 +11,12 @@
   "lat": 38.5458,
   "lon": -106.9253,
   "elevationM": 2347,
-  "reliefContext": "Upper Gunnison Basin — a high-elevation closed valley with ideal geometry for cold-air pooling.",
-  "biome": "Sage-grass high basin",
-  "koppen": "Dfc / BSk margin",
+  "reliefContext": "Gunnison lies at an elevation of 2,347 m on the floor of a wide valley where Tomichi Creek meets the Gunnison River, in the Gunnison Basin, ringed by the Continental Divide to the east, the West Elk Mountains to the west and the Collegiate Peaks to the northeast.",
+  "biome": "Sagebrush steppe on the benches and hills, with irrigated hay meadows along the Gunnison River and Tomichi Creek",
+  "koppen": "Dfb",
   "archetypes": [
    "cold-air-pool",
-   "basin-inversion",
-   "alpine-tundra",
-   "high-desert-escape"
+   "basin-inversion"
   ],
   "drivers": [
    "cold-air-drainage",
@@ -26,9 +24,9 @@
    "continentality",
    "elevation-lapse-rate"
   ],
-  "summaryShort": "One of the coldest regularly-inhabited valleys in the Lower 48 — Gunnison's winter inversion pools air to −40°C.",
-  "summaryImmersive": "Gunnison's upper basin is a textbook cold pool: high elevation, closed topography, clear Rocky Mountain skies, and light winds that allow cold air to drain from surrounding peaks and settle against the valley floor. Winter mornings well below −20°C are routine and arctic outbreaks reach toward −35°C; the US record low for that month's date has been set here repeatedly. Ridgetops above can be 20°C warmer. The ecological and human consequences are everywhere — from the lack of deciduous trees to the insulation of every wall in town. Summers are brief, brilliant, and punctuated by monsoon storms.",
-  "whyDistinct": "Closed high-elevation basin geometry produces some of the most intense winter inversions in North America; clear-sky radiative cooling builds −30°C layers over weeks.",
+  "summaryShort": "A ranching and college town on a high sagebrush valley floor where still winter air pools under stubborn inversions; January nights average about −21 °C.",
+  "summaryImmersive": "The coldest reading at the Gunnison station is −44 °C, set on Christmas Day 1924, and calm, clear January mornings still bring hard cold to the valley floor. The reason is the ground itself: Gunnison sits at an elevation of 2,347 m on the floor of a wide basin, and the National Weather Service describes cold pools in the Gunnison valley that barely warm for days under stubborn inversions. January nights average about −21 °C in the atlas record, and the frost-free season lasts only about 88 days. Summer is the reward: dry afternoons near 26 °C, cool nights, a wetter July and August, and rivers, reservoir and trails within a short drive. Western Colorado University keeps the town young, and cattle ranching keeps the irrigated hay meadows green.",
+  "whyDistinct": "Gunnison sits on the floor of a wide, high basin where Tomichi Creek joins the Gunnison River, with higher ground on every side. On clear, calm winter nights the snow-covered land loses heat quickly to the dry sky, and the chilled, dense air settles into the valleys and collects on the basin floor. The National Weather Service describes valley cold pools here that can stay locked under inversions for days. The local station measures the result: an average January low of about −21 °C and an all-time low of −44 °C. Crested Butte, about 36 km north and about 370 m higher, has January nights about as cold, which suggests that the basin floor, not height alone, sets the cold.",
   "climate": {
    "tempHighC": [
     0.6,
@@ -120,70 +118,83 @@
    "diurnalSummerC": 20
   },
   "soil": {
-   "texture": "Sandy loam over glacial till",
+   "texture": "Deep loams on alluvial fans and valley-fill slopes, with river alluvium on the valley floor",
    "drainage": "good",
    "phRange": [
     6.4,
     7.4
    ],
-   "waterHolding": "low"
+   "waterHolding": "moderate",
+   "notes": "The 1975 soil survey of the Gunnison Area describes deep, well-drained Evanston loams on alluvial fans and valley-fill slopes, mapped mainly along Ohio and Tomichi creeks and mostly above the town’s height; its typical profile has a near-neutral surface (pH 7.0) over a strongly calcareous subsoil. No published pH range for the town’s own soils was found, so the pH range shown is an editor’s estimate; deeper layers are likely more alkaline."
   },
   "growability": {
    "score": 20,
    "hardinessZone": "4a",
    "growsWell": [
-    "Hardiest perennials",
-    "Season-extended greens"
+    "Lettuce, spinach and other salad greens",
+    "Peas",
+    "Radishes, carrots and beets",
+    "Potatoes",
+    "Cabbage family crops",
+    "Irrigated grass hay"
    ],
    "tricky": [
-    "Virtually all fruit and warm-season vegetables"
-   ]
+    "Tomatoes, peppers and eggplant outdoors",
+    "Sweet corn",
+    "Squash, pumpkins and melons",
+    "Cucumbers",
+    "Tree fruit"
+   ],
+   "orchard": "Tree fruit is a long shot: the 2023 USDA map puts the town in zone 4a, frost can come in any month, and with only about 88 frost-free days a year, blossom and harvest both fall inside the frost risk.",
+   "homeGarden": "Colorado State University Extension says mountain gardens do best with cool-season vegetables, because high country does not build up enough summer heat for many warm-season crops such as corn, peppers and squash; greens, peas, root crops and potatoes cope with light frost, and a greenhouse or cold frame widens the choice."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In July 2023 the lightning-caused Lowline Fire north-northwest of Gunnison grew to about 800 ha (about 2,000 acres) and forced mandatory evacuations in the Squirrel Creek and Mill Creek drainages; the county completed a wildfire protection plan in June 2025."
    },
    "flood": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The city says much of the western edge of town lies in a floodplain and that both the Gunnison River and Tomichi Creek can flood; FEMA flood maps cover parts of the west, south and east sides of town."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "In 2021 snowpack was about 80% of average, yet Blue Mesa Reservoir fell to 25% of full pool (NPS); in August 2026 the reservoir was about a quarter full (Colorado Sun)."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The atlas record shows no days above 35 °C; July afternoons average about 27 °C, and the station’s 41 °C record dates from August 1894."
    },
    "extremeCold": {
     "level": "very-high",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −31 °C in the station-corrected record, the station low is −44 °C (25 December 1924), and January 2025 brought the Grand Junction weather office’s first Extreme Cold warnings."
    },
    "smoke": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Summer smoke comes from regional fires such as the 2026 Gold Mountain Fire, which spread from Ouray County into southwestern Gunnison County; EPA expects Colorado wildfires to grow more severe and frequent."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "July and August are the wettest months, with about ten days of measurable rain each at the town station; lightning from a summer storm started the 2023 Lowline Fire north-northwest of town."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town lies on a flat valley floor; this review found no landslide affecting the town."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Gunnison is far inland at an elevation of 2,347 m in the Rocky Mountains, with no coastline or tidal water exposure of any kind."
    }
   },
-  "localContrast": [
-   {
-    "radiusKm": 40,
-    "winterLowDeltaC": -18,
-    "note": "vs. Crested Butte ridgetops on inversion mornings"
-   }
-  ],
   "scores": {
    "hiddenGem": 76,
    "microclimateUniqueness": 92,
@@ -195,115 +206,1049 @@
   "liveSignals": {
    "costPressure": 48,
    "accessFriction": 44,
-   "note": "Western Colorado University anchors services, but −30°C inversion mornings, limited specialty care beyond Montrose, and a thin winter job market are the lived-friction story behind the cold-pool fame.",
+   "note": "A college and ranching town of 6,560 (2020) with 9.4% of housing units counted vacant; the regional airport and a Bustang bus to Denver connect it, and since October 2024 traffic on US 50 west toward Montrose has crossed Curecanti’s Middle Bridge one way at a time during construction (NPS).",
    "sources": [
     {
-     "label": "City of Gunnison — municipal services",
-     "url": "https://www.cityofgunnison.com/"
+     "label": "Wikipedia — Gunnison, Colorado (2020 census, transportation)",
+     "url": "https://en.wikipedia.org/wiki/Gunnison,_Colorado"
     },
     {
-     "label": "Gunnison Valley Health — hospital services",
-     "url": "https://www.gunnisonvalleyhealth.org/"
+     "label": "Wikipedia — Gunnison County, Colorado (2020 census)",
+     "url": "https://en.wikipedia.org/wiki/Gunnison_County,_Colorado"
     },
     {
-     "label": "Western Colorado University — community profile",
-     "url": "https://www.western.edu/"
+     "label": "National Park Service — Curecanti directions (US 50 Middle Bridge work)",
+     "url": "https://www.nps.gov/cure/planyourvisit/directions.htm"
     }
    ]
   },
   "relocationFit": [
-   "hardy winter enthusiasts",
-   "climate-phenomenon nerds"
+   "cold-hardy outdoor people",
+   "university staff and students",
+   "ranching families",
+   "remote workers who ski and bike"
   ],
   "travelFit": [
-   "skiing",
-   "Black Canyon"
+   "mountain biking",
+   "fishing and boating",
+   "river floating",
+   "Black Canyon trips",
+   "winter cold-pool weather"
   ],
-  "whoWouldLove": "Cold-weather obsessives; climate students.",
-  "whoMightNot": "Anyone with thin winter tolerance.",
-  "confidence": "high"
+  "whoWouldLove": "People who want a real small town with a university, sagebrush trails at the edge of town, and rivers and a large reservoir nearby, and who enjoy dry, sunny cold.",
+  "whoMightNot": "Anyone who cannot face months of nights below −15 °C, wants a long vegetable season, needs big-city medical care close by, or dislikes long mountain drives.",
+  "confidence": "high",
+  "nearbyContrasts": [
+   {
+    "placeId": "crested-butte-co",
+    "label": "Crested Butte, CO",
+    "note": "About 36 km north and about 370 m higher, at the head of the valley: January nights are about as cold (near −21 °C in the atlas record), but it gets more than twice the precipitation, about 640 mm a year, and snow lies on the ground on about 250 days."
+   },
+   {
+    "placeId": "alamosa-co",
+    "label": "Alamosa, CO",
+    "note": "About 150 km southeast in the San Luis Valley, at a similar elevation of about 2,300 m: the atlas record gives January nights near −16 °C and about 118 frost-free days, against about −21 °C and 88 days at Gunnison."
+   },
+   {
+    "placeId": "leadville-co",
+    "label": "Leadville, CO",
+    "note": "About 96 km northeast and about 750 m higher, yet the atlas record gives Leadville January nights near −14 °C against about −21 °C at Gunnison: height alone does not explain the basin’s cold."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Gunnison",
+    "role": "hub",
+    "population": "6,560 (2020)",
+    "note": "County seat and home of Western Colorado University; the median age was 28.4 in 2020, and the regional airport and a Bustang bus link to Denver serve the valley."
+   },
+   {
+    "name": "Crested Butte",
+    "role": "resort",
+    "population": "1,639 (2020)",
+    "note": "A former coal-mining town in the Slate River Valley about 36 km north, now known for skiing, mountain biking and wildflowers."
+   },
+   {
+    "name": "Almont",
+    "role": "hamlet",
+    "note": "Unincorporated community about 15 km north-northeast where the Taylor and East rivers meet to form the Gunnison River; platted in 1881 on a ranch."
+   },
+   {
+    "name": "Pitkin",
+    "role": "village",
+    "population": "72 (2020)",
+    "note": "A town about 36 km east founded in 1879 as a mining camp, said to be the first west of the Continental Divide in Colorado."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Ride, run or climb at Hartman Rocks",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "More than 5,600 ha of BLM land near town with about 72 km of singletrack and many climbing crags; about 26 km of its roads are groomed for cross-country skiing in winter."
+   },
+   {
+    "label": "Fish or boat on Blue Mesa Reservoir",
+    "kind": "water",
+    "season": "summer",
+    "note": "The largest lake entirely within Colorado, managed by the Park Service in Curecanti National Recreation Area; the Park Service says its boundary begins shortly after leaving Gunnison on US 50."
+   },
+   {
+    "label": "Float the Gunnison River from Almont to town",
+    "kind": "water",
+    "season": "summer",
+    "note": "A popular drift of about 16 km by river through ranch country; the whitewater park lies below the US 50 bridge in town."
+   },
+   {
+    "label": "Look into the Black Canyon of the Gunnison",
+    "kind": "vista",
+    "season": "summer",
+    "note": "The national park’s South Rim visitor centre is about 101 km from Gunnison by road, per the Park Service; check the Park Service site for this year’s road status."
+   },
+   {
+    "label": "Watch the Cattlemen’s Days rodeo",
+    "kind": "culture",
+    "season": "summer",
+    "note": "A PRCA rodeo held over about ten days, which marked its 112th year in 2012 and raises scholarships for 4-H and FFA exhibitors."
+   },
+   {
+    "label": "Ski Crested Butte or Monarch",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Crested Butte Mountain Resort and Monarch Ski Area are the nearest ski areas; the valley’s RTA bus links Gunnison with Crested Butte and the resort."
+   }
+  ]
  },
  "experience": {
-  "feel": "Gunnison feels like one of the coldest addresses in the Lower 48 — by design. High, closed, and clear, the basin drains mountain cold onto its floor until mornings far below −15°C are simply winter, while ridgetops a few hundred metres up sit far warmer.",
+  "feel": "Dry and sharp. Winter mornings here are among the coldest in the United States, with January nights near −21 °C, yet afternoons climb to around −2 °C under clear skies; summer afternoons are warm and nights stay cool.",
   "seasons": {
-   "winter": "Severely, famously cold — afternoons hovering just below freezing, mornings near −18°C and routinely far lower in the pooled basin air, under brilliant, bone-dry Rocky Mountain sun. The cold is the town's defining fact.",
-   "spring": "Slow and brown before the green — afternoons climbing through the teens, snow receding from the sage, and the valley waking for raft and ranch season.",
-   "summer": "Brief and brilliant — warm afternoons near 26°C, crisp nights that can still frost, and monsoon thunderstorms building over the surrounding peaks most July afternoons.",
-   "autumn": "A fast, golden turn — aspens blazing, hard frosts arriving early, and the first snows reclaiming the high country by October."
+   "winter": "Afternoons near −2 °C and nights near −19 °C, with January the coldest at about −21 °C; on calm, clear spells the cold settles on the valley floor and the inversion can hold for days. Snow lies on the ground on about 194 days a year.",
+   "spring": "Slow to arrive. April afternoons reach about 13 °C while nights still fall to about −5 °C, and frost remains possible into June; snow melts off the sagebrush and the rivers rise with mountain runoff.",
+   "summer": "Afternoons near 26 °C and nights near 6 °C, a swing of about 20 °C a day in dry air. July and August bring the most rain, and lightning from a summer storm started the 2023 Lowline Fire.",
+   "autumn": "Short and clear. September afternoons still average about 22 °C with nights near 1 °C, but by October nights average about −5 °C and the first snows are not far off."
   },
-  "travelerFit": "Visitors come for Crested Butte and the upper Gunnison, Black Canyon access, and big-mountain hiking, fishing, and powder.",
-  "residentFit": "It rewards college-town and ranching folk and cold-hardy outdoor people who treat a fierce winter as the price of a spectacular valley.",
-  "texture": "One of the most demanding winter climates in the corpus: the main things to weigh are extreme cold and a very short frost-free season, plus snow-country isolation."
+  "travelerFit": "Visitors come for Hartman Rocks trails, fishing and boating on Blue Mesa Reservoir in Curecanti National Recreation Area, floating the Gunnison River, the Black Canyon of the Gunnison, and skiing up the valley at Crested Butte.",
+  "residentFit": "It suits people tied to the university, ranching or outdoor work who accept long, very cold winters, a short growing season and long drives for specialist care, in exchange for a small town with public land on every side.",
+  "texture": "The cold is the price of the setting. Frost comes on about 241 days a year and gardens need cover; dry years can leave Blue Mesa far below full, as in 2021 and 2026. In return there is sun, quiet, a young college population, and trails, rivers and a large reservoir close to town."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Gunnison 1991–2020",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USC00053662 (Gunnison 3SW) (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "UC Boulder cold-pool studies",
-    "kind": "academic"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Gunnison 3SW, CO (USC00053662), annual normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of 2,323 m; annual precipitation normal about 269 mm and snowfall normal about 116 cm.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00053662&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
    },
    {
-    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "label": "NWS Grand Junction — January 2025 climate summary (Gunnison valley cold pools; first Extreme Cold warnings)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "url": "https://www.weather.gov/media/gjt/January2025_ClimateSummary.pdf"
+   },
+   {
+    "label": "Wikipedia — Gunnison, Colorado (history, 2020 census, NOAA 1991–2020 normals and extremes)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gunnison,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Gunnison County, Colorado (Ute history, ranching, geography, 2020 census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gunnison_County,_Colorado"
+   },
+   {
+    "label": "National Park Service — Drought at Curecanti",
+    "kind": "other",
+    "url": "https://www.nps.gov/articles/000/drought-at-curecanti.htm"
+   },
+   {
+    "label": "National Park Service — Curecanti National Recreation Area directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/cure/planyourvisit/directions.htm"
+   },
+   {
+    "label": "National Park Service — Black Canyon of the Gunnison directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/blca/planyourvisit/directions.htm"
+   },
+   {
+    "label": "Bureau of Land Management — Hartman Rocks Recreation Area",
+    "kind": "other",
+    "url": "https://www.blm.gov/visit/hartman-rocks-recreation-area"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Colorado (EPA 430-F-16-008, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Colorado",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png"
+   },
+   {
+    "label": "Wikipedia — Blue Mesa Reservoir",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Blue_Mesa_Reservoir"
+   },
+   {
+    "label": "Wikipedia — John W. Gunnison",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/John_W._Gunnison"
+   },
+   {
+    "label": "Wikipedia — Gunnison sage-grouse",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gunnison_grouse"
+   },
+   {
+    "label": "Wikipedia — Marshall Pass (Denver and Rio Grande line, 1881)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Marshall_Pass"
+   },
+   {
+    "label": "Wikipedia — Rocky Mountain Biological Laboratory",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rocky_Mountain_Biological_Laboratory"
+   },
+   {
+    "label": "Wikipedia — Crested Butte, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Pitkin, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pitkin,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Almont, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Almont,_Colorado"
+   },
+   {
+    "label": "Gunnison County Emergency Management — Gold Mountain Fire, 2026 (read via search results)",
+    "kind": "other",
+    "url": "https://emergency.gunnisoncounty.org/gold-mountain-fire/"
+   },
+   {
+    "label": "Gunnison County — Community Wildfire Protection Plan, 2025 (read via search results)",
+    "kind": "other",
+    "url": "https://gunnisoncounty.org/DocumentCenter/View/16302/01_Gunnison-County-CWPP_Final_2025"
+   },
+   {
+    "label": "Colorado Sun — Blue Mesa about a quarter full, August 2026 (read via search results)",
+    "kind": "other",
+    "url": "https://coloradosun.com/2026/08/07/blue-mesa-largest-reservoir-colorado-quarter-full-official-actions/"
+   },
+   {
+    "label": "City of Gunnison — Flood preparedness (read via search results)",
+    "kind": "other",
+    "url": "https://www.gunnisonco.gov/departments/building/flood_preparedness/"
+   },
+   {
+    "label": "CSU Extension — Vegetable gardening in the mountains (read via search results)",
+    "kind": "other",
+    "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains"
+   },
+   {
+    "label": "Utah Department of Cultural and Community Engagement — Chief Ouray (Ute removal, 1881; read via search results)",
+    "kind": "other",
+    "url": "https://historytogo.utah.gov/ouray-chief/"
+   },
+   {
+    "label": "Wikimedia Commons — File:Main Street of Gunnison, CO.jpg (Mshuang2, CC BY-SA 4.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Main_Street_of_Gunnison,_CO.jpg"
+   },
+   {
+    "label": "InciWeb — Lowline Fire incident updates, July–August 2023 (read via search results)",
+    "kind": "other",
+    "url": "https://inciweb.wildfire.gov/incident-information/cogmf-lowline-fire"
+   },
+   {
+    "label": "Wikipedia — Uncompahgre Ute (Tabeguache band, Gunnison and Uncompahgre valleys)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Uncompahgre_Ute"
+   },
+   {
+    "label": "Wikipedia — Western Colorado University (names 1901–2018)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Western_Colorado_University"
+   },
+   {
+    "label": "Colorado DRMS archive — Soil Survey of Gunnison Area, Colorado (1975), Evanston loam pages (read via search results)",
+    "kind": "other",
+    "url": "https://dnrweblink.state.co.us/DRMSSearch/0/doc/518260/Page8.aspx"
+   },
+   {
+    "label": "PlantMaps — Gunnison, Colorado climate data and hardiness zone (read via search results)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/colorado/gunnison/climate-data"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Temperatures come from the Daymet 1 km grid for 1996–2025, corrected to the Gunnison 3SW station (USC00053662, 4.3 km away, 32 overlapping years) because the grid misses the valley-floor inversion nights; precipitation and snow-on-ground days are grid estimates. Records and snowfall are station figures. The cold-drainage explanation follows the Weather Service and published descriptions, not a dedicated local study. Risk levels, hardiness reading from the state map, soil pH and growing advice are editorial.",
   "climateChange": {
-   "outlook2050": "Winters warming faster than summers; snowpack decline.",
-   "outlook2100": "Cold-pool signature weakens; growing season expands.",
+   "outlook2050": "EPA reports that most of Colorado has warmed by about 0.5–1 °C over the last century, that April snowpack has fallen by 20–60% at most monitoring sites, and that summer rain is more likely to fall than rise, with longer dry spells. For the upper Gunnison that means less dependable runoff into Blue Mesa. The atlas record shows little change yet in town: summer afternoons are 0.2 °C warmer and January nights 0.1 °C warmer than the 1991–2020 normals.",
+   "outlook2100": "No downscaled projection for Gunnison is held in this atlas. In the editor’s cautious reading of EPA’s state outlook, later decades bring earlier snowmelt, more drought and wildfire risk and a somewhat longer growing season; the clear, calm nights that build the cold pool should still bring hard winter cold, though perhaps less often.",
    "keyShifts": [
     {
-     "variable": "Extreme cold frequency",
-     "direction": "down"
+     "variable": "Mountain snowpack",
+     "direction": "down",
+     "note": "EPA: April snowpack down 20–60% at most Colorado monitoring sites since 1955."
     },
     {
-     "variable": "Snowpack",
-     "direction": "down"
+     "variable": "Reservoir and river water",
+     "direction": "down",
+     "note": "NPS: in 2021 Blue Mesa reached 25% of full pool with snowpack near 80% of average, as warmth and dry soils cut runoff."
+    },
+    {
+     "variable": "Wildfire and smoke",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to make Colorado wildfires more severe, frequent and extensive."
+    },
+    {
+     "variable": "Winter cold",
+     "direction": "mixed",
+     "note": "January nights in the atlas record are only 0.1 °C warmer than the 1991–2020 normals; no clear softening yet."
     }
    ],
-   "resilienceNote": "Elevation resilient; cold-pool character softening."
+   "resilienceNote": "In the editor’s reading, the town’s heat risk stays low for decades because of its height, but its water depends on snow that is becoming less reliable, and its cold depends on terrain and clear nights that warming does not remove."
   },
   "deepSections": [
    {
     "id": "gunnison-cold-pool-engine",
-    "title": "Why the cold pool gets so strong",
+    "title": "How the basin fills with cold air",
     "paragraphs": [
-     "Gunnison combines nearly every ingredient cold-air pooling needs: a high enclosed basin, clear dry air, weak winter sun, snow cover, and limited nighttime mixing. Dense air drains off the surrounding slopes, settles on the floor, and can sit there for days beneath an inversion cap.",
-     "The result is counterintuitive for visitors: a sunny ridge or ski slope above town may be dramatically warmer than the valley floor. January nights in town average about −21°C, among the coldest of any town in the lower forty-eight states."
+     "Gunnison sits on the floor of a broad basin where Tomichi Creek meets the Gunnison River, with mountains and high mesas around it. On clear winter nights with light wind, snow-covered ground loses heat quickly to the dry sky. The chilled air is denser than the air above it, so it slides downhill and collects on the basin floor, where it can stay for days.",
+     "The Weather Service office in Grand Junction described exactly this in January 2025, when cold pools in the Gunnison valley barely warmed for several days under stubborn inversions before an Arctic blast brought the office’s first Extreme Cold warnings. The town station’s 1991–2020 normals give a January low of about −21 °C and a coldest night of the year averaging about −33 °C.",
+     "The practical sign is that height does not decide the cold here. Crested Butte, about 370 m higher at the head of the valley, has January nights about as cold as Gunnison’s in the atlas record, while Alamosa, at a similar elevation in the wider San Luis Valley, averages January nights about 6 °C milder. On inversion mornings, slopes above the valley floor can be warmer than town; this is a general feature of cold pools, and no local measurement of the difference was found."
     ]
    },
    {
-    "id": "gunnison-brief-summer",
-    "title": "Brief summer, big diurnal range",
+    "id": "gunnison-water-and-drought",
+    "title": "Snow, Blue Mesa and dry years",
     "paragraphs": [
-     "Summer is the release valve. The same dry basin air that radiates heat away in January lets July afternoons warm quickly, then drop hard after sunset. Gardens can grow fast under high sun, but frost risk still brackets the season tightly.",
-     "Monsoon storms add another pulse: short, bright mornings, tower-building afternoons, and localized rain that matters more to rangeland and fire behavior than annual totals suggest."
+     "The town itself is dry, with about 286 mm of precipitation a year in the atlas record, but the mountains around it collect far more, and their snow feeds the Gunnison River. Downstream, Blue Mesa Dam, begun in 1962 and finished four years later, holds back Blue Mesa Reservoir, the largest lake entirely within Colorado and the heart of Curecanti National Recreation Area.",
+     "The reservoir shows how sensitive that supply is. The Park Service notes that in 2021 snowpack was about 80% of average, yet Blue Mesa averaged only 45% of full pool and reached as low as 25%, as warmth melted and evaporated snow before it could reach the reservoir. By August 2026 the reservoir was about a quarter full and expected to fall below the level needed to generate hydropower.",
+     "EPA expects summer rain in Colorado to be more likely to decrease than increase and dry spells to lengthen. For a town whose ranches irrigate hay from the river and whose summer economy leans on water recreation, the long-term question is less about heat than about how much snow the surrounding ranges hold each spring."
+    ]
+   },
+   {
+    "id": "gunnison-short-season",
+    "title": "Growing in an 88-day frost-free season",
+    "paragraphs": [
+     "The atlas record gives Gunnison about 88 frost-free days a year and only about 606 growing degree days above 10 °C, a fraction of what lowland gardens enjoy. Frost has been recorded in every month at the station, and the 2023 USDA hardiness map places the town in zone 4a, where the average coldest night of the year falls to about −34 to −32 °C.",
+     "Ranchers adapted early: from 1880 they levelled fields and dug irrigation ditches to grow hay for cattle and horses, and many of those meadows are still worked. Colorado State University Extension’s mountain advice applies to home gardens: favour greens, peas, root crops, potatoes and cabbages, which tolerate light frost, and give tomatoes, squash and peppers a greenhouse or cold frame.",
+     "Summer days are warm and bright, with afternoons near 26 °C, so cool-season crops grow fast once they are in. Gardeners lean on greenhouses, hoop houses and cold frames, choose early-maturing varieties, and plant only after the danger of a hard spring frost has passed. Fruit trees are a gamble, because blossom and harvest both fall inside the frost window."
     ]
    }
   ]
  },
  "history": {
-  "why": "The upper Gunnison is a high, broad valley with an outlet too small to flush winter air. Cold drains off the West Elk and Sawatch ranges and pools on the sage floor under clear Rocky Mountain skies. Light winds let the inversion thicken for days. Ridges can be dramatically warmer than town on those mornings. Elevation near 2347 m sets a short summer; basin geometry sets the famous cold. Monsoon storms punctuate July, then the pool rebuilds as soon as the nights lengthen.",
+  "why": "Gunnison’s cold comes from where it sits, not just how high it is. The town lies on the floor of a broad basin at the meeting of Tomichi Creek and the Gunnison River, with higher land all around. On clear, calm winter nights, snow-covered ground radiates heat to the dry sky, and the chilled, heavy air drains into the valleys and pools on the basin floor beneath warmer air above. The Weather Service has described these Gunnison valley cold pools lingering for days. Summer brings the release: warm, dry afternoons, cool nights and a wetter July and August.",
   "history": [
-   "Captain John Williams Gunnison never saw the town that bears his name. In the late summer of 1853 he led an army survey across these high sage flats, looking for a route for a railroad to the Pacific, and pronounced the canyon below the valley too rough for tracks. A few weeks later, camped beside the Sevier River in Utah, his party was attacked at dawn by Pahvant Ute warriors avenging a killing by emigrants; Gunnison and seven of his men died. The river he had surveyed kept his name, and so did the county and the town that grew up beside it a generation later.",
-   "This was Ute country — the hunting grounds of the Tabeguache and other bands, who followed elk and bison across the basin and wintered in the lower valleys. Gold and silver strikes in the surrounding mountains in the 1870s brought prospectors pouring in; treaties carved the land away piece by piece, and after the Meeker Massacre of 1879 the cry 'the Utes must go' ended with most of the bands marched off to Utah in 1881. That same year the Denver and Rio Grande's narrow-gauge line climbed over Marshall Pass and reached Gunnison, which became a supply centre for mining camps and the cattle ranches that outlasted them. The upper Gunnison country also produced Colorado's most infamous tale: in the spring of 1874 the prospector Alferd Packer walked alone out of the snowbound mountains near what became Lake City, having set out with five companions, and was later convicted of killing them — and suspected of eating them.",
-   "In 1901 the state founded a teachers' college here; it became Western Colorado University, and its giant W, laid out in white stone on Tenderfoot Mountain, looks down on the town. Biologists from the college helped start the Rocky Mountain Biological Laboratory in the ghost town of Gothic in 1928. In the 1960s federal dams downstream created Blue Mesa Reservoir, the largest body of water entirely in Colorado. Through it all the basin's real claim to fame has stayed constant: on still winter nights, cold air drains off the surrounding ranges and pools on the valley floor, making Gunnison one of the coldest towns in the lower forty-eight."
+   "This was Ute country long before it was Gunnison. The Tabeguache, or Taviwach, band, later known as the Uncompahgre Ute, lived along the Gunnison and Uncompahgre river valleys, travelling with the seasons to hunt. Treaties in 1863, 1868 and 1873 drew reservation boundaries around them, and in 1871 a cow camp for the Los Pinos Agency was set up near the present town. After the 1879 fighting at the White River Agency, the Uncompahgre were ordered out of Colorado though they had not taken part, and in 1881 they were moved to a new reservation, the Ouray Reservation, in Utah.",
+   "Prospectors and ranchers moved in behind the treaties. Gunnison was incorporated on 1 March 1880, and in 1881 the Denver and Rio Grande built its narrow-gauge mainline over Marshall Pass on the way west through Gunnison; the railroad stayed the town’s main link to the outside into the 1950s. The short growing season ruled out most farming, so from 1880 settlers turned to cattle, levelling fields and cutting ditches to grow irrigated hay. The railroad served the town until the line closed in 1955.",
+   "In 1901 the state created the Colorado State Normal School here to train teachers; it became Western State College of Colorado in 1923, Western State Colorado University in 2012 and Western Colorado University in 2018, and a large “W” on Tenderfoot Mountain marks it. The university keeps the population young: the median age was 28.4 when the 2020 census counted 6,560 people. In the 1960s the Bureau of Reclamation dammed the Gunnison downstream, creating Blue Mesa Reservoir and, in 1965, what is now Curecanti National Recreation Area."
   ],
-  "deepTitle": "Survey and sage",
+  "deepTitle": "Survey, flu, grouse",
   "deep": [
-   "Gunnison's survey party was part of the great Pacific Railroad Surveys that mapped possible routes across the West in the 1850s. His men measured the Black Canyon downstream and concluded no railroad could follow it; when the Denver and Rio Grande did eventually squeeze a narrow-gauge line partway through in 1882, it was hailed as an engineering marvel. The deepest part of the canyon, now a national park, is so narrow and sheer that some stretches of the river see only minutes of direct sunlight a day.",
-   "The Packer case has never quite let go of the region. Packer said he killed only one man, in self-defence, after another had killed the rest; he was convicted of murder at Lake City in 1883, retried and convicted of manslaughter, and eventually paroled. A legend grew that the judge sentenced him by saying there had been only a handful of Democrats in the county and Packer had eaten them — the line was invented by a saloon wit, but it is still quoted. The University of Colorado named its student cafeteria grill after him.",
-   "The basin's wildlife includes one of America's rarest birds. The Gunnison sage-grouse, recognised as a separate species only in 2000, lives almost entirely in the sagebrush around Gunnison; in spring the males gather on leks at dawn to puff out white chests and pop air sacs in a strutting display that birders travel across the country to watch. The species is federally protected, and ranchers and the county have spent years negotiating how to keep its habitat intact.",
-   "Living in Gunnison means respecting January. Temperatures far below −30°C are not unusual on clear, calm mornings, cars need block heaters, and wood smoke hangs in the inversion over town. Summers, by contrast, are dry, sunny and mild, with cool nights that make the town a base for fishing on the Gunnison and Taylor rivers and for the ski and bike trails up the valley at Crested Butte."
+   "Captain John W. Gunnison never saw the town named after him. In 1853 he led an army survey for a Pacific railroad between the 38th and 39th parallels, crossing Cochetopa Pass and the Tomichi Valley before the Black Canyon forced his party south. On 26 October 1853, near the Sevier River in Utah Territory, a band of Pahvant Utes attacked his detachment; Gunnison and seven of his men were killed.",
+   "In late 1918, as Spanish influenza spread across Colorado, Gunnison shut itself off. Highways were barricaded near the county lines, and train passengers were warned they would be arrested and quarantined for five days if they stepped off in town. The isolation held for about two months; it was lifted in February 1919, and when the flu arrived a month later it killed two people.",
+   "The sagebrush of the Gunnison Basin holds the largest population of the Gunnison sage-grouse, described as a separate species only in 2000 and listed as threatened under the Endangered Species Act in December 2014. Each spring, from late February to April, the males gather in the early morning on open leks next to dense sagebrush to strut and display; a 2019 survey estimated about 1,800 birds left in Colorado.",
+   "Science followed the scenery north. In 1928 the Rocky Mountain Biological Laboratory was founded in the abandoned mining town of Gothic, near Crested Butte, and it has since supported more than 1,500 published studies of mountain ecology, pollination and climate change."
   ]
  },
  "hero": {
-  "file": "Blue Mesa Landscape.jpg",
-  "alt": "Blue Mesa Reservoir in Gunnison's high cold-pool country"
+  "file": "Main Street of Gunnison, CO.jpg",
+  "alt": "Storefronts along Main Street in Gunnison, Colorado, just north of Tomichi Avenue"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryShort",
+    "claim": "January nights average about −21 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly lowC Jan −21.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Still winter air pools under stubborn inversions",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/gjt/January2025_ClimateSummary.pdf",
+    "quote": "valley cold pools in the Upper Yampa and Gunnison valleys struggled to see any warming at all thanks to stubborn inversions",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Station record low −44 °C on 25 December 1924; record high 41 °C on 3 August 1894",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "hottest temperature recorded in Gunnison was 105 °F (41 °C) on August 3, 1894, while the coldest temperature recorded was −47 °F (−44 °C) on December 25, 1924",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 88 frost-free days; summer afternoons near 26 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 88; summer meanHighC 25.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Cold air in the valleys settles into Gunnison at night; one of the coldest places in winter in the US",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "cold air in all the valleys settles into Gunnison at night, making it one of the coldest places in winter in the United States",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Station 1991–2020 January low about −21 °C; mean coldest night about −33 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "Mean daily minimum … −6.4 (−21.3) … Mean minimum … −26.8 (−32.7)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Crested Butte 36 km north, January nights −21 °C, about 640 mm, snow on the ground about 250 days; 2,720 m elevation",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "crested-butte-co sheet: Jan lowC −21.1, precip 644.2 mm, snowpackDays 250.3; bearing 353°, 36.5 km",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Alamosa 150 km southeast, January nights near −16 °C, 118 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "alamosa-co sheet: Jan lowC −15.6, frostFreeDays 118; bearing 142°, 150 km",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Leadville 96 km northeast, about 750 m higher, January nights near −14 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "leadville-co sheet: Jan lowC −14.3, elevation 3,094 m; bearing 35°, 95.6 km",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Wide valley at the confluence of Tomichi Creek and the Gunnison River; basin ringed by Continental Divide east, Collegiate Peaks northeast, West Elk west",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison_County,_Colorado",
+    "quote": "located in a wide valley at the confluence of Tomichi Creek and Gunnison River. The county rests in the Gunnison Basin formed by the Continental Divide to the east",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "Gunnison has a warm-summer humid continental climate, abbreviated \"Dfb\"",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Sheet supports Dfb: coldest month mean about −12 °C, four months mean ≥10 °C, 286 mm above the dry threshold (about 209 mm)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan mean (−3.5−21.2)/2; Jun–Sep means 13.9–17.2 °C; annual precip 285.7 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Published elevation 7,710 ft (2,350 m)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "Elevation 7,710 ft (2,350 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "USDA zone 4a",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/colorado/gunnison/climate-data",
+    "quote": "PlantMaps lists Gunnison in USDA Plant Hardiness Zone 4a … -30°F to -25°F",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Station mean coldest night −32.7 °C falls inside zone 4a (−34.4 to −31.7 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "Mean minimum °F (°C) … −26.8 (−32.7)",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Largest Gunnison sage-grouse population in the Gunnison Basin sagebrush",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison_grouse",
+    "quote": "with the largest population residing in the Gunnison Basin region in Colorado",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Ranchers levelled fields and cut ditches to grow hay from 1880",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "Irrigation ditches also had to be cut into the ground to properly irrigate the fields in order to grow hay",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Evanston loam deep, well drained, on alluvial fans and valley-fill slopes; surface pH 7.0; calcareous substratum",
+    "verdict": "supported",
+    "sourceUrl": "https://dnrweblink.state.co.us/DRMSSearch/0/doc/518260/Page8.aspx",
+    "quote": "Evanston soils … deep and well drained … alluvial fans and valley-fill slopes … surface pH of 7.0",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Mountain gardens do best with cool-season vegetables; high country lacks heat units for warm-season crops",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains",
+    "quote": "Mountain gardens excel … with cool season vegetables",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Frost recorded in every month at the station",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "Record low … Jul 23 (−5) … Aug 24 (−4)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Lowline Fire July 2023, lightning-caused, north-northwest of Gunnison, about 2,000 acres, evacuations in Squirrel and Mill creeks",
+    "verdict": "supported",
+    "sourceUrl": "https://inciweb.wildfire.gov/incident-information/cogmf-lowline-fire",
+    "quote": "lightning … ridge between Squirrel and Mill Creeks about 14 miles north-northwest of Gunnison … now at 1999 acres",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "County CWPP completed June 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://gunnisoncounty.org/DocumentCenter/View/16302/01_Gunnison-County-CWPP_Final_2025",
+    "quote": "Gunnison County Community Wildfire Protection Plan was completed in June 2025",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Much of the western edge of town is in a floodplain; Gunnison River and Tomichi Creek can flood",
+    "verdict": "supported",
+    "sourceUrl": "https://www.gunnisonco.gov/departments/building/flood_preparedness/",
+    "quote": "Much of the western edge of the city is in a floodplain",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "2021 snowpack about 80% of average; Blue Mesa averaged 45% and reached 25% of full pool",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/000/drought-at-curecanti.htm",
+    "quote": "in 2021 snowpack was around 80% of average but Blue Mesa averaged only 45% of full pool and reached as low as 25% of full pool",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Blue Mesa about a quarter full in August 2026, expected below minimum power pool",
+    "verdict": "supported",
+    "sourceUrl": "https://coloradosun.com/2026/08/07/blue-mesa-largest-reservoir-colorado-quarter-full-official-actions/",
+    "quote": "expected to drop below its minimum power pool by November at the earliest",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "January 2025 brought the Grand Junction office’s first Extreme Cold warnings",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/gjt/January2025_ClimateSummary.pdf",
+    "quote": "this cold was extreme enough to warrant the first Extreme Cold warnings issued out of this office",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −31 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldest night of an average year −31.4 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "No days above 35 °C; July afternoons about 27 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 0; Jul highC 27",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "2026 Gold Mountain Fire started near Ouray and entered southwestern Gunnison County",
+    "verdict": "supported",
+    "sourceUrl": "https://emergency.gunnisoncounty.org/gold-mountain-fire/",
+    "quote": "The Gold Mountain Fire entered southwestern Gunnison County and triggered a MANDATORY EVACUATION notice",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "EPA expects Colorado wildfires to be more severe and frequent",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "increase the severity, frequency, and extent of wildfires in Colorado",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "About ten days of measurable precipitation each in July and August",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "Average precipitation days (≥ 0.01 in) … 10.1 | 10.7",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "6,560 (2020); 9.4% of housing units vacant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "There were 2,831 housing units, of which 9.4% were vacant",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Middle Bridge on US 50 alternating one-way traffic from October 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cure/planyourvisit/directions.htm",
+    "quote": "Starting October 16, 2024, the bridge will be open 24 hours, seven days a week for alternating one-way traffic",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Gunnison median age 28.4; regional airport; Bustang to Denver; RTA bus to Crested Butte",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "The median age was 28.4 years … Gunnison is part of the statewide Bustang system, which connects the town to Denver",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Crested Butte 1,639 (2020); former coal-mining town in the Slate River Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+    "quote": "The town population was 1,639 at the 2020 United States census. A former coal mining town nestled in the Slate River Valley",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Almont: unincorporated; Taylor and East rivers form the Gunnison; platted 1881 on a ranch; about 15 km NNE (bearing 28°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Almont,_Colorado",
+    "quote": "The Taylor River and East River meet in Almont where they become the Gunnison River … platted in 1881 on the Fisher Ranch",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Pitkin 72 (2020), founded 1879, said to be first mining camp west of the Divide; 36 km east (bearing 79°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pitkin,_Colorado",
+    "quote": "Pitkin was founded in 1879, and is said to be Colorado's first mining camp west of the Continental Divide",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Hartman Rocks: over 14,000 acres (5,600 ha), 45 miles (72 km) singletrack, climbing crags, 16 miles (26 km) groomed ski roads",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/visit/hartman-rocks-recreation-area",
+    "quote": "Hartman Rocks has 45 miles of singletrack trail … In the winter months, 16 miles of roads are groomed",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Blue Mesa largest lake entirely within Colorado, in Curecanti NRA",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blue_Mesa_Reservoir",
+    "quote": "The largest lake located entirely within the state … Managed as part of the Curecanti National Recreation Area",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Curecanti boundary begins shortly after leaving Gunnison on US 50",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cure/planyourvisit/directions.htm",
+    "quote": "The park boundary begins shortly after leaving Gunnison",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Float Almont to Gunnison about 16 km; whitewater park below the US 50 bridge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "rent a raft in Almont and drift 10 miles (16 km) down the Gunnison River … Below the Hwy 50 bridge … is the whitewater park",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "South Rim Visitor Center 101 km from Gunnison",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/blca/planyourvisit/directions.htm",
+    "quote": "63 miles (101 km) northwest of Gunnison, Colorado",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Cattlemen’s Days PRCA rodeo over 10 days, 112th year in 2012, 4-H and FFA scholarships",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "takes place over a 10-day period in July featuring PRCA Rodeo … 112th year … for the year 2012",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Skiing at Crested Butte Mountain Resort and Monarch; RTA bus",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "skiing at Crested Butte Mountain Resort, skiing at Monarch Ski Area",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near −2 °C, nights near −19 °C, January about −21 °C, snow on the ground about 194 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC −2, meanLowC −19.1; snowpackDays 193.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "April afternoons about 13 °C, nights about −5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Apr highC 13.4, lowC −5.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 26 °C, nights near 6 °C, swing about 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 25.7, meanLowC 5.5; summerDayNightSwingC 20.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September 22/1 °C; October nights about −5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep highC 21.7, lowC 1.2; Oct lowC −5.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Frost on about 241 days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frost days 241.3 per year",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Gunnison 3SW at 2,323 m; precipitation normal 269 mm; snowfall about 116 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00053662&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "GUNNISON 3SW … 2323.2 … ANN-PRCP-NORMAL 10.60 … ANN-SNOW-NORMAL 45.5",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Most of Colorado warmed 1–2 °F in the last century; April snowpack down 20–60%; summer rain more likely to decrease",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "Most of the state has warmed one or two degrees (F) in the last century",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Summer highs +0.2 °C, January lows +0.1 °C since 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2; janLowDeltaC 0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Annual precipitation about 286 mm; 606 growing degree days; 88 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm 285.7; growingDegreeDaysBase10C 606",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Blue Mesa Dam begun 1962, finished four years later",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blue_Mesa_Reservoir",
+    "quote": "Blue Mesa Dam, which was begun in 1962 … Finished four years later",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Tabeguache band lived in the Gunnison and Uncompahgre river valleys, travelling seasonally",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Uncompahgre_Ute",
+    "quote": "They lived in river valleys of the Gunnison River and Uncompahgre River … They traveled seasonally",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Treaties 1863, 1868, 1873; 1871 cow camp near present Gunnison",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison_County,_Colorado",
+    "quote": "In 1871, a cow camp was started near the present site of Gunnison",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Uncompahgre ordered out of Colorado though not fighting; removed 1881 to the Ouray Reservation, Utah",
+    "verdict": "supported",
+    "sourceUrl": "https://historytogo.utah.gov/ouray-chief/",
+    "quote": "the Uncompahgre … was also ordered to leave Colorado despite not fighting",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history",
+    "claim": "Incorporated 1 March 1880",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "Incorporated March 1, 1880",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "D&RG narrow-gauge mainline over Marshall Pass 1881; line closed 1955",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marshall_Pass",
+    "quote": "In 1881, the narrow gauge mainline of the Denver and Rio Grande Western Railroad was built across Marshall Pass … closed with the Gunnison Division in 1955",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Normal School 1901; Western State College 1923; renamed 2012 and 2018; W on Tenderfoot Mountain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Western_Colorado_University",
+    "quote": "Western State College of Colorado (1923–2012) Western State Colorado University (2012–2018)",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Curecanti established 1965",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/000/drought-at-curecanti.htm",
+    "quote": "Water is the reason Curecanti was established in 1965",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "John W. Gunnison 1853 survey, Cochetopa Pass, Tomichi Valley, Black Canyon; killed 26 October 1853 with seven men by Pahvants",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/John_W._Gunnison",
+    "quote": "On the morning of October 26, 1853, Gunnison's party was attacked by a band of Pahvants … Gunnison and seven of his men were killed",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "1918 isolation, barricades, five-day quarantine threat; lifted February 1919; flu killed two",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "the isolation was lifted in February 1919 only to have the flu arrive a month later, killing two people",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Sage-grouse described 2000; threatened December 2014; leks late February–April; 2019 estimate 1,800 in Colorado",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison_grouse",
+    "quote": "protected as a threatened species starting on December 22, 2014 … A 2019 survey found the population in Colorado to be reduced to an estimated 1,800",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "RMBL founded 1928 in Gothic; over 1,500 publications",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rocky_Mountain_Biological_Laboratory",
+    "quote": "RMBL was founded in 1928 on the remains of an abandoned mining town in Gothic … Over 1500 scientific publications",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Main Street of Gunnison, CO.jpg; CC BY-SA 4.0; storefronts on Main Street just north of Tomichi Ave",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Main_Street_of_Gunnison,_CO.jpg",
+    "quote": "Image of street and storefronts along Main Street, just north of where it meets Tomichi Ave in Gunnison, Colorado.",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "Crested Butte, about 36 km north and about 360 m higher, has January nights about as cold, which shows the effect of the basin floor rather than simple height.",
+    "now": "Crested Butte, about 36 km north and about 370 m higher, has January nights about as cold, which suggests that the basin floor, not height alone, sets the cold.",
+    "why": "Wikipedia gives Crested Butte an elevation of 2,720 m; 2,720 − 2,347 = 373 m, so about 370 m, not 360 m. “Shows” overstated an inference from two grid records; softened to “suggests”."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "cool nights, July and August thunderstorms,",
+    "now": "cool nights, a wetter July and August,",
+    "why": "No opened source describes Gunnison’s summer rain as thunderstorms; the station table and datasheet show only that July and August are wettest."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Loamy and gravelly alluvium on the valley floor and alluvial fans, with stony soils on the surrounding sagebrush hills",
+    "now": "Deep loams on alluvial fans and valley-fill slopes, with river alluvium on the valley floor",
+    "why": "The 1975 survey (search result) describes Evanston soils as deep, well-drained loams on alluvial fans and valley-fill slopes; “gravelly” and “stony” were not found."
+   },
+   {
+    "field": "place.soil.waterHolding",
+    "was": "low",
+    "now": "moderate",
+    "why": "Deep loams, as the survey describes, hold a moderate amount of water; “low” matched the unsupported gravelly reading."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The 1975 NRCS soil survey of the Gunnison Area describes deep, well-drained Evanston loams on alluvial fans and valley sides; no published pH range for the town’s soils was found, so the pH range shown is an editor’s estimate, and the texture is a general reading of the survey excerpts.",
+    "now": "The 1975 soil survey of the Gunnison Area describes deep, well-drained Evanston loams on alluvial fans and valley-fill slopes, mapped mainly along Ohio and Tomichi creeks and mostly above the town’s height; its typical profile has a near-neutral surface (pH 7.0) over a strongly calcareous subsoil. No published pH range for the town’s own soils was found, so the pH range shown is an editor’s estimate; deeper layers are likely more alkaline.",
+    "why": "Survey excerpts (search result) give a surface pH of 7.0, a calcareous substratum and “valley-fill slopes” at roughly 2,400–3,000 m, not “valley sides” at the town."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Colorado State University Extension advises that cool-season vegetables do best in the mountains; greens, peas, root crops and potatoes cope with light frost, while corn, peppers, squash and melons often fail to ripen above about 2,100 m without a greenhouse or cold frame.",
+    "now": "Colorado State University Extension says mountain gardens do best with cool-season vegetables, because high country does not build up enough summer heat for many warm-season crops such as corn, peppers and squash; greens, peas, root crops and potatoes cope with light frost, and a greenhouse or cold frame widens the choice.",
+    "why": "The “fail to ripen above about 2,100 m” figure came from a search snippet of a Gilpin County page that could not be confirmed; CSU’s mountain fact sheet gives the heat-accumulation reason instead."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "In July 2023 the lightning-caused Lowline Fire north of Gunnison quickly grew to about 275 ha and forced mandatory evacuations in the Mill Creek drainage; the county completed a wildfire protection plan in June 2025.",
+    "now": "In July 2023 the lightning-caused Lowline Fire north-northwest of Gunnison grew to about 800 ha (about 2,000 acres) and forced mandatory evacuations in the Squirrel Creek and Mill Creek drainages; the county completed a wildfire protection plan in June 2025.",
+    "why": "InciWeb updates place the fire north-northwest (early reports said north in error) and later mapping at 1,999 acres (about 809 ha); 275 ha was only the first-day figure. Evacuations covered Squirrel and Mill creeks."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "after record-low runoff in 2026 the reservoir was about a quarter full by August.",
+    "now": "in August 2026 the reservoir was about a quarter full (Colorado Sun).",
+    "why": "“Record-low runoff” was not confirmed by the search result read; the quarter-full figure was."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "lightning from these storms started the 2023 Lowline Fire north of town.",
+    "now": "lightning from a summer storm started the 2023 Lowline Fire north-northwest of town.",
+    "why": "InciWeb places the Lowline Fire north-northwest of Gunnison."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "and US 50 west toward Montrose has run one lane at a time over Curecanti’s Middle Bridge during construction (NPS).",
+    "now": "and since October 2024 traffic on US 50 west toward Montrose has crossed Curecanti’s Middle Bridge one way at a time during construction (NPS).",
+    "why": "Dated to the NPS notice (“Starting October 16, 2024 … alternating one-way traffic”)."
+   },
+   {
+    "field": "place.nearbyContrasts[crested-butte-co].note",
+    "was": "About 36 km north and about 360 m higher",
+    "now": "About 36 km north and about 370 m higher",
+    "why": "Wikipedia gives Crested Butte an elevation of 2,720 m; 2,720 − 2,347 = 373 m, so about 370 m, not 360 m."
+   },
+   {
+    "field": "place.thingsToDo[Hartman Rocks].note",
+    "was": "More than 5,600 ha of BLM land on the edge of town",
+    "now": "More than 5,600 ha of BLM land near town",
+    "why": "The BLM page gives the area but not its position against the town edge."
+   },
+   {
+    "field": "place.thingsToDo[Blue Mesa].note",
+    "was": "Colorado’s largest lake",
+    "now": "The largest lake entirely within Colorado",
+    "why": "Wikipedia: “The largest lake located entirely within the state”."
+   },
+   {
+    "field": "place.thingsToDo[Black Canyon].note",
+    "was": "about 101 km northwest of Gunnison by road, per the Park Service",
+    "now": "about 101 km from Gunnison by road, per the Park Service",
+    "why": "101 km (63 miles) is a road distance; the straight-line bearing is about west, so the compass direction is dropped."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "July and August bring the most rain, often as afternoon thunderstorms over the surrounding mountains.",
+    "now": "July and August bring the most rain, and lightning from a summer storm started the 2023 Lowline Fire.",
+    "why": "No opened source describes afternoon thunderstorms over the mountains; InciWeb confirms the lightning-caused July fire."
+   },
+   {
+    "field": "profile.deepSections[gunnison-cold-pool-engine].paragraphs[2]",
+    "was": "about 360 m higher",
+    "now": "about 370 m higher",
+    "why": "Wikipedia gives Crested Butte an elevation of 2,720 m; 2,720 − 2,347 = 373 m, so about 370 m, not 360 m."
+   },
+   {
+    "field": "profile.deepSections[gunnison-water-and-drought].paragraphs[1]",
+    "was": "In 2026, after record-low snowpack runoff, the reservoir was about a quarter full by August, putting hydropower generation at risk.",
+    "now": "By August 2026 the reservoir was about a quarter full and expected to fall below the level needed to generate hydropower.",
+    "why": "Colorado Sun (search result): about a quarter full, expected to drop below minimum power pool; “record-low runoff” not confirmed."
+   },
+   {
+    "field": "history.why",
+    "was": "Summer brings the release: warm, dry afternoons, cool nights and July and August thunderstorms.",
+    "now": "Summer brings the release: warm, dry afternoons, cool nights and a wetter July and August.",
+    "why": "No opened source describes the summer rain as thunderstorms; July and August are the wettest months."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "and in 1881 army troops forced their move to Utah, where their descendants belong to the Ute Indian Tribe of the Uintah and Ouray Reservation.",
+    "now": "and in 1881 they were moved to a new reservation, the Ouray Reservation, in Utah.",
+    "why": "Search results confirm removal in 1881 to the Ouray Reservation in Utah; the army’s role and the present tribe membership were not stated on an opened page."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "which became a supply and shipping point for the mining camps of the surrounding mountains",
+    "now": "the railroad stayed the town’s main link to the outside into the 1950s",
+    "why": "No opened page calls Gunnison a supply and shipping point; Wikipedia says the D&RG was the primary means of transportation for townspeople into the 1950s."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "it became Western State College of Colorado in 1923 and Western Colorado University in 2012",
+    "now": "it became Western State College of Colorado in 1923, Western State Colorado University in 2012 and Western Colorado University in 2018",
+    "why": "Wikipedia (Western Colorado University): Western State Colorado University (2012–2018), then the present name."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "the males gather at dawn on open leks",
+    "now": "the males gather in the early morning on open leks",
+    "why": "Wikipedia: males perform on leks “in the early morning and evening”."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.flood.note",
+    "claim": "A city manager in 2008 named the spring 1984 snowmelt flood the worst in 25 years",
+    "why": "Only a search snippet of a newspaper page supported it, and a search found no record of a 1984 flood at Gunnison; state floodplain records name 1918 as the most severe known."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "The fast 1984 snowmelt brought flooding and landslides to fifteen Western Slope counties",
+    "why": "Source (coloradovirtuallibrary.org) was only a search lead and the 1984 event could not be confirmed."
+   },
+   {
+    "field": "place.thingsToDo[Blue Mesa].note",
+    "claim": "Low water can close ramps in dry years",
+    "why": "No opened source states it."
+   }
+  ]
  }
 }

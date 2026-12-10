@@ -11,22 +11,20 @@
   "lat": 37.2753,
   "lon": -107.8801,
   "elevationM": 1988,
-  "reliefContext": "Animas River valley in the San Juan Mountains; transition between southern Rockies and Colorado Plateau.",
-  "biome": "Ponderosa pine / pinyon-juniper",
-  "koppen": "BSk / Dfb",
+  "reliefContext": "Durango lies on the floor of the Animas River valley, where the river leaves the San Juan Mountains and runs south toward New Mexico. Fort Lewis College sits on a mesa east of downtown that rises about 110 m above it, and the San Juan high country climbs to the north.",
+  "biome": "Piñon–juniper woodland and mountain shrubland on the lower, drier slopes, grading upward into ponderosa pine with Gambel oak and then mixed conifer in the San Juan National Forest.",
+  "koppen": "Dfb",
   "archetypes": [
-   "mild-winter-foothills",
    "monsoon-edge",
-   "canyon-sheltered"
+   "humidity-refuge"
   ],
   "drivers": [
-   "elevation-lapse-rate",
    "monsoon-lift",
-   "river-moderation"
+   "elevation-lapse-rate"
   ],
-  "summaryShort": "Mild mountain-town climate with reliable monsoon — rare sweet spot of Rocky Mountain weather.",
-  "summaryImmersive": "Durango sits at 1988 m in the Animas River valley, with the San Juan Mountains to the north and the mesa country of the Colorado Plateau to the south. Winters are sunny and mild for the Rockies, with afternoons near 6°C, nights near −9°C and about 140 cm of snow. Summer afternoons reach about 30°C and nights cool to about 11°C. The monsoon arrives in July, and August and September are the wettest months of a year that totals about 470 mm; storms build over the peaks most afternoons. May and June are dry, and that is when wildfire danger is highest. Smoke and drought are the main risks.",
-  "whyDistinct": "River-valley moderation plus southern-Rockies latitude produces warmer winters than altitude implies; reliable monsoon moisture.",
+  "summaryShort": "A railroad-founded college town at the foot of the San Juans, with frosty winters, a dry June and afternoon storms once the monsoon arrives in July.",
+  "summaryImmersive": "The narrow-gauge steam train still leaves Durango’s 1882 depot for Silverton, following the Animas River up into the San Juan Mountains. The town sits at an elevation of 1,988 m, where the river leaves the mountains for the mesa country to the south. Winter afternoons reach about 6 °C and nights fall to about −9 °C, with snow on the ground on about 100 days. June is the driest month. Then, around the second week of July by the National Weather Service’s reckoning, the monsoon arrives: moist southerly air and storms in bursts and breaks, and August as the wettest month of a year that brings about 470 mm. Summer afternoons reach about 30 °C, but nights cool to about 11 °C. The forest is fuel as well as scenery: in 2018 the 416 Fire burned about 21,900 ha north of town, closed the railroad and sent smoke into town.",
+  "whyDistinct": "Durango sits low enough on the southern edge of the San Juan Mountains to escape the worst of their cold: by NOAA’s 1991–2020 normals, January nights average about −11 °C at the Durango station against about −21 °C at Silverton, about 850 m higher. June is usually the driest month, the National Weather Service notes, with high-based storms whose rain evaporates before reaching the ground. From about the second week of July, winds turn southerly and carry moisture from the Pacific and the Gulf of California, and strong surface heating sets off thunderstorms in bursts. In the editor’s reading, the dry air at this height lets afternoons heat quickly and nights cool fast, which is why summer days and nights differ by about 19 °C in the generated record.",
   "climate": {
    "tempHighC": [
     5.4,
@@ -117,62 +115,76 @@
    "hardinessZone": "6a"
   },
   "soil": {
-   "texture": "Sandy loam / alluvium",
-   "drainage": "good",
+   "texture": "Clay-rich soils from shale on the slopes, with river alluvium on the valley floor; texture of individual lots not confirmed from a soil survey",
+   "drainage": "moderate",
    "phRange": [
-    6.8,
-    7.6
+    7,
+    8.2
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The Durango soil series, named for the town and described from the La Plata County soil survey, is a very deep, well-drained soil formed in fine-textured slope deposits derived from shale; its official description calls it slightly alkaline, with pH 7.6 in the deep clay layer. The 7.0–8.2 range is an editor’s estimate, not a published range for the town. Test the soil before planting."
   },
   "growability": {
    "score": 60,
    "hardinessZone": "6a",
    "growsWell": [
-    "Apples",
-    "Hardy stone fruit",
-    "Cool veg"
+    "Apples and pears, still seen in old trees along the railway through the Animas Valley",
+    "Cool-season vegetables, which Colorado State University Extension says do best where nights stay cool",
+    "Apricots, which New Mexico State University notes are adapted to alkaline soils; a sheltered spot improves the chance of fruit"
    ],
    "tricky": [
-    "Heat lovers"
-   ]
+    "Warm-season crops that need a long, hot season: cool nights limit the heat they accumulate",
+    "Trees prone to iron chlorosis on high-pH soils, where iron is bound tightly to soil particles",
+    "Early-blooming fruit exposed to late spring frost"
+   ],
+   "orchard": "Animas Valley orchards once supplied fruit to the mining camps upstream, and hundreds of old apple and pear trees still stand along the railway. New Mexico State University’s fruit guide, written for the neighbouring state, warns that late spring frost often injures apple trees and names late-flowering varieties such as ‘Rome’.",
+   "homeGarden": "The 2023 USDA map places Durango where zone 6a meets 6b along the Animas valley, so choosing plants hardy to 6a gives a margin. With frost-free days numbering only about 144 in the generated record and nights cool even in summer, start warm-season vegetables indoors or under cover, test the alkaline soil, and hold tender transplants back until the last frost has passed."
   },
   "risks": {
    "wildfire": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The 416 Fire, which federal officials allege was started by embers from a coal-burning steam locomotive, burned about 21,900 ha of the San Juan National Forest north of Durango from 1 June 2018, forcing more than 1,300 homes and businesses to evacuate; EPA expects wildfire risk in Colorado to keep rising."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The National Weather Service calls flash flooding one of the region’s deadliest monsoon hazards; after the 416 Fire, heavy rain on the burn scar sent floods that damaged homes and businesses in 2018."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "After a weak monsoon in 2018 the Animas at Durango ran at record lows for the season, and in December 2020 and again in February 2021 it fell below the all-time low recorded in 1913; EPA expects longer dry periods and more severe droughts in Colorado."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The generated record averages about two days a year above 35 °C and no nights above 20 °C; the Durango station’s highest reading in 1991–2018 was 37 °C. Summer afternoons in 1996–2025 were about 0.4 °C warmer than the 1991–2020 means."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −20 °C in the generated record, and the Durango station’s lowest reading in 1991–2018 was −26 °C; frost comes on about 175 nights a year."
    },
    "smoke": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In July 2018 northwest winds carried 416 Fire smoke into Durango and the Highway 550 corridor; EPA notes that wildfire smoke raises medical visits for chest pain and breathing and heart problems."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Monsoon thunderstorms bring heavy bursts of rain from about the second week of July, usually ending by late August; the National Weather Service notes that dry June storms can produce virga and gusty winds at the surface."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "In July 2018 storms on the 416 Fire burn scar sent a mudslide of rock and debris across Highway 550 near Hermosa; the Forest Service’s burn assessment found debris-flow potential greatest in the fire’s southern part, nearest town."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland, far from any coast; no coastal flooding or storm-surge exposure applies here."
    }
   },
   "scores": {
@@ -186,98 +198,1139 @@
   "liveSignals": {
    "costPressure": 62,
    "accessFriction": 46,
-   "note": "Durango's mild San Juan climate attracts Front Range spillover, tightening housing along the Animas corridor; 416 Fire (2018) and ongoing smoke seasons keep wildfire-insurance salient. Mercy Hospital covers daily care and DRO offers regional air access.",
+   "note": "At the 2020 census Durango had 9,150 housing units, 10.8% of them vacant, with a rental vacancy rate of 7.9%; Fort Lewis College had 3,544 students in 2024. Durango–La Plata County Airport, near Ignacio, has regional flights to larger hubs, Mercy Medical Center is among the county’s largest employers, and the nearest bus terminal to Mesa Verde is in Durango.",
    "sources": [
     {
-     "label": "City of Durango — housing",
-     "url": "https://www.durangogov.org/166/Housing"
+     "label": "Wikipedia — Durango, Colorado (2020 census housing, employers, airport)",
+     "url": "https://en.wikipedia.org/wiki/Durango,_Colorado"
     },
     {
-     "label": "Mercy Hospital — Durango",
-     "url": "https://www.mercy.net/locations/colorado/mercy-hospital/"
+     "label": "Wikipedia — Fort Lewis College (tuition waiver, student body)",
+     "url": "https://en.wikipedia.org/wiki/Fort_Lewis_College"
+    },
+    {
+     "label": "National Park Service — Mesa Verde directions (road distance, bus terminal, airports)",
+     "url": "https://www.nps.gov/meve/planyourvisit/directions.htm"
     }
    ]
   },
   "relocationFit": [
-   "active retirees",
-   "outdoor families"
+   "college town",
+   "outdoor recreation",
+   "four-season mountain living",
+   "regional service hub"
   ],
   "travelFit": [
-   "ski and mountain access"
+   "heritage railroad",
+   "Mesa Verde day trips",
+   "skiing",
+   "cycling",
+   "river trail"
   ],
-  "whoWouldLove": "Those who want mountain town without Front Range prices.",
-  "whoMightNot": "Fire-smoke-sensitive.",
-  "confidence": "high"
+  "whoWouldLove": "People who want a real small city with a college, a hospital and an airport, four distinct seasons, skiing about 40 km north, river and trail access in town, and summer nights cool enough to sleep with the windows open.",
+  "whoMightNot": "Anyone sensitive to wildfire smoke, wary of fire and burn-scar flood risk in the surrounding forest, or looking for mild winter nights: frost comes on about 175 nights a year and the growing season is short.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "label": "Silverton, CO",
+    "note": "At the far end of the railway, about 63 km north-northeast at an elevation of about 2,835 m. By NOAA’s 1991–2020 normals the Silverton station is about 5 °C cooler than the Durango station on July afternoons and about 10 °C colder on January nights, and it records about 440 cm of snowfall a year against about 160 cm."
+   },
+   {
+    "placeId": "gunnison-co",
+    "label": "Gunnison, CO",
+    "note": "About 164 km north-northeast across the San Juans, on a high valley floor at an elevation of about 2,350 m where winter air pools; in the atlas record Gunnison is about 11 °C colder than Durango on winter nights and has about 88 frost-free days against 144."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Durango",
+    "role": "hub",
+    "population": "19,071 (2020)",
+    "note": "County seat of La Plata County and home of Fort Lewis College; laid out by the Denver and Rio Grande in 1880 and incorporated in 1881."
+   },
+   {
+    "name": "Bayfield",
+    "role": "town",
+    "population": "2,838 (2020)",
+    "note": "About 26 km east of Durango; named for its founder, W. A. Bay, and incorporated in 1906."
+   },
+   {
+    "name": "Ignacio",
+    "role": "tribal",
+    "population": "852 (2020)",
+    "note": "About 28 km southeast of Durango; headquarters of the Southern Ute Indian Reservation, and Piinuu in the Ute language."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Ride the Durango & Silverton Narrow Gauge Railroad",
+    "kind": "historic",
+    "season": "summer to Silverton; winter to Cascade Wye",
+    "note": "A heritage line on 72.7 km of track to Silverton, a National Historic Landmark District; the depot dates from 1882, and a railroad museum shares the Durango roundhouse with the locomotives."
+   },
+   {
+    "label": "Visit Mesa Verde National Park",
+    "kind": "culture",
+    "season": "spring to autumn",
+    "note": "The park entrance is about 56 km by road west of Durango, per the Park Service, and the first view of a cliff dwelling is about 34 km farther along a steep, narrow, winding road; check the Park Service site for this year’s dates."
+   },
+   {
+    "label": "Walk or ride the Animas River Trail",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "A paved shared-use path along the river through the city, about 11 km long by the visitor bureau’s count; the Animas draws wintering bald eagles to its ice-free water."
+   },
+   {
+    "label": "Ski Purgatory Resort",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "About 40 km north of town, founded in 1965; the summit stands at an elevation of 3,299 m and average snowfall is about 660 cm a year."
+   },
+   {
+    "label": "Watch or ride the Iron Horse Bicycle Classic",
+    "kind": "seasonal",
+    "season": "spring",
+    "note": "Cyclists have raced the steam train from Durango toward Silverton since 1972 (the 2020 race was cancelled), after Tom Mayer won a 1971 bet with his brother Jim, who worked on the train, by beating it to Silverton by bike."
+   },
+   {
+    "label": "Walk Main Avenue",
+    "kind": "urban",
+    "season": "year-round",
+    "note": "A historic district of galleries, shops and restaurants, with the Strater and General Palmer hotels at its south end near the railroad depot."
+   },
+   {
+    "label": "Join Snowdown",
+    "kind": "seasonal",
+    "season": "winter",
+    "note": "A five-day midwinter festival with a Parade of Lights, given a new theme each year since 1983."
+   }
+  ]
  },
  "experience": {
-  "feel": "Durango feels like a Rocky Mountain sweet spot — 1988 m in the Animas Valley where river orientation moderates extremes, winters stay mild by mountain standards, summer afternoons reach about 30°C, and monsoon thunderstorms build against the San Juan peaks every afternoon in July.",
+  "feel": "Dry mountain air that swings hard between day and night: summer afternoons near 30 °C fall to about 11 °C by dawn, and winter afternoons near 6 °C give way to nights near −9 °C. About 470 mm of precipitation a year comes mostly as winter snow and late-summer storms.",
   "seasons": {
-   "winter": "Mild for the Rockies — afternoons near 5°C, nights near −10°C, enough snow for Mesa Verde and Purgatory access, and less bite than higher San Juan towns.",
-   "spring": "Runoff and green-up — the Animas swelling with snowmelt, afternoons climbing through the teens, and the first mountain-biking days on dry trails.",
-   "summer": "Monsoon perfection — highs near 30°C, dramatic afternoon storms against the peaks, cool evenings, and the 416 Fire memory keeping wildfire diligence active.",
-   "autumn": "Golden and crisp — cottonwoods along the Animas turning, the first snow on the San Juans in October, and a functional downtown that sets the town rhythm year-round."
+   "winter": "Afternoons near 6 °C and nights near −9 °C, with frost on about 175 nights a year and snow on the ground on about 100 days. The Durango station’s 1991–2020 normal snowfall is about 160 cm, most of it from December to February; January brings about as much precipitation as July.",
+   "spring": "Afternoons climb from about 12 °C in March to about 23 °C in May, and nights from about −4 °C to 3 °C. Spring is the driest season, about 80 mm in the generated record, and the Animas rises with snowmelt from the San Juans.",
+   "summer": "June is the driest month, about 17 mm. Then the monsoon: from about the second week of July storms come in bursts and breaks, and July and August bring about 105 mm between them. Afternoons run near 30 °C and nights near 11 °C.",
+   "autumn": "The wettest season, about 135 mm: the monsoon is usually over by the end of August but can linger into October, when the Weather Service notes a second rainfall peak across southwest Colorado. Afternoons ease from about 26 °C in September to about 12 °C in November, and nights drop below freezing during November."
   },
-  "travelerFit": "Visitors come for Mesa Verde, San Juan skiing, the Animas River, and a mild mountain town without Front Range prices or crowds.",
-  "residentFit": "It rewards active retirees and outdoor families who want mountain-town life with DRO airport access — if they accept 416 Fire-era smoke seasons and Front Range spillover housing pressure.",
-  "texture": "A rare Rocky Mountain mild-climate pocket — the main things to weigh are wildfire smoke, water constraints, and housing tightening along the Animas corridor."
+  "travelerFit": "Visitors come for the Durango & Silverton Narrow Gauge Railroad, Mesa Verde about 56 km by road to the west, skiing at Purgatory, the Animas River Trail and the historic hotels of Main Avenue.",
+  "residentFit": "It suits people who want a small city with a college, a hospital, an airport and mountains close at hand, provided they accept wildfire and smoke seasons, burn-scar flood risk, a short growing season and a river that runs very low in dry years.",
+  "texture": "The forested slopes that make Durango beautiful are also its main hazard. In 2018 the 416 Fire closed the railroad, the ski area and the national forest, and storms on the burn scar then sent mud across Highway 550; three years earlier the Gold King spill turned the river orange."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Durango La Plata County AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Durango, CO (USC00052441), annual normals",
+    "kind": "noaa",
+    "note": "Annual snowfall normal 63.7 in (about 162 cm); precipitation 19.62 in (about 498 mm).",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00052441&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL"
+   },
+   {
+    "label": "Wikipedia — Durango, Colorado (history, 1991–2020 station normals and extremes, 2020 census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Durango,_Colorado"
+   },
+   {
+    "label": "US Forest Service — 416 Fire Burned Area Emergency Response executive summary, San Juan National Forest (2019)",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/media/73485"
+   },
+   {
+    "label": "Wikipedia — 416 Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/416_Fire"
+   },
+   {
+    "label": "National Weather Service Grand Junction — The Southwest Monsoon",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/gjt/monsoon"
+   },
+   {
+    "label": "US EPA — What Climate Change Means for Colorado (EPA 430-F-16-008, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Colorado",
+    "kind": "usda",
+    "note": "Durango’s town dot sits where 6a meets lighter 6b shading along the Animas valley.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png"
+   },
+   {
+    "label": "National Park Service — Mesa Verde directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/meve/planyourvisit/directions.htm"
+   },
+   {
+    "label": "Wikipedia — Durango and Silverton Narrow Gauge Railroad",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Durango_and_Silverton_Narrow_Gauge_Railroad"
+   },
+   {
+    "label": "Wikipedia — 2015 Gold King Mine waste water spill",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2015_Gold_King_Mine_waste_water_spill"
+   },
+   {
+    "label": "Wikipedia — Animas River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Animas_River"
+   },
+   {
+    "label": "Wikipedia — Fort Lewis College",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Lewis_College"
+   },
+   {
+    "label": "Wikipedia — Silverton, Colorado (1991–2020 station normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Silverton,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Southern Ute Indian Reservation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Southern_Ute_Indian_Tribe_of_the_Southern_Ute_Reservation"
+   },
+   {
+    "label": "Romme et al. — The Forests of Southwestern Colorado and the South Central Highlands (Colorado Forest Restoration Institute)",
+    "kind": "other",
+    "url": "https://cfri.colostate.edu/wp-content/uploads/sites/22/2018/03/Romme_ForestsSouthCentral-Highlands.pdf"
+   },
+   {
+    "label": "Wikipedia — Purgatory Resort",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Purgatory_Resort"
+   },
+   {
+    "label": "Wikipedia — Bayfield, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bayfield,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Ignacio, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ignacio,_Colorado"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Durango series",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DURANGO.html"
+   },
+   {
+    "label": "The Journal (Cortez) — Animas River, once again, sets record low flow",
+    "kind": "other",
+    "url": "https://the-journal.com/?p=23694"
+   },
+   {
+    "label": "Fort Lewis College Center of Southwest Studies — Animas City records finding aid",
+    "kind": "other",
+    "url": "https://swcenter.fortlewis.edu/learn/our-collections/finding-aids/animas-city-colo-records"
+   },
+   {
+    "label": "Durango Herald — And the West is History: Animas City aerial photo, ca. 1920",
+    "kind": "other",
+    "url": "https://dh.durangoherald.com/articles/southwest-life/and-the-west-is-history-animas-city-aerial-photo-ca-1920/"
+   },
+   {
+    "label": "US Department of Energy — Durango, Colorado, Disposal and Processing Sites fact sheet",
+    "kind": "other",
+    "url": "https://www.energy.gov/lm/articles/durango-colorado-disposal-and-processing-sites-fact-sheet"
+   },
+   {
+    "label": "Fort Lewis College — Move to Durango (history of the Old Fort)",
+    "kind": "other",
+    "url": "https://www.fortlewis.edu/about-flc/Initiatives/The-Old-Fort/History/Move-to-Durango"
+   },
+   {
+    "label": "Colorado Public Radio — Bike vs. train: the story behind Durango’s Iron Horse Bicycle Classic (2022)",
+    "kind": "other",
+    "url": "https://cpr.org/2022/05/26/bike-vs-train-the-story-behind-durangos-iron-horse-bicycle-classic"
+   },
+   {
+    "label": "Rocky Mountain PBS — After 2020’s COVID cancellation, Durango’s Iron Horse race climbs back",
+    "kind": "other",
+    "url": "https://www.rmpbs.org/news/rocky-mountain-pbs/after-2020s-covid-cancellation-durangos-iron-horse-race-climbs-back"
+   },
+   {
+    "label": "KOAA — Flash flooding causes mudslides near 416 Fire burn scar (17 July 2018)",
+    "kind": "other",
+    "url": "https://koaa.com/news/2018/07/17/flash-flooding-causes-mudslides-near-416-fire-burn-scar"
+   },
+   {
+    "label": "Durango Magazine — Red Apple Flyer history",
+    "kind": "other",
+    "url": "https://www.durangomagazine.com/red-apple-flyer-history"
+   },
+   {
+    "label": "New Mexico State University — Guide H-310, fruit for New Mexico orchards",
+    "kind": "other",
+    "url": "https://pubs.nmsu.edu/_h/H310.pdf"
+   },
+   {
+    "label": "New Mexico State University — Guide H-171, Iron Chlorosis",
+    "kind": "other",
+    "url": "https://pubs.nmsu.edu/_h/H171/"
+   },
+   {
+    "label": "Colorado State University Extension — Vegetable Gardening in the Mountains",
+    "kind": "other",
+    "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains"
+   },
+   {
+    "label": "Visit Durango — Animas River Trail",
+    "kind": "other",
+    "url": "https://www.durango.org/places/trail-systems/animas-river-trail/"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the generated record is grid-only, with station validation pending, so its confidence is low. The grid cell lies 4 m from the atlas elevation of 1,988 m (GNIS gives 1,991 m). Snowfall and record temperatures are NOAA 1991–2020 normals and 1991–2018 extremes for the Durango station, a different period from the grid. The hardiness zone is read from the 2023 USDA map, where Durango sits on the 6a/6b line, the soil pH range is an editor’s estimate, and the risk levels and archetype tags are editorial.",
   "climateChange": {
-   "outlook2050": "Warmer; fire pressure continues.",
-   "outlook2100": "Water-constrained.",
+   "outlook2050": "EPA reports that most of Colorado warmed about 0.5–1 °C in the last century and expects the changing climate to reduce water supplies and raise wildfire risk in coming decades. In Durango’s generated record, 1996–2025 summer afternoons were already about 0.4 °C warmer than the 1991–2020 means, with precipitation about 4% lower.",
+   "outlook2100": "EPA expects summer rainfall in Colorado more likely to decrease than increase, longer dry periods and more severe droughts. No downscaled projection for Durango is available in this atlas, so later-century figures are not given.",
    "keyShifts": [
     {
-     "variable": "Fire risk",
-     "direction": "up"
+     "variable": "April snowpack",
+     "direction": "down",
+     "note": "Down 20–60% at most Colorado monitoring sites since the 1950s, per EPA; snowmelt feeds the Animas."
+    },
+    {
+     "variable": "Wildfire risk",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of Colorado wildfires."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA expects longer dry periods; the Animas at Durango fell below its 1913 record low in December 2020 and again in February 2021."
+    },
+    {
+     "variable": "Summer highs",
+     "direction": "up",
+     "note": "About 0.4 °C higher in the 1996–2025 grid means than in 1991–2020."
     }
    ],
-   "resilienceNote": "Moderate elevation buffer."
-  }
- },
- "history": {
-  "why": "Durango occupies a north–south Animas River valley at 1988 m, tucked between San Juan peaks and the Colorado Plateau. The valley orientation and river corridor take the edge off Rocky Mountain winter compared with higher parks. Southern latitude helps. Summer monsoon still builds on the San Juans and throws thunderstorms down the valley. It is a foothill-mountain hybrid: cold enough for snow, mild enough that January afternoons can feel surprisingly open. Smoke from regional fires is the newer summer modifier.",
-  "immersive": "Narrow-gauge steam hangs in the Animas corridor on a cool morning while the San Juans still hold last night's snow on the high peaks. Downtown brick warms faster than the canyon mouths; by afternoon a monsoon tower may be blooming over Engineer Mountain. Winter is real but shorter-feeling than in Gunnison or Leadville because the valley opens south toward Mesa Verde country. That is river-valley moderation at the mountain front. Fire season now paints the same pretty light a dirty orange, a reminder that the forested walls are fuel as well as scenery.",
-  "seasons": {
-   "summer": "Hot, dry June afternoons near 30°C, then the monsoon: from early July, thunderheads build over the San Juans by lunchtime and roll down the Animas valley with lightning, gusts and a short, hard downpour that leaves the streets steaming. Nights fall to about 11°C, the river runs cold and green for tubers, and the steam train's whistle echoes up the canyon every morning — though in bad fire years the forest closes and smoke settles in."
+   "resilienceNote": "In the editor’s reading, Durango’s height keeps summer nights cool and extreme heat rare, but water, fire and smoke, not temperature, are where a warmer climate will be felt first."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Silverton (≈60 km N, ≈850 m higher)",
-    "note": "At the end of the railway in a high mountain bowl, Silverton runs about 8°C cooler in summer, gets several times Durango's snow, and stays white well into spring."
+    "id": "a-monsoon-that-starts-in-july",
+    "title": "A monsoon that starts in July",
+    "paragraphs": [
+     "June is the quiet month. The National Weather Service’s Grand Junction office notes that June is usually the driest month on Colorado’s Western Slope; its storms tend to be high-based, their rain evaporating before it reaches the ground as virga, which can stir gusty winds at the surface. Durango’s generated record agrees, giving June about 17 mm, the least of any month, with afternoons near 29 °C.",
+     "The change comes from a shift in the winds. As high pressure shifts east, the Weather Service explains, winds turn more southerly and moisture streams north from the Pacific and the Gulf of California. For western Colorado the monsoon generally begins around the second week of July and is usually over by the end of August, though it can last into October.",
+     "It does not rain every day. The Weather Service describes bursts, when moisture and surface heating set off widespread thunderstorms, and breaks, when high pressure returns and cuts off the moisture. In Durango’s record, July and August together bring about 105 mm and September another 53 mm, so late summer and early autumn hold about a third of the year’s precipitation."
+    ]
    },
    {
-    "label": "Farmington, NM (≈75 km S, ≈350 m lower)",
-    "note": "Down on the high desert of the San Juan Basin, summers run hotter and the year brings roughly half of Durango's precipitation."
+    "id": "fire-then-mud",
+    "title": "Fire, then mud, on the same slopes",
+    "paragraphs": [
+     "The 416 Fire started on 1 June 2018 next to the railway tracks north of Durango, in hotter-than-average weather, with Forest Service crews citing deepening drought. It burned about 21,900 ha by the Forest Service’s count, mostly in the Hermosa area of the San Juan National Forest, closed Highway 550 at times, and forced more than 1,300 homes and businesses to evacuate, though no structure was destroyed by the flames.",
+     "The cost to the town came through tourism. The railroad, Purgatory and the national forest all closed, Silverton cancelled its Fourth of July fireworks, and steam trains to Silverton did not resume until 17 July. Federal officials alleged that embers from a coal-burning locomotive started the fire; the railroad settled two lawsuits in 2022 and has since converted most or all of its steam locomotives to burn oil.",
+     "The monsoon then brought the second hazard. The Forest Service’s burn assessment warned that fire-damaged soils shed water and that debris-flow potential was greatest in the southern part of the fire, nearest the valley. In July 2018 storms on the burn scar sent a mudslide of rock and debris across Highway 550 near Hermosa, and floods damaged homes and businesses below the burn area."
+    ]
+   },
+   {
+    "id": "a-river-that-runs-orange-and-low",
+    "title": "A river that runs orange, then low",
+    "paragraphs": [
+     "On 5 August 2015 an EPA crew working at the abandoned Gold King Mine above Silverton breached the plug holding back water inside it, releasing about three million US gallons (about 11 million litres) of acidic, metal-laden mine water into Cement Creek and the Animas. The river turned orange through Durango and was closed to recreation until 14 August, and communities downstream, including the Navajo Nation, stopped drawing drinking water from the river.",
+     "Mine drainage was not new. The upper Animas had already lost its fish to decades of metal-laden water, and in the 1990s local opposition had kept the area off the Superfund list for fear of hurting tourism. After the spill, Silverton and San Juan County passed a joint resolution seeking Superfund money, and by 11 August pollutant levels at Durango were back to where they had been before the spill.",
+     "The opposite problem came three years later. After a weak monsoon in 2018 the Animas at the Durango gauge ran at record lows for the season, and in December 2020 and again in February 2021 it fell below the all-time low recorded in 1913. Water from the river is also pumped to Lake Nighthorse, a reservoir built to meet Southern Ute tribal water-rights claims tied to the 2000 amendments to the Colorado Ute Settlement Act."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Durango sits where the Animas River leaves the San Juan Mountains, low enough that its winters are far milder than the high country’s: by NOAA’s normals, January lows average about −11 °C at the Durango station and −21 °C at Silverton up the line. The air is dry, and summer days and nights differ by about 19 °C in the generated record. June is the driest month; then, around the second week of July, southerly winds bring monsoon moisture and thunderstorms break out in bursts. The same forests that frame the valley burn in dry years, and the rain that follows can bring mud down the burned slopes.",
   "history": [
-   "In 1880 the Denver and Rio Grande Railway was pushing its narrow-gauge tracks toward the silver mines of Silverton and needed a town in the Animas valley. There already was one — Animas City, a few kilometres up the river — but its citizens, sensing a payday, held out for a better deal. The railroad's answer was to found a rival town of its own just downstream, lay out lots, and run the tracks straight past Animas City without stopping. Durango was booming within months. Animas City withered, and in 1948 the town that had tried to drive a hard bargain was quietly annexed by the one that replaced it.",
-   "The valley's history runs much deeper. Ancestral Puebloan farmers built pit houses along the Animas and, a short ride west, the cliff dwellings of Mesa Verde. Spanish explorers in the eighteenth century gave the river its haunting full name, El Río de las Ánimas Perdidas en Purgatorio — the River of Lost Souls in Purgatory. The Utes hunted and wintered here until treaties and the mining rush of the 1870s pushed them onto the narrow reservations that the Southern Ute and Ute Mountain Ute tribes still hold to the south. Durango itself was named by a former territorial governor who admired the city of Durango in Mexico.",
-   "The Silverton branch opened in July 1882, threading the Animas canyon on ledges blasted into the cliffs, and for decades it carried ore down to Durango's smelter. When mining faded, the line survived on its scenery, playing a supporting role in westerns from How the West Was Won to Butch Cassidy and the Sundance Kid. In 1956 Fort Lewis College moved onto the mesa above town, bringing a Native student tradition with roots in an old army post and boarding school. And on 5 August 2015, a federal cleanup crew accidentally breached the Gold King Mine above Silverton, sending a plume of mustard-yellow water down the Animas and through the middle of Durango."
+   "Durango’s valley was Ute country. The Capote band of the Ute, now part of the Southern Ute Indian Tribe, lived along the Animas River, and older sites near town, among them the Durango Rock Shelters and Talus Village, record Basketmaker and Pueblo people before them. The Spanish explorer Juan María de Rivera recorded the name Río de las Ánimas, River of Souls, in 1765. As miners sought the San Juans’ metals, the 1873 Brunot Agreement cut back the Ute lands, and in November 1878 the much smaller Southern Ute Reservation, now headquartered at Ignacio, replaced the Consolidated Ute Reservation.",
+   "The town was a railroad project. In 1880 the Denver and Rio Grande chose a site in the Animas Valley for its shops, after a brief negotiation with the existing settlement of Animas City just up the valley, and laid out a new town; it was named by former Governor Alexander C. Hunt after Durango in Mexico and incorporated in 1881. The line reached Silverton on 10 July 1882, its last stretch cut on a ledge blasted into the granite walls of the Animas Canyon, and for decades it carried ore out of the mountains while the Durango smelter and the produce trade sustained the town.",
+   "As mining and freight faded, tourism took over. The railroad began a summer-only train, The Silverton, in 1947, Hollywood westerns filmed along the line, and in 1981 the branch was sold to become the Durango & Silverton Narrow Gauge Railroad. Fort Lewis A&M College, as it was then called, moved from Hesperus to a mesa east of downtown in 1956, and the Southern Ute Indian Reservation now heads the county’s list of employers. Durango had 19,071 residents at the 2020 census, and Fort Lewis College’s cycling team had won 23 national championships by 2017."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Bets, mills, a fort",
   "deep": [
-   "The Durango and Silverton Narrow Gauge Railroad is one of the longest-running steam operations in America, still pulling coal-fired locomotives built in the 1920s up 72 km of track from 1882. It has also turned into a sporting rival. In 1972 a cyclist named Tom Mayer challenged his brother Jim, a brakeman on the train, to a race to Silverton over two high passes. Tom won, and the Iron Horse Bicycle Classic has been run every Memorial Day weekend since, with thousands of riders trying to beat the steam engine up the mountain.",
-   "During the Second World War, the old smelter site on the edge of town was reworked into a mill that extracted vanadium and uranium from Colorado Plateau ore, some of it destined for the Manhattan Project. The radioactive tailings sat in piles beside the river for decades before they were hauled away in the 1980s and 1990s. Durango's later reputation as a clean, outdoorsy mountain town was built partly on that cleanup.",
-   "Fort Lewis began in 1878 as a cavalry post meant to watch the Utes, became a federal boarding school for Native children in 1891, and was handed to the state on the condition that Native students would always be educated there free of charge. The college that grew from it honours that promise today, and a large share of its students come from dozens of tribal nations — an unusual legacy for an institution born as a fort.",
-   "The Gold King spill released about 11 million litres of acidic, metal-laden water from an abandoned mine, turning the river an eerie orange-yellow for days and forcing the Navajo Nation, far downstream, to stop drawing water for its farms. It led to the Bonita Peak Mining District Superfund site, which wraps dozens of old leaking mines into one cleanup. Three years later the 416 Fire, blamed on cinders from the steam train, burned for weeks in the forest north of town and shut down the railroad for much of a summer."
+   "The town’s most famous race began as a bet. In 1971 Tom Mayer wagered his brother Jim, who worked on the train, that he could beat it to Silverton by bike, on a road route longer than the track. He won, and in 1972 the first Iron Horse Bicycle Classic drew a field of 36 riders; it has been run ever since, apart from a cancellation in 2020.",
+   "Animas City, the older settlement the railroad passed over, survived for decades just up the valley from its rival. Short of money and dependent on Durango for its water, its voters approved annexation in October 1947, and on 1 January 1948 it became part of Durango; its streets were renamed to match Durango’s numbered grid.",
+   "The old lead smelter site had a wartime second life. In 1942 the United States Vanadium Corporation built a vanadium mill there, and from 1943 it recovered uranium from its tailings for the Manhattan Project; after the war it ran as a uranium and vanadium mill until 1963. By 1991 the Department of Energy had moved its radioactive tailings to a disposal cell in Bodo Canyon.",
+   "Fort Lewis began as an army post, built at Pagosa Springs in 1878 and moved to Hesperus in 1880, and became a federal boarding school for Native children in 1891. When the federal government handed it to Colorado in 1911, the deed required that Native students be admitted free of tuition in perpetuity. The college still honours it: about 37% of its students are Native American or Alaska Native, from 166 tribes and villages."
   ]
  },
  "hero": {
   "file": "Animas River just north of downtown Durango, CO.jpg",
-  "alt": "Animas River valley just north of Durango"
+  "alt": "The Animas River just north of downtown Durango, Colorado, photographed on 3 June 2013"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons about 6 °C, nights about −9 °C; snow on the ground about 100 days; about 470 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 6.1, meanLowC −8.5; snowpackDays 100.3; annual precipMm 472",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "June driest (about 17 mm); July and August about 105 mm; afternoons near 30 °C, nights near 11 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "June precipMm 17.1; July 48.8, August 58; summer meanHighC 29.8, meanLowC 10.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Spring driest season, about 80 mm; March high 12 °C to May 23 °C; nights −4 to 3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "spring precipMm 82.3; highC Mar 12.5, May 22.6; lowC Mar −4, May 3.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Autumn wettest season, about 135 mm; September 26 °C to November 12 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "autumn precipMm 137; highC Sep 25.7, Nov 11.7; lowC Nov −3.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About two days above 35 °C, no nights above 20 °C; summer highs 0.4 °C above 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 2; nightsAbove20C 0; jjaHighDeltaC 0.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −20 °C; frost on about 175 nights; 144 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC −19.8; frostDays 174.6; frostFreeDays 144",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb: coldest month mean below 0 °C, driest summer month above a third of wettest winter month, warmest month below 22 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan mean −2.1 °C; June 17.1 mm vs January 48.5 mm; July mean 21.8 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Gunnison about 11 °C colder on winter nights; 88 frost-free days against 144",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Gunnison winter meanLowC −19.1, frostFreeDays 88; Durango −8.5, 144",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Durango station January mean minimum about −11 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango,_Colorado",
+    "quote": "Mean daily minimum °F (°C) 13 (−11) January",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Silverton station January mean minimum −21.1 °C, July maximum 23.7 °C, snowfall 438 cm; elevation 2,835 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silverton,_Colorado",
+    "quote": "Mean daily minimum −5.9 (−21.1) Jan; average snowfall 172.6 (438.4); Elevation 9,302 ft (2,835 m)",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Durango station snowfall normal about 160 cm, mostly December–February",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango,_Colorado",
+    "quote": "Average snowfall inches (cm) 19.4 (49) Jan, 15.4 (39) Feb, 13 (33) Dec, 63.7 year",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Station record high 37 °C and record low −26 °C, extremes 1991–2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango,_Colorado",
+    "quote": "Record high °F (°C) 99 (37); Record low −14 (−26)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 19,071 (2020); county seat; home of Fort Lewis College; incorporated 1881",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango,_Colorado",
+    "quote": "The city's population was 19,071 at the 2020 census ... county seat of La Plata County",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Fort Lewis College on a 110 m mesa overlooking downtown",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango,_Colorado",
+    "quote": "sits on a 350-foot (110 m) mesa overlooking downtown Durango",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "9,150 housing units, 10.8% vacant, rental vacancy 7.9%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango,_Colorado",
+    "quote": "There were 9,150 housing units, of which 10.8% were vacant",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Mercy Medical Center fourth-largest employer; DRO near Ignacio",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango,_Colorado",
+    "quote": "4 Mercy Medical Center 901; Durango–La Plata County Airport ... located near Ignacio",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Southern Ute Indian Reservation tops the county employer list (2024 report)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango,_Colorado",
+    "quote": "1 Southern Ute Indian Reservation 1,600",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "D&RG chose site after brief negotiation with Animas City; named by Alexander C. Hunt after Durango, Mexico",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango,_Colorado",
+    "quote": "named by ex-Colorado Governor Alexander C. Hunt ... after Durango, Mexico",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Strater and General Palmer hotels at the south end of Main Avenue near the depot",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango,_Colorado",
+    "quote": "the General Palmer and the Strater, lie at the south end of the avenue",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Snowdown: five-day midwinter festival, Parade of Lights, theme each year since 1983",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango,_Colorado",
+    "quote": "Since 1983, each year's festival has been given a unique theme",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Durango Rock Shelters and Talus Village are Basketmaker sites near town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango,_Colorado",
+    "quote": "Durango Rock Shelters Archeology Site, a Basketmaker and Pueblo culture site",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "416 Fire burned about 21,900 ha north of Durango",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/media/73485",
+    "quote": "a total of 54,130 acres burned on the 416 Fire",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Debris-flow potential greatest in the southern part of the fire",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/media/73485",
+    "quote": "The greatest concerns are in the southern portion of the fire due to increased debris flow potential",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Fire mostly in the Hermosa area of the San Juan National Forest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/media/73485",
+    "quote": "majority of the fire is on the San Juan National Forest in the Hermosa Special Management Area",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Federal officials allege a coal-burning locomotive started the fire; over 1,300 homes and businesses evacuated",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/416_Fire",
+    "quote": "Federal officials allege that embers emitted from a coal-burning steam locomotive ... started the blaze",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "No structures destroyed; railroad, Purgatory, forest closed; steam to Silverton resumed 17 July; 2022 settlements; conversion to oil",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/416_Fire",
+    "quote": "No structures were destroyed by the fire ... steam engine services to Silverton resume on July 17",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Northwest winds brought smoke to Durango in July 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/416_Fire",
+    "quote": "northwest winds caused smokey conditions for communities along Highway 550, including Durango",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Floods in the burn area damaged homes and businesses",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/416_Fire",
+    "quote": "Homes and businesses were damaged later when heavy rains triggered floods in the burn areas",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "June usually driest on the Western Slope; high-based storms and virga",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gjt/monsoon",
+    "quote": "June is usually the driest month on the Western Slope ... many of the thunderstorms are high-based",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Monsoon begins around the second week of July in western Colorado; over by end of August, can last to October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gjt/monsoon",
+    "quote": "the Southwest Monsoon generally begins around the second week of July ... can last as late as October",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Flash flooding one of the deadliest monsoon weather events",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gjt/monsoon",
+    "quote": "they can also result in one of our deadliest weather events: Flash Flooding",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0]",
+    "claim": "April snowpack down 20–60% at most Colorado sites",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "The amount of snowpack measured in April has declined by 20 to 60 percent at most monitoring sites in Colorado",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Summer rainfall more likely to decrease; longer periods without rain; more severe droughts",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "rainfall during summer is more likely to decrease than increase in Colorado",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Wildfire smoke raises medical visits for chest pain, breathing and heart problems",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "increase medical visits for chest pains, respiratory problems, and heart problems",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Most of Colorado warmed 1–2 °F (about 0.5–1 °C) in the last century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "Most of the state has warmed one or two degrees (F) in the last century",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Park entrance about 35 miles (56 km) from Durango; first cliff dwelling view 21 miles (34 km) in; closest bus terminal in Durango",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/meve/planyourvisit/directions.htm",
+    "quote": "about 35 miles west of Durango ... first view of a cliff dwelling is 21 miles",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "72.7 km of track; National Historic Landmark District; Cascade Wye in winter; depot built January 1882; museum in the roundhouse",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango_and_Silverton_Narrow_Gauge_Railroad",
+    "quote": "operates on 45.2 miles (72.7 km) of track between Durango and Silverton",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "The Silverton summer-only train from 24 June 1947; line sold March 1981",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango_and_Silverton_Narrow_Gauge_Railroad",
+    "quote": "the railroad created The Silverton, a summer-only train service, on June 24, 1947",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Line reached Silverton 10 July 1882 on a shelf blasted in the granite Animas Canyon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango_and_Silverton_Narrow_Gauge_Railroad",
+    "quote": "narrow Animas Canyon, which has steep granite walls. They blasted the canyon cliffs off",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Gold King: about 3 million US gallons into Cement Creek; closed to recreation until 14 August; Navajo Nation stopped drawing water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2015_Gold_King_Mine_waste_water_spill",
+    "quote": "The river was closed to recreation until August 14",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Upper Animas already devoid of fish; Superfund listing opposed for fear of hurting tourism",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2015_Gold_King_Mine_waste_water_spill",
+    "quote": "Locals had feared that classifying this as a Superfund site would reduce tourism in the area",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Rivera recorded Río de las Ánimas in 1765",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Animas_River",
+    "quote": "Juan Maria de Rivera of Santa Fe recorded the name Río de las Ánimas (English: River of Souls) in 1765",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Bald eagles winter on the ice-free Animas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Animas_River",
+    "quote": "migratory bald eagles which arrive in the winter months to take advantage of the ice-free river",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Lake Nighthorse filled to satisfy Southern Ute water-rights claims under the 2000 Settlement Act amendments",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Animas_River",
+    "quote": "to satisfy Southern Ute tribal water rights claims associated with the Colorado Ute Settlement Act amendments of 2000",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Fort Lewis built at Pagosa Springs 1878, moved to Hesperus 1880, boarding school 1891, 1911 deed, tuition-free in perpetuity",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Lewis_College",
+    "quote": "Indian students will be admitted free of tuition and on an equality with white students in perpetuity",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "37% Native American/Alaska Native students from 166 tribes and villages",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Lewis_College",
+    "quote": "37% Native American/Alaska Native learners, representing 166 Native American Tribes and Alaska Native Villages",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "3,544 students in fall 2024; 23rd cycling national championship in 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Lewis_College",
+    "quote": "Students 3,544 (Fall 2024); In 2017, FLC's cycling program won its 23rd national championship",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Capote band lived along the Animas River; 1873 Brunot Agreement limited the reservation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Southern_Ute_Indian_Tribe_of_the_Southern_Ute_Reservation",
+    "quote": "they were also living in the San Luis Valley, along the headwaters of the Rio Grande and along the Animas River",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Southern Ute Reservation replaced the Consolidated Ute Reservation in November 1878; Ignacio is headquarters, Piinuu in Ute",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ignacio,_Colorado",
+    "quote": "On November 9, 1878, the Consolidated Ute Reservation was replaced by the much smaller Southern Ute Indian Reservation",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Bayfield 2,838 (2020); named for W. A. Bay; incorporated 1906",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bayfield,_Colorado",
+    "quote": "The town population was 2,838 at the 2020 United States census",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Purgatory founded 1965; summit 3,299 m; snowfall 260 in (about 660 cm); about 40 km north (coordinates 37.6297, −107.8144)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Purgatory_Resort",
+    "quote": "The elevation at the summit is 10,822 feet (3,299 m)",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons: The Animas River in Durango, CO, just north of downtown; 3 June 2013; CC BY-SA 3.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Animas_River_just_north_of_downtown_Durango,_CO.jpg",
+    "quote": "The Animas River in Durango, CO, just north of downtown",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Piñon–juniper and mountain shrubland lowest; ponderosa pine with Gambel oak; mixed conifer above",
+    "verdict": "supported",
+    "sourceUrl": "https://cfri.colostate.edu/wp-content/uploads/sites/22/2018/03/Romme_ForestsSouthCentral-Highlands.pdf",
+    "quote": "Piñon-juniper woodlands and mountain shrublands occupy lower elevations of roughly 1500-2600 m",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Record seasonal low 2018 after weak monsoon; all-time low (1913) broken December 2020 and February 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://the-journal.com/?p=23694",
+    "quote": "Animas River, once again, sets record low flow; previous all-time low was 94 cfs, recorded in 1913",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "College (then Fort Lewis A&M) moved from Hesperus to the mesa east of downtown in 1956",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fortlewis.edu/about-flc/Initiatives/The-Old-Fort/History/Move-to-Durango",
+    "quote": "In the summer of 1956, each department was asked to move itself to town",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Animas City voters approved annexation 28 October 1947; effective 1 January 1948; debt and water dependence",
+    "verdict": "supported",
+    "sourceUrl": "https://swcenter.fortlewis.edu/learn/our-collections/finding-aids/animas-city-colo-records",
+    "quote": "badly in debt and in need of water, which was controlled by the City of Durango",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Animas City street names changed to Durango’s numbered system after 1948",
+    "verdict": "supported",
+    "sourceUrl": "https://dh.durangoherald.com/articles/southwest-life/and-the-west-is-history-animas-city-aerial-photo-ca-1920/",
+    "quote": "original street names in Animas City were changed to match the numerical system in Durango",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "1942 vanadium mill on old lead smelter site; uranium for the Manhattan Project 1943–46; Bodo Canyon cell completed 1991",
+    "verdict": "supported",
+    "sourceUrl": "https://www.energy.gov/lm/articles/durango-colorado-disposal-and-processing-sites-fact-sheet",
+    "quote": "in 1942, a vanadium mill was built on the site of an old lead smelter plant by the United States Vanadium Corporation",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "1971 bet between Tom Mayer and brother Jim; 36 riders in the first race in 1972",
+    "verdict": "supported",
+    "sourceUrl": "https://cpr.org/2022/05/26/bike-vs-train-the-story-behind-durangos-iron-horse-bicycle-classic",
+    "quote": "Ed Zink and Tom Mayer rallied 36 riders for the first official race",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Iron Horse cancelled in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.rmpbs.org/news/rocky-mountain-pbs/after-2020s-covid-cancellation-durangos-iron-horse-race-climbs-back",
+    "quote": "After 2020's COVID cancellation, Durango's Iron Horse race climbs back",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "July 2018 flash floods sent mudslides off the 416 Fire burn scar",
+    "verdict": "supported",
+    "sourceUrl": "https://koaa.com/news/2018/07/17/flash-flooding-causes-mudslides-near-416-fire-burn-scar",
+    "quote": "Flash flooding causes mudslides near 416 Fire burn scar (17 July 2018)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Hundreds of old apple and pear trees along the rail line; valley orchards supplied the mining camps",
+    "verdict": "supported",
+    "sourceUrl": "https://www.durangomagazine.com/red-apple-flyer-history",
+    "quote": "along the rail line through the Animas Valley, hundreds of unassuming apple and pear trees remain",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Apricots adapted to alkaline soils; late spring frost injury frequent in apples; Rome late flowering",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.nmsu.edu/_h/H310.pdf",
+    "quote": "These trees are adapted to alkaline soils, and usually mineral element deficiencies are not a problem",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Iron bound tightly in high-pH soils causes chlorosis",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.nmsu.edu/_h/H171/",
+    "quote": "often it is tightly bound to the soil particles in high-pH (alkaline and calcareous) soils",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Cool nights and short season limit growing degree units for warm-season crops",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains",
+    "quote": "high elevation areas don't accumulate enough growing degree units",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Paved shared-use trail about 7 miles (11 km) through Durango",
+    "verdict": "supported",
+    "sourceUrl": "https://www.durango.org/places/trail-systems/animas-river-trail/",
+    "quote": "a paved shared-use trail stretching 7 miles through the city of Durango",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Durango series: very deep, well drained, fine-textured slope alluvium or colluvium from shale; slightly alkaline (pH 7.6) at depth",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DURANGO.html",
+    "quote": "very deep, well drained soil formed in fine textured slope alluvium or colluvium derived from shale",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.biome",
+    "was": "Piñon–juniper woodland with Gambel oak on the lower, drier slopes, grading upward into ponderosa pine forest and then mixed conifer in the San Juan National Forest.",
+    "now": "Piñon–juniper woodland and mountain shrubland on the lower, drier slopes, grading upward into ponderosa pine with Gambel oak and then mixed conifer in the San Juan National Forest.",
+    "why": "Romme et al. list piñon–juniper woodland with mountain shrubland at the lowest elevations and pair Gambel oak with ponderosa pine."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "monsoon-edge | mild-winter-foothills",
+    "now": "monsoon-edge | humidity-refuge",
+    "why": "mild-winter-foothills describes slope ground above valley cold pools; Durango lies on the Animas valley floor with winter nights near −9 °C. The sheet’s summer humidity of 31–42% supports humidity-refuge instead."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "closed the railroad and filled the valley with smoke",
+    "now": "closed the railroad and sent smoke into town",
+    "why": "The 416 Fire article says northwest winds caused smoky conditions in Durango; it does not say the valley filled with smoke."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Durango sits low enough on the southern edge of the San Juan Mountains to escape the worst of their cold: by NOAA’s 1991–2020 normals, January nights average about −11 °C at the Durango station against about −21 °C at Silverton, about 850 m higher. In June, high pressure keeps the air dry and storms high-based. From about the second week of July, the National Weather Service explains, winds turn southerly and carry moisture from the Pacific and the Gulf of California, and heating over the mountains sets off thunderstorms. In the editor’s reading, the dry air at this height lets afternoons heat quickly and nights cool fast, which is why summer days and nights differ by about 19 °C in the generated record.",
+    "now": "Durango sits low enough on the southern edge of the San Juan Mountains to escape the worst of their cold: by NOAA’s 1991–2020 normals, January nights average about −11 °C at the Durango station against about −21 °C at Silverton, about 850 m higher. June is usually the driest month, the National Weather Service notes, with high-based storms whose rain evaporates before reaching the ground. From about the second week of July, winds turn southerly and carry moisture from the Pacific and the Gulf of California, and strong surface heating sets off thunderstorms in bursts. In the editor’s reading, the dry air at this height lets afternoons heat quickly and nights cool fast, which is why summer days and nights differ by about 19 °C in the generated record.",
+    "why": "The NWS page does not say high pressure keeps June dry or that heating over the mountains triggers the storms; it describes dry June air and high-based storms, then surface heating during monsoon bursts."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The Durango soil series, named for the town, is a deep, well-drained, fine-textured soil formed from shale-derived slope deposits and is slightly alkaline (about pH 7.4); the Arboles series to the southeast is moderately alkaline (about pH 8.2). The 7.0–8.2 range is an editor’s estimate from those two descriptions, not a published range for the town; test a lot before planting, as the county extension agent advises.",
+    "now": "The Durango soil series, named for the town and described from the La Plata County soil survey, is a very deep, well-drained soil formed in fine-textured slope deposits derived from shale; its official description calls it slightly alkaline, with pH 7.6 in the deep clay layer. The 7.0–8.2 range is an editor’s estimate, not a published range for the town. Test the soil before planting.",
+    "why": "The surface pH 7.4 and the Arboles series pH 8.2 could not be confirmed (the soil series site is not reachable; a search result gives pH 7.6 in the deep 2C horizon). The extension-agent attribution came only from a search result."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Apples and pears, still seen in old trees along the railway through the Animas Valley | Cool-season vegetables sown around the average last spring frost, as the La Plata County Extension advises | Apricots, which New Mexico State University notes are adapted to alkaline soils, where late frost spares the blossom",
+    "now": "Apples and pears, still seen in old trees along the railway through the Animas Valley | Cool-season vegetables, which Colorado State University Extension says do best where nights stay cool | Apricots, which New Mexico State University notes are adapted to alkaline soils; a sheltered spot improves the chance of fruit",
+    "why": "No La Plata County Extension frost-tolerance calendar was found; CSU Extension’s mountain fact sheet supports cool-season crops. NMSU says planting apricots in a protected area improves fruiting."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "Warm-season crops that need a long, hot season: cool nights limit the heat they accumulate | Japanese plums and other trees prone to iron chlorosis on high-pH soils | Early-blooming fruit exposed to late spring frost",
+    "now": "Warm-season crops that need a long, hot season: cool nights limit the heat they accumulate | Trees prone to iron chlorosis on high-pH soils, where iron is bound tightly to soil particles | Early-blooming fruit exposed to late spring frost",
+    "why": "The NMSU claim about Japanese plums and chlorosis was not found; NMSU’s chlorosis guide explains iron binding in high-pH soils."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": " warns that late spring frost often injures apple trees, so choose late-blooming varieties and sites where cold air can drain away.",
+    "now": " warns that late spring frost often injures apple trees and names late-flowering varieties such as ‘Rome’.",
+    "why": "The advice on sites where cold air can drain away is not in the NMSU guide."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 2023 USDA map puts Durango in zone 6a. With frost-free days numbering only about 144 in the generated record and nights cool even in summer, start warm-season vegetables indoors or under cover, test the alkaline soil, and plant by the frost-tolerance calendar the La Plata County Extension publishes.",
+    "now": "The 2023 USDA map places Durango where zone 6a meets 6b along the Animas valley, so choosing plants hardy to 6a gives a margin. With frost-free days numbering only about 144 in the generated record and nights cool even in summer, start warm-season vegetables indoors or under cover, test the alkaline soil, and hold tender transplants back until the last frost has passed.",
+    "why": "The map shading at the town dot is mixed 6a/6b (Daymet’s coldest night of −19.8 °C is in 6b); no published La Plata County Extension frost-tolerance calendar was found, only advice to hold off planting warm-season transplants. The extension attribution was dropped because only a news-column search result supported it."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "After a weak monsoon in 2018 the Animas at the Durango gauge fell to its lowest flow in more than a century of records, and it set new lows in December 2020 and February 2021; EPA expects longer dry periods and more severe droughts in Colorado.",
+    "now": "After a weak monsoon in 2018 the Animas at Durango ran at record lows for the season, and in December 2020 and again in February 2021 it fell below the all-time low recorded in 1913; EPA expects longer dry periods and more severe droughts in Colorado.",
+    "why": "Press reports on the USGS gauge give 1913’s 94 cfs as the all-time low until December 2020; the 2018 low was a seasonal record, not the lowest flow in more than a century."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "across Highway 550 south of Hermosa",
+    "now": "across Highway 550 near Hermosa",
+    "why": "Local reports place the mud on Highway 550 near the Hermosa KOA campground; “south of Hermosa” was not confirmed."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Monsoon thunderstorms bring lightning and heavy bursts of rain from July into September",
+    "now": "Monsoon thunderstorms bring heavy bursts of rain from about the second week of July, usually ending by late August",
+    "why": "NWS Grand Junction says the monsoon usually ends by the end of August; lightning is not described on the cited page."
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "was": "founded by the Denver and Rio Grande Railway in 1880",
+    "now": "laid out by the Denver and Rio Grande in 1880",
+    "why": "Wikipedia calls the company the Denver and Rio Grande Railroad and says it organized the town from September 1880 to April 1881; dropped the suffix rather than guess the 1880 corporate name."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "opened in 1965; the summit stands at an elevation of 3,299 m and the resort reports average snowfall of about 660 cm a year",
+    "now": "founded in 1965; the summit stands at an elevation of 3,299 m and average snowfall is about 660 cm a year",
+    "why": "Wikipedia says founded in 1965 and gives the snowfall figure itself; the resort’s own report was not read."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "after Tom Mayer won a 1971 bet with his brother Jim, a brakeman on the train, by beating it to Silverton by bike",
+    "now": "after Tom Mayer won a 1971 bet with his brother Jim, who worked on the train, by beating it to Silverton by bike",
+    "why": "Sources disagree on whether Jim Mayer was a brakeman or an engineer."
+   },
+   {
+    "field": "profile.citations[usda].note",
+    "was": "Durango area shaded zone 6a, with 6b patches nearby.",
+    "now": "Durango’s town dot sits where 6a meets lighter 6b shading along the Animas valley.",
+    "why": "Checker’s reading of the map image: shading at the dot is mixed, mostly 6b-coloured pixels on the valley floor."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The grid cell lies 4 m from the town’s published elevation.",
+    "now": "The grid cell lies 4 m from the atlas elevation of 1,988 m (GNIS gives 1,991 m).",
+    "why": "GNIS (Wikipedia infobox) gives 6,532 ft (1,991 m); the grid cell (1,992 m) is 4 m from the stored 1,988 m, not from the published figure."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is read from the 2023 USDA map,",
+    "now": "The hardiness zone is read from the 2023 USDA map, where Durango sits on the 6a/6b line,",
+    "why": "Zone reading is borderline."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "the Animas set record low flows at Durango in 2018, 2020 and 2021.",
+    "now": "the Animas at Durango fell below its 1913 record low in December 2020 and again in February 2021.",
+    "why": "2018 was a seasonal record; the all-time low (1913) was broken in 2020 and 2021."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "As the summer high-pressure centre moves east across the Continental Divide, the Weather Service explains, flow turns southerly",
+    "now": "As high pressure shifts east, the Weather Service explains, winds turn more southerly",
+    "why": "The NWS page ties the southerly shift to the eastern Pacific high moving east; the high over the Great Basin crossing the Divide is a separate sentence about moist southwest flow."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "The river turned orange-yellow through Durango; the county closed it to the public until 14 August",
+    "now": "The river turned orange through Durango and was closed to recreation until 14 August",
+    "why": "Wikipedia: ‘closed to recreation until August 14’; colour given as orange; closing authority not stated."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "agreed to accept Superfund money for a full cleanup, and by mid-August 2015 pollutant levels",
+    "now": "passed a joint resolution seeking Superfund money, and by 11 August pollutant levels",
+    "why": "Wikipedia says they approved a joint resolution seeking Superfund money; ‘full cleanup’ is not stated."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "fell to its lowest flow in more than a century of records, and it set new lows in December 2020 and again in February 2021",
+    "now": "ran at record lows for the season, and in December 2020 and again in February 2021 it fell below the all-time low recorded in 1913",
+    "why": "Reports give 1913 as the all-time low until December 2020; the 2018 low was seasonal."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "south of Hermosa",
+    "now": "near Hermosa",
+    "why": "Reports place the mud near the Hermosa KOA campground."
+   },
+   {
+    "field": "history.why",
+    "was": "Durango sits where the Animas River leaves the San Juan Mountains, low enough that its winters are far milder than the high country’s: by NOAA’s normals, January lows average about −11 °C at the Durango station and −21 °C at Silverton up the line. The air is dry and thin, so days heat fast and nights cool fast. June is the driest month; then, around the second week of July, southerly winds bring monsoon moisture and the mountains set off storms. The same forests that frame the valley burn in dry years, and the rain that follows can bring mud down the burned slopes.",
+    "now": "Durango sits where the Animas River leaves the San Juan Mountains, low enough that its winters are far milder than the high country’s: by NOAA’s normals, January lows average about −11 °C at the Durango station and −21 °C at Silverton up the line. The air is dry, and summer days and nights differ by about 19 °C in the generated record. June is the driest month; then, around the second week of July, southerly winds bring monsoon moisture and thunderstorms break out in bursts. The same forests that frame the valley burn in dry years, and the rain that follows can bring mud down the burned slopes.",
+    "why": "‘Dry and thin air, so days heat fast’ was stated as fact (an inference); ‘the mountains set off storms’ is not what NWS says."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "The 1873 Brunot Agreement opened the San Juan mining district",
+    "now": "As miners sought the San Juans’ metals, the 1873 Brunot Agreement cut back the Ute lands",
+    "why": "The Southern Ute article says the agreement, made as settlers sought access to mineral land, limited the reservation."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "while a smelter and valley orchards sustained the town",
+    "now": "while the Durango smelter and the produce trade sustained the town",
+    "why": "Wikipedia names the Durango Smelter and rail traffic in produce and minerals; orchards sustaining the town was from a magazine search result only."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Fort Lewis College moved from Hesperus ... in 1956, and the Southern Ute Indian Tribe is now the county’s largest employer",
+    "now": "Fort Lewis A&M College, as it was then called, moved ... in 1956, and the Southern Ute Indian Reservation now heads the county’s list of employers",
+    "why": "The college was Fort Lewis A&M College from 1948 to 1964; the 2024 employer table lists ‘Southern Ute Indian Reservation’."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "his brother Jim, a brakeman on the train ... though he had to cross two mountain passes on a longer route than the track",
+    "now": "his brother Jim, who worked on the train ... on a road route longer than the track",
+    "why": "Sources disagree whether Jim was brakeman or engineer; ‘two mountain passes’ unsourced; Wikipedia gives a 98 km race against 72.7 km of track."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "The old smelter on the riverbank had a wartime second life. In 1942 the United States Vanadium Corporation built a vanadium mill on the site, which processed uranium-bearing sludge under contract with the Manhattan Engineer District; after the war it ran as a uranium and vanadium mill. Between 1986 and 1991 the Department of Energy moved its radioactive tailings to a disposal cell in Bodo Canyon.",
+    "now": "The old lead smelter site had a wartime second life. In 1942 the United States Vanadium Corporation built a vanadium mill there, and from 1943 it recovered uranium from its tailings for the Manhattan Project; after the war it ran as a uranium and vanadium mill until 1963. By 1991 the Department of Energy had moved its radioactive tailings to a disposal cell in Bodo Canyon.",
+    "why": "‘On the riverbank’ and the 1986 start of tailings removal were not confirmed; DOE gives operating periods 1942–1946 and 1949–1963, uranium recovery for the Manhattan Project 1943–1946, and the Bodo Canyon cell completed in 1991."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "The wettest season, about 135 mm, as the monsoon fades through September and the first autumn storms arrive.",
+    "now": "The wettest season, about 135 mm: the monsoon is usually over by the end of August but can linger into October, when the Weather Service notes a second rainfall peak across southwest Colorado.",
+    "why": "NWS says the monsoon usually ends by late August, can last to October, and southwest Colorado has a secondary October maximum; ‘fades through September’ was not stated."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "from about the second week of July storms build over the mountains in bursts and breaks",
+    "now": "from about the second week of July storms come in bursts and breaks",
+    "why": "NWS describes bursts and breaks but does not place the storms over the mountains."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "moist southerly air, storms over the peaks in bursts and breaks",
+    "now": "moist southerly air and storms in bursts and breaks",
+    "why": "Storm location over the peaks not stated by NWS."
+   }
+  ],
+  "removed": [
+   {
+    "field": "history.deep[2]",
+    "claim": "Tailings moved between 1986 and 1991",
+    "why": "Only the 1991 completion was found."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Arboles series to the southeast is moderately alkaline (about pH 8.2)",
+    "why": "No source found; the soil series site is unreachable."
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Japanese plums prone to iron chlorosis (NMSU)",
+    "why": "Not found in NMSU guides."
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Tom Mayer had to cross two mountain passes",
+    "why": "Not found in any source read."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "choose sites where cold air can drain away (NMSU)",
+    "why": "Not in the NMSU guide."
+   }
+  ]
  }
 }

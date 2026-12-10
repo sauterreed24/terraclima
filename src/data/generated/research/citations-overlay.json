@@ -4941,14 +4941,178 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Cody WY",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record, grid-only)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Cody, WY (USC00481840), annual normals",
+        "kind": "noaa",
+        "note": "Annual precipitation 11.51 in (about 292 mm); annual snowfall 45.0 in (about 114 cm).",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00481840&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL"
+      },
+      {
+        "label": "Wikipedia — Cody, Wyoming (history, geography, NOAA climate table, economy)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cody,_Wyoming"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Wyoming",
+        "kind": "usda",
+        "note": "Cody area shaded zone 5a.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/WY300_HS.png"
+      },
+      {
+        "label": "US EPA — What Climate Change Means for Wyoming (EPA 430-F-16-052, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wy.pdf"
+      },
+      {
+        "label": "NWS Riverton — Black Friday 2014: peak wind gusts and record temperatures",
+        "kind": "noaa",
+        "note": "Downslope gusts over 80 mph (about 130 km/h) in the Cody area and 117 mph (about 188 km/h) at Clark.",
+        "url": "https://www.weather.gov/riw/20141128_windandtemps"
+      },
+      {
+        "label": "NWS Riverton — High Wind Warning for the Cody Foothills",
+        "kind": "noaa",
+        "note": "Gusts to 65 mph (about 105 km/h) expected in the Cody Foothills, 75 mph (about 120 km/h) near the Chief Joseph Highway.",
+        "url": "https://www.weather.gov/riw/HighWindWarningforCodyFoothills"
+      },
+      {
+        "label": "Wikipedia — Buffalo Bill Dam",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Buffalo_Bill_Dam"
+      },
+      {
+        "label": "Wikipedia — Shoshone Project",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Shoshone_Project"
+      },
+      {
+        "label": "Wikipedia — Heart Mountain Relocation Center",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Heart_Mountain_Relocation_Center"
+      },
+      {
+        "label": "Wikipedia — Bighorn Basin",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bighorn_Basin"
+      },
+      {
+        "label": "Wikipedia — Chinook wind",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Chinook_wind"
+      },
+      {
+        "label": "USDA Forest Service — Shoshone National Forest, Cody",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r02/shoshone/recreation/cody"
+      },
+      {
+        "label": "Wikipedia — Colter’s Hell",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Colter%27s_Hell"
+      },
+      {
+        "label": "Wikipedia — Powell, Wyoming",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Powell,_Wyoming"
+      },
+      {
+        "label": "Wikipedia — Meeteetse, Wyoming",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Meeteetse,_Wyoming"
+      },
+      {
+        "label": "Wikipedia — Wapiti, Wyoming",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wapiti,_Wyoming"
+      },
+      {
+        "label": "Wikipedia — Wapiti Ranger Station",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wapiti_Ranger_Station"
+      },
+      {
+        "label": "Wikipedia — Buffalo Bill Center of the West",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Buffalo_Bill_Center_of_the_West"
+      },
+      {
+        "label": "Wikipedia — Shoshone River",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Shoshone_River"
+      },
+      {
+        "label": "Wikipedia — Absaroka Range",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Absaroka_Range"
+      },
+      {
+        "label": "Wikipedia — Crow people",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Crow_people"
+      },
+      {
+        "label": "Wikipedia — Jackson Pollock",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Jackson_Pollock"
+      },
+      {
+        "label": "National Park Service — Yellowstone directions",
+        "kind": "other",
+        "url": "https://www.nps.gov/yell/planyourvisit/directions.htm"
+      },
+      {
+        "label": "Wikimedia Commons — File:Cody.jpg",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Cody.jpg"
+      },
+      {
+        "label": "Wyoming Public Media — Fires force evacuations (30 July 2024)",
+        "kind": "other",
+        "url": "https://www.wyomingpublicmedia.org/natural-resources-energy/2024-07-30/fires-force-evacuations-and-claim-two-homes-in-wyoming"
+      },
+      {
+        "label": "Cowboy State Daily — Campgrounds near Cody reopened after June flood (25 August 2022)",
+        "kind": "other",
+        "url": "https://cowboystatedaily.com/2022/08/25/two-months-later-campgrounds-near-cody-fully-opened-after-june-flood/"
+      },
+      {
+        "label": "Cowboy State Daily — Ice build-up threatens bridge near Cody (26 January 2023)",
+        "kind": "other",
+        "url": "https://cowboystatedaily.com/2023/01/26/ice-build-up-threatens-to-flood-break-though-bridge-near-cody/"
+      },
+      {
+        "label": "University of Wyoming — Seminar on crop production in alkaline soils (2024)",
+        "kind": "other",
+        "url": "https://www.uwyo.edu/news/2024/01/uw-extension-offers-seminar-on-crop-production-in-alkaline-soils-feb-14-15.html"
+      },
+      {
+        "label": "University of Wyoming Extension — Barnyards & Backyards gardening resources",
+        "kind": "other",
+        "url": "https://www.uwyo.edu/barnbackyard/resources/gardening.html"
+      },
+      {
+        "label": "University of Wyoming Extension — Barnyards & Backyards fruit resources",
+        "kind": "other",
+        "url": "https://www.uwyo.edu/barnbackyard/resources/fruit.html"
+      },
+      {
+        "label": "Cody Stampede Rodeo — History of Cody and Rodeo",
+        "kind": "other",
+        "url": "https://codystampederodeo.com/p/about/214"
+      },
+      {
+        "label": "Heart Mountain Wyoming Foundation — Mineta-Simpson Institute",
+        "kind": "other",
+        "url": "https://www.heartmountain.org/mineta-simpson-institute-at-heart-mountain/"
+      },
+      {
+        "label": "Wyoming State Water Plan — Bighorn/Wind River Basin final report (2003)",
+        "kind": "other",
+        "url": "https://waterplan.state.wy.us/plan/bighorn/2003/finalrept/final_report-text.html"
       }
     ],
     "columbia-sc": [
@@ -5105,24 +5269,202 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Crested Butte 3W coop",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USC00051959, Crested Butte (generated climate record)",
+        "kind": "daymet",
+        "note": "Town station 1 km away, 35 overlapping years; station nights run 3–6 °C colder than the grid.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Crested Butte (USC00051959)",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Snowfall normal 203.0 in (about 516 cm); precipitation 23.76 in (about 605 mm); snow depth of 1 in (2.5 cm) or more on about 164 days.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00051959&format=csv"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
-      },
-      {
-        "label": "Town of Crested Butte — housing",
+        "label": "Wikipedia — Crested Butte, Colorado (history, 2020 census, GNIS elevation, station climate table)",
         "kind": "other",
-        "url": "https://www.crestedbutte-co.gov/170/Housing"
+        "note": "GNIS elevation 8,924 ft (2,720 m); January mean minimum −21.4 °C; record low −44 °C; record high 33 °C.",
+        "url": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado"
       },
       {
-        "label": "Gunnison Valley Health",
+        "label": "Wikipedia — Gunnison, Colorado (1991–2020 station climate table)",
         "kind": "other",
-        "url": "https://www.gunnisonvalleyhealth.org/"
+        "note": "January mean minimum −21.3 °C; precipitation about 269 mm and snowfall about 115 cm a year.",
+        "url": "https://en.wikipedia.org/wiki/Gunnison,_Colorado"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Colorado (EPA 430-F-16-008, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf"
+      },
+      {
+        "label": "Wikipedia — Rocky Mountain Biological Laboratory",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Rocky_Mountain_Biological_Laboratory"
+      },
+      {
+        "label": "Wikipedia — Gothic, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Gothic,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Crested Butte Mountain Resort",
+        "kind": "other",
+        "note": "Summit 12,162 ft (3,707 m); vertical 3,055 ft (931 m).",
+        "url": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+      },
+      {
+        "label": "Wikipedia — Mount Crested Butte, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Crested_Butte,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Gunnison Valley Health",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Gunnison_Valley_Health"
+      },
+      {
+        "label": "Wikipedia — Kebler Pass",
+        "kind": "other",
+        "note": "Pass elevation 10,007 ft (3,050 m).",
+        "url": "https://en.wikipedia.org/wiki/Kebler_Pass"
+      },
+      {
+        "label": "Wikimedia Commons — File:Crested Butte.jpg (CC0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Crested_Butte.jpg"
+      },
+      {
+        "label": "Town of Crested Butte — Floodplain information",
+        "kind": "other",
+        "note": "Read from a search result.",
+        "url": "https://townofcrestedbutte.colorado.gov/floodplain-information"
+      },
+      {
+        "label": "Town of Crested Butte — Wildfire Ready Action Plan",
+        "kind": "other",
+        "note": "Read from a search result.",
+        "url": "https://townofcrestedbutte.colorado.gov/wildfire-ready-action-plan"
+      },
+      {
+        "label": "Crested Butte News — CO wildfires bring smoke and its negative impacts to area (August 2020)",
+        "kind": "other",
+        "note": "Read from a search result.",
+        "url": "https://crestedbuttenews.com/2020/08/co-wildfires-bring-smoke-and-its-negative-impacts-to-area/"
+      },
+      {
+        "label": "Colorado Sun — Backcountry skier killed in avalanche near Crested Butte (February 2024)",
+        "kind": "other",
+        "note": "Read from a search result.",
+        "url": "https://coloradosun.com/2024/02/11/backcountry-skier-killed-avalanche-crested-butte/"
+      },
+      {
+        "label": "Colorado Public Radio — Crested Butte celebrates permanent protections for its Red Lady (October 2024)",
+        "kind": "other",
+        "note": "Read from a search result.",
+        "url": "https://cpr.org/2024/10/08/crested-butte-celebrates-permanent-protections-for-its-red-lady-a-victory-47-years-in-the-making"
+      },
+      {
+        "label": "ScienceDaily — summary of Inouye (2008), Ecology, on frost damage to Rocky Mountain wildflowers",
+        "kind": "academic",
+        "note": "Read from a search result: 36.1% of buds frosted in 1992–1998, 73.9% in 1999–2006.",
+        "url": "https://www.sciencedaily.com/releases/2008/03/080305105157.htm"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Gateview series",
+        "kind": "usda",
+        "note": "Read from a search result; type location 2 miles (about 3 km) south of Crested Butte.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GATEVIEW.html"
+      },
+      {
+        "label": "Plantmaps — Crested Butte climate data (USDA 2023 zone 4a)",
+        "kind": "other",
+        "note": "Read from a search result; agrees with the grid’s coldest night of an average year (−32.2 °C).",
+        "url": "https://www.plantmaps.com/en/clim/c/us/colorado/crested-butte/climate-data"
+      },
+      {
+        "label": "Colorado State University Extension — Vegetable gardening in the mountains",
+        "kind": "other",
+        "note": "Read from a search result.",
+        "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains"
+      },
+      {
+        "label": "Colorado Encyclopedia — Jokerville Mine Explosion",
+        "kind": "other",
+        "note": "Read from a search result: methane blamed; mine closed about a year; new entrance about half a mile (800 m) west.",
+        "url": "https://encyclopediastg.exemplifi.io/article/jokerville-mine-explosion"
+      },
+      {
+        "label": "Crested Butte News — Jokerville memorial (“These are guys who built America”)",
+        "kind": "other",
+        "note": "Read from a search result: 59 killed; worst at the time, now third deadliest in Colorado.",
+        "url": "https://crestedbuttenews.com/?p=20547"
+      },
+      {
+        "label": "The Columbian (Colorado Springs Gazette) — Crested Butte got its start in mining (February 2024)",
+        "kind": "other",
+        "note": "Read from a search result: CF&I Big Mine closed in 1952, ending the coal era.",
+        "url": "https://columbian.com/news/2024/feb/10/outdoor-recreation-mecca-crested-butte-colo-got-its-start-in-mining"
+      },
+      {
+        "label": "drgw.net — Crested Butte Branch history",
+        "kind": "other",
+        "note": "Read from a search result: built 1881 to tap the coal fields; track pulled up in 1955 (a state register entry gives 1954 for abandonment).",
+        "url": "https://drgw.net/info/CrestedButteBranch"
+      },
+      {
+        "label": "NRHP — Town of Crested Butte (NRIS 74002279), listed 29 May 1974",
+        "kind": "other",
+        "note": "Read from a search result; the 2002 boundary increase and decrease is NRIS 01000738.",
+        "url": "https://historypointer.com/nris/resource/74002279"
+      },
+      {
+        "label": "Freehub — 40 Pearls Later",
+        "kind": "other",
+        "note": "Read from a search result: 15 started in 1976 and all but seven dropped out before base camp; Marin riders came in 1978.",
+        "url": "https://freehub.com/articles/40-pearls-later"
+      },
+      {
+        "label": "Crested Butte Land Trust — Saving Red Lady",
+        "kind": "other",
+        "note": "Read from a search result: land exchange, easement and mineral extinguishment completed 29 August 2024.",
+        "url": "https://cblandtrust.org/saving-red-lady/"
+      },
+      {
+        "label": "Colorado Sun — Crested Butte’s Red Lady mine fight (July 2024)",
+        "kind": "other",
+        "note": "Read from a search result: the company keeps the parcels with the Keystone Mine water treatment plant; state, county and town keep safeguarding the water.",
+        "url": "https://coloradosun.com/2024/07/12/crested-butte-red-lady-mine-fight-2/"
+      },
+      {
+        "label": "Colorado Avalanche Information Center — Statistics and reporting",
+        "kind": "other",
+        "note": "Read from a search result: Colorado leads U.S. states in avalanche deaths since 1950–51.",
+        "url": "https://avalanche.state.co.us/accidents/statistics-and-reporting"
+      },
+      {
+        "label": "InciWeb — Lowline Fire smoke outlook, 6 August 2023",
+        "kind": "other",
+        "note": "Read from a search result.",
+        "url": "https://inciweb.wildfire.gov/incident-publication/cogmf-lowline-fire/smoke-outlook-august-6-2023"
+      },
+      {
+        "label": "CSU Extension, Gilpin County — Vegetables that grow well over 7,000 ft",
+        "kind": "other",
+        "note": "Read from a search result: direct sow around late May; potatoes, green beans and some squash under floating row covers.",
+        "url": "https://gilpin.extension.colostate.edu/programs/mtn-hort/vegetables-over-7000/"
+      },
+      {
+        "label": "Crested Butte Mountain Heritage Museum — The Evolution of 331 Elk Ave",
+        "kind": "other",
+        "note": "Read from a search result.",
+        "url": "https://crestedbuttemuseum.com/?p=15873"
+      },
+      {
+        "label": "Uncover Colorado — Kebler Pass aspen grove",
+        "kind": "other",
+        "note": "Read from a search result: peak colour usually late September into early October.",
+        "url": "https://www.uncovercolorado.com/kebler-pass-aspen-grove"
       }
     ],
     "creston-bc": [
@@ -6574,24 +6916,171 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Durango La Plata County AP",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Durango, CO (USC00052441), annual normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Annual snowfall normal 63.7 in (about 162 cm); precipitation 19.62 in (about 498 mm).",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00052441&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
-      },
-      {
-        "label": "City of Durango — housing",
+        "label": "Wikipedia — Durango, Colorado (history, 1991–2020 station normals and extremes, 2020 census)",
         "kind": "other",
-        "url": "https://www.durangogov.org/166/Housing"
+        "url": "https://en.wikipedia.org/wiki/Durango,_Colorado"
       },
       {
-        "label": "Mercy Hospital — Durango",
+        "label": "US Forest Service — 416 Fire Burned Area Emergency Response executive summary, San Juan National Forest (2019)",
         "kind": "other",
-        "url": "https://www.mercy.net/locations/colorado/mercy-hospital/"
+        "url": "https://www.fs.usda.gov/media/73485"
+      },
+      {
+        "label": "Wikipedia — 416 Fire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/416_Fire"
+      },
+      {
+        "label": "National Weather Service Grand Junction — The Southwest Monsoon",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/gjt/monsoon"
+      },
+      {
+        "label": "US EPA — What Climate Change Means for Colorado (EPA 430-F-16-008, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Colorado",
+        "kind": "usda",
+        "note": "Durango’s town dot sits where 6a meets lighter 6b shading along the Animas valley.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png"
+      },
+      {
+        "label": "National Park Service — Mesa Verde directions",
+        "kind": "other",
+        "url": "https://www.nps.gov/meve/planyourvisit/directions.htm"
+      },
+      {
+        "label": "Wikipedia — Durango and Silverton Narrow Gauge Railroad",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Durango_and_Silverton_Narrow_Gauge_Railroad"
+      },
+      {
+        "label": "Wikipedia — 2015 Gold King Mine waste water spill",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2015_Gold_King_Mine_waste_water_spill"
+      },
+      {
+        "label": "Wikipedia — Animas River",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Animas_River"
+      },
+      {
+        "label": "Wikipedia — Fort Lewis College",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fort_Lewis_College"
+      },
+      {
+        "label": "Wikipedia — Silverton, Colorado (1991–2020 station normals)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Silverton,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Southern Ute Indian Reservation",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Southern_Ute_Indian_Tribe_of_the_Southern_Ute_Reservation"
+      },
+      {
+        "label": "Romme et al. — The Forests of Southwestern Colorado and the South Central Highlands (Colorado Forest Restoration Institute)",
+        "kind": "other",
+        "url": "https://cfri.colostate.edu/wp-content/uploads/sites/22/2018/03/Romme_ForestsSouthCentral-Highlands.pdf"
+      },
+      {
+        "label": "Wikipedia — Purgatory Resort",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Purgatory_Resort"
+      },
+      {
+        "label": "Wikipedia — Bayfield, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bayfield,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Ignacio, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ignacio,_Colorado"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Durango series",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DURANGO.html"
+      },
+      {
+        "label": "The Journal (Cortez) — Animas River, once again, sets record low flow",
+        "kind": "other",
+        "url": "https://the-journal.com/?p=23694"
+      },
+      {
+        "label": "Fort Lewis College Center of Southwest Studies — Animas City records finding aid",
+        "kind": "other",
+        "url": "https://swcenter.fortlewis.edu/learn/our-collections/finding-aids/animas-city-colo-records"
+      },
+      {
+        "label": "Durango Herald — And the West is History: Animas City aerial photo, ca. 1920",
+        "kind": "other",
+        "url": "https://dh.durangoherald.com/articles/southwest-life/and-the-west-is-history-animas-city-aerial-photo-ca-1920/"
+      },
+      {
+        "label": "US Department of Energy — Durango, Colorado, Disposal and Processing Sites fact sheet",
+        "kind": "other",
+        "url": "https://www.energy.gov/lm/articles/durango-colorado-disposal-and-processing-sites-fact-sheet"
+      },
+      {
+        "label": "Fort Lewis College — Move to Durango (history of the Old Fort)",
+        "kind": "other",
+        "url": "https://www.fortlewis.edu/about-flc/Initiatives/The-Old-Fort/History/Move-to-Durango"
+      },
+      {
+        "label": "Colorado Public Radio — Bike vs. train: the story behind Durango’s Iron Horse Bicycle Classic (2022)",
+        "kind": "other",
+        "url": "https://cpr.org/2022/05/26/bike-vs-train-the-story-behind-durangos-iron-horse-bicycle-classic"
+      },
+      {
+        "label": "Rocky Mountain PBS — After 2020’s COVID cancellation, Durango’s Iron Horse race climbs back",
+        "kind": "other",
+        "url": "https://www.rmpbs.org/news/rocky-mountain-pbs/after-2020s-covid-cancellation-durangos-iron-horse-race-climbs-back"
+      },
+      {
+        "label": "KOAA — Flash flooding causes mudslides near 416 Fire burn scar (17 July 2018)",
+        "kind": "other",
+        "url": "https://koaa.com/news/2018/07/17/flash-flooding-causes-mudslides-near-416-fire-burn-scar"
+      },
+      {
+        "label": "Durango Magazine — Red Apple Flyer history",
+        "kind": "other",
+        "url": "https://www.durangomagazine.com/red-apple-flyer-history"
+      },
+      {
+        "label": "New Mexico State University — Guide H-310, fruit for New Mexico orchards",
+        "kind": "other",
+        "url": "https://pubs.nmsu.edu/_h/H310.pdf"
+      },
+      {
+        "label": "New Mexico State University — Guide H-171, Iron Chlorosis",
+        "kind": "other",
+        "url": "https://pubs.nmsu.edu/_h/H171/"
+      },
+      {
+        "label": "Colorado State University Extension — Vegetable Gardening in the Mountains",
+        "kind": "other",
+        "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains"
+      },
+      {
+        "label": "Visit Durango — Animas River Trail",
+        "kind": "other",
+        "url": "https://www.durango.org/places/trail-systems/animas-river-trail/"
       }
     ],
     "durango-mx": [
@@ -8864,29 +9353,160 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Gunnison 1991–2020",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USC00053662 (Gunnison 3SW) (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Gunnison 3SW, CO (USC00053662), annual normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Station at an elevation of 2,323 m; annual precipitation normal about 269 mm and snowfall normal about 116 cm.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00053662&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
       },
       {
-        "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+        "label": "NWS Grand Junction — January 2025 climate summary (Gunnison valley cold pools; first Extreme Cold warnings)",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+        "url": "https://www.weather.gov/media/gjt/January2025_ClimateSummary.pdf"
       },
       {
-        "label": "City of Gunnison — municipal services",
+        "label": "Wikipedia — Gunnison, Colorado (history, 2020 census, NOAA 1991–2020 normals and extremes)",
         "kind": "other",
-        "url": "https://www.cityofgunnison.com/"
+        "url": "https://en.wikipedia.org/wiki/Gunnison,_Colorado"
       },
       {
-        "label": "Gunnison Valley Health — hospital services",
+        "label": "Wikipedia — Gunnison County, Colorado (Ute history, ranching, geography, 2020 census)",
         "kind": "other",
-        "url": "https://www.gunnisonvalleyhealth.org/"
+        "url": "https://en.wikipedia.org/wiki/Gunnison_County,_Colorado"
       },
       {
-        "label": "Western Colorado University — community profile",
+        "label": "National Park Service — Drought at Curecanti",
         "kind": "other",
-        "url": "https://www.western.edu/"
+        "url": "https://www.nps.gov/articles/000/drought-at-curecanti.htm"
+      },
+      {
+        "label": "National Park Service — Curecanti National Recreation Area directions",
+        "kind": "other",
+        "url": "https://www.nps.gov/cure/planyourvisit/directions.htm"
+      },
+      {
+        "label": "National Park Service — Black Canyon of the Gunnison directions",
+        "kind": "other",
+        "url": "https://www.nps.gov/blca/planyourvisit/directions.htm"
+      },
+      {
+        "label": "Bureau of Land Management — Hartman Rocks Recreation Area",
+        "kind": "other",
+        "url": "https://www.blm.gov/visit/hartman-rocks-recreation-area"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Colorado (EPA 430-F-16-008, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Colorado",
+        "kind": "usda",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png"
+      },
+      {
+        "label": "Wikipedia — Blue Mesa Reservoir",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Blue_Mesa_Reservoir"
+      },
+      {
+        "label": "Wikipedia — John W. Gunnison",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/John_W._Gunnison"
+      },
+      {
+        "label": "Wikipedia — Gunnison sage-grouse",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Gunnison_grouse"
+      },
+      {
+        "label": "Wikipedia — Marshall Pass (Denver and Rio Grande line, 1881)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Marshall_Pass"
+      },
+      {
+        "label": "Wikipedia — Rocky Mountain Biological Laboratory",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Rocky_Mountain_Biological_Laboratory"
+      },
+      {
+        "label": "Wikipedia — Crested Butte, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Pitkin, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pitkin,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Almont, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Almont,_Colorado"
+      },
+      {
+        "label": "Gunnison County Emergency Management — Gold Mountain Fire, 2026 (read via search results)",
+        "kind": "other",
+        "url": "https://emergency.gunnisoncounty.org/gold-mountain-fire/"
+      },
+      {
+        "label": "Gunnison County — Community Wildfire Protection Plan, 2025 (read via search results)",
+        "kind": "other",
+        "url": "https://gunnisoncounty.org/DocumentCenter/View/16302/01_Gunnison-County-CWPP_Final_2025"
+      },
+      {
+        "label": "Colorado Sun — Blue Mesa about a quarter full, August 2026 (read via search results)",
+        "kind": "other",
+        "url": "https://coloradosun.com/2026/08/07/blue-mesa-largest-reservoir-colorado-quarter-full-official-actions/"
+      },
+      {
+        "label": "City of Gunnison — Flood preparedness (read via search results)",
+        "kind": "other",
+        "url": "https://www.gunnisonco.gov/departments/building/flood_preparedness/"
+      },
+      {
+        "label": "CSU Extension — Vegetable gardening in the mountains (read via search results)",
+        "kind": "other",
+        "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains"
+      },
+      {
+        "label": "Utah Department of Cultural and Community Engagement — Chief Ouray (Ute removal, 1881; read via search results)",
+        "kind": "other",
+        "url": "https://historytogo.utah.gov/ouray-chief/"
+      },
+      {
+        "label": "Wikimedia Commons — File:Main Street of Gunnison, CO.jpg (Mshuang2, CC BY-SA 4.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Main_Street_of_Gunnison,_CO.jpg"
+      },
+      {
+        "label": "InciWeb — Lowline Fire incident updates, July–August 2023 (read via search results)",
+        "kind": "other",
+        "url": "https://inciweb.wildfire.gov/incident-information/cogmf-lowline-fire"
+      },
+      {
+        "label": "Wikipedia — Uncompahgre Ute (Tabeguache band, Gunnison and Uncompahgre valleys)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Uncompahgre_Ute"
+      },
+      {
+        "label": "Wikipedia — Western Colorado University (names 1901–2018)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Western_Colorado_University"
+      },
+      {
+        "label": "Colorado DRMS archive — Soil Survey of Gunnison Area, Colorado (1975), Evanston loam pages (read via search results)",
+        "kind": "other",
+        "url": "https://dnrweblink.state.co.us/DRMSSearch/0/doc/518260/Page8.aspx"
+      },
+      {
+        "label": "PlantMaps — Gunnison, Colorado climate data and hardiness zone (read via search results)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/colorado/gunnison/climate-data"
       }
     ],
     "haida-gwaii-bc": [
@@ -12266,24 +12886,202 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Leadville Lake County AP",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Leadville Lake County Airport station (generated climate record)",
+        "kind": "daymet",
+        "note": "Validated against GHCN-Daily USW00093009 (3.3 km, 35 overlapping years); the raw grid overstated precipitation.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Leadville Lake County Airport (USW00093009), annual normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Station at an elevation of 3,027 m; precipitation 13.52 in (about 343 mm); snowfall 156.9 in (about 399 cm); 271.7 mornings at or below freezing.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00093009&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-AVGNDS-LSTH032&includeStationName=true&includeStationLocation=1"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
-      },
-      {
-        "label": "City of Leadville — community profile",
+        "label": "Wikipedia — Leadville, Colorado (history, geography, station climate table, 2020 census)",
         "kind": "other",
-        "url": "https://www.leadville-co.gov/"
+        "url": "https://en.wikipedia.org/wiki/Leadville,_Colorado"
       },
       {
-        "label": "St. Vincent Hospital — Leadville",
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Colorado",
+        "kind": "usda",
+        "note": "Lake County shaded in zone 4b and 5a bands; a ZIP-code lookup for Leadville gives 5a.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Colorado (August 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf"
+      },
+      {
+        "label": "EPA — Superfund Sites in Reuse in Colorado: California Gulch",
+        "kind": "epa",
+        "url": "https://www.epa.gov/superfund-redevelopment/superfund-sites-reuse-colorado"
+      },
+      {
+        "label": "Wikipedia — Climax, Colorado (station climate and history)",
         "kind": "other",
-        "url": "https://www.svhealthcare.org/locations/st-vincent-hospital-leadville"
+        "url": "https://en.wikipedia.org/wiki/Climax,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Camp Hale",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Camp_Hale"
+      },
+      {
+        "label": "USDA Forest Service — Camp Hale–Continental Divide National Monument",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r02/whiteriver/recreation/camp-hale-continental-divide-national-monument"
+      },
+      {
+        "label": "Wikipedia — Ute people",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ute_people"
+      },
+      {
+        "label": "Wikipedia — Mount Elbert",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Elbert"
+      },
+      {
+        "label": "Wikipedia — Mount Massive",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Massive"
+      },
+      {
+        "label": "Wikipedia — Sugar Loaf Dam / Turquoise Lake",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Turquoise_Lake"
+      },
+      {
+        "label": "Wikipedia — Lake County, Colorado (communities, protected areas)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake_County,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Twin Lakes, Lake County, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Twin_Lakes,_Lake_County,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Leadville North, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Leadville_North,_Colorado"
+      },
+      {
+        "label": "Wikipedia — St. Vincent Health (Leadville, Colorado)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/St._Vincent_Health_(Leadville,_Colorado)"
+      },
+      {
+        "label": "Wikimedia Commons — Mount Massive and Leadville from 7th Street (hero photo, CC BY 2.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Mount_Massive_and_Leadville_from_7th_Street.jpg"
+      },
+      {
+        "label": "Wikipedia — Buena Vista, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Buena_Vista,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Fryingpan–Arkansas Project",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fryingpan-Arkansas_Project"
+      },
+      {
+        "label": "Wikipedia — Interlaken Fire (2024)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Interlaken_Fire"
+      },
+      {
+        "label": "Wikipedia — Denver (coordinates)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Denver"
+      },
+      {
+        "label": "U.S. Fish and Wildlife Service — Leadville National Fish Hatchery",
+        "kind": "other",
+        "url": "https://www.fws.gov/fish-hatchery/leadville"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Leadville series",
+        "kind": "other",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LEADVILLE.html"
+      },
+      {
+        "label": "Colorado State University Extension — Vegetable Gardening in the Mountains",
+        "kind": "other",
+        "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains"
+      },
+      {
+        "label": "Colorado State University Extension — Trees and Shrubs for Mountain Areas",
+        "kind": "other",
+        "url": "https://extension.colostate.edu/resource/trees-and-shrubs-for-mountain-areas/"
+      },
+      {
+        "label": "CSU PlantTalk — Root vegetables",
+        "kind": "other",
+        "url": "https://planttalk.colostate.edu/topics/vegetables/1813-root-vegetables"
+      },
+      {
+        "label": "Plantmaps — Leadville, Colorado climate data (2023 hardiness zone)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/colorado/leadville/climate-data"
+      },
+      {
+        "label": "Leadville Twin Lakes — Native American history in Leadville and Twin Lakes",
+        "kind": "other",
+        "url": "https://www.leadvilletwinlakes.com/native-american-history-in-leadville-and-twin-lakes/"
+      },
+      {
+        "label": "Colorado Encyclopedia — Leadville strike of 1880",
+        "kind": "other",
+        "url": "https://encyclopediastg.exemplifi.io/article/leadville-strike-1880"
+      },
+      {
+        "label": "Legends of America — Leadville’s Crystal Carnival and Ice Palace",
+        "kind": "other",
+        "url": "https://www.legendsofamerica.com/co-icepalace/"
+      },
+      {
+        "label": "Camp Hale exhibit — Life at Camp Hale",
+        "kind": "other",
+        "url": "https://camphale.omeka.net/exhibits/show/camphale/life"
+      },
+      {
+        "label": "Colorado Public Radio — Willow Fire grows west of Leadville (30 June 2026)",
+        "kind": "other",
+        "url": "https://www.cpr.org/2026/06/30/willow-fire-leadville/"
+      },
+      {
+        "label": "Denver Gazette — Willow Fire human-caused (14 July 2026)",
+        "kind": "other",
+        "url": "https://www.denvergazette.com/2026/07/14/officials-reveal-fire-burning-near-colorado-mountain-town-was-human-caused/"
+      },
+      {
+        "label": "Denver7 — Lake County airport closes to all but medical flights (Willow Fire)",
+        "kind": "other",
+        "url": "https://www.denver7.com/news/wildfire/willow-fire-lake-county-regional-airport-in-leadville-closes-to-all-flights-other-than-for-medical-transport"
+      },
+      {
+        "label": "Colorado smoke outlook — August 2025 air quality advisory",
+        "kind": "other",
+        "url": "https://colosmokeoutlook.blogspot.com/2025/08/air-quality-advisory-issued-downwind-of.html"
+      },
+      {
+        "label": "Vail Daily — Where wildfires are creating the most smoke on the Western Slope",
+        "kind": "other",
+        "url": "https://www.vaildaily.com/news/where-are-wildfires-creating-the-most-smoke-on-colorados-western-slope/"
+      },
+      {
+        "label": "The Colorado Sun — Colorado declares statewide drought emergency (4 June 2026)",
+        "kind": "other",
+        "url": "https://coloradosun.com/2026/06/04/colorado-declares-statewide-drought-emergency/"
+      },
+      {
+        "label": "Denver Gazette — Leadville hospital averts closure for now (December 2022)",
+        "kind": "other",
+        "url": "https://www.denvergazette.com/2022/12/14/leadville-hospital-faces-financial-trouble-averts-closure-for-now/"
       }
     ],
     "leamington-on": [
@@ -14677,24 +15475,169 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Missoula AP",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid-only; station validation pending.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "Wikipedia — Missoula, Montana (geography, soils, climate, history, infrastructure)",
+        "kind": "other",
+        "note": "GNIS elevation 966 m; 2020 population 73,489; Missoula Airport 1991–2020 normals give about 100 cm of snowfall a year; record 42 °C most recently on 30 June 2021 and −36 °C on 26 January 1957.",
+        "url": "https://en.wikipedia.org/wiki/Missoula,_Montana"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Montana",
+        "kind": "usda",
+        "note": "The city marker sits on 5b shading with 6a patches nearby.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/MT300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Montana (EPA 430-F-16-028, August 2016)",
+        "kind": "epa",
+        "note": "About 1.1 °C of warming in a century; snowpack declining since the 1950s; days above 38 °C likely to double in 70 years; wildfires likely more severe, frequent and extensive.",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mt.pdf"
+      },
+      {
+        "label": "NWS WFO Missoula — Petrescu (2003), forecasting an arctic front through western Montana",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Cold air must be deeper than the lowest gaps to cross the Divide; valleys act as conduits and fronts often arrive faster than models predict.",
+        "url": "https://www.weather.gov/media/wrh/online_publications/talite/talite0311.pdf"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
-      },
-      {
-        "label": "Providence — St. Patrick Hospital",
+        "label": "Wikipedia — Glacial Lake Missoula",
         "kind": "other",
-        "url": "https://www.providence.org/locations/mt/st-patrick"
+        "note": "Existed between 15,000 and 13,000 years ago behind an ice dam on the Clark Fork.",
+        "url": "https://en.wikipedia.org/wiki/Glacial_Lake_Missoula"
       },
       {
-        "label": "Missoula City-County Air Quality",
+        "label": "Wikipedia — Lolo Peak Fire (2017)",
         "kind": "other",
-        "url": "https://www.ci.missoula.mt.us/"
+        "url": "https://en.wikipedia.org/wiki/Lolo_Peak_Fire"
+      },
+      {
+        "label": "Wikipedia — Hellgate Treaty (1855)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hellgate_Treaty"
+      },
+      {
+        "label": "Wikipedia — Fort Missoula",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fort_Missoula"
+      },
+      {
+        "label": "Wikipedia — Mann Gulch fire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mann_Gulch_fire"
+      },
+      {
+        "label": "Wikipedia — Milltown Reservoir Superfund Site",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Milltown_Reservoir_Superfund_Site"
+      },
+      {
+        "label": "Wikipedia — Smokejumper (first fire jumps, 1940)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Smokejumper"
+      },
+      {
+        "label": "USDA Forest Service — Missoula Smokejumper Visitor Center",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/science-technology/fire/smokejumpers/missoula/center"
+      },
+      {
+        "label": "Selimovic et al. (2019), Atmospheric Chemistry and Physics 19: 3905 — smoke measured in Missoula, 2017",
+        "kind": "academic",
+        "note": "Read from a search result: about 500 heavy-smoke hours in August–September 2017.",
+        "url": "https://acp.copernicus.org/articles/19/3905/2019/"
+      },
+      {
+        "label": "MSU Western Agricultural Research Center — apple cultivars recommended for Montana",
+        "kind": "academic",
+        "note": "Read from a search result: choose apples that bloom and ripen like McIntosh, Wealthy and Honeycrisp.",
+        "url": "https://agresearch.montana.edu/warc/guides/apples/apple_cultivars_grown_in_Montana.html"
+      },
+      {
+        "label": "Missoula County — history of Missoula’s air quality regulations",
+        "kind": "other",
+        "note": "Read from a search result: woodstoves and fireplaces are the main source of winter particle pollution.",
+        "url": "https://www.missoulacounty.gov/news/new-podcast-episode-something-in-the-air-the-history-behind-missoulas-air-quality-regulations/"
+      },
+      {
+        "label": "Montana Public Radio — inversions prompt Montana air quality alerts (December 2015)",
+        "kind": "other",
+        "note": "Read from a search result.",
+        "url": "https://www.mtpr.org/montana-news/2015-12-01/inversions-prompt-montana-air-quality-alerts"
+      },
+      {
+        "label": "Washington Times (AP) — Clark Fork reaches major flood level near Missoula (10 May 2018)",
+        "kind": "other",
+        "note": "Read from a search result.",
+        "url": "https://www.washingtontimes.com/news/2018/may/10/clark-fork-reaches-major-flood-level-near-missoula/"
+      },
+      {
+        "label": "Montana Public Radio — Montana flood news roundup, 10 May 2018",
+        "kind": "other",
+        "note": "Read from a search result: orders for 60 Orchard Homes houses; about 820 homes under a warning.",
+        "url": "https://www.mtpr.org/montana-news/2018-05-10/montana-flood-news-roundup-for-may-10-2018"
+      },
+      {
+        "label": "Boise State Public Radio — urban avalanche levels Montana home (March 2014)",
+        "kind": "other",
+        "note": "Read from a search result.",
+        "url": "https://www.boisestatepublicradio.org/environment/2014-03-01/urban-avalanche-levels-montana-home-one-person-killed"
+      },
+      {
+        "label": "MSU Extension fruit research sites (WARC)",
+        "kind": "academic",
+        "note": "Read from a search result: Zestar! best survival as of spring 2019.",
+        "url": "https://agresearch.montana.edu/warc/research_current/msu-ext-fruit-research-sites/"
+      },
+      {
+        "label": "Wikipedia — East Missoula, Montana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/East_Missoula,_Montana"
+      },
+      {
+        "label": "Wikipedia — Bonner-West Riverside, Montana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bonner-West_Riverside,_Montana"
+      },
+      {
+        "label": "Wikipedia — Lolo, Montana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lolo,_Montana"
+      },
+      {
+        "label": "Wikipedia — Frenchtown, Montana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Frenchtown,_Montana"
+      },
+      {
+        "label": "Wikipedia — Rattlesnake National Recreation Area",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Rattlesnake_National_Recreation_Area"
+      },
+      {
+        "label": "Wikipedia — Montana Snowbowl",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Montana_Snowbowl"
+      },
+      {
+        "label": "Wikipedia — Travelers’ Rest State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Travelers%27_Rest_State_Park"
+      },
+      {
+        "label": "Wikipedia — Jeannette Rankin",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Jeannette_Rankin"
+      },
+      {
+        "label": "Wikimedia Commons — University Mountain from Higgins Avenue, Missoula, MT.jpg",
+        "kind": "other",
+        "note": "CC BY-SA 2.0, by w_lemay.",
+        "url": "https://commons.wikimedia.org/wiki/File:University_Mountain_from_Higgins_Avenue,_Missoula,_MT.jpg"
       }
     ],
     "moab-ut": [
