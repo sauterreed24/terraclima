@@ -472,6 +472,16 @@
    "place": "wave 7 (all six)",
    "on": "2026-12-09",
    "decision": "Checkers flagged the stored place.climate block as stale. The app overlays the regenerated climate-v2 record on every place, and the stored block is a legacy fallback that already differs on 225 of 256 places, so no change."
+  },
+  {
+   "place": "phantom-ranch-az (draft)",
+   "on": "2026-12-10",
+   "decision": "Elevation 776 m from the NPS trail table (2,546 ft), matching the station (771 m) and terrain sample; Wikipedia's 2,460 ft not used."
+  },
+  {
+   "place": "big-meadows-va (draft)",
+   "on": "2026-12-10",
+   "decision": "Checker replaced cloud-forest with humidity-refuge; kept: the record implies summer dew points near 15 °C at 1,076 m, against about 20 °C in the lowlands, which fits the tag (altitude keeps summer humidity low)."
   }
  ]
 }

@@ -10,8 +10,8 @@
   "name": "Phantom Ranch (Grand Canyon)",
   "lat": 36.1061,
   "lon": -112.0947,
-  "elevationM": 750,
-  "reliefContext": "On the Bright Angel Creek delta at the bottom of the Grand Canyon, at an elevation of 750 m; the South Rim trailheads stand about 1,350–1,450 m above the ranch and the North Kaibab trailhead about 1,750 m above it.",
+  "elevationM": 776,
+  "reliefContext": "On the Bright Angel Creek delta at the bottom of the Grand Canyon, at an elevation of 776 m; the South Rim trailheads stand about 1,300–1,450 m above the ranch and the North Kaibab trailhead about 1,750 m above it.",
   "biome": "Mohavean desert scrub (creosote bush, brittlebush, catclaw acacia) with a creek-side riparian strip of willow, arrowweed and cottonwood",
   "koppen": "BWh",
   "archetypes": [
@@ -25,7 +25,7 @@
   ],
   "summaryShort": "A lodge and campground on a creek delta at the Grand Canyon’s floor, roughly 1,400 m below the snowy South Rim, where summer afternoons average near 40 °C.",
   "summaryImmersive": "Cottonwoods shade a creek that runs clear over cobbles, and stone cabins sit under walls of dark schist. Phantom Ranch, the lodge at the bottom of the Grand Canyon, is reached only on foot, by mule or by river. The descent to it is a climate journey: the park reckons temperature rises about 1 °C for every 100 m of descent, so the ranch sits in Mohavean desert scrub while the forested rims hold snow. Winter afternoons here run near 15 °C and nights near 3 °C, with frost on about 18 nights a year; summer afternoons average near 40 °C and nights stay near 23 °C. About 235 mm of rain falls in a year; July and August, the thunderstorm months, are the wettest. The same creek that makes the oasis also floods: a flash flood on 29 August 2026 destroyed nearly every footbridge over Bright Angel Creek, and the ranch has been closed since.",
-  "whyDistinct": "Depth, not latitude, makes this climate. The ranch sits roughly 1,350–1,450 m below the South Rim trailheads; the park gives about 1 °C of warming per 100 m of descent and says summer highs here average about 17 °C above those on the rims. Grand Canyon Village, about 8 km southwest on the rim, averages about 110 cm of snowfall a year (1991–2020 normals); the ranch gets under 2.5 cm. St. George, Utah, at a similar elevation, records about 49 frost days a year in the atlas against about 18 here. Why the canyon floor stays milder at night has not been measured; sheltering walls and the creek are a plausible inference, not a finding.",
+  "whyDistinct": "Depth, not latitude, makes this climate. The ranch sits roughly 1,300–1,450 m below the South Rim trailheads; the park gives about 1 °C of warming per 100 m of descent and says summer highs here average about 17 °C above those on the rims. Grand Canyon Village, about 8 km southwest on the rim, averages about 110 cm of snowfall a year (1991–2020 normals); the ranch gets under 2.5 cm. St. George, Utah, at a similar elevation, records about 49 frost days a year in the atlas against about 18 here. Why the canyon floor stays milder at night has not been measured; sheltering walls and the creek are a plausible inference, not a finding.",
   "climate": {
    "tempHighC": [
     14.5,
@@ -461,7 +461,7 @@
     "id": "a-staircase-of-climates",
     "title": "A staircase of climates from rim to river",
     "paragraphs": [
-     "The walk to Phantom Ranch passes through more climate than most road trips. The park gives a rule of thumb of about 1 °C of warming for every 100 m of descent, and its trail tables put the South Rim trailheads at elevations of 2,093 m and 2,213 m and the North Kaibab trailhead at an elevation of 2,512 m, roughly 1,350–1,750 m above the ranch. Summer highs at the ranch, the park says, average about 17 °C warmer than on the rims.",
+     "The walk to Phantom Ranch passes through more climate than most road trips. The park gives a rule of thumb of about 1 °C of warming for every 100 m of descent, and its trail tables put the South Rim trailheads at elevations of 2,093 m and 2,213 m and the North Kaibab trailhead at an elevation of 2,512 m, roughly 1,300–1,750 m above the ranch. Summer highs at the ranch, the park says, average about 17 °C warmer than on the rims.",
      "The station records show what that means in a year. 1991–2020 NOAA normals for the Grand Canyon NP 2 station in the village give a January mean low of about −7 °C and about 110 cm of snowfall; the ranch gets under 2.5 cm of snow, and the atlas record gives January nights near 3 °C and frost on about 18 nights a year. Grand Canyon Village is only about 8 km from the ranch in a straight line, yet one is a snowy pine-forest town and the other a hot desert floor.",
      "The plants follow the same staircase. The park describes Mohavean desert scrub of creosote bush and white bursage along this stretch of the river, with frost-sensitive Sonoran species such as brittlebush, catclaw acacia and ocotillo mixed in, while the rims carry ponderosa pine. Along Bright Angel Creek, willows, arrowweed and cottonwoods make a green strip that the desert does not."
     ]
@@ -518,15 +518,15 @@
    },
    {
     "field": "place.elevationM / reliefContext",
-    "claim": "Elevation 750 m",
+    "claim": "Elevation 776 m",
     "verdict": "supported",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
-    "quote": "Phantom Ranch's elevation is 2,460 feet (750 m)",
+    "sourceUrl": "https://www.nps.gov/grca/planyourvisit/trail-distances.htm",
+    "quote": "Phantom Ranch 9.9/15.9 2546/776",
     "via": "page"
    },
    {
     "field": "place.reliefContext",
-    "claim": "South Rim trailheads about 1,350–1,450 m and North Kaibab trailhead about 1,750 m above the ranch",
+    "claim": "South Rim trailheads about 1,300–1,450 m and North Kaibab trailhead about 1,750 m above the ranch",
     "verdict": "supported",
     "sourceUrl": "https://www.nps.gov/grca/planyourvisit/trail-distances.htm",
     "quote": "Bright Angel Trailhead to: 6860/2093 ... South Kaibab Trailhead to: 7260/2213 ... North Kaibab Trailhead to: 8241/2512",
@@ -1207,6 +1207,30 @@
     "was": "Phantom Ranch is warm because it is deep. It sits on a creek delta about 1,500 m below the South Rim, and the park’s rule of about 1 °C of warming per 100 m of descent explains why its summer afternoons average near 40 °C while the rim above is pine forest. Winter is the gift of that depth: afternoons near 15 °C and nights near 3 °C, about 8 km in a straight line from a village that averages about 150 cm of snow. The creek adds water and shade, but it also brings the flash floods that have closed the ranch.",
     "now": "Phantom Ranch is warm because it is deep. It sits on a creek delta roughly 1,400 m below the South Rim, and the park’s rule of about 1 °C of warming per 100 m of descent helps explain why its summer afternoons average near 40 °C while the rim above is pine forest. Winter is the gift of that depth: afternoons near 15 °C and nights near 3 °C, about 8 km in a straight line from a village that averages about 110 cm of snowfall. The creek adds water and shade, but it also brings the flash floods that have closed the ranch.",
     "why": "Rim height and village snowfall corrected as above (NPS trailhead elevations; 1991–2020 Grand Canyon NP 2 normals)."
+   },
+   {
+    "field": "place.elevationM",
+    "was": "750",
+    "now": "776",
+    "why": "Owner decision (round 16): the park's own trail table gives Phantom Ranch at 2,546 ft (776 m), matching the NOAA station (771 m) and the terrain sample (775 m); Wikipedia's 2,460 ft (750 m) is not used. Rim differences recomputed: 2,093 − 776 ≈ 1,317 m, 2,213 − 776 ≈ 1,437 m, 2,512 − 776 ≈ 1,736 m."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "at an elevation of 750 m; the South Rim trailheads stand about 1,350–1,450 m above",
+    "now": "at an elevation of 776 m; the South Rim trailheads stand about 1,300–1,450 m above",
+    "why": "Owner decision (round 16): the park's own trail table gives Phantom Ranch at 2,546 ft (776 m), matching the NOAA station (771 m) and the terrain sample (775 m); Wikipedia's 2,460 ft (750 m) is not used. Rim differences recomputed: 2,093 − 776 ≈ 1,317 m, 2,213 − 776 ≈ 1,437 m, 2,512 − 776 ≈ 1,736 m."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "roughly 1,350–1,450 m below the South Rim trailheads",
+    "now": "roughly 1,300–1,450 m below the South Rim trailheads",
+    "why": "Owner decision (round 16): the park's own trail table gives Phantom Ranch at 2,546 ft (776 m), matching the NOAA station (771 m) and the terrain sample (775 m); Wikipedia's 2,460 ft (750 m) is not used. Rim differences recomputed: 2,093 − 776 ≈ 1,317 m, 2,213 − 776 ≈ 1,437 m, 2,512 − 776 ≈ 1,736 m."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "roughly 1,350–1,750 m above the ranch",
+    "now": "roughly 1,300–1,750 m above the ranch",
+    "why": "Owner decision (round 16): the park's own trail table gives Phantom Ranch at 2,546 ft (776 m), matching the NOAA station (771 m) and the terrain sample (775 m); Wikipedia's 2,460 ft (750 m) is not used. Rim differences recomputed: 2,093 − 776 ≈ 1,317 m, 2,213 − 776 ≈ 1,437 m, 2,512 − 776 ≈ 1,736 m."
    }
   ],
   "removed": [
