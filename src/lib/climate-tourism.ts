@@ -4,6 +4,7 @@ import { getBestMonths, getVisitWindow } from "./best-months";
 import { inlineDriverLabel, listJoin } from "./place-appendix-sections";
 import { avgRisk, meanJanLow, meanSummerHigh, RISK_VALUE } from "./scoring";
 import { buildGeospatialAnalysis } from "./geospatial-analysis";
+import { growabilityClues, VIBE_FOOD_RE } from "./growability-clues";
 import {
   buildNearbyContextRows,
   buildPracticalActivities,
@@ -229,7 +230,8 @@ function hasDriver(place: Place, drivers: readonly TopographicDriver[]): boolean
 }
 
 function vibeFor(place: Place): ClimateTourismProfile["vibe"] {
-  const hay = `${place.name} ${place.biome} ${place.summaryShort} ${place.summaryImmersive} ${place.travelFit.join(" ")} ${place.growability.growsWell.join(" ")}`.toLowerCase();
+  const hay = `${place.name} ${place.biome} ${place.summaryShort} ${place.summaryImmersive} ${place.travelFit.join(" ")}`.toLowerCase();
+  // The grows-well list joins through its build-time clue on first load (growability-clues.ts).
   if (place.archetypes.includes("fog-belt-coast") || hasDriver(place, ["marine-layer", "upwelling"])) {
     return {
       label: "Fog-belt field notes",
@@ -258,7 +260,7 @@ function vibeFor(place: Place): ClimateTourismProfile["vibe"] {
       tags: compact(["cold-air pool", "frost hollow", "inversion", ...place.travelFit], 5),
     };
   }
-  if (/wine|vineyard|orchard|fruit|grape|apple|citrus|coffee/.test(hay)) {
+  if (VIBE_FOOD_RE.test(hay) || growabilityClues(place.growability).vibeFood) {
     return {
       label: "Gardens and growing zones",
       description: "Crops and perennial plantings become field evidence for the climate niche.",
@@ -452,8 +454,8 @@ export function buildClimateTourismProfile(place: Place): ClimateTourismProfile 
   const scores = computeScores(place);
   const geo = buildGeospatialAnalysis(place);
   const lodging = lodgingRead(place);
-  const bestFits = compact(place.growability.growsWell, 5);
-  const tricky = compact(place.growability.tricky, 4);
+  const bestFits = compact(place.growability.growsWell ?? [], 5);
+  const tricky = compact(place.growability.tricky ?? [], 4);
   const soilBullets = compact([
     `${place.soil.texture}, ${place.soil.drainage} drainage, pH ${place.soil.phRange[0]}-${place.soil.phRange[1]}.`,
     `${place.soil.waterHolding} water holding; growability ${place.growability.score}/100.`,

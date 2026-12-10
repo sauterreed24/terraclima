@@ -19,6 +19,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { countLivedSourceEvidence } from "../../src/lib/lived-sources";
+import { growabilityCluesFrom } from "../../src/lib/growability-clues";
 
 const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 const SRC = `${ROOT}data/corpus/places/`;
@@ -106,12 +107,16 @@ function splitPlaceNotes(place: AnyJson): { atlas: AnyJson; notes: AnyJson | und
     atlas.soil = soil;
     notes.soil = soilNotes;
   }
-  // The orchard note stays: "Follow the local food and orchard clues" (practical-read) reads it,
-  // and that activity count feeds the Climate Trips score.
-  if (place.growability?.homeGarden !== undefined) {
-    const { homeGarden, ...growability } = place.growability;
-    atlas.growability = growability;
-    notes.homeGarden = homeGarden;
+  // Growing lists and notes load with the profile (round 24: the lists and orchard note, ≈34 KB gzip;
+  // round 19: the home-garden note). First load keeps only the two answers it reads — the food and
+  // orchard activity (practical-read) and the fruit-and-wine trip vibe (climate-tourism) — as clues.
+  if (place.growability) {
+    const { homeGarden, growsWell, tricky, orchard, ...growability } = place.growability;
+    atlas.growability = { ...growability, clues: growabilityCluesFrom({ growsWell, orchard }) };
+    if (homeGarden !== undefined) notes.homeGarden = homeGarden;
+    if (growsWell !== undefined) notes.growsWell = growsWell;
+    if (tricky !== undefined) notes.tricky = tricky;
+    if (orchard !== undefined) notes.orchard = orchard;
   }
   if (place.liveSignals?.sources !== undefined) {
     const { sources, ...liveSignals } = place.liveSignals;

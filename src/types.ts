@@ -143,10 +143,14 @@ export interface SoilProfile {
 export interface Growability {
   score: number;                  // 0..100
   hardinessZone?: string;
-  growsWell: string[];
-  tricky: string[];
+  // The lists and the orchard and garden notes load with the profile (rounds 19 and 24); first load
+  // carries `clues` instead. Read the lists with `?? []` and the clues through growabilityClues().
+  growsWell?: string[];
+  tricky?: string[];
   orchard?: string;               // vineyard / orchard analog
   homeGarden?: string;            // home-gardener-oriented note
+  /** Written at build time from the lists (src/lib/growability-clues.ts); atlas copies only. */
+  clues?: { food: boolean; vibeFood: boolean };
 }
 
 export interface ClimateChangeOutlook {
