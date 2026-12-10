@@ -10,7 +10,7 @@ All notable changes to Terraclima are tracked here.
 - **Corrections that matter for a move:** Wenatchee’s garden zone is now 7a, which the 2023 USDA map shows for most of the area and which is the safer guide; the 7b strip by the river is noted. Felton no longer claims a marine-layer effect, because its own figures show it escapes the bay’s influence (about 7 °C warmer in August than Santa Cruz). Grand Marais now uses its published elevation, 183 m, and is tagged lake-moderated.
 - **Checked a third time:** a separate pass re-verified 36 randomly chosen statements and found 2 wrong, both in Grand Marais: the lighthouse climbs do not charge a fee (the line no longer states fees or dates, which change every year), and a Lake Superior warming study covers 1979–2006, not 1979–2007. Every place in this batch was then searched for other fees, hours and admission claims; none remained.
 - **Units:** a wave height and a river’s flood flow were given in units the app could not convert; they now read correctly in both metric and US units.
-- **Temperature differences in Fahrenheit:** phrases like “11 degrees below” were shown unchanged to Fahrenheit readers, understating the gap (11 °C is about 20 °F). Twelve such phrases in nine places now convert correctly, and a check stops new ones.
+- **Temperature differences in Fahrenheit:** phrases like “11 degrees below” were shown unchanged to Fahrenheit readers, understating the gap (11 °C is about 20 °F). Thirteen such phrases in eight places are fixed, and a check stops new ones.
 
 ### The older places, upgraded: third six (Driggs, Traverse City, Ithaca, Grand Marais MN, Highlands, Boulder)
 
