@@ -776,25 +776,27 @@ export default function App() {
   }, [quickSearchSlot]);
   useEffect(() => {
     if (!quickSearchRow || !quickSearchSlot || typeof IntersectionObserver === "undefined") return;
-    const io = new IntersectionObserver(([entry]) => {
-      quickSearchInViewRef.current = Boolean(entry?.isIntersecting);
-      applyFilterTriggerDock();
-    });
-    io.observe(quickSearchRow);
-    // When results change after a search (text that arrives with the profile files can turn "no
-    // results" into one), the page reflows and the row can leave the screen without the observer
-    // reporting it: the button then stayed docked below a small phone's screen (S2l, round 19).
-    // Re-check the row's position whenever the page changes size.
+    // Decide from the row's position now, not from the observer's entry: after a search the results
+    // can change twice (text arriving with the profile files), and an entry computed while the row was
+    // on screen arrived after a jump had moved it off, docking the button below a small phone's screen
+    // (S2l, round 19). The observer and scrolling only prompt the check.
     const recheck = () => {
       const r = quickSearchRow.getBoundingClientRect();
-      const inView = r.bottom > 0 && r.top < window.innerHeight;
-      if (inView === quickSearchInViewRef.current) return;
-      quickSearchInViewRef.current = inView;
+      quickSearchInViewRef.current = r.bottom > 0 && r.top < window.innerHeight;
       applyFilterTriggerDock();
     };
-    const ro = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(recheck);
-    ro?.observe(document.body);
-    return () => { io.disconnect(); ro?.disconnect(); quickSearchInViewRef.current = false; setFilterTriggerDock(null); };
+    const io = new IntersectionObserver(recheck);
+    io.observe(quickSearchRow);
+    let frame = 0;
+    const onScroll = () => {
+      if (frame) return;
+      frame = requestAnimationFrame(() => { frame = 0; recheck(); });
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      io.disconnect(); window.removeEventListener("scroll", onScroll); cancelAnimationFrame(frame);
+      quickSearchInViewRef.current = false; setFilterTriggerDock(null);
+    };
   }, [quickSearchRow, quickSearchSlot, applyFilterTriggerDock]);
   useEffect(() => {
     filterSheetOpenRef.current = filterSheetOpen;
