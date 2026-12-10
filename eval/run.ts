@@ -251,7 +251,18 @@ async function sectionJobs(browser: Browser) {
       const ctx = await newCtx(browser, { viewport: { width: w, height: h }, isMobile: true, hasTouch: true, deviceScaleFactor: 1 });
       const page = await open(ctx); await firstCard(page); await page.waitForTimeout(600);
       for (const typed of ["", "big island lodge"]) {
-        if (typed) { await page.locator("#tc-atlas-quick-search").fill(typed); await page.waitForTimeout(400); await page.evaluate(() => window.scrollTo(0, 0)); await page.waitForTimeout(300); }
+        if (typed) {
+          await page.locator("#tc-atlas-quick-search").fill(typed); await page.waitForTimeout(400); await page.evaluate(() => window.scrollTo(0, 0));
+          // The Filters button glides back into the row after results change (about 0.5 s): judge the
+          // settled position, not a frame of the move (it read off screen at 700 ms on some runs).
+          let last = "";
+          for (let i = 0; i < 12; i++) {
+            await page.waitForTimeout(150);
+            const now = await page.evaluate(() => [...document.querySelectorAll("button")].filter(e => /^Open filters and ranking/.test(e.getAttribute("aria-label") ?? "")).map(e => Math.round(e.getBoundingClientRect().top)).join(","));
+            if (now === last && i >= 2) break;
+            last = now;
+          }
+        }
         const hits = await page.evaluate(() => {
           const label = document.querySelector("[data-quick-search]") as HTMLElement | null;
           if (!label) return ["(no search field)"];
@@ -267,7 +278,12 @@ async function sectionJobs(browser: Browser) {
         if (hits.length) covered.push(`${w}x${h}${typed ? " typed" : ""}: ${hits[0]} (+${hits.length - 1})`);
       }
       const filtersVisible = await page.getByRole("button", { name: /^Open filters and ranking/ }).evaluateAll(els => els.some(e => { const r = e.getBoundingClientRect(); return getComputedStyle(e).visibility !== "hidden" && r.width > 0 && r.top < innerHeight && r.bottom > 0; }));
-      if (!filtersVisible) noFilters.push(`${w}x${h}`);
+      if (!filtersVisible) {
+        const where = await page.getByRole("button", { name: /^Open filters and ranking/ }).evaluateAll(els => els.map(e => { const r = e.getBoundingClientRect(); return `${Math.round(r.top)}/${Math.round(r.height)}/${getComputedStyle(e).visibility}/${scrollY}/${innerHeight}`; }).join(","));
+        await page.waitForTimeout(3000);
+        const later = await page.getByRole("button", { name: /^Open filters and ranking/ }).evaluateAll(els => els.map(e => { const r = e.getBoundingClientRect(); return `${Math.round(r.top)}/${Math.round(r.height)}/${getComputedStyle(e).visibility}/${scrollY}/${innerHeight}`; }).join(","));
+        noFilters.push(`${w}x${h} (${where}; 3 s later ${later})`);
+      }
       await ctx.close();
     }
     // From review: after the sheet closes, focus sits on the button, and the button must
