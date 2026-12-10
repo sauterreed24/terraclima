@@ -45,7 +45,6 @@ import { LazyRouteErrorBoundary } from "./components/LazyRouteErrorBoundary";
 import { RouteLoadingFallback } from "./components/RouteLoadingFallback";
 import { resonantWindowFor } from "./lib/best-months";
 import { buildExplorerScoutBrief, type ExplorerScoutBrief } from "./lib/explorer-scout-brief";
-import { loadProfileExtras } from "./data/profile-extras/registry";
 import { buildShortlistPacketCue } from "./lib/shortlist-packet";
 import { buildShortlistReadiness } from "./lib/shortlist-readiness";
 import { buildScenarioReshuffleSummary } from "./lib/scenario-reshuffle";
@@ -1107,22 +1106,32 @@ export default function App() {
     }),
     [scenarioRankingLabel, activeDossierFitBundle],
   );
-  // The brief's field check quotes the leader's nearby-contrast or settlement note, which loads with
-  // the leader's profile file: fetch it and rebuild the brief when it lands.
-  const scoutLeaderId = ranked[0]?.place.id ?? null;
-  const [scoutNotesVersion, setScoutNotesVersion] = useState(0);
+  // The brief's field check quotes the leader's nearby-contrast or settlement note, which loads with the
+  // leader's profile file. Read it once the 5 s warm-up has loaded the files (searchEpoch), or fetch the
+  // leader's file when the scout panels that show the check are open; never on first load.
+  const scoutLeader = ranked[0]?.place ?? null;
+  const [scoutNotedLeader, setScoutNotedLeader] = useState<Place | null>(null);
   useEffect(() => {
-    if (!scoutLeaderId) return;
+    if (!scoutLeader || (!scoutToolsOpen && searchEpoch === 0)) return;
     let live = true;
-    void loadProfileExtras({ id: scoutLeaderId }).then(ok => {
-      if (live && ok) setScoutNotesVersion(v => v + 1);
-    });
+    void import("./data/profile-extras/registry").then(registry => {
+      const apply = () => {
+        const noted = registry.withProfileExtras(scoutLeader);
+        if (live && noted !== scoutLeader) setScoutNotedLeader(prev => (prev === noted ? prev : noted));
+      };
+      apply();
+      if (scoutToolsOpen && registry.withProfileExtras(scoutLeader) === scoutLeader) {
+        void registry.loadProfileExtras(scoutLeader).then(ok => { if (ok) apply(); });
+      }
+    }).catch(() => {});
     return () => { live = false; };
-  }, [scoutLeaderId]);
+  }, [scoutLeader, scoutToolsOpen, searchEpoch]);
   const scoutBrief = useMemo(
-    () => buildExplorerScoutBrief(ranked, scenarioRankingLabel, deferredFilters, climateScenario),
-    // eslint-disable-next-line react-hooks/exhaustive-deps -- scoutNotesVersion: rebuild when the leader's notes arrive
-    [ranked, scenarioRankingLabel, deferredFilters, climateScenario, scoutNotesVersion],
+    () => buildExplorerScoutBrief(
+      ranked, scenarioRankingLabel, deferredFilters, climateScenario,
+      scoutNotedLeader && scoutNotedLeader.id === scoutLeader?.id ? scoutNotedLeader : undefined,
+    ),
+    [ranked, scenarioRankingLabel, deferredFilters, climateScenario, scoutNotedLeader, scoutLeader],
   );
   const mapStageContext = useMemo(
     () => buildMapStageContext({

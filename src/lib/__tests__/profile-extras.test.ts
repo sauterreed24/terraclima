@@ -191,7 +191,9 @@ describe("settlement, activity and contrast notes load with the profile (round 1
   it("the Explorer's scout brief is the same once the leader's notes have arrived", async () => {
     const { buildExplorerScoutBrief } = await import("../explorer-scout-brief");
     for (const profile of ALL_RANKING_PROFILES.slice(0, 6)) {
-      const a = buildExplorerScoutBrief(rankPlaces(profile, [...PLACES], NOW), profile);
+      const ranked = rankPlaces(profile, [...PLACES], NOW);
+      // App passes the leader with its notes once they have arrived.
+      const a = buildExplorerScoutBrief(ranked, profile, {}, "now", withProfileExtras(ranked[0]!.place));
       const b = buildExplorerScoutBrief(rankPlaces(profile, [...PLACES_FULL], NOW), profile);
       expect(values(a?.fieldCheck), profile).toEqual(values(b?.fieldCheck));
     }
@@ -202,6 +204,7 @@ describe("settlement, activity and contrast notes load with the profile (round 1
     const word = (withNote.thingsToDo ?? []).map(a => a.note ?? "").join(" ").split(/\s+/).find(w => w.length > 9 && /^[a-z]+$/i.test(w))!;
     const a = [...searchPlaces(PLACES, word).rankByPlace].map(([p, r]) => [p.id, r]);
     const b = [...searchPlaces(PLACES_FULL, word).rankByPlace].map(([p, r]) => [p.id, r]);
+    expect(b.map(([id]) => id), word).toContain(withNote.id);
     expect(a, word).toEqual(b);
   });
 });

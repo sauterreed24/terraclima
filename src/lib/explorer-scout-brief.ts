@@ -1,5 +1,4 @@
 import type { Place, ScenarioId } from "../types";
-import { withProfileExtras } from "../data/profile-extras/registry";
 import { scenarioMeta } from "./climate-projection";
 import { ARCHETYPE_LABELS } from "../types";
 import { getVisitWindow } from "./best-months";
@@ -320,11 +319,10 @@ function buildScoutNextStep(
   };
 }
 
-function buildFieldCheck(leaderPlace: Place): ExplorerScoutBrief["fieldCheck"] {
-  // Settlement and contrast notes load with the profile files (round 19); App prefetches the
-  // leader's file and rebuilds the brief when it arrives. Until then the brief reads the lists alone.
-  const leader = leaderPlace;
-  const noted = withProfileExtras(leaderPlace);
+function buildFieldCheck(leader: Place, notedLeader?: Place): ExplorerScoutBrief["fieldCheck"] {
+  // Settlement and contrast notes load with the profile files (round 19). App passes the leader with
+  // its notes once they have arrived; until then the brief reads the lists alone.
+  const noted = notedLeader?.id === leader.id ? notedLeader : leader;
   const nearby = noted.nearbyContrasts?.find(contrast => contrast.note.trim());
   if (nearby) {
     return {
@@ -452,6 +450,8 @@ export function buildExplorerScoutBrief(
   rankingLabel: string,
   liveFitFilters: LiveFitFilters = {},
   scenario: ScenarioId = "now",
+  /** The leader with its profile-file notes (settlement and contrast notes), when they have arrived. */
+  notedLeader?: Place,
 ): ExplorerScoutBrief | null {
   if (ranked.length === 0) return null;
 
@@ -465,7 +465,7 @@ export function buildExplorerScoutBrief(
   const decisionSignals = buildDecisionSignals(places);
   const decisionRows = buildShortlistDecisionRows(shortlist, liveFitFilters);
   const nextStep = buildScoutNextStep(leader, decisionRows);
-  const fieldCheck = buildFieldCheck(leader.place);
+  const fieldCheck = buildFieldCheck(leader.place, notedLeader);
   const scoutPlan = buildScoutPlan(leader, nextStep, fieldCheck, decisionRows);
   const advisorRead = buildAdvisorRead(leader, decisionRows, decisionSignals, nextStep, fieldCheck);
 
