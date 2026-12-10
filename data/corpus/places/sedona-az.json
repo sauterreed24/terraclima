@@ -203,7 +203,7 @@
   "liveSignals": {
    "costPressure": 76,
    "accessFriction": 52,
-   "note": "At the 2020 census a quarter of Sedona’s housing units were vacant, which in the editor’s reading reflects second homes, and 43.7% of residents were 65 or older. The Verde Valley Medical Center Sedona campus offers 24-hour emergency care; the full hospital is in Cottonwood, and Flagstaff Pulliam is the nearest commercial airport. After the November 2026 floods ADOT closed SR 89A, the road through Oak Creek Canyon to Flagstaff; by 7 November it had reopened only between Sedona and Slide Rock State Park.",
+   "note": "At the 2020 census a quarter of Sedona’s housing units were vacant, which in the editor’s reading reflects second homes, and 43.7% of residents were 65 or older. The Verde Valley Medical Center Sedona campus offers 24-hour emergency care; the full hospital is in Cottonwood, and Flagstaff Pulliam is the nearest commercial airport. After the November 2026 floods ADOT closed SR 89A, the road through Oak Creek Canyon to Flagstaff, and reopened it in stages; by 11 November only about 5.6 km of switchbacks between Pine Flats Campground and the Oak Creek Vista overlook remained closed, with no reopening date announced.",
    "sources": [
     {
      "label": "Wikipedia — Sedona, Arizona (2020 census, healthcare and transport)",
@@ -1176,10 +1176,10 @@
    },
    {
     "field": "liveSignals.note",
-    "claim": "By 7 November SR 89A open only between Sedona and Slide Rock State Park",
+    "claim": "SR 89A reopened in stages after the November 2026 floods; by 11 November only about 5.6 km of switchbacks (Pine Flats Campground to Oak Creek Vista) remained closed",
     "verdict": "supported",
     "sourceUrl": "https://www.kjzz.org/text/fronteras-desk/2026-11-07/state-route-89a-partially-reopens-south-of-slide-rock-state-park",
-    "quote": "travel between Sedona and Slide Rock State Park is open, but the roadway to Oak Creek Scenic Vista north of the park remains closed",
+    "quote": "Third-pass correction from ADOT’s 11 November 2026 release (read as a search result): a further stretch reopened; the switchbacks between Pine Flats Campground and the Oak Creek Vista overlook remain closed with no reopening date.",
     "via": "search-snippet"
    },
    {

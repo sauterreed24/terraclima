@@ -1,0 +1,336 @@
+{
+ "results": [
+  {
+   "place": "borrego-springs-ca",
+   "field": "history.history[1]",
+   "claim": "Homesteading about 1875; first successful well 1926; park 1933; Army and Navy brought paved roads and electricity",
+   "verdict": "correct",
+   "evidence": "USGS California Water Science Center, Borrego Valley groundwater page: 'Cattlemen began homesteading the Borrego Valley in about 1875'; 'The first successful modern well was dug in 1926, which quickly led to irrigation farming'; village then had a post office, small general store and gas station; Army and Navy presence in WWII 'brought the first paved roads and electricity to Borrego Springs'; park established 1933. DesertUSA park timeline: Borrego State Park and Anza Desert State Park consolidated 1957. Wikipedia: Borrego Valley Maneuver Area east of town.",
+   "sourceUrl": "https://www.usgs.gov/centers/ca-water/science/borrego-valley-groundwater-conditions",
+   "fix": ""
+  },
+  {
+   "place": "borrego-springs-ca",
+   "field": "profile.citations[1]",
+   "claim": "Borrego Desert Park 1991–2020: about 132 mm a year; DJF highs 21.2°C, lows 7.8°C; JJA highs 40.9°C; about 177 days ≥32°C",
+   "verdict": "correct",
+   "evidence": "NCEI 1991-2020 annual/seasonal normals for USC00040983 (Borrego Desert Park): ANN-PRCP 5.21 in = 132.3 mm; DJF-TMAX 70.1 F = 21.2 C; DJF-TMIN 46.0 F = 7.8 C; JJA-TMAX 105.7 F = 40.9 C; ANN-TMAX-AVGNDS-GRTH090 176.6 days (>=90 F, i.e. >=32.2 C).",
+   "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00040983&format=csv",
+   "fix": ""
+  },
+  {
+   "place": "borrego-springs-ca",
+   "field": "place.risks.storm",
+   "claim": "About 53 mm at park headquarters on 20 August 2023; S22 closed for days",
+   "verdict": "correct",
+   "evidence": "Steele-Burnand Anza-Borrego Desert Research Center reading reported by the Borrego Sun: 2.07 in (52.6 mm) at park headquarters on 20 Aug 2023 from Hilary. NWS San Diego Hilary impact narrative: S22 Salton Sea highway closed by flooding and mud, Yaqui Pass (S3) into Borrego closed, SR 78 washed out at Yaqui Pass; Borrego Sun: S-22 closed for a few days. Text's 'floods closed roads into the valley' is supported.",
+   "sourceUrl": "https://weather.gov/media/sgx/TropicalEventSummary/PSHSGX_2023EP09_Hilary_ImpactNarratives.pdf",
+   "fix": ""
+  },
+  {
+   "place": "borrego-springs-ca",
+   "field": "place.settlementsWithinZone[1]",
+   "claim": "Ranchita 1,239 m; post office 1917; new residents left for lack of water",
+   "verdict": "correct",
+   "evidence": "Wikipedia Ranchita: elevation 4,065 ft = 1,239 m; Verruga Post Office founded 22 Sep 1917; 'Many of the new residents of the town left within a decade due to a lack of water'; on Montezuma Valley Road (S22). Computed from 33.2559,-116.3748 to Ranchita 33.2100,-116.5167: 14.1 km at 249 deg = WSW.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ranchita,_California",
+   "fix": ""
+  },
+  {
+   "place": "borrego-springs-ca",
+   "field": "place.thingsToDo[3]",
+   "claim": "Park designated an International Dark Sky Park in 2018",
+   "verdict": "correct",
+   "evidence": "Wikipedia Anza-Borrego Desert State Park: designated an International Dark Sky Park by the IDA in 2018 (IDA release 19 Jan 2018). IDA press release 31 Jul 2009 named Borrego Springs an International Dark Sky Community, second worldwide and first in California.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Anza-Borrego_Desert_State_Park",
+   "fix": ""
+  },
+  {
+   "place": "borrego-springs-ca",
+   "field": "place.risks.smoke",
+   "claim": "Wind advisories for Borrego Springs: west winds gusting to about 90 km/h (55 mph), blowing dust",
+   "verdict": "correct",
+   "evidence": "NWS wind advisory text for Borrego Springs (reproduced by Weather Network/MeteoMedia): 'West winds 20 to 30 mph with gusts to 55 mph' (88 km/h) and 'locally reduced visibility in blowing dust'; KPBS 2016 reported gusts of 54 mph in Borrego Springs. EPA state fact sheets state wildfire smoke can reduce air quality.",
+   "sourceUrl": "https://www.kpbs.org/news/2021/apr/14/wind-advisory-san-diego-county-deserts-mountains/",
+   "fix": ""
+  },
+  {
+   "place": "fort-davis-tx",
+   "field": "place.reliefContext",
+   "claim": "Range about 50 km across, volcanic, Mount Livermore 2,555 m",
+   "verdict": "correct",
+   "evidence": "Wikipedia Davis Mountains: range occupies 'a rough square about 50 km on each side', of volcanic origin (Trans-Pecos Volcanic Field); highest point Baldy Peak atop Mount Livermore 8,383 ft = 2,555 m. Wikipedia Fort Davis: highest county seat in Texas.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Davis_Mountains",
+   "fix": ""
+  },
+  {
+   "place": "fort-davis-tx",
+   "field": "place.liveSignals.note",
+   "claim": "25-bed Big Bend Regional Medical Center; Sunset Limited three times a week; Alpine 6,035 (2020)",
+   "verdict": "correct",
+   "evidence": "Wikipedia Alpine, Texas: Big Bend Regional Medical Center 'is a 25-bed facility'; Amtrak Sunset Limited 'stops three times a week at the Alpine station'. Wikipedia Fort Davis: SH 118 leads southeast 23 mi (37 km) to Alpine. Fort Davis 2020 pop 1,024; Jeff Davis County 1,996, median age 58.4, 36.1% of 1,510 housing units vacant. (Alpine 6,035 is in the summary only, not in this text; Wikipedia gives 6,035.)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Alpine,_Texas",
+   "fix": ""
+  },
+  {
+   "place": "fort-davis-tx",
+   "field": "history.history",
+   "claim": "August 1861 raid; all but one of a 13-man patrol killed",
+   "verdict": "correct",
+   "evidence": "Wikipedia Fort Davis National Historic Site (citing Wooster): Mescalero raided on 4 Aug 1861; in the pursuit on 11 Aug 'Lt. Reuben E. Mays and all but one of his 13-man patrol were killed in an ambush'. Jeff Davis County article names Chief Nicolas. Text says 'killed almost all of a pursuing patrol', which matches.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Davis_National_Historic_Site",
+   "fix": ""
+  },
+  {
+   "place": "fort-davis-tx",
+   "field": "history.history",
+   "claim": "1933 landowners donated 560 acres; CCC companies 879 and 881; Indian Lodge; 18-inch bricks; 16 rooms 1939; 24 rooms 1967; closed Jan 2023, reopened May 2025",
+   "verdict": "correct",
+   "evidence": "Wikipedia Davis Mountains State Park: by 1933 landowners agreed to donate 560 acres (226.6 ha, text 'about 230 ha'); CCC Companies 879 and 881 arrived June 1933, camp named for Washington Seawell; Indian Lodge's 16 rooms built in the 1930s (completed 1939) of handmade 18-inch (46 cm) bricks; TPWD added 24 rooms in 1967. Texas Parks & Wildlife magazine: renovation began January 2023; Big Bend Sentinel 14 May 2025: lodge reopened. Texas Davis Mountains AVA 1998, first vineyard 1977; McDonald Observatory 1939; NHS 1961.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Davis_Mountains_State_Park",
+   "fix": ""
+  },
+  {
+   "place": "fort-davis-tx",
+   "field": "place.thingsToDo",
+   "claim": "73-mile loop; Château Wright on the scenic loop",
+   "verdict": "correct",
+   "evidence": "Wikipedia Texas Davis Mountains AVA: cites the '73-mile loop around the Davis Mountains' (73 mi = 117.5 km) and states 'Château Wright Winery and Vineyard is located within the AVA on the Fort Davis scenic loop.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Texas_Davis_Mountains_AVA",
+   "fix": ""
+  },
+  {
+   "place": "fort-davis-tx",
+   "field": "place.whyDistinct",
+   "claim": "Fort Davis station 1991–2020 annual precipitation about 394 mm",
+   "verdict": "correct",
+   "evidence": "NCEI 1991-2020 normals for USC00413262 (FT DAVIS): ANN-PRCP 15.51 in = 394.0 mm. Mount Locke USC00416104 (2,069.6 m): 18.98 in = 482.1 mm (text 'about 483', a rounding nit).",
+   "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00413262&format=csv",
+   "fix": ""
+  },
+  {
+   "place": "marfa-tx",
+   "field": "place.settlementsWithinZone",
+   "claim": "Alpine 6,035 (2020), 1,360 m, Sul Ross and a hospital",
+   "verdict": "correct",
+   "evidence": "Wikipedia Alpine, Texas: 2020 census 6,035; elevation 4,462 ft = 1,360 m; Sul Ross State University; Big Bend Regional Medical Center (25 beds); Amtrak Sunset Limited stop. Computed from Marfa 30.3094,-104.0205 to Alpine 30.3722,-103.6667: 34.7 km at 78 deg = ENE.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Alpine,_Texas",
+   "fix": ""
+  },
+  {
+   "place": "marfa-tx",
+   "field": "place.thingsToDo / history.deep[3]",
+   "claim": "Blackwell School 1909–1965; authorized 2022, established 2024; Spanish banned after 1954; alumni alliance 2006",
+   "verdict": "correct",
+   "evidence": "NPS: Blackwell School was the sole school for Marfa's Hispanic students 1909-1965. Wikipedia: authorized as an NHS 17 Oct 2022, established 17 Jul 2024; alumni formed the Blackwell School Alliance in 2006 when demolition was proposed. NPR/NPCA: 1954 'Burying Mr. Spanish' mock funeral organized by teacher Evelyn Davis, marking a ban on speaking Spanish; NPCA says teachers introduced the policy at that assembly.",
+   "sourceUrl": "https://www.nps.gov/places/blackwell-school.htm",
+   "fix": ""
+  },
+  {
+   "place": "marfa-tx",
+   "field": "place.risks.storm",
+   "claim": "14 Oct 2006: estimated 50 kt gust (about 93 km/h) blew roof off a new mobile home; hail to 25 mm in Marfa",
+   "verdict": "correct",
+   "evidence": "NCEI Storm Events, Presidio County TX, 14 Oct 2006: Thunderstorm Wind at Marfa 1831, magnitude 50 kt EG (92.6 km/h), $10K damage, 'roof on a brand new mobile home was blown off'; Hail at Marfa 1914, 1.00 in (25.4 mm), 'penny to quarter sized hail'.",
+   "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2006_c20261119.csv.gz",
+   "fix": ""
+  },
+  {
+   "place": "marfa-tx",
+   "field": "place.thingsToDo / history.deep[3]",
+   "claim": "Prada Marfa by Elmgreen & Dragset, 2005, near Valentine; vandalized opening night; alarms; reclassified as a museum",
+   "verdict": "correct",
+   "evidence": "Wikipedia Prada Marfa: Elmgreen & Dragset, opened Oct 2005, on US 90 1.4 mi NW of Valentine in Jeff Davis County; the night it formally opened it was broken into, contents stolen and walls spray-painted; replacement contents conceal a security system; Sept 2014 TxDOT reclassified it as a museum to exempt it from signage rules. Computed Marfa to 30.60346,-104.5185: 57.9 km at 305 deg = NW (text 'about 58 km northwest').",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Prada_Marfa",
+   "fix": ""
+  },
+  {
+   "place": "marfa-tx",
+   "field": "history.history[1]",
+   "claim": "County seat moved from Fort Davis in 1885; railroad reached the county in 1882; first barbed wire 1888; Shafter mine 1883–1942",
+   "verdict": "correct",
+   "evidence": "Wikipedia Presidio County (citing Handbook of Texas): Marfa established 1883, county seat moved there from Fort Davis in 1885; railroad reached the county in 1882; W. F. Mitchell built the county's first barbed-wire fence in 1888; Shafter's mine produced from 1883 until 1942. Wikipedia Presidio County Courthouse: built 1886, architect Alfred Giles.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Presidio_County,_Texas",
+   "fix": ""
+  },
+  {
+   "place": "marfa-tx",
+   "field": "place.risks.wildfire",
+   "claim": "EPA: higher temperatures and drought increase wildfire severity, frequency and extent",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Texas' (EPA 430-F-16-045): 'Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires'. Rock House Fire (Apr 2011) started about 3 km west of Marfa and ran about 34 km to Fort Davis; home-loss counts 23 to 41 depending on source (NPS, NOAA).",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+   "fix": ""
+  },
+  {
+   "place": "sedona-az",
+   "field": "settlementsWithinZone (Sedona)",
+   "claim": "9,684 residents in 2020, median age 62.6, 43.7% aged 65+",
+   "verdict": "correct",
+   "evidence": "Wikipedia Sedona: 2020 census 9,684; median age 62.6; 43.7% aged 65 or older; straddles Coconino-Yavapai line; founded 1902, incorporated 1988.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+   "fix": ""
+  },
+  {
+   "place": "sedona-az",
+   "field": "history.history",
+   "claim": "Thompson 1876; peach and apple orchards; 55 residents in 1902; electricity in the 1960s",
+   "verdict": "correct",
+   "evidence": "Wikipedia Sedona (citing Sedona Heritage Museum): John J. Thompson moved to Oak Creek Canyon in 1876, 'an area well known for its peach and apple orchards'; 55 residents when the post office was set up in 1902; 'Some parts of the Sedona area were not electrified until the 1960s.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+   "fix": ""
+  },
+  {
+   "place": "sedona-az",
+   "field": "history.deep / history.history",
+   "claim": "Sinagua named in 1939 by Colton; left the Verde Valley by the early 15th century; Hopi clans trace ancestry",
+   "verdict": "correct",
+   "evidence": "Wikipedia Sinagua: name coined in 1939 by Harold S. Colton; 'Sinagua peoples left the Verde Valley by the early 15th century'; 'Several contemporary Hopi clans trace their ancestry to immigrants from the Sinagua culture.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sinagua",
+   "fix": ""
+  },
+  {
+   "place": "sedona-az",
+   "field": "growability / thingsToDo",
+   "claim": "Pendley apple orchard planted 1912; natural water slide; co-managed by Arizona State Parks and USFS",
+   "verdict": "correct",
+   "evidence": "Wikipedia Slide Rock State Park: named for a natural water slide in Oak Creek's bed; on Coconino NF land, co-managed by Arizona State Parks and the USFS; Frank Pendley planted an apple orchard in 1912. Computed distance 8.3 km at 5 deg = N.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Slide_Rock_State_Park",
+   "fix": ""
+  },
+  {
+   "place": "sedona-az",
+   "field": "risks.wildfire / deepSections",
+   "claim": "Brins Fire June 2006, about 17 km² of Brins Mesa, Wilson Mountain and Oak Creek Canyon",
+   "verdict": "correct",
+   "evidence": "Wikipedia Sedona (citing USFS updates): Brins Fire began 18 Jun 2006 about 2 km north of Sedona and covered 4,317 acres (17.5 km2) on Brins Mesa, Wilson Mountain and in Oak Creek Canyon; contained 28 Jun.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+   "fix": ""
+  },
+  {
+   "place": "sedona-az",
+   "field": "liveSignals.note",
+   "claim": "SR 89A closed 1 November 2026 through Oak Creek Canyon after flood damage",
+   "verdict": "framing",
+   "evidence": "ADOT/KJZZ: SR 89A was closed through Oak Creek Canyon after the early-November 2026 floods; on 7 Nov it partly reopened (Sedona to Slide Rock, and southbound from Flagstaff to the Oak Creek Vista per ADOT); ADOT release of 11 Nov reopened another 5 miles, leaving only milepost 387 (south of Pine Flats Campground) to milepost 390 (Oak Creek Vista) closed; KJZZ 12 Nov: about 3.5 mi (5.6 km) of switchbacks still closed, no reopening date. The text's 'by 7 November it had reopened only between Sedona and Slide Rock State Park' leaves readers in December 2026 thinking the canyon is closed from Slide Rock to Flagstaff.",
+   "sourceUrl": "https://azdot.gov/news/adot-crews-reopen-another-five-miles-sr-89a-oak-creek-canyon",
+   "fix": "At the 2020 census a quarter of Sedona’s housing units were vacant, which in the editor’s reading reflects second homes, and 43.7% of residents were 65 or older. The Verde Valley Medical Center Sedona campus offers 24-hour emergency care; the full hospital is in Cottonwood, and Flagstaff Pulliam is the nearest commercial airport. After the November 2026 floods ADOT closed SR 89A, the road through Oak Creek Canyon to Flagstaff, and reopened it in stages; by 11 November only about 5.6 km of switchbacks between Pine Flats Campground and the Oak Creek Vista overlook remained closed, with no reopening date announced."
+  },
+  {
+   "place": "cloudcroft-nm",
+   "field": "place.liveSignals.note / history.deep",
+   "claim": "US 82 reaches Cloudcroft about 26 km from Alamogordo; tunnel; Mexican Canyon trestles",
+   "verdict": "correct",
+   "evidence": "Wikipedia U.S. Route 82 in New Mexico: from milepost 0.000 at Alamogordo to the NM 130 junction in Cloudcroft at 16.209 mi (26.1 km); while climbing Mexican Canyon the highway passes the abandoned El Paso and Northeastern trestles 'and passes through the only currently used road tunnel in New Mexico', then High Rolls and Cloudcroft. KOB: rockslides closed US 82 in January and on 23 Aug 2023.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/U.S._Route_82_in_New_Mexico",
+   "fix": ""
+  },
+  {
+   "place": "cloudcroft-nm",
+   "field": "place.thingsToDo[Trestle Trail]",
+   "claim": "Trestle Recreation Area at west end of village with trail access",
+   "verdict": "correct",
+   "evidence": "USFS Lincoln NF Trestle Recreation Area page: 'Located at the west end of the Village of Cloudcroft', day-use site with 'access to popular area trails' (currently 'Closed for the winter season. Trails remain open.'). Cloud-Climbing Trestle Trail T5001: 1.3 mi (2.1 km), starts just south of the Trestle Recreation Area; surface 'predominantly of the ground', so 'partly paved' is unconfirmed but not contradicted.",
+   "sourceUrl": "https://www.fs.usda.gov/r03/lincoln/recreation/trestle-recreation-area",
+   "fix": ""
+  },
+  {
+   "place": "cloudcroft-nm",
+   "field": "place.reliefContext",
+   "claim": "Alamogordo elevation 1,320 m, founded 1898",
+   "verdict": "correct",
+   "evidence": "Wikipedia Alamogordo: elevation 4,330 ft = 1,320 m; founded June 1898 by the El Paso and Northeastern Railroad. Computed Cloudcroft 32.9548,-105.742 to Alamogordo 32.8561,-105.9744: 24.3 km at 243 deg = WSW.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Alamogordo,_New_Mexico",
+   "fix": ""
+  },
+  {
+   "place": "cloudcroft-nm",
+   "field": "history.history",
+   "claim": "Reservation by executive order 1873; Bosque Redondo with the Navajo; Sierra Blanca sacred",
+   "verdict": "correct",
+   "evidence": "Wikipedia Mescalero: reservation 'established on May 27, 1873, by executive order of President Ulysses S. Grant'; Navajo 'incarcerated at Bosque Redondo ... with the Mescalero Apache' in the 1860s; autonym Shis-Inday 'People of the Mountain Forests'. Wikipedia Sierra Blanca: summit within the reservation and 'sacred to the Mescalero Apache'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mescalero",
+   "fix": ""
+  },
+  {
+   "place": "cloudcroft-nm",
+   "field": "place.soil.notes",
+   "claim": "Gaines series: limestone hills and mountains, Otero County, up to 8,400 ft (about 2,560 m)",
+   "verdict": "correct",
+   "evidence": "USDA NRCS Official Series Description, GAINES (NM), as quoted in search: deep, well drained soils formed in material weathered from folded limestone, on ridge tops and saddles at 6,800 to 8,400 ft (2,073-2,560 m); type location Otero County (Mescalero Apache area). OSD host was blocked, so this rests on the indexed text.",
+   "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GAINES.html",
+   "fix": ""
+  },
+  {
+   "place": "cloudcroft-nm",
+   "field": "place.thingsToDo[Ski Cloudcroft]",
+   "claim": "Founded 1963; double chairlift; vertical 210 m; operates sporadically",
+   "verdict": "correct",
+   "evidence": "Wikipedia Ski Cloudcroft: founded 1963; double chairlift (added 1983); base 8,400 ft, summit 9,100 ft, vertical 700 ft (213 m); 'operation dates are subject to snowfall conditions ... operates only sporadically'. Computed lodge 32.9507,-105.7072 is 3.3 km at 98 deg = E.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ski_Cloudcroft",
+   "fix": ""
+  },
+  {
+   "place": "taos-nm",
+   "field": "history.history",
+   "claim": "Name from the Taos language meaning place of red willows",
+   "verdict": "correct",
+   "evidence": "Wikipedia Taos: 'the town's name derives from the native Taos language meaning \"(place of) red willows\"'. Wikipedia Taos Pueblo: Rio Pueblo de Taos is also called Red Willow Creek; pueblo's Tiwa name means 'at the red willows'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
+   "fix": ""
+  },
+  {
+   "place": "taos-nm",
+   "field": "place.risks.storm.note",
+   "claim": "Lightning up to about 16 km from the rain shaft",
+   "verdict": "correct",
+   "evidence": "NWS Albuquerque lightning safety: 'Lightning often strikes outside of the heavy rain area and may occur as far as 10 miles [16 km] away from any rainfall.' NWS national: 'lightning can strike outward 10 miles from a thunderstorm'.",
+   "sourceUrl": "https://www.weather.gov/abq/preplightning",
+   "fix": ""
+  },
+  {
+   "place": "taos-nm",
+   "field": "profile.climateChange.keyShifts",
+   "claim": "Sangre de Cristo snowpack declined at all long-term sites",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for New Mexico' (2016): Taos Ski Valley photo caption says seasonal snowpack 'has declined at all long-term monitoring sites in the Sangre de Cristo range'.",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+   "fix": ""
+  },
+  {
+   "place": "taos-nm",
+   "field": "place.thingsToDo",
+   "claim": "All Souls’ Day closure of the pueblo",
+   "verdict": "framing",
+   "evidence": "Wikipedia Taos Pueblo (citing Wood) supports the fact: on All Souls' Day the pueblo closes the village to non-Indians. But this is a closure date for a visitor attraction, which the atlas should not carry; such schedules change and belong to the pueblo's own announcements.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Taos_Pueblo",
+   "fix": "A living Taos Tiwa community and World Heritage Site that welcomes visitors; check the pueblo’s own announcements before going."
+  },
+  {
+   "place": "taos-nm",
+   "field": "place.risks.drought.note",
+   "claim": "Rainfall more likely to decrease; droughts more severe",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for New Mexico': 'Annual rainfall is more likely to decrease than increase. So soils are likely to be drier, and periods without rain are likely to become longer, making droughts more severe.'",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+   "fix": ""
+  },
+  {
+   "place": "taos-nm",
+   "field": "profile.deepSections",
+   "claim": "About 119 km of the Rio Grande Wild and Scenic River in the monument",
+   "verdict": "correct",
+   "evidence": "BLM Rio Grande del Norte National Monument page: 'The Rio Grande Wild and Scenic River, located within the Río Grande del Norte National Monument, includes 74 miles of the river' (74 mi = 119 km). (Wikipedia gives about 68 mi for the New Mexico WSR main stem, plus 4 mi of Red River; BLM figure used.)",
+   "sourceUrl": "https://www.blm.gov/programs/national-conservation-lands/new-mexico/rio-grande-del-norte-national-monument",
+   "fix": ""
+  }
+ ],
+ "counts": {
+  "correct": 34,
+  "wrong": 0,
+  "framing": 2,
+  "unverifiable": 0,
+  "total": 36
+ },
+ "notes": "Upgrade batch 6 (Borrego Springs, Fort Davis, Marfa, Sedona, Cloudcroft, Taos): 36 claims drawn at random (6 per place, seed 20261218, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block. 34 correct, 0 wrong, 2 framing: Sedona's SR 89A status was out of date (ADOT reopened more on 11 November; about 5.6 km of switchbacks remain closed) and Taos Pueblo's All Souls' Day closure is an attraction date the atlas does not carry. Both fixed. Station figures (NCEI 1991–2020) and six distances rechecked and confirmed."
+}
