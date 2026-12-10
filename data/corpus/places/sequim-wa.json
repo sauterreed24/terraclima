@@ -10,7 +10,7 @@
   "name": "Sequim",
   "lat": 48.0793,
   "lon": -123.1081,
-  "elevationM": 55,
+  "elevationM": 51,
   "reliefContext": "Sequim lies on river terraces and old alluvial fans between the Dungeness River and Sequim Bay, on the Strait of Juan de Fuca shore of the Olympic Peninsula. Mount Olympus, the range’s highest summit at an elevation of 2,432 m, stands about 54 km southwest; Hurricane Ridge rises to 1,598 m about 25 km southwest.",
   "biome": "Once an open, oak-studded prairie on gravelly, sandy soils, now farmland and housing, with Douglas-fir, western red cedar, Pacific madrone and Garry oak in the surrounding forest",
   "koppen": "Csb",
@@ -1572,6 +1572,12 @@
     "was": "Tusk, ditch, lavender",
     "now": "Tusks to lavender",
     "why": "House rule: at most 20 characters."
+   },
+   {
+    "field": "place.elevationM",
+    "was": "55",
+    "now": "51",
+    "why": "Owner decision (round 19): the atlas uses the published elevation; GNIS 2411868 gives 167 ft (51 m), as in the Wikipedia infobox."
    }
   ],
   "removed": []
