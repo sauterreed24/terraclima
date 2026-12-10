@@ -4,6 +4,12 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### The older places, upgraded: sixth six (Borrego Springs, Fort Davis, Marfa, Sedona, Cloudcroft, Taos), and a lighter start
+
+- **Six more places brought up to the flagship standard:** **Borrego Springs**, **Fort Davis**, **Marfa**, **Sedona**, **Cloudcroft** and **Taos**. Each was rewritten from opened sources and checked claim by claim by a second, independent pass (448 statements; 92 corrected, 14 removed), with all 42 stated distances and directions recomputed from coordinates. 91 of the 275 places are now at this depth.
+- **Corrections include** Borrego Springs’ comparisons (Palm Springs is 66 km away, not 90; Julian 28 km southwest), its summer highs (about 39 °C in the record, not 42), its historical landmark number, and the dates of its sculptures. Its photo is now one whose description names the town. Garden zones that sit on a line keep the colder reading and say so (Marfa 7b at the 8a edge, Fort Davis 8a at the 8b edge, Cloudcroft 6b at the 7a edge).
+- **A lighter start:** each place’s lists of what grows well and what is tricky, and its orchard note, now load with its profile instead of at start-up. That saves about 33 KB on a first visit. Rankings, Climate Trips scores and suggested activities are unchanged, because the two things first load needs from those lists are worked out in advance. Tests compare every place both ways.
+
 ### The older places, upgraded: fifth six (Port Townsend, Lyle, Eureka, Point Reyes, Truckee, Mammoth Lakes)
 
 - **Six more places brought up to the flagship standard:** **Port Townsend**, **Lyle** in the Columbia Gorge, **Eureka**, **Point Reyes Station**, **Truckee** and **Mammoth Lakes**. Each was rewritten from opened sources and checked claim by claim by a second, independent pass (448 statements; 154 corrected, 23 removed), with all 34 stated distances and directions recomputed from coordinates. 85 of the 275 places are now at this depth.
