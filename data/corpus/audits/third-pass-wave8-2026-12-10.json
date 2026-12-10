@@ -1,0 +1,279 @@
+{
+ "results": [
+  {
+   "place": "paradise-wa",
+   "field": "place.thingsToDo",
+   "claim": "Nisqually Vista 1.2 mi (1.9 km); Myrtle Falls 1 mi (1.6 km); Reflection Lakes 3 mi (4.8 km) on Stevens Canyon Road; marmots, pikas, black bear",
+   "verdict": "correct",
+   "evidence": "NPS Paradise page: 'Nisqually Vista Trail (1.2 mi/1.9 km) - Views of the Nisqually Glacier. Suitable for families with strollers'; 'Skyline Trail to Myrtle Falls (1 mi/1.6 km) - Wheelchair accessible with assistance'; 'Reflection Lakes - Drive 3 miles (4.8 km) east of Paradise on Stevens Canyon Road'; 'Look for marmots and pikas in the rocks along the road, or the occasional black bear in the valley below!' (Straight-line Paradise to Reflection Lakes is only ~2 km SSE; the text rightly gives the road distance as the park's figure.)",
+   "sourceUrl": "https://www.nps.gov/mora/planyourvisit/paradise.htm",
+   "fix": ""
+  },
+  {
+   "place": "paradise-wa",
+   "field": "place.growability.tricky / experience.seasons.spring",
+   "claim": "Snow can linger on trails into June or July",
+   "verdict": "correct",
+   "evidence": "NPS Paradise page: 'Snow can linger on trails well into June or even July.' Spring text matches; growability item paraphrases it as melt-out timing, which is a fair reading.",
+   "sourceUrl": "https://www.nps.gov/mora/planyourvisit/paradise.htm",
+   "fix": ""
+  },
+  {
+   "place": "paradise-wa",
+   "field": "profile.deepSections[2]",
+   "claim": "Last magmatic eruption about 1,000 years ago; hydrothermal alteration weakened the upper volcano; lahars reached Puget Sound lowlands",
+   "verdict": "correct",
+   "evidence": "USGS Mount Rainier: 'The last magmatic eruption was about 1,000 years ago. Extensive hydrothermal alteration of the upper portion of the volcano has contributed to its structural weakness'; 'Large lahars ... have reached as far as the Puget Sound lowlands.'",
+   "sourceUrl": "https://www.usgs.gov/volcanoes/mount-rainier",
+   "fix": ""
+  },
+  {
+   "place": "paradise-wa",
+   "field": "history.history[2]",
+   "claim": "Nisqually Indian Tribe Canoe Family at the Paradise Inn Annex reopening, 17 May 2019",
+   "verdict": "correct",
+   "evidence": "NPS reopening release dated 17 May 2019; NPS events video: grand reopening ceremony held May 17, 2019, 'features a performance of the Nisqually Anthem Song by the Nisqually Indian Tribe Canoe Family.' Text says 'May 2019' - matches.",
+   "sourceUrl": "https://www.nps.gov/mora/learn/news/historic-paradise-inn-reopening.htm",
+   "fix": ""
+  },
+  {
+   "place": "paradise-wa",
+   "field": "place.soil.notes",
+   "claim": "Chenuis series: Humic Vitricryands, volcanic ash and andesite colluvium, well drained, Reflection Lakes area",
+   "verdict": "correct",
+   "evidence": "NRCS OSD for Chenuis (via search-result summaries; OSD host blocked here): Medial-skeletal, glassy Humic Vitricryands; very deep, well drained; parent material volcanic ash and colluvium from andesite on mountain slopes, glacial-valley walls, cirques; type location Reflection Lakes area ~2 km SE of Paradise Ranger Station. The text itself discloses it relies on search summaries.",
+   "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CHENUIS.html",
+   "fix": ""
+  },
+  {
+   "place": "paradise-wa",
+   "field": "profile.climateChange",
+   "claim": "Washington warmed 1–2 °F (about 0.5–1 °C); Northwest burned area likely to more than double; western Cascades may be less vulnerable",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Washington' (EPA 430-F-16-049, 2016), via search snippets (EPA archive host blocked): most of the state warmed one to two degrees F in the last century (=0.6-1.1 C); snowpack down 20% since 1950; average Northwest area burned likely to more than double; western Cascades forests may be less vulnerable than eastern Cascades.",
+   "sourceUrl": "https://19january2017snapshot.epa.gov/sites/production/files/2016-09/documents/climate-change-wa.pdf",
+   "fix": ""
+  },
+  {
+   "place": "phantom-ranch-az",
+   "field": "place.summaryImmersive",
+   "claim": "Reached only on foot, by mule or by river",
+   "verdict": "correct",
+   "evidence": "Wikipedia Phantom Ranch: 'The only modes of access to and from Phantom Ranch are trails (used by both hikers and mules) and the Colorado River.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+   "fix": ""
+  },
+  {
+   "place": "phantom-ranch-az",
+   "field": "place.risks.landslide",
+   "claim": "Post-fire unstable terrain, rockfall, debris on North Kaibab; rockfall mitigation on Bright Angel",
+   "verdict": "correct",
+   "evidence": "NPS Key Hiking Messages: Bright Angel Trail delays 'as crews complete rock fall mitigation work'; rock falls common during or after rain. NPS Dragon Bravo BAER executive summary: post-fire hazards such as rockfall, debris and unstable tread expected to persist on the North Kaibab corridor.",
+   "sourceUrl": "https://www.nps.gov/grca/planyourvisit/key-messages.htm",
+   "fix": ""
+  },
+  {
+   "place": "phantom-ranch-az",
+   "field": "place.risks.wildfire",
+   "claim": "Dragon Bravo Fire evacuation; ranch reopened 1 November 2025",
+   "verdict": "correct",
+   "evidence": "NPS chlorine-gas release (July 2025): park 'immediately evacuated ... hikers from the inner canyon', Phantom Ranch closed; NPS release pr-bacg-reopen-1-november-2025: Phantom Ranch and Bright Angel Campground reopened to overnight visitors 1 November 2025.",
+   "sourceUrl": "https://www.nps.gov/grca/learn/news/pr-bacg-reopen-1-november-2025.htm",
+   "fix": ""
+  },
+  {
+   "place": "phantom-ranch-az",
+   "field": "place.growability.tricky",
+   "claim": "Tamarisk removed by volunteers; 1966 flood uprooted cottonwoods",
+   "verdict": "framing",
+   "evidence": "1966 part confirmed - Wikipedia Phantom Ranch: 'The flooding also uprooted many of the cottonwood trees lining the banks of Bright Angel Creek.' Tamarisk part only partly supported: an NPS planning document lists tamarisk as a top-priority invasive in the Phantom Ranch developed area and the park uses volunteers for exotic-plant control, but no NPS page was found that invites volunteers to remove tamarisk from the ranch's riparian zone specifically (NPS volunteer page mentions only a resource-protection volunteer at Phantom Ranch).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+   "fix": "Tamarisk (salt cedar), a non-native the park targets for removal along the canyon's creeks, including in the Phantom Ranch area"
+  },
+  {
+   "place": "phantom-ranch-az",
+   "field": "place.biome",
+   "claim": "Mohavean desert scrub with creosote bush, brittlebush, catclaw acacia",
+   "verdict": "correct",
+   "evidence": "NPS Grand Canyon scrublands: a Mohavean desert scrub community extends from the Grand Wash Cliffs to near the Little Colorado confluence (Phantom Ranch is downstream of it); warm-desert species include creosote bush, white bursage, brittlebush, catclaw acacia; riparian edge: coyote willow, arrowweed, seep willow, tamarisk.",
+   "sourceUrl": "https://www.nps.gov/grca/learn/nature/scrublands.htm",
+   "fix": ""
+  },
+  {
+   "place": "phantom-ranch-az",
+   "field": "profile.climateChange",
+   "claim": "Lower Colorado River flow; more severe wildfires; deserts to higher elevations",
+   "verdict": "correct",
+   "evidence": "EPA Arizona fact sheet (quoted in Wikipedia 'Climate change in Arizona'): 'likely to decrease the flow of water in the Colorado River ... increase the frequency and intensity of wildfires'; 'A warmer and drier climate would generally extend the Sonoran and Chihuahuan deserts to higher elevations'; Arizona 'has warmed about two degrees (F)' (~1 C).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Arizona",
+   "fix": ""
+  },
+  {
+   "place": "big-meadows-va",
+   "field": "profile.deepSections[0]",
+   "claim": "Mountain usually 10 °F (about 5.5 °C) cooler than the valley",
+   "verdict": "correct",
+   "evidence": "NPS Shenandoah: 'The mountain is usually 10°F cooler than the valley below' (10 F difference = 5.6 C); NPS weather page: 'Mean maximum daily temperatures in July average about 6 degrees C cooler at Big Meadows' than lowland areas.",
+   "sourceUrl": "https://www.nps.gov/shen/planyourvisit/weather.htm",
+   "fix": ""
+  },
+  {
+   "place": "big-meadows-va",
+   "field": "place.soil.notes",
+   "claim": "Soil information lacking; moderately deep, medium textured; Rhodudults over mafic rock",
+   "verdict": "correct",
+   "evidence": "NPS Shenandoah soils: 'comprehensive, current soils information is lacking'; USFS (McNab 1994) description quoted: 'Rhodudults have formed over rocks with a high content of mafic minerals. Soils are generally moderately deep and medium textured.'",
+   "sourceUrl": "https://www.nps.gov/shen/learn/nature/soils.htm",
+   "fix": ""
+  },
+  {
+   "place": "big-meadows-va",
+   "field": "place.whyDistinct",
+   "claim": "Big Meadows station July normal high 74.8 °F (about 23.8 °C), 1991–2020",
+   "verdict": "correct",
+   "evidence": "NCEI 1991-2020 monthly normals, BIG MEADOWS VA (USC00440720, 1079 m): July MLY-TMAX-NORMAL 74.8 F = 23.8 C. Luray 5 E (USC00445096, 426.7 m): July 85.4 F = 29.7 C - matches 'about 30 C' and 'about 427 m'.",
+   "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00440720.csv",
+   "fix": ""
+  },
+  {
+   "place": "big-meadows-va",
+   "field": "history.deep[0]",
+   "claim": "Rapidan Camp, Hoover’s 1929–1933 retreat, restored to its 1930s configuration",
+   "verdict": "framing",
+   "evidence": "Wikipedia Rapidan Camp: 100 mi (160 km) of Washington, 2,500 ft (760 m) to avoid mosquitoes, trout stream; Mill Prong and Laurel Prong join to form the Rapidan; Marines built thirteen buildings; Hoover retreat 1929-1933. Camp is 3.8 km SSE of the place point (bearing 157). But only three buildings survive: 'In 2004, Shenandoah National Park completed a restoration of the grounds and the remaining three cabins to their condition in the era of the Hoover presidency'; NPS says the Brown House is refurnished to the Hoover era (1929 appearance). Following 'thirteen buildings', 'the camp is now restored to its 1930s configuration' implies the whole camp stands.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Rapidan_Camp",
+   "fix": "... Marines built thirteen buildings, including the cabin the family called the “Brown House”; the three that survive, the Brown House among them, have been restored to their Hoover-era appearance."
+  },
+  {
+   "place": "big-meadows-va",
+   "field": "history.deep[2] / summaryImmersive",
+   "claim": "Lodge and Wayside 1939 by Virginia Sky-Line Company; Mission 66 Byrd Visitor Center with plate glass",
+   "verdict": "correct",
+   "evidence": "NPS article 'Big Meadows': Virginia Sky-Line Company constructed 'the Big Meadows Lodge and Wayside (VSC 1939)'; facilities 'closed for most of World War II'; under Mission 66 the NPS built the Byrd Visitor Center, 'a split-level structure with large plate glass windows overlooking the meadow'. Wikipedia Big Meadows: NRHP 1985.",
+   "sourceUrl": "https://www.nps.gov/articles/big-meadows-300117.htm",
+   "fix": ""
+  },
+  {
+   "place": "big-meadows-va",
+   "field": "place.risks.wildfire / smoke",
+   "claim": "Quaker Run Fire 3,937 acres, about 700 inside the park; contained 17 November; smoke from several fires",
+   "verdict": "correct",
+   "evidence": "NPS Quaker Run Fire page / InciWeb: fire affected 3,937 acres (=1,593 ha), about 700 acres (=283 ha) within the park; declared 100% contained 17 November 2023; Rapidan Camp area closed. NPS updates attributed smoke to 'the compilation of fires across the state' and smoke from other wildfires.",
+   "sourceUrl": "https://www.nps.gov/shen/planyourvisit/quaker-run-fire-information.htm",
+   "fix": ""
+  },
+  {
+   "place": "kula-hi",
+   "field": "deepSections[2]",
+   "claim": "High pressure to the north and Hurricane Dora to the south",
+   "verdict": "correct",
+   "evidence": "Wikipedia 2023 Hawaii wildfires: red flag warning 7 Aug for leeward portions of all islands ('very dry fuels ... strong and gusty easterly winds and low humidities'); conditions 'created by a strong high-pressure area north of Hawaii and Hurricane Dora to the south'; Maui officials reported gusts up to 80 mph (130 km/h) Upcountry; Kula fire reported 12:22 a.m. 8 Aug near Olinda Road; ~1,000 acres (400 ha), 544 structures exposed, 16 burned; Upper Kula unsafe-water alert.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/2023_Hawaii_wildfires",
+   "fix": ""
+  },
+  {
+   "place": "kula-hi",
+   "field": "history.deep[1]",
+   "claim": "Kula Elementary opened September 1964 from four schools",
+   "verdict": "correct",
+   "evidence": "Wikipedia Kula, Hawaii: 'Kula Elementary School ... Its September 1964 opening stemmed from a combination of Kealahou, Keokea, and Makena, and Ulupalakua schools'; Kula Hospital 'originally a tuberculosis treatment sanatorium built in 1909 ... now serves the community as a critical access hospital.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+   "fix": ""
+  },
+  {
+   "place": "kula-hi",
+   "field": "place.koppen",
+   "claim": "Csb given for Kula; grid February mean 18.0 °C puts it on the As margin",
+   "verdict": "correct",
+   "evidence": "Wikipedia Kula: 'warm summer Mediterranean Climate (Köppen ... Csb)' (from Kula Branch station, ~930 m). The atlas's own grid: Feb mean (22.2+13.8)/2 = 18.0 C, exactly at the A/C threshold; driest month June 22 mm (summer-dry); warmest month mean 21.65 C (<22, so 'b'). 'As / Csb margin' is a fair label.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+   "fix": ""
+  },
+  {
+   "place": "kula-hi",
+   "field": "place.municipality",
+   "claim": "Census-designated place of Maui County; Hawaiʻi towns have no city limits",
+   "verdict": "correct",
+   "evidence": "Wikipedia Kula: 'Kula is a census-designated place (CDP) of Maui'. Wikipedia Hawaii: 'Unique to this state is the lack of municipal governments. All local governments are generally administered at the county level. The only incorporated area in the state is Honolulu County' (a consolidated city-county) - consistent with 'no town governments below the county'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hawaii",
+   "fix": ""
+  },
+  {
+   "place": "kula-hi",
+   "field": "place.risks.extremeHeat",
+   "claim": "Highest reading in the Kula Branch record is 32 °C (89 °F)",
+   "verdict": "correct",
+   "evidence": "Kula Branch Stn 324.5 climate table (NOAA NOWData via Wikipedia): record high 89 °F (32 °C), in August; annual record 89 (32).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+   "fix": ""
+  },
+  {
+   "place": "kula-hi",
+   "field": "profile.climateChange.outlook2100",
+   "claim": "El Niño keeps dominating rainfall; mosquitoes and avian malaria move upslope",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Hawaii' (2016): 'El Niño will probably continue to dominate precipitation patterns from year to year ... variability in El Niño-related precipitation is likely to increase, making rainfall predictions difficult'; 'mosquitoes have also been able to expand their ranges into higher elevations, infecting native birds with diseases like avian malaria.'",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-hi.pdf",
+   "fix": ""
+  },
+  {
+   "place": "lewiston-id",
+   "field": "profile.deepSections[2].paragraphs[1]",
+   "claim": "Corps and port call dredging urgent; critics cite fish harm, some want dams breached",
+   "verdict": "correct",
+   "evidence": "AP / Lewiston Tribune coverage of the 2013-14 dredging plan: 'The Corps and Lewiston-Clarkston port officials called dredging an urgent need'; critics called it a setback to salmon and lamprey recovery; environmentalists argued the best way to deal with sediment would be to breach the downstream dams.",
+   "sourceUrl": "https://www.wildsalmon.org/projects/restoring-the-lower-snake-river/ap-dredge-plan-draws-opposition.html",
+   "fix": ""
+  },
+  {
+   "place": "lewiston-id",
+   "field": "place.risks.extremeHeat.note",
+   "claim": "38 °C on about 8 afternoons; record 47 °C on 27 July 1939 (extremes 1881–present)",
+   "verdict": "correct",
+   "evidence": "Wikipedia Lewiston climate box (Lewiston-Nez Perce County Airport, 1991-2020 normals, extremes 1881-present, elev 1,436 ft = 438 m, ~211 m above the 227 m place elevation): 'reaches 100 °F (38 °C) on 7.7 afternoons'; record 117 °F (47 °C) on July 27, 1939.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+   "fix": ""
+  },
+  {
+   "place": "lewiston-id",
+   "field": "history.history[0]",
+   "claim": "The expedition returned in early May 1806",
+   "verdict": "correct",
+   "evidence": "Lewis and Clark journals (UNL), 4-5 May 1806: party crossed the Snake near present Clarkston on 4 May and on 5 May 'arrived at the entrance of the Kooskooske' (Clearwater) and ascended it; Wikipedia: Lewis camped at the site in October 1805.",
+   "sourceUrl": "https://lewisandclarkjournals.unl.edu/item/lc.jrn.1806-05-05",
+   "fix": ""
+  },
+  {
+   "place": "lewiston-id",
+   "field": "place.thingsToDo[4]",
+   "claim": "Dogwood Festival named for dogwoods; pink blossoms; collectible car show",
+   "verdict": "correct",
+   "evidence": "Wikipedia Lewiston: festival 'is named for the abundant dogwood trees that are in fragrant bloom during the festival ... these pink blossoms ...'; 'The festival also hosts the \"Show and Shine\" classic car show'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+   "fix": ""
+  },
+  {
+   "place": "lewiston-id",
+   "field": "history.deep[0]",
+   "claim": "Vinifera from 1872; 40 varieties by 1908; ban two years later; AVA 20 April 2016",
+   "verdict": "framing",
+   "evidence": "Wikipedia Lewis-Clark Valley AVA supports 1872, ~40 varieties by 1908 (incl. Petit Verdot, Cabernet Franc), local ban two years later, vinegar, abandoned vineyards, comeback in early 2000s, and gives 'established ... on April 20, 2016'. But 20 April 2016 is the Federal Register publication date of TTB's final rule (T.D. TTB-136, 81 FR 23156); the rule states 'This final rule is effective May 20, 2016.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lewis-Clark_Valley_AVA",
+   "fix": "... Replanting began in the early 2000s, and the Lewis-Clark Valley AVA was established by a federal rule published on 20 April 2016 that took effect on 20 May 2016."
+  },
+  {
+   "place": "lewiston-id",
+   "field": "place.risks.flood.note",
+   "claim": "About 8 miles of Lewiston levee credited with avoided flood damage",
+   "verdict": "correct",
+   "evidence": "Idaho legislature interim committee briefing, 25 Oct 2023 (Johnson, Snake River dam update), via search snippet (host blocked here): Lower Granite project's Lewiston levee, an '8-mile levee system' with '$39.3 million of flood damage avoided'. 8 mi = 12.9 km, so 'about 13 km' is right; Corps sediment plan confirms dredging used to maintain levee flow capacity/freeboard.",
+   "sourceUrl": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2023/interim/231025_cof_07_JOHNSON_snakeriverdamupdate.pdf",
+   "fix": ""
+  }
+ ],
+ "counts": {
+  "correct": 27,
+  "framing": 3
+ },
+ "notes": "Wave 8 (Paradise, Phantom Ranch, Big Meadows, Kula, Lewiston): 30 claims drawn at random (6 per place, seed 20261210, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block. 27 correct, 3 framing (10%): Phantom Ranch's tamarisk note (the park targets it in the area; no volunteer call for the ranch itself), Big Meadows' Rapidan Camp (only three of thirteen buildings survive and were restored), Lewiston's AVA date (published 20 April 2016, effective 20 May 2016). All corrected. Phantom Ranch's elevation follows the NPS trail table (776 m), an owner decision."
+}

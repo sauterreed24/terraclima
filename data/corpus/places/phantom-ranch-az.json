@@ -1,0 +1,1272 @@
+{
+ "id": "phantom-ranch-az",
+ "group": "usa-8",
+ "place": {
+  "id": "phantom-ranch-az",
+  "tier": "A",
+  "country": "USA",
+  "region": "Arizona",
+  "municipality": "Grand Canyon National Park, Coconino County",
+  "name": "Phantom Ranch (Grand Canyon)",
+  "lat": 36.1061,
+  "lon": -112.0947,
+  "elevationM": 776,
+  "reliefContext": "On the Bright Angel Creek delta at the bottom of the Grand Canyon, at an elevation of 776 m; the South Rim trailheads stand about 1,300–1,450 m above the ranch and the North Kaibab trailhead about 1,750 m above it.",
+  "biome": "Mohavean desert scrub (creosote bush, brittlebush, catclaw acacia) with a creek-side riparian strip of willow, arrowweed and cottonwood",
+  "koppen": "BWh",
+  "archetypes": [
+   "canyon-sheltered",
+   "desert-oasis",
+   "monsoon-edge"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "monsoon-lift"
+  ],
+  "summaryShort": "A lodge and campground on a creek delta at the Grand Canyon’s floor, roughly 1,400 m below the snowy South Rim, where summer afternoons average near 40 °C.",
+  "summaryImmersive": "Cottonwoods shade a creek that runs clear over cobbles, and stone cabins sit under walls of dark schist. Phantom Ranch, the lodge at the bottom of the Grand Canyon, is reached only on foot, by mule or by river. The descent to it is a climate journey: the park reckons temperature rises about 1 °C for every 100 m of descent, so the ranch sits in Mohavean desert scrub while the forested rims hold snow. Winter afternoons here run near 15 °C and nights near 3 °C, with frost on about 18 nights a year; summer afternoons average near 40 °C and nights stay near 23 °C. About 235 mm of rain falls in a year; July and August, the thunderstorm months, are the wettest. The same creek that makes the oasis also floods: a flash flood on 29 August 2026 destroyed nearly every footbridge over Bright Angel Creek, and the ranch has been closed since.",
+  "whyDistinct": "Depth, not latitude, makes this climate. The ranch sits roughly 1,300–1,450 m below the South Rim trailheads; the park gives about 1 °C of warming for every 100 m of descent and says summer highs here average about 17 °C above those on the rims. Grand Canyon Village, about 8 km southwest on the rim, averages about 110 cm of snowfall a year (1991–2020 normals); the ranch gets under 2.5 cm. St. George, Utah, at a similar elevation, records about 49 frost days a year in the atlas against about 18 here. Why the canyon floor stays milder at night has not been measured; sheltering walls and the creek are a plausible inference, not a finding.",
+  "climate": {
+   "tempHighC": [
+    14.5,
+    17.6,
+    22.7,
+    27.5,
+    33.1,
+    39.4,
+    40.6,
+    38.6,
+    35.2,
+    28.1,
+    20.4,
+    14.1
+   ],
+   "tempLowC": [
+    2.6,
+    4.7,
+    8.1,
+    11.8,
+    16.5,
+    21.8,
+    24.8,
+    23,
+    19.6,
+    13,
+    6.9,
+    2.6
+   ],
+   "precipMm": [
+    26.6,
+    24.2,
+    24.7,
+    12.2,
+    10.8,
+    8,
+    32.7,
+    43.3,
+    26.8,
+    26.2,
+    15.7,
+    22.5
+   ],
+   "annualPrecipMm": 273.7,
+   "frostFreeDays": 295,
+   "gdd10": 3949,
+   "hardinessZone": "9a/9b",
+   "diurnalSummerC": 16.3,
+   "diurnalWinterC": 12.1
+  },
+  "soil": {
+   "texture": "Sandy loam, loamy sand and sand on creek and river alluvium, with bare rock on the slopes above",
+   "drainage": "excessive",
+   "phRange": [
+    7.5,
+    8.5
+   ],
+   "waterHolding": "low",
+   "notes": "The park describes inner-canyon soils as sandy loam, sand or loamy sand, poorly developed, quick to absorb rain and quick to dry, and often covered by fragile biological soil crusts. No detailed soil survey covers the ranch site, so the alkaline pH range of 7.5–8.5 is an editor’s estimate for desert alluvium, not a published figure."
+  },
+  "growability": {
+   "score": 28,
+   "hardinessZone": "9a/9b",
+   "growsWell": [
+    "Cottonwoods and willows along Bright Angel Creek, planted by David Rust for shade at his early camp",
+    "Peaches and plums, which Rust grew at the camp before the lodge was built",
+    "Alfalfa for pack animals, also grown on Rust’s plots",
+    "Coyote willow, arrowweed and seep willow, native along the canyon’s perennial creeks",
+    "Western honey mesquite and catclaw acacia, native on the river corridor",
+    "Creosote bush, brittlebush and ocotillo in the surrounding desert scrub"
+   ],
+   "tricky": [
+    "Tamarisk (salt cedar), a non-native the park targets for removal along the canyon’s creeks, including in the Phantom Ranch area",
+    "Creek-bank trees, which the 1966 flood uprooted in numbers",
+    "Anything away from creek water: about 235 mm of rain a year and a typical dry spell of about two months",
+    "Cool-season vegetables through summer, with about 115 days a year above 35 °C"
+   ],
+   "orchard": "Rust grew peaches and plums here, and the early lodge planted a small orchard on his plots. With about 295 frost-free days and creek water, stone fruit is possible, but the site is a national park and floods have repeatedly scoured the creek banks.",
+   "homeGarden": "There is no private land to garden at the canyon bottom. The early lodge kept a vegetable garden on creek-watered plots; sandy, fast-draining soil and long summer heat mean any planting depends on irrigation."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The 2025 Dragon Bravo Fire on the North Rim led to the evacuation of Phantom Ranch, which stayed closed until 1 November 2025."
+   },
+   "flood": {
+    "level": "very-high",
+    "trend": "worsening",
+    "note": "A flash flood on 29 August 2026 destroyed nearly all footbridges over Bright Angel Creek and closed the ranch with no reopening date; a 1966 flood also damaged buildings, and the park warns of floods below the Dragon Bravo burn scar."
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "About 235 mm of rain a year; drinking water arrives by the Transcanyon Waterline, which the park is replacing through 2027, and EPA expects drier soils and a lower Colorado River."
+   },
+   "extremeHeat": {
+    "level": "very-high",
+    "trend": "worsening",
+    "note": "About 115 days a year above 35 °C; the park says inner-canyon summer temperatures can exceed 43 °C and rangers at the ranch treat many cases of heat exhaustion each summer day."
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Frost on about 18 nights a year; the coldest night of an average year is about −5 °C."
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "During the 2025 Dragon Bravo Fire, two park employees evacuating down the North Kaibab Trail toward the ranch near midnight reported ash, smoke and spot fires in the canyon."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Monsoon thunderstorms from mid-July to early September bring lightning and the downpours that feed flash floods in the side canyons."
+   },
+   "landslide": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "The park warns of debris flows and rockfall after heavy rain, lists unstable terrain, rockfall and debris among post-fire hazards on the North Kaibab Trail, and is mitigating rockfall on the Bright Angel Trail."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Far inland; no sea-level exposure."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Grand Canyon Village, AZ (South Rim)",
+    "note": "About 8 km southwest on the rim, at an elevation of 2,074 m. 1991–2020 NOAA normals for the Grand Canyon NP 2 station there give a January mean low of about −7 °C and about 110 cm of snowfall a year, against an atlas January low of about 3 °C and almost no snow at the ranch."
+   },
+   {
+    "placeId": "flagstaff-az",
+    "label": "Flagstaff, AZ",
+    "note": "About 109 km south-southeast on the plateau, at an elevation of 2,106 m: the atlas record gives a winter mean low of about −7 °C, a summer mean high of about 28 °C and about 128 frost-free days, against about 295 at the ranch."
+   },
+   {
+    "placeId": "st-george-ut",
+    "label": "St. George, UT",
+    "note": "About 173 km northwest and at a similar elevation, with similar summer heat, yet the atlas record gives it a winter mean low of about 0 °C and about 49 frost days, against about 18 here."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 34,
+   "microclimateUniqueness": 94,
+   "comfort": 32,
+   "resilience": 18,
+   "growability": 28,
+   "tradeoff": 90
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Phantom Ranch",
+    "role": "resort",
+    "note": "Lodge opened in 1922 to Mary Colter’s design, with cabins, hiker dormitories and a canteen; closed since the 29 August 2026 flash flood."
+   },
+   {
+    "name": "Bright Angel Campground",
+    "role": "waypoint",
+    "note": "Permit campground beside Bright Angel Creek, just south of the ranch; closed with the ranch after the August 2026 flood."
+   },
+   {
+    "name": "Cottonwood Campground",
+    "role": "waypoint",
+    "note": "Permit campground about halfway down the North Kaibab Trail, 10.9 km by trail from the North Kaibab Trailhead, in Bright Angel Canyon above the ranch; closed after the August 2026 flood."
+   },
+   {
+    "name": "Havasupai Gardens",
+    "role": "waypoint",
+    "note": "Campground and water stop on the Bright Angel Trail, formerly called Indian Garden, where Garden Creek flows year-round."
+   },
+   {
+    "name": "Grand Canyon Village",
+    "role": "hub",
+    "population": "1,784 (2020)",
+    "note": "The South Rim village and trailhead hub, about 8 km southwest and in a cold, snowy rim climate rather than the canyon-floor one."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "South Kaibab Trail to the river",
+    "kind": "trail",
+    "season": "autumn to spring",
+    "note": "The steeper route to the ranch, 11.9 km by trail from the South Kaibab Trailhead, along a ridge with wide views and no water; open to the Black Bridge as of December 2026. The park strongly discourages summer climbs between 10 a.m. and 4 p.m."
+   },
+   {
+    "label": "Bright Angel and River trails",
+    "kind": "trail",
+    "season": "autumn to spring",
+    "note": "The longer route, 15.9 km by trail from the Bright Angel Trailhead in Grand Canyon Village past Havasupai Gardens and along the River Trail to the ranch; open to the River Resthouse and along the River Trail as of December 2026."
+   },
+   {
+    "label": "Black Bridge (Kaibab Suspension Bridge)",
+    "kind": "historic",
+    "season": "year-round when open",
+    "note": "Built in 1928 with a span about 130 m long; 42 Havasupai men carried its suspension cables down the trail. Closed since the August 2026 flood."
+   },
+   {
+    "label": "Bright Angel Pueblo",
+    "kind": "culture",
+    "season": "autumn to spring",
+    "note": "An ancestral Puebloan site at the mouth of Bright Angel Creek, beside the ranch and just west of the Black Bridge, home to an extended family 900–1,000 years ago; Powell’s party found the ruins in 1869, and the park installed exhibits in 2010. Closed with the ranch since August 2026."
+   },
+   {
+    "label": "North Kaibab Trail to Ribbon Falls",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "Up Bright Angel Canyon through the narrow Box to a fall about 43 m high; the whole trail has been closed since the August 2026 flood, and the park has removed the damaged Ribbon Falls bridge."
+   },
+   {
+    "label": "Colorado River trips",
+    "kind": "water",
+    "season": "spring to autumn",
+    "note": "River trips through the canyon have used the ranch’s two large cabins; since the flood, passenger exchanges continue at Pipe Creek Beach on the Bright Angel Trail."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 30,
+   "accessFriction": 98,
+   "note": "There is no private housing at the canyon bottom: beds are concession cabins and dormitories booked by lottery 15 months ahead, reached only on foot, by mule or by river, and the ranch has been closed since the 29 August 2026 flood.",
+   "sources": [
+    {
+     "label": "NPS Grand Canyon — Key Hiking Messages, closures and water",
+     "url": "https://www.nps.gov/grca/planyourvisit/key-messages.htm"
+    },
+    {
+     "label": "NPS — Significant flash flooding closes Phantom Ranch and North Kaibab Trail (30 August 2026)",
+     "url": "https://www.nps.gov/grca/learn/news/significant-flash-flooding-closes-phantom-ranch-and-north-kaibab-trail.htm"
+    },
+    {
+     "label": "Wikipedia — Phantom Ranch (access and lottery)",
+     "url": "https://en.wikipedia.org/wiki/Phantom_Ranch"
+    }
+   ]
+  },
+  "relocationFit": [
+   "not a place to live",
+   "park and concession staff only",
+   "remote seasonal work"
+  ],
+  "travelFit": [
+   "rim-to-river hikers",
+   "winter canyon hiking",
+   "Colorado River rafters",
+   "historic rustic architecture",
+   "desert stargazing"
+  ],
+  "whoWouldLove": "Strong hikers who want a desert winter at the bottom of a snowy plateau, river runners, and anyone moved by Mary Colter’s stone cabins under walls of ancient schist.",
+  "whoMightNot": "Anyone who cannot walk 12–16 km each way on steep trail, people vulnerable to heat, and travellers who need certainty: lottery bookings, fires and floods have repeatedly closed the ranch.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Dry, bright air, a creek’s steady noise under cottonwoods, and summer nights that stay near 23 °C; on the rims above, a colder season entirely, with pine forest and snow.",
+  "seasons": {
+   "winter": "Winter afternoons near 15 °C and nights near 3 °C make this the mild season at the bottom, while the rims above hold snow; even this far below the plateau, frost comes on about 18 nights a year.",
+   "spring": "Spring afternoons climb from about 23 °C in March to about 33 °C in May as the canyon warms ahead of the rims; April and May are the driest spring months, with about 10 mm of rain each.",
+   "summer": "Summer afternoons average near 40 °C and nights stay near 23 °C; monsoon storms from mid-July bring lightning and flash floods, and the park urges hikers to stay off the trails from 10 a.m. to 4 p.m.",
+   "autumn": "Autumn afternoons fall from about 35 °C in September to about 20 °C in November, the best hiking window; October still brings some rain, and the cottonwoods along Bright Angel Creek take on autumn colour."
+  },
+  "travelerFit": "For hikers and river runners who plan far ahead: lodging is by lottery, the only ways in are trail and river, and the cooler months are safest: the park urges caution for all hikers from May through September.",
+  "residentFit": "Not a place to settle: the only residents are park and concession staff, letters and postcards have long gone out by mule, and closures for fire and flood have run for months.",
+  "texture": "The oasis is real and fragile. The creek that waters the cottonwoods destroyed its own bridges in 2026, the park says most people needing emergency help for heat illness were hiking between 10 a.m. and 4 p.m., and the place can shut without warning."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Phantom Ranch station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Phantom Ranch, AZ (USC00026471), annual normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of 771 m; annual precipitation normal 9.63 in (about 245 mm), annual mean high about 27 °C and mean low about 12 °C.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00026471&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
+   },
+   {
+    "label": "USDA ARS — 2023 USDA Plant Hardiness Zone Map, Arizona",
+    "kind": "usda",
+    "note": "At state-map scale the inner gorge near the ranch reads as zone 9a. The atlas record’s coldest night of an average year (about −5 °C) is also 9a, while the Phantom Ranch station’s 1991–2020 mean annual minimum (about −3 °C) falls in 9b; the editor gives 9a/9b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png"
+   },
+   {
+    "label": "NPS Grand Canyon — Key Hiking Messages: closures, water and inner-canyon weather",
+    "kind": "other",
+    "note": "Lists Phantom Ranch, Bright Angel Campground, the North Kaibab Trail and both river bridges as closed after the 29 August flood; gives 5.5 °F of warming per 1,000 ft of descent (about 1 °C per 100 m) and summer highs about 17 °C above the rims.",
+    "url": "https://www.nps.gov/grca/planyourvisit/key-messages.htm"
+   },
+   {
+    "label": "NPS — Significant Flash Flooding Closes Phantom Ranch and North Kaibab Trail (30 August 2026)",
+    "kind": "other",
+    "url": "https://www.nps.gov/grca/learn/news/significant-flash-flooding-closes-phantom-ranch-and-north-kaibab-trail.htm"
+   },
+   {
+    "label": "NPS — Grand Canyon National Park Expands Inner Canyon Closures Following August 29 Flash Flood",
+    "kind": "other",
+    "url": "https://www.nps.gov/grca/learn/news/grand-canyon-national-park-expands-inner-canyon-closures-following-august-29-flash-flood.htm"
+   },
+   {
+    "label": "NPS — Phantom Ranch and Bright Angel Campground reopen 1 November 2025 after Dragon Bravo Fire closures",
+    "kind": "other",
+    "url": "https://www.nps.gov/grca/learn/news/pr-bacg-reopen-1-november-2025.htm"
+   },
+   {
+    "label": "NPS Grand Canyon — Summer Hiking: Hike Smart",
+    "kind": "other",
+    "note": "Inner-canyon summer temperatures can exceed 110 °F (about 43 °C); monsoon season mid-July to early September.",
+    "url": "https://www.nps.gov/grca/planyourvisit/hike-smart.htm"
+   },
+   {
+    "label": "NPS Grand Canyon — Soils",
+    "kind": "other",
+    "url": "https://www.nps.gov/grca/learn/nature/soils.htm"
+   },
+   {
+    "label": "NPS Grand Canyon — Scrublands",
+    "kind": "other",
+    "url": "https://www.nps.gov/grca/learn/nature/scrublands.htm"
+   },
+   {
+    "label": "NPS Grand Canyon — Riparian Plants",
+    "kind": "other",
+    "url": "https://www.nps.gov/grca/learn/nature/riparian-plants.htm"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Arizona (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf"
+   },
+   {
+    "label": "Wikipedia — Phantom Ranch (history, access, station climate table)",
+    "kind": "other",
+    "note": "History, access, the station climate table (1991–2020 normals, mean annual minimum −2.6 °C) and under 2.5 cm of snow a year at the ranch.",
+    "url": "https://en.wikipedia.org/wiki/Phantom_Ranch"
+   },
+   {
+    "label": "Wikipedia — Dragon Bravo Fire (2025)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dragon_Bravo_Fire"
+   },
+   {
+    "label": "NPS Grand Canyon — Backcountry Trail Distances (trail lengths and trailhead elevations)",
+    "kind": "other",
+    "url": "https://www.nps.gov/grca/planyourvisit/trail-distances.htm"
+   },
+   {
+    "label": "NPS Grand Canyon — Bright Angel Pueblo Archeology Exhibits",
+    "kind": "other",
+    "url": "https://www.nps.gov/grca/learn/historyculture/ba-pueblo.htm"
+   },
+   {
+    "label": "NPS Grand Canyon — Associated Tribes",
+    "kind": "other",
+    "url": "https://www.nps.gov/grca/learn/historyculture/associated-tribes.htm"
+   },
+   {
+    "label": "NPS Grand Canyon — Forests",
+    "kind": "other",
+    "url": "https://www.nps.gov/grca/learn/nature/forests.htm"
+   },
+   {
+    "label": "Wikipedia — Grand Canyon Village, Arizona (population, elevation, 1991–2020 Grand Canyon NP 2 normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Canyon_Village,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Black Suspension Bridge (Kaibab Trail Suspension Bridge)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kaibab_Suspension_Bridge"
+   },
+   {
+    "label": "Wikipedia — North Kaibab Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_Kaibab_Trail"
+   },
+   {
+    "label": "Wikipedia — South Kaibab Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Kaibab_Trail"
+   },
+   {
+    "label": "Wikipedia — Bright Angel Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bright_Angel_Trail"
+   },
+   {
+    "label": "Wikipedia — Bright Angel Creek",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bright_Angel_Creek"
+   },
+   {
+    "label": "Wikimedia Commons — Fall Colors at Phantom Ranch (cottonwoods along Bright Angel Creek, October 2020)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Fall_Colors_at_Phantom_Ranch_(50438182146).jpg"
+   },
+   {
+    "label": "Wikimedia Commons — Phantom Ranch as seen from Tonto Trail (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_National_Park,_Phantom_Ranch_As_Seen_From_Tonto_Trail_3225_-_Flickr_-_Grand_Canyon_NPS.jpg"
+   }
+  ],
+  "confidenceNotes": "Daymet temperature corrected to GHCN-Daily USC00026471 (PHANTOM RCH, 0.1 km, 33 overlapping years), the ranch’s own cooperative station at the same elevation. The 1 km grid cell averages about 195 m higher on the canyon walls and runs 1.5–3 °C cool and about 16% wet, so temperature and rain are corrected to the station. Closure dates, flood and fire facts come from NPS releases; the hardiness zone is read from the state map at coarse scale; soil pH, risk levels and scores are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA reports that Arizona has warmed by about 1 °C over the last century, that heat waves are becoming more common across the Southwest and that annual precipitation has decreased and may keep decreasing, lengthening dry periods. At the canyon bottom that means hotter, longer hiking-closure seasons.",
+   "outlook2100": "Over the coming decades EPA expects lower Colorado River flows and more severe, frequent and extensive wildfires, with deserts expanding to higher elevations. For the ranch the larger concern is fire on the forested rims and the flash floods and debris flows that follow on burned slopes.",
+   "keyShifts": [
+    {
+     "variable": "Summer heat",
+     "direction": "up",
+     "note": "EPA reports more common heat waves in the Southwest; the ranch already averages about 115 days a year above 35 °C."
+    },
+    {
+     "variable": "Drought and dry spells",
+     "direction": "up",
+     "note": "EPA expects drier soils and longer periods without rain as warming outpaces any precipitation change."
+    },
+    {
+     "variable": "Burn-scar flash floods and debris flows",
+     "direction": "up",
+     "note": "The park warns that flash floods can occur downcanyon of the 2025 Dragon Bravo Fire scar with little or no warning."
+    },
+    {
+     "variable": "Colorado River flow",
+     "direction": "down",
+     "note": "EPA expects warming to decrease the flow of water in the Colorado River."
+    }
+   ],
+   "resilienceNote": "Everything at the ranch depends on two trails, two bridges and one pipeline. Fire in 2025 and flood in 2026 each closed it for months, and repairs must be carried in by mule, helicopter or on foot."
+  },
+  "deepSections": [
+   {
+    "id": "a-staircase-of-climates",
+    "title": "A staircase of climates from rim to river",
+    "paragraphs": [
+     "The walk to Phantom Ranch passes through more climate than most road trips. The park gives a rule of thumb of about 1 °C of warming for every 100 m of descent, and its trail tables put the South Rim trailheads at elevations of 2,093 m and 2,213 m and the North Kaibab trailhead at an elevation of 2,512 m, roughly 1,300–1,750 m above the ranch. Summer highs at the ranch, the park says, average about 17 °C warmer than on the rims.",
+     "The station records show what that means in a year. 1991–2020 NOAA normals for the Grand Canyon NP 2 station in the village give a January mean low of about −7 °C and about 110 cm of snowfall; the ranch gets under 2.5 cm of snow, and the atlas record gives January nights near 3 °C and frost on about 18 nights a year. Grand Canyon Village is only about 8 km from the ranch in a straight line, yet one is a snowy pine-forest town and the other a hot desert floor.",
+     "The plants follow the same staircase. The park describes Mohavean desert scrub of creosote bush and white bursage along this stretch of the river, with frost-sensitive Sonoran species such as brittlebush, catclaw acacia and ocotillo mixed in, while the rims carry ponderosa pine. Along Bright Angel Creek, willows, arrowweed and cottonwoods make a green strip that the desert does not."
+    ]
+   },
+   {
+    "id": "bright-angel-creek-floods",
+    "title": "Bright Angel Creek: the oasis that floods",
+    "paragraphs": [
+     "Bright Angel Creek is the reason the ranch exists: it rises at Roaring Springs, which emerge from a cliff along the North Kaibab Trail, and runs clear down Bright Angel Canyon to the Colorado River, and David Rust chose its delta for his camp. The same canyon gathers storm runoff from the plateau and cliffs above. In 1966 an immense flash flood damaged or destroyed buildings at the ranch, uprooted cottonwoods and wrecked most of Bright Angel Campground.",
+     "The Dragon Bravo Fire, started by lightning in early July 2025, burned across the North Rim, destroying the historic Grand Canyon Lodge on 13 July; the ranch was evacuated and reopened on 1 November 2025. On 29 August 2026, beginning at about 2:30 p.m., a flash flood tore through Bright Angel Canyon. The park evacuated 62 people by the next morning, reported that nearly all footbridges over the creek were destroyed, closed both river bridges and the river itself to traffic, and noted a new rapid at the creek mouth.",
+     "As of early December 2026 the park lists Phantom Ranch, Bright Angel Campground, the North Kaibab Trail and both bridges as closed, with no estimated reopening. It also warns that flash floods can come down-canyon of the burn scar with little or no warning. For anyone weighing a trip, the flood record matters as much as the temperature record."
+    ]
+   },
+   {
+    "id": "heat-water-and-the-pipeline",
+    "title": "Heat, water and the Transcanyon Waterline",
+    "paragraphs": [
+     "Heat is the everyday hazard. The atlas record gives about 115 days a year above 35 °C and about 100 nights that stay above 20 °C. The park says inner-canyon summer temperatures can exceed 43 °C, that sun temperatures run higher still, and that rangers at Phantom Ranch and Havasupai Gardens treat many cases of heat exhaustion each day in summer. Its advice is plain: do not hike between 10 a.m. and 4 p.m.",
+     "Drinking water reaches the ranch through the Transcanyon Waterline, and the park warns that water status can change suddenly with breaks in the line. The park began a multi-year replacement of the aging line, expected to run through 2027, and has warned of planned interruptions in pumping. After the August 2026 flood the taps at the ranch and along the North Kaibab Trail were listed as off, and hikers are told to carry a reliable way to treat creek or river water.",
+     "The heat and the water system are linked in practice: a summer hiker who runs out of water on the South Kaibab Trail, which has no water sources, has few options. The park reminds visitors that rescue can be delayed by staffing, call volume and limits on helicopter flying in extreme heat, and that self-rescue is expected."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "history": [
+   "People used this stretch of canyon for thousands of years before the lodge. Split-twig figurines carbon-dated to about 4,000 years old have been found in nearby caves, and Puebloan people built pit houses and a ceremonial kiva near the creek mouth around AD 1050, likely growing corn, beans and squash. Havasupai and Paiute people lived in the Grand Canyon for centuries, and the park today counts 11 federally recognized tribes, among them the Hopi, Navajo, Zuni, Hualapai and several Paiute bands, as traditionally associated with the canyon.",
+   "John Wesley Powell’s party camped at the creek mouth in 1869, and Powell named Bright Angel Creek for its clear water. In 1907 David Rust finished a trail down the creek and set up a tent camp, where he planted cottonwoods and willows for shade and grew alfalfa, peaches and plums. After Theodore Roosevelt visited in 1913 it was known as Roosevelt Camp. The Fred Harvey Company took over, and Mary Colter designed the stone-and-timber lodge that opened on 9 November 1922 under the name Phantom Ranch.",
+   "For decades most guests arrived by mule; after the Second World War hiking grew, and on Easter weekend in 1964 nearly 1,000 hikers arrived, leading the park to set up a reservation system. The Civilian Conservation Corps added a pool, corral and telephone line in the 1930s. Today beds are allotted by a monthly lottery 15 months ahead, and the only residents are park and concession staff."
+  ],
+  "deepTitle": "Bottom of the trail",
+  "deep": [
+   "Until 1907 the only way across the river here was by boat. Rust then strung a cableway with a steel cage big enough for one mule or several people, which Roosevelt rode in 1913. A first suspension bridge followed in 1920 but proved too flexible. The Black Bridge, built in 1928, is still the mule crossing: its materials came down about 14 km of trail, and 42 Havasupai men carried its suspension cables in single file.",
+   "Colter’s solution to building at the bottom was to use what was there. Everything except rock had to come down by mule, so she built with on-site stone and rough-hewn timber in what became known as National Park Service rustic style. The first lodge was a central dining hall with three guest cabins and a caretaker’s cabin; a recreation hall and eight more cabins followed in 1927–28.",
+   "Living at the bottom has always meant hauling. The ranch has no official mail service, but concessionaires have long carried letters and postcards out by mule. A sewage plant replaced overloaded 1930s septic tanks in 1981, and by 2020 it needed critical rehabilitation that cut overnight numbers; visitation had run well above what it was designed for.",
+   "The South and North Kaibab trails that meet at the ranch are part of the Arizona Trail from Mexico to Utah, and the two river bridges are the only crossings in hundreds of kilometres of river. When those bridges closed after the August 2026 flood, the bottom of the trail became, for now, a place most hikers can see only from the south bank."
+  ],
+  "why": "Phantom Ranch is warm because it is deep. It sits on a creek delta roughly 1,400 m below the South Rim, and the park’s rule of about 1 °C of warming for every 100 m of descent helps explain why its summer afternoons average near 40 °C while the rim above is pine forest. Winter is the gift of that depth: afternoons near 15 °C and nights near 3 °C, about 8 km in a straight line from a village that averages about 110 cm of snowfall. The creek adds water and shade, but it also brings the flash floods that have closed the ranch."
+ },
+ "hero": {
+  "file": "Grand Canyon National Park, Phantom Ranch As Seen From Tonto Trail 3225 - Flickr - Grand Canyon NPS.jpg",
+  "alt": "View from the Tonto Trail looking down on part of Phantom Ranch, the brighter green patch near the centre, at the bottom of the Grand Canyon, March 2013"
+ },
+ "verification": {
+  "checkedOn": "2026-12-09",
+  "claims": [
+   {
+    "field": "place.lat/lon",
+    "claim": "Phantom Ranch at 36.1061, −112.0947",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+    "quote": "Coordinates: 36°06′22″N 112°05′41″W / 36.10605°N 112.09469°W",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM / reliefContext",
+    "claim": "Elevation 776 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/planyourvisit/trail-distances.htm",
+    "quote": "Phantom Ranch 9.9/15.9 2546/776",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "South Rim trailheads about 1,300–1,450 m and North Kaibab trailhead about 1,750 m above the ranch",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/planyourvisit/trail-distances.htm",
+    "quote": "Bright Angel Trailhead to: 6860/2093 ... South Kaibab Trailhead to: 7260/2213 ... North Kaibab Trailhead to: 8241/2512",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "On Bright Angel Creek near its confluence with the Colorado",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+    "quote": "on the east side of Bright Angel Creek, a little over half a mile north of the Creek's confluence with the Colorado River",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Inside Grand Canyon National Park, Arizona",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+    "quote": "Phantom Ranch is a lodge inside Grand Canyon National Park in Arizona",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Coconino County",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png",
+    "quote": "State map shows the Grand Canyon at the ranch within the area labelled Coconino county",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Mohavean desert scrub with creosote bush, brittlebush, catclaw acacia",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/learn/nature/scrublands.htm",
+    "quote": "Mohavean desert scrub community ... typified by warm desert species such as creosote bush and white bursage ... brittle brush, catclaw acacia, and ocotillo",
+    "via": "page"
+   },
+   {
+    "field": "place.biome / growsWell",
+    "claim": "Riparian coyote willow, arrowweed, seep willow, cottonwood",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/learn/nature/riparian-plants.htm",
+    "quote": "riparian plants found along the Colorado River and its perennial tributaries include coyote willow, arrowweed, seep willow, cottonwood seedlings and non-native tamarisk",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BWh: annual rain 235 mm below the dry threshold (about 273 mm) for a mean near 20 °C with no strong seasonal concentration",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 235.5; monthly highs/lows give mean about 20.3 °C; Apr–Sep share about 49%",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive / seasons",
+    "claim": "Winter afternoons near 15 °C, nights near 3 °C; summer afternoons near 40 °C, nights near 23 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 15.4, meanLowC 3.3; summer meanHighC 39.5, meanLowC 23.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Frost on about 18 nights; about 235 mm of rain; July and August wettest",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 17.9; precipMm 235.5; Jul 28.2, Aug 37.3 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive / whyDistinct",
+    "claim": "About 1 °C of warming per 100 m of descent; summer highs about 17 °C above the rims",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/planyourvisit/key-messages.htm",
+    "quote": "temperature increases 5.5°F with each 1,000 feet loss in elevation. Summer highs at Phantom Ranch can average around 30° F (17° C) warmer",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Reached only on foot, by mule or by river",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+    "quote": "The only modes of access to and from Phantom Ranch are trails (used by both hikers and mules) and the Colorado River.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive / risks.flood",
+    "claim": "29 August 2026 flash flood destroyed nearly all footbridges over Bright Angel Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/learn/news/significant-flash-flooding-closes-phantom-ranch-and-north-kaibab-trail.htm",
+    "quote": "Nearly all footbridges spanning Bright Angel Creek were destroyed, eliminating hiker access across the creek.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct / nearbyContrasts[0]",
+    "claim": "Grand Canyon Village 1991–2020 normals: January low about −7 °C, about 110 cm snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Canyon_Village,_Arizona",
+    "quote": "Jan low F 19.2 ... Jan snow inch 12.9 ... Dec snow inch 8.0 (monthly snow totals 43.0 in); GRAND CANYON NP 2 1991-2020 normals",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Ranch under 2.5 cm of snow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+    "quote": "The South Rim averages 58 inches (150 cm) of snow, and Phantom Ranch less than 1 inch (2.5 cm).",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct / nearbyContrasts",
+    "claim": "Grand Canyon Village about 8 km southwest (straight line)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Canyon_Village,_Arizona",
+    "quote": "36.04917°N 112.15667°W (computed 8.4 km at bearing 221° from the ranch)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Grand Canyon Village at an elevation of 2,074 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Canyon_Village,_Arizona",
+    "quote": "infobox elevation_ft 6804, footnoted to GNIS",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Flagstaff winter low about −7 °C, summer high about 28 °C, 128 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "flagstaff-az winter meanLowC −7.4; summer meanHighC 27.6; frostFreeDays 128",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2] / whyDistinct",
+    "claim": "St. George winter low about 0 °C, about 49 frost days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "st-george-ut winter meanLowC 0.4; frostDays 48.6; summer meanHighC 38.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Inner canyon soils sandy loam, sands or loamy sands, dry quickly, biological crusts",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/learn/nature/soils.htm",
+    "quote": "Inner canyon soil textures are sandy loam, sands, or loamy sands ... allows water to be absorbed immediately, leaving the ground dry shortly after rain",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Zone 9a/9b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png",
+    "quote": "2023 USDA map inner gorge near ranch in 9a hue; station mean annual minimum −2.6 °C (9b) and datasheet coldest night −5.2 °C (9a)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability",
+    "claim": "Rust planted cottonwoods and willows, grew alfalfa, peaches and plums",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+    "quote": "Rust planted native willows and cottonwoods to give the camp shade, grew alfalfa (for livestock), peaches, and plums",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Small orchard and vegetable garden on Rust's land",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+    "quote": "A small orchard and a vegetable garden were planted using some of the same land that Rust had previously cultivated.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Tamarisk removed by volunteers; 1966 flood uprooted cottonwoods",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+    "quote": "subject to invasion by non-native species such as tamarix, and volunteers are at times invited to help maintain the original biome by removing them",
+    "via": "page"
+   },
+   {
+    "field": "place.growability / risks",
+    "claim": "About 115 days above 35 °C, 295 frost-free days, longest dry spell about two months, coldest night about −5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 115.4; frostFreeDays 295; longestDrySpellDays 62.7; coldestNightOfAnAverageYearC −5.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Dragon Bravo Fire evacuation; ranch reopened 1 November 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/learn/news/pr-bacg-reopen-1-november-2025.htm",
+    "quote": "Phantom Ranch and Bright Angel Campground will reopen to visitors on Nov 1, 2025 ... following earlier closures caused by the Dragon Bravo Fire",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Employees descending North Kaibab Trail reported ash, smoke and spot fires",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dragon_Bravo_Fire",
+    "quote": "they were receiving ash and smoke with spot fires visible in the canyon ... They were advised to continue to Phantom Ranch.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood / deepSections[1]",
+    "claim": "1966 flood damaged buildings and destroyed most of Bright Angel Campground",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+    "quote": "In 1966 an immense flash flood swept through the inner canyon ... damaging or destroying numerous buildings and structures",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood / climateChange",
+    "claim": "Flash floods downcanyon of Dragon Bravo burn scar with little warning",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/planyourvisit/key-messages.htm",
+    "quote": "Flash flooding can occur downcanyon of the Dragon Bravo Fire scar with little to no warning",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought / deepSections[2]",
+    "claim": "Transcanyon Waterline replacement through 2027",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/learn/news/pr-bacg-reopen-1-november-2025.htm",
+    "quote": "The larger Transcanyon Waterline Replacement Project is a multi-year infrastructure effort ... anticipated to continue through 2027.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Inner canyon can exceed 43 °C; rangers treat many heat exhaustion cases",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/planyourvisit/hike-smart.htm",
+    "quote": "Daytime summer temperatures in the inner canyon can exceed 110°F (43°C) ... Rangers at Phantom Ranch and Havasupai Gardens treat many cases of heat exhaustion each day",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Monsoon mid-July to early September",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/planyourvisit/hike-smart.htm",
+    "quote": "especially useful during monsoon season (mid-July to early September)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Post-fire unstable terrain, rockfall, debris on North Kaibab; rockfall mitigation on Bright Angel",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/learn/news/pr-bacg-reopen-1-november-2025.htm",
+    "quote": "These hazards include unstable terrain, rockfall risk, debris accumulations, flash flood risk, and trail damage",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Lodge opened 9 November 1922 to Mary Colter's design",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+    "quote": "Fred Harvey Company, which hired American architect Mary Colter ... When the Ranch opened on November 9, 1922",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Bright Angel Campground just south of the ranch",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Kaibab_Trail",
+    "quote": "The Bright Angel Campground is located just past here, and Phantom Ranch is about ½ mile past the campground.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Cottonwood Campground 10.9 km from the North Kaibab Trailhead",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/planyourvisit/trail-distances.htm",
+    "quote": "North Kaibab Trailhead to: ... Cottonwood Campground 6.8/10.9 ... Phantom Ranch 13.6/21.8",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Havasupai Gardens formerly Indian Garden; Garden Creek perennial",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bright_Angel_Trail",
+    "quote": "Below Havasupai Gardens, both Garden Creek and Pipe Creek flow year-round (perennial).",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Grand Canyon Village population 1,784 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Canyon_Village,_Arizona",
+    "quote": "As of the 2020 census, Grand Canyon Village had a population of 1,784.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0-1] / whoMightNot",
+    "claim": "11.9 km (South Kaibab) and 15.9 km (Bright Angel) to Phantom Ranch",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/planyourvisit/trail-distances.htm",
+    "quote": "Bright Angel Trailhead to: ... Phantom Ranch 9.9/15.9 ... South Kaibab Trailhead to: ... Phantom Ranch 7.4/11.9",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0-1]",
+    "claim": "South Kaibab open to Black Bridge; Bright Angel open to River Resthouse; River Trail open",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/planyourvisit/key-messages.htm",
+    "quote": "South Kaibab Trail from the South Kaibab Trailhead to the Black Bridge ... River Trail between the River Resthouse and South Kaibab Trail",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "South Kaibab follows a ridge; no water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Kaibab_Trail",
+    "quote": "the South Kaibab Trail follows a ridge out to Skeleton Point allowing for 360-degree views ... Water is not available at any point along the South Kaibab Trail",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2] / history.deep[0]",
+    "claim": "Black Bridge 1928, span 130 m, 42 Havasupai carried cables, 14 km of trail, 1920 bridge too flexible, Rust cableway",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kaibab_Suspension_Bridge",
+    "quote": "The Black Bridge was built in 1928 ... down the 9 miles (14 km) of trail. Walking single file, 42 Havasupai tribesmen carried the one-ton ... suspension cables",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Bright Angel Pueblo beside the ranch, home to a family 900–1000 years ago; exhibits 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/learn/historyculture/ba-pueblo.htm",
+    "quote": "located within the inner canyon at the mouth of Bright Angel Creek, directly adjacent to Phantom Ranch",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Ribbon Falls about 43 m; the Box",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_Kaibab_Trail",
+    "quote": "Features along the trail include Roaring Springs, Ribbon Falls (140 ft), The Box (a slot canyon), and Phantom Ranch.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Ribbon Falls bridge removed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/planyourvisit/trail-distances.htm",
+    "quote": "Ribbon Falls Bridge has been removed due to damage.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "River exchanges at Pipe Creek Beach after the flood",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/learn/news/grand-canyon-national-park-expands-inner-canyon-closures-following-august-29-flash-flood.htm",
+    "quote": "Commercial and non-commercial river trips may continue to conduct exchanges at Pipe Creek Beach along the Bright Angel Trail.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note / history.history[2]",
+    "claim": "Lottery 15 months ahead",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+    "quote": "All accommodations are offered 15 months in advance via a monthly lottery system and usually sell out immediately.",
+    "via": "page"
+   },
+   {
+    "field": "deepSections[1].paragraphs[2] / liveSignals",
+    "claim": "Ranch, campground, North Kaibab and both bridges closed with no estimated reopening (December 2026)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/planyourvisit/key-messages.htm",
+    "quote": "There is no estimated reopening of these closure areas at this time.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "claim": "Ponderosa pine forest on the rims",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/learn/nature/forests.htm",
+    "quote": "Above the woodland between elevations of 6,500 and 8,200 feet on both the North and South rims is a forest characterized by ponderosa pine.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Bright Angel Creek rises at Roaring Springs",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bright_Angel_Creek",
+    "quote": "The creek originates from Roaring Springs that emerge from a cliff along the North Kaibab Trail",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Dragon Bravo Fire lightning-caused, July 2025; Grand Canyon Lodge destroyed 13 July",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dragon_Bravo_Fire",
+    "quote": "In the early hours of July 13, 2025, the historic Grand Canyon Lodge at the North Rim is destroyed by the fire.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Flood began about 2:30 p.m.; 62 evacuated; river closed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/learn/news/significant-flash-flooding-closes-phantom-ranch-and-north-kaibab-trail.htm",
+    "quote": "beginning at approximately 2:30 p.m. As of the morning of August 30, 62 individuals have been evacuated",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "New rapid at the creek mouth",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/planyourvisit/key-messages.htm",
+    "quote": "brief scouting of the new rapid formed at the mouth of Bright Angel Creek",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "About 100 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual nightsAbove20C 99.6 nights",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Rescue may be delayed; self-rescue required",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/planyourvisit/hike-smart.htm",
+    "quote": "efforts to assist you may be delayed due to limited staff, the number of rescue calls ... self-rescue is required",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2] / experience.texture",
+    "claim": "Avoid hiking 10 a.m.–4 p.m.; most heat-illness emergencies in those hours",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/planyourvisit/hike-smart.htm",
+    "quote": "Most of the people who need emergency medical help in the canyon due to heat illness are hiking between 10 a.m. and 4 p.m.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Water status can change with waterline breaks; carry treatment",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/planyourvisit/key-messages.htm",
+    "quote": "current, but can change suddenly due to breaks in the waterline. Day and overnight hikers should always carry water treatment options.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Arizona warmed about 1 °C; heat waves more common; precipitation decreased; drier soils",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+    "quote": "The state has warmed about two degrees (F) in the last century ... Annual precipitation has decreased in Arizona during the last century",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Lower Colorado River flow; more severe wildfires; deserts to higher elevations",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+    "quote": "likely to decrease the flow of water in the Colorado River ... increase the severity, frequency, and extent of wildfires",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring/autumn",
+    "claim": "March 23 °C to May 33 °C; September 35 °C to November 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC Mar 22.7, May 33.1, Sep 35.2, Nov 20.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Cottonwoods along Bright Angel Creek take on autumn colour",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fall_Colors_at_Phantom_Ranch_(50438182146).jpg",
+    "quote": "Fall Colors at Phantom Ranch ... Cottonwood trees along Bright Angel Creek ... 8 October 2020",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Split-twig figurines 4,000 years; pit houses and kiva around AD 1050",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+    "quote": "split-twig figurines carbon dated at 4000 years old ... Puebloan peoples built pit houses and a ceremonial kiva in the area around AD 1050",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "11 federally recognized tribes associated with the canyon",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grca/learn/historyculture/associated-tribes.htm",
+    "quote": "a total of 11 federally recognized Tribes are traditionally associated with what is now Grand Canyon National Park",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Powell 1869 named the creek; Rust camp 1907; Roosevelt Camp 1913",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+    "quote": "By 1907 Rust and his crew had completed the trail work and added a small tent camp ... in honor of this visit the site became known as Roosevelt Camp",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Easter 1964 nearly 1,000 hikers; CCC pool, corral, telephone line",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+    "quote": "During Easter weekend in 1964 nearly 1000 hikers arrived at the Ranch",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Colter used on-site rock; first lodge three guest cabins; 1927–28 recreation hall and eight cabins",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+    "quote": "Colter's solution was to create buildings from on-site rock and rough-hewn wood ... In 1927–28 Colter oversaw the construction of a recreation hall, eight new cabins",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "No official mail; sewage plant 1981; 2020 rehabilitation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+    "quote": "Phantom Ranch has no official mail service ... concessionaires have traditionally transported letters and postcards by mule.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Kaibab trails part of Arizona Trail; bridges only crossings in hundreds of river miles",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Kaibab_Trail",
+    "quote": "The South Kaibab Trail is also part of the Arizona Trail system, crossing the state of Arizona from Mexico to Utah.",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Photo CC BY 2.0, NPS; view from Tonto Trail looking down on part of Phantom Ranch, 31 March 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_National_Park,_Phantom_Ranch_As_Seen_From_Tonto_Trail_3225_-_Flickr_-_Grand_Canyon_NPS.jpg",
+    "quote": "Sunday, March 31, 2013. View from the Tonto Trail looking down on a portion of Phantom Ranch. (near the center of photo - a brighter green patch.",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "On the Bright Angel Creek delta at the bottom of the Grand Canyon, at an elevation of 750 m; the South Rim rises about 1,500 m above the ranch and the North Rim about 1,800 m above it.",
+    "now": "On the Bright Angel Creek delta at the bottom of the Grand Canyon, at an elevation of 750 m; the South Rim trailheads stand about 1,350–1,450 m above the ranch and the North Kaibab trailhead about 1,750 m above it.",
+    "why": "NPS trail-distance table gives trailhead elevations of 2,093 m (Bright Angel), 2,213 m (South Kaibab) and 2,512 m (North Kaibab); against the ranch’s 750 m that is about 1,350–1,450 m to the South Rim and about 1,750 m to the North Rim, not 1,500 m and 1,800 m."
+   },
+   {
+    "field": "place.biome",
+    "was": "willow, cottonwood and mesquite",
+    "now": "willow, arrowweed and cottonwood",
+    "why": "NPS Riparian Plants lists coyote willow, arrowweed, seep willow and cottonwood along perennial tributaries; mesquite is listed among the desert scrub, not the riparian strip."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "about 1,500 m below the snowy South Rim",
+    "now": "roughly 1,400 m below the snowy South Rim",
+    "why": "NPS trail-distance table gives trailhead elevations of 2,093 m (Bright Angel), 2,213 m (South Kaibab) and 2,512 m (North Kaibab); against the ranch’s 750 m that is about 1,350–1,450 m to the South Rim and about 1,750 m to the North Rim, not 1,500 m and 1,800 m."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "About 235 mm of rain falls in a year, much of it in July and August thunderstorms.",
+    "now": "About 235 mm of rain falls in a year; July and August, the thunderstorm months, are the wettest.",
+    "why": "Datasheet: July and August (28 and 37 mm) are the two wettest months but hold only about 28% of the annual 235 mm; winter brings about 63 mm, so “much of it” overstated the summer share."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Depth, not latitude, makes this climate. The ranch sits about 1,500 m below the South Rim, and the park’s figure of roughly 1 °C of warming per 100 m of descent puts summer highs here about 17 °C above the rims. Grand Canyon Village, about 8 km southwest on the rim, averages about 150 cm of snow a year; the ranch station averages under 2.5 cm. St. George, Utah, at a similar elevation, records about 49 frost days a year in the atlas against about 18 here. Why the canyon floor stays milder at night has not been measured; sheltering walls and the creek are a plausible inference, not a finding.",
+    "now": "Depth, not latitude, makes this climate. The ranch sits roughly 1,350–1,450 m below the South Rim trailheads; the park gives about 1 °C of warming per 100 m of descent and says summer highs here average about 17 °C above those on the rims. Grand Canyon Village, about 8 km southwest on the rim, averages about 110 cm of snowfall a year (1991–2020 normals); the ranch gets under 2.5 cm. St. George, Utah, at a similar elevation, records about 49 frost days a year in the atlas against about 18 here. Why the canyon floor stays milder at night has not been measured; sheltering walls and the creek are a plausible inference, not a finding.",
+    "why": "Rim height corrected to NPS trailhead elevations; 1 °C per 100 m over 1,500 m gives 15 °C, not 17 °C, so the 17 °C figure is now given as the park’s own statement; village snowfall corrected to the 1991–2020 NOAA normals for the Grand Canyon NP 2 station (43.0 in, about 110 cm) quoted on the Grand Canyon Village article, replacing an undated 150 cm."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "staff hiking down toward the ranch at night reported ash, smoke and spot fires in the canyon",
+    "now": "two park employees evacuating down the North Kaibab Trail toward the ranch near midnight reported ash, smoke and spot fires in the canyon",
+    "why": "Wikipedia (Dragon Bravo Fire): two non-fire employees at the North Kaibab Trailhead descended the trail and reported ash and smoke with spot fires visible; made specific."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "About 8 km southwest on the rim, at an elevation of 2,074 m. NOAA normals quoted for the South Rim give a January mean low of about −8 °C and about 150 cm of snow a year, against a January mean low of about 3 °C and almost no snow at the ranch.",
+    "now": "About 8 km southwest on the rim, at an elevation of 2,074 m. 1991–2020 NOAA normals for the Grand Canyon NP 2 station there give a January mean low of about −7 °C and about 110 cm of snowfall a year, against an atlas January low of about 3 °C and almost no snow at the ranch.",
+    "why": "The Grand Canyon Village article’s 1991–2020 normals (station Grand Canyon NP 2) give a January low of 19.2 °F (about −7 °C) and 43.0 in (about 110 cm) of snow; the draft’s −8 °C and 150 cm came from an undated, unnamed South Rim figure."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "about halfway along the 23 km North Kaibab Trail",
+    "now": "about halfway down the North Kaibab Trail, 10.9 km by trail from the North Kaibab Trailhead",
+    "why": "NPS trail-distance table: Cottonwood Campground 6.8 mi/10.9 km from the trailhead; Phantom Ranch 13.6 mi/21.8 km (agency figure replaces the 23 km Wikipedia rounding)."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "The steeper route to the ranch, 11.4 km by trail, with sweeping ridge views and no water; open to the Black Bridge as of December 2026. The park strongly discourages summer climbs between 10 a.m. and 4 p.m.",
+    "now": "The steeper route to the ranch, 11.9 km by trail from the South Kaibab Trailhead, along a ridge with wide views and no water; open to the Black Bridge as of December 2026. The park strongly discourages summer climbs between 10 a.m. and 4 p.m.",
+    "why": "NPS trail-distance table gives South Kaibab Trailhead to Phantom Ranch as 7.4 mi/11.9 km (11.4 km is the Wikipedia figure and is to the trail’s end at the river junction)."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "The longer 15.0 km route from Grand Canyon Village past Havasupai Gardens to the Colorado River; open to the River Resthouse and along the River Trail as of December 2026.",
+    "now": "The longer route, 15.9 km by trail from the Bright Angel Trailhead in Grand Canyon Village past Havasupai Gardens and along the River Trail to the ranch; open to the River Resthouse and along the River Trail as of December 2026.",
+    "why": "NPS trail-distance table: Bright Angel Trailhead to Phantom Ranch 9.9 mi/15.9 km; the draft gave 15.0 km and described it as the distance to the river, which it is not."
+   },
+   {
+    "field": "place.thingsToDo[3].label",
+    "was": "Bright Angel Site (Puebloan ruins)",
+    "now": "Bright Angel Pueblo",
+    "why": "The park names the site Bright Angel Pueblo on its archeology exhibits page."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "Remains of Puebloan pit houses and a ceremonial kiva built around AD 1050 in the area, found by John Wesley Powell’s party in 1869; closed with the ranch since August 2026.",
+    "now": "An ancestral Puebloan site at the mouth of Bright Angel Creek, beside the ranch and just west of the Black Bridge, home to an extended family 900–1,000 years ago; Powell’s party found the ruins in 1869, and the park installed exhibits in 2010. Closed with the ranch since August 2026.",
+    "why": "NPS Bright Angel Pueblo page gives location and age (home to an extended family 900–1000 years ago, exhibits installed March 2010); “pit houses and a ceremonial kiva around AD 1050” describes the area in Wikipedia, not this visitable site specifically."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "the whole trail has been closed since the August 2026 flood.",
+    "now": "the whole trail has been closed since the August 2026 flood, and the park has removed the damaged Ribbon Falls bridge.",
+    "why": "NPS trail-distance table notes the Ribbon Falls Bridge has been removed due to damage; added as access context."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "walk 11–15 km each way",
+    "now": "walk 12–16 km each way",
+    "why": "NPS trail-distance table: 11.9 km (South Kaibab) and 15.9 km (Bright Angel) to Phantom Ranch."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "frost comes on about 18 nights a year because the canyon floor lies so far below the plateau.",
+    "now": "even this far below the plateau, frost comes on about 18 nights a year.",
+    "why": "The draft made depth the cause of frost; depth is what keeps the ranch mild, so the causal clause was reversed."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "and winter or shoulder seasons are by far the safest time.",
+    "now": "and the cooler months are safest: the park urges caution for all hikers from May through September.",
+    "why": "“By far the safest” was unsourced; NPS Hike Smart urges caution during the summer months of May through September."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "mail and goods have long come and gone by mule",
+    "now": "letters and postcards have long gone out by mule",
+    "why": "Wikipedia: there is no official mail service; concessionaires carry letters and postcards by mule, and packages are excluded."
+   },
+   {
+    "field": "experience.texture",
+    "was": "most heat illness happens on the very trails that lead in",
+    "now": "the park says most people needing emergency help for heat illness were hiking between 10 a.m. and 4 p.m.",
+    "why": "NPS Hike Smart: “Most of the people who need emergency medical help in the canyon due to heat illness are hiking between 10 a.m. and 4 p.m.”; the draft’s wording was not in a source."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "The walk to Phantom Ranch passes through more climate than most road trips. The park gives a rule of thumb of about 1 °C of warming for every 100 m of descent, and the ranch lies about 1,500 m below the South Rim and about 1,800 m below the North Rim. Summer highs at the ranch, the park says, average about 17 °C warmer than on the rims.",
+    "now": "The walk to Phantom Ranch passes through more climate than most road trips. The park gives a rule of thumb of about 1 °C of warming for every 100 m of descent, and its trail tables put the South Rim trailheads at elevations of 2,093 m and 2,213 m and the North Kaibab trailhead at an elevation of 2,512 m, roughly 1,350–1,750 m above the ranch. Summer highs at the ranch, the park says, average about 17 °C warmer than on the rims.",
+    "why": "NPS trail-distance table gives trailhead elevations of 2,093 m (Bright Angel), 2,213 m (South Kaibab) and 2,512 m (North Kaibab); against the ranch’s 750 m that is about 1,350–1,450 m to the South Rim and about 1,750 m to the North Rim, not 1,500 m and 1,800 m."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "The station records show what that means in a year. NOAA normals quoted for the South Rim give a January mean low of about −8 °C and about 150 cm of snow; the ranch station averages under 2.5 cm of snow, and the atlas record gives January nights near 3 °C and frost on about 18 nights a year. Grand Canyon Village is only about 8 km from the ranch in a straight line, yet one is a snowy pine-forest town and the other a hot desert floor.",
+    "now": "The station records show what that means in a year. 1991–2020 NOAA normals for the Grand Canyon NP 2 station in the village give a January mean low of about −7 °C and about 110 cm of snowfall; the ranch gets under 2.5 cm of snow, and the atlas record gives January nights near 3 °C and frost on about 18 nights a year. Grand Canyon Village is only about 8 km from the ranch in a straight line, yet one is a snowy pine-forest town and the other a hot desert floor.",
+    "why": "South Rim figures replaced with the named 1991–2020 station normals quoted on the Grand Canyon Village article (January low 19.2 °F, snowfall 43.0 in)."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "Later in the century EPA expects",
+    "now": "Over the coming decades EPA expects",
+    "why": "EPA’s Arizona fact sheet frames these changes as “in the coming decades”, not as late-century projections."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "big enough for one mule or a few people",
+    "now": "big enough for one mule or several people",
+    "why": "Wikipedia (Black Suspension Bridge): “large enough for one mule or several people”."
+   },
+   {
+    "field": "history.why",
+    "was": "Phantom Ranch is warm because it is deep. It sits on a creek delta about 1,500 m below the South Rim, and the park’s rule of about 1 °C of warming per 100 m of descent explains why its summer afternoons average near 40 °C while the rim above is pine forest. Winter is the gift of that depth: afternoons near 15 °C and nights near 3 °C, about 8 km in a straight line from a village that averages about 150 cm of snow. The creek adds water and shade, but it also brings the flash floods that have closed the ranch.",
+    "now": "Phantom Ranch is warm because it is deep. It sits on a creek delta roughly 1,400 m below the South Rim, and the park’s rule of about 1 °C of warming per 100 m of descent helps explain why its summer afternoons average near 40 °C while the rim above is pine forest. Winter is the gift of that depth: afternoons near 15 °C and nights near 3 °C, about 8 km in a straight line from a village that averages about 110 cm of snowfall. The creek adds water and shade, but it also brings the flash floods that have closed the ranch.",
+    "why": "Rim height and village snowfall corrected as above (NPS trailhead elevations; 1991–2020 Grand Canyon NP 2 normals)."
+   },
+   {
+    "field": "place.elevationM",
+    "was": "750",
+    "now": "776",
+    "why": "Owner decision (round 16): the park's own trail table gives Phantom Ranch at 2,546 ft (776 m), matching the NOAA station (771 m) and the terrain sample (775 m); Wikipedia's 2,460 ft (750 m) is not used. Rim differences recomputed: 2,093 − 776 ≈ 1,317 m, 2,213 − 776 ≈ 1,437 m, 2,512 − 776 ≈ 1,736 m."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "at an elevation of 750 m; the South Rim trailheads stand about 1,350–1,450 m above",
+    "now": "at an elevation of 776 m; the South Rim trailheads stand about 1,300–1,450 m above",
+    "why": "Owner decision (round 16): the park's own trail table gives Phantom Ranch at 2,546 ft (776 m), matching the NOAA station (771 m) and the terrain sample (775 m); Wikipedia's 2,460 ft (750 m) is not used. Rim differences recomputed: 2,093 − 776 ≈ 1,317 m, 2,213 − 776 ≈ 1,437 m, 2,512 − 776 ≈ 1,736 m."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "roughly 1,350–1,450 m below the South Rim trailheads",
+    "now": "roughly 1,300–1,450 m below the South Rim trailheads",
+    "why": "Owner decision (round 16): the park's own trail table gives Phantom Ranch at 2,546 ft (776 m), matching the NOAA station (771 m) and the terrain sample (775 m); Wikipedia's 2,460 ft (750 m) is not used. Rim differences recomputed: 2,093 − 776 ≈ 1,317 m, 2,213 − 776 ≈ 1,437 m, 2,512 − 776 ≈ 1,736 m."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "roughly 1,350–1,750 m above the ranch",
+    "now": "roughly 1,300–1,750 m above the ranch",
+    "why": "Owner decision (round 16): the park's own trail table gives Phantom Ranch at 2,546 ft (776 m), matching the NOAA station (771 m) and the terrain sample (775 m); Wikipedia's 2,460 ft (750 m) is not used. Rim differences recomputed: 2,093 − 776 ≈ 1,317 m, 2,213 − 776 ≈ 1,437 m, 2,512 − 776 ≈ 1,736 m."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "per 100 m of descent",
+    "now": "for every 100 m of descent",
+    "why": "Reworded so imperial display converts the figure (unit check)."
+   },
+   {
+    "field": "history.why",
+    "was": "per 100 m of descent",
+    "now": "for every 100 m of descent",
+    "why": "Reworded so imperial display converts the figure (unit check)."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "a non-native the park invites volunteers to remove from the ranch’s riparian zone",
+    "now": "a non-native the park targets for removal along the canyon’s creeks, including in the Phantom Ranch area",
+    "why": "Third pass (round 16): NPS lists tamarisk as a priority invasive in the Phantom Ranch area; no page invites volunteers to remove it from the ranch's riparian zone specifically."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The desert scrub around the ranch carries little fire",
+    "why": "No source opened describes fire behaviour in the inner-canyon scrub."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "creek-side willows and cottonwoods leaf out against bare rock",
+    "why": "No source opened describes spring leaf-out at the ranch; replaced with datasheet rainfall (April 10.5 mm, May 9.3 mm)."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "burned down into the inner canyon",
+    "why": "Neither the Dragon Bravo Fire article nor the NPS release opened says the fire burned into the inner canyon."
+   }
+  ]
+ }
+}

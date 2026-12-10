@@ -8688,6 +8688,716 @@
       "unresolved": []
     },
     {
+      "placeId": "big-meadows-va",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "big-meadows-va-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=38.5222 lon=-78.4369 placeId=big-meadows-va",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "big-meadows-va-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for big-meadows-va",
+          "geography": "point"
+        },
+        {
+          "id": "big-meadows-va-src-gnis-or-census",
+          "title": "U.S. place identity — Shenandoah National Park (Madison and Page counties), Virginia",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Big Meadows (Shenandoah) · Virginia · 38.5222,-78.4369",
+          "geography": "municipality"
+        },
+        {
+          "id": "big-meadows-va-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "SSURGO context near 38.5222,-78.4369",
+          "geography": "point"
+        },
+        {
+          "id": "big-meadows-va-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "Virginia National Risk Index context for big-meadows-va",
+          "geography": "county"
+        },
+        {
+          "id": "big-meadows-va-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Big Meadows station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Big Meadows, VA (USC00440720), monthly maximum temperature",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00440720&format=csv&dataTypes=MLY-TMAX-NORMAL",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "July normal high about 23.8 °C; station at an elevation of 1,079 m.",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-2",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Luray 5 E, VA (USC00445096), monthly maximum temperature",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00445096&format=csv&dataTypes=MLY-TMAX-NORMAL",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "July normal high about 29.7 °C; station at an elevation of about 427 m.",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-3",
+          "title": "NPS — Shenandoah National Park weather (Big Meadows temperatures, precipitation and snow)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/shen/learn/nature/weather.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-4",
+          "title": "NPS — Winter in Shenandoah (road closures, ice, valley contrast)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/shen/planyourvisit/winter.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-5",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Virginia",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/VA300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "The crest near Big Meadows reads mostly zone 6b, with small 6a patches.",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-6",
+          "title": "USGS — Debris-flow hazards in areas affected by the June 27, 1995, storm in Madison County, Virginia",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/debris-flow-hazards-areas-affected-june-27-1995-storm-madison-county-virginia",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-7",
+          "title": "EPA — What Climate Change Means for Virginia (August 2016)",
+          "publisher": "EPA",
+          "url": "https://archive.epa.gov/epa/production/files/2016-08/documents/climate-change-va.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-8",
+          "title": "NPS — Big Meadows Cultural Landscape",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/articles/big-meadows-300117.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-9",
+          "title": "NPS — Wetlands, marshes and swamps of Shenandoah (Big Meadows mafic fens)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/shen/learn/nature/wetlands.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-10",
+          "title": "NPS — Quaker Run Fire information (November 2023)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/shen/planyourvisit/quaker-run-fire-information.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-11",
+          "title": "Wikipedia — Big Meadows (station records and snowstorms)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Big_Meadows",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-12",
+          "title": "NPS — Shenandoah frequently asked questions (dense fog possible any day)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/shen/faqs.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-13",
+          "title": "NPS — Big Meadows (exact reasons for the meadow remain unclear; stargazing)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/places/big-meadows.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-14",
+          "title": "NPS — Shenandoah plans prescribed burn in Big Meadows (17 November 2025)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/shen/learn/news/shenandoah-national-park-plans-prescribed-burn-in-big-meadows.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-15",
+          "title": "NPS — Operating dates and hours (only public road, seasonal facilities, one gas station)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/shen/planyourvisit/hours.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-16",
+          "title": "NPS — Shenandoah lodging (concessionaire, Big Meadows Lodge)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/shen/planyourvisit/lodging.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-17",
+          "title": "NPS — Shenandoah soils",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/shen/learn/nature/soils.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-18",
+          "title": "NPS — Shenandoah air quality (monitoring station near Big Meadows)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/shen/learn/nature/airquality.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-19",
+          "title": "NPS — People of Shenandoah (9,000 years; settlers; orchards)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/shen/learn/historyculture/people.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-20",
+          "title": "NPS — Native Americans in the Shenandoah Valley (Iroquois; 1722 Treaty of Albany)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/articles/000/native-americans-in-the-shenandoah-valley.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-21",
+          "title": "NWS Middle Atlantic River Forecast Center — Flood event of 27–30 June 1995",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/marfc/Flood_Events_2016/1995/Jun27-30%2C1995.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-22",
+          "title": "Wikipedia — Shenandoah National Park (history, trails, Küchler vegetation, Köppen)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Shenandoah_National_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-23",
+          "title": "Wikipedia — Hawksbill Mountain",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hawksbill_Mountain",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-24",
+          "title": "Wikipedia — Luray, Virginia (2020 census; Luray 5 E normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Luray,_Virginia",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-25",
+          "title": "Wikipedia — Stanley, Virginia (2020 census)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Stanley,_Virginia",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-26",
+          "title": "Wikipedia — Skyland Resort",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Skyland_Resort",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-27",
+          "title": "Wikipedia — Rapidan Camp",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Rapidan_Camp",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-28",
+          "title": "USGS — US National Vegetation Classification, Northern Blue Ridge Mafic Fen (Big Meadows; Catoctin metabasalt; acidic soils)",
+          "publisher": "USGS",
+          "url": "https://www1.usgs.gov/csas/nvcs/unitDetails/738585",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-29",
+          "title": "Virginia Cooperative Extension — Fall Vegetable Gardening (426-334)",
+          "publisher": "ACADEMIC",
+          "url": "https://pubs.ext.vt.edu/426/426-334/426-334.html",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-30",
+          "title": "Visit Skyline Drive — Fog ocean (orographic and valley fog)",
+          "publisher": "OTHER",
+          "url": "https://visitskylinedrive.org/discover-skyline-drive/top-10/fog-ocean/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "big-meadows-va-src-cite-31",
+          "title": "Wikimedia Commons — View southeast across Big Meadows (Famartin, CC BY-SA 4.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:2016-10-25_10_31_25_View_southeast_across_Big_Meadows_from_Shenandoah_National_Park%27s_Skyline_Drive_in_Madison_County,_Virginia.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "big-meadows-va-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "big-meadows-va-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census",
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "big-meadows-va-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "big-meadows-va-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "big-meadows-va-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "big-meadows-va-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "big-meadows-va-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "big-meadows-va-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-daymet-v4r1",
+            "big-meadows-va-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "big-meadows-va-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census",
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-meadows-va-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census",
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-meadows-va-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census",
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-meadows-va-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census",
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-meadows-va-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census",
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-meadows-va-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census",
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-meadows-va-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census",
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-meadows-va-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census",
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-meadows-va-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census",
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-meadows-va-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census",
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-meadows-va-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census",
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-meadows-va-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census",
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-meadows-va-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census",
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-meadows-va-claim-deep-six-degrees-above-the-valley",
+          "fieldPaths": [
+            "deepSections.six-degrees-above-the-valley"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census",
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "big-meadows-va-claim-deep-snow-ice-and-the-1995-storm",
+          "fieldPaths": [
+            "deepSections.snow-ice-and-the-1995-storm"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census",
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "big-meadows-va-claim-deep-keeping-the-meadow-open",
+          "fieldPaths": [
+            "deepSections.keeping-the-meadow-open"
+          ],
+          "sourceIds": [
+            "big-meadows-va-src-gnis-or-census",
+            "big-meadows-va-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "big-sur-ca",
       "reviewedOn": "2026-12-05",
       "status": "needs-review",
@@ -57188,6 +57898,690 @@
       "unresolved": []
     },
     {
+      "placeId": "kula-hi",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "kula-hi-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=20.7922 lon=-156.3269 placeId=kula-hi",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "kula-hi-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for kula-hi",
+          "geography": "point"
+        },
+        {
+          "id": "kula-hi-src-gnis-or-census",
+          "title": "U.S. place identity — Maui County (unincorporated; Hawaiʻi has no town governments below the county), Hawaii",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Kula (Upcountry Maui) · Hawaii · 20.7922,-156.3269",
+          "geography": "municipality"
+        },
+        {
+          "id": "kula-hi-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "SSURGO context near 20.7922,-156.3269",
+          "geography": "point"
+        },
+        {
+          "id": "kula-hi-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "Hawaii National Risk Index context for kula-hi",
+          "geography": "county"
+        },
+        {
+          "id": "kula-hi-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Grid estimate, not checked against a station; the grid cell lies at an elevation of 687 m, about 30 m below Kula’s published elevation.",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Kula Branch Station (USC00515000)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00515000&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,DJF-PRCP-NORMAL,JJA-PRCP-NORMAL&includeStationName=true&includeStationLocation=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Station at an elevation of 945 m, 3.8 km south of Kula; annual precipitation normal about 584 mm.",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-2",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Kula Hospital (USC00515004)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00515004&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,DJF-PRCP-NORMAL,JJA-PRCP-NORMAL&includeStationName=true&includeStationLocation=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Station at an elevation of 924 m, about 11 km south-southwest; annual precipitation normal about 787 mm.",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Hawaii",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/HI300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Kula’s coordinates fall in zone 12a, close to the 11b boundary upslope.",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-4",
+          "title": "Wikipedia — Kula, Hawaii",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-5",
+          "title": "Wikipedia — Climate of Hawaii (trade-wind inversion, Kula winds, Kona storms)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Climate_of_Hawaii",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-6",
+          "title": "Wikipedia — 2023 Hawaii wildfires (Kula fire)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/2023_Hawaii_wildfires",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-7",
+          "title": "Wikipedia — Haleakalā (rift zones, last eruption)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Haleakal%C4%81",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-8",
+          "title": "NPS — Haleakalā National Park, directions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/hale/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-9",
+          "title": "EPA — What Climate Change Means for Hawaii (August 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-hi.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-10",
+          "title": "Longman, Diaz and Giambelluca — Sustained increases in lower-tropospheric subsidence drive a decline in high-elevation rainfall in Hawaii (Journal of Climate, 2015; read through search results)",
+          "publisher": "ACADEMIC",
+          "url": "https://repository.library.noaa.gov/view/noaa/14575",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-11",
+          "title": "USDA NRCS official series description — Kula (read through search results)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KULA.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-12",
+          "title": "University of Hawaiʻi CTAHR — Maui soils: Andisols (read through search results)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.ctahr.hawaii.edu/MauiSoil/b_andisol.aspx",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-13",
+          "title": "Maui Now — Upcountry Maui enters Stage 3 water shortage (October 2025)",
+          "publisher": "OTHER",
+          "url": "https://mauinow.com/2025/10/17/upcountry-maui-enters-stage-3-water-shortage-mandatory-restrictions-in-place/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-14",
+          "title": "The Maui News — Upcountry water-meter waitlist (October 2025)",
+          "publisher": "OTHER",
+          "url": "https://www.mauinews.com/news/local-news/2025/10/relief-in-the-works-for-applicants-on-upcountry-water-meter-waitlist/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-15",
+          "title": "Journal of Field Archaeology — household labour in the Kula dryland field system (2023; read through search results)",
+          "publisher": "ACADEMIC",
+          "url": "https://doi.org/10.1080/00934690.2023.2263698",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-16",
+          "title": "Wikipedia — Holy Ghost Catholic Church (Kula, Hawaii)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Holy_Ghost_Catholic_Church_(Kula,_Hawaii)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-17",
+          "title": "Wikipedia — Polipoli Spring State Recreation Area",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Polipoli_Spring_State_Recreation_Area",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-18",
+          "title": "Wikimedia Commons — aerial view from Lower Kula (Forest & Kim Starr)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Starr-180305-2104-Prosopis_pallida-aerial_view_toward_Makena_Molokini_and_Kahoolawe-Lower_Kula-Maui_(26364989247).jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-19",
+          "title": "Maui Now — fruit flies hit Kula persimmons (November 2026; read through search results)",
+          "publisher": "OTHER",
+          "url": "https://mauinow.com/?p=544600",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-20",
+          "title": "Maui Now — Stage 1 water shortage now in effect for Upcountry Maui (April 2025; read through search results)",
+          "publisher": "OTHER",
+          "url": "https://mauinow.com/2025/04/14/stage-1-water-shortage-now-in-effect-for-upcountry-maui/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-21",
+          "title": "Maui downgrades Upcountry water shortage from Stage 3 to Stage 2 (October 2025; read through search results)",
+          "publisher": "OTHER",
+          "url": "https://www.yahoo.com/news/articles/maui-downgrades-upcountry-water-shortage-160900835.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-22",
+          "title": "Maui Now — DWS to stop accepting new requests for Upcountry water meters (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://mauinow.com/?p=86997",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-23",
+          "title": "The Maui News — Maui vegetable farmers fighting Mother Nature (April 2018; read through search results)",
+          "publisher": "OTHER",
+          "url": "https://www.mauinews.com/news/local-news/2018/04/maui-vegetable-farmers-fighting-mother-nature/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-24",
+          "title": "Hawaiʻi Tourism Authority — Aliʻi Kula Lavender (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://www.gohawaii.com/alii-kula-lavender",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-25",
+          "title": "Wikipedia — Makawao, Hawaii",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Makawao,_Hawaii",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-26",
+          "title": "Wikipedia — Pukalani, Hawaii",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pukalani,_Hawaii",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-27",
+          "title": "Wikipedia — Kihei, Hawaii",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kihei,_Hawaii",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "kula-hi-src-cite-28",
+          "title": "Images of Old Hawaiʻi — Makawao (“forest beginning”; read through search results)",
+          "publisher": "OTHER",
+          "url": "https://imagesofoldhawaii.com/makawao",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "kula-hi-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "kula-hi-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census",
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "kula-hi-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "kula-hi-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "kula-hi-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "kula-hi-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "kula-hi-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "kula-hi-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "kula-hi-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "kula-hi-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "kula-hi-src-daymet-v4r1",
+            "kula-hi-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "kula-hi-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census",
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kula-hi-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census",
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kula-hi-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census",
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kula-hi-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census",
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kula-hi-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census",
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kula-hi-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census",
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kula-hi-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census",
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kula-hi-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census",
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kula-hi-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census",
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kula-hi-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census",
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kula-hi-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census",
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kula-hi-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census",
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kula-hi-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census",
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kula-hi-claim-deep-below-the-inversion",
+          "fieldPaths": [
+            "deepSections.below-the-inversion"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census",
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "kula-hi-claim-deep-water-sets-the-limit",
+          "fieldPaths": [
+            "deepSections.water-sets-the-limit"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census",
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "kula-hi-claim-deep-fire-on-the-slope",
+          "fieldPaths": [
+            "deepSections.fire-on-the-slope"
+          ],
+          "sourceIds": [
+            "kula-hi-src-gnis-or-census",
+            "kula-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "la-paz-mx",
       "reviewedOn": "2026-08-10",
       "status": "verified",
@@ -61503,6 +62897,713 @@
           "verification": "primary-only",
           "checkedOn": "2026-08-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "lewiston-id",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "lewiston-id-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=46.4100 lon=-117.0200 placeId=lewiston-id",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "lewiston-id-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for lewiston-id",
+          "geography": "point"
+        },
+        {
+          "id": "lewiston-id-src-gnis-or-census",
+          "title": "U.S. place identity — Lewiston, Idaho",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Lewiston · Idaho · 46.4100,-117.0200",
+          "geography": "municipality"
+        },
+        {
+          "id": "lewiston-id-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "SSURGO context near 46.4100,-117.0200",
+          "geography": "point"
+        },
+        {
+          "id": "lewiston-id-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "Idaho National Risk Index context for lewiston-id",
+          "geography": "county"
+        },
+        {
+          "id": "lewiston-id-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Grid estimate, not checked against a station; the grid cell is 8 m below the site.",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Lewiston Nez Perce Co AP (USW00024149)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00024149&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,DJF-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMAX-NORMAL,JJA-TMIN-NORMAL&includeStationName=true&includeStationLocation=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Station on the plateau about 3.9 km south of town and about 210 m above it; annual precipitation 12.87 in (about 327 mm), snowfall 12.7 in (about 32 cm), June–August mean maximum 86.6 °F (about 30 °C), December–February mean minimum 30.5 °F (about −1 °C).",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-2",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Idaho",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/ID300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "State map image; Lewiston’s 7b is confirmed here only through secondary sources (Wikipedia, Plantmaps), since the image could not be read directly.",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-3",
+          "title": "Wikipedia — Lewiston, Idaho",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Geography, history, 2020 census, economy, station climate table and extremes.",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-4",
+          "title": "Wikipedia — Lewis-Clark Valley AVA (summarising the TTB final rule and petition)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lewis-Clark_Valley_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Elevation limit of about 600 m, Blue Mountains rain shadow, cold-air pooling, soils, the “banana belt” nickname and wine history.",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-5",
+          "title": "EPA — What Climate Change Means for Idaho (EPA 430-F-16-014, August 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-6",
+          "title": "Idaho DEQ — Lewiston Regional Office, air quality",
+          "publisher": "OTHER",
+          "url": "https://www.deq.idaho.gov/?p=953",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Air quality typically good; burning, emissions, woodstove smoke and smoke from fires can affect it (read via search summary).",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-7",
+          "title": "Wikipedia — Lewiston Hill",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lewiston_Hill",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Escarpment from about 226 m at the river to about 840 m at the Palouse; Spiral Highway history.",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-8",
+          "title": "NPS — Nez Perce National Historical Park, The Spalding Site",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/nepe/learn/historyculture/the-spalding-site.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-9",
+          "title": "NPS — Tammany Bar flood deposits (Ice Age Floods)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/places/tammany-bar-flood-deposits.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Bonneville Flood gravel terraces south of Lewiston, capped by Missoula Flood sediments.",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-10",
+          "title": "Wikipedia — Hells Gate State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hells_Gate_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-11",
+          "title": "Wikipedia — Hells Canyon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hells_Canyon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-12",
+          "title": "Wikipedia — Nez Perce",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Nez_Perce",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Nimíipuu name, the Siminekempu band and the village Simiinekem at the confluence.",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-13",
+          "title": "Wikimedia Commons — Lewiston, Clarkston, Snake River, Clearwater River pano 01 (Joe Mabel, CC BY-SA 3.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Lewiston,_Clarkston,_Snake_River,_Clearwater_River_pano_01.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-14",
+          "title": "Wikipedia — Clarkston, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Clarkston,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-15",
+          "title": "Wikipedia — Asotin, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Asotin,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-16",
+          "title": "Wikipedia — Lapwai, Idaho",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lapwai,_Idaho",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-17",
+          "title": "Wikipedia — Lower Granite Lock and Dam",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lower_Granite_Lock_and_Dam",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-18",
+          "title": "NPS — Nez Perce National Historical Park to Celebrate New Exhibits",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/nepe/learn/news/nez-perce-national-historical-park-to-celebrate-new-exhibits.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-19",
+          "title": "NPS — Nez Perce National Historical Park, Directions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/nepe/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-20",
+          "title": "Idaho Geological Survey — Digital Web Map 9 (Lewiston basin; read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://idahogeology.org/pub/Digital_Data/Digital_Web_Maps/DWM-9-M.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-21",
+          "title": "USDA NRCS — Official Series Description, Tammany (read via search summary)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TAMMANY.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-22",
+          "title": "University of Idaho Extension — Tree Fruits (read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://uidaho.edu/extension/landscapes/edible/tree-fruit",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-23",
+          "title": "University of Idaho Extension — BUL 867, Growing Tree Fruits in Short-Season Gardens (read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://www.uidaho.edu/extension/publications/publication-detail?id=bul0867",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-24",
+          "title": "Journal of the American Pomological Society — review of peach breeding in North America (read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://journal.americanpomological.org/index.php/jofaps/article/download/1554/1558/3467",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-25",
+          "title": "KREM — Express Fire near Lewiston, July 2022 (read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://krem.com/article/news/local/wildfire/wildfire-lewiston-express-fire/293-1a0f83d0-e4b1-4cc5-8f4a-9fec9c489ec9",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-26",
+          "title": "Idaho Department of Lands — Wildfire Alert: Hatwai Fire, 31 May 2025 (read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://content.govdelivery.com/accounts/IDLANDS/bulletins/3e3062a",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-27",
+          "title": "Idaho Legislature — Snake River dam update, 25 October 2023 (read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2023/interim/231025_cof_07_JOHNSON_snakeriverdamupdate.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-28",
+          "title": "U.S. Army Corps of Engineers — Lower Snake River Dredged Material Management Plan (archived; read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://webarchive.library.unt.edu/eot2008/20090109013827/http://www.nww.usace.army.mil/dmmp/mainrpt.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-29",
+          "title": "Boise State Public Radio — Barges running aground at Lewiston as dredging controversy drags on, 25 November 2014 (read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://www.boisestatepublicradio.org/environment/2014-11-25/barges-running-aground-at-lewiston-as-dredging-controversy-drags-on",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "lewiston-id-src-cite-30",
+          "title": "Plantmaps — Lewiston, Idaho climate data (2023 hardiness zone; read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://plantmaps.com/en/clim/f/us/idaho/lewiston/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "lewiston-id-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "lewiston-id-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census",
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "lewiston-id-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "lewiston-id-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "lewiston-id-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "lewiston-id-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "lewiston-id-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "lewiston-id-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-daymet-v4r1",
+            "lewiston-id-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "lewiston-id-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census",
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lewiston-id-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census",
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lewiston-id-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census",
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lewiston-id-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census",
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lewiston-id-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census",
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lewiston-id-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census",
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lewiston-id-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census",
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lewiston-id-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census",
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lewiston-id-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census",
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lewiston-id-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census",
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lewiston-id-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census",
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lewiston-id-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census",
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lewiston-id-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census",
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lewiston-id-claim-deep-lowest-ground-in-idaho",
+          "fieldPaths": [
+            "deepSections.lowest-ground-in-idaho"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census",
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "lewiston-id-claim-deep-why-the-valley-runs-warm",
+          "fieldPaths": [
+            "deepSections.why-the-valley-runs-warm"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census",
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "lewiston-id-claim-deep-idahos-only-seaport",
+          "fieldPaths": [
+            "deepSections.idahos-only-seaport"
+          ],
+          "sourceIds": [
+            "lewiston-id-src-gnis-or-census",
+            "lewiston-id-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -85681,6 +87782,619 @@
       "unresolved": []
     },
     {
+      "placeId": "paradise-wa",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "paradise-wa-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=46.7858 lon=-121.7376 placeId=paradise-wa",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "paradise-wa-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for paradise-wa",
+          "geography": "point"
+        },
+        {
+          "id": "paradise-wa-src-gnis-or-census",
+          "title": "U.S. place identity — Mount Rainier National Park (unincorporated Pierce County, on the Lewis County line), Washington",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Paradise (Mount Rainier) · Washington · 46.7858,-121.7376",
+          "geography": "municipality"
+        },
+        {
+          "id": "paradise-wa-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "SSURGO context near 46.7858,-121.7376",
+          "geography": "point"
+        },
+        {
+          "id": "paradise-wa-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "Washington National Risk Index context for paradise-wa",
+          "geography": "county"
+        },
+        {
+          "id": "paradise-wa-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Paradise station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, RAINIER PARADISE RS (USC00456898), annual normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00456898&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Station at an elevation of 1,654 m; annual precipitation normal 116.44 in (about 2,960 mm); no 1991–2020 snowfall normal published.",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-2",
+          "title": "NPS — Paradise, Mount Rainier National Park",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/mora/planyourvisit/paradise.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Average snowfall 640 in (about 1,620 cm) a year; facilities, seasons and trails.",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-3",
+          "title": "NPS — Weather, Mount Rainier National Park",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/mora/planyourvisit/weather.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-4",
+          "title": "NPS — Mount Rainier History",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/mora/learn/historyculture/mount-rainier-history.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Including the November 2006 flood: nearly 18 in (about 460 mm) of rain at Paradise.",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-5",
+          "title": "NPS — Associated Tribes of Mount Rainier",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/mora/learn/historyculture/associated-tribes-of-mount-rainier.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-6",
+          "title": "NPS — Plants of Mount Rainier (forest zones and subalpine parkland)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/mora/learn/nature/plants.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-7",
+          "title": "NPS Geodiversity Atlas — Mount Rainier National Park",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-mount-rainier-national-park-washington.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-8",
+          "title": "NPS — Glaciers of Mount Rainier (debris flows)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/mora/learn/nature/glaciers.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-9",
+          "title": "NPS — Wildland Fire Smoke at Mount Rainier",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/mora/learn/nature/wildland-fire-smoke.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-10",
+          "title": "NPS — Wildland Fire Information, Mount Rainier (2026 Wonderland Complex)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/mora/learn/news/fire.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Garda Falls Fire about 308 acres (about 125 ha).",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-11",
+          "title": "USGS — Mount Rainier volcano",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/volcanoes/mount-rainier",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-12",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read at the Paradise location on the state map: zone 7a, with 7b close by.",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-13",
+          "title": "EPA — What Climate Change Means for Washington (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-14",
+          "title": "Wikipedia — Paradise, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Paradise,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-15",
+          "title": "Wikipedia — Longmire, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Longmire,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-16",
+          "title": "Wikipedia — Ashford, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ashford,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-17",
+          "title": "Wikipedia — Packwood, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Packwood,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-18",
+          "title": "NRCS official series description — Meany series (search-result summary)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MEANY.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-19",
+          "title": "NRCS official series description — Chenuis series (search-result summary)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CHENUIS.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "paradise-wa-src-cite-20",
+          "title": "Wikimedia Commons — File:Paradise River 8217.JPG (Walter Siegmund, CC BY-SA 3.0 / GFDL)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Paradise_River_8217.JPG",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "paradise-wa-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "paradise-wa-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census",
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "paradise-wa-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "paradise-wa-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "paradise-wa-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "paradise-wa-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "paradise-wa-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "paradise-wa-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-daymet-v4r1",
+            "paradise-wa-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "paradise-wa-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census",
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paradise-wa-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census",
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paradise-wa-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census",
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paradise-wa-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census",
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paradise-wa-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census",
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paradise-wa-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census",
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paradise-wa-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census",
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paradise-wa-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census",
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paradise-wa-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census",
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paradise-wa-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census",
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paradise-wa-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census",
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paradise-wa-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census",
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paradise-wa-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census",
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paradise-wa-claim-deep-counting-the-snow",
+          "fieldPaths": [
+            "deepSections.counting-the-snow"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census",
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "paradise-wa-claim-deep-meadows-under-snow",
+          "fieldPaths": [
+            "deepSections.meadows-under-snow"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census",
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "paradise-wa-claim-deep-on-an-active-volcano",
+          "fieldPaths": [
+            "deepSections.on-an-active-volcano"
+          ],
+          "sourceIds": [
+            "paradise-wa-src-gnis-or-census",
+            "paradise-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "parras-de-la-fuente-mx",
       "reviewedOn": "2026-08-10",
       "status": "verified",
@@ -87697,6 +90411,664 @@
           "verification": "primary-only",
           "checkedOn": "2026-08-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "phantom-ranch-az",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "phantom-ranch-az-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=36.1061 lon=-112.0947 placeId=phantom-ranch-az",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "phantom-ranch-az-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for phantom-ranch-az",
+          "geography": "point"
+        },
+        {
+          "id": "phantom-ranch-az-src-gnis-or-census",
+          "title": "U.S. place identity — Grand Canyon National Park, Coconino County, Arizona",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Phantom Ranch (Grand Canyon) · Arizona · 36.1061,-112.0947",
+          "geography": "municipality"
+        },
+        {
+          "id": "phantom-ranch-az-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "SSURGO context near 36.1061,-112.0947",
+          "geography": "point"
+        },
+        {
+          "id": "phantom-ranch-az-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "Arizona National Risk Index context for phantom-ranch-az",
+          "geography": "county"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Phantom Ranch station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Phantom Ranch, AZ (USC00026471), annual normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00026471&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Station at an elevation of 771 m; annual precipitation normal 9.63 in (about 245 mm), annual mean high about 27 °C and mean low about 12 °C.",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-2",
+          "title": "USDA ARS — 2023 USDA Plant Hardiness Zone Map, Arizona",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "At state-map scale the inner gorge near the ranch reads as zone 9a. The atlas record’s coldest night of an average year (about −5 °C) is also 9a, while the Phantom Ranch station’s 1991–2020 mean annual minimum (about −3 °C) falls in 9b; the editor gives 9a/9b.",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-3",
+          "title": "NPS Grand Canyon — Key Hiking Messages: closures, water and inner-canyon weather",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grca/planyourvisit/key-messages.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Lists Phantom Ranch, Bright Angel Campground, the North Kaibab Trail and both river bridges as closed after the 29 August flood; gives 5.5 °F of warming per 1,000 ft of descent (about 1 °C per 100 m) and summer highs about 17 °C above the rims.",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-4",
+          "title": "NPS — Significant Flash Flooding Closes Phantom Ranch and North Kaibab Trail (30 August 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grca/learn/news/significant-flash-flooding-closes-phantom-ranch-and-north-kaibab-trail.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-5",
+          "title": "NPS — Grand Canyon National Park Expands Inner Canyon Closures Following August 29 Flash Flood",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grca/learn/news/grand-canyon-national-park-expands-inner-canyon-closures-following-august-29-flash-flood.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-6",
+          "title": "NPS — Phantom Ranch and Bright Angel Campground reopen 1 November 2025 after Dragon Bravo Fire closures",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grca/learn/news/pr-bacg-reopen-1-november-2025.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-7",
+          "title": "NPS Grand Canyon — Summer Hiking: Hike Smart",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grca/planyourvisit/hike-smart.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Inner-canyon summer temperatures can exceed 110 °F (about 43 °C); monsoon season mid-July to early September.",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-8",
+          "title": "NPS Grand Canyon — Soils",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grca/learn/nature/soils.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-9",
+          "title": "NPS Grand Canyon — Scrublands",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grca/learn/nature/scrublands.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-10",
+          "title": "NPS Grand Canyon — Riparian Plants",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grca/learn/nature/riparian-plants.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-11",
+          "title": "EPA — What Climate Change Means for Arizona (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-12",
+          "title": "Wikipedia — Phantom Ranch (history, access, station climate table)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Phantom_Ranch",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "History, access, the station climate table (1991–2020 normals, mean annual minimum −2.6 °C) and under 2.5 cm of snow a year at the ranch.",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-13",
+          "title": "Wikipedia — Dragon Bravo Fire (2025)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Dragon_Bravo_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-14",
+          "title": "NPS Grand Canyon — Backcountry Trail Distances (trail lengths and trailhead elevations)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grca/planyourvisit/trail-distances.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-15",
+          "title": "NPS Grand Canyon — Bright Angel Pueblo Archeology Exhibits",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grca/learn/historyculture/ba-pueblo.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-16",
+          "title": "NPS Grand Canyon — Associated Tribes",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grca/learn/historyculture/associated-tribes.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-17",
+          "title": "NPS Grand Canyon — Forests",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/grca/learn/nature/forests.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-18",
+          "title": "Wikipedia — Grand Canyon Village, Arizona (population, elevation, 1991–2020 Grand Canyon NP 2 normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Grand_Canyon_Village,_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-19",
+          "title": "Wikipedia — Black Suspension Bridge (Kaibab Trail Suspension Bridge)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kaibab_Suspension_Bridge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-20",
+          "title": "Wikipedia — North Kaibab Trail",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/North_Kaibab_Trail",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-21",
+          "title": "Wikipedia — South Kaibab Trail",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/South_Kaibab_Trail",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-22",
+          "title": "Wikipedia — Bright Angel Trail",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bright_Angel_Trail",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-23",
+          "title": "Wikipedia — Bright Angel Creek",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bright_Angel_Creek",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-24",
+          "title": "Wikimedia Commons — Fall Colors at Phantom Ranch (cottonwoods along Bright Angel Creek, October 2020)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Fall_Colors_at_Phantom_Ranch_(50438182146).jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "phantom-ranch-az-src-cite-25",
+          "title": "Wikimedia Commons — Phantom Ranch as seen from Tonto Trail (hero photo)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_National_Park,_Phantom_Ranch_As_Seen_From_Tonto_Trail_3225_-_Flickr_-_Grand_Canyon_NPS.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "phantom-ranch-az-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "phantom-ranch-az-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census",
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "phantom-ranch-az-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "phantom-ranch-az-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "phantom-ranch-az-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "phantom-ranch-az-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "phantom-ranch-az-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "phantom-ranch-az-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-daymet-v4r1",
+            "phantom-ranch-az-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "phantom-ranch-az-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census",
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "phantom-ranch-az-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census",
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "phantom-ranch-az-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census",
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "phantom-ranch-az-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census",
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "phantom-ranch-az-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census",
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "phantom-ranch-az-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census",
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "phantom-ranch-az-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census",
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "phantom-ranch-az-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census",
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "phantom-ranch-az-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census",
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "phantom-ranch-az-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census",
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "phantom-ranch-az-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census",
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "phantom-ranch-az-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census",
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "phantom-ranch-az-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census",
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "phantom-ranch-az-claim-deep-a-staircase-of-climates",
+          "fieldPaths": [
+            "deepSections.a-staircase-of-climates"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census",
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "phantom-ranch-az-claim-deep-bright-angel-creek-floods",
+          "fieldPaths": [
+            "deepSections.bright-angel-creek-floods"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census",
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "phantom-ranch-az-claim-deep-heat-water-and-the-pipeline",
+          "fieldPaths": [
+            "deepSections.heat-water-and-the-pipeline"
+          ],
+          "sourceIds": [
+            "phantom-ranch-az-src-gnis-or-census",
+            "phantom-ranch-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []

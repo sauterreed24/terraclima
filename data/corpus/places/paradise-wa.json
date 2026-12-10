@@ -1,0 +1,1077 @@
+{
+ "id": "paradise-wa",
+ "group": "usa-7",
+ "place": {
+  "id": "paradise-wa",
+  "tier": "A",
+  "country": "USA",
+  "region": "Washington",
+  "municipality": "Mount Rainier National Park (unincorporated Pierce County, on the Lewis County line)",
+  "name": "Paradise (Mount Rainier)",
+  "lat": 46.7858,
+  "lon": -121.7376,
+  "elevationM": 1646,
+  "reliefContext": "Paradise lies at an elevation of 1,646 m on the south slope of Mount Rainier, about 8 km south-southeast of the summit, which rises to an elevation of 4,392 m, in subalpine meadows below the Paradise Glacier, where the Paradise River rises. Longmire, in the Nisqually valley about 7 km southwest, lies at an elevation of 842 m.",
+  "biome": "Subalpine parkland: heather–huckleberry and Sitka valerian meadows among clumps of subalpine fir, mountain hemlock and Alaska yellow-cedar.",
+  "koppen": "Dsc",
+  "archetypes": [
+   "cool-summer-maritime",
+   "volcanic-upland"
+  ],
+  "drivers": [
+   "orographic-lift",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "Subalpine meadows on Mount Rainier’s south slope that the park service counts among the snowiest places on Earth where snowfall is measured regularly, then a brief wildflower summer.",
+  "summaryImmersive": "On a clear August day the Skyline Trail climbs from the Paradise visitor area through heather, lupine and Sitka valerian toward Mount Rainier’s glaciers, with glimpses of Mount Adams and Mount St. Helens. The same meadows spend most of the year buried: the park service gives an average of about 1,620 cm of snowfall a year, and the grid record has snow on the ground on about 245 days. Paradise sits at an elevation of 1,646 m on the volcano’s south slope, where nearly 2,950 mm of precipitation falls in an average year and winter afternoons average about 1 °C, so most of it arrives as snow. Summer is short and mild, with July afternoons near 18 °C and only about 25 mm of rain that month, and the flowers bloom in a rush between snowmelt and the first autumn storms. There is no town here: only an inn open from mid-May to early October, a visitor centre and a ranger station.",
+  "whyDistinct": "The park service ties Mount Rainier’s weather to the Pacific Ocean, elevation and latitude. In the editor’s reading, moist Pacific air is forced up the mountain’s south flank and wrung out: the grid record gives nearly 2,950 mm of precipitation a year, about 1,240 mm of it from December to February. At an elevation of 1,646 m, winter afternoons average about 1 °C, so most of that winter total falls as snow, and snow lies on the ground on about 245 days a year. Longmire, about 7 km southwest at an elevation of 842 m, sits in old-growth forest; Paradise sits in the band where very heavy precipitation and near-freezing temperatures coincide. No separate measurement isolates the uplift itself.",
+  "climate": {
+   "tempHighC": [
+    1.7,
+    1.2,
+    2.7,
+    5.5,
+    9.5,
+    12.5,
+    17.8,
+    17.8,
+    14.2,
+    8.1,
+    3.4,
+    1
+   ],
+   "tempLowC": [
+    -4.1,
+    -5.4,
+    -4.4,
+    -2.8,
+    0.6,
+    3.2,
+    7.1,
+    7.7,
+    5.4,
+    1.1,
+    -2.5,
+    -4.7
+   ],
+   "precipMm": [
+    442,
+    336.6,
+    339.9,
+    210.9,
+    148.1,
+    109.1,
+    25.4,
+    46.6,
+    118.2,
+    292.6,
+    416.3,
+    460.6
+   ],
+   "annualPrecipMm": 2946.3,
+   "frostFreeDays": 98,
+   "gdd10": 319,
+   "hardinessZone": "7a",
+   "diurnalSummerC": 10,
+   "diurnalWinterC": 6
+  },
+  "soil": {
+   "texture": "Shallow, loose, friable meadow soils formed in volcanic ash over glacial till and andesite colluvium; bare rock and talus higher on the mountain",
+   "drainage": "moderate",
+   "phRange": [
+    4.5,
+    5.5
+   ],
+   "waterHolding": "moderate",
+   "notes": "Search-result summaries of NRCS official series descriptions place the type location of the Meany series, a poorly drained soil in volcanic ash and glacial till on cirque and glacial-valley floors, near the Paradise Ranger Station, and that of the Chenuis series, a very deep, well-drained soil (Humic Vitricryands in volcanic ash and andesite colluvium) on mountain slopes and glacial-valley walls, in the Reflection Lakes area. The park service calls subalpine meadow soils very shallow, loose and friable, easily eroded by foot traffic. No published pH range was found: the range shown is an editor’s estimate for acid volcanic-ash soils."
+  },
+  "growability": {
+   "score": 6,
+   "hardinessZone": "7a",
+   "growsWell": [
+    "Pink mountain heather and bell-heather",
+    "Huckleberry, which fruits in the fall and turns red",
+    "Sitka valerian and showy sedge",
+    "Lupine and American bistort",
+    "Avalanche lily and glacier lily",
+    "Subalpine fir, mountain hemlock and Alaska yellow-cedar in clumps"
+   ],
+   "tricky": [
+    "Tomatoes, squash and other heat-loving vegetables: only about 319 growing degree-days above 10 °C a year",
+    "Fruit trees of any kind, with about 98 frost-free days",
+    "Anything that needs planting before the snow melts out, which the park service says can be June or July",
+    "Douglas fir and western red cedar, which the park service places in low-elevation forest far below Paradise"
+   ],
+   "orchard": "No orchard is possible here: the grid record gives about 98 frost-free days and only about 319 growing degree-days above 10 °C, and the land is national park in any case.",
+   "homeGarden": "The 2023 USDA map puts Paradise in zone 7a, but winter cold is not what limits plants here: snow on the ground on about 245 days a year and a short, cool summer are. Anyone gardening would do so in the valleys below, outside the park."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "Snow covers the meadows most of the year, but in 2026 the Wonderland Complex fires closed trails between the Carbon River and Sunrise, the Garda Falls Fire reaching about 125 ha by mid-November, and the park reports accelerating tree mortality from drought and disease."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Between 5 and 7 November 2006 nearly 460 mm of rain fell at Paradise; the park service says the floods exceeded anything in the park’s history and damaged roads, trails, campgrounds and buildings."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "July averages only about 25 mm and the longest dry spell runs about 35 days, but the snowpack feeds summer streams; EPA says Washington’s snowpack has fallen 20 percent since 1950."
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening",
+    "note": "The grid record has no days above 35 °C; the station’s highest reading since 1916 is about 33 °C."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −16 °C in the grid record, frost comes on about 190 nights a year, and the park service warns that wet, cold weather can occur at any time of year."
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The park service reports recent episodes of high fine-particle pollution, mainly from local and regional wildfire smoke, recorded by monitors at Paradise, Longmire and Ohanapecosh."
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "stable",
+    "note": "Winter storms bring an average of about 1,620 cm of snowfall a year, according to the park service; the road up from Longmire is plowed but closes at night in winter."
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Kautz Glacier meltwater set off debris flows on the south side of the mountain in 2001 and 2003; the park expects debris flows to become more frequent as glaciers retreat, and the park’s geodiversity atlas names lahars the volcano’s most destructive hazard."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland mountain site; no coastal exposure."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Longmire (lower down, in the Nisqually valley)",
+    "note": "About 7 km southwest, at an elevation of 842 m, among old-growth Douglas fir, western red cedar and western hemlock; its National Park Inn is the only lodging in the park open all year."
+   },
+   {
+    "placeId": "ellensburg-wa",
+    "label": "Ellensburg, WA (east of the Cascade crest)",
+    "note": "About 93 km east-northeast in the Cascades’ rain shadow: the atlas record gives about 270 mm of precipitation a year, under a tenth of Paradise’s, and snow on the ground on about 40 days."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 14,
+   "microclimateUniqueness": 94,
+   "comfort": 28,
+   "resilience": 44,
+   "growability": 6,
+   "tradeoff": 84
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Paradise",
+    "role": "resort",
+    "note": "A visitor area rather than a town: the Paradise Inn (open mid-May to early October), the Henry M. Jackson Memorial Visitor Center and the historic ranger station."
+   },
+   {
+    "name": "Longmire",
+    "role": "waypoint",
+    "note": "Historic district about 7 km southwest of Paradise and 19 km below it by road, with the park museum and the year-round National Park Inn."
+   },
+   {
+    "name": "Ashford",
+    "role": "village",
+    "population": "303 (2020)",
+    "note": "About 21 km west, outside the park on State Route 706, the main road to Paradise; first settled by the Upper Nisqually people."
+   },
+   {
+    "name": "Packwood",
+    "role": "village",
+    "population": "319 (2020)",
+    "note": "About 20 km south-southeast in eastern Lewis County, on the site of a large village of the Upper Cowlitz people; the wider community counts 1,073 residents."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Skyline Trail loop",
+    "kind": "trail",
+    "season": "summer",
+    "note": "The essential Paradise loop, climbing through subalpine meadows with views of the mountain, its glaciers and the Tatoosh Range, and of Mount Adams and Mount St. Helens on clear days."
+   },
+   {
+    "label": "Nisqually Vista Trail",
+    "kind": "trail",
+    "season": "summer",
+    "note": "A 1.9 km walk to views of the Nisqually Glacier, suitable for families with strollers."
+   },
+   {
+    "label": "Myrtle Falls",
+    "kind": "trail",
+    "season": "summer",
+    "note": "A 1.6 km walk on the Skyline Trail, wheelchair accessible with assistance."
+   },
+   {
+    "label": "Reflection Lakes",
+    "kind": "vista",
+    "season": "summer",
+    "note": "A drive of 4.8 km by road along Stevens Canyon Road, by the park’s figure, to subalpine lakes that can mirror the mountain; trails start here into the Tatoosh Range."
+   },
+   {
+    "label": "Paradise Valley Road",
+    "kind": "wildlife",
+    "season": "summer",
+    "note": "A one-way road through a meadow-filled valley; the park suggests watching for marmots and pikas in the rocks and the occasional black bear below."
+   },
+   {
+    "label": "Snowshoeing, cross-country skiing and sledding",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Paradise is the park’s main winter-use area; the road from Longmire is plowed but closes at night."
+   },
+   {
+    "label": "Paradise Inn",
+    "kind": "historic",
+    "season": "mid-May to early October",
+    "note": "Historic concessioner-run hotel with a dining room, listed on the National Register of Historic Places."
+   },
+   {
+    "label": "Henry M. Jackson Memorial Visitor Center",
+    "kind": "culture",
+    "season": "year-round (weekends and holidays mid-October to April)",
+    "note": "Exhibits, the park film, ranger programs and a cafeteria; open daily from May to early October."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 40,
+   "accessFriction": 78,
+   "note": "Paradise is a visitor area inside the national park with no homes to buy or rent; the nearest census communities, Ashford (303 people in 2020) and Packwood (319), are small, and in winter the road up from Longmire closes at night.",
+   "sources": [
+    {
+     "label": "NPS — Paradise (facilities, road and seasons)",
+     "url": "https://www.nps.gov/mora/planyourvisit/paradise.htm"
+    },
+    {
+     "label": "Wikipedia — Ashford, Washington (2020 census)",
+     "url": "https://en.wikipedia.org/wiki/Ashford,_Washington"
+    },
+    {
+     "label": "Wikipedia — Packwood, Washington (2020 census)",
+     "url": "https://en.wikipedia.org/wiki/Packwood,_Washington"
+    }
+   ]
+  },
+  "relocationFit": [
+   "seasonal park or inn work",
+   "snow and glacier research",
+   "live below in Ashford or Packwood"
+  ],
+  "travelFit": [
+   "wildflower meadows",
+   "glacier views",
+   "snowshoeing",
+   "day hiking",
+   "historic lodge"
+  ],
+  "whoWouldLove": "Hikers, wildflower and glacier watchers, snowshoers and sledders, and anyone who wants deep, reliable winter within a day trip of Seattle and Tacoma.",
+  "whoMightNot": "Anyone looking for a place to live, warm summer days, guaranteed views or easy winter access: the road closes at night in winter, trails can stay snowbound into July, and smoke can haze late summer.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Cool, wet and snow-bound for most of the year: winter afternoons hover near 1 °C under one of the heaviest snowfalls measured regularly anywhere, and the brief summer is mild, with July afternoons near 18 °C and nights near 7 °C.",
+  "seasons": {
+   "winter": "Afternoons near 1 °C and nights near −5 °C, with about 1,240 mm of precipitation from December to February, most of it snow at this height. Snow muffles everything; the park service gives an average of about 1,620 cm of snowfall a year.",
+   "spring": "March afternoons stay near 3 °C and May’s reach about 10 °C, while nights climb from about −4 °C to just above freezing. The snowpack lingers long after spring starts below, and the park service warns that snow can cover trails into June or even July.",
+   "summer": "Afternoons near 16 °C, about 18 °C in July and August, and nights near 6 °C. July is the driest month, about 25 mm, and once the snow goes lupine, bistort, valerian and avalanche lilies bloom fast to beat the short season.",
+   "autumn": "September afternoons near 14 °C fall to about 3 °C by November as the storms return: about 295 mm of precipitation in October and 415 mm in November. Huckleberry shrubs near Paradise turn brilliant red in the fall, when early snow can dust the trees."
+  },
+  "travelerFit": "People come for the wildflower meadows and glacier views of the Skyline Trail, the historic Paradise Inn and the ranger programs at the Jackson visitor center, and in winter for snowshoeing, cross-country skiing and sledding; it is the park’s most popular destination.",
+  "residentFit": "Nobody lives at Paradise in the ordinary sense: it is a visitor area inside the national park, with a seasonal inn and a ranger station. People who want this climate close at hand live below it, in Ashford or Packwood, or come for seasonal park and inn work.",
+  "texture": "The snow that makes Paradise famous also rules it. Trails can stay buried into July, the road from Longmire closes at night in winter, and wildfire smoke now brings episodes of poor air. Above the meadows stands an active, glacier-clad volcano whose debris flows and floods have repeatedly reshaped the park’s valleys."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Paradise station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, RAINIER PARADISE RS (USC00456898), annual normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of 1,654 m; annual precipitation normal 116.44 in (about 2,960 mm); no 1991–2020 snowfall normal published.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00456898&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
+   },
+   {
+    "label": "NPS — Paradise, Mount Rainier National Park",
+    "kind": "other",
+    "note": "Average snowfall 640 in (about 1,620 cm) a year; facilities, seasons and trails.",
+    "url": "https://www.nps.gov/mora/planyourvisit/paradise.htm"
+   },
+   {
+    "label": "NPS — Weather, Mount Rainier National Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/mora/planyourvisit/weather.htm"
+   },
+   {
+    "label": "NPS — Mount Rainier History",
+    "kind": "other",
+    "note": "Including the November 2006 flood: nearly 18 in (about 460 mm) of rain at Paradise.",
+    "url": "https://www.nps.gov/mora/learn/historyculture/mount-rainier-history.htm"
+   },
+   {
+    "label": "NPS — Associated Tribes of Mount Rainier",
+    "kind": "other",
+    "url": "https://www.nps.gov/mora/learn/historyculture/associated-tribes-of-mount-rainier.htm"
+   },
+   {
+    "label": "NPS — Plants of Mount Rainier (forest zones and subalpine parkland)",
+    "kind": "other",
+    "url": "https://www.nps.gov/mora/learn/nature/plants.htm"
+   },
+   {
+    "label": "NPS Geodiversity Atlas — Mount Rainier National Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-mount-rainier-national-park-washington.htm"
+   },
+   {
+    "label": "NPS — Glaciers of Mount Rainier (debris flows)",
+    "kind": "other",
+    "url": "https://www.nps.gov/mora/learn/nature/glaciers.htm"
+   },
+   {
+    "label": "NPS — Wildland Fire Smoke at Mount Rainier",
+    "kind": "other",
+    "url": "https://www.nps.gov/mora/learn/nature/wildland-fire-smoke.htm"
+   },
+   {
+    "label": "NPS — Wildland Fire Information, Mount Rainier (2026 Wonderland Complex)",
+    "kind": "other",
+    "note": "Garda Falls Fire about 308 acres (about 125 ha).",
+    "url": "https://www.nps.gov/mora/learn/news/fire.htm"
+   },
+   {
+    "label": "USGS — Mount Rainier volcano",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/volcanoes/mount-rainier"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+    "kind": "usda",
+    "note": "Read at the Paradise location on the state map: zone 7a, with 7b close by.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Washington (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf"
+   },
+   {
+    "label": "Wikipedia — Paradise, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Paradise,_Washington"
+   },
+   {
+    "label": "Wikipedia — Longmire, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Longmire,_Washington"
+   },
+   {
+    "label": "Wikipedia — Ashford, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ashford,_Washington"
+   },
+   {
+    "label": "Wikipedia — Packwood, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Packwood,_Washington"
+   },
+   {
+    "label": "NRCS official series description — Meany series (search-result summary)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MEANY.html"
+   },
+   {
+    "label": "NRCS official series description — Chenuis series (search-result summary)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CHENUIS.html"
+   },
+   {
+    "label": "Wikimedia Commons — File:Paradise River 8217.JPG (Walter Siegmund, CC BY-SA 3.0 / GFDL)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Paradise_River_8217.JPG"
+   }
+  ],
+  "confidenceNotes": "Daymet grid checked against GHCN-Daily USC00456898 (RAINIER PARADISE RS, 0.4 km, 27 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 7 %. No correction needed; grid values shown. Snowfall figures are the park service’s station counts, not the grid. The mechanism linking Pacific moisture and uplift to the snow is the editor’s reading of the terrain; scores, risk levels and growability are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA reports that most of Washington has warmed by about 0.5–1 °C over the past century and that warmer winters have cut the state’s average snowpack by 20 percent since 1950; it expects the snowpack to melt three to four weeks earlier by 2050. The grid record shows only small shifts here so far, with summer afternoons and January nights each about 0.3 °C warmer than the 1991–2020 average.",
+   "outlook2100": "Later in the century EPA expects the area burned by forest fires in the Northwest in an average year to more than double, though it notes that western Cascade forests may be less vulnerable than eastern ones. The park expects glacier retreat to expose more unstable rock and make debris flows more frequent.",
+   "keyShifts": [
+    {
+     "variable": "Snowpack",
+     "direction": "down",
+     "note": "Washington’s average snowpack fell 20 percent since 1950, and EPA expects earlier melt."
+    },
+    {
+     "variable": "Glacier ice and debris flows",
+     "direction": "up",
+     "note": "The park says retreating glaciers leave more debris in rivers and expose unstable rock."
+    },
+    {
+     "variable": "Wildfire smoke",
+     "direction": "up",
+     "note": "The park reports recent episodes of high fine-particle pollution, mainly from wildfire smoke."
+    },
+    {
+     "variable": "Summer streamflow",
+     "direction": "down",
+     "note": "EPA expects less water in streams during summer as snowpack declines."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading, elevation keeps Paradise cold enough for snow, but only just: winter afternoons average about 1 °C, so a small warming could turn more winter storms to rain at this height, and the park notes that snowpack depth and duration shape where meadows and trees grow."
+  },
+  "deepSections": [
+   {
+    "id": "counting-the-snow",
+    "title": "Counting the snow at Paradise",
+    "paragraphs": [
+     "Snowfall has been recorded at Paradise for about a century, and the park service calls it one of the snowiest places on Earth where snowfall is measured regularly. Its own average is about 1,620 cm a year. In the winter of 1971–72 about 2,850 cm fell, a world record at the time, while the leanest winter, 2014–15, brought about 680 cm. The deepest snowpack on record, about 930 cm deep, came on 9–10 March 1956.",
+     "The record has a gap: no measurements were made from 1943 to 1946, when the road to Paradise was closed during the Second World War. The station, RAINIER PARADISE RS, stands at an elevation of 1,654 m, and its 1991–2020 precipitation normal of about 2,960 mm sits close to the grid record’s 2,945 mm. What is striking is that no month averages afternoons below freezing; the snow comes from sheer volume at temperatures hovering near 0 °C."
+    ]
+   },
+   {
+    "id": "meadows-under-snow",
+    "title": "Meadows shaped by the snowpack",
+    "paragraphs": [
+     "Paradise sits in the subalpine parkland, a band that the park service places from an elevation of about 1,500 m up to about 2,100 m, where forest breaks into clumps of subalpine fir, mountain hemlock and Alaska yellow-cedar set among meadows. The park says the depth and duration of the snowpack decide where trees and plant communities grow, and that snow can cloak the meadows well into June, so flowers bloom aggressively to use a short season.",
+     "Around Paradise and Indian Henrys Hunting Ground the meadows are dense, low heather and huckleberry, the same species as blueberry, ripening in the fall. Where avalanches keep shrubs out, tall stands of Sitka valerian and showy sedge mix with lupine, American bistort, paintbrush and avalanche lily. The soils beneath are very shallow, loose and friable, easily eroded by feet, which is why the park asks visitors to stay on trails."
+    ]
+   },
+   {
+    "id": "on-an-active-volcano",
+    "title": "Living on the flank of an active volcano",
+    "paragraphs": [
+     "Mount Rainier is the highest peak in the Cascade Range and, according to the park’s geodiversity atlas, the second most seismically active volcano in the range, with an average of one or two volcano-tectonic earthquakes a month directly beneath the summit. USGS notes that its last magmatic eruption was about 1,000 years ago and that hydrothermal alteration has weakened the upper cone. The atlas names the lahar, a volcanic mudflow, as its most destructive hazard, and USGS notes that large lahars have reached as far as the Puget Sound lowlands.",
+     "Smaller debris flows have come from glacial outburst floods, torrential rain and stream capture. Kautz Glacier meltwater diverted into Van Trump Basin set off debris flows on the south side of the mountain in 2001 and 2003, and a glacial outburst from the South Tahoma Glacier sent a debris flow down Tahoma Creek on 13 August 2015. Between 5 and 7 November 2006 nearly 460 mm of rain fell at Paradise, and the floods that followed exceeded anything in the park’s history."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "history": [
+   "The land of the national park has been, in the park service’s words, since time immemorial the homeland of the Cowlitz, Muckleshoot, Nisqually, Puyallup, Squaxin Island, Yakama and Coast Salish peoples, who know the mountain as Tahoma, Takhoma and by other names. Archaeology traces human use back about 9,000 years; in the subalpine meadows people hunted mountain goats and gathered huckleberries. Treaties in 1854–55 ceded the land around the mountain while promising continued hunting and gathering.",
+   "In 1870 Hazard Stevens and P. B. Van Trump made the first recorded climb of the mountain after a guide known as Sluiskin led them to a base camp near Paradise. James Longmire opened a mineral-spring hotel lower down after 1883, and his family named the meadows in 1885 and cut the first paths up to them. Congress made Mount Rainier the nation’s fifth national park in 1899; the road to Paradise was finished in 1911 and the Paradise Inn opened in 1917.",
+   "Paradise became the park’s busiest destination: 62 percent of the more than 1.3 million visitors in 2000 went there. A round visitor center built in 1966 under the Mission 66 program, named for Senator Henry M. Jackson only in 1987, was replaced by the present Henry M. Jackson Memorial Visitor Center in 2008. Tribal ties continue; members of the Nisqually Indian Tribe Canoe Family sang at the reopening of the Paradise Inn Annex in May 2019."
+  ],
+  "deepTitle": "Toll path to lodge",
+  "deep": [
+   "Accounts of the naming differ. The park service credits Martha Longmire, James Longmire’s daughter-in-law, with exclaiming at the meadows, “Oh, what a paradise!” while Wikipedia, citing a 1962 history, names Virinda Longmire in the summer of 1885. Elcaine Longmire’s rough path of about 1885 was followed in 1892 or 1895 by a foot and bridle path along the Paradise River, and the family charged tourists 50 cents to use it.",
+   "The Paradise Inn, built in 1916 and modeled after a European alpine resort, is listed on the National Register of Historic Places. A nine-hole golf course was built in 1931 and, five years later, a rope tow for skiing, both for the inn’s guests. From 1942 to 1943 the U.S. Army housed troops of the 87th Mountain Infantry at the inn while they trained for winter mountain warfare.",
+   "The first visitor center was round and flat-roofed, compared to Seattle’s Space Needle and to a flying saucer. Its roof collected so much snow that about 1,100–1,900 litres of diesel a day went to heating water in the ceiling to melt it. It was replaced in 2008 by a smaller building designed to LEED standards and was demolished in 2009, while the inn reopened in 2008 after work to help it withstand a large earthquake."
+  ],
+  "why": "Paradise lies high on the south side of a volcano that stands in the path of storms from the Pacific. In the editor’s reading, the moist air is lifted and cooled as it climbs the mountain, and at an elevation of 1,646 m much of what it drops falls as snow, because winter afternoons average only about 1 °C. The result is one of the heaviest regularly measured snowfalls on Earth, about 1,620 cm in an average year by the park’s count, followed by a summer of mild afternoons and little rain in which meadows that lay under snow for months burst into flower before autumn storms return."
+ },
+ "hero": {
+  "file": "Paradise River 8217.JPG",
+  "alt": "The Paradise River near its source, with hikers near a bridge on the Skyline Trail and subalpine meadows"
+ },
+ "verification": {
+  "checkedOn": "2026-12-09",
+  "claims": [
+   {
+    "field": "place.lat/lon",
+    "claim": "46.7858, −121.7376 for Paradise",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paradise,_Washington",
+    "quote": "Coordinates : 46°47′9.03″N 121°44′15.43″W / 46.7858417°N 121.7376194°W",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM / reliefContext",
+    "claim": "Paradise at an elevation of 1,646 m (5,400 ft)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/planyourvisit/paradise.htm",
+    "quote": "Paradise is located at an elevation of 5,400 feet",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Pierce County, on the Pierce–Lewis line, in Mount Rainier National Park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paradise,_Washington",
+    "quote": "the area lies on the border of Pierce and Lewis counties … County Pierce",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Summit 4,392 m; highest peak in the Cascade Range",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/volcanoes/mount-rainier",
+    "quote": "the highest peak in the Cascade Range at 4,392m (14,410 ft)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "South slope; Paradise Glacier is the source of the Paradise River",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paradise,_Washington",
+    "quote": "on the south slope of Mount Rainier … the Paradise Glacier, the source of the Paradise River",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Longmire in the Nisqually valley at an elevation of 842 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Longmire,_Washington",
+    "quote": "in the Nisqually River valley at an elevation of 2,761 feet (842 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Summit about 8 km south-southeast; Longmire about 7 km southwest (straight line)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Longmire,_Washington",
+    "quote": "check-bearings: 0 disagreements; computed 7.7 km at 167° from summit, 6.8 km at 233° to Longmire",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Subalpine parkland of tree clumps and meadows; subalpine fir, mountain hemlock, Alaska yellow cedar; heather/huckleberry and Sitka valerian communities",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/learn/nature/plants.htm",
+    "quote": "vegetation in this zone is a mosaic of tree clumps and herbaceous meadows",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dsc: coldest month mean −2.1 °C (0 °C C/D split), two months ≥10 °C, July 25 mm dry summer",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Feb high 1.2, low −5.4; Jul 17.8/7.1; Aug 17.8/7.7; Jul precip 25.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Park service counts Paradise among the snowiest places on Earth where snowfall is measured regularly",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paradise,_Washington",
+    "quote": "“Paradise is one of the snowiest places on Earth where snowfall is measured regularly.”",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Skyline Trail climbs from the main visitor area through meadows, with glimpses of Mount Adams and Mount St. Helens",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/planyourvisit/paradise.htm",
+    "quote": "climbing from the main visitor area up through subalpine meadows … glimpses of Mount Adams and Mount St. Helens",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive / storm / experience",
+    "claim": "Average snowfall 640 in (about 1,620 cm) a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/planyourvisit/paradise.htm",
+    "quote": "receiving on average 640 inches (53.6 feet/16.2 meters) of snow a year",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Inn open mid-May to early October; visitor center; historic ranger station",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/planyourvisit/paradise.htm",
+    "quote": "The Paradise Inn is usually open from mid-May to early-October",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive / whyDistinct",
+    "claim": "Snow on the ground about 245 days; precipitation nearly 2,950 mm; winter afternoons about 1 °C; July 18 °C and 25 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "snowpackDays 243.5; annual precipMm 2946.3; winter meanHighC 1.3; Jul high 17.8, precip 25.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Weather tied to the Pacific Ocean, elevation and latitude",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/planyourvisit/weather.htm",
+    "quote": "Weather patterns at Mount Rainier are strongly influenced by the Pacific Ocean, elevation, and latitude.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct / experience.seasons.winter",
+    "claim": "About 1,240 mm of precipitation December–February",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal winter precipMm is 1239.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct / nearbyContrasts[0]",
+    "claim": "Longmire in old-growth Douglas fir, western red cedar and western hemlock",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Longmire,_Washington",
+    "quote": "surrounded by old-growth Douglas fir, western red cedar and western hemlock",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "USDA 2023 zone 7a: average coldest night −15.7 °C lies in 7a (−17.8 to −15 °C), consistent with the state map",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC is −15.7 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Meany series: poorly drained, volcanic ash and glacial till, cirques and glacial valley floors, type location near Paradise Ranger Station",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MEANY.html",
+    "quote": "poorly drained … mixed volcanic ash and glacial till … type location … below Paradise and Williwakas Glaciers, near the Paradise Ranger Station",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Chenuis series: Humic Vitricryands, volcanic ash and andesite colluvium, well drained, Reflection Lakes area",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CHENUIS.html",
+    "quote": "Medial-skeletal, glassy Humic Vitricryands … Reflection Lakes area … very deep and well drained",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.texture / deepSections[1]",
+    "claim": "Subalpine meadow soils very shallow, loose, friable, easily eroded by foot traffic",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/nps-geodiversity-atlas-mount-rainier-national-park-washington.htm",
+    "quote": "Subalpine meadows have very shallow, loose, friable soils that are easily eroded by foot and horse traffic.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell / experience.seasons",
+    "claim": "Heather/bell-heather/huckleberry; Sitka valerian, showy sedge, lupine, American bistort, paintbrush, glacier and avalanche lily; huckleberry fruits in fall and turns red",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/learn/nature/plants.htm",
+    "quote": "lupine, American bistort, pasqueflower, paintbrush … glacier lily, and avalanche lily",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Douglas fir and western red cedar in low-elevation forest about 500–800 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/learn/nature/plants.htm",
+    "quote": "from 1,700 feet to 2,700 feet (approx. 500-800 meters) … western hemlock, Douglas-fir, and western red cedar",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.tricky / experience.seasons.spring",
+    "claim": "Snow can linger on trails into June or July",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/planyourvisit/paradise.htm",
+    "quote": "Snow can linger on trails well into June or even July.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability / risks",
+    "claim": "About 98 frost-free days, 319 GDD, 190 frost nights, coldest night −16 °C, no days above 35 °C, longest dry spell 35 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 98; GDD10 319; frostDays 192.4; coldest −15.7; daysAbove35C 0; longestDrySpell 35.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "2026 Wonderland Complex; Garda Falls Fire about 308 acres (about 125 ha); accelerating tree mortality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/learn/news/fire.htm",
+    "quote": "The Garda Falls Fire has grown to approximately 308 acres … an acceleration in tree mortality … due to drought and disease",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note / deepSections[2]",
+    "claim": "5–7 November 2006, nearly 18 in (about 460 mm) of rain at Paradise; floods exceeded anything in the park’s history",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/learn/historyculture/mount-rainier-history.htm",
+    "quote": "Between November 5 and November 7, 2006, nearly 18 inches of rain was recorded at Paradise.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note / climateChange",
+    "claim": "Washington snowpack down 20 percent since 1950; melt three to four weeks earlier by 2050; less summer streamflow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+    "quote": "Warmer winters have reduced average snowpack in Washington by 20 percent since 1950.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Station record high 92 °F (about 33 °C), extremes 1916–present",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paradise,_Washington",
+    "quote": "Climate data for Paradise Ranger Station … extremes 1916–present … Record high 92 (33)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Wet, cold weather can occur at any time of year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/planyourvisit/weather.htm",
+    "quote": "Wet, cold weather can occur anytime of the year.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "High PM2.5 episodes mainly from wildfire smoke; monitors at Paradise, Longmire and Ohanapecosh",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/learn/nature/wildland-fire-smoke.htm",
+    "quote": "Pollution monitors at Paradise, Longmire, and Ohanapecosh record hourly data",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note / thingsToDo",
+    "claim": "Road Longmire–Paradise plowed but closes at night in winter; primary winter-use area",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/planyourvisit/paradise.htm",
+    "quote": "The road between Longmire and Paradise is plowed, but closes at night during the winter.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note / deepSections[2]",
+    "claim": "Kautz Glacier meltwater into Van Trump Basin, debris flows 2001 and 2003; South Tahoma Glacier outburst 13 August 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/learn/nature/glaciers.htm",
+    "quote": "Kautz Glacier meltwater diverting into the Van Trump Basin triggered debris flows on the south side of the mountain in 2001 and 2003.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note / climateChange",
+    "claim": "Debris flows expected to become more frequent as glaciers retreat",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/learn/historyculture/mount-rainier-history.htm",
+    "quote": "As glacier’s retreat, exposing even more unstable rock higher on the mountain, debris flows are expected to become more frequent.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note / deepSections[2]",
+    "claim": "Lahars the most destructive hazard; second most seismically active Cascade volcano; 1–2 VT earthquakes a month under the summit",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/nps-geodiversity-atlas-mount-rainier-national-park-washington.htm",
+    "quote": "The most destructive volcanic related hazard at Mount Rainier include: lahars",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Last magmatic eruption about 1,000 years ago; hydrothermal alteration weakened the upper volcano; lahars reached Puget Sound lowlands",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/volcanoes/mount-rainier",
+    "quote": "The last magmatic eruption was about 1,000 years ago.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "National Park Inn the only lodging in the park open all year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Longmire,_Washington",
+    "quote": "The National Park Inn is the only accommodation in the park open all year round.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Ellensburg about 93 km east-northeast; about 270 mm a year and snow on the ground about 40 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "ellensburg-wa annual precipMm 268.1, snowpackDays 39.7; computed 93.4 km at 75°",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Paradise 12 miles (19 km) east of Longmire by road",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/planyourvisit/paradise.htm",
+    "quote": "12 miles (19 km) east of Longmire",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2] / liveSignals",
+    "claim": "Ashford 303 (2020); SR 706 main access road to Paradise; first settled by the Upper Nisqually",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashford,_Washington",
+    "quote": "Its population was 303 as of the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3] / liveSignals",
+    "claim": "Packwood 319 (2020), wider community 1,073; Upper Cowlitz village site; easternmost Lewis County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Packwood,_Washington",
+    "quote": "the CDP had a population of 319, while the town and surrounding Packwood community … had a total population of 1,073",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Nisqually Vista 1.2 mi (1.9 km); Myrtle Falls 1 mi (1.6 km); Reflection Lakes 3 mi (4.8 km) on Stevens Canyon Road; marmots, pikas, black bear",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/planyourvisit/paradise.htm",
+    "quote": "Drive 3 miles (4.8 km) east of Paradise on Stevens Canyon Road",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Visitor center: exhibits, film, ranger programs, cafeteria; daily May–early October, weekends and holidays mid-October–April",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/planyourvisit/paradise.htm",
+    "quote": "usually open daily from May to early October. From mid-October through April, it is usually open only on weekends and holidays.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6] / history.deep[1]",
+    "claim": "Paradise Inn built 1916, NRHP-listed; golf course 1931, rope tow five years later; 87th Mountain Infantry 1942–43",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paradise,_Washington",
+    "quote": "The inn is listed in the National Register of Historic Places.",
+    "via": "page"
+   },
+   {
+    "field": "experience.travelerFit / history[2]",
+    "claim": "Most popular destination; 62% of over 1.3 million visitors in 2000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paradise,_Washington",
+    "quote": "62% of the over 1.3 million people who visited the park in 2000 went to Paradise.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 1.3/−4.7 °C; spring Mar 2.7, May 9.5 highs; summer 16/6 °C, Jul–Aug 17.8; Sep 14.2, Nov 3.4; Oct 292.6 mm, Nov 416.3 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter 1.3/−4.7; summer 16/6; Oct 292.6; Nov 416.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Huckleberry near Paradise turns brilliant red in fall; trees dusted with early snow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/learn/nature/plants.htm",
+    "quote": "The shrub turns brilliant red in the fall, while the trees are dusted with early-season snow.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "1971–72 snowfall 1,122 in (28.5 m) world record; minimum 266 in 2014–15; snowpack 367 in on 9–10 March 1956; no measurements 1943–46",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paradise,_Washington",
+    "quote": "( 1,122 inches; 93.5 ft; 28.5 m ) of snow fell during the winter of 1971–1972, setting a world record at the time.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0] / citations",
+    "claim": "RAINIER PARADISE RS at 1,654.1 m; 1991–2020 precipitation normal 116.44 in (about 2,960 mm)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00456898&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "\"RAINIER PARADISE RS, WA US\" … \"1654.1\",\"  116.44\"",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Subalpine parkland about 1,500–2,100 m; snow depth and duration limit trees; meadows under snow well into June",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/learn/nature/plants.htm",
+    "quote": "about 5,000 feet to about 7,000 feet (approx. 1500-2100 meters) elevation",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Washington warmed 1–2 °F (about 0.5–1 °C); Northwest burned area likely to more than double; western Cascades may be less vulnerable",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+    "quote": "forests in the Western Cascades may be less vulnerable to climate change than those in the Eastern Cascades",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer afternoons and January nights about 0.3 °C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.3; janLowDeltaC 0.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Homeland of the Cowlitz, Muckleshoot, Nisqually, Puyallup, Squaxin Island, Yakama and Coast Salish; 9,000 years; goats and huckleberries; 1854–55 treaties",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/learn/historyculture/mount-rainier-history.htm",
+    "quote": "Archaeological evidence traces human use of the area back 9,000 years.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1870 climb led by Sluiskin to base camp near Paradise; Longmire spring 1883; fifth national park 1899; road 1911; inn opened 1917",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/learn/historyculture/mount-rainier-history.htm",
+    "quote": "P.B. Van Trump and General Hazard Stevens made the first recorded climb of the mountain in 1870",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1] / deep[0]",
+    "claim": "Longmires named Paradise in summer 1885 (Virinda, citing Haines 1962); Elcaine’s path about 1885; bridle path 1892 or 1895; 50 cents toll",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paradise,_Washington",
+    "quote": "Virinda Longmire named Paradise in the summer of 1885",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "NPS credits Martha Longmire, James Longmire’s daughter-in-law",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/planyourvisit/paradise.htm",
+    "quote": "When James Longmire's daughter-in-law, Martha, first saw this site, she exclaimed, \"Oh, what a paradise!\"",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "1966 visitor center opened as Paradise Visitor Center, dedicated to Henry M. Jackson in 1987",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paradise,_Washington",
+    "quote": "1966: The Paradise Visitor Center (in 1987 dedicated as the Henry M. Jackson Visitor Center), is opened to the public",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Nisqually Indian Tribe Canoe Family at the Paradise Inn Annex reopening, 17 May 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/learn/historyculture/associated-tribes-of-mount-rainier.htm",
+    "quote": "performed the Nisqually Anthem Song at the Paradise Inn Annex Grand Reopening Ceremony held on May 17, 2019",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1-2]",
+    "claim": "Inn modeled after a European alpine resort; nine-hole golf course; round visitor center, 300–500 gallons (about 1,100–1,900 L) diesel a day; LEED replacement 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/mora/learn/historyculture/mount-rainier-history.htm",
+    "quote": "required roughly 300-500 gallons of diesel fuel a day to run hot water through pipes in the ceiling",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Paradise River near source, hikers near bridge on Skyline Trail; CC BY-SA 3.0 / GFDL, Walter Siegmund",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paradise_River_8217.JPG",
+    "quote": "Paradise River near source; hikers near bridge on Skyline Trail; meadows in subalpine zone",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "climbs from the Paradise Inn through",
+    "now": "climbs from the Paradise visitor area through",
+    "why": "NPS says the Skyline Trail climbs “from the main visitor area”, not from the inn."
+   },
+   {
+    "field": "place.growability.growsWell[0]",
+    "was": "Pink mountain heather and white bell-heather",
+    "now": "Pink mountain heather and bell-heather",
+    "why": "The NPS plants page names the Heather/Bell-heather/Huckleberry community; it gives no flower colour for bell-heather."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "the Wonderland Complex fires burned on the park’s north side",
+    "now": "the Wonderland Complex fires closed trails between the Carbon River and Sunrise … by mid-November",
+    "why": "The NPS fire page lists closures from the Carbon River to Sunrise and the 308-acre figure as of 16 November; it does not say “north side”."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "and reshaped roads, trails and campgrounds.",
+    "now": "and damaged roads, trails, campgrounds and buildings.",
+    "why": "NPS: damage to “roads, trails, campgrounds, and buildings” exceeded $36 million; “reshaped” applied to the park as a whole."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "and USGS calls lahars the volcano’s greatest hazard.",
+    "now": "and the park’s geodiversity atlas names lahars the volcano’s most destructive hazard.",
+    "why": "The USGS volcano page does not say “greatest hazard”; the NPS Geodiversity Atlas calls lahars the most destructive volcanic hazard."
+   },
+   {
+    "field": "place.thingsToDo[Reflection Lakes].note",
+    "was": "A drive of about 4.8 km east along Stevens Canyon Road to",
+    "now": "A drive of 4.8 km by road along Stevens Canyon Road, by the park’s figure, to",
+    "why": "NPS gives 3 miles (4.8 km) as a road distance; house rule requires “by road”."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "it is the park’s most visited destination.",
+    "now": "it is the park’s most popular destination.",
+    "why": "Wikipedia says “most popular destination”; no visit counts by area were found beyond the 2000 share."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "turn brilliant red before early snow dusts the trees.",
+    "now": "turn brilliant red in the fall, when early snow can dust the trees.",
+    "why": "The NPS caption describes the red shrub and snow-dusted trees together, not one before the other."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Its first Henry M. Jackson Visitor Center opened in 1966 under the Mission 66 program and was replaced by the present building in 2008.",
+    "now": "A round visitor center built in 1966 under the Mission 66 program, named for Senator Henry M. Jackson only in 1987, was replaced by the present Henry M. Jackson Memorial Visitor Center in 2008.",
+    "why": "The 1966 building opened as the Paradise Visitor Center and was dedicated to Henry M. Jackson in 1987 (NPS centennial timeline quoted in Wikipedia); NPS says “built”, not “opened”, in 1966."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "Between the wars the park added a nine-hole golf course in 1931 and, five years later, a rope tow for skiing to keep guests coming.",
+    "now": "A nine-hole golf course was built in 1931 and, five years later, a rope tow for skiing, both for the inn’s guests.",
+    "why": "Wikipedia says both were added “for use by the guests of the inn”; it does not say who built them, and “to keep guests coming” was not in a source."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "Snow has been measured at Paradise since the early years of the park, and",
+    "now": "Snowfall has been recorded at Paradise for about a century, and",
+    "why": "Sources give a record from about 1916–1920 (station extremes 1916–present; NPS annual snowfall 1920 to 2002), not “the early years of the park” (1899)."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "with one or two small earthquakes a month directly beneath the summit",
+    "now": "with an average of one or two volcano-tectonic earthquakes a month directly beneath the summit",
+    "why": "The atlas gives 1–2 high-frequency volcano-tectonic earthquakes a month; it does not call them small."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "Its greatest hazard is the lahar, a volcanic mudflow that can travel far down the valleys.",
+    "now": "The atlas names the lahar, a volcanic mudflow, as its most destructive hazard, and USGS notes that large lahars have reached as far as the Puget Sound lowlands.",
+    "why": "Neither page says “greatest hazard”; the atlas says “most destructive”, and USGS gives the Puget Sound lowlands reach."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "Smaller events are more frequent.",
+    "now": "Smaller debris flows have come from glacial outburst floods, torrential rain and stream capture.",
+    "why": "No source says smaller events are more frequent; NPS says these causes have produced small to moderate debris flows."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "In November 2006 nearly 460 mm of rain fell at Paradise in three days,",
+    "now": "Between 5 and 7 November 2006 nearly 460 mm of rain fell at Paradise,",
+    "why": "Give the dates NPS gives rather than a duration."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "that of the Chenuis series (Humic Vitricryands in volcanic ash and andesite colluvium) near Reflection Lakes; better-drained ash soils cover the meadow slopes.",
+    "now": "that of the Chenuis series, a very deep, well-drained soil (Humic Vitricryands in volcanic ash and andesite colluvium) on mountain slopes and glacial-valley walls, in the Reflection Lakes area.",
+    "why": "“Better-drained ash soils cover the meadow slopes” was not stated by any source; the Chenuis summary gives well drained, mountain slopes and valley walls."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Hikers near a bridge on the Skyline Trail beside the Paradise River near its source, among subalpine meadows at Paradise",
+    "now": "The Paradise River near its source, with hikers near a bridge on the Skyline Trail and subalpine meadows",
+    "why": "Commons description: “Paradise River near source; hikers near bridge on Skyline Trail; meadows in subalpine zone”; “beside” and “at Paradise” went beyond it."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.citations",
+    "claim": "NPS — Wildflowers of Mount Rainier",
+    "why": "No claim relies on this page; the plant claims are from the NPS plants page."
+   }
+  ]
+ }
+}

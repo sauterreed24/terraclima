@@ -472,6 +472,26 @@
    "place": "wave 7 (all six)",
    "on": "2026-12-09",
    "decision": "Checkers flagged the stored place.climate block as stale. The app overlays the regenerated climate-v2 record on every place, and the stored block is a legacy fallback that already differs on 225 of 256 places, so no change."
+  },
+  {
+   "place": "phantom-ranch-az (draft)",
+   "on": "2026-12-10",
+   "decision": "Elevation 776 m from the NPS trail table (2,546 ft), matching the station (771 m) and terrain sample; Wikipedia's 2,460 ft not used."
+  },
+  {
+   "place": "big-meadows-va (draft)",
+   "on": "2026-12-10",
+   "decision": "Checker replaced cloud-forest with humidity-refuge; kept: the record implies summer dew points near 15 °C at 1,076 m, against about 20 °C in the lowlands, which fits the tag (altitude keeps summer humidity low)."
+  },
+  {
+   "place": "lewiston-id (draft)",
+   "on": "2026-12-10",
+   "decision": "Driver 'inversion' dropped: no source ties inversions to Lewiston."
+  },
+  {
+   "place": "stowe-vt (draft)",
+   "on": "2026-12-10",
+   "decision": "Held from round 16. Its coordinates are the town's survey point 4.5 km up the Mountain Road (tile 388 m) while the prose describes the valley village (Stowe CDP 44.4656, −72.6850, 722 ft / 220 m; USDA 4b by ZIP). Re-anchor at the village, regenerate the record and re-check figures and directions in round 17."
   }
  ]
 }

@@ -4,7 +4,7 @@
  "draft": {
   "mechanism": "Highest point between the Appalachians and Rockies: a cool island above the Arkansas valley",
   "wikipedia": "https://en.wikipedia.org/wiki/Mount_Magazine",
-  "climateBasis": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 73 m below the site elevation.",
+  "climateBasis": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 73 m below the site elevation. Owner check (round 16): the published summit elevation is 839 m but the 1 km grid cell averages about 764 m (it takes in the upper slopes), so the grid may read slightly warm for the summit itself; the nearest long-record stations (Blue Mountain Dam, Subiaco) sit near 140–150 m in the valleys and cannot check it.",
   "todo": "Writer fills every TODO; delete this draft block when done."
  },
  "place": {
@@ -16,7 +16,7 @@
   "name": "Mount Magazine",
   "lat": 35.167,
   "lon": -93.6447,
-  "elevationM": 837,
+  "elevationM": 839,
   "reliefContext": "TODO",
   "biome": "TODO",
   "koppen": "TODO (computed class is checked by npm run sanity)",

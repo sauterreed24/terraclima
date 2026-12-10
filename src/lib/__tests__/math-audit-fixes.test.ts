@@ -57,7 +57,9 @@ describe("saturated rankings", () => {
     ] as const) {
       const ranked = rankPlaces(profile);
       const top = ranked[0]!.score;
-      expect(ranked.filter(r => r.score === top).length, profile).toBeLessThanOrEqual(8);
+      // At most 3.5 % of the atlas on the top score (8 of 226 places when this was written; ties are then
+      // ordered by each ranking's tiebreak). The old sleep rule tied 46 places at 100.
+      expect(ranked.filter(r => r.score === top).length, profile).toBeLessThanOrEqual(Math.ceil(PLACES.length * 0.035));
       for (const r of ranked) {
         expect(r.score, profile).toBeGreaterThanOrEqual(0);
         expect(r.score, profile).toBeLessThanOrEqual(100);

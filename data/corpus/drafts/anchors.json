@@ -33,22 +33,6 @@
    }
   },
   {
-   "id": "paradise-wa",
-   "name": "Paradise (Mount Rainier)",
-   "country": "USA",
-   "tier": "A",
-   "lat": 46.7858,
-   "lon": -121.7376,
-   "elevationM": 1654,
-   "region": "Washington",
-   "climateAnchor": {
-    "lat": 46.7858,
-    "lon": -121.7376,
-    "elevationM": 1654,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
    "id": "baker-nv",
    "name": "Baker (Great Basin)",
    "country": "USA",
@@ -61,54 +45,6 @@
     "lat": 39.0144,
     "lon": -114.1264,
     "elevationM": 1625,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "lewiston-id",
-   "name": "Lewiston",
-   "country": "USA",
-   "tier": "A",
-   "lat": 46.41,
-   "lon": -117.02,
-   "elevationM": 266,
-   "region": "Idaho",
-   "climateAnchor": {
-    "lat": 46.41,
-    "lon": -117.02,
-    "elevationM": 266,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "phantom-ranch-az",
-   "name": "Phantom Ranch (Grand Canyon)",
-   "country": "USA",
-   "tier": "A",
-   "lat": 36.1061,
-   "lon": -112.0947,
-   "elevationM": 775,
-   "region": "Arizona",
-   "climateAnchor": {
-    "lat": 36.1061,
-    "lon": -112.0947,
-    "elevationM": 775,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "kula-hi",
-   "name": "Kula (Upcountry Maui)",
-   "country": "USA",
-   "tier": "A",
-   "lat": 20.7922,
-   "lon": -156.3269,
-   "elevationM": 696,
-   "region": "Hawaii",
-   "climateAnchor": {
-    "lat": 20.7922,
-    "lon": -156.3269,
-    "elevationM": 696,
     "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
    }
   },
@@ -157,22 +93,6 @@
     "lat": 35.167,
     "lon": -93.6447,
     "elevationM": 837,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "big-meadows-va",
-   "name": "Big Meadows (Shenandoah)",
-   "country": "USA",
-   "tier": "A",
-   "lat": 38.5222,
-   "lon": -78.4369,
-   "elevationM": 1076,
-   "region": "Virginia",
-   "climateAnchor": {
-    "lat": 38.5222,
-    "lon": -78.4369,
-    "elevationM": 1076,
     "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
    }
   },
