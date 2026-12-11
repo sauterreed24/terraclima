@@ -12,6 +12,11 @@ All notable changes to Terraclima are tracked here.
   - **Gunnison and Crested Butte:** Crested Butte is about 370 m higher than Gunnison.
   - **Photos:** Gunnison’s photo is now its Main Street. The old one was taken 22 km away.
 - **Garden zones on a line** keep the colder reading and say so: Durango 6a where it meets 6b, Missoula 5b at the 6a edge, Leadville 5a with 4b possible.
+- **Fixed for Fahrenheit readers: amounts of warming.**
+  - Many places’ climate-change notes read wrong in Fahrenheit: “Arizona has warmed about 34 °F” where it should be about 2 °F, and “the Great Lakes to warm a further 35–39 °F” where it should be 3–7 °F. The app had read the amount of warming as a temperature.
+  - The 68 affected lines now convert correctly, and a test guards the rule.
+  - Imperial figures written next to metric ones, which showed twice or wrongly, were removed from 14 places, and a check now stops new ones.
+- **Checked a third time:** a separate pass re-verified 36 randomly chosen statements and found none wrong and 1 worded too narrowly. Lake Nighthorse settles the water claims of both the Southern Ute and the Ute Mountain Ute tribes. It also caught a wrong date nearby: Leadville’s Climax mine reopened in May 2012, not 2008. Both are corrected.
 
 ### The older places, upgraded: sixth six (Borrego Springs, Fort Davis, Marfa, Sedona, Cloudcroft, Taos), and a lighter start
 
