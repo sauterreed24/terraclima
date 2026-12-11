@@ -60,6 +60,7 @@ Round 22 final (two runs, non-timing rows identical, 39/39 and 38/38 at target):
 Round 23 final (two runs, non-timing rows identical, 39/39 and 38/38 at target): S5a 689–717 ms, S5b 5676–5694 ms, S5d 2253–2364 ms. True first-load JS 629,416 / 670,000 B.
 Round 24 final (two runs, non-timing rows identical, 39/39 and 38/38 at target): S5a 711–758 ms, S5b 5815–5912 ms, S5d 2325–2395 ms. True first-load JS 601,854 / 670,000 B (596,593 B after the growing-list cut, before batch 6).
 Round 25 final (two runs, non-timing rows identical, 39/39 and 38/38 at target): S5a 734–770 ms, S5b 5909–5925 ms, S5d 2257–2516 ms. True first-load JS 607,308 / 670,000 B. Vitest 1,538.
+Round 26 final (two runs, non-timing rows identical, 39/39 and 38/38 at target): S5a 689–771 ms, S5b 5761–5979 ms, S5d 2444–2477 ms. True first-load JS 613,109 / 670,000 B.
 
 Round 18 final (two runs, non-timing rows identical, 39/39 and 38/38 at target): S5a 883–982 ms, S5b 7185–7301 ms, S5c 633 KiB, S5d 2621–2746 ms, S5e 218 KB. Slower than round 17's runs, but a same-machine A/B shows the machine, not the branch: main (round 17) 954 ms / 6991 ms / 2651 ms, this branch 929 / 6372 / 2518. Initial JS 648,282 / 670,000 B gzip (all 275 places; about 7 more would fit before the next cut, see backlog 0a).
 
