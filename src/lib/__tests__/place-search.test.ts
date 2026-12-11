@@ -97,15 +97,24 @@ describe("searchPlaces — named places come first", () => {
   });
 
   it("a cross-reference to another place never outranks that place", () => {
-    const yuma = PLACES_BY_ID["yuma-az"]!;
-    expect(getPlaceSearchFields(yuma).crossReference).toContain(" flagstaff ");
-    const ids = rankedIds("flagstaff");
-    expect(ids[0]).toBe("flagstaff-az");
-    const yumaAt = ids.indexOf("yuma-az");
-    if (yumaAt !== -1) {
-      expect(tierOf(yuma, "flagstaff")).toBe(SEARCH_TIER.crossReference);
-      expect(yumaAt).toBe(ids.length - 1);
+    // Data-driven (round 29): find a place whose text names another atlas
+    // place only as a cross-reference, e.g. a nearby-contrast note.
+    let pair: { target: Place; ref: Place; token: string } | null = null;
+    for (const target of PLACES) {
+      const token = target.name.split(/[\s(,]/)[0].toLowerCase();
+      if (token.length < 6) continue;
+      const ref = PLACES.find(p => p !== target && getPlaceSearchFields(p).crossReference.includes(` ${token} `) && tierOf(p, token) === SEARCH_TIER.crossReference);
+      if (ref && rankedIds(token).includes(target.id)) { pair = { target, ref, token }; break; }
     }
+    expect(pair).not.toBeNull();
+    const { target, ref, token } = pair!;
+    const ids = rankedIds(token);
+    expect(ids[0]).toBe(target.id);
+    expect(ids.indexOf(ref.id)).toBeGreaterThan(ids.indexOf(target.id));
+    // Every cross-reference hit ranks after every stronger hit.
+    const tiers = ids.map(id => tierOf(PLACES_BY_ID[id]!, token) ?? 99);
+    const firstCross = tiers.indexOf(SEARCH_TIER.crossReference);
+    if (firstCross !== -1) expect(tiers.slice(firstCross).every(t => t >= SEARCH_TIER.crossReference)).toBe(true);
   });
 
   it("matches accent-insensitively: merida finds Mérida, queretaro finds Querétaro", () => {
@@ -363,7 +372,9 @@ describe("abbreviations", () => {
     const mt = rankedIds("mt");
     const montana = mt.filter(id => id.endsWith("-mt"));
     expect(montana.length).toBeGreaterThanOrEqual(3);
-    expect(mt.indexOf("mount-washington-nh")).toBeGreaterThan(Math.max(...montana.map(id => mt.indexOf(id))));
+    // Data-driven (round 29): any non-Montana hit ranks after every Montana place.
+    const lastMontana = Math.max(...montana.map(id => mt.indexOf(id)));
+    for (const id of mt.filter(id => !id.endsWith("-mt"))) expect(mt.indexOf(id)).toBeGreaterThan(lastMontana);
     // Whole word only: "mt" must not reach a name that merely contains "mount…".
     const fixture = [makePlace({ id: "mountainview-xx", name: "Mountainview" })];
     expect(searchPlaces(fixture, "mt view").rankByPlace.size).toBe(0);
