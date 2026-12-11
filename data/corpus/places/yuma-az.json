@@ -10,24 +10,21 @@
   "name": "Yuma",
   "lat": 32.7253,
   "lon": -114.6243,
-  "elevationM": 42,
-  "reliefContext": "Lower Colorado River valley at the junction of AZ, CA, and Sonora; surrounded by the hyperarid Sonoran Desert.",
-  "biome": "Sonoran desert lowland (irrigated riparian oasis)",
+  "elevationM": 78,
+  "reliefContext": "Lower Colorado River valley just below the Gila confluence, where Arizona, California, Baja California and Sonora meet; the city spreads south from the river bottom onto higher ground, where the airfield station stands at an elevation of 65 m against 49 m at the riverside depot station.",
+  "biome": "Sonoran Desert lowland (Colorado and Yuma deserts) with irrigated river-valley farmland",
   "koppen": "BWh",
   "archetypes": [
    "desert-oasis",
-   "high-desert-escape",
    "monsoon-edge"
   ],
   "drivers": [
    "rain-shadow",
-   "river-moderation",
-   "continentality",
    "monsoon-lift"
   ],
-  "summaryShort": "The sunniest city on Earth by most measures — 90% of possible sunshine annually — and America's 'winter salad bowl' feeding 90% of U.S. leafy greens from November through March.",
-  "summaryImmersive": "Yuma registers sunshine on approximately 90% of possible daylight hours — higher than any other reliably-measured city on Earth. That sunshine, paired with Colorado River irrigation through the most arid corner of the continent, produces one of North America's most specialized agricultural microclimates. From November to March, 90% of all U.S. leafy greens are grown here: lettuce, spinach, broccoli, cauliflower. Winters are among the mildest in the contiguous U.S. — highs near 21°C, lows above freezing, sun relentless. Summers are brutal: July highs average 42°C and exceed 45°C in any given year, humidity drops below 10% on the driest days, then spikes with late-summer monsoon thunderstorms.",
-  "whyDistinct": "Four-range rain shadow + clear desert atmosphere + Colorado River irrigation overcoming the aridity = a Sunbelt agricultural district with almost no cloudy days. The winter sun angle at this latitude plus the transparent atmosphere makes the December sun more effective than most higher latitudes in April.",
+  "summaryShort": "River water turns a Sonoran Desert valley into winter lettuce country: winter afternoons near 22 °C, summer afternoons near 42 °C, and about 65 mm of rain a year.",
+  "summaryImmersive": "On a January afternoon the lettuce harvest is in full swing and the air is near 22 °C. Yuma lies at an elevation of 78 m where the Gila meets the Colorado, in the lee of the Peninsular Ranges that block most Pacific rain, so the 1 km climate grid averages only about 65 mm a year. River water, diverted through canals since the Laguna Dam was finished in 1909, makes it farmland: Yuma County is credited with about 90% of the leafy vegetables grown in the United States from November to March. Summer reverses the bargain. The grid puts July afternoons near 43 °C, and the 1991–2020 normals for the Yuma Marine Corps Air Station count about 118 days a year at 38 °C or more. Winter visitors, Marines, farmworkers and the Quechan and Cocopah nations share a valley that lives by the river and the air conditioner.",
+  "whyDistinct": "Three things combine. The Peninsular Ranges of southern California and Baja California block most Pacific air and rain, leaving the lower Colorado valley in their rain shadow: the 1 km grid averages about 65 mm of precipitation a year, with a longest dry spell of about 170 days in a typical year. The valley floor lies at an elevation of 78 m, so no altitude tempers the heat, and the humid “Gulf surges” drawn north from the Gulf of California with the summer monsoon bring moisture but only about 10 mm of rain across June to August on the grid. Against that stands the river: water carried down from distant mountains, diverted through canals since 1909, turns nearly frost-free desert into winter farmland. Two NOAA stations hint at a finer split, with more freezing nights and cooler summer nights at the riverside depot than at the airfield on higher ground, but that pattern is inferred from short records and terrain, not mapped.",
   "climate": {
    "tempHighC": [
     21,
@@ -101,13 +98,13 @@
    ],
    "annualPrecipMm": 71,
    "frostFreeDays": 320,
-   "hardinessZone": "9b",
+   "hardinessZone": "10a",
    "diurnalSummerC": 14,
    "diurnalWinterC": 14
   },
   "soil": {
-   "texture": "Sandy loam to silty clay on Colorado River alluvium",
-   "drainage": "good",
+   "texture": "Stratified Colorado River alluvium on the valley floor; the Holtville series of the lower Colorado basin is clayey over loamy and calcareous throughout",
+   "drainage": "moderate",
    "phRange": [
     7.4,
     8.4
@@ -117,68 +114,88 @@
     2
    ],
    "waterHolding": "moderate",
-   "notes": "Irrigated agricultural soils; salinity management is a constant concern."
+   "notes": "The USDA official series description for Holtville, a soil of the lower Colorado basin read through search results, calls it dominantly moderately alkaline and calcareous, with a typical surface pH near 8.0. The University of Arizona’s Yuma County garden calendar warns that high soil salinity is a challenge and that irrigation water can be saline. No published pH range for Yuma itself was found, so the range of 7.4–8.4, the organic matter and the water holding are an editor’s estimate; test before planting."
   },
   "growability": {
    "score": 74,
    "growsWell": [
-    "Winter vegetables (leafy greens, brassicas, carrots)",
-    "Citrus",
-    "Dates",
-    "Cotton",
-    "Melons (summer)"
+    "Lettuce, spinach and other leafy greens in the November–March season",
+    "Medjool dates, grown in the Bard Valley on both banks of the river",
+    "Citrus, including lemons, outside rare hard freezes",
+    "Jojoba, a native shrub grown as a crop in Yuma County"
    ],
    "tricky": [
-    "Any non-irrigated crop",
-    "Cool-season crops in summer"
+    "Outdoor work and transplanting in summer, with afternoons near 42 °C",
+    "Salt-sensitive plants, since soils and irrigation water can be saline",
+    "Frost-tender citrus in a rare freeze such as January 2007",
+    "Anything without irrigation: the grid averages about 65 mm of rain a year"
    ],
-   "orchard": "Date palms are the emblematic Yuma crop; Medjool and Deglet Noor are both commercially significant."
+   "orchard": "Dates are the signature tree crop: Farm Progress reported in 2016 that the Bard Valley Medjool Date Growers Association, whose groves lie on both banks of the river, produces more than 60% of the Medjools grown in the United States. Citrus grows well too, but the January 2007 freeze, about −6 °C for about two hours in the Yuma Mesa area, cost growers 75–95% of their lemon crop and trees, by an Arizona Department of Agriculture report.",
+   "hardinessZone": "10a",
+   "homeGarden": "The 2023 USDA map puts Yuma in zone 10a. The University of Arizona’s Yuma County planting and harvesting calendar describes two distinct growing seasons and warns that high soil salinity is a challenge and irrigation water can be saline, so plan beds that can be leached and favour salt-tolerant crops."
   },
   "risks": {
    "wildfire": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Fires run through salt cedar and other riverside vegetation: the Bermuda Fire of February 2019 burned about 530 ha near Mittry Lake, and the human-caused Refuge Fire of May 2024 about 420 ha at Imperial National Wildlife Refuge. EPA expects hotter, drier conditions to increase fire in Arizona."
    },
    "flood": {
-    "level": "low",
-    "trend": "worsening",
-    "note": "Flash flooding during monsoon."
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The Great Flood of 1862 wrecked the riverside towns, and in 1997 Tropical Storm Nora, the remnant of Hurricane Nora, dropped 91 mm at the Marine Corps air station. Hoover Dam, authorised in 1928, has since curtailed flooding on the Colorado."
    },
    "drought": {
     "level": "very-high",
     "trend": "worsening",
-    "note": "Colorado River Basin megadrought."
+    "note": "Every field and tap depends on the Colorado River. The Southwest’s megadrought since 2000 is the driest multi-decade period since at least 800 CE and has brought a declared shortage at Lake Mead; EPA expects warming to reduce the river’s flow."
    },
    "extremeHeat": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Yuma MCAS 1991–2020 normals count about 118 days a year at 38 °C or more, with July highs averaging 41.5 °C; the city’s record is 51 °C, set in 1995, and EPA says heat waves are becoming more common in the Southwest."
    },
    "extremeCold": {
-    "level": "very-low",
-    "trend": "improving"
+    "level": "low",
+    "trend": "stable",
+    "note": "Freezes are rare but costly: in January 2007 the Yuma Mesa area fell to about −6 °C for two hours, destroying 75–95% of the lemon crop and trees. The grid’s coldest night of an average year is about 1 °C."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The Fish and Wildlife Service said smoke from the 2024 Refuge Fire was very limited but that smouldering fuels would produce some for weeks. Wind-blown dust is a standing problem: the Yuma area has been a designated PM10 nonattainment area since 1991, by Arizona DEQ."
    },
    "storm": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Tropical Storm Nora in September 1997 brought winds of 80–95 km/h to Yuma and Pima counties and cut power to 12,000 customers in Yuma."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The city lies on a flat river floodplain and low terraces, so slope failure is rated very low editorially; none of the sources read describes landslides here."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The Gulf of California lies about 100 km away, so coastal flooding is rated very low editorially; the Gulf reaches Yuma instead as humid summer surges and the occasional tropical storm."
    }
   },
   "nearbyContrasts": [
    {
-    "placeId": "flagstaff-az",
-    "label": "Flagstaff, AZ",
-    "note": "About five hours' drive north-east and 2,100 m higher — about 14°C cooler in summer, surrounded by ponderosa pine forest."
+    "placeId": "tucson-az",
+    "label": "Tucson, AZ",
+    "note": "About 347 km east, at an elevation of 728 m: the atlas record gives about 125 mm of summer monsoon rain and about 14 frost nights a year, against about 10 mm and fewer than one at Yuma."
+   },
+   {
+    "placeId": "borrego-springs-ca",
+    "label": "Borrego Springs, CA",
+    "note": "About 174 km west-northwest, at an elevation of 180 m: summer afternoons about 2.5 °C cooler and about 146 mm of rain a year in the atlas record, more than twice Yuma’s."
+   },
+   {
+    "placeId": "palm-springs-ca",
+    "label": "Palm Springs, CA",
+    "note": "About 217 km northwest, at an elevation of 146 m: summers almost as hot, but about 148 mm of rain a year in the atlas record, most of it in winter."
    }
   ],
   "scores": {
@@ -190,111 +207,1164 @@
    "tradeoff": 62
   },
   "relocationFit": [
-   "winter-escape retirees (snowbirds)",
-   "agricultural workers",
-   "sun-obsessed"
+   "winter residents and snowbirds",
+   "retirees seeking warm winters",
+   "military and border-economy jobs",
+   "year-round growers"
   ],
   "travelFit": [
-   "winter dark-sky",
-   "date-palm heritage",
-   "Sonoran Desert access"
+   "winter sun",
+   "frontier history",
+   "river wildlife refuges",
+   "sand dunes",
+   "date and lettuce country"
   ],
-  "whoWouldLove": "Anyone whose body heals in sun. Winter snowbirds. Desert-crop agronomists.",
-  "whoMightNot": "Summer residents; water-conservation idealists; humidity-lovers.",
-  "confidence": "high",
+  "whoWouldLove": "Winter visitors and retirees who want dry days near 22 °C from December to February, date and citrus growers, birders on the river refuges, and anyone who prefers heat to snow.",
+  "whoMightNot": "Anyone who must work outdoors in summer, people with heat-sensitive health conditions, those who want green hills or four true seasons, and buyers wary of a farm economy tied to a shrinking Colorado River.",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 48,
    "accessFriction": 42,
+   "note": "Yuma International Airport, a joint civil and military field about 5.6 km south of downtown, has American Eagle flights to Phoenix and Dallas/Fort Worth, and Amtrak’s Sunset Limited and Texas Eagle stop three times a week each way. Between 70,000 and more than 85,000 out-of-state visitors spend the winter, by an ASU tourism study Wikipedia cites.",
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Yuma",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Yuma International Airport (location, airlines)",
+     "url": "https://en.wikipedia.org/wiki/Yuma_International_Airport"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Yuma station (Amtrak service)",
+     "url": "https://en.wikipedia.org/wiki/Yuma_station"
+    },
+    {
+     "label": "Wikipedia — Yuma, Arizona (2020 census, winter visitors)",
+     "url": "https://en.wikipedia.org/wiki/Yuma,_Arizona"
     }
    ]
-  }
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Yuma",
+    "role": "hub",
+    "population": "95,548 (2020)",
+    "note": "Yuma County seat on the Arizona bank of the Colorado, just below the Gila confluence; 60.9% of residents were Hispanic or Latino at the 2020 census."
+   },
+   {
+    "name": "San Luis",
+    "role": "town",
+    "population": "35,257 (2020)",
+    "note": "Border city about 28 km south-southwest of Yuma, facing San Luis Río Colorado, Sonora; it was established in 1930 with the opening of a border-crossing station."
+   },
+   {
+    "name": "Somerton",
+    "role": "town",
+    "population": "14,197 (2020)",
+    "note": "Farm city about 14 km west-southwest of Yuma; 97.0% of residents were Hispanic or Latino at the 2020 census."
+   },
+   {
+    "name": "Winterhaven, CA",
+    "role": "village",
+    "population": "390 (2020)",
+    "note": "Across the Colorado River in Imperial County, California, partly within the Fort Yuma Indian Reservation; the Quechan tribe’s main office is here."
+   },
+   {
+    "name": "Wellton",
+    "role": "town",
+    "population": "2,375 (2020)",
+    "note": "Farm town on Interstate 8 about 40 km east-southeast of Yuma, named for the wells that supplied the railroad; median age 62.8 at the 2020 census."
+   },
+   {
+    "name": "Los Algodones, Baja California",
+    "role": "town",
+    "note": "Mexican border town south of Andrade, California, across the river west of Yuma; nicknamed “Molar City” for its hundreds of dentists serving visitors from the United States and Canada. It had 5,474 people at the 2010 Mexican census."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Tour Yuma Territorial Prison State Historic Park",
+    "kind": "historic",
+    "season": "winter",
+    "note": "The territorial prison, built and rebuilt by its own inmates, held 3,069 prisoners, 29 of them women, between 1876 and 1909; it is now a state historic park."
+   },
+   {
+    "label": "Visit Colorado River State Historic Park",
+    "kind": "historic",
+    "season": "winter",
+    "note": "The former Yuma Quartermaster Depot, set up by the Army in 1864 to supply posts across the Southwest by riverboat and mule wagon; the Yuma visitors’ bureau runs its welcome centre."
+   },
+   {
+    "label": "See the Yuma Crossing and the Ocean-to-Ocean Bridge",
+    "kind": "historic",
+    "season": "winter",
+    "note": "Where two granite outcrops narrow the Colorado, the crossing used by Anza’s expeditions from 1774 and by gold-rush travellers; the Ocean-to-Ocean Bridge later linked the East and West coasts in one land route."
+   },
+   {
+    "label": "Bird the backwaters of Imperial National Wildlife Refuge",
+    "kind": "wildlife",
+    "season": "winter",
+    "note": "Protects about 50 km of the lower Colorado, including its last unchannelled stretch before Mexico, with backwater lakes and wetlands that shelter migratory birds."
+   },
+   {
+    "label": "Look for bighorn in Kofa National Wildlife Refuge",
+    "kind": "nature",
+    "season": "winter",
+    "note": "Established in 1939 to protect desert bighorn sheep; about 2,690 km² of desert mountains northeast of Yuma, most of it designated wilderness."
+   },
+   {
+    "label": "Walk the Algodones Dunes",
+    "kind": "nature",
+    "season": "winter",
+    "note": "A sand sea about 72 km long in California, managed in part by the Bureau of Land Management as the Imperial Sand Dunes Recreation Area; its south-eastern tip lies near Los Algodones."
+   },
+   {
+    "label": "Watch the Yuma Jaycees Silver Spur Rodeo",
+    "kind": "seasonal",
+    "season": "winter",
+    "note": "An annual February rodeo that opens with a parade."
+   }
+  ]
  },
  "experience": {
-  "feel": "Yuma feels like the far, dry end of the Colorado River: one of the sunniest and driest places in the country, with summer highs above 40°C, well under 100 mm of rain a year, and river water that turns the valley into America's winter salad bowl.",
+  "feel": "Dry, bright and hot. Winter days are mild and nights cool, summer afternoons near 42 °C bake the valley for months, and with about 65 mm of rain a year almost all the green comes from canals.",
   "seasons": {
-   "winter": "Clear and warm, about 22°C by day and 7°C at night. Lettuce is harvested daily in the fields, and the population swells with winter visitors.",
-   "spring": "Hot by May, averaging 31°C across the season, with almost no rain. Wind brings blowing dust.",
-   "summer": "Summer afternoons average 42°C, and the nights stay near 25°C. Late summer adds humidity from the Gulf of California and the odd violent storm.",
-   "autumn": "October brings the first relief, with afternoons near 33°C. The winter vegetable fields are planted and the visitors return."
+   "winter": "The comfortable season: afternoons near 22 °C, nights near 7 °C, and about 25 mm of rain across December to February, the wettest season but under two-fifths of the year’s total. Frost reaches the grid on less than one night in an average year, and the lettuce harvest and the winter visitors fill the valley.",
+   "spring": "Afternoons climb from about 27 °C in March to 36 °C in May, nights from 11 °C to 18 °C, and only about 9 mm of rain falls in the whole season. The leafy-green season ends with March.",
+   "summer": "Afternoons near 42 °C and nights near 25 °C on the 1 km grid; the Yuma Marine Corps Air Station normals for 1991–2020 count about 118 days a year at 38 °C or more. Humid “Gulf surges” in July and August can bring humid air and a few millimetres of rain.",
+   "autumn": "September stays fierce, with afternoons near 40 °C and the wettest month on the grid at about 10 mm; by November afternoons ease to about 26 °C and nights to 11 °C, and the vegetable season begins again."
   },
-  "travelerFit": "Visitors come for the territorial prison park, the Colorado River, the Imperial Sand Dunes nearby, and above all for winter sunshine.",
-  "residentFit": "Farm workers, military families and winter residents make up the city. Those who stay through summer live around air conditioning.",
-  "texture": "Heat is extreme for four months, and outdoor work shifts to the hours around dawn. All of the water comes from an over-allocated Colorado River."
+  "travelerFit": "Visitors come in winter for warm, dry days, the territorial prison and Quartermaster Depot parks at the old river crossing, birding and bighorn country on the Imperial and Kofa refuges, the Algodones Dunes, and dentists across the border in Los Algodones.",
+  "residentFit": "It suits winter residents, military families tied to the Marine Corps air station and Yuma Proving Ground, farm and border-economy workers, and retirees prepared to leave or stay indoors through a long, very hot summer.",
+  "texture": "The trade is stark: winter is mild and dry, but heat governs work and health for about five months, blowing dust fouls the air, and every field and tap depends on Colorado River water in a drought now more than two decades long."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA Yuma International Airport normals",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Yuma MCAS, AZ (USW00003145), monthly",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "note": "Station at an elevation of 65 m, about 8 km south of the town point; snowfall normal zero.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00003145.csv"
    },
    {
-    "label": "WMO — global sunshine rankings",
-    "kind": "academic"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Yuma MCAS, AZ (USW00003145), annual and seasonal",
+    "kind": "noaa",
+    "note": "About 118 days a year at or above 100 °F (about 38 °C); 0.1 freezing nights a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00003145.csv"
    },
    {
-    "label": "USDA — Yuma winter vegetable statistics",
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Yuma Quartermaster Depot, AZ (USC00029656), monthly",
+    "kind": "noaa",
+    "note": "Station at an elevation of 49 m by the river; normals rest on 14–21 years of data.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00029656.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Yuma Quartermaster Depot, AZ (USC00029656), annual and seasonal",
+    "kind": "noaa",
+    "note": "About 133 days at or above 100 °F and 3.5 freezing nights a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00029656.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Arizona",
     "kind": "usda",
-    "url": "https://planthardiness.ars.usda.gov/"
+    "note": "Yuma shaded zone 10a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png"
+   },
+   {
+    "label": "US EPA — What Climate Change Means for Arizona (EPA 430-F-16-005, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Refuge Fire update, Imperial NWR, 29 May 2024",
+    "kind": "other",
+    "url": "https://www.fws.gov/press-release/2024-05/refuge-fire-update-0"
+   },
+   {
+    "label": "Bureau of Land Management — Bermuda Fire near Yuma contained, 27 February 2019",
+    "kind": "other",
+    "url": "https://www.blm.gov/press-release/multi-agency-efforts-successfully-contain-wildfire-near-yuma"
+   },
+   {
+    "label": "Wikipedia — Yuma, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yuma,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Yuma County, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yuma_County,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Yuma Project",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yuma_Project"
+   },
+   {
+    "label": "Wikipedia — Laguna Diversion Dam",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Laguna_Dam"
+   },
+   {
+    "label": "Wikipedia — Colorado Desert (Peninsular Ranges rain shadow)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Colorado_Desert"
+   },
+   {
+    "label": "Wikipedia — Southwestern North American megadrought",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Southwestern_North_American_megadrought"
+   },
+   {
+    "label": "Wikipedia — Colorado River Compact (shortages)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Colorado_River_Compact"
+   },
+   {
+    "label": "Wikipedia — Hurricane Nora (1997)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Nora_(1997)"
+   },
+   {
+    "label": "Wikipedia — Quechan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Quechan"
+   },
+   {
+    "label": "Wikipedia — Cocopah",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cocopah"
+   },
+   {
+    "label": "Wikipedia — Yuma Crossing",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yuma_Crossing"
+   },
+   {
+    "label": "Wikipedia — Yuma Territorial Prison",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yuma_Territorial_Prison"
+   },
+   {
+    "label": "Wikipedia — Colorado River State Historic Park (Yuma Quartermaster Depot)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yuma_Quartermaster_Depot"
+   },
+   {
+    "label": "Wikipedia — Francisco Garcés",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Francisco_Garc%C3%A9s"
+   },
+   {
+    "label": "Wikipedia — John Joel Glanton",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Glanton_gang"
+   },
+   {
+    "label": "Wikipedia — Pearl Hart",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pearl_Hart"
+   },
+   {
+    "label": "Wikipedia — Imperial National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Imperial_National_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — Kofa National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kofa_National_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — Algodones Dunes",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Algodones_Dunes"
+   },
+   {
+    "label": "Wikimedia Commons — NRCSAZ02027, leaf lettuce harvest, Yuma (USDA NRCS, public domain)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:NRCSAZ02027_-_Arizona_(337)(NRCS_Photo_Gallery).jpg"
+   },
+   {
+    "label": "Guinness World Records — Most sunshine (read through search results only)",
+    "kind": "other",
+    "note": "Measure: 91% of possible sunshine hours a year at Yuma, a mean of about 4,055 of 4,456 hours; no averaging period stated.",
+    "url": "https://www.guinnessworldrecords.com/world-records/66545-most-sunshine"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Holtville series (read through search results)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HOLTVILLE.html"
+   },
+   {
+    "label": "University of Arizona Cooperative Extension — Planting and Harvesting Calendar for Gardeners in Yuma County (read through search results)",
+    "kind": "academic",
+    "url": "https://extension.arizona.edu/publication/planting-and-harvesting-calendar-gardeners-yuma-county"
+   },
+   {
+    "label": "Farm Progress — Growing the fruit of kings in the low desert, 2016 (read through search results)",
+    "kind": "other",
+    "url": "https://www.farmprogress.com/orchard-crops/growing-fruit-kings-low-desert"
+   },
+   {
+    "label": "Arizona DEQ — Yuma PM10 nonattainment area (read through search results)",
+    "kind": "other",
+    "url": "https://azdeq.gov/node/4374"
+   },
+   {
+    "label": "PlantMaps — Yuma, Arizona climate data and hardiness zone (read through search results)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/arizona/yuma/climate-data"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the datasheet marks them grid-only, with station validation pending, and the grid cell sits at an elevation of 38 m against the town’s published 78 m. Station figures are NOAA 1991–2020 normals from Yuma MCAS and the Yuma Quartermaster Depot; the depot normals rest on only 14–21 years of data. Sunshine is not measured in the grid, and the sunshine figures quoted come from Guinness and a commercial weather site, with no stated period for Guinness. The mesa-versus-river-bottom contrast is inferred from two stations and terrain. Hazard levels, scores, soil pH, organic matter and water holding are editorial estimates.",
   "climateChange": {
-   "outlook2050": "Higher extreme heat (48°C+ possible); Colorado River flows reduced, threatening irrigation; cooling demand rising.",
-   "outlook2100": "Water scarcity is the defining issue — climate itself remains viable but agriculture depends on imported water that is becoming more contested.",
+   "outlook2050": "Climate projections for Yuma are not in the atlas. EPA expects a warming Arizona to see more heat waves, longer dry spells and less water in the Colorado River, while irrigated farms, which use two-thirds of the state’s water, would need more of it as evaporation rises.",
+   "outlook2100": "EPA expects warmer, drier conditions to make droughts more severe and to extend the Sonoran Desert to higher elevations. The Southwest’s megadrought that began in 2000 is already the driest multi-decade period since at least 800 CE, and climate models project drier conditions through the end of the century.",
    "keyShifts": [
     {
-     "variable": "Summer heat extremes",
-     "direction": "up"
+     "variable": "Heat waves",
+     "direction": "up",
+     "note": "EPA: Arizona has warmed by about 1.1 °C in the last century, and heat waves are becoming more common across the Southwest."
     },
     {
      "variable": "Colorado River flow",
-     "direction": "down"
+     "direction": "down",
+     "note": "EPA expects warming to decrease the river’s flow; the megadrought since 2000 has already brought a declared shortage at Lake Mead."
     },
     {
-     "variable": "Winter mildness",
-     "direction": "up"
+     "variable": "Irrigation demand",
+     "direction": "up",
+     "note": "EPA notes that faster evaporation means irrigated farmland would need more water just as less is likely to be available."
     },
     {
-     "variable": "Monsoon intensity",
-     "direction": "mixed"
+     "variable": "Wildfire in Arizona",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of wildfires, a risk here in river-bottom salt cedar."
+    },
+    {
+     "variable": "Local grid trend",
+     "direction": "mixed",
+     "note": "Against 1991–2020, the 1996–2025 grid shows summer highs about 0.1 °C warmer and about 4.5% less annual precipitation, too small to read as a local trend."
     }
    ],
-   "resilienceNote": "Sunshine and mild winters are robust; water supply is the vulnerability."
-  }
+   "resilienceNote": "In the editor’s reading, the mild, dry winters that make the farm season are robust; the weak point is water. Every field depends on Colorado River allocations, though Wikipedia notes that shortages should fall primarily on Central Arizona Project users because of their lower priority."
+  },
+  "deepSections": [
+   {
+    "id": "mesa-and-river-bottom",
+    "title": "Airfield and river: two Yuma stations",
+    "paragraphs": [
+     "NOAA publishes two sets of 1991–2020 normals for Yuma. Yuma MCAS, at the joint military and civil airfield about 8 km south of downtown, at an elevation of 65 m, averages a July high of 41.5 °C, a June–August low of 26.8 °C and about 118 days a year at 38 °C or more. A freeze there is a rarity, with about an 8% chance of one in any year.",
+     "The Yuma Quartermaster Depot station, near the river at an elevation of 49 m, is hotter by day and cooler by night. Its summer highs average 42.3 °C and about 133 days reach 38 °C, yet summer nights run about 3.4 °C cooler than on the mesa and winter nights about 1.8 °C cooler, with about 3.5 freezing nights a year and a 57% chance of at least one.",
+     "The depot normals rest on only 14–21 years of data, against 18–27 at the air station, so the gap is indicative rather than settled. In the editor’s reading it fits cold air settling on the valley floor near the river on calm, clear nights, but no study of it was found, and the lowest temperature on record, about −6 °C in January 2007, was in the Yuma Mesa area. The 1 km grid used in this atlas is closer to the depot for afternoon highs and winter nights, and closer to the airfield for frost."
+    ]
+   },
+   {
+    "id": "river-that-makes-the-oasis",
+    "title": "The river that makes the oasis",
+    "paragraphs": [
+     "The modern valley is a federal creation. In 1904 the Secretary of the Interior authorised the Yuma Project, and between 1905 and 1909 the Reclamation Service built the Laguna Diversion Dam, the first dam on the Colorado, which ended boat travel upriver. The project was designed to irrigate more than 27,500 ha through about 85 km of main canals and 351 km of laterals; Imperial Dam replaced Laguna as its source between 1941 and 1948.",
+     "That water now supports a county that ranked first in Arizona and third in the nation for vegetable sales in 2017, and Wikipedia cites a figure of some 40,000 Mexican workers crossing the border each day of the November–March season to work in the fields. It also binds Yuma to the fate of the whole river.",
+     "Since 2000 the Southwest has been in a megadrought, the driest multi-decade period since at least 800 CE, and Lake Mead has gone into declared shortage. Under the interim guidelines signed in 2007, which run through 2026, cuts deepen as the lake falls, and shortages should fall primarily on Central Arizona Project users because of their lower priority. EPA adds that irrigated farms use two-thirds of Arizona’s water and would need more as evaporation rises."
+    ]
+   },
+   {
+    "id": "counting-the-sunshine",
+    "title": "Counting the sunshine",
+    "paragraphs": [
+     "Yuma’s sunshine is its brand, and the claims deserve their sources. Guinness World Records lists Yuma under “most sunshine”, at an annual average of 91% of possible sunshine hours, about 4,055 of 4,456; the entry, read here only through search results, gives no period. Wikipedia’s climate table gives 90% of possible sunshine for the year, attributing its sunshine rows to 1981–2010 and to a commercial weather site rather than to NOAA.",
+     "Two cautions apply. Wikipedia notes that the sunshine recorders used in the United States tended to give higher estimates than the traditional Campbell–Stokes recorder used in much of the world, which complicates any global ranking, and the 1 km grid behind this atlas does not measure sunshine at all. What the grid does show is the dryness that clear skies imply: about 65 mm of precipitation a year, about 0.4 mm in June, and a longest dry spell of about 170 days in a typical year."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "A four-range rain shadow, a clear desert atmosphere, and Colorado River irrigation together make a Sunbelt agricultural district with almost no cloudy days. Winter sun at this latitude, through dry air, is more effective than April light at many higher latitudes. Summer afternoons routinely climb past 40 °C; nights in January still stay well above a hard freeze on the valley floor. Sunshine is the brand. Water is the argument. Without the river there is no city, only creosote and sand. The canals turn a hyperarid Sonoran corner into winter lettuce country; they do not cancel the heat.",
-  "feel": "Yuma feels like the sun's own address. It is among the sunniest places on earth, cloudless on most days of the year, and the dry desert air turns winter into one long, golden afternoon — warm enough for shirtsleeves while the rest of the country shivers. The Colorado River, tamed by dams and canals, spreads a carpet of lettuce fields across the desert floor. Then summer arrives, the furnace door opens, and the town shelters indoors until October.",
-  "seasons": {
-   "winter": "The reward season — afternoons near 22°C, nights around 7°C, and sunshine on almost every day. Lettuce, broccoli and spinach fill the green fields that supply most of America's winter salad greens, snowbirds fill the RV parks, and the light is soft and golden. A rare Pacific storm may bring a day of rain; frost is almost unknown.",
-   "spring": "Warm, then fierce — afternoons climbing from about 27°C in March to 36°C by late May, with no rain to speak of, and the last of the winter visitors heading north by April. Desert wildflowers bloom briefly after wet winters, and the lettuce harvest wraps up as the heat arrives.",
-   "summer": "A furnace — afternoons near 42°C and often hotter, nights that barely fall below 27°C, and sun that bakes the asphalt soft. Most activity shifts to early morning and after dark. In late summer the monsoon can push in humid air, dust storms and the occasional violent thunderstorm, but rain stays rare — Yuma averages only a few millimetres in these months.",
-   "autumn": "A slow release — September is still scorching, with afternoons near 40°C and the odd monsoon storm, but by November afternoons have eased to about 26°C, the nights are cool, and the winter visitors and the vegetable crews return."
-  },
+  "why": "The Colorado River narrows between two granite outcrops here, just below its meeting with the Gila, and that crossing made Yuma. For the Quechan and Cocopah it was home ground; for Spain, Mexico and the United States it was the gate to California. The same setting explains the climate: a low valley at an elevation of 78 m in the rain shadow of the Peninsular Ranges, nearly rainless and fiercely hot in summer, made fertile only by water carried down from distant mountains. The crossing’s history of ferries, forts, dams and canals is a history of who controls that passage and that water.",
   "history": [
-   "In 1899 a young woman named Pearl Hart and a partner held up a stagecoach in the Arizona desert, one of the last stagecoach robberies in the West. They got lost making their getaway and were caught within days. Pearl, who claimed she had robbed the coach to pay for her sick mother's care, became a newspaper sensation and was sent to the Yuma Territorial Prison, the most feared penitentiary in the territory. Built in 1876 on a bluff over the Colorado River by the convicts themselves, it was a place of stone cells, iron bars and summer heat that inmates called the hellhole of Arizona. Pearl was released early, in December 1902. When the prison closed in 1909, the building became the town's high school, and Yuma's teams have been called the Criminals ever since.",
-   "The Quechan and Cocopah peoples farmed the floodplain of the Colorado for centuries, planting corn, beans and squash in the silt left by the river's floods. The narrow crossing where the Colorado and Gila rivers met was the only good ford for hundreds of kilometres, and whoever held it controlled the route between Mexico and California. In 1781 the Quechan rose against the Spanish missions built at the crossing, killing the priests and soldiers, including the famous missionary explorer Francisco Garcés, and closing the overland road to California for decades. In the gold rush of 1849, thousands of forty-niners poured through the crossing, and the army built Fort Yuma to protect them.",
-   "Steamboats came up the Colorado from the Gulf of California, carrying supplies to the mines and forts of the territory, and in 1877 the Southern Pacific railroad bridged the river at Yuma. The Bureau of Reclamation dammed and channelled the river in the early twentieth century, turning the desert valley into some of the most productive farmland in America; today Yuma grows most of the leafy greens Americans eat in winter. The town's dry, sunny air also made it a centre for military testing and aviation, and the Marine Corps flies its jets from an air station on the edge of town."
+   "The crossing drew people long before the city. Yuman-speaking peoples, among them the Quechan (Kwatsáan) and Cocopah (Xawiƚƚ Kwñchawaay), lived along the lower river; Hernando de Alarcón reached the area in 1540, and Juan Bautista de Anza crossed in 1774 on the route from Sonora to Alta California. After the gold rush made it the gateway to California, the Army held Fort Yuma on the California bank, while Colorado City and Arizona City grew on the Arizona side. The Great Flood of 1862 wrecked the riverside settlements, Arizona City absorbed Colorado City, and the town took the name Yuma in 1873.",
+   "Steamboats came up from the Gulf of California, and from 1864 the Army’s Quartermaster Depot stored supplies here for posts across the Southwest. The Southern Pacific bridged the river in 1877, and the depot closed after the railroad reached Tucson in 1880. In 1903 President Theodore Roosevelt turned the Fort Yuma Indian Reservation over to the Reclamation Service for the Yuma Project. Yuma County is now credited with about 90% of the leafy vegetables grown in the United States from November to March.",
+   "The Quechan tribe’s main office is in Winterhaven, across the river, and descendants of the area’s first peoples live on the Quechan and Cocopah reservations. Yuma had 95,548 people in 2020, 60.9% of them Hispanic or Latino. Marine Corps Air Station Yuma and the Army’s Yuma Proving Ground were among the largest employers in 2018, and between 70,000 and more than 85,000 out-of-state visitors spend the winter."
   ],
   "deepTitle": "Crossing and prison",
   "deep": [
-   "The Yuma Crossing was so valuable that it attracted some of the West's most notorious characters. In 1850 a former Texas Ranger and scalp hunter named John Glanton seized the ferry that the Quechan had been operating and began robbing travellers. The Quechan attacked and killed Glanton and most of his gang. The episode later inspired Cormac McCarthy's novel Blood Meridian.",
-   "The Yuma Territorial Prison housed more than three thousand prisoners in its thirty-three years. Despite its terrible reputation, it was in some ways advanced for its time — it had electricity, a library, and a hospital — and some locals grumbled that it was a country club on the Colorado. Elmore Leonard's story 3:10 to Yuma, about a rancher escorting an outlaw to the train that will take him to the prison, became two famous westerns. The old prison is now a state historic park.",
-   "Francisco Garcés, the Franciscan who died in the 1781 uprising, was one of the great explorers of the Southwest. He crossed the Mojave Desert, reached the Grand Canyon and visited the Hopi mesas, often travelling alone with Native guides. The two missions at the crossing had been built with little regard for the Quechan's fields and leaders, and their destruction cut California off from overland contact with Mexico for the rest of the Spanish era.",
-   "Yuma's winter vegetable industry depends on Colorado River water, delivered through a network of canals, and on thousands of farmworkers, many of whom cross the border from Mexico each day before dawn to cut lettuce in the fields. As the river shrinks under drought and over-allocation, the question of how much water Yuma's farms will keep is one of the most important in the West."
+   "Spain’s attempt to hold the crossing ended in violence. Anza promised the Quechan leader Palma a mission, and Palma travelled to Mexico City, where he was baptised in 1777. When Spanish settlement came, the first livestock sent in 1780 trampled Quechan crops in a year of severe drought. From 17 to 19 July 1781 the Quechan rose, killing four priests and thirty soldiers and attacking the settlements of San Pedro y San Pablo de Bicuñer and Purísima Concepción. The following year the Spanish retaliated with military action against the tribe.",
+   "Among the dead was Francisco Garcés, the Franciscan who had explored the Sonoran, Colorado and Mojave deserts and followed the Colorado from the Gulf toward the Grand Canyon, recording the Quechan, Mojave, Hopi and Havasupai peoples he met. The eastern part of his route across the Mojave Desert is known today as the Mojave Road.",
+   "The gold rush brought a darker trade. The scalp hunter John Joel Glanton and his gang became partners in a ferry at the crossing; rival operators accused them of killing passengers returning from the goldfields, and other accounts say they destroyed a boat and killed Quechans running a competing ferry. Glanton died on 23 April 1850, conflict between the Quechan and the ferrymen fed the Yuma War of 1850–1853, and Cormac McCarthy fictionalised the gang in Blood Meridian (1985).",
+   "The Yuma Territorial Prison took its first inmate on 1 July 1876, and its last prisoners left for Florence in 1909. In 33 years it held 3,069 prisoners, 29 of them women, for crimes from murder to polygamy, and the inmates themselves kept building it; Pearl Hart, jailed for one of the last recorded stagecoach robberies, was photographed there in 1899. Yuma Union High School then used the cellblocks from 1910 to 1914, and the films 3:10 to Yuma (1957 and 2007) kept the prison’s name alive."
   ]
  },
  "hero": {
-  "file": "Algodones Dunes kz02.jpg",
-  "alt": "Algodones Dunes sand sea on the Sonoran edge near Yuma"
+  "file": "NRCSAZ02027 - Arizona (337)(NRCS Photo Gallery).jpg",
+  "alt": "Leaf lettuce harvested by machine in a field at Yuma, Arizona (USDA NRCS photo, 2011)"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryShort",
+    "claim": "Winter afternoons near 22 °C, summer near 42 °C, about 65 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal winter meanHighC 22, summer meanHighC 41.9; annual precipMm 65.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter nights near 7 °C, about 25 mm Dec–Feb; summer nights near 25 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanLowC 7.2 precipMm 24.6; summer meanLowC 25.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March 27 °C to May 36 °C highs, nights 11–18 °C, 9 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC 27.4 31 35.7; lowC 11 13.8 17.7; spring precipMm 9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September near 40 °C and wettest month about 10 mm; November 26 °C/11 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "September highC 39.5 precipMm 10.4; November highC 26.3 lowC 10.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Longest dry spell about 170 days; summer rain about 10 mm; frost under one night",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 170.4; summer precipMm 10.4; frostDays 0.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "risks.extremeCold.note",
+    "claim": "Coldest night of an average year about 1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC 0.8 (grid cell)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons near 43 °C on the grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC July 42.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BWh: hot desert",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 65.3; coldestMonthLowC 6.6; warmestMonthHighC 42.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Wikipedia also classes Yuma BWh",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma,_Arizona",
+    "quote": "Yuma features a hot desert climate (Köppen climate classification BWh)",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Grid change: summer highs +0.1 °C, precipitation −4.5%",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.1, annualPrecipDeltaPct -4.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Tucson 728 m, ~125 mm summer rain, ~14 frost nights; Borrego 180 m, 146 mm, 2.5 °C cooler summer; Palm Springs 146 m, 148 mm mostly winter",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "tucson summer precipMm 124.6 frostDays 13.6; borrego summer meanHighC 39.4 annual 145.6; palm springs annual 147.6 winter 94.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "risks.extremeHeat.note",
+    "claim": "MCAS 1991–2020: about 118 days ≥38 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00003145.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH100 118.2 (years 25)",
+    "via": "page"
+   },
+   {
+    "field": "risks.extremeHeat.note",
+    "claim": "MCAS July normal high 41.5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00003145.csv",
+    "quote": "month 07 MLY-TMAX-NORMAL 106.7 °F",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "MCAS elevation 65 m, JJA low 26.8 °C, 8% chance of a freeze",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00003145.csv",
+    "quote": "ELEVATION 64.9; JJA-TMIN-NORMAL 80.2; ANN-TMIN-PRBOCC-LSTH032 8.3",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Depot 49 m; JJA high 42.3 °C; 133 days ≥38 °C; 3.5 freezing nights; 57% chance; summer nights 3.4 °C and winter 1.8 °C cooler than MCAS",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00029656.csv",
+    "quote": "ELEVATION 48.8; JJA-TMAX-NORMAL 108.1; GRTH100 133.0; LSTH032 3.5; PRBOCC 57.0; JJA-TMIN 74.1; DJF-TMIN 45.1",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Published town elevation 256 ft (78 m), GNIS",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma,_Arizona",
+    "quote": "Elevation 256 ft (78 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Yuma]",
+    "claim": "95,548 (2020), 60.9% Hispanic or Latino",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma,_Arizona",
+    "quote": "Hispanic or Latino (of any race) 58,220 60.9%; population was 95,548 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 90% of US leafy vegetables November–March",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma,_Arizona",
+    "quote": "Yuma County provides 90% of all leafy vegetables grown from November to March in the United States",
+    "via": "page"
+   },
+   {
+    "field": "risks.extremeHeat.note",
+    "claim": "Record 51 °C in 1995",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma,_Arizona",
+    "quote": "In 1995, Yuma recorded its all-time high temperature of 124 °F (51 °C)",
+    "via": "page"
+   },
+   {
+    "field": "risks.extremeCold.note",
+    "claim": "January 2007 −6 °C for about two hours, 75–95% lemon crop and trees lost",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma,_Arizona",
+    "quote": "fell to 21 °F (−6 °C) for approximately two hours … a 75% to 95% loss of crop and trees",
+    "via": "page"
+   },
+   {
+    "field": "risks.flood.note",
+    "claim": "Nora 1997: 91 mm at MCAS; power cut to 12,000 customers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma,_Arizona",
+    "quote": "cut power to 12,000 customers in Yuma, and dropped 3.59 inches (91 mm) of rain at Marine Corps Air Station Yuma",
+    "via": "page"
+   },
+   {
+    "field": "risks.flood.note",
+    "claim": "Great Flood of 1862 destroyed riverside towns",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma,_Arizona",
+    "quote": "Colorado City and Jaeger City were almost completely destroyed by the Great Flood of 1862",
+    "via": "page"
+   },
+   {
+    "field": "risks.coastal.note",
+    "claim": "About 100 km from the Gulf of California",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma,_Arizona",
+    "quote": "approximately 60 miles (100 km) from the Gulf of California",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Gulf surges: maritime tropical air from the Gulf with the summer monsoon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma,_Arizona",
+    "quote": "a maritime tropical air mass from the Gulf of California is drawn northward, usually in connection with the summer monsoon",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Alarcón 1540; Anza 1774",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma,_Arizona",
+    "quote": "In 1540, Spanish colonial expeditions under Hernando de Alarcón … Juan Bautista de Anza (1774)",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Arizona City absorbed Colorado City; renamed Yuma 1873",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma,_Arizona",
+    "quote": "Colorado City became part of Arizona City, later on taking the name Yuma in 1873",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Southern Pacific bridged the river in 1877",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma,_Arizona",
+    "quote": "The Southern Pacific Railroad bridged the river in 1877",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "MCAS Yuma and Yuma Proving Ground among top employers in 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma,_Arizona",
+    "quote": "top employers in the Yuma Metropolitan Statistical Area in 2018 … Marine Corps Air Station Yuma … U.S. Army Yuma Proving Ground",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "70,000 to over 85,000 out-of-state winter visitors",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma,_Arizona",
+    "quote": "Anywhere from 70,000 to over 85,000 out-of-state visitors make Yuma their winter residence",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Silver Spur Rodeo every February, opened by a parade; visitors’ bureau runs the welcome centre",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma,_Arizona",
+    "quote": "Every February … the Yuma Jaycees Silver Spur Rodeo. A parade opens the events",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Wikipedia table: 90% possible sunshine, 1981–2010, Weather Atlas; US recorders read higher than Campbell–Stokes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma,_Arizona",
+    "quote": "Climate data for Yuma … sunshine 1981–2010 … Percentage possible sunshine … 90; Source 2: Weather Atlas",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Guinness “most sunshine”: 91% of possible hours, 4,055 of 4,456; no averaging period given",
+    "verdict": "supported",
+    "sourceUrl": "https://www.guinnessworldrecords.com/world-records/66545-most-sunshine",
+    "quote": "91 per cent of the possible hours of sunshine (a mean of 4,055 hours out of 4,456 possible hours",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Peninsular Ranges block most Pacific air and rain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Colorado_Desert",
+    "quote": "Peninsular Ranges … block most eastern Pacific coastal air and rains, producing an arid climate",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Laguna Dam 1905–1909, first dam on the Colorado, ended boat travel upriver; Yuma Project authorised 1904",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Laguna_Dam",
+    "quote": "Constructed between 1905 and 1909, the dam was the first dam built on the Colorado River and subsequently ended boat travel",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Over 68,000 acres, 53-mile canals, 218 miles of laterals; Imperial Dam replaced Laguna 1941–1948; Hoover Dam curtailed flooding",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma_Project",
+    "quote": "irrigate over 68,000 acres … 53-mile (85 km) system of canals, 218 miles (351 km) of lateral canals",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1903 Roosevelt turned the Fort Yuma reservation over to Reclamation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma_Project",
+    "quote": "in 1903, U.S. President Theodore Roosevelt turned the entire Fort Yuma Indian Reservation over to the Bureau of Reclamation",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "2017 vegetables first in state, third in nation; 40,000 workers cross daily Nov–Mar",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma_County,_Arizona",
+    "quote": "ranking first in the state and third in the entire country … some 40,000 Mexican workers cross the border daily",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Jojoba a valuable native crop",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma_County,_Arizona",
+    "quote": "Jojoba (Simmondsia chinensis) is a valuable native crop here",
+    "via": "page"
+   },
+   {
+    "field": "risks.drought.note",
+    "claim": "Megadrought since 2000, driest since at least 800 CE; Lake Mead shortage; drier through century",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Southwestern_North_American_megadrought",
+    "quote": "the driest multi-decade period the region has seen since at least 800 CE … declaration of a water shortage at Lake Mead",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "2007 interim guidelines; shortages fall mainly on CAP users",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Colorado_River_Compact",
+    "quote": "Because of its lower priority, shortages should fall primarily upon the users of the Central Arizona Project",
+    "via": "page"
+   },
+   {
+    "field": "risks.storm.note",
+    "claim": "Nora winds 80–95 km/h in Yuma and Pima counties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Nora_(1997)",
+    "quote": "tropical storm force winds of between 50–60 mph (80–95 km/h) to be reported in Yuma and Pima counties",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Quechan self-name Kwatsáan; main office in Winterhaven",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Quechan",
+    "quote": "The Quechan (Quechan: Kwatsáan … The federally recognized Quechan tribe’s main office is located in Winterhaven, California",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Palma baptised 1777; 1780 livestock trampled crops in drought; revolt 17–19 July 1781, four priests and thirty soldiers; retaliation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Quechan",
+    "quote": "the tribe rebelled from July 17–19, 1781 and killed four priests and thirty soldiers",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Yuma War 1850–1853 after conflict with Jaeger’s Ferry and the Glanton Gang",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Quechan",
+    "quote": "engaged in the Yuma War from 1850 to 1853 in response to a conflict between the Quechan and Jaeger's Ferry and the Glanton Gang",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Cocopah self-designation Xawiƚƚ Kwñchawaay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cocopah",
+    "quote": "The Cocopah (Cocopah: Xawiƚƚ Kwñchawaay) are Native Americans",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Yuma Crossing]",
+    "claim": "Granite outcrops narrow the river; Anza from 1774; Ocean-to-Ocean Bridge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma_Crossing",
+    "quote": "the Ocean-to-Ocean Bridge, which linked the East coast and the West coast in one land route",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Prison opened 1 July 1876; 3,069 prisoners incl. 29 women; inmate labour; Florence 1909; high school 1910–1914; films 1957, 2007; state historic park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma_Territorial_Prison",
+    "quote": "For the next 33 years 3,069 prisoners, including 29 women, served sentences there for various crimes ranging from murder to polygamy",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Quartermaster Depot]",
+    "claim": "Depot established 1864, river boats and mule wagons; closed when railroad reached Tucson 1880",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma_Quartermaster_Depot",
+    "quote": "The depot was established by the U.S. Army in 1864 to store and distribute supplies to frontier army posts",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Garcés explored Sonoran, Colorado, Mojave deserts, Colorado to the Grand Canyon; Mojave Road",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_Garc%C3%A9s",
+    "quote": "The eastern part of the route Garcés took from the Colorado River across the Mojave Desert is known … as the Mojave Road",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Glanton ferry, killings alleged, died 23 April 1850, Blood Meridian 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Glanton_gang",
+    "quote": "the Glanton organization became partners in a ferry at the Yuma Crossing of the Colorado River",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Pearl Hart at the prison in 1899; one of the last stagecoach robberies",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pearl_Hart",
+    "quote": "She committed one of the last recorded stagecoach robberies in the United States",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Imperial NWR]",
+    "claim": "30 miles (50 km) of the lower Colorado, last un-channeled section",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Imperial_National_Wildlife_Refuge",
+    "quote": "protects wildlife habitat along 30 miles (50 km) of the lower Colorado River … including the last un-channeled section",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Kofa]",
+    "claim": "1939 for bighorn; 2,693 km²; northeast of Yuma; 547,719 acres wilderness",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kofa_National_Wildlife_Refuge",
+    "quote": "northeast of Yuma … established in 1939 to protect desert bighorn sheep, encompasses over 665,400 acres (2,693 km2)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Algodones Dunes]",
+    "claim": "45 miles (72 km) long; BLM Imperial Sand Dunes Recreation Area; south-eastern end near Los Algodones",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Algodones_Dunes",
+    "quote": "the southeastern end is located … near Los Algodones in Mexico",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Joint-use airport 5.6 km south of the CBD; American Eagle to DFW and Phoenix",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma_International_Airport",
+    "quote": "The airfield is located 3.5 miles (3.0 nmi; 5.6 km) south of the central business district of Yuma",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Sunset Limited and Texas Eagle thrice weekly each way",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yuma_station",
+    "quote": "Passenger rail service is provided thrice-weekly in each direction by the Sunset Limited and the Texas Eagle",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[San Luis]",
+    "claim": "35,257 (2020); established 1930 with border-crossing station",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis,_Arizona",
+    "quote": "The city was established in 1930 with the opening of a border-crossing station",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Somerton]",
+    "claim": "14,197 (2020), 97.0% Hispanic or Latino",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Somerton,_Arizona",
+    "quote": "As of the 2020 census, Somerton had a population of 14,197",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Winterhaven]",
+    "claim": "390 (2020), partly in Fort Yuma Indian Reservation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Winterhaven,_California",
+    "quote": "The population was 390 at the 2020 census … the town is partly in the Fort Yuma Indian Reservation",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Wellton]",
+    "claim": "2,375 (2020), named for railroad wells, median age 62.8",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wellton,_Arizona",
+    "quote": "The town was named after the wells providing water for the railroad",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Los Algodones]",
+    "claim": "5,474 (2010), Molar City, about 600 dentists",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Los_Algodones",
+    "quote": "It reported a population of 5,474 in the 2010 Mexican census",
+    "via": "page"
+   },
+   {
+    "field": "risks.wildfire.note",
+    "claim": "Refuge Fire May 2024, about 1,041 acres, human caused, salt cedar; smoke very limited but for weeks",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/press-release/2024-05/refuge-fire-update-0",
+    "quote": "Size: Approximately 1041 Acres Cause: Human Caused … Vegetation: Salt Cedar and Riparian vegetation",
+    "via": "page"
+   },
+   {
+    "field": "risks.wildfire.note",
+    "claim": "Bermuda Fire February 2019, 1,300 acres near Mittry Lake",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/press-release/multi-agency-efforts-successfully-contain-wildfire-near-yuma",
+    "quote": "The Bermuda Fire, which began approximately 3 a.m. on February 16, burned 1,300 acres northeast of Yuma near Mittry Lake",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "EPA: Arizona warmed about 2 °F; heat waves more common; Colorado River flow likely to decrease; irrigated farms two-thirds of water; deserts to higher elevations",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+    "quote": "The state has warmed about two degrees (F) in the last century",
+    "via": "page"
+   },
+   {
+    "field": "risks.wildfire.note",
+    "claim": "EPA: higher temperatures and drought increase wildfire",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+    "quote": "Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA map shades Yuma zone 10a",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png",
+    "quote": "Average Annual Extreme Minimum Temperature … 10a … -1.1 to 1.7 (Yuma area shaded the 10a orange)",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Second source: Yuma in zone 10a",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/arizona/yuma/climate-data",
+    "quote": "Yuma is located in USDA Plant Hardiness Zone 10a",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Holtville series dominantly moderately alkaline, calcareous, clayey over loamy",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HOLTVILLE.html",
+    "quote": "Clayey over loamy, smectitic over mixed, superactive, calcareous, hyperthermic Typic Torrifluvents",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Two growing seasons; high soil salinity; saline irrigation water",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.arizona.edu/publication/planting-and-harvesting-calendar-gardeners-yuma-county",
+    "quote": "There are two distinct growing seasons in Yuma … high soil salinity",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Bard Valley growers produce more than 60% of US Medjools",
+    "verdict": "supported",
+    "sourceUrl": "https://www.farmprogress.com/orchard-crops/growing-fruit-kings-low-desert",
+    "quote": "produces more than 60 percent of Medjools grown in the U.S.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.smoke.note",
+    "claim": "Yuma PM10 nonattainment area designated 1991",
+    "verdict": "supported",
+    "sourceUrl": "https://azdeq.gov/node/4374",
+    "quote": "designation date November 6, 1991 … Yuma NAA was designated nonattainment",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file: harvesting leaf lettuce, Yuma, Az., USDA NRCS, public domain, taken 4 October 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NRCSAZ02027_-_Arizona_(337)(NRCS_Photo_Gallery).jpg",
+    "quote": "Harvesting leaf lettuce by with modern farm equipment. Yuma, Az.",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "the city spreads from the river bottom south onto the Yuma Mesa.",
+    "now": "the city spreads south from the river bottom onto higher ground, where the airfield station stands at an elevation of 65 m against 49 m at the riverside depot station.",
+    "why": "No source opened describes a “Yuma Mesa” terrace under the city; the NOAA station elevations support only higher ground south of the river."
+   },
+   {
+    "field": "place.drivers",
+    "was": "rain-shadow, monsoon-lift, cold-air-drainage",
+    "now": "rain-shadow, monsoon-lift",
+    "why": "cold-air-drainage rests only on an editor’s inference from two short station records; no source describes drainage flows at Yuma."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "On a January afternoon the lettuce fields south of town run green to the foot of bare desert mountains, and the air is near 22 °C.",
+    "now": "On a January afternoon the lettuce harvest is in full swing and the air is near 22 °C.",
+    "why": "The scenic detail (fields south of town running to the foot of mountains) has no source; the November–March leafy-green season is sourced."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "share a city that lives by the river",
+    "now": "share a valley that lives by the river",
+    "why": "The Quechan reservation lies across the river in California and the Cocopah near Somerton, not within the city."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "and in summer the humid “Gulf surges” from the Gulf of California bring brief storms rather than relief.",
+    "now": "and the humid “Gulf surges” drawn north from the Gulf of California with the summer monsoon bring moisture but only about 10 mm of rain across June to August on the grid.",
+    "why": "“Brief storms rather than relief” is unsourced; Wikipedia describes the surges as maritime tropical air, and the datasheet gives the summer rain."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "with more freezing nights and cooler summer nights on the river bottom than on the mesa, but that pattern is inferred from short records and terrain, not mapped.",
+    "now": "with more freezing nights and cooler summer nights at the riverside depot than at the airfield on higher ground, but that pattern is inferred from short records and terrain, not mapped.",
+    "why": "The “mesa” framing is unsourced; the stations are the riverside depot and the airfield."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Very deep, stratified Colorado River alluvium on the valley floor, from fine-silty (Glenbar series) to loamy (Holtville and Indio series)",
+    "now": "Stratified Colorado River alluvium on the valley floor; the Holtville series of the lower Colorado basin is clayey over loamy and calcareous throughout",
+    "why": "The Holtville official series description classes it clayey over loamy, not loamy; the Glenbar and Indio descriptions were not read."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Soil series descriptions read through search results call Holtville and Indio very deep soils formed in mixed alluvium; parts of the Yuma Valley bottomland are poorly drained. The University of Arizona’s Yuma County garden calendar warns that soil and irrigation water are often saline. No published pH range was opened, so the alkaline range of 7.4–8.4, the organic matter and the water holding are an editor’s estimate; test before planting.",
+    "now": "(rewritten)",
+    "why": "Holtville pH wording added from the series description; “very deep”, the Glenbar and Indio series and poorly drained bottomland were not confirmed."
+   },
+   {
+    "field": "place.growability.growsWell[1]",
+    "was": "Medjool dates, grown in the Bard Valley and on the Yuma Mesa",
+    "now": "Medjool dates, grown in the Bard Valley on both banks of the river",
+    "why": "No source places date groves on the Yuma Mesa."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Bard Valley growers’ association … says it produces more than 60%",
+    "now": "Farm Progress reported in 2016 … produces more than 60%",
+    "why": "The figure was found in a 2016 Farm Progress article; attribution and date added."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": " describes two distinct growing seasons, warns that seeds germinating in hot weather need extra care, and notes that saline soil and irrigation water are common problems",
+    "now": " describes two distinct growing seasons and warns that high soil salinity is a challenge and irrigation water can be saline",
+    "why": "The seed-germination warning was not visible in any source read."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "Fires run through salt cedar and cattail along the river",
+    "now": "Fires run through salt cedar and other riverside vegetation",
+    "why": "Cattail is not named in either fire report; FWS names salt cedar and riparian vegetation."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "in 1997 the remnants of Hurricane Nora dropped 91 mm at the Marine Corps air station; dams now regulate the river, but monsoon downpours can still flood washes and streets.",
+    "now": "in 1997 Tropical Storm Nora, the remnant of Hurricane Nora, dropped 91 mm at the Marine Corps air station. Hoover Dam, authorised in 1928, has since curtailed flooding on the Colorado.",
+    "why": "Street and wash flooding from monsoon downpours is unsourced; the Hoover Dam statement is from the Yuma Project article."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Smouldering salt cedar from the 2024 Refuge Fire was expected to produce smoke for weeks; wind-blown dust is the larger air problem, and western Yuma County has been a PM10 nonattainment area since 1991.",
+    "now": "The Fish and Wildlife Service said smoke from the 2024 Refuge Fire was very limited but that smouldering fuels would produce some for weeks. Wind-blown dust is a standing problem: the Yuma area has been a designated PM10 nonattainment area since 1991, by Arizona DEQ.",
+    "why": "FWS called smoke production very limited; “larger problem” and “western Yuma County” were not in any source; PM10 designation date from ADEQ via search."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "; summer monsoon storms add dust and sudden wind.",
+    "now": ".",
+    "why": "No source read describes monsoon dust and wind at Yuma."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "flat river floodplain and the low Yuma Mesa terrace",
+    "now": "flat river floodplain and low terraces",
+    "why": "“Yuma Mesa terrace” was not confirmed."
+   },
+   {
+    "field": "place.settlementsWithinZone[Somerton].note",
+    "was": "about 16 km south-southwest of Yuma",
+    "now": "about 14 km west-southwest of Yuma",
+    "why": "check-bearings: coordinates give 14 km at 238°."
+   },
+   {
+    "field": "place.settlementsWithinZone[Los Algodones].note",
+    "was": "Mexican border town about 10 km west of Yuma, nicknamed “Molar City” for the hundreds of dentists serving American patients; 5,474 people at the 2010 Mexican census.",
+    "now": "Mexican border town south of Andrade, California, across the river west of Yuma; nicknamed “Molar City” for its hundreds of dentists serving visitors from the United States and Canada. It had 5,474 people at the 2010 Mexican census.",
+    "why": "check-bearings: “10 km west” disagrees with coordinates (16 km at 290°), and Wikipedia’s own text says about five miles; the distance is dropped. Wikipedia names US and Canadian patients."
+   },
+   {
+    "field": "place.thingsToDo[Yuma Crossing].note",
+    "was": "Where granite outcrops narrow the Colorado, the crossing used by Anza in 1774 and the gold-rush ferries; the old highway bridge once linked the coasts by a single land route.",
+    "now": "Where two granite outcrops narrow the Colorado, the crossing used by Anza’s expeditions from 1774 and by gold-rush travellers; the Ocean-to-Ocean Bridge later linked the East and West coasts in one land route.",
+    "why": "“Old highway bridge” and “ferries” wording not in the source; reworded to the Yuma Crossing article."
+   },
+   {
+    "field": "place.thingsToDo[Imperial NWR].note",
+    "was": "marsh",
+    "now": "wetlands",
+    "why": "The source says backwater lakes and wetlands."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "about 25 mm of rain from Pacific storms across December to February, most of the year’s total.",
+    "now": "about 25 mm of rain across December to February, the wettest season but under two-fifths of the year’s total.",
+    "why": "Sheet: winter 24.6 mm of 65.3 mm a year (38%), not most; “Pacific storms” unsourced."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "can bring dust, storms and a few millimetres of rain.",
+    "now": "can bring humid air and a few millimetres of rain.",
+    "why": "Dust and storms from Gulf surges are not in the sources read."
+   },
+   {
+    "field": "profile.deepSections[mesa-and-river-bottom].title",
+    "was": "Mesa and river bottom: two Yuma climates",
+    "now": "Airfield and river: two Yuma stations",
+    "why": "The mesa framing is unsourced; the two NOAA stations are an airfield and a riverside depot."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "on the mesa",
+    "now": "(removed)",
+    "why": "“On the mesa” unconfirmed."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "14–20 years … about 25 at the air station; grid tracks the depot more closely",
+    "now": "14–21 years … 18–27 at the air station; grid closer to the depot for highs and winter nights, to the airfield for frost",
+    "why": "NCEI years_ fields: depot 14–21, MCAS 18–27; grid frost 0.6 nights against 3.5 (depot) and 0.1 (MCAS)."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "Imperial Dam, a few kilometres upstream",
+    "now": "Imperial Dam",
+    "why": "The distance was not in any source read."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "His route across the Mojave Desert is followed today by the Mojave Road",
+    "now": "The eastern part of his route … is known today as the Mojave Road",
+    "why": "The Garcés article says only the eastern part."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.tricky[0]",
+    "claim": "Seeds sown in summer heat, which need extra care to germinate and survive",
+    "why": "The extension calendar was read only through search results, which did not show the seed-germination warning."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Yuma County grows almost all of Arizona’s dates",
+    "why": "The Yuma County article does not say this (it says date trees were planted in the 2010s), and a search found no source."
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Yuma County now grows almost all of Arizona’s dates",
+    "why": "Not in the Yuma County article or any source found."
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "the land route to California stayed closed into the nineteenth century",
+    "why": "Not in the Quechan or Garcés articles; replaced with the Quechan article’s statement on Spanish retaliation."
+   }
+  ]
  }
 }

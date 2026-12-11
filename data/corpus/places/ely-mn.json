@@ -10,22 +10,20 @@
   "name": "Ely (Boundary Waters)",
   "lat": 47.9038,
   "lon": -91.8668,
-  "elevationM": 443,
-  "reliefContext": "Edge of the Boundary Waters Canoe Area Wilderness; Canadian Shield bedrock with innumerable lakes.",
-  "biome": "Mixed boreal–northern hardwood forest",
+  "elevationM": 437,
+  "reliefContext": "Ely stands at an elevation of about 437 m on the Vermilion Iron Range, among glacier-scoured lakes on the Canadian Shield. North and east lies the Boundary Waters Canoe Area Wilderness, more than 1,100 lakes in depressions the ice sheets wore into tilted bedrock.",
+  "biome": "Laurentian Mixed Forest at the edge of the true boreal forest: red, white and jack pine, balsam fir, white and black spruce and white-cedar mixed with birch, aspen, ash and maple",
   "koppen": "Dfb",
   "archetypes": [
-   "lake-moderated",
    "subarctic-continental"
   ],
   "drivers": [
    "continentality",
-   "lake-effect",
    "polar-jet-exposure"
   ],
-  "summaryShort": "Arguably the coldest town in the Lower 48 most winters — regularly registering the US's lowest temperature outside the mountain West.",
-  "summaryImmersive": "Ely sits where the Canadian Shield reaches into Minnesota: thin soils over granite, thousands of glacier-carved lakes, and a boreal forest climate unlike anywhere else in the contiguous US. On radiative winter nights — still, clear, fresh snow cover — temperatures routinely bottom out near −40°C. Ely and the nearby Embarrass weather station frequently tie for the coldest temperature in the Lower 48. Summers are short but intense, with long daylight, active thunderstorms, and the long twilight characteristic of 48°N. This is the gateway to the Boundary Waters — a million-acre wilderness of lakes and boreal forest where paddling is the only practical travel.",
-  "whyDistinct": "Deep continental interior + boreal forest snow-covered surface + lack of significant terrain to mix the lower atmosphere + proximity to the polar jet's winter position = extreme winter cold. The innumerable lakes moderate summer somewhat but freeze solid from December to April.",
+  "summaryShort": "An old iron-mining town at the edge of the Boundary Waters, where the 1991–2020 station normals count about 57 nights a year at or below −18 °C.",
+  "summaryImmersive": "Ely grew around underground iron mines on the Vermilion Range, and when the last one closed in 1967 the town turned to the lakes beyond it: the Boundary Waters Canoe Area Wilderness, more than 1,100 lakes on glacier-scoured Canadian Shield, managed by the Forest Service, which keeps a ranger district office in town. Winter sets the terms. January afternoons average about −8 °C and nights about −20 °C, snow lies on the ground for close to half the year, and the town’s station has recorded −46 °C. Summer is short and green, with afternoons near 24 °C, cool nights, and lake ice usually gone by late April or May. Outfitters, a wolf centre, a bear centre and the cabins of the Root Beer Lady share the town with the buildings of the Pioneer Mine, and the 2026 fires a short way north showed what a dry summer can do to this forest.",
+  "whyDistinct": "Ely lies deep in the continent, far from any ocean, on low, rolling Shield country. In winter, outbreaks of arctic high pressure settle over the region, and in the editor’s reading the long, clear nights over snow-covered ground let heat escape to the sky with nothing to stir the air or block the cold from the north. The town’s own station shows the result: about 94 days a year with highs at or below 0 °C and 57 nights at or below −18 °C in its 1991–2020 normals. The coldest readings in the area come from stations at Embarrass, in the Embarrass River valley, and near Tower, south-west of town; the editor’s reading is that cold air settles more readily there than on Ely’s ground, but no study of the difference was found. The nearby lakes freeze for the winter, and none of the sources read credits them with moderating Ely’s climate.",
   "climate": {
    "tempHighC": [
     -7,
@@ -70,18 +68,18 @@
     25
    ],
    "snowCm": [
-    35,
-    30,
-    35,
-    18,
-    2,
+    35.1,
+    23.6,
+    21.3,
+    19.6,
+    0.8,
     0,
     0,
     0,
-    2,
-    12,
-    40,
-    42
+    0,
+    5.3,
+    24.9,
+    33.5
    ],
    "annualPrecipMm": 733,
    "frostFreeDays": 110,
@@ -91,75 +89,97 @@
    "diurnalWinterC": 11
   },
   "soil": {
-   "texture": "Sandy loam on glacial till; thin organics over granite",
+   "texture": "Thin, coarse-loamy to sandy soils from acid, cobbly glacial till over bedrock, with frequent outcrops",
    "drainage": "moderate",
    "phRange": [
-    5,
-    6.2
+    4.5,
+    6.0
    ],
-   "organicMatterPct": [
-    3,
-    8
-   ],
-   "waterHolding": "moderate"
+   "waterHolding": "low",
+   "notes": "The Minnesota DNR describes the Border Lakes country as scoured bedrock uplands or thin soils over bedrock, formed from acid, cobbly and gravelly glacial till, mostly coarse-loamy to coarse in texture. No published pH range for Ely was found; the 4.5–6.0 range is an editor’s estimate for acid till, and drainage and water holding are also editorial. Test before planting."
   },
   "growability": {
    "score": 38,
+   "hardinessZone": "3b",
    "growsWell": [
-    "Hardy apples (Honeycrisp heritage)",
-    "Potatoes",
-    "Berries",
-    "Cool-season greens"
+    "Very hardy apples such as Haralson, on standard rather than dwarfing rootstock",
+    "Blueberries and raspberries, which grow in cleared areas of the Boundary Waters",
+    "Cool-season vegetables and greens that tolerate frost at both ends of a short season",
+    "Crops started under hoophouses or row cover, which in the editor’s view are the practical way to stretch a short season"
    ],
    "tricky": [
-    "Warm-season crops",
-    "Peppers"
+    "Honeycrisp, which the University of Minnesota rates for zone 4, a zone warmer than Ely",
+    "Apples on dwarfing rootstocks, which North Dakota State calls not hardy in zone 3",
+    "Heat-loving crops such as tomatoes, peppers and squash in a season with only about 916 growing degree-days above 10 °C"
    ],
-   "homeGarden": "Season too short and cold for most commercial crops; home gardens thrive with season extension."
+   "orchard": "Choose very hardy apples such as Haralson, which North Dakota State calls hardy, productive and easy to grow, and graft them on standard rootstock; North Dakota State advises that dwarfing rootstocks are not hardy in zone 3. The town’s station normals put the median last spring freeze on 24 May and the first autumn freeze on 23 September, so late blossom and a short ripening season are the limits.",
+   "homeGarden": "The 2023 USDA map puts Ely in zone 3b, and the station’s 1991–2020 normals give a median of about 121 days between the last spring freeze and the first autumn freeze. Thin, acid, stony soil over bedrock means raised beds and added compost help, and in the editor’s view hoophouses or row cover can win back weeks at each end."
   },
   "risks": {
    "wildfire": {
-    "level": "elevated",
+    "level": "high",
     "trend": "worsening",
-    "note": "Pagami Creek 2011, Greenwood 2021."
+    "note": "Large fires burn close to town: Pagami Creek in 2011 (about 37,000 ha, its origin about 40 km east), Greenwood in 2021 (about 10,800 ha, 14 buildings destroyed, the whole wilderness closed), and in July 2026 the Bear Trap fire about 32 km north, with evacuations along the Echo Trail and Fernberg corridor."
    },
    "flood": {
     "level": "low",
-    "trend": "stable"
+    "trend": "worsening",
+    "note": "The town sits on rolling upland among lakes and no Ely flood event was found in the sources read; EPA reports rainfall on the four wettest days of the year up about 35% across the Midwest. Level is editorial."
    },
    "drought": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "In August 2021 the Minnesota DNR rated three northern watersheds in exceptional drought, a category not used since the scale was created in 2000, and drought was blamed for worsening the Greenwood Fire."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The generated record averages about one day above 35 °C a decade and almost no nights above 20 °C; the town station’s highest reading since 1998 is 37 °C."
    },
    "extremeCold": {
     "level": "very-high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The Ely station’s 1991–2020 normals give about 57 nights a year at or below −18 °C, and it reached −46 °C on 13 February 2021; the coldest night of an average year in the generated record is about −36 °C."
    },
    "smoke": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Smoke from Minnesota and Canadian fires kept an air-quality alert over much of northern Minnesota through July 2026, and Pagami Creek smoke in 2011 reached as far as Chicago."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The derecho of 4 July 1999 drove straight-line winds above 145 km/h through the Boundary Waters, flattening trees over about 150,000 ha of the wilderness; one person was killed and 60 were injured."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Low, rolling bedrock country with thin soils; no landslide hazard was found in the sources read, so the level is editorial."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland on the Canadian Shield, far from any sea coast; inland lakes are not treated as coastal exposure here."
    }
   },
   "nearbyContrasts": [
    {
-    "label": "Embarrass, MN (37 km SW)",
-    "note": "Frequently records slightly colder lows due to being in a more enclosed basin."
+    "label": "Embarrass, MN",
+    "note": "About 37 km southwest of Ely. Its station’s 1991–2020 normals give an annual mean about 0.8 °C colder than Ely’s, about 67 nights a year at or below −18 °C against 57, and a median freeze-free season of about 83 days against 121."
+   },
+   {
+    "label": "Tower, MN",
+    "note": "About 33 km west-southwest, on Lake Vermilion. A station near Tower set Minnesota’s record low of −51 °C on 2 February 1996, and the Tower 2S normals for 1991–2020 count about 65 nights a year at or below −18 °C."
+   },
+   {
+    "placeId": "international-falls-mn",
+    "label": "International Falls, MN",
+    "note": "About 138 km northwest on the Rainy River. The atlas record is a shade colder in midwinter, with January nights near −20 °C and the coldest night of an average year near −38 °C, against about −36 °C at Ely."
+   },
+   {
+    "placeId": "grand-marais-mn",
+    "label": "Grand Marais, MN",
+    "note": "About 116 km east on the Lake Superior shore, where the big lake does temper the climate: the atlas record gives January nights near −14 °C and about 146 frost-free days, against about −20 °C and 134 days at Ely."
    }
   ],
   "scores": {
@@ -172,112 +192,1160 @@
   },
   "relocationFit": [
    "wilderness-oriented",
-   "winter-sport enthusiasts",
-   "off-grid"
+   "cold-climate living",
+   "paddlers and guides",
+   "small-town retirement"
   ],
   "travelFit": [
    "Boundary Waters canoe trips",
-   "winter sled-dog training",
-   "aurora",
-   "wolf howls"
+   "wolf and bear centres",
+   "winter dogsledding",
+   "autumn colour drives",
+   "mining history"
   ],
-  "whoWouldLove": "Paddlers, hardy winter-sport people, those who feel at home in silent boreal forest.",
-  "whoMightNot": "Anyone unwilling to heat for 7 months; gardeners; humidity-lovers in summer.",
-  "confidence": "high",
+  "whoWouldLove": "Paddlers, anglers and winter people who want a working small town on the doorstep of a lake wilderness of about 440,000 ha, and who find long snow seasons and very cold nights a draw rather than a trial.",
+  "whoMightNot": "Anyone who dreads months of deep cold and heating bills, needs a city’s hospitals and jobs within an hour, gardens for tomatoes, or would rather not live beside forest that burns in dry summers.",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 44,
    "accessFriction": 42,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Ely",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Ely, Minnesota (2020 census, geography, economy)",
+     "url": "https://en.wikipedia.org/wiki/Ely,_Minnesota"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "USDA Forest Service — Superior National Forest, Ely and Voyageurs Highway Area (Kawishiwi Ranger District)",
+     "url": "https://www.fs.usda.gov/r09/superior/recreation/ely-and-voyageurs-highway-area"
+    },
+    {
+     "label": "Wikipedia — Boundary Waters Canoe Area Wilderness (visitor services in Ely)",
+     "url": "https://en.wikipedia.org/wiki/Boundary_Waters_Canoe_Area_Wilderness"
     }
-   ]
-  }
+   ],
+   "note": "Ely lies about 125 km north of Duluth, the regional centre (Wikipedia gives 160 km by road). The 2020 census counted 3,268 residents with a median age of 47.2, and 26.3% were 65 or older. As the iron mines closed, tourism to the Boundary Waters became a mainstay of the town’s economy."
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Ely",
+    "role": "hub",
+    "population": "3,268 (2020)",
+    "note": "Mining town founded with the Chandler Mine in 1888 and now the largest jumping-off town for the Boundary Waters, with the Kawishiwi Ranger District office and Minnesota North College – Vermilion."
+   },
+   {
+    "name": "Winton",
+    "role": "village",
+    "population": "169 (2020)",
+    "note": "About 6 km east-northeast of Ely on Fall Lake; named for a lumberman, with a small Minnesota Power hydroelectric dam on Garden Lake."
+   },
+   {
+    "name": "Babbitt",
+    "role": "town",
+    "population": "1,397 (2020)",
+    "note": "About 22 km south-southwest; built from 1944 as a company town for a taconite mine at the eastern end of the Mesabi Range."
+   },
+   {
+    "name": "Tower",
+    "role": "town",
+    "population": "430 (2020)",
+    "note": "About 33 km west-southwest on Lake Vermilion; incorporated in 1889 around the Soudan Mine and holder of Minnesota’s record low temperature."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Paddle into the Boundary Waters",
+    "kind": "water",
+    "season": "summer",
+    "note": "More than 1,100 lakes and about 1,900 km of canoe routes, managed by the Forest Service, which says a permit is always required to enter; outfitters in Ely supply gear and routes. Permit and entry rules change, so check the Forest Service site before a trip."
+   },
+   {
+    "label": "Watch the ambassador wolves at the International Wolf Center",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "Founded in 1985 by biologists led by L. David Mech and opened in 1993; wolves live in an enclosure seen through large windows, with programs such as howling trips and snowshoe treks."
+   },
+   {
+    "label": "Visit the North American Bear Center",
+    "kind": "wildlife",
+    "season": "summer",
+    "note": "Opened in 2007; windows look onto a forested enclosure of about 1 ha that is home to resident black bears."
+   },
+   {
+    "label": "See the Dorothy Molter Museum",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The cabins of the “Root Beer Lady”, who lived 56 years on Knife Lake, hauled out of the wilderness after her death in 1986 and rebuilt on the east side of Ely."
+   },
+   {
+    "label": "Drive the Echo Trail",
+    "kind": "vista",
+    "season": "autumn",
+    "note": "St. Louis County Road 116, a former logging road of about 116 km on asphalt and gravel running north and west from Ely through the Superior National Forest; the main road access to the western Boundary Waters."
+   },
+   {
+    "label": "Find the Hegman Lake pictographs",
+    "kind": "culture",
+    "season": "winter",
+    "note": "Rock paintings on a cliff above North Hegman Lake inside the wilderness, thought to be Ojibwe work; reached by canoe in summer and on foot over the ice in winter."
+   },
+   {
+    "label": "Tour the Pioneer Mine site",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The Pioneer, closed in 1967, produced about 40% of the Vermilion Range’s ore; its buildings, on the National Register, now house the Ely Arts & Heritage Center."
+   },
+   {
+    "label": "Camp at Bear Head Lake State Park",
+    "kind": "nature",
+    "season": "summer",
+    "note": "About 19 km southwest of Ely: Boundary Waters scenery with road access, a campground, and boating, fishing, swimming and hiking; established in 1961."
+   }
+  ]
  },
  "experience": {
-  "feel": "Ely feels like the frozen front porch of canoe country. On Canadian Shield granite at the edge of the Boundary Waters, still, clear winter nights over snow and lake ice average near −20°C in January and can plunge far lower, making it one of the Lower 48's coldest towns; summer is a short, bright run of afternoons near 25°C and long evenings on the water.",
+  "feel": "Cold and snowy for much of the year, then briefly green. Winter afternoons average about −7 °C and nights about −18 °C, snow lies on the ground on about 170 days, and summer brings afternoons near 24 °C with nights near 11 °C.",
   "seasons": {
-   "winter": "Deep cold: afternoons average −7°C and nights −18°C, and still, clear nights go far lower. Snow stays from November to April, and the lakes carry dog teams and ski trails.",
-   "spring": "Late. Lake ice usually goes out around the start of May, afternoons average about 10°C, and nights keep freezing well into the season.",
-   "summer": "Canoe season: afternoons near 24°C, cool nights near 11°C, long light, and mosquitoes and blackflies in June.",
-   "autumn": "Short and bright. Aspen and birch turn in late September, afternoons average 11°C, and snow can arrive before October is out."
+   "winter": "Afternoons near −7 °C and nights near −18 °C, colder in January, when nights average about −20 °C. The Ely station’s 1991–2020 normals give about 164 cm of snowfall a year and 57 nights at or below −18 °C; arctic outbreaks bring the deepest cold, and on 13 February 2021 the town reached −46 °C.",
+   "spring": "Slow and late. Afternoons climb from about 2 °C in March to 17 °C in May, but nights stay below freezing on average into April, and the station’s median last spring freeze is 24 May. Shagawa Lake’s median ice-out date is 27 April.",
+   "summer": "Short and green: afternoons near 24 °C and nights near 11 °C, with July afternoons near 25 °C. About 290 mm of rain falls in summer, June the wettest month, and almost no nights stay above 20 °C. Dry summers bring fire.",
+   "autumn": "Afternoons fall from about 19 °C in September to 2 °C in November. The station’s median first freeze is 23 September, snow starts in October, and the lakes freeze over as winter sets in."
   },
-  "travelerFit": "Most visitors are bound for the Boundary Waters by canoe, and outfitters line the main street. Winter brings dogsledding, skiing and a good chance of aurora.",
-  "residentFit": "It fits people who organize their lives around wilderness and winter, and who can accept a small, remote town with limited work and a long drive to Duluth.",
-  "texture": "The cold is serious and lasts five months. Forest fire is the summer hazard in the surrounding boreal woods, and smoke and closures can cancel a canoe trip."
+  "travelerFit": "Most visitors come to paddle the Boundary Waters, outfitted in town, or to see the wolf and bear centres, the Dorothy Molter Museum and the Pioneer Mine. Winter brings dogsledding and snowshoe programs. Fire closed the whole wilderness for two weeks in 2021, and in July 2026 fires closed it again until limited access returned from 30 July.",
+  "residentFit": "It suits people who build their lives around lakes, forest and winter and accept a small, ageing town about 125 km north of Duluth, where mining and wilderness have divided neighbours for decades.",
+  "texture": "The cold is long and serious, and the summer forest burns: fires and their smoke have closed the wilderness and emptied the Echo Trail. Copper-nickel mine proposals upstream of the wilderness remain a live local argument."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Ely 25 S",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Ely, MN (USC00212543), monthly normals",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "note": "Monthly snowfall normals converted from inches to cm; annual about 164 cm (provisional).",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00212543.csv"
    },
    {
-    "label": "Minnesota DNR climatology",
-    "kind": "academic"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Ely, MN (USC00212543), annual and seasonal normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of 421 m; about 57 nights a year at or below −18 °C; median freeze-free season 121 days; temperature normals from about 11 years of data.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00212543.csv"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Embarrass, MN (USC00212576)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00212576.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Tower 2S, MN (USC00218311)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00218311.csv"
+   },
+   {
+    "label": "NWS Duluth — Late January 2019 cold outbreak summary",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dlh/January2019Cold"
+   },
+   {
+    "label": "NWS Duluth — February 1996 cold outbreak",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dlh/1996Cold"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Minnesota (EPA 430-F-16-025, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mn.pdf"
+   },
+   {
+    "label": "USDA Forest Service — Superior National Forest, Ely and Voyageurs Highway Area",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r09/superior/recreation/ely-and-voyageurs-highway-area"
+   },
+   {
+    "label": "Wikipedia — Ely, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ely,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Boundary Waters Canoe Area Wilderness",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Boundary_Waters_Canoe_Area_Wilderness"
+   },
+   {
+    "label": "Wikipedia — Pagami Creek Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pagami_Creek_Fire"
+   },
+   {
+    "label": "Wikipedia — Greenwood Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Greenwood_Fire"
+   },
+   {
+    "label": "Wikipedia — 2026 Minnesota wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2026_Minnesota_wildfires"
+   },
+   {
+    "label": "Wikipedia — Boundary Waters–Canadian derecho",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Boundary_Waters%E2%80%93Canadian_derecho"
+   },
+   {
+    "label": "Wikipedia — Treaty of La Pointe",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_La_Pointe"
+   },
+   {
+    "label": "Wikipedia — Twin Metals mine (Ely, MN)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Twin_Metals_mine_(Ely,_MN)"
+   },
+   {
+    "label": "Wikipedia — Tower, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tower,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Embarrass, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Embarrass,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Winton, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Winton,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Babbitt, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Babbitt,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Bear Head Lake State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bear_Head_Lake_State_Park"
+   },
+   {
+    "label": "Wikipedia — Dorothy Molter",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dorothy_Molter"
+   },
+   {
+    "label": "Wikipedia — Sigurd F. Olson",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sigurd_F._Olson"
+   },
+   {
+    "label": "Wikipedia — International Wolf Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/International_Wolf_Center"
+   },
+   {
+    "label": "MPR News — Lake ice out 2 to 3 weeks earlier than average up north (Shagawa median ice-out)",
+    "kind": "other",
+    "url": "https://www.mprnews.org/story/2021/04/14/lake-ice-out-2-to-3-weeks-earlier-than-average-up-north"
+   },
+   {
+    "label": "Minnesota DNR — Border Lakes Subsection (ecological classification)",
+    "kind": "other",
+    "url": "https://dnr.state.mn.us/ecs/212La/index.html"
+   },
+   {
+    "label": "Plantmaps — Ely, Minnesota climate data (hardiness zone)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/minnesota/ely/climate-data"
+   },
+   {
+    "label": "University of Minnesota — Minnesota Hardy: Honeycrisp",
+    "kind": "academic",
+    "url": "https://mnhardy.umn.edu/honeycrisp"
+   },
+   {
+    "label": "NDSU Extension — The Best Apples for North Dakota",
+    "kind": "academic",
+    "url": "https://www.ndsu.edu/agriculture/extension/extension-topics/gardening-and-horticulture/fruits/best-apples-north-dakota"
+   },
+   {
+    "label": "Wikimedia Commons — File:The Boundary Waters, Minnesota.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Boundary_Waters,_Minnesota.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the datasheet marks them grid-only, with station validation pending and low confidence. Snowfall, freeze dates and cold-night counts are the Ely station’s 1991–2020 NCEI normals, built from only about 11–12 years of data, and the snowfall normal is provisional. Why Embarrass and Tower run colder than Ely is the editor’s inference from terrain. Hazard levels, scores, soil pH, drainage and water holding are editorial estimates.",
   "climateChange": {
-   "outlook2050": "Warming ~+2°C; longer growing season; less reliable winter ice; more winter rain mixing with snow.",
-   "outlook2100": "Boreal-to-mixed-forest transition accelerating; extreme cold events less frequent but still possible.",
+   "outlook2050": "EPA reports that Minnesota has warmed by about 0.5–1.7 °C over the last century and that the north has warmed more than twice as much as the south. It expects warmer winters to shorten the snow and ice seasons and the growing season to lengthen. Ely’s 1996–2025 record has summer afternoons that rose about 0.2 °C and January nights that rose about 0.6 °C against 1991–2020, small changes over short periods.",
+   "outlook2100": "EPA expects paper birch, quaking aspen, balsam fir and black spruce to decline in the North Woods as oak, hickory and pine increase, which would change the look of the Boundary Waters forest. Deep cold should become rarer, though arctic outbreaks remain possible, and the editor’s reading is that dry summers like 2021 and 2026 will keep fire a central risk.",
    "keyShifts": [
     {
-     "variable": "Winter minimum temp",
-     "direction": "up"
+     "variable": "Winter cold",
+     "direction": "down",
+     "note": "EPA: northern Minnesota has warmed more than twice as much as the south; Ely’s January nights rose about 0.6 °C in the 1996–2025 record."
     },
     {
-     "variable": "Lake ice duration",
-     "direction": "down"
+     "variable": "Lake ice and snow-cover season",
+     "direction": "down",
+     "note": "EPA: small lakes freeze later and thaw earlier than a century ago, and warmer temperatures are likely to shorten the season with snow on the ground."
     },
     {
-     "variable": "Fire frequency",
-     "direction": "up"
+     "variable": "Boreal tree species",
+     "direction": "down",
+     "note": "EPA expects birch, aspen, balsam fir and black spruce to decline in the North Woods as oak, hickory and pine increase."
     },
     {
-     "variable": "Growing season",
-     "direction": "up"
+     "variable": "Heavy rain",
+     "direction": "up",
+     "note": "EPA: rainfall on the four wettest days of the year has risen about 35% across the Midwest over the last half century, and severe rainstorms are likely to intensify."
     }
    ],
-   "resilienceNote": "Wilderness character remains; cold identity will fade over decades."
-  }
+   "resilienceNote": "In the editor’s reading the lakes and the wilderness will remain, but the cold that defines Ely will ease and the forest will change; fire, smoke and storms, not heat, are the risks to plan around."
+  },
+  "deepSections": [
+   {
+    "id": "cold-but-not-the-coldest",
+    "title": "Cold, but not the coldest spot",
+    "paragraphs": [
+     "Ely’s reputation for cold is earned. Its station’s 1991–2020 normals count about 94 days a year with highs at or below 0 °C and 57 nights at or below −18 °C. On 13 February 2021 the town recorded −46 °C, the lowest in the station’s records, which run from 1998. In the late January 2019 outbreak the Ely RAWS station fell to about −41 °C; the region’s lowest reading, −49 °C at Cotton, Minnesota, was the national low that morning.",
+     "The deepest cold in the area belongs to stations south-west of town. Embarrass, about 37 km away, has an annual mean about 0.8 °C colder than Ely’s in the 1991–2020 normals and a median freeze-free season of about 83 days, against about 121 at Ely. A station near Tower set the state record of −51 °C on 2 February 1996, under an arctic high. The editor’s reading is that cold air pools more readily around those stations than on Ely’s ground, although those stations stand at elevations of about 434 m and 436 m, a little above the Ely station at an elevation of 421 m; none of the sources read measures the difference."
+    ]
+   },
+   {
+    "id": "fire-wind-and-forest",
+    "title": "Fire, wind and the North Woods",
+    "paragraphs": [
+     "On 4 July 1999 a derecho crossed the Boundary Waters with straight-line winds above 145 km/h, flattening trees over about 150,000 ha of the wilderness, killing one person and injuring 60. The fallen timber raised fears of fire, and the Forest Service set prescribed burns to cut the fuel. The fires came anyway: Ham Lake in 2007, then Pagami Creek in 2011, a lightning fire that grew to about 37,000 ha and sent smoke as far as Chicago.",
+     "In 2021 the Greenwood Fire burned about 10,800 ha after an exceptional drought, destroyed 14 buildings and closed the whole wilderness for two weeks for the first time since the 1970s. In July 2026 lightning started a cluster of fires in and around the wilderness; the Bear Trap fire burned about 32 km north of town, evacuations reached the Echo Trail and Fernberg corridor, and smoke kept an air-quality alert over northern Minnesota for weeks. Limited access to the wilderness reopened from 30 July."
+    ]
+   },
+   {
+    "id": "lakes-the-ice-left",
+    "title": "Lakes the ice left behind",
+    "paragraphs": [
+     "The lakes around Ely sit in hollows that glaciers wore into tilted layers of Canadian Shield rock during two million years of ice ages; the Laurentide Ice Sheet left the Boundary Waters about 17,000 years ago. Nearly a fifth of the wilderness is water. The Laurentian Divide runs through its eastern side, and the lakes and rivers near Ely, such as Birch Lake and the South Kawishiwi River, lie in the Rainy River watershed, which drains north rather than to Lake Superior. Soils are thin and acid, with bedrock showing through.",
+     "The Duluth Complex beneath part of the region holds copper and nickel ore described as one of the world’s largest undeveloped mineral deposits, and a proposed Twin Metals mine on the shores of Birch Lake and the South Kawishiwi River would sit in a watershed that flows into the wilderness. Federal leases were refused in 2016, reinstated in 2018 and cancelled again in 2022; a 20-year ban on mining in the watershed followed in 2023, and in 2026 the Senate voted 50–49 to repeal it. Nearly 900 people came to a Forest Service meeting in Ely in July 2016; speakers split about evenly, with a narrow majority against the mine, between families with long mining roots and people drawn by the wilderness."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Ely sits on the Canadian Shield: thin soils over granite, a maze of glacial lakes, and boreal forest that holds snow cover through long radiative nights. There is little terrain to mix the boundary layer, so still, clear winters routinely reach extreme cold. Lakes moderate summer only while they are open; from December to April they are ice, which is to say they stop helping. Continentality, polar-jet access, and a white forest floor combine to make this among the coldest towns in the Lower 48. The Boundary Waters are that climate made into a paddling map.",
-  "feel": "Ely feels like the last town before the wilderness. A former iron-mining town of brick storefronts and canoe outfitters, it sits on the edge of the Boundary Waters, a vast roadless country of lakes, rocky islands and dark spruce and pine forest stretching to the Canadian border, where travel is by canoe in summer and by dogsled in winter. The climate is fiercely continental: winters are long, deep-frozen and among the coldest in the lower forty-eight, while summers are short, warm and buzzing with insects, with long golden evenings on the water.",
-  "seasons": {
-   "winter": "Deep cold and dry snow — afternoons near −7°C, nights near −18°C, and arctic outbreaks that can push the thermometer below −40°C, making Ely one of the coldest towns in the lower forty-eight. The lakes freeze thick enough to drive on, the snow squeaks underfoot, and dog-sled teams run trails through the forest. The northern lights flicker on clear nights.",
-   "spring": "Late and muddy — afternoons climbing from about 0°C in March to near 18°C by late May, with snow lingering in the woods into April and the lakes not clearing of ice until early May. When the ice goes out, the walleye season opens and canoe outfitters start their season.",
-   "summer": "Warm days and cool nights — afternoons near 24°C, nights around 12°C, and the long northern evenings that make paddling the Boundary Waters a pleasure. Thunderstorms are common, and so are mosquitoes and black flies in June. The lakes warm enough for a quick swim by July, and blueberries ripen in the burned-over forests by August.",
-   "autumn": "Brilliant and brief — September brings crisp days near 18°C, birch and aspen turning gold against the dark spruce, and the first frosts. By late October the first snow falls, the canoes are put away and the lakes start to freeze in November."
-  },
-  "residentFit": "It suits paddlers, canoe outfitters, dogsled mushers and off-grid wilderness people who love the deep cold and the silence, and who are willing to live far from cities, hospitals and shopping malls.",
+  "why": "Ely lies deep in the continent, on low Shield country open to arctic air. When an arctic high settles over the region, long, clear nights over snow let heat escape to the sky, and the town’s station counts about 57 nights a year at or below −18 °C in its 1991–2020 normals. The lakes freeze for the winter, and none of the sources read credits them with softening the cold. Stations at Embarrass and near Tower, south-west of town, run colder still, probably because cold air settles more readily around them, though no source read measures why. Summers are short and green, warm enough for paddling but dry enough, some years, to burn.",
   "history": [
-   "In 1930 a young woman named Dorothy Molter came from Chicago on a fishing trip to a resort on Knife Lake, deep in the canoe country north of Ely, and never really left. She took over the resort, cared for its owner until he died, and stayed on alone after the government banned motorboats, roads and new buildings in what became the Boundary Waters Canoe Area Wilderness. To earn a living she began brewing root beer from lake water and selling it to passing paddlers, thousands of bottles a summer, and became famous as the Root Beer Lady. The government tried to make her leave, but public support was so strong that she was allowed to stay until she died in 1986. Volunteers then hauled her cabins out by sled, and they now stand in Ely as a museum.",
-   "The lakes around Ely are the homeland of the Ojibwe, who travelled them by birchbark canoe, harvested wild rice and fished their waters; French fur traders followed the same routes in the 1700s. A short-lived gold rush to Lake Vermilion in 1865 found little gold but did find iron. Underground iron mines opened in the 1880s, the railroad arrived in 1888, and Ely grew into a busy mining town of Slovenian, Finnish, Italian and Scandinavian immigrants. Logging crews cut the great white pine forests around the town, and by the turn of the century, outfitters were already advertising the lakes to fishermen and canoeists.",
-   "The underground mines could not compete with the cheaper open-pit iron of the Mesabi Range, and the last one closed in 1967. By then a long fight had begun over the wilderness on Ely's doorstep. Starting in the 1920s, conservationists including Ely's own writer Sigurd Olson fought to keep roads, dams and resorts out of the canoe country, and in 1978 Congress created the Boundary Waters Canoe Area Wilderness, banning most motorboats and logging. Many locals were furious, but the wilderness gave Ely a new economy of outfitters, guides and nature centres. Today proposals for copper and nickel mines just outside the wilderness have reopened the old argument between mining and wilderness."
+   "The lakes around Ely were part of the homeland of the Ojibwe, who travelled them in birchbark canoes and left pictographs on cliffs such as the one above North Hegman Lake; the Sioux had lived in the area before them. In the 1854 Treaty of La Pointe the Lake Superior Ojibwe ceded the Arrowhead region to the United States, keeping their rights to hunt, fish and gather there. A gold rush to Lake Vermilion in 1865 found little gold but did find iron.",
+   "In 1888 the railway was extended from Tower to Ely and the Chandler Mine opened, and miners incorporated a town called Florence, later moved west and renamed for the mining executive Samuel B. Ely. Eleven mines opened nearby; the Pioneer alone produced about 40% of the Vermilion Range’s ore before it closed in 1967. Loggers cut the pine to timber the shafts, and by about 1920 the big timber was gone. Meanwhile the land to the north was set aside step by step, from a roadless area in 1926 to the Boundary Waters Canoe Area Wilderness Act of 1978.",
+   "Ely’s miners came from many places; in 2000 residents most often named German, Slovene, Finnish and Norwegian ancestry. As the mines closed the town turned to the wilderness, and today it is the largest jumping-off point for the Boundary Waters, with outfitters, a college campus and nature centres. The 2020 census counted 3,268 people, a quarter of them 65 or older, and the argument between mining and wilderness has not ended."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Lake people of Ely",
   "deep": [
-   "Sigurd Olson moved to Ely in the 1920s to teach biology and spent his life guiding canoe trips and writing about the canoe country. Books such as The Singing Wilderness made him one of the most beloved nature writers in America, and his campaigns to protect the lakes made him one of the most hated men in Ely; in the 1970s angry residents hanged him in effigy. He died in 1982 after a heart attack while snowshoeing near his home, and his cabin, Listening Point, is preserved on a lake outside town.",
-   "In 1949 President Truman signed an order banning planes from flying low over the roadless area, cutting off the fly-in fishing resorts that had sprung up on remote lakes. The government bought out the resort owners, and the buildings were removed. That airspace ban, the first of its kind in the United States, was a key step in making the canoe country a true wilderness.",
-   "Ely has become a centre for the study and appreciation of wolves and bears. The International Wolf Center, founded in 1985 and opened in Ely in 1993, keeps a small pack of wolves in a large enclosure for visitors to watch, and the North American Bear Center has resident black bears. The forests around Ely have one of the densest wolf populations in the lower forty-eight.",
-   "Ely's cold has produced its own heroes. In 1986 the Ely explorer Will Steger led a dogsled expedition that reached the North Pole without resupply, and in 1990 he led a team that crossed Antarctica by dogsled. The town now hosts winter festivals with snow sculptures, and dog-sled teams train on its frozen lakes, celebrating the cold that once made mining life so hard."
+   "Sigurd Olson moved to Ely in 1923 to teach, later chairing the science department and serving as dean of the junior college, and spent his summers guiding canoe trips. In 1947 he left teaching to write full-time; books such as The Singing Wilderness made his name, and he helped draft the Wilderness Act of 1964. He died of a heart attack while snowshoeing near his home in 1982. Listening Point, his cabin on Burntside Lake, is kept as he left it.",
+   "Dorothy Molter first visited the Isle of Pines resort on Knife Lake in 1930 and made it her home from 1934. As the wilderness law tightened she was told to leave, but public support won her an exception, and from 1975 she stayed as a Forest Service volunteer, selling home-made root beer to thousands of canoeists. After her death in 1986 her cabins were taken apart, hauled out by dog sled and snowmobile, and rebuilt in Ely.",
+   "Laws then closed in on the resorts. The Thye–Blatnik Act of 1948 let the government buy the remaining private homes and resorts, and in 1949 President Truman’s Executive Order 10092 barred aircraft from flying low over the area. The area took the name Boundary Waters Canoe Area in 1958 and joined the national wilderness system in 1964.",
+   "Ely later became a centre for watching wildlife. Biologists led by L. David Mech founded the International Wolf Center in 1985, and its Ely building opened in 1993; the North American Bear Center followed in 2007. The Ely-Winton History Museum keeps work by the Ojibwe artist Carl Gawboy, who grew up in Ely, alongside the tools of the mines and logging camps."
   ]
  },
  "hero": {
   "file": "The Boundary Waters, Minnesota.jpg",
-  "alt": "Boundary Waters lakes and boreal forest near Ely, Minnesota"
+  "alt": "The Boundary Waters Canoe Area Wilderness in Minnesota, in a U.S. Forest Service photo"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Ely elevation 437 m (GNIS via infobox)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Minnesota",
+    "quote": "Elevation [2] 1,434 ft (437 m) … GNIS feature ID 0661205",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Ely is a city in St. Louis County, Minnesota",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Minnesota",
+    "quote": "Ely is a city in St. Louis County, Minnesota, United States.",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Coordinates within about 1 km of Ely’s published coordinates",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Minnesota",
+    "quote": "Coordinates: 47°54′8″N 91°51′21″W / 47.90222°N 91.85583°W",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Minnesota",
+    "quote": "On the Köppen climate classification, Ely falls in the warm summer humid continental climate zone (Dfb).",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Datasheet: coldest month mean below −3 °C, five months with mean ≥10 °C, warmest month mean about 18.9 °C, no dry-winter signal → Dfb",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Jul 25.5, lowC Jul 12.3; Jan high −8.3, low −19.7; Feb precip 23.7 mm vs Jun 108.1 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Ely on the Vermilion iron range, entry point to the BWCAW",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Minnesota",
+    "quote": "Located on the Vermilion iron range, Ely once had several iron ore mines. It is an entry point for campers and canoers into the Boundary Waters",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Over 1,100 lakes in depressions from differential erosion of tilted Shield layers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boundary_Waters_Canoe_Area_Wilderness",
+    "quote": "The lakes of the BWCAW are located in depressions formed by differential erosion of the tilted layers of the Canadian Shield.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Border of boreal and Laurentian Mixed Forest; listed tree species",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boundary_Waters_Canoe_Area_Wilderness",
+    "quote": "near the border of the true boreal forest and the Laurentian Mixed Forest Province … red pine, eastern white pine, jack pine, balsam fir, white spruce, black spruce",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "About 57 nights a year at or below −18 °C (0 °F), Ely 1991–2020 normals",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00212543.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH000 56.6 (Ely, MN US, USC00212543)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "About 94 days a year with highs at or below 0 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00212543.csv",
+    "quote": "ELY, MN US … ANN-TMAX-AVGNDS-LSTH032 93.8 days",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Pioneer Mine closed 1967; 40% of the Vermilion Range’s output; Arts & Heritage Center",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Minnesota",
+    "quote": "producing 41 million tons or 40% of the Vermilion Range's entire output. Eventually 11 mines opened near Ely. In 1967 the Pioneer mine closed.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Record low −46 °C (−50 °F) on 13 February 2021; station extremes from 1998",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Minnesota",
+    "quote": "On February 13, 2021, Ely set a new daily record low for the city with an actual air temperature of -50F.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "BWCAW administered by the Forest Service; ranger stations incl. Ely",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boundary_Waters_Canoe_Area_Wilderness",
+    "quote": "it is administered by the United States Forest Service … six ranger stations: in Cook, Aurora, Ely, Isabella, Tofte and Grand Marais",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Kawishiwi Ranger District office in Ely",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r09/superior/recreation/ely-and-voyageurs-highway-area",
+    "quote": "Welcome to the Kawishiwi Ranger District! Located in Ely, Minnesota, right on Highway 1 (Voyageurs Highway).",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter afternoons near −7 °C, nights near −18 °C; January nights about −20 °C; summer afternoons near 24 °C, nights near 11 °C, July near 25 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC −6.5, meanLowC −17.8; Jan lowC −19.7; summer meanHighC 24.1, meanLowC 11.1; Jul highC 25.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "Snow on the ground on about 170 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual snowpackDays 172.6 (days with snow on the ground)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "About 290 mm of summer rain, June wettest, almost no nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer precipMm 286.6; Jun 108.1 mm; nightsAbove20C 0.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring/autumn",
+    "claim": "March about 2 °C, May 17 °C, September 19 °C, November 2 °C afternoons; April nights below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 2.3, May 17.4, Sep 19.4, Nov 1.7; lowC Apr −3.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "About 916 growing degree-days above 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual growingDegreeDaysBase10C 916 in the Daymet record",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −36 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC −35.7 in the Daymet record",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Monthly snowfall normals, provisional, annual 64.6 in (about 164 cm)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00212543.csv",
+    "quote": "MLY-SNOW-NORMAL 13.8, 9.3, 8.4, 7.7, 0.3, 0, 0, 0, 0, 2.1, 9.8, 13.2 (flag P)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Median last spring freeze 24 May, first autumn freeze 23 September, 121-day season",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00212543.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 05/24; ANN-TMIN-PRBFST-T32FP50 09/23; ANN-TMIN-PRBGSL-T32FP50 121.0",
+    "via": "page"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Ely normals built from about 11–12 years of data; station at 421 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00212543.csv",
+    "quote": "ELEVATION 421.2; years_ANN-TAVG-NORMAL 11; years_ANN-TMAX-NORMAL 12; years_ANN-SNOW-NORMAL 10",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Embarrass annual mean 36.4 °F vs Ely 37.9 °F (about 0.8 °C colder); 66.6 nights ≤0 °F; freeze-free 83 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00212576.csv",
+    "quote": "EMBARRASS, MN US … ANN-TAVG-NORMAL 36.4; ANN-TMIN-AVGNDS-LSTH000 66.6; ANN-TMIN-PRBGSL-T32FP50 83.0",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Tower 2S about 65 nights ≤0 °F, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00218311.csv",
+    "quote": "TOWER 2S, MN US … ANN-TMIN-AVGNDS-LSTH000 64.6",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Tower set Minnesota’s record low −51 °C on 2 February 1996, under an arctic high",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dlh/1996Cold",
+    "quote": "The temperature at the town of Tower, MN plummeted to -60 °F on the morning of February 2nd … an arctic high pressure system pulled extremely cold air",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Tower and the Embarrass valley are the coldest inhabited places",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tower,_Minnesota",
+    "quote": "Tower and the Embarrass Valley to the south are the coldest inhabited locations in the Lower 48",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Tower 430 (2020), incorporated 1889, owes establishment to the Soudan Mine, on Lake Vermilion",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tower,_Minnesota",
+    "quote": "The city was incorporated March 13, 1889 … It owes its establishment to the Soudan Mine",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "International Falls atlas record: January nights −20.2 °C, coldest night −37.5 °C; Grand Marais: −14.0 °C, 146 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "international-falls-mn lowC Jan −20.2, coldest −37.5; grand-marais-mn lowC Jan −14, frostFreeDays 146",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Winton 169 (2020), Minnesota Power dam on Garden Lake, named for a lumberman",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Winton,_Minnesota",
+    "quote": "The population was 169 at the 2020 census. The city is home to a small hydroelectric dam on the edge of Garden Lake",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Babbitt 1,397 (2020), taconite company town from 1944 on the eastern Mesabi",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Babbitt,_Minnesota",
+    "quote": "The city grew out of the formation of a taconite mine built by Armco and Republic Steel starting in 1944.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Ely 3,268 (2020); largest jumping-off town; Minnesota North College – Vermilion",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Minnesota",
+    "quote": "Ely is the largest “jumping off” town for the Boundary Waters Canoe Area Wilderness",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Median age 47.2; 26.3% aged 65 or older",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Minnesota",
+    "quote": "The median age was 47.2 years. … 26.3% of residents were 65 years of age or older.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Pagami Creek 2011: lightning, over 92,000 acres (about 37,000 ha), origin 47.855 N 91.335 W, smoke to Chicago",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pagami_Creek_Fire",
+    "quote": "began with a lightning strike on August 18, 2011 … Smoke from the fires drifted east and south as far as … Chicago",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Greenwood Fire 2021: 26,797 acres, 14 buildings, whole BWCAW closed two weeks, first since 1970s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Greenwood_Fire",
+    "quote": "The fire burned 26,797 acres … destroying 14 buildings … closure of the entire nearby Boundary Waters Canoe Area Wilderness for the first time since the 1970s",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "DNR: three northern watersheds in exceptional drought, Aug 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Greenwood_Fire",
+    "quote": "three watersheds of northern Minnesota had experienced “exceptional drought intensity.” That classification had not been used since the scale was created in 2000.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Bear Trap fire 32 km north of Ely in July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Minnesota_wildfires",
+    "quote": "Lightning-caused. Burned 20 miles (32 km) north of Ely in BCWAW. Prompting evacuations",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Air quality alert over much of northern Minnesota through July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Minnesota_wildfires",
+    "quote": "The air quality alert remained in effect in much Northern and Eastern Minnesota throughout all of July.",
+    "via": "page"
+   },
+   {
+    "field": "experience.travelerFit",
+    "claim": "Limited access to the Boundary Waters resumed 30 July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Minnesota_wildfires",
+    "quote": "The United States Forest Service announced that limited public access to about 40% of the Boundary waters would begin on July 30.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "1999 derecho: winds above 145 km/h, one killed, 60 injured, 370,000 acres (150,000 ha)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boundary_Waters%E2%80%93Canadian_derecho",
+    "quote": "One person was killed and 60 were injured … Straight line winds in excess of 90 mph (145 km/h) uprooted and snapped off trees in over 370,000 acres",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Station record high 37 °C (99 °F), extremes 1998–present",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Minnesota",
+    "quote": "Climate data for Ely, Minnesota, 1991–2020 normals, extremes 1998 – present … Record high … 99 (37)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Rainfall on the four wettest days up about 35% across the Midwest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mn.pdf",
+    "quote": "rainfall during the four wettest days of the year has increased about 35 percent",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Minnesota warmed 1–3 °F (about 0.5–1.7 °C); north more than twice the south",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mn.pdf",
+    "quote": "The state has warmed one to three degrees (F) in the last century. … Northern Minnesota has warmed more than twice as much as southern Minnesota.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Birch, aspen, balsam fir and black spruce may decline; oak, hickory, pine increase",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mn.pdf",
+    "quote": "the populations of paper birch, quaking aspen, balsam fir, and black spruce trees may decline in the North Woods, while oak, hickory, and pine trees may become more numerous",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Small lakes freeze later and thaw earlier; snow-cover season likely to shorten",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mn.pdf",
+    "quote": "Small lakes are freezing later and thawing earlier than … Warmer temperatures are likely to shorten the season when the ground is covered by snow",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Summer highs up 0.2 °C and January lows up 0.6 °C vs 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2; janLowDeltaC 0.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Jan 2019: Ely RAWS −41 °F; Cotton −56 °F national low",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dlh/January2019Cold",
+    "quote": "The national low temperature this morning was -56 at Cotton, Minnesota. … ELY (RAWS) -41 01-27",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Prescribed burns after the blowdown; Ham Lake Fire 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boundary_Waters_Canoe_Area_Wilderness",
+    "quote": "The U.S. Forest Service undertook prescribed burns to reduce the forest fuel load … In May 2007, the Ham Lake Fire started",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Laurentide retreat about 17,000 years ago; nearly 20% water; Laurentian Divide on east side",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boundary_Waters_Canoe_Area_Wilderness",
+    "quote": "retreat of the Laurentide Ice Sheet from the Boundary Waters about 17,000 years ago … Nearly 20% of the BWCAW's total area … is water.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Duluth Complex: one of the world’s largest undeveloped mineral deposits",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boundary_Waters_Canoe_Area_Wilderness",
+    "quote": "about four billion tons of copper and nickel ore, “one of the world's largest undeveloped mineral deposits”, in the Duluth Complex",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Birch Lake and South Kawishiwi in Rainy River watershed; leases refused 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Twin_Metals_mine_(Ely,_MN)",
+    "quote": "on the shores of Birch Lake and the South Kawishiwi River, which lie in the Rainy River watershed and flow into the Boundary Waters",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Nearly 900 at July 2016 Forest Service meeting; split about 50-50, narrow majority against",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Twin_Metals_mine_(Ely,_MN)",
+    "quote": "the Forest Service held a meeting in Ely. Nearly 900 people attended. Speakers split about 50-50, with a narrow majority against the mine proposal.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Leases reinstated 2018, cancelled 2022; 2023 moratorium; 2026 Senate 50–49 repeal vote",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Twin_Metals_mine_(Ely,_MN)",
+    "quote": "On January 26, 2023, the Biden administration set a 20-year moratorium … In 2026 the United States Senate voted 50–49 to repeal a ban on mining",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "1854 Treaty of La Pointe: Lake Superior Ojibwe ceded Arrowhead lands, kept hunting, fishing, gathering rights",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_La_Pointe",
+    "quote": "The treaty ceded all of the Lake Superior Ojibwe lands to the United States in the Arrowhead Region … retain hunting, fishing and gathering right",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Sioux, then Ojibwe homeland; birchbark canoes; Hegman Lake pictograph",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boundary_Waters_Canoe_Area_Wilderness",
+    "quote": "The area then became a part of the homeland of the Ojibwe people, who traveled the waterways in canoes made of birch bark.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "1865 gold rush; railway Tower–Ely and Chandler Mine 1888; Florence renamed Ely",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Minnesota",
+    "quote": "When the Duluth, Missabe and Iron Range Railway laid tracks extending the rails from Tower to Ely in 1888, Ely began mining operations with the opening of the Chandler Mine.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Logging operations gone by 1920",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Minnesota",
+    "quote": "the major operations virtually disappeared by 1920 when the area's tree reserves were depleted",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "2000 ancestry: German, Slovene, Finnish, Norwegian",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Minnesota",
+    "quote": "21.8% were of German, 12.2% Slovene, 11.7% Finnish, 8.7% Norwegian",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Roadless area 1926; BWCAW Act 1978",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boundary_Waters_Canoe_Area_Wilderness",
+    "quote": "In 1926 a section of 640,000 acres … set aside as a roadless wilderness area … culminated in the Boundary Waters Canoe Area Wilderness Act of 1978",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Olson moved to Ely 1923; dean from 1936; full-time writer 1947; died snowshoeing 1982",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sigurd_F._Olson",
+    "quote": "The Olsons moved to Ely in early 1923 … served as dean beginning in 1936. In 1947, he resigned … died … of a heart attack while snowshoeing",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Listening Point cabin on Burntside Lake kept as he left it",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sigurd_F._Olson",
+    "quote": "the Listening Point Foundation acquired Olson's cabin on Burntside Lake … Everything is as he left it at his unexpected death",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Olson helped draft the Wilderness Act of 1964",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Minnesota",
+    "quote": "He worked for the protection of the Boundary Waters, helped draft the Wilderness Act of 1964",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Molter: first visit 1930, home from 1934; exception; volunteer 1975; died 1986; cabins moved by dog sled and snowmobile",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dorothy_Molter",
+    "quote": "She first visited her future home (The Isle of Pines Resort) on Knife Lake in 1930. It became her home starting in 1934.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Molter museum at the east end of Ely; 56 years on Knife Lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dorothy_Molter",
+    "quote": "The museum is located on the south side of Route 169 (Sheridan St) at the east end of Ely, Minnesota.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Thye–Blatnik 1948; EO 10092 1949; BWCA named 1958; Wilderness Act 1964",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boundary_Waters_Canoe_Area_Wilderness",
+    "quote": "In 1948, the Thye-Blatnik Bill authorized the government to purchase the few remaining privately owned homes and resorts within the area. In 1949, President Harry Truman signed Executive Order 10092",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Carl Gawboy, who grew up in Ely, in the Ely-Winton History Museum",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Minnesota",
+    "quote": "It also has a collection of the work done by Ojibwe artist Carl Gawboy, who grew up in Ely.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "International Wolf Center founded 1985 by biologists led by L. David Mech, opened 1993; howling trips, snowshoe treks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/International_Wolf_Center",
+    "quote": "Founded in 1985 by a group of biologists led by wolf biologist Dr. L. David Mech, the International Wolf Center opened in June 1993.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "North American Bear Center opened 2007; 2.5-acre (about 1 ha) forested enclosure",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Minnesota",
+    "quote": "Ely is home to the North American Bear Center, which opened in 2007. … A wall of windows overlooks a 2.5-acre naturally forested",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Echo Trail: County Road 116, 72 mi (116 km), former logging road north and west from Ely",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Minnesota",
+    "quote": "Echo Trail (Saint Louis County Road 116) … is a former logging road that runs north and west out of Ely … a 72-mile (116-km) road on asphalt and gravel",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Hegman Lake pictographs, Ojibwe, canoe in summer, foot in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Minnesota",
+    "quote": "In the summer the site can be reached only by canoe. In the winter, when the lakes are frozen, it can be reached by foot",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "BWCAW 1,200 miles (1,900 km) of canoe routes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boundary_Waters_Canoe_Area_Wilderness",
+    "quote": "It contains more than 2,000 backcountry campsites, 1,200 miles (1,900 km) of canoe routes",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "A permit is always required to enter the BWCAW",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r09/superior/recreation/ely-and-voyageurs-highway-area",
+    "quote": "A permit is always required to enter the Boundary Waters Canoe Area Wilderness.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Bear Head Lake State Park, established 1961, boating, fishing, swimming, hiking; 47.795 N 92.070 W",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bear_Head_Lake_State_Park",
+    "quote": "The most popular visitor activities are boating, fishing, swimming, and hiking. … It was established in 1961",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Shagawa Lake median ice-out 27 April",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mprnews.org/story/2021/04/14/lake-ice-out-2-to-3-weeks-earlier-than-average-up-north",
+    "quote": "Shagawa 2021 ice-out April 13, median April 27, earliest March 27",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Border Lakes: scoured bedrock or thin soils; acid cobbly gravelly till, coarse-loamy or coarser",
+    "verdict": "supported",
+    "sourceUrl": "https://dnr.state.mn.us/ecs/212La/index.html",
+    "quote": "scoured bedrock uplands or shallow soils on bedrock … thin layer of acidic glacial till that is rich in cobbles and gravel",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Ely in USDA zone 3b",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/minnesota/ely/climate-data",
+    "quote": "Ely is located in USDA Plant Hardiness Zone 3b",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Average annual extreme minimum about −35.7 °C (−32 °F), within the 3b band (−35 to −30 °F)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC −35.7 in the Daymet record",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Honeycrisp rated USDA zone 4",
+    "verdict": "supported",
+    "sourceUrl": "https://mnhardy.umn.edu/honeycrisp",
+    "quote": "lists Honeycrisp as USDA Zone 4 (-25ºF to -30ºF)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Dwarfing rootstocks not hardy in zone 3; Haralson hardy, productive, easy",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ndsu.edu/agriculture/extension/extension-topics/gardening-and-horticulture/fruits/best-apples-north-dakota",
+    "quote": "Dwarfing rootstocks are not hardy in Zone 3. These gardeners should grow standard trees",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero.file",
+    "claim": "Public-domain U.S. government photo described as The Boundary Waters, Minnesota; Forest Service credit",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Boundary_Waters,_Minnesota.jpg",
+    "quote": "Description The Boundary Waters, Minnesota.jpg English: Photo credit: U.S. Forest Service … Public domain",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Station elevations: Embarrass 434.3 m, Tower 2S 435.9 m, Ely 421.2 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00218311.csv",
+    "quote": "TOWER 2S, MN US, ELEVATION 435.9 (Embarrass USC00212576: 434.3; Ely USC00212543: 421.2)",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "run by the Forest Service from a ranger district in town",
+    "now": "managed by the Forest Service, which keeps a ranger district office in town",
+    "why": "The Forest Service runs the wilderness from six ranger stations around its edge (Cook, Aurora, Ely, Isabella, Tofte, Grand Marais), not from Ely alone."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "The coldest readings in the area come from valley stations such as Embarrass and Tower, south-west of town, which run colder still;",
+    "now": "The coldest readings in the area come from stations at Embarrass, in the Embarrass River valley, and near Tower, south-west of town;",
+    "why": "Calling the Tower station a valley station is not in any source read; the Tower article names Tower and the Embarrass valley as the coldest places."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "The nearby lakes freeze for the winter, and no source was found that credits them with moderating Ely’s climate.",
+    "now": "The nearby lakes freeze for the winter, and none of the sources read credits them with moderating Ely’s climate.",
+    "why": "Absence wording tightened to what was actually searched."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "the first use of that category since 2000",
+    "now": "a category not used since the scale was created in 2000",
+    "why": "The source says the classification had not been used since the scale was created in 2000; the draft wording implied an earlier use."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Choose apples bred for the far north, such as Haralson, which University of Minnesota sources describe as very hardy even in zone 3, and graft them on standard rootstock;",
+    "now": "Choose very hardy apples such as Haralson, which North Dakota State calls hardy, productive and easy to grow, and graft them on standard rootstock;",
+    "why": "No University of Minnesota page rating Haralson for zone 3 was found; NDSU’s description is the one available."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Blueberries and raspberries, which grow wild in cleared and burned ground in the Boundary Waters",
+    "now": "Blueberries and raspberries, which grow in cleared areas of the Boundary Waters",
+    "why": "The source says cleared areas; burned ground is not mentioned."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Crops started under hoophouses, which local growers use to stretch the northern season",
+    "now": "Crops started under hoophouses or row cover, which in the editor’s view are the practical way to stretch a short season",
+    "why": "No source found for local growers’ hoophouse use; stated as editorial advice."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "and local growers use hoophouses to win back weeks at each end.",
+    "now": "and in the editor’s view hoophouses or row cover can win back weeks at each end.",
+    "why": "No source found for local growers’ practice."
+   },
+   {
+    "field": "place.thingsToDo[Paddle]",
+    "was": "More than 1,100 lakes and about 1,900 km of canoe routes managed by the Forest Service; a permit is always required to enter, and outfitters in Ely supply gear and routes. Check the Forest Service site for this year’s rules.",
+    "now": "More than 1,100 lakes and about 1,900 km of canoe routes, managed by the Forest Service, which says a permit is always required to enter; outfitters in Ely supply gear and routes. Permit and entry rules change, so check the Forest Service site before a trip.",
+    "why": "Owner note: name the manager, not the rules as fixed; wording now attributes the permit rule to the Forest Service and warns that rules change."
+   },
+   {
+    "field": "place.thingsToDo[Bear Head Lake]",
+    "was": "About 22 km southwest of Ely",
+    "now": "About 19 km southwest of Ely",
+    "why": "Straight-line distance from Ely to the park’s Wikipedia coordinates (47.795 N, 92.070 W) is about 19 km; Wikipedia’s 31 km is by road."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "was": "a million-acre lake wilderness",
+    "now": "a lake wilderness of about 440,000 ha",
+    "why": "Imperial unit in prose; BWCAW is 1,090,000 acres (440,000 ha)."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Ely lies about 125 km north of Duluth, the nearest city.",
+    "now": "Ely lies about 125 km north of Duluth, the regional centre (Wikipedia gives 160 km by road).",
+    "why": "“Nearest city” is an unsourced superlative (Babbitt and Tower are also cities); road distance added from Wikipedia."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Tourism to the Boundary Waters now carries an economy once built on iron mines.",
+    "now": "As the iron mines closed, tourism to the Boundary Waters became a mainstay of the town’s economy.",
+    "why": "Softened to what the Ely article says (a lively tourist trade replaced mining decline)."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Cold, dry and still for much of the year, then briefly green.",
+    "now": "Cold and snowy for much of the year, then briefly green.",
+    "why": "“Still” (calm air) has no source; snow cover is in the datasheet."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "arctic highs bring the deepest cold, as on 13 February 2021, when the town reached −46 °C.",
+    "now": "arctic outbreaks bring the deepest cold, and on 13 February 2021 the town reached −46 °C.",
+    "why": "No source ties the 2021 reading to an arctic high specifically."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "Fires closed the wilderness for weeks in 2021 and again in July 2026.",
+    "now": "Fire closed the whole wilderness for two weeks in 2021, and in July 2026 fires closed it again until limited access returned from 30 July.",
+    "why": "Closure lengths stated as the sources give them."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[Heavy rain]",
+    "was": "EPA: rainfall on the four wettest days of the year has risen about 35% across the Midwest, and severe storms are likely to intensify.",
+    "now": "EPA: rainfall on the four wettest days of the year has risen about 35% across the Midwest over the last half century, and severe rainstorms are likely to intensify.",
+    "why": "EPA says severe rainstorms, not severe storms, and gives the period."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "the national low that week, −49 °C, came from Cotton",
+    "now": "the region’s lowest reading, −49 °C at Cotton, Minnesota, was the national low that morning",
+    "why": "NWS Duluth quotes it as the national low for that morning and lists it as the lowest of 25–31 January in north-east Minnesota."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "Federal leases were refused in 2016, reinstated in 2018 and cancelled again in 2022.",
+    "now": "… cancelled again in 2022; a 20-year ban on mining in the watershed followed in 2023, and in 2026 the Senate voted 50–49 to repeal it.",
+    "why": "Stopping at 2022 implied the mine was settled; the Twin Metals article records the 2023 moratorium and the 2026 Senate repeal vote."
+   },
+   {
+    "field": "history.why",
+    "was": "The lakes freeze over and do not soften the cold. Valley stations at Embarrass and Tower …",
+    "now": "The lakes freeze for the winter, and none of the sources read credits them with softening the cold. Stations at Embarrass and near Tower …",
+    "why": "“Do not soften the cold” was an unsourced absence claim; Tower is not described as a valley station in any source read."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "Laws drew the wilderness line around the resorts.",
+    "now": "Laws then closed in on the resorts.",
+    "why": "The Thye–Blatnik Act bought resorts out; nothing says the boundary was drawn around them."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Lake and forest in the Boundary Waters of northern Minnesota, a U.S. government photo taken in June 2015",
+    "now": "The Boundary Waters Canoe Area Wilderness in Minnesota, in a U.S. Forest Service photo",
+    "why": "The Commons description says only “The Boundary Waters, Minnesota … Photo credit: U.S. Forest Service”; lake, forest and date are not in it (the date is camera metadata only)."
+   },
+   {
+    "field": "profile.deepSections[0] / history.why",
+    "was": "cold air settles in their lower ground",
+    "now": "cold air settles more readily around them (inference stated as such)",
+    "why": "NCEI station elevations contradict “lower ground”: Embarrass 434.3 m and Tower 2S 435.9 m against Ely 421.2 m."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "about 112 cm of snow on the ground at Tower on 2 February 1996, according to the state climatology office",
+    "why": "Only a secondhand local-history page attributes the 44-inch figure to the climatology office; the DNR page itself could not be opened."
+   }
+  ]
  }
 }
