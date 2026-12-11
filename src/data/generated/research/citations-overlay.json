@@ -775,30 +775,194 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Asheville Regional AP",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid-only climatology for the Asheville coordinates; station validation pending.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Asheville Regional Airport (USW00003812), annual and seasonal normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Annual precipitation normal 49.59 in (about 1,260 mm); annual snowfall normal 10.3 in (about 26 cm); December–February mean maximum about 10.6 °C and minimum about −0.9 °C; June–August mean maximum about 28.8 °C and minimum about 17.4 °C.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00003812&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,DJF-TMAX-NORMAL,JJA-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMIN-NORMAL"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "note": "Cross-checks the orographic precipitation gradient across the French Broad valley.",
-        "url": "https://prism.oregonstate.edu/"
+        "label": "NWS Greenville-Spartanburg — 26–27 September 2024 flood event summary (Helene)",
+        "kind": "noaa",
+        "note": "French Broad at Asheville crest 24.82 ft against 23.1 ft in July 1916 (about 0.5 m higher); Swannanoa at Biltmore Village 27.33 ft against 20.7 ft (about 2 m higher).",
+        "url": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum"
       },
       {
-        "label": "U.S. Census QuickFacts — Asheville city",
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, North Carolina",
+        "kind": "usda",
+        "note": "Asheville area shaded zone 7b (average annual extreme minimum −15 to −12.2 °C).",
+        "url": "https://planthardiness.ars.usda.gov/system/files/NC300_HS.png"
+      },
+      {
+        "label": "US EPA — What Climate Change Means for North Carolina (EPA 430-F-16-035, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf"
+      },
+      {
+        "label": "Wikipedia — Asheville, North Carolina (history, climate, transport, healthcare)",
+        "kind": "other",
+        "note": "Climate section draws on NOAA NowData and the 1991–2020 normals for Asheville Regional Airport.",
+        "url": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina"
+      },
+      {
+        "label": "Wikipedia — Mount Mitchell (elevation and 1991–2020 summit normals)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Mitchell"
+      },
+      {
+        "label": "Wikipedia — Biltmore Estate",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Biltmore_Estate"
+      },
+      {
+        "label": "Wikipedia — Black Mountain College",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Black_Mountain_College"
+      },
+      {
+        "label": "Wikipedia — Omni Grove Park Inn",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Omni_Grove_Park_Inn"
+      },
+      {
+        "label": "Wikipedia — Thomas Wolfe",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Wolfe"
+      },
+      {
+        "label": "Wikipedia — River Arts District",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/River_Arts_District"
+      },
+      {
+        "label": "National Park Service — Craggy Gardens, Blue Ridge Parkway milepost 364",
+        "kind": "other",
+        "url": "https://www.nps.gov/blri/planyourvisit/craggy-gardens.htm"
+      },
+      {
+        "label": "National Park Service — Folk Art Center, Blue Ridge Parkway milepost 382",
+        "kind": "other",
+        "url": "https://www.nps.gov/blri/planyourvisit/folk-art-center.htm"
+      },
+      {
+        "label": "NWS Morristown — Heavy rainfall climatology of the southern Appalachians",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/mrx/heavyrainclimo"
+      },
+      {
+        "label": "NWS — Mountain/valley fog",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/safety/fog-mountain-valley"
+      },
+      {
+        "label": "Archived NOAA/NCDC booklet — Climates of Western North Carolina (seen in search summary)",
+        "kind": "noaa",
+        "url": "https://webarchive.library.unt.edu/web/20090116024752/http://www.ncdc.noaa.gov/img/edu/Climates_of_Western_NC_Booklet.pdf"
+      },
+      {
+        "label": "WLOS — August is historically the foggiest month in western North Carolina (seen in search summary)",
+        "kind": "other",
+        "url": "https://wlos.com/news/local/story/august-foggiest-month-western-north-carolina-wnc-blue-ridge-parkway-foggy-weather-radiation-fog-geography-meteorology-winds-temperature-mountains"
+      },
+      {
+        "label": "US EPA — City of Asheville lifts systemwide boil water notice (18 November 2024)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/newsreleases/city-asheville-lifts-systemwide-boil-water-notice-issued-after-hurricane-helene"
+      },
+      {
+        "label": "USGS — Hurricane Helene’s deadly landslide legacy",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/news/featured-story/hurricane-helenes-deadly-landslide-legacy"
+      },
+      {
+        "label": "USDA Forest Service — Ecological Subregions, Section M221D Blue Ridge Mountains",
+        "kind": "usda",
+        "url": "https://www.fs.usda.gov/land/pubs/ecoregions/ch18.html"
+      },
+      {
+        "label": "PlantMaps — Asheville climate data (hardiness zone, seen in search summary)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/f/us/north-carolina/asheville/climate-data"
+      },
+      {
+        "label": "USDA ARS — USDA unveils updated plant hardiness zone map (2023, seen in search summary)",
+        "kind": "usda",
+        "url": "https://www.ars.usda.gov/news-events/news/research-news/2023/usda-unveils-updated-plant-hardiness-zone-map/"
+      },
+      {
+        "label": "NC State Extension, Henderson County — It’s apple harvest time in Henderson County (seen in search summary)",
+        "kind": "academic",
+        "url": "https://henderson.ces.ncsu.edu/2023/08/its-apple-harvest-time-in-henderson-county"
+      },
+      {
+        "label": "NC State Extension — Hope After Helene: resilience and renewal for N.C. apple growers (seen in search summary)",
+        "kind": "academic",
+        "url": "https://www.ces.ncsu.edu/2024/11/hope-after-helene-extension-promotes-resilience-renewal-for-n-c-apple-growers/"
+      },
+      {
+        "label": "NC State Extension — Growing blueberries in the home garden (seen in search summary)",
+        "kind": "academic",
+        "url": "https://content.ces.ncsu.edu/growing-blueberries-in-the-home-garden"
+      },
+      {
+        "label": "Buncombe County — Soil Survey of Buncombe County (seen in search summary)",
+        "kind": "usda",
+        "url": "https://www.buncombecounty.org/common/soil/Buncombe_SoilSurvey.pdf"
+      },
+      {
+        "label": "USDA NRCS — Official series description, Evard (seen in search summary)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/E/EVARD.html"
+      },
+      {
+        "label": "USDA NRCS — Official series description, Tate (seen in search summary)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TATE.html"
+      },
+      {
+        "label": "Wikipedia — 2016 Southeastern United States wildfires",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires"
+      },
+      {
+        "label": "Wikipedia — Woodfin, North Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Woodfin,_North_Carolina"
+      },
+      {
+        "label": "Wikipedia — Weaverville, North Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Weaverville,_North_Carolina"
+      },
+      {
+        "label": "Wikipedia — Black Mountain, North Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Black_Mountain,_North_Carolina"
+      },
+      {
+        "label": "Wikipedia — Biltmore Forest, North Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Biltmore_Forest,_North_Carolina"
+      },
+      {
+        "label": "City of Asheville — Asheville housing market report outlines challenges and gains (seen in search summary)",
+        "kind": "other",
+        "url": "https://www.ashevillenc.gov/news/asheville-housing-market-report-outlines-challenges-and-gains/"
+      },
+      {
+        "label": "U.S. Census QuickFacts — Asheville city, North Carolina",
         "kind": "other",
         "url": "https://www.census.gov/quickfacts/fact/table/ashevillecitynorthcarolina/PST045224"
       },
       {
-        "label": "Mission Hospital — Asheville",
+        "label": "Wikimedia Commons — File:Blue Ridge Mountains - Asheville.jpg (CC BY-SA 4.0)",
         "kind": "other",
-        "url": "https://www.missionhealth.org/location-hub/mission-hospital/"
-      },
-      {
-        "label": "City of Asheville — hazard mitigation context",
-        "kind": "other",
-        "url": "https://www.ashevillenc.gov/department/community_resilience/hazard_mitigation/"
+        "url": "https://commons.wikimedia.org/wiki/File:Blue_Ridge_Mountains_-_Asheville.jpg"
       }
     ],
     "ashland-or": [
@@ -3020,35 +3184,218 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA - Boone coop normals",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid-only climatology; station validation pending. Grid cell at an elevation of 994 m.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Boone 1 SE, NC (USC00310982), annual and seasonal normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Station at an elevation of 945 m, about 3 km east of the atlas point; annual snowfall normal about 65 cm, precipitation about 1,502 mm, winter highs about 6.5°C and lows about −4.8°C, summer highs about 25.3°C and lows about 13.3°C.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00310982&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,DJF-TMAX-NORMAL,JJA-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMIN-NORMAL&includeStationName=true&includeStationLocation=1"
       },
       {
-        "label": "Weather Spark - Boone average weather",
-        "kind": "other",
-        "url": "https://weatherspark.com/y/17975/Average-Weather-in-Boone-North-Carolina-United-States-Year-Round"
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, North Carolina",
+        "kind": "usda",
+        "url": "https://planthardiness.ars.usda.gov/system/files/NC300_HS.png"
       },
       {
-        "label": "Climate-Data.org - Boone humidity and sunshine",
-        "kind": "other",
-        "note": "Humidity is reported directly; sunshinePct is approximated from reported average daily sun hours divided by possible daylight at Boone latitude.",
-        "url": "https://en.climate-data.org/north-america/united-states-of-america/north-carolina/boone-18171/"
+        "label": "US EPA — What Climate Change Means for North Carolina (EPA 430-F-16-035, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf"
       },
       {
-        "label": "UNC Health Appalachian - Watauga Medical Center",
-        "kind": "other",
-        "url": "https://www.unchealthappalachian.org/locations/profile/watauga-medical-center/"
+        "label": "NWS Blacksburg — Top weather events of 2024 (Helene)",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/rnk/Top5WxEvents2024"
       },
       {
-        "label": "High Country Regional Hazard Mitigation Plan",
-        "kind": "other",
-        "url": "https://www.ashecountygov.com/hifi/files/departments/emergency-management/High_Country_Regional_Hazard_Mitigation_Plan_Update_20170907_PUBLIC_reduced.pdf"
+        "label": "USGS — Field observations of landslides from Hurricane Helene in the Blue Ridge of northwestern North Carolina and northeastern Tennessee (Merschat, 2025)",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/media/videos/field-observations-landslides-hurricane-helene-blue-ridge-northwestern-north-carolina"
       },
       {
-        "label": "U.S. Census QuickFacts - Boone town",
+        "label": "National Park Service — Linn Cove Viaduct, Blue Ridge Parkway",
         "kind": "other",
-        "url": "https://www.census.gov/quickfacts/fact/table/boonetownnorthcarolina/PST045225"
+        "url": "https://www.nps.gov/blri/planyourvisit/linn-cove-viaduct.htm"
+      },
+      {
+        "label": "Wikipedia — Boone, North Carolina (history, climate table, 2020 census)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Boone,_North_Carolina"
+      },
+      {
+        "label": "Wikipedia — Watauga County, North Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Watauga_County,_North_Carolina"
+      },
+      {
+        "label": "Wikipedia — Appalachian State University",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Appalachian_State_University"
+      },
+      {
+        "label": "Wikipedia — Grandfather Mountain",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Grandfather_Mountain"
+      },
+      {
+        "label": "Wikipedia — Effects of Hurricane Helene in North Carolina (Watauga County)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Helene_in_North_Carolina"
+      },
+      {
+        "label": "Wikipedia — Blowing Rock, North Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Blowing_Rock,_North_Carolina"
+      },
+      {
+        "label": "Wikipedia — Beech Mountain, North Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Beech_Mountain,_North_Carolina"
+      },
+      {
+        "label": "Wikipedia — Valle Crucis, North Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Valle_Crucis,_North_Carolina"
+      },
+      {
+        "label": "Wikipedia — Deep Gap, North Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Deep_Gap,_North_Carolina"
+      },
+      {
+        "label": "Wikipedia — Elk Knob State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Elk_Knob_State_Park"
+      },
+      {
+        "label": "Wikipedia — Howard Knob",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Howard_Knob"
+      },
+      {
+        "label": "Wikipedia — Tweetsie Railroad",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tweetsie_Railroad"
+      },
+      {
+        "label": "Wikipedia — East Tennessee and Western North Carolina Railroad",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/East_Tennessee_and_Western_North_Carolina_Railroad"
+      },
+      {
+        "label": "Wikipedia — Doc Watson",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Doc_Watson"
+      },
+      {
+        "label": "Wikipedia — Horn in the West",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Horn_in_the_West"
+      },
+      {
+        "label": "Wikipedia — Moses H. Cone Memorial Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Moses_H._Cone_Memorial_Park"
+      },
+      {
+        "label": "Wikipedia — New River (Kanawha River tributary)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/New_River_(Kanawha_River_tributary)"
+      },
+      {
+        "label": "Wikipedia — Fraser fir",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fraser_fir"
+      },
+      {
+        "label": "Wikipedia — 2025 North Carolina wildfires",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2025_North_Carolina_wildfires"
+      },
+      {
+        "label": "Wikipedia — 2016 Southeastern United States wildfires",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires"
+      },
+      {
+        "label": "NC State Climate Office — Rapid reaction: historic flooding follows Helene in western NC (Boone three-day total)",
+        "kind": "academic",
+        "note": "Read through a web-search summary; the page itself was not opened. Boone 1 SE cooperative station about 423 mm, 25–27 September 2024.",
+        "url": "https://climate.ncsu.edu/blog/2024/09/rapid-reaction-historic-flooding-follows-helene-in-western-nc/"
+      },
+      {
+        "label": "NC Cooperative Extension, Watauga County — 2024 apple chart and apple fact sheet",
+        "kind": "usda",
+        "note": "Read through a web-search summary; the PDF itself was not opened.",
+        "url": "https://watauga.ces.ncsu.edu/wp-content/uploads/2024/01/2024-Apple-Chart-final.pdf"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description: Watauga",
+        "kind": "usda",
+        "note": "Read through a web-search summary; the page itself was not opened.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WATAUGA.html"
+      },
+      {
+        "label": "Appalachian Regional Healthcare System — Watauga Medical Center",
+        "kind": "other",
+        "note": "Read through a web-search summary; the page itself was not opened.",
+        "url": "https://apprhs.org/future-healthcare-watauga-medical-center/"
+      },
+      {
+        "label": "Wikimedia Commons — Boone NC - aerial.jpg (CC BY 2.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Boone_NC_-_aerial.jpg"
+      },
+      {
+        "label": "AP via ABC News — After Helene’s destruction, a mountain town reliant on fall tourism wonders what’s next",
+        "kind": "other",
+        "note": "Read through a web-search summary; King Street flooding.",
+        "url": "https://abcnews.go.com/US/wireStory/after-helenes-destruction-mountain-town-reliant-fall-tourism-114403613"
+      },
+      {
+        "label": "WataugaOnline — Banner Elk Fire Rescue statement on 160-acre wildfire",
+        "kind": "other",
+        "note": "Read through a web-search summary; about 160 acres (about 65 ha), debris burning.",
+        "url": "https://wataugaonline.com/banner-elk-fire-rescue-statement-on-historic-160-acre-wildfire"
+      },
+      {
+        "label": "ARHS — ARHS now UNC Health Appalachian",
+        "kind": "other",
+        "note": "Read through a web-search summary; renamed July 2023.",
+        "url": "https://apprhs.org/arhs-now-unchappalachian/"
+      },
+      {
+        "label": "NC Cooperative Extension, Watauga County — 2021 fruit plant sale",
+        "kind": "usda",
+        "note": "Read through a web-search summary.",
+        "url": "https://watauga.ces.ncsu.edu/2021/02/watauga-fruit-plant-sale-now-open"
+      },
+      {
+        "label": "Watauga County 4-H — A Bite of Heritage: Heirloom Apples (2013)",
+        "kind": "other",
+        "note": "Read through a web-search summary.",
+        "url": "https://watauga4h.blogspot.com/2013/02/heirloom-apples.html"
+      },
+      {
+        "label": "NC Cooperative Extension, Watauga County — Apple fact sheet (2018)",
+        "kind": "usda",
+        "note": "Read through a web-search summary.",
+        "url": "https://watauga.ces.ncsu.edu/wp-content/uploads/2018/01/Apple-Fact-Sheet-2018.pdf"
+      },
+      {
+        "label": "PlantMaps — Boone, North Carolina climate data (hardiness zone)",
+        "kind": "other",
+        "note": "Read through a web-search summary; second source for zone 7a.",
+        "url": "https://www.plantmaps.com/en/clim/c/us/north-carolina/boone/climate-data"
+      },
+      {
+        "label": "NPR — Doc Watson, folk music icon, dies at 89 (2012)",
+        "kind": "other",
+        "note": "Read through a web-search summary.",
+        "url": "https://www.npr.org/sections/therecord/2012/05/29/153697428/doc-watson-folk-music-icon-dies-at-89"
       }
     ],
     "borrego-springs-ca": [
@@ -11340,24 +11687,220 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Houghton coop",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid-only; station validation pending.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Hancock Houghton County Airport (USW00014858)",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Maximum at or below 0 °C on 95.7 days a year; minimum at or below −17.8 °C on 16.7 nights.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&startDate=0001-01-01&endDate=9996-12-31&stations=USW00014858&format=pdf"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Michigan",
+        "kind": "usda",
+        "note": "Houghton area shaded 5b.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/MI300_HS.png"
       },
       {
-        "label": "Michigan Tech — community",
+        "label": "NWS Marquette — 2018 Father’s Day weekend flooding",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/mqt/fathersday2018weekendflooding"
+      },
+      {
+        "label": "NWS Marquette — Heavy end-of-year lake effect snow (whiteouts, wind chills, radar coverage)",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/mqt/HeavyLakeEffectSnow"
+      },
+      {
+        "label": "NPS Keweenaw National Historical Park — Environmental impacts of mining in the Keweenaw",
         "kind": "other",
-        "url": "https://www.mtu.edu/"
+        "url": "https://www.nps.gov/kewe/learn/nature/environmental-impacts-of-mining-in-the-keweenaw.htm"
       },
       {
-        "label": "UP Health System — Marquette",
+        "label": "NPS Isle Royale — RANGER III passenger ferry",
         "kind": "other",
-        "url": "https://www.mgh.org/"
+        "url": "https://www.nps.gov/isro/planyourvisit/ranger-iii-info.htm"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Michigan (EPA 430-F-16-024, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf"
+      },
+      {
+        "label": "Wikipedia — Houghton, Michigan (history, climate table, 2020 census, transport)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Houghton,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Keweenaw Peninsula (geology, snowfall, Native copper mining)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Keweenaw_Peninsula"
+      },
+      {
+        "label": "Wikipedia — Quincy Mine",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Quincy_Mine"
+      },
+      {
+        "label": "Wikipedia — Portage Lake Lift Bridge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Portage_Lake_Lift_Bridge"
+      },
+      {
+        "label": "Wikipedia — Italian Hall disaster",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Italian_Hall_disaster"
+      },
+      {
+        "label": "Wikipedia — Douglass Houghton",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Douglass_Houghton"
+      },
+      {
+        "label": "Wikipedia — Ontonagon Boulder",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ontonagon_Boulder"
+      },
+      {
+        "label": "Wikipedia — Michigan Technological University",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Michigan_Technological_University"
+      },
+      {
+        "label": "Wikipedia — Keweenaw National Historical Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Keweenaw_National_Historical_Park"
+      },
+      {
+        "label": "Wikipedia — L’Anse Indian Reservation (Keweenaw Bay Indian Community)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/L%27Anse_Indian_Reservation"
+      },
+      {
+        "label": "Wikipedia — Hancock, Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hancock,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Calumet, Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Calumet,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Chassell, Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Chassell,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Copper Harbor, Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Copper_Harbor,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Houghton County Memorial Airport",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Houghton_County_Memorial_Airport"
+      },
+      {
+        "label": "Wikipedia — Mont Ripley",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mont_Ripley"
+      },
+      {
+        "label": "Wikimedia Commons — Houghton 2019 Aerial.jpg (CC BY-SA 4.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Houghton_2019_Aerial.jpg"
+      },
+      {
+        "label": "Michigan Tech — Winter Carnival history",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://www.mtu.edu/winter-carnival/about/history/index.html"
+      },
+      {
+        "label": "MSU Extension — Upper Peninsula Michigan gardening calendar",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://www.canr.msu.edu/resources/upper-peninsula-michigan-gardening-calendar"
+      },
+      {
+        "label": "MSU Extension — Getting started with field crops and hay in Michigan’s Upper Peninsula",
+        "kind": "academic",
+        "note": "Read as a search result: Ontonagon and Houghton counties contain large tracts of clay soils with relatively poor drainage.",
+        "url": "https://www.canr.msu.edu/news/getting_started_with_field_crops_and_hay_in_michigans_upper_peninsula"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description: Trimountain",
+        "kind": "usda",
+        "note": "Read as a search result; the site could not be opened from here.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/Trimountain.html"
+      },
+      {
+        "label": "NWS Marquette — June 2018 hydrologic summary (E5)",
+        "kind": "noaa",
+        "note": "June 2018 at Houghton Airport: 9.48 in (about 241 mm), ranked first; one Flash Flood Emergency issued that month.",
+        "url": "https://www.weather.gov/media/mqt/hydro/201806E5.pdf"
+      },
+      {
+        "label": "International Joint Commission — Lake Superior outflows and expected conditions, September 2019",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.ijc.org/en/lsbc/update-lake-superior-outflows-and-expected-conditions-september-2019"
+      },
+      {
+        "label": "Michigan EGLE — Saving Buffalo Reef",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.michigan.gov/egle/about/organization/water-resources/great-lakes-coordination/lake-superior/saving-buffalo-reef"
+      },
+      {
+        "label": "Michigan Tech Archives — Fire on the banks of the Ontonagon (1896)",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://blogs.mtu.edu/archives/2020/08/14/flashback-friday-fire-on-the-banks-of-the-ontonagon"
+      },
+      {
+        "label": "Keweenaw Now — Apple tree restoration project at Central (2009), Keweenaw Land Trust and Keweenaw County Historical Society",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://keweenawnow.blogspot.com/2009/09/apple-tree-restoration-project-in.html"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1981–2010, Hancock Houghton County Airport (USW00014858)",
+        "kind": "noaa",
+        "note": "Snowfall normal 207.7 in (about 528 cm); January 68.8 in (about 175 cm), December 52.9 in (about 134 cm), April 7.8 in (about 20 cm), November 22.2 in (about 56 cm).",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly&startDate=0001-01-01&endDate=9996-12-31&stations=USW00014858&format=pdf"
+      },
+      {
+        "label": "Wikipedia — Lake-effect snow (mechanism)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake-effect_snow"
+      },
+      {
+        "label": "NPS Isle Royale — Directions and transportation (Ranger III travel time)",
+        "kind": "other",
+        "url": "https://www.nps.gov/isro/planyourvisit/directions.htm"
+      },
+      {
+        "label": "Michigan EGLE — Wildfire smoke and pollution: a primer on Michigan’s attainment status (2023)",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.michigan.gov/egle/newsroom/mi-environment/2023/08/28/wildfire-smoke-and-pollution-a-primer-on-michigans-attainment-status"
+      },
+      {
+        "label": "Visit Keweenaw — A taste of the Keweenaw: thimbleberries",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.visitkeweenaw.com/blog/post/a-taste-of-the-keweenaw-thimbleberries/"
+      },
+      {
+        "label": "Keweenaw Now — Volunteers to prune Central’s heritage apple trees (2010)",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://keweenawnow.blogspot.com/2010/04/volunteers-to-prune-centrals-heritage.html"
       }
     ],
     "huachuca-az": [
@@ -12638,29 +13181,159 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Key West International AP",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Validation status: reviewed exception, awaiting a reviewed station mapping; moderate confidence.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NWS Key West — Florida Keys climatology",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "No record of frost, ice, sleet or snow in Key West; Dec–Apr gets just under 25% and Jun–Oct about 65% of annual rain; records since 1871.",
+        "url": "https://www.weather.gov/key/climate"
       },
       {
-        "label": "NOAA Hurricane Center — tropical cyclone climatology",
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Florida",
+        "kind": "usda",
+        "note": "The map labels the Florida Keys zone 11b: an average annual extreme minimum of 7.2–10 °C, 1991–2020.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/FL300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Florida (EPA 430-F-16-011, 2016)",
+        "kind": "epa",
+        "note": "Sea rising about 25 mm a decade at an increasing rate; likely about 0.3–1.2 m higher in the next century; hurricane wind speeds and rainfall rates likely to increase.",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-fl.pdf"
+      },
+      {
+        "label": "NWS Miami — Hurricane Irma, 10 September 2017",
         "kind": "noaa",
-        "url": "https://www.nhc.noaa.gov/climo/"
+        "note": "Eye made landfall on Cudjoe Key at 9:10 am on 10 September 2017 as a Category 4 with winds of about 210 km/h.",
+        "url": "https://www.weather.gov/mfl/hurricaneirma"
       },
       {
-        "label": "Monroe County — emergency management",
+        "label": "Wikipedia — Key West, Florida (geography, climate, history, 2020 census)",
         "kind": "other",
-        "url": "https://www.monroecounty-fl.gov/142/Emergency-Management"
+        "url": "https://en.wikipedia.org/wiki/Key_West,_Florida"
       },
       {
-        "label": "Florida Keys National Marine Sanctuary — climate context",
+        "label": "Wikipedia — Florida Keys (geology and flora)",
         "kind": "other",
-        "url": "https://floridakeys.noaa.gov/"
+        "url": "https://en.wikipedia.org/wiki/Florida_Keys"
       },
       {
-        "label": "NWS Key West — tropical cyclone climatology",
+        "label": "NPS — Dry Tortugas National Park",
         "kind": "other",
-        "url": "https://www.weather.gov/key/"
+        "url": "https://www.nps.gov/drto/index.htm"
+      },
+      {
+        "label": "USFWS — National Key Deer Refuge",
+        "kind": "other",
+        "url": "https://www.fws.gov/refuge/national-key-deer"
+      },
+      {
+        "label": "USFWS — Key West National Wildlife Refuge",
+        "kind": "other",
+        "url": "https://www.fws.gov/refuge/key-west"
+      },
+      {
+        "label": "Wikipedia — Wrecking in the Florida Keys",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wrecking_in_the_Florida_Keys"
+      },
+      {
+        "label": "Wikipedia — Conch Republic",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Conch_Republic"
+      },
+      {
+        "label": "Wikipedia — Ernest Hemingway House",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ernest_Hemingway_House"
+      },
+      {
+        "label": "Wikipedia — Harry S. Truman Little White House",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Harry_S._Truman_Little_White_House"
+      },
+      {
+        "label": "Wikipedia — Nuestra Señora de Atocha",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_Atocha"
+      },
+      {
+        "label": "Wikipedia — Monroe County, Florida (2020 census)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Monroe_County,_Florida"
+      },
+      {
+        "label": "Wikipedia — Stock Island, Florida (2020 census, US 1 mile markers)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Stock_Island,_Florida"
+      },
+      {
+        "label": "Wikipedia — Big Coppitt Key, Florida (2020 census)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Big_Coppitt_Key,_Florida"
+      },
+      {
+        "label": "Wikipedia — Big Pine Key, Florida (2020 census, Key deer)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Big_Pine_Key,_Florida"
+      },
+      {
+        "label": "Wikipedia — Cudjoe Key, Florida (coordinates)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cudjoe_Key,_Florida"
+      },
+      {
+        "label": "UF/IFAS Monroe County Extension — Deciphering Florida Keys Soil (pH 7.2–8.4; search summary)",
+        "kind": "academic",
+        "url": "https://blogs.ifas.ufl.edu/monroeco/2024/05/16/deciphering-florida-keys-soil-pre-garden-essentials/"
+      },
+      {
+        "label": "Monroe County Extension — Tropical fruit care in the Florida Keys (sun, water, salt, wind; search summary)",
+        "kind": "academic",
+        "url": "https://mail.growables.org/information/documents/TropicalFruitCareMonroeCountyExtension.pdf"
+      },
+      {
+        "label": "USDA NRCS — Keywest soil series official description (search summary)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KEYWEST.html"
+      },
+      {
+        "label": "UF/IFAS CH092 — Key lime growing in the Florida home landscape (search summary)",
+        "kind": "academic",
+        "url": "https://ask.ifas.ufl.edu/publication/CH092"
+      },
+      {
+        "label": "UF/IFAS MG216 — Mango growing in the Florida home landscape (search summary)",
+        "kind": "academic",
+        "url": "https://ask.ifas.ufl.edu/publication/MG216"
+      },
+      {
+        "label": "UF/IFAS MG374 — Florida peach and nectarine varieties (search summary)",
+        "kind": "academic",
+        "url": "https://ask.ifas.ufl.edu/publication/MG374"
+      },
+      {
+        "label": "UF/IFAS HS322 — tropical fruit and flooding, rocky soils (search summary)",
+        "kind": "academic",
+        "url": "https://ask.ifas.ufl.edu/publication/HS322"
+      },
+      {
+        "label": "UF/IFAS Monroe County — Everglades tomato, a summer tomato for the Keys (search summary)",
+        "kind": "academic",
+        "url": "https://blogs.ifas.ufl.edu/monroeco/2020/04/20/everglades-tomato-a-summer-tomato-for-the-keys"
+      },
+      {
+        "label": "UF/IFAS Monroe County — Roselle, the Florida cranberry (search summary)",
+        "kind": "academic",
+        "url": "https://blogs.ifas.ufl.edu/monroeco/2020/04/03/roselle-the-florida-cranberry/"
+      },
+      {
+        "label": "Wikimedia Commons — Sunset Key and Sailboats, Florida, 2025 (CC0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Sunset_Key_and_Sailboats,_Florida,_2025.jpg"
       }
     ],
     "klamath-falls-upper-klamath-basin-or": [
@@ -15279,14 +15952,222 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Marquette 1991–2020",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USW00014838, Marquette (generated climate record)",
+        "kind": "daymet",
+        "note": "Station 1.2 km away with 34 overlapping years; the lake keeps nights at the shore milder than the grid.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
+        "label": "Wikipedia — Marquette, Michigan (history, climate table of NOAA 1991–2020 normals, 2020 census, parks, transport)",
+        "kind": "other",
+        "note": "City station normals: annual snowfall 102.0 in (about 259 cm); 11.6 nights a year at or below 0 °F (about −18 °C); 3.4 days above 90 °F (about 32 °C).",
+        "url": "https://en.wikipedia.org/wiki/Marquette,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Negaunee, Michigan (climate table of NOAA 1981–2010 normals for NWS Marquette WFO)",
+        "kind": "other",
+        "note": "Annual snowfall 203.3 in (about 516 cm) at the Weather Service office.",
+        "url": "https://en.wikipedia.org/wiki/Negaunee,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Ishpeming, Michigan (NOAA 1991–2020 normals, 2020 census)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ishpeming,_Michigan"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Michigan",
+        "kind": "usda",
+        "note": "Read from the map image: the lakeshore at Marquette is shaded 5b with small 6a patches at the shore; 5a and 4b inland.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/MI300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Michigan (EPA 430-F-16-024, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf"
+      },
+      {
+        "label": "NWS Marquette — Strong fall storm brings high winds and waves, 24 October 2017",
+        "kind": "noaa",
+        "note": "Gusts of 50–60 mph (about 80–95 km/h); waves 20–30 ft (about 6–9 m) near Granite Island.",
+        "url": "https://www.weather.gov/mqt/StrongFallStorm10242017"
+      },
+      {
+        "label": "NPS — Directions, Pictured Rocks National Lakeshore",
+        "kind": "other",
+        "url": "https://www.nps.gov/piro/planyourvisit/directions.htm"
+      },
+      {
+        "label": "Wikipedia — Silver Lake Dam (Michigan): 2003 failure and Dead River flood",
+        "kind": "other",
+        "note": "4–5 in (about 10–13 cm) of rain in 48 hours, warm weather and deep frost; dam 30 miles (about 48 km) upstream of Marquette.",
+        "url": "https://en.wikipedia.org/wiki/Silver_Lake_Dam_(Michigan)"
+      },
+      {
+        "label": "Wikipedia — Lake Superior (water levels, warming, ice cover)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake_Superior"
+      },
+      {
+        "label": "Wikipedia — Presque Isle Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Presque_Isle_Park"
+      },
+      {
+        "label": "Wikipedia — William Austin Burt",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/William_Austin_Burt"
+      },
+      {
+        "label": "Wikipedia — Anatomy of a Murder",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder"
+      },
+      {
+        "label": "Wikipedia — John D. Voelker",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/John_D._Voelker"
+      },
+      {
+        "label": "Wikipedia — Marquette Harbor Light",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Marquette_Harbor_Light"
+      },
+      {
+        "label": "Wikipedia — Superior Dome",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Superior_Dome"
+      },
+      {
+        "label": "Wikipedia — Big Bay, Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Big_Bay,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Harvey, Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Harvey,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Munising, Michigan (coordinates)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Munising,_Michigan"
+      },
+      {
+        "label": "Wikimedia Commons — Lake Superior from Marquette (8741871552).jpg (CC BY-SA 2.0, NOAA GLERL)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Lake_Superior_from_Marquette_(8741871552).jpg"
+      },
+      {
+        "label": "Michigan DNR — Ridge Fire and Rugged Terrain Complex updates (October–November 2026)",
+        "kind": "other",
+        "note": "Read as search results: Ridge Fire about 10 miles (about 16 km) northwest of Marquette, about 500 acres (about 200 ha).",
+        "url": "https://www.michigan.gov/dnr/about/newsroom/releases/2026/11/13/third-fire-in-rugged-terrain-complex-is-now-fully-contained"
+      },
+      {
+        "label": "Michigan EGLE — Air quality alert for five Upper Peninsula counties (12 October 2026)",
+        "kind": "other",
+        "note": "Read as a search result: Baraga, Marquette, Iron, Dickinson and Menominee counties.",
+        "url": "https://www.michigan.gov/egle/newsroom/press-releases/2026/10/12/air-quality-alert"
+      },
+      {
+        "label": "Michigan DNR — Crews battle 16 small fires across the Upper Peninsula (October 2024)",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.michigan.gov/dnr/about/newsroom/releases/2024/10/11/dnr-urges-extreme-fire-caution-as-crews-battle-16-small-fires-across-the-upper-peninsula"
+      },
+      {
+        "label": "Michigan EGLE — Wildfire smoke in Michigan resulted in several firsts (June 2023)",
+        "kind": "other",
+        "note": "Read as a search result: first Action Day advisory for any pollutant in the Upper Peninsula.",
+        "url": "https://michigan.gov/egle/newsroom/mi-environment/2023/06/14/wildfire-smoke-in-michigan-resulted-in-several-firsts"
+      },
+      {
+        "label": "FEMA — Lakeshore Boulevard relocation, Marquette: environmental assessment (2020)",
+        "kind": "fema",
+        "note": "Read as a search result: road moved 300–400 ft (about 90–120 m) inland and raised 4–5 ft (about 1.2–1.5 m).",
+        "url": "https://www.fema.gov/sites/default/files/2020-08/fema_lakeshore-boulevard_050120.pdf"
+      },
+      {
+        "label": "City of Marquette — Lakeshore Boulevard, Hawley Street to Wright Street",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.marquettemi.gov/?p=9652"
+      },
+      {
+        "label": "MSU Extension — Soil association map of Michigan (E1550)",
+        "kind": "academic",
+        "note": "Read as a search result: 1981 edition, Kalkaska–Keweenaw–Munising association.",
+        "url": "https://www.canr.msu.edu/resources/soil_association_map_of_michigan_e1550"
+      },
+      {
+        "label": "MSU Extension — Upper Peninsula Michigan gardening calendar",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://www.canr.msu.edu/resources/upper-peninsula-michigan-gardening-calendar"
+      },
+      {
+        "label": "Historical Marker Database — Jackson Mine marker, Negaunee",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.hmdb.org/m.asp?m=76314"
+      },
+      {
+        "label": "Michigan Public — Marquette ore docks a reminder of the city’s maritime and mining heritage (2015)",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.michiganpublic.org/transportation/2015-09-01/marquette-ore-docks-a-reminder-of-the-citys-maritime-and-mining-heritage"
+      },
+      {
+        "label": "Hiking Project — Sugarloaf Mountain",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://hikingproject.com/trail/7055891/sugarloaf-mountain"
+      },
+      {
+        "label": "Wikipedia — Jackson Mine (Burt’s compass readings, Marji-Gesick)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Jackson_Mine"
+      },
+      {
+        "label": "Wikipedia — Laughing Whitefish (Kobogum v. Jackson Iron Co.)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Laughing_Whitefish"
+      },
+      {
+        "label": "NWS Marquette — Station history",
+        "kind": "noaa",
+        "note": "Office about eight miles (13 km) west of downtown in Negaunee Township, on ground rising over 750 ft (about 230 m) above the shore.",
+        "url": "https://www.weather.gov/mqt/stationhistory"
+      },
+      {
+        "label": "University of Minnesota — Zestar! cold-hardy, early-season apple",
+        "kind": "academic",
+        "note": "Read as a search result: grows best in zones 3 and 4.",
+        "url": "https://license.umn.edu/product/zestar-cold-hardy-early-season-apple-variety"
+      },
+      {
+        "label": "Michigan state soil booklet (Kalkaska sand)",
+        "kind": "other",
+        "note": "Read as a search result: low available water capacity.",
+        "url": "https://www.soils4teachers.org/files/s4t/k12outreach/mi-state-soil-booklet.pdf"
+      },
+      {
+        "label": "PlantMaps — Marquette, Michigan climate data",
+        "kind": "other",
+        "note": "Read as a search result: lists Marquette as 6a, with 5b on the 2012 map.",
+        "url": "https://www.plantmaps.com/en/clim/c/us/michigan/marquette/climate-data"
+      },
+      {
+        "label": "Wikiwand mirror of Wikipedia — Negaunee, Michigan (older revision: Old Town abandoned over cave-in risk)",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.wikiwand.com/en/Negaunee,_Michigan"
+      },
+      {
+        "label": "Historic Adventure blog — Old Town Negaunee (abandonment from 1927; over half by 1955)",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://historicadventure.blogspot.com/2015/11/old-town-negaunee-and-ore-concentration.html"
       }
     ],
     "mazamitla-mx": [
@@ -25718,24 +26599,173 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Viroqua coop",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid-only climatology; station validation pending. Grid cell at an elevation of 387 m.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Viroqua (USC00478827)",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Station at an elevation of 382.5 m; annual snowfall normal about 120 cm; snow depth of about 2.5 cm or more on about 94 days; precipitation about 965 mm.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00478827&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,ANN-SNWD-AVGNDS-GE001WI,DJF-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
       },
       {
-        "label": "USDA NRCS Driftless soils",
+        "label": "NWS La Crosse — severe weather and flooding, 27–28 August 2018",
+        "kind": "noaa",
+        "note": "Record Kickapoo crests; about 305 mm over 26–29 August at an observer near Westby.",
+        "url": "https://www.weather.gov/arx/aug2818"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Wisconsin",
         "kind": "usda",
-        "url": "https://planthardiness.ars.usda.gov/"
+        "note": "Viroqua and western Vernon County shaded 5a; branching threads of colder 4b follow the Kickapoo valley system in eastern Vernon County (checked on the map image).",
+        "url": "https://planthardiness.ars.usda.gov/system/files/WI300_HS.png"
       },
       {
-        "label": "Gundersen Health System — La Crosse",
-        "kind": "other",
-        "url": "https://www.gundersenhealth.org/"
+        "label": "EPA — What Climate Change Means for Wisconsin (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wi.pdf"
       },
       {
-        "label": "Vernon County — emergency management",
+        "label": "Wikipedia — Driftless Area (geology, karst, vegetation, floods)",
         "kind": "other",
-        "url": "https://www.vernoncounty.org/"
+        "url": "https://en.wikipedia.org/wiki/Driftless_Area"
+      },
+      {
+        "label": "Wikipedia — Kickapoo River (watershed, La Farge dam, 2018 flood)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Kickapoo_River"
+      },
+      {
+        "label": "Wikipedia — Viroqua, Wisconsin (history, climate table, economy)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Viroqua,_Wisconsin"
+      },
+      {
+        "label": "Wikipedia — Battle of Bad Axe",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Bad_Axe"
+      },
+      {
+        "label": "Wikipedia — Cheyenne Valley, Wisconsin",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cheyenne_Valley,_Wisconsin"
+      },
+      {
+        "label": "Wikipedia — Vernon County, Wisconsin (history, 2020 housing, ancestry, religion)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Vernon_County,_Wisconsin"
+      },
+      {
+        "label": "Wikipedia — La Crosse, Wisconsin (1991–2020 airport normals, Gundersen trauma centre)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/La_Crosse,_Wisconsin"
+      },
+      {
+        "label": "Wikipedia — Westby, Wisconsin",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Westby,_Wisconsin"
+      },
+      {
+        "label": "Wikipedia — Coon Valley, Wisconsin",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Coon_Valley,_Wisconsin"
+      },
+      {
+        "label": "Wikipedia — La Farge, Wisconsin",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/La_Farge,_Wisconsin"
+      },
+      {
+        "label": "Wikipedia — Readstown, Wisconsin",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Readstown,_Wisconsin"
+      },
+      {
+        "label": "Wikipedia — Hillsboro, Wisconsin",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hillsboro,_Wisconsin"
+      },
+      {
+        "label": "Wikipedia — Gays Mills, Wisconsin (orchards, 2007–2008 floods)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Gays_Mills,_Wisconsin"
+      },
+      {
+        "label": "Wikipedia — Wildcat Mountain State Park (area, geology, lumber and ginseng history)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wildcat_Mountain_State_Park"
+      },
+      {
+        "label": "Wikipedia — Organic Valley",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Organic_Valley"
+      },
+      {
+        "label": "Wikimedia Commons — Viroqua, Wisconsin skyline.jpg (CC0, 5 May 2023)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Viroqua,_Wisconsin_skyline.jpg"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Fayette series",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FAYETTE.html"
+      },
+      {
+        "label": "USDA NRCS — The first demonstration project: Coon Creek watershed",
+        "kind": "usda",
+        "url": "https://www.nrcs.usda.gov/our-agency/news/the-first-demonstration-project-coon-creek-watershed"
+      },
+      {
+        "label": "UW–Madison Extension — Coon Creek and West Fork Kickapoo watershed summary report (2018 dam breaches)",
+        "kind": "academic",
+        "url": "https://naturalresources.extension.wisc.edu/files/2026/03/CC-WFK-Summary-Report-Design-MW-Finalv2.pdf"
+      },
+      {
+        "label": "UW–Madison Extension (Barron County) — Growing Apples in Wisconsin",
+        "kind": "academic",
+        "url": "https://barron.extension.wisc.edu/files/2023/02/Growing-Apples-in-Wisconsin.pdf"
+      },
+      {
+        "label": "Wisconsin Legislative Audit Bureau — Report 99-9, Kickapoo Valley Reserve",
+        "kind": "other",
+        "url": "https://legis.wisconsin.gov/LAB/media/2405/99-9full.pdf"
+      },
+      {
+        "label": "Kickapoo Valley Reserve — history of the reserve",
+        "kind": "other",
+        "url": "https://kickapoovalley.wi.gov/About-Us/History/Kickapoo-Valley-Reserve/"
+      },
+      {
+        "label": "Wisconsin Public Radio — worst air quality in more than a decade (June 2023 wildfire smoke)",
+        "kind": "other",
+        "url": "https://www.wpr.org/health/worst-air-quality-more-decade-wisconsin-communities-continue-deal-wildfire-smoke"
+      },
+      {
+        "label": "Wisconsin Public Radio — new USDA plant hardiness zones for Wisconsin gardeners",
+        "kind": "other",
+        "url": "https://www.wpr.org/agriculture/new-usda-plant-hardiness-zones-wisconsin-gardeners"
+      },
+      {
+        "label": "Plantmaps — Viroqua, Wisconsin hardiness zone and climate data",
+        "kind": "other",
+        "url": "https://plantmaps.com/en/clim/f/us/wisconsin/viroqua/climate-data"
+      },
+      {
+        "label": "Vernon Memorial Healthcare — about the hospital",
+        "kind": "other",
+        "url": "https://vmh.org/?p=36"
+      },
+      {
+        "label": "Gundersen Health System — Bellin and Gundersen Health System to become Emplify Health",
+        "kind": "other",
+        "url": "https://gundersenhealth.org/news/bellin-and-gundersen-health-system-to-become-emplify-health"
+      },
+      {
+        "label": "TopoQuest — City of Viroqua, USGS 1:24K Viroqua quadrangle (elevation 1,256 ft, about 383 m)",
+        "kind": "other",
+        "url": "https://topoquest.com/place-detail.php?id=1584335"
       }
     ],
     "washington-dc": [

@@ -10,21 +10,20 @@
   "name": "Marquette (UP)",
   "lat": 46.5436,
   "lon": -87.3954,
-  "elevationM": 190,
-  "reliefContext": "Lake Superior's south shore on a rocky peninsula.",
-  "biome": "Boreal-northern hardwood transition",
+  "elevationM": 203,
+  "reliefContext": "Marquette lies at an elevation of 203 m on Lake Superior’s south shore, where the city climbs from its two harbours onto wooded hills. Marquette Mountain, inside the city limits, rises about 180 m from base to top, and inland the iron-range cities of Negaunee and Ishpeming sit at elevations of 418 m and 429 m.",
+  "biome": "Boreal–northern hardwood transition forest",
   "koppen": "Dfb",
   "archetypes": [
    "lake-moderated",
-   "lake-effect-snowbelt",
-   "cool-summer-maritime"
+   "lake-effect-snowbelt"
   ],
   "drivers": [
    "lake-effect"
   ],
-  "summaryShort": "The Upper Peninsula's Lake Superior hub — cool summers in the low 20s, heavy snow, dramatic maritime feel.",
-  "summaryImmersive": "Marquette sits on a granite peninsula on Lake Superior's south shore. The lake moderates summer (July highs around 23°C) and delivers heavy lake-effect snow — close to 4 m a year in the city and around 5 m on the higher ground inland. Winter is deep and long; summer is brief, beautiful, and deeply maritime-feeling despite being 1000 km from the ocean. The town's character is shaped by its identity as a Great Lakes port at a latitude where most of North America is already truly northern.",
-  "whyDistinct": "Lake Superior behaves like a small inland sea at this latitude — strong seasonal lag, moderate summer highs, heavy lake-effect winter precipitation.",
+  "summaryShort": "The Upper Peninsula’s largest city, on Lake Superior’s shore, where the cold lake cools summers, softens winter nights and feeds most of the city’s 2.6 m of snow a season.",
+  "summaryImmersive": "Presque Isle, the forested knob of sandstone cliffs and pebble coves on Marquette’s north side, was left largely untouched after Frederick Law Olmsted declined in 1891 to draw a plan for it. South of it the city climbs from the ore docks and downtown onto hills above Lake Superior. The lake is the climate. July afternoons average about 24°C, and the city station’s January nights run about 3.5°C milder than those at Ishpeming, about 22 km west-southwest on the iron range. In winter, cold air crossing open water feeds lake-effect snow: NOAA’s 1991–2020 normals give about 2.6 m a season in the city, while the Weather Service office in the hills of Negaunee Township, about 13 km west of downtown, averaged about twice that in 1981–2010. Snow lies on the ground on about 150 days a year, and the short summer belongs to beaches, trails and the harbour.",
+  "whyDistinct": "Lake Superior warms slowly and cools slowly, so it drags the seasons: spring here is cooler than autumn, and the lake’s stored heat keeps winter nights at the shore milder than inland at the same latitude. Because Superior rarely freezes over completely, cold air crossing it feeds lake-effect snow all winter. The city sits low on that shore; up on the iron range, Ishpeming’s station records warmer summer afternoons and much colder winter nights.",
   "climate": {
    "tempHighC": [
     -4.8,
@@ -112,65 +111,79 @@
    ],
    "annualPrecipMm": 898,
    "frostFreeDays": 130,
-   "hardinessZone": "4b"
+   "hardinessZone": "5b"
   },
   "soil": {
-   "texture": "Sandy loam over glacial till",
+   "texture": "Sandy and loamy glacial drift, with rock outcrops and sandstone cliffs on the headlands; not confirmed for the city from a soil survey",
    "drainage": "good",
    "phRange": [
     5.2,
     6.4
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "low",
+   "notes": "MSU’s 1981 soil association map of Michigan describes the Kalkaska–Keweenaw–Munising association as deep and moderately deep, well drained and moderately well drained loamy and sandy soils, and a Michigan state-soil booklet gives Kalkaska sand low available water capacity; whether these soils underlie the city itself was not confirmed. Presque Isle Park is ringed by sandstone cliffs and rocky outcrops. No published pH range for Marquette’s own soils was found, so the range of 5.2–6.4 is an editor’s estimate; test before planting."
   },
   "growability": {
    "score": 40,
-   "hardinessZone": "4b",
+   "hardinessZone": "5b",
    "growsWell": [
-    "Hardy perennials",
-    "Blueberries",
-    "Cool veg"
+    "Cool-season vegetables, especially autumn crops sown from July to early August",
+    "Cold-hardy apples bred for the upper Midwest, such as Zestar",
+    "Perennials rated hardy to zone 5b or colder"
    ],
    "tricky": [
-    "Heat crops"
-   ]
+    "Warm-season crops planted before early to mid-June",
+    "Plants rated only for zone 6 or warmer",
+    "Fruit and tender perennials on the hills inland, where the 2023 map drops to zones 5a and 4b"
+   ],
+   "orchard": "Fruit is a margin game here. MSU Extension builds its Upper Peninsula garden calendar for zone 4b, and the University of Minnesota says its cold-hardy Zestar apple grows best in zones 3 and 4, so hardy northern cultivars are the safe choice. The narrow 5b strip along the shore gives more margin than the colder hills behind the city.",
+   "homeGarden": "The 2023 USDA map shades the lakeshore at Marquette zone 5b, with a few small patches of 6a right at the shore and 5a and 4b inland. MSU Extension’s Upper Peninsula calendar is built for zone 4b, notes that warm-season crops often cannot go in until early to mid-June, and puts most autumn vegetables in from July to early August. The city station’s average window for morning freezes runs from 15 October to 7 May."
   },
   "risks": {
    "wildfire": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "In autumn 2026 the DNR fought the Ridge Fire, which it placed about 16 km northwest of Marquette, at roughly 200 ha; in October 2024 it reported nine small fires burning in Marquette County at once."
    },
    "flood": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "On 14 May 2003, after 10–13 cm of rain in 48 hours, warm weather and unusually deep frost, the Silver Lake Dam’s fuse plug failed; the Dead River flood forced 1,800 people from Marquette’s north side and caused over $100 million in damage."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Rain or snow falls in every month, about 816 mm a year in the atlas record, and the longest dry spell averages about 17 days; EPA still warns that more severe droughts could hurt Michigan crops."
    },
    "extremeHeat": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The city station averages 3.4 days a year above 32°C and the atlas record no days above 35°C, but the record is 42°C, set on 15 July 1901; EPA expects more extremely hot days in Michigan."
    },
    "extremeCold": {
     "level": "high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year falls to about −23°C; the city station averages 11.6 nights at or below −18°C and 73 days that stay at or below freezing, and its record low is −36°C, from 1861."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Canadian wildfire smoke brought Michigan several air-quality firsts in June 2023, including the first Action Day advisory for any pollutant in the Upper Peninsula, and in October 2026 the state issued an air-quality alert for Marquette and four other counties during the Ridge and Craig Lake fires."
    },
    "storm": {
     "level": "elevated",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "On 24 October 2017 a fall storm brought gusts of about 80–95 km/h across northern Upper Michigan, waves near 6–9 m high off Granite Island north of Marquette, and lakeshore flooding at Picnic Rocks in the city."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Mine subsidence is the ground hazard documented nearby: roughly half of Negaunee was eventually abandoned for fear of cave-ins over old mine workings, a process sources date from the early 20th century to the 1950s; the low rating for Marquette itself is editorial."
    },
    "coastal": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "Lake Superior set high-water records in nearly every month of 2019 and 2020, storms that autumn wrecked parts of Lakeshore Boulevard, and FEMA backed moving a section inland by about 90–120 m and raising it about 1.2–1.5 m higher than its old grade."
    }
   },
   "scores": {
@@ -182,105 +195,1286 @@
    "tradeoff": 48
   },
   "relocationFit": [
-   "Great Lakes lovers"
+   "outdoor-sports lovers",
+   "university and hospital workers",
+   "winter-sport enthusiasts",
+   "cool-summer seekers"
   ],
   "travelFit": [
-   "Pictured Rocks",
-   "Superior"
+   "Lake Superior shoreline",
+   "Presque Isle Park",
+   "Pictured Rocks day trips",
+   "downhill and cross-country skiing",
+   "mountain biking",
+   "lighthouses and ore docks"
   ],
-  "whoWouldLove": "Those who find Great Lakes winters majestic.",
-  "whoMightNot": "Sun-seekers.",
+  "whoWouldLove": "Skiers, mountain bikers, paddlers and anyone who wants cool lake summers, a university town’s services and Lake Superior at the end of the street, and who counts five months of snow on the ground as an asset.",
+  "whoMightNot": "People who need hot summers, sunny winters or a big city within easy reach; snow lies on the ground for about 150 days, and autumn storms off Superior can flood and erode the lakeshore road.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 44,
    "accessFriction": 42,
+   "note": "Marquette Sawyer Regional Airport, south of the city, has daily flights to Chicago and Detroit, and Indian Trails buses run daily between Hancock and Milwaukee from MarqTran’s transit centre; the Park Service lists Marquette as an airline and bus gateway for Pictured Rocks. At the 2020 census 8.2% of the city’s housing units stood vacant and the median age was 32.8.",
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Marquette",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Marquette, Michigan (transportation; 2020 census households and housing)",
+     "url": "https://en.wikipedia.org/wiki/Marquette,_Michigan"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "NPS — Directions, Pictured Rocks National Lakeshore",
+     "url": "https://www.nps.gov/piro/planyourvisit/directions.htm"
     }
    ]
-  }
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Marquette",
+    "role": "hub",
+    "population": "20,629 (2020)",
+    "note": "County seat and the largest city in the Upper Peninsula, home of Northern Michigan University and a regional medical centre with the Upper Peninsula’s only Level 2 trauma centre."
+   },
+   {
+    "name": "Harvey",
+    "role": "town",
+    "population": "3,244 (2020)",
+    "note": "A census-designated place about 6 km south-southeast, in Chocolay and Sands townships on the lakeshore."
+   },
+   {
+    "name": "Big Bay",
+    "role": "hamlet",
+    "population": "257 (2020)",
+    "note": "A lakeshore community about 40 km northwest; scene of the 1952 shooting at the Lumberjack Tavern and of filming for Anatomy of a Murder in 1959."
+   },
+   {
+    "name": "Negaunee",
+    "role": "town",
+    "population": "4,627 (2020)",
+    "note": "About 17 km west-southwest on Teal Lake at an elevation of 418 m, up on the iron range and outside the lake’s mildest strip; the Jackson Mine opened here in 1845."
+   },
+   {
+    "name": "Ishpeming",
+    "role": "town",
+    "population": "6,140 (2020)",
+    "note": "About 22 km west-southwest at an elevation of 429 m; birthplace of John Voelker, and one of the two towns where Anatomy of a Murder was first screened in June 1959."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk or drive Peter White Drive around Presque Isle Park",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "A 131 ha city park on a small peninsula ringed by sandstone cliffs, with marshes, pebble beaches and footpaths; Charles and Charlotte Kawbawgam are buried here."
+   },
+   {
+    "label": "Visit the Marquette Maritime Museum and Harbor Light",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The red brick lighthouse dates from 1866 and is still an active aid to navigation; the Marquette Maritime Museum, which holds a lease on it, runs tours. Check the museum for this year’s tour dates."
+   },
+   {
+    "label": "Climb Sugarloaf Mountain",
+    "kind": "vista",
+    "season": "spring to autumn",
+    "note": "A short hike with stairs near the top, north of the city, on land managed by the Noquemanon Trail Network, looking out over the Lake Superior shore."
+   },
+   {
+    "label": "Ski Marquette Mountain",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "A ski hill inside the city limits that rises about 180 m from base to top; in summer it runs lift-served downhill mountain biking."
+   },
+   {
+    "label": "Day trip to Pictured Rocks National Lakeshore",
+    "kind": "nature",
+    "season": "summer",
+    "note": "The national lakeshore runs along Lake Superior between Munising and Grand Marais, east of Marquette; the main visitor centre is at Munising Falls, and many park roads close with winter snow."
+   },
+   {
+    "label": "See a game under the Superior Dome",
+    "kind": "culture",
+    "season": "autumn",
+    "note": "Northern Michigan University’s stadium opened in 1991 as the “world’s largest wooden dome”, 163 m across and built of Douglas fir beams."
+   },
+   {
+    "label": "Watch the UP 200 sled-dog race or the Noquemanon Ski Marathon",
+    "kind": "seasonal",
+    "season": "winter",
+    "note": "Two snow events on the city’s list of festivals, alongside summer gatherings such as the Hiawatha Music Festival at Tourist Park."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Ishpeming, Michigan",
+    "note": "About 22 km west-southwest, at an elevation of 429 m on the iron range: its 1991–2020 station normals give July afternoons of 25.3°C and January nights of −14.4°C, against 23.7°C and −10.9°C at Marquette’s station."
+   },
+   {
+    "placeId": "grand-marais-mi",
+    "label": "Grand Marais, Michigan",
+    "note": "About 109 km east, past Pictured Rocks on the same shore: the atlas record gives summer nights near 11°C against about 14°C at Marquette, and snow on the ground on about 170 days rather than 150."
+   },
+   {
+    "label": "NWS Marquette office, Negaunee Township",
+    "note": "In the hills west of the city, the Weather Service office’s 1981–2010 normals average about 516 cm of snow a season, roughly twice the 259 cm at Marquette’s city station in 1991–2020."
+   }
+  ]
  },
  "experience": {
-  "feel": "Marquette feels like a harbour town on a freshwater sea. Lake Superior is so deep and cold that it sets the calendar: spring lingers in fog and drifting ice, July afternoons settle near 24°C with a breeze off the water, and once arctic air crosses the open lake in late autumn, lake-effect snow buries the granite hills, with January nights averaging about −10°C.",
+  "feel": "Marquette feels like a harbour town on a freshwater sea. Lake Superior sets the calendar: spring comes late and cool, July afternoons settle near 24°C, autumn lingers on the lake’s stored warmth, and once arctic air crosses the open water the snow piles up for months, with January nights near −10°C.",
   "seasons": {
-   "winter": "Snow is measured in the hundreds here: about 280 cm from December to February alone. The lake keeps the cold moderate, with afternoons near −2°C and nights near −9°C, but the sky is gray for weeks.",
-   "spring": "Slow and cold, with afternoons averaging 8°C and snow still falling in April. Ice can linger in the harbor into May.",
-   "summer": "Pleasant and short: afternoons near 23°C and nights near 14°C. The beaches run chillier when the wind is off Superior, and the water keeps swims brief.",
-   "autumn": "Hardwood color peaks in late September and early October. Afternoons average 13°C, and by November the gales and the first lake-effect snows arrive together."
+   "winter": "Afternoons stay below freezing, near −2°C, and nights fall near −9°C, with lake-effect snow keeping the ground white on about 150 days a year. The coldest night of an average year reaches about −23°C.",
+   "spring": "Slow and cool, because Superior warms slowly: April afternoons reach about 8°C with nights near freezing, and May afternoons about 15°C. The city station’s last morning freeze comes, on average, around 7 May.",
+   "summer": "Short and mild, with afternoons near 23°C and nights near 14°C; July is the warmest month, at about 24°C by afternoon. Only a few nights a year stay above 20°C, and days above 35°C essentially never come.",
+   "autumn": "The lake gives back its stored heat, so September afternoons still reach about 20°C and October about 13°C, and October is the wettest month at about 90 mm. Storms off Superior can raise waves near 6–9 m high."
   },
-  "travelerFit": "Visitors come for the Superior shoreline, Presque Isle Park, mountain biking and skiing, and Pictured Rocks less than an hour east.",
-  "residentFit": "A university town with a hospital and a strong outdoor culture. It fits people who ski, bike and paddle and who count deep snow as an asset.",
-  "texture": "Winter is long and the snow is relentless, and the nearest large city is hours away. Storms off Superior can damage the lakeshore road and the harbor."
+  "travelerFit": "Visitors come for Presque Isle Park, the harbour lighthouse and ore docks, skiing and lift-served mountain biking on Marquette Mountain, the Sugarloaf Mountain hike north of town, and day trips to Pictured Rocks, whose gateway town of Munising lies about 60 km east-southeast.",
+  "residentFit": "A university and hospital town with the Upper Peninsula’s only Level 2 trauma centre, daily flights to Chicago and Detroit and a strong outdoor culture; it suits people who ski, bike and paddle and who welcome a long snow season.",
+  "texture": "Winter is long, grey and snowy: in NOAA’s 1961–1990 record December gets only about 29% of possible sunshine. The big cities are a flight away, and Lake Superior’s record high water of 2019 and 2020, with autumn storms, ate into the lakeshore road."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Marquette 1991–2020",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USW00014838, Marquette (generated climate record)",
+    "kind": "daymet",
+    "note": "Station 1.2 km away with 34 overlapping years; the lake keeps nights at the shore milder than the grid.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "Wikipedia — Marquette, Michigan (history, climate table of NOAA 1991–2020 normals, 2020 census, parks, transport)",
+    "kind": "other",
+    "note": "City station normals: annual snowfall 102.0 in (about 259 cm); 11.6 nights a year at or below 0 °F (about −18 °C); 3.4 days above 90 °F (about 32 °C).",
+    "url": "https://en.wikipedia.org/wiki/Marquette,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Negaunee, Michigan (climate table of NOAA 1981–2010 normals for NWS Marquette WFO)",
+    "kind": "other",
+    "note": "Annual snowfall 203.3 in (about 516 cm) at the Weather Service office.",
+    "url": "https://en.wikipedia.org/wiki/Negaunee,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Ishpeming, Michigan (NOAA 1991–2020 normals, 2020 census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ishpeming,_Michigan"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Michigan",
+    "kind": "usda",
+    "note": "Read from the map image: the lakeshore at Marquette is shaded 5b with small 6a patches at the shore; 5a and 4b inland.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MI300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Michigan (EPA 430-F-16-024, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf"
+   },
+   {
+    "label": "NWS Marquette — Strong fall storm brings high winds and waves, 24 October 2017",
+    "kind": "noaa",
+    "note": "Gusts of 50–60 mph (about 80–95 km/h); waves 20–30 ft (about 6–9 m) near Granite Island.",
+    "url": "https://www.weather.gov/mqt/StrongFallStorm10242017"
+   },
+   {
+    "label": "NPS — Directions, Pictured Rocks National Lakeshore",
+    "kind": "other",
+    "url": "https://www.nps.gov/piro/planyourvisit/directions.htm"
+   },
+   {
+    "label": "Wikipedia — Silver Lake Dam (Michigan): 2003 failure and Dead River flood",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Silver_Lake_Dam_(Michigan)",
+    "note": "4–5 in (about 10–13 cm) of rain in 48 hours, warm weather and deep frost; dam 30 miles (about 48 km) upstream of Marquette."
+   },
+   {
+    "label": "Wikipedia — Lake Superior (water levels, warming, ice cover)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Superior"
+   },
+   {
+    "label": "Wikipedia — Presque Isle Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Presque_Isle_Park"
+   },
+   {
+    "label": "Wikipedia — William Austin Burt",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/William_Austin_Burt"
+   },
+   {
+    "label": "Wikipedia — Anatomy of a Murder",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder"
+   },
+   {
+    "label": "Wikipedia — John D. Voelker",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/John_D._Voelker"
+   },
+   {
+    "label": "Wikipedia — Marquette Harbor Light",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Marquette_Harbor_Light"
+   },
+   {
+    "label": "Wikipedia — Superior Dome",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Superior_Dome"
+   },
+   {
+    "label": "Wikipedia — Big Bay, Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Big_Bay,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Harvey, Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Harvey,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Munising, Michigan (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Munising,_Michigan"
+   },
+   {
+    "label": "Wikimedia Commons — Lake Superior from Marquette (8741871552).jpg (CC BY-SA 2.0, NOAA GLERL)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Lake_Superior_from_Marquette_(8741871552).jpg"
+   },
+   {
+    "label": "Michigan DNR — Ridge Fire and Rugged Terrain Complex updates (October–November 2026)",
+    "kind": "other",
+    "note": "Read as search results: Ridge Fire about 10 miles (about 16 km) northwest of Marquette, about 500 acres (about 200 ha).",
+    "url": "https://www.michigan.gov/dnr/about/newsroom/releases/2026/11/13/third-fire-in-rugged-terrain-complex-is-now-fully-contained"
+   },
+   {
+    "label": "Michigan EGLE — Air quality alert for five Upper Peninsula counties (12 October 2026)",
+    "kind": "other",
+    "note": "Read as a search result: Baraga, Marquette, Iron, Dickinson and Menominee counties.",
+    "url": "https://www.michigan.gov/egle/newsroom/press-releases/2026/10/12/air-quality-alert"
+   },
+   {
+    "label": "Michigan DNR — Crews battle 16 small fires across the Upper Peninsula (October 2024)",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.michigan.gov/dnr/about/newsroom/releases/2024/10/11/dnr-urges-extreme-fire-caution-as-crews-battle-16-small-fires-across-the-upper-peninsula"
+   },
+   {
+    "label": "Michigan EGLE — Wildfire smoke in Michigan resulted in several firsts (June 2023)",
+    "kind": "other",
+    "note": "Read as a search result: first Action Day advisory for any pollutant in the Upper Peninsula.",
+    "url": "https://michigan.gov/egle/newsroom/mi-environment/2023/06/14/wildfire-smoke-in-michigan-resulted-in-several-firsts"
+   },
+   {
+    "label": "FEMA — Lakeshore Boulevard relocation, Marquette: environmental assessment (2020)",
+    "kind": "fema",
+    "note": "Read as a search result: road moved 300–400 ft (about 90–120 m) inland and raised 4–5 ft (about 1.2–1.5 m).",
+    "url": "https://www.fema.gov/sites/default/files/2020-08/fema_lakeshore-boulevard_050120.pdf"
+   },
+   {
+    "label": "City of Marquette — Lakeshore Boulevard, Hawley Street to Wright Street",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.marquettemi.gov/?p=9652"
+   },
+   {
+    "label": "MSU Extension — Soil association map of Michigan (E1550)",
+    "kind": "academic",
+    "note": "Read as a search result: 1981 edition, Kalkaska–Keweenaw–Munising association.",
+    "url": "https://www.canr.msu.edu/resources/soil_association_map_of_michigan_e1550"
+   },
+   {
+    "label": "MSU Extension — Upper Peninsula Michigan gardening calendar",
+    "kind": "academic",
+    "note": "Read as a search result.",
+    "url": "https://www.canr.msu.edu/resources/upper-peninsula-michigan-gardening-calendar"
+   },
+   {
+    "label": "Historical Marker Database — Jackson Mine marker, Negaunee",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.hmdb.org/m.asp?m=76314"
+   },
+   {
+    "label": "Michigan Public — Marquette ore docks a reminder of the city’s maritime and mining heritage (2015)",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.michiganpublic.org/transportation/2015-09-01/marquette-ore-docks-a-reminder-of-the-citys-maritime-and-mining-heritage"
+   },
+   {
+    "label": "Hiking Project — Sugarloaf Mountain",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://hikingproject.com/trail/7055891/sugarloaf-mountain"
+   },
+   {
+    "label": "Wikipedia — Jackson Mine (Burt’s compass readings, Marji-Gesick)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jackson_Mine"
+   },
+   {
+    "label": "Wikipedia — Laughing Whitefish (Kobogum v. Jackson Iron Co.)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Laughing_Whitefish"
+   },
+   {
+    "label": "NWS Marquette — Station history",
+    "kind": "noaa",
+    "note": "Office about eight miles (13 km) west of downtown in Negaunee Township, on ground rising over 750 ft (about 230 m) above the shore.",
+    "url": "https://www.weather.gov/mqt/stationhistory"
+   },
+   {
+    "label": "University of Minnesota — Zestar! cold-hardy, early-season apple",
+    "kind": "academic",
+    "note": "Read as a search result: grows best in zones 3 and 4.",
+    "url": "https://license.umn.edu/product/zestar-cold-hardy-early-season-apple-variety"
+   },
+   {
+    "label": "Michigan state soil booklet (Kalkaska sand)",
+    "kind": "other",
+    "note": "Read as a search result: low available water capacity.",
+    "url": "https://www.soils4teachers.org/files/s4t/k12outreach/mi-state-soil-booklet.pdf"
+   },
+   {
+    "label": "PlantMaps — Marquette, Michigan climate data",
+    "kind": "other",
+    "note": "Read as a search result: lists Marquette as 6a, with 5b on the 2012 map.",
+    "url": "https://www.plantmaps.com/en/clim/c/us/michigan/marquette/climate-data"
+   },
+   {
+    "label": "Wikiwand mirror of Wikipedia — Negaunee, Michigan (older revision: Old Town abandoned over cave-in risk)",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.wikiwand.com/en/Negaunee,_Michigan"
+   },
+   {
+    "label": "Historic Adventure blog — Old Town Negaunee (abandonment from 1927; over half by 1955)",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://historicadventure.blogspot.com/2015/11/old-town-negaunee-and-ore-concentration.html"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, with temperatures corrected to GHCN-Daily USW00014838 (Marquette, 1.2 km away, 34 overlapping years) because Lake Superior keeps nights at the lakeshore station milder than the grid. Snowfall comes from NOAA normals as Wikipedia tabulates them: 1991–2020 for the city station and 1981–2010 for the Weather Service office, so the periods differ. Why the hills get more snow than the shore is the editor’s inference, not measured here. The hardiness zone is read from the 2023 USDA map image, which also shows thin 6a patches at the shore; the soil pH range is an editor’s estimate; risk levels and scores are editorial. Fire, smoke, soil, garden, apple, Negaunee subsidence, ore-dock and Lakeshore Boulevard facts rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer winters with less lake ice; snow shift.",
-   "outlook2100": "Superior becomes a greater year-round climate force.",
+   "outlook2050": "EPA expects Michigan to keep warming, with heavier rainstorms, more extremely hot days and Great Lakes ice that forms later or melts sooner; it notes that northern Michigan has warmed more than the south. In the atlas record Marquette’s 1996–2025 means differ little from 1991–2020, with January nights about 0.4°C warmer.",
+   "outlook2100": "EPA expects the Great Lakes to warm by about another 1.7–3.9°C within seventy years, lengthening the shipping season. Warmer temperatures could bring more lake-effect snow to the Upper Peninsula’s snowbelts, even as warmer winters shorten the time snow stays on the ground.",
    "keyShifts": [
     {
-     "variable": "Lake ice",
-     "direction": "down"
+     "variable": "Great Lakes ice cover",
+     "direction": "down",
+     "note": "Winter ice coverage on the Great Lakes fell 63% from the early 1970s (EPA), though Superior still reached 95% cover in 2019."
+    },
+    {
+     "variable": "Lake Superior summer water temperature",
+     "direction": "up",
+     "note": "Summer surface temperatures rose about 2.5°C from 1979 to 2007, faster than the 1.5°C rise in the surrounding air, in a University of Minnesota Duluth study."
+    },
+    {
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "Rain on the four wettest days of the year has risen about 35% across most of the Midwest over the last half century, and EPA expects severe rainstorms to intensify."
+    },
+    {
+     "variable": "Lake-effect snow",
+     "direction": "mixed",
+     "note": "Annual snowfall has increased in much of the Great Lakes region, but EPA expects warmer winters to shorten the season with snow on the ground."
+    },
+    {
+     "variable": "Boreal trees",
+     "direction": "down",
+     "note": "EPA expects paper birch, quaking aspen, balsam fir and black spruce may decline in the Upper Peninsula as the climate warms."
     }
    ],
-   "resilienceNote": "Superior is a massive climate buffer."
-  }
- },
- "history": {
-  "why": "Marquette occupies a granite peninsula on Lake Superior’s south shore, where a cold inland sea sets the seasonal clock. Summer highs stay modest because the lake is a heat sink; autumn warmth lingers, then winter lake-effect snow bands train in off open water. The harbor’s rocky point and the Huron Mountains inland create local wind and cloud differences, but the dominant mechanism is Superior’s thermal mass at 46.5° north. Delayed springs, heavy snow, and a short, brilliant summer are the peninsula bargain, not a generic Upper Midwest continental pattern.",
-  "immersive": "Marquette sits on a granite peninsula on Lake Superior's south shore. The lake moderates summer — July highs around 23°C — and delivers heavy lake-effect snow, close to 4 m a year in the city and around 5 m on the higher ground inland, when cold air trains in off open water. Winter is deep and long; summer is brief, beautiful, and maritime-feeling despite being 1000 km from the ocean. Spring arrives late, with ice and fog still in the harbor when inland counties have already greened. The town's character is shaped by its identity as a Great Lakes port at a latitude where most of North America is already truly northern. A short drive inland, summers warm and the snow machine weakens. The peninsula is the whole bargain.",
-  "feel": "Marquette feels like a seaport on an ocean of fresh water. Lake Superior is so big and so cold that it sets the town's clock: it keeps summer afternoons cool and breezy, holds autumn warm into October, and then turns into a snow machine once the arctic air arrives. The red sandstone downtown, the granite headlands and the old ore dock looming over the harbour all feel built to withstand a lake that can throw waves taller than a house.",
-  "seasons": {
-   "winter": "Long, deep and white — afternoons below freezing, nights near −11°C, and lake-effect snow that keeps coming from November into April, piling banks higher than cars. Superior's open water steams in the arctic air, and the harbour's breakwater wears a coat of ice. Cross-country skiers glide through town, and the snow is part of the local pride.",
-   "spring": "Slow and cold — Superior's ice-cold water holds the shore back, so afternoons climb only from about 3°C in March to near 17°C by late May, with fog rolling in off the lake and snow possible into May. Ice can linger in the harbour into April, and the leaves come out weeks after they do downstate.",
-   "summer": "Cool, bright and lake-breezy — afternoons near 24°C, nights around 13°C, and a lake that stays too cold for most swimmers except on the hottest days. A shift in the wind from land to lake can drop the temperature sharply within an hour. Long evenings light up the sky past ten o'clock in late June, and the beaches, trails and Pictured Rocks fill with visitors.",
-   "autumn": "Colourful and stormy — September afternoons near 20°C cooling to about 5°C by November, maples and birches turning red and gold, and the famous gales of November rolling across Superior with waves that crash over the breakwater. The first lake-effect snow usually arrives by mid-November."
+   "resilienceNote": "In the editor’s reading, Superior’s size will keep cooling Marquette’s summers and feeding its snow for decades; the risks most likely to grow are shoreline erosion in high-water years, heavier rainstorms on the Dead River basin and wildfire smoke."
   },
-  "travelerFit": "Visitors come for the sandstone cliffs of Pictured Rocks, the wild shore of Lake Superior, the ore dock and lighthouse, mountain biking in summer, and cross-country skiing and the UP 200 sled-dog race in winter.",
-  "residentFit": "It suits outdoor people who treat a long, snowy winter as the main event, value a lively university town with real wilderness at the door, and do not mind being a long drive from a big city.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Ishpeming & Negaunee (≈20 km W, ≈250 m higher)",
-    "note": "Up on the iron range away from the lake's moderating hand, summers run warmer by day, winter nights colder, and the snow often deeper."
+    "id": "two-snow-climates",
+    "title": "Two snow climates a short drive apart",
+    "paragraphs": [
+     "Marquette is known for snow, but how much depends on where you stand. The city’s own station, close to the shore, averaged about 259 cm a season in NOAA’s 1991–2020 normals, with December and January each bringing a little over half a metre. The National Weather Service office in the hills of Negaunee Township, about 13 km west of downtown and on ground that rises more than 220 m above the shore, averaged about 516 cm a season in its 1981–2010 normals, with about 110 cm in each of those two months.",
+     "Both totals come from the same engine. Lake Superior rarely freezes over completely, so cold air crossing it can raise lake-effect snow all winter, and Wikipedia’s account of the city’s climate credits most of its snow to it. Why the hills get roughly twice as much is not measured here; the editor’s reading is that the rising ground west of the city wrings more snow from the same air, and that the shore runs a little warmer. The atlas record gives the city snow on the ground on about 150 days a year."
+    ]
    },
    {
-    "label": "Green Bay, WI (≈250 km S)",
-    "note": "Out of the Superior snow belt, Green Bay gets well under half of Marquette's snow, with hotter, more humid summers."
+    "id": "lake-holds-seasons",
+    "title": "A lake that holds the seasons back",
+    "paragraphs": [
+     "Spring is cooler than autumn in Marquette because Lake Superior warms more slowly than the land, then releases its heat in autumn. The atlas record shows it plainly: April afternoons average about 8°C while October’s average about 13°C, and May nights about 5°C against September’s 12°C. The city station puts the average window for morning freezes from 15 October to 7 May.",
+     "The same heat store keeps winter nights milder at the shore. The atlas grid had to be corrected to the lakeshore station because Superior keeps nights there milder than the grid estimates. Up on the iron range, Ishpeming’s station averages −14.4°C on January nights against −10.9°C at Marquette’s, while its July afternoons are warmer, at 25.3°C against 23.7°C. A short drive inland trades the lake’s cool summers for a harder winter."
+    ]
+   },
+   {
+    "id": "living-with-the-shore",
+    "title": "Living with a rising and falling lake",
+    "paragraphs": [
+     "Lake Superior’s level swings from year to year. It hit a record low in September 2007, then set high-water records in nearly every month of 2019 and 2020. High water and autumn storms are a hard combination on Marquette’s shore: on 24 October 2017 storm-force winds raised waves near 6–9 m high off Granite Island, north of the city, and flooded the lakeshore at Picnic Rocks.",
+     "Storms in 2019 tore into Lakeshore Boulevard, and the section between Wright and Hawley streets failed. The city’s answer, backed by FEMA, has been to move part of the road about 90–120 m inland, raise it about 1.2–1.5 m above its old grade and restore the shoreline between road and lake. Marquette has drawn national attention for this kind of adaptation, along with required buffers of native plants along waterways and a stormwater project that routes runoff into restored wetlands."
+    ]
+   },
+   {
+    "id": "dead-river-flood",
+    "title": "The Dead River flood of 2003",
+    "paragraphs": [
+     "The Dead River reaches Lake Superior on Marquette’s north side, below a chain of five dams. In May 2003, after 10–13 cm of rain fell in 48 hours, together with warm weather and unusually deep frost, the earthen fuse plug at Silver Lake Dam, about 48 km upstream of Marquette, failed on 14 May and released water from the Silver Lake Basin.",
+     "The flood took out the Tourist Park Dam downstream, closed bridges and cut Big Bay off from the rest of the county, and forced the evacuation of 1,800 people from the north side of Marquette. Damage passed $100 million, but nobody was killed or injured. The dam was rebuilt in 2008, and the episode showed that floods here can come from heavy spring rain on frozen ground."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Marquette sits on Lake Superior’s south shore, and the lake runs its year. Superior warms slowly, so spring here is cooler than autumn, and it gives back stored heat into early winter, keeping the city’s nights milder than those up on the iron range at Ishpeming. Because the lake rarely freezes over completely, cold air crossing it raises lake-effect snow all winter: about 2.6 m a season at the city station and roughly twice that at the Weather Service office in the hills west of town. Summers are short and cool, with July afternoons near 24°C. The shore is the mild edge of a much harsher upland.",
   "history": [
-   "On the night of 31 July 1952, an army lieutenant named Coleman Peterson walked into the Lumberjack Tavern in the village of Big Bay, north of Marquette, and shot the owner dead, claiming the man had raped his wife. Peterson's lawyer was a local attorney and former county prosecutor named John Voelker, who won an acquittal by persuading the jury that his client had been driven by an irresistible impulse. Voelker turned the trial into a novel, Anatomy of a Murder, published under the pen name Robert Traver; it became a bestseller, and in 1959 Otto Preminger filmed it in and around Marquette, with James Stewart as the lawyer and a score by Duke Ellington. Locals crowded around to watch, many appeared as extras, and the courthouse where the real trial took place stars in the movie.",
-   "The shore had been Anishinaabe country for centuries, the home of Ojibwe bands who fished Superior and travelled its rivers by canoe. In 1844 a surveyor named William Burt was running lines near Teal Lake when his compass needle began swinging wildly. He looked around and found the cause: outcrops of iron ore. An Ojibwe leader named Marji-Gesick guided prospectors to the deposits a year later. In 1849 the Marquette Iron Company founded a town on the harbour, naming it the following year after the French Jesuit explorer Jacques Marquette, and after the locks at Sault Ste. Marie opened in 1855, ore boats could carry the red rock from Marquette to the furnaces of Ohio and Pennsylvania.",
-   "Marquette grew into the capital of the Upper Peninsula's iron range, a town of sandstone banks and churches built with mining money, and its great ore docks loaded thousands of freighters. Peter White, who arrived as an eighteen-year-old in 1849, became the town's banker, booster and benefactor. The teachers' college founded in 1899 grew into Northern Michigan University, and when the mines declined, the university, the hospital and tourism took up the slack. The town's waterfront now mixes ore docks, bike trails and beaches on one of the most beautiful stretches of the Great Lakes."
+   "The Noquet, Ojibwe, Odawa and Potawatomi lived around this shore; the last three formed the Anishinaabe Council of Three Fires, and they knew the place as Gichi-namebini-ziibing, “the river of giant white suckers”, after the Dead River. In 1844 William Burt and Jacob Houghton found iron ore near Teal Lake, west of today’s city, and the Jackson Mining Company formed the next year. On 14 September 1849 the Marquette Iron Company started a village on the harbour, first called New Worcester and renamed in August 1850 for the Jesuit missionary Jacques Marquette.",
+   "Iron made the town. The Marquette Iron Company failed, but its successor, the Cleveland Iron Mining Company, had the village platted in 1854 and in 1859 built the first ore pocket dock, where trains dropped ore into bins and chutes poured it into ships. Rail lines tied the harbour to the mines, and by 1862 more than 1,600 people lived here. Late in the century Great Lakes passenger steamships also brought summer visitors who filled the hotels, and in 1886 Congress ceded the federal lighthouse land on Presque Isle, which became the city’s park.",
+   "Peter White, who came with the prospector Robert Graveraet at 18 and opened the Carp River post office in 1851, recorded the 1854 plat and pressed for the Presque Isle grant. Marquette became the county seat and the Upper Peninsula’s largest city, with St. Peter Cathedral, where Bishop Frederic Baraga is buried, a state prison and Northern Michigan University. K. I. Sawyer Air Force Base, south of the city, closed in 1995 and became the regional airport, and the coal-fired Presque Isle Power Plant was decommissioned in 2019."
   ],
-  "deepTitle": "Ore docks and ice",
+  "deepTitle": "Iron, law and ice",
   "deep": [
-   "Burt's discovery happened because he was using an instrument he had invented himself: a solar compass that found true north by the sun, so he could keep surveying even when the magnetic needle went haywire. The iron range he found, together with the Mesabi in Minnesota, would feed American steelmaking for a century. The first ore was hauled to the harbour by mule and wagon, then by plank road and railway, and finally dropped into ships from towering wooden docks.",
-   "Marji-Gesick was promised a share in the Jackson Mining Company for showing the company where the iron lay. He never received it, and after his death his daughter Charlotte Kawbawgam spent years in the courts pursuing the claim; the Michigan Supreme Court ruled on the case in 1889, and her persistence is now a celebrated chapter in Ojibwe history. She and her husband, Charles Kawbawgam, lived on Presque Isle, where their grave still lies in the park.",
-   "Lake Superior's November storms have sunk hundreds of ships, and Marquette's harbour of refuge, behind its long breakwater, saved many more. The lake's coastal shipwreck lore inspired generations of sailors' songs and Gordon Lightfoot's ballad of the Edmund Fitzgerald, which sank in 1975 in the lake's eastern basin. Marquette's lighthouse, standing on its red rock point since the 1860s, is a reminder of how much weather the town has watched.",
-   "Northern Michigan University built the Superior Dome in 1991, one of the largest wooden domes in the world, and its Olympic training centre has trained athletes in winter sports for decades. Marquette also gained a reputation as one of the best small cities in America for outdoor life — mountain biking on trails once used by miners, kayaking in the harbour and cross-country skiing in deep lake-effect snow. The old Lower Harbor ore dock, no longer used, stands as a monument to the iron that built it all."
+   "Burt was a surveyor and inventor. His solar compass took its bearing from the sun, for surveying ground where minerals would throw off ordinary instruments, and it was in use on the Michigan survey. On 19 September 1844, surveying near Teal Lake, he noticed odd swings in his compass; his men found rock outcrops that held iron ore. The deposit proved to be one of the largest iron ore deposits in the United States, and Marquette became its port.",
+   "The prospectors still needed a guide. In June 1845 the Ojibwe leader Marji-Gesick showed a Jackson party iron ore in the roots of a fallen pine near Teal Lake, and the Jackson Mine was developed there. Decades later his daughter, Charlotte Kawbawgam, took the company to court; the last of those cases, Kobogum v. Jackson Iron Co. (1889), set the rule in Michigan that state courts must defer to tribal law on the domestic relations of Native Americans living on tribal land. Charlotte and her husband, Charles Kawbawgam, remembered as the last chief of the local Ojibwe, are buried in Presque Isle Park.",
+   "On 31 July 1952 an army lieutenant, Coleman Peterson, shot and killed Maurice Chenoweth, owner of the Lumberjack Tavern in Big Bay, after Peterson’s wife said Chenoweth had raped her. John Voelker, born in Ishpeming and Marquette County’s prosecutor until 1950, won a verdict of not guilty by reason of insanity with the rarely used irresistible-impulse defence. Writing as Robert Traver, he turned the case into the 1958 novel Anatomy of a Murder, and Otto Preminger filmed it in 1959 in Big Bay, Marquette, Ishpeming and Michigamme, with courtroom scenes in the Marquette County Courthouse and a score by Duke Ellington.",
+   "The docks still tell the iron story. The Lower Harbor ore dock off downtown, built in 1931 for the Duluth, South Shore and Atlantic Railway, loaded its last ore in 1971 and stands idle. At the Upper Harbor the Presque Isle ore dock of 1912, served by the Lake Superior and Ishpeming Railroad, still loads iron ore pellets into lake freighters, and the red harbour lighthouse of 1866 is still an active aid to navigation."
   ]
  },
  "hero": {
   "file": "Lake Superior from Marquette (8741871552).jpg",
-  "alt": "Lake Superior from Marquette on the Upper Peninsula shore"
+  "alt": "Lake Superior seen from Marquette, Michigan, in October 2011"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.koppen",
+    "claim": "Dfb: coldest month mean below −3°C, warmest below 22°C, four months above 10°C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high −3.5, low −10; Jul high 24, low 14.9; precipitation 41–90 mm every month",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near −2°C, nights near −9°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC −2.2, meanLowC −8.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 23°C, nights near 14°C; July about 24°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 22.6, meanLowC 13.6; July high 24.0",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "April afternoons about 8°C, nights near freezing; May about 15°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "April high 8.0, low −0.1; May high 14.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September afternoons about 20°C, October 13°C; October wettest at about 90 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "September high 20.2; October high 12.8, precipitation 90.0 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "January nights near −10°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly lowC for January is −10.0",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −23°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldest night of an average year −23.3 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Snow on the ground on about 150 days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual snowpackDays is 150 days",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "About 816 mm a year; longest dry spell about 17 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 816.4; longestDrySpellDays 17.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Only a few nights above 20°C; no days above 35°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "nightsAbove20C 3.9; daysAbove35C 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "January nights about 0.4°C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "change since 1991–2020: janLowDeltaC is 0.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[Grand Marais]",
+    "claim": "Grand Marais summer nights near 11°C, snow on the ground about 170 days, about 109 km east",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "grand-marais-mi summer meanLowC 10.6; snowpackDays 171.3; 109 km at bearing 82°",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Marquette elevation 203 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "Elevation 666 ft (203 m) … GNIS feature ID 0631600",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Largest city in the Upper Peninsula; county seat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "county seat of Marquette County and the largest city in the Upper Peninsula of Michigan",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Wikipedia also classes the city Dfb, moderated by the lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "hemiboreal humid continental (Köppen: Dfb) with four distinct seasons that are strongly moderated by Lake Superior",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Spring cooler than autumn; winter milder than inland; lake rarely freezes over",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "Spring is usually cooler than fall because Lake Superior is slower to warm than the land",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "City station 1991–2020 snowfall 102.0 in (about 259 cm), mostly lake-effect",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "year snow inch 102.0 … receives a significant amount of snowfall, mostly from lake-effect snow",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[two-snow-climates]",
+    "claim": "December and January each a little over half a metre at the city station",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "Average snowfall inches (cm) 25.1 (64) … Dec 21.1 (54)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Ishpeming]",
+    "claim": "Marquette station July mean max 23.7°C, January mean min −10.9°C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "Mean daily maximum … 74.6 (23.7) … Mean daily minimum 12.4 (−10.9)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "3.4 days above 32°C; record 42°C on 15 July 1901",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "temperatures above 90 °F (32.2 °C) average 3.4 days per year … 108 °F (42 °C) on July 15, 1901",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "11.6 nights at or below −18°C, 73 days at or below freezing, record −36°C in 1861",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "11.6 days annually where the minimum temperature reaches 0 °F (−18 °C) and 73 days with a maximum at or below freezing",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Morning-freeze window 15 October to 7 May",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "The average window for morning freezes is October 15 through May 7.",
+    "via": "page"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "December about 29% of possible sunshine (1961–1990)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "ranging from a low of 29 percent in December to a high of 68 percent in July",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Marquette]",
+    "claim": "Population 20,629 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "Marquette had a population of 20,629 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Marquette]",
+    "claim": "Only Level 2 trauma centre in the UP",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "UP Health System-Marquette (a regional medical center that is the only Level 2 Trauma center in the Upper Peninsula)",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Daily flights to Chicago and Detroit; Indian Trails Hancock–Milwaukee from MarqTran’s transit centre",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "daily flights to Chicago and Detroit … Indian Trails bus lines operates daily intercity bus service between Hancock and Milwaukee",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "8.2% of housing units vacant; median age 32.8",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "There were 9,114 housing units, of which 8.2% were vacant … The median age was 32.8 years.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Marquette Mountain in the city, about 180 m vertical",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "a 600-foot (180 m) vertical difference from top to bottom … Marquette Mountain",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Marquette Mountain]",
+    "claim": "Skiing and lift-served downhill mountain biking",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "Marquette Mountain, used for skiing in the winter and lift-serviced downhill mountain biking in the summer, is located in the city",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Noquet, Ojibwe, Odawa, Potawatomi; Gichi-namebini-ziibing; Burt and Houghton 1844; Jackson Mining Company 1845",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "They knew the area as Gichi-namebini-ziibing (“The river of giant white suckers”, referring to the Dead River)",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Village begun 14 September 1849 as New Worcester; renamed 21 August 1850",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "The village of Marquette began on September 14, 1849, with the formation of the Marquette Iron Company",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Platted 1854; first ore pocket dock 1859; over 1,600 people by 1862; steamship summer visitors",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "The first ore pocket dock … was built by the Cleveland Iron Mining Company in 1859. By 1862, the city had a population of over 1,600",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Peter White, Carp River post office 1851, recorded the plat; K. I. Sawyer closed 1995",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "A second post office, named Carp River, was opened on October 13, 1851, by Peter White, who had gone there with Graveraet at age 18",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Presque Isle Power Plant decommissioned 2019; Baraga buried at St. Peter Cathedral",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "Presque Isle Power Plant, a coal-fired power station that was fully decommissioned in 2019",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Presque Isle ore dock 1912; LS&I loads pellets at the Upper Harbor dock",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "The Presque Isle Harbor Ore Dock, an ore pocket dock, was built in 1912",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[living-with-the-shore]",
+    "claim": "National attention for adaptation; road moved inland; riparian buffers; wetlands stormwater",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "Marquette has received national attention for its measures to adapt to climate change, such as coastline restoration and moving portions of Lakeshore Boulevard",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[festivals]",
+    "claim": "UP 200, Noquemanon Ski Marathon, Hiawatha Music Festival at Tourist Park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
+    "quote": "Hiawatha Music Festival Traditional music festival at Tourist Park … UP 200 Dog Sled Race … Noquemanon Ski Marathon",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Negaunee]",
+    "claim": "4,627 (2020); elevation 418 m; Teal Lake; Jackson Mine 1845",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Negaunee,_Michigan",
+    "quote": "The Jackson Mine was established in 1845 … Negaunee sits on the eastern shore of Teal Lake",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[NWS]",
+    "claim": "WFO 1981–2010 snowfall 203.3 in (about 516 cm); Dec and Jan about 110 cm each",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Negaunee,_Michigan",
+    "quote": "averaging 203 in (5.16 m) per season, with the snowiest months of December and January each producing around 43 in",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Ishpeming]",
+    "claim": "6,140 (2020); elevation 429 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ishpeming,_Michigan",
+    "quote": "Elevation 1,407 ft (429 m) … the population was 6,140 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Ishpeming]",
+    "claim": "Ishpeming 1991–2020 July mean max 25.3°C, January mean min −14.4°C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ishpeming,_Michigan",
+    "quote": "Mean daily maximum … 77.6 (25.3) … Mean daily minimum 6.1 (−14.4)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "NWS office in the hills of Negaunee Township, about 13 km west of downtown",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mqt/stationhistory",
+    "quote": "situated eight miles west of downtown Marquette in Negaunee Township. The area is hilly, forested, and rises abruptly by over 750 feet",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Presque Isle]",
+    "claim": "131 ha; sandstone cliffs; marshes, pebble beaches; Peter White Drive; Kawbawgams buried",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Presque_Isle_Park",
+    "quote": "surrounded by sandstone cliffs. It is largely covered by natural forest and also has marshes, rocky outcrops, secluded coves and pebble beaches",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Olmsted declined in 1891 to draw a plan",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Presque_Isle_Park",
+    "quote": "a 1891 visit from famed landscape architect Frederick Law Olmsted, who refused to develop a plan for it",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Congress ceded the Presque Isle land in 1886; Peter White credited",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Presque_Isle_Park",
+    "quote": "On July 12, 1886, the United States Congress passed a bill ceding control of the land to Michigan.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "14 May 2003 fuse plug failure; 10–13 cm in 48 hours; 1,800 evacuated; over $100 million",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_Lake_Dam_(Michigan)",
+    "quote": "The failure forced the evacuation of 1800 people from 485 acres (196 ha) on the north side of Marquette.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[dead-river-flood]",
+    "claim": "Five dams; Tourist Park Dam failed; Big Bay isolated; no deaths; rebuilt 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_Lake_Dam_(Michigan)",
+    "quote": "The flood of water also caused the failure of the downstream Tourist Park Dam.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "High-water records in nearly every month of 2019 and 2020; record low September 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Superior",
+    "quote": "2019 and 2020 set new high-water records in nearly every month.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Summer surface +2.5°C 1979–2007 vs 1.5°C air; 95% ice in 2019; more lake-effect snow possible",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Superior",
+    "quote": "Summer surface temperatures in the lake appeared to have increased by about 4.5 °F (2.5 °C) between 1979 and 2007",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Ice cover −63%; four wettest days +35%; lakes +3–7°F in 70 years; boreal trees may decline",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf",
+    "quote": "Since the early 1970s, winter ice coverage in the Great Lakes has decreased by 63 percent.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "EPA: more severe droughts would hurt crop yields",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf",
+    "quote": "More severe droughts or floods would also hurt crop yields.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "24 Oct 2017 gusts 50–60 mph; waves 20–30 ft near Granite Island; flooding near Picnic Rocks",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mqt/StrongFallStorm10242017",
+    "quote": "Wave heights remained between 20 and 30 feet through much of the event",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Superior Dome]",
+    "claim": "Opened 1991 as world’s largest wooden dome; 163 m; Douglas fir",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Superior_Dome",
+    "quote": "It opened as the “world’s largest wooden dome” on September 14, 1991 … diameter of 536 feet (163 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Harbor Light]",
+    "claim": "Built 1866, red; active aid; museum runs tours",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquette_Harbor_Light",
+    "quote": "In 2002, a 30-year lease was signed by the Marquette Maritime Museum … made the lighthouse available for scheduled tours",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Big Bay]",
+    "claim": "257 (2020); CDP",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Bay,_Michigan",
+    "quote": "As of the 2020 census, the CDP had a population of 257",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Harvey]",
+    "claim": "3,244 (2020); Chocolay and Sands townships; on Lake Superior",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Harvey,_Michigan",
+    "quote": "The population was 3,244 as of the 2020 census … The CDP is located within Chocolay and Sands townships.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "31 July 1952 shooting at the Lumberjack Tavern; irresistible impulse; not guilty by insanity",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
+    "quote": "On July 31, 1952, Lt. Coleman A. Peterson shot and killed Maurice Chenoweth at Lumberjack Tavern Big Bay",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Filmed in Big Bay, Marquette, Ishpeming, Michigamme; courthouse scenes; Ellington score",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
+    "quote": "shot in several locations in the Upper Peninsula of Michigan (Big Bay, Marquette, Ishpeming, and Michigamme)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Ishpeming]",
+    "claim": "First screened in Ishpeming and Marquette, June 1959",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
+    "quote": "It had its first screening at the Butler Theater in Ishpeming and the Nordic Theater in Marquette on June 29, 1959.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Voelker born in Ishpeming; county prosecutor until 1950",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/John_D._Voelker",
+    "quote": "Born and raised in Ishpeming … Marquette County Prosecuting Attorney 1935–1950",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Solar compass for mineral ground; 19 September 1844; one of the largest deposits",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/William_Austin_Burt",
+    "quote": "While out surveying on September 19, 1844, in what is today Marquette County, Michigan, Burt discovered one of the largest iron ore deposits",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Burt noted odd compass fluctuations near Teal Lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jackson_Mine",
+    "quote": "Burt noted odd compass fluctuations while surveying in the area of Teal Lake",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Marji-Gesick showed Everett ore in the roots of a fallen tree",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jackson_Mine",
+    "quote": "Marji-Gesick guided the party to the right area and showed Everett iron ore in the roots of a fallen tree.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Kobogum v. Jackson Iron Co. set the rule of deference to tribal law",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Laughing_Whitefish",
+    "quote": "Kobogum v. Jackson Iron Co., established in Michigan the general rule that state courts must defer to tribal law",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "June 1845 find under the roots of a fallen pine",
+    "verdict": "supported",
+    "sourceUrl": "https://www.hmdb.org/m.asp?m=76314",
+    "quote": "guided members of the party in June to this location where he showed them iron ore in the roots of a fallen pine tree",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "NPS lists Marquette as airline and bus gateway",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/planyourvisit/directions.htm",
+    "quote": "Regularly scheduled commercial airline service arrives at Marquette, Escanaba, and Sault Ste. Marie",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Pictured Rocks]",
+    "claim": "Between Munising and Grand Marais; main visitor centre at Munising Falls; roads closed by snow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/piro/planyourvisit/directions.htm",
+    "quote": "The main park visitor center is located in Munising at Munising Falls.",
+    "via": "page"
+   },
+   {
+    "field": "place.hardinessZone",
+    "claim": "2023 USDA map: lakeshore at Marquette 5b, thin 6a patches at the shore, 5a and 4b inland",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/MI300_HS.png",
+    "quote": "Map image: teal 5b band along the Marquette shore with small green 6a patches; lighter and darker blue inland",
+    "via": "page"
+   },
+   {
+    "field": "place.hardinessZone",
+    "claim": "Second source: city listed 5b/6a",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/michigan/marquette/climate-data",
+    "quote": "Marquette is located in USDA Plant Hardiness Zone 6a … 2012 zone … 5b",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Ridge Fire about 10 miles northwest of Marquette, about 500 acres, 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.michigan.gov/dnr/about/newsroom/releases/2026/11/13/third-fire-in-rugged-terrain-complex-is-now-fully-contained",
+    "quote": "approximately 500 acres, located 10 miles northwest of Marquette, north of the Dead River Basin",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "October 2024: nine fires in Marquette County",
+    "verdict": "supported",
+    "sourceUrl": "https://www.michigan.gov/dnr/about/newsroom/releases/2024/10/11/dnr-urges-extreme-fire-caution-as-crews-battle-16-small-fires-across-the-upper-peninsula",
+    "quote": "nine of the blazes are burning in Marquette County",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Air-quality alert for Marquette and four other counties, October 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.michigan.gov/egle/newsroom/press-releases/2026/10/12/air-quality-alert",
+    "quote": "covering Baraga, Marquette, Iron, Dickinson and Menominee counties",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "June 2023 smoke firsts, including the UP’s first Action Day",
+    "verdict": "supported",
+    "sourceUrl": "https://michigan.gov/egle/newsroom/mi-environment/2023/06/14/wildfire-smoke-in-michigan-resulted-in-several-firsts",
+    "quote": "the first Action Day advisory for any pollutant in the Upper Peninsula",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "FEMA: move road 300–400 ft inland and raise it 4–5 ft",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fema.gov/sites/default/files/2020-08/fema_lakeshore-boulevard_050120.pdf",
+    "quote": "shift the road 300 to 400 feet inland and raise it 4 to 5 feet above current grade",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[living-with-the-shore]",
+    "claim": "Wright–Hawley section failed in the 2019 storms",
+    "verdict": "supported",
+    "sourceUrl": "https://www.marquettemi.gov/?p=9652",
+    "quote": "the Wright-to-Hawley section suffered a catastrophic failure during the storm",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "UP calendar based on zone 4b; warm-season crops early to mid-June; fall crops July–early August",
+    "verdict": "supported",
+    "sourceUrl": "https://www.canr.msu.edu/resources/upper-peninsula-michigan-gardening-calendar",
+    "quote": "gardeners in the Upper Peninsula often cannot plant warm-season crops until early to mid-June",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Zestar grows best in zones 3 and 4",
+    "verdict": "supported",
+    "sourceUrl": "https://license.umn.edu/product/zestar-cold-hardy-early-season-apple-variety",
+    "quote": "Zestar! apples grow best in USDA Hardiness Zones 3 and 4",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Kalkaska–Keweenaw–Munising association: deep and moderately deep, well and moderately well drained loamy and sandy soils",
+    "verdict": "supported",
+    "sourceUrl": "https://www.canr.msu.edu/resources/soil_association_map_of_michigan_e1550",
+    "quote": "deep and moderately deep, well drained and moderately well drained loamy and sandy soils",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Kalkaska sand low available water capacity",
+    "verdict": "supported",
+    "sourceUrl": "https://www.soils4teachers.org/files/s4t/k12outreach/mi-state-soil-booklet.pdf",
+    "quote": "Kalkaska soils have a low natural fertility and low available water capacity",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Roughly half of Negaunee abandoned over cave-in risk",
+    "verdict": "supported",
+    "sourceUrl": "https://www.wikiwand.com/en/Negaunee,_Michigan",
+    "quote": "roughly half the city abandoned in the early 20th century over the risk of cave-ins",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Lower Harbor dock built 1931 for the DSS&A, closed 1971",
+    "verdict": "supported",
+    "sourceUrl": "https://www.michiganpublic.org/transportation/2015-09-01/marquette-ore-docks-a-reminder-of-the-citys-maritime-and-mining-heritage",
+    "quote": "Marquette's Lower Harbor Ore Dock closed in 1971",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[Sugarloaf]",
+    "claim": "Stairs; land manager Noquemanon Trail Network; north of Marquette",
+    "verdict": "supported",
+    "sourceUrl": "https://hikingproject.com/trail/7055891/sugarloaf-mountain",
+    "quote": "Land Manager: Noquemanon Trail Network",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "CC BY-SA 2.0; description names Marquette",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Superior_from_Marquette_(8741871552).jpg",
+    "quote": "Marquette, MI. October 9, 2011. Credit: NOAA. … Creative Commons Attribution-Share Alike 2.0 Generic",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Abandonment ran from 1927 to the mid-1950s",
+    "verdict": "supported",
+    "sourceUrl": "https://historicadventure.blogspot.com/2015/11/old-town-negaunee-and-ore-concentration.html",
+    "quote": "eastern parts abandoned starting in 1927 … by 1955 over half the city had been completely abandoned",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort",
+    "was": "gives the city station about 2.6 m of snow a season",
+    "now": "feeds most of the city’s 2.6 m of snow a season",
+    "why": "Wikipedia’s climate section says the snow comes ‘mostly from lake-effect snow’, not all of it."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "January nights run about 3°C milder",
+    "now": "January nights run about 3.5°C milder",
+    "why": "NOAA 1991–2020 tables: −10.9°C at Marquette against −14.4°C at Ishpeming, a 3.5°C gap."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "the Weather Service office in the hills of Negaunee Township",
+    "now": "the Weather Service office in the hills of Negaunee Township, about 13 km west of downtown,",
+    "why": "Added NWS’s own siting (eight miles west of downtown) so the reader knows how far apart the two records are."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "after 10–13 cm of rain in 48 hours on snowmelt and unusually deep frost",
+    "now": "after 10–13 cm of rain in 48 hours, warm weather and unusually deep frost",
+    "why": "Wikipedia (Silver Lake Dam) names rain, warm weather and frost depth; snowmelt is not in the source."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "73 days that stay below freezing",
+    "now": "73 days that stay at or below freezing",
+    "why": "Wikipedia: ‘73 days with a maximum at or below freezing’."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "brought Michigan several air-quality firsts in June 2023",
+    "now": "brought Michigan several air-quality firsts in June 2023, including the first Action Day advisory for any pollutant in the Upper Peninsula",
+    "why": "EGLE’s June 2023 release names the Upper Peninsula first; added so the note bears on Marquette."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "roughly half of Negaunee was abandoned in the early 20th century for fear of cave-ins",
+    "now": "roughly half of Negaunee was eventually abandoned for fear of cave-ins over old mine workings, a process sources date from the early 20th century to the 1950s",
+    "why": "The current Wikipedia Negaunee page no longer carries the claim; search results agree on ‘roughly half’ but differ on timing."
+   },
+   {
+    "field": "place.thingsToDo[Harbor Light].note",
+    "was": "The red brick lighthouse dates from 1866 and stands on the point above the harbour; the museum includes it. Check the museum for this year’s tour dates.",
+    "now": "The red brick lighthouse dates from 1866 and is still an active aid to navigation; the Marquette Maritime Museum, which holds a lease on it, runs tours. Check the museum for this year’s tour dates.",
+    "why": "‘On the point above the harbour’ and ‘the museum includes it’ were not in the source; Wikipedia says the museum leases it and runs tours."
+   },
+   {
+    "field": "place.thingsToDo[Pictured Rocks].note",
+    "was": "Sandstone cliffs on the shore between Munising and Grand Marais, east of Marquette; the main visitor centre is at Munising Falls, and many park roads close with winter snow.",
+    "now": "The national lakeshore runs along Lake Superior between Munising and Grand Marais, east of Marquette; the main visitor centre is at Munising Falls, and many park roads close with winter snow.",
+    "why": "The NPS directions page describes the lakeshore’s extent but not its geology; kept only what it says."
+   },
+   {
+    "field": "place.thingsToDo[UP 200].note",
+    "was": "Two of the winter events on the city’s festival calendar, alongside summer festivals such as the Hiawatha Music Festival at Tourist Park.",
+    "now": "Two snow events on the city’s list of festivals, alongside summer gatherings such as the Hiawatha Music Festival at Tourist Park.",
+    "why": "Wikipedia lists them as festivals and events without a season heading; softened wording."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "skiing and mountain biking on Marquette Mountain and the Noquemanon trails",
+    "now": "skiing and lift-served mountain biking on Marquette Mountain, the Sugarloaf Mountain hike north of town",
+    "why": "No source opened for mountain biking on the Noquemanon trails; Marquette Mountain’s lift-served biking and the Sugarloaf hike are sourced."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Fruit is a margin game here. An MSU researcher began a cider-apple trial at an Upper Peninsula winery in 2019, noting that the region’s long, cold winters are not hospitable to fruit, and Minnesota’s extension service recommends hardy cultivars such as Zestar. The narrow 5b strip along the shore gives more margin than the colder hills behind the city.",
+    "now": "Fruit is a margin game here. MSU Extension builds its Upper Peninsula garden calendar for zone 4b, and the University of Minnesota says its cold-hardy Zestar apple grows best in zones 3 and 4, so hardy northern cultivars are the safe choice. The narrow 5b strip along the shore gives more margin than the colder hills behind the city.",
+    "why": "The 2019 MSU cider trial in Good Fruit Grower could not be found; UMN’s licensing page rates Zestar for zones 3–4 rather than an extension ‘recommendation’."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 2023 USDA map shades the lakeshore at Marquette zone 5b, with 5a and 4b a short way inland.",
+    "now": "The 2023 USDA map shades the lakeshore at Marquette zone 5b, with a few small patches of 6a right at the shore and 5a and 4b inland.",
+    "why": "Read from the USDA 2023 Michigan map image: thin 6a patches sit at the shore by the city; PlantMaps lists the city as 5b/6a."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "MSU’s soil association map of Michigan groups Kalkaska and Munising soils among deep and moderately deep, well-drained to moderately well-drained sandy and loamy soils with low available water capacity, and Presque Isle Park is ringed by sandstone cliffs and rocky outcrops. No published pH range for Marquette’s own soils was found, so the range of 5.2–6.4 is an editor’s estimate; test before planting.",
+    "now": "MSU’s 1981 soil association map of Michigan describes the Kalkaska–Keweenaw–Munising association as deep and moderately deep, well drained and moderately well drained loamy and sandy soils, and a Michigan state-soil booklet gives Kalkaska sand low available water capacity; whether these soils underlie the city itself was not confirmed. Presque Isle Park is ringed by sandstone cliffs and rocky outcrops. No published pH range for Marquette’s own soils was found, so the range of 5.2–6.4 is an editor’s estimate; test before planting.",
+    "why": "Search results show E1550’s association text does not mention low water capacity; that comes from a separate Kalkaska booklet, and Munising is moderately well drained."
+   },
+   {
+    "field": "profile.deepSections[two-snow-climates].title",
+    "was": "Two snow climates a few kilometres apart",
+    "now": "Two snow climates a short drive apart",
+    "why": "NWS puts its office about eight miles (13 km) west of downtown, more than ‘a few kilometres’."
+   },
+   {
+    "field": "profile.deepSections[living-with-the-shore].paragraphs[1]",
+    "was": "buffers of native plants along waterways and wetlands to filter stormwater",
+    "now": "required buffers of native plants along waterways and a stormwater project that routes runoff into restored wetlands",
+    "why": "Wikipedia describes two separate measures: riparian buffers property owners must keep, and a stormwater drain project routed into restored wetlands."
+   },
+   {
+    "field": "profile.deepSections[dead-river-flood].paragraphs[0]",
+    "was": "The Dead River reaches Lake Superior on Marquette’s north side, below a chain of five dams. In May 2003, after 10–13 cm of rain fell in 48 hours on snowmelt and unusually deep frost, the earthen fuse plug at Silver Lake Dam, about 48 km upstream by the river, failed on 14 May and released the lake basin.",
+    "now": "The Dead River reaches Lake Superior on Marquette’s north side, below a chain of five dams. In May 2003, after 10–13 cm of rain fell in 48 hours, together with warm weather and unusually deep frost, the earthen fuse plug at Silver Lake Dam, about 48 km upstream of Marquette, failed on 14 May and released water from the Silver Lake Basin.",
+    "why": "Source names warm weather and frost depth, not snowmelt; ‘by the river’ was not in the source (Wikipedia: ‘30 miles upstream of Marquette’)."
+   },
+   {
+    "field": "profile.deepSections[dead-river-flood].paragraphs[1]",
+    "was": "floods here can come from snowmelt and rain together",
+    "now": "floods here can come from heavy spring rain on frozen ground",
+    "why": "Snowmelt is not in the Silver Lake Dam source."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "Warmer water and less ice could bring more lake-effect snow",
+    "now": "Warmer temperatures could bring more lake-effect snow",
+    "why": "Wikipedia (Lake Superior): ‘Warmer temperatures could lead to more snow in the lake effect snow belts’."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "Burt’s find came from an instrument he had invented. His solar compass took its bearing from the sun, for surveying ground where minerals would throw off an ordinary needle, and it was in use on the Michigan survey when he crossed the iron range on 19 September 1844. The deposit proved to be one of the largest iron ore deposits in the United States, and Marquette became its port.",
+    "now": "Burt was a surveyor and inventor. His solar compass took its bearing from the sun, for surveying ground where minerals would throw off ordinary instruments, and it was in use on the Michigan survey. On 19 September 1844, surveying near Teal Lake, he noticed odd swings in his compass; his men found rock outcrops that held iron ore. The deposit proved to be one of the largest iron ore deposits in the United States, and Marquette became its port.",
+    "why": "‘Crossed the iron range’ was not in the source; Wikipedia (Jackson Mine) says Burt noted odd compass fluctuations near Teal Lake and his men found the outcrops."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "The prospectors still needed a guide. In June 1845 the Ojibwe leader Marji-Gesick showed a Jackson party iron ore in the roots of a fallen pine near Teal Lake, and the company’s paperwork gave him an interest in it. After his death his daughter, Charlotte Kawbawgam, sued when the company would not honour it; in Kobogum v. Jackson Iron Co. (1889) the Michigan Supreme Court held that her parents’ marriage, valid under Chippewa law, made her his lawful heir. Accounts differ on how much the family finally received. Charlotte and her husband, Charles Kawbawgam, remembered as the last chief of the local Ojibwe, are buried in Presque Isle Park.",
+    "now": "The prospectors still needed a guide. In June 1845 the Ojibwe leader Marji-Gesick showed a Jackson party iron ore in the roots of a fallen pine near Teal Lake, and the Jackson Mine was developed there. Decades later his daughter, Charlotte Kawbawgam, took the company to court; the last of those cases, Kobogum v. Jackson Iron Co. (1889), set the rule in Michigan that state courts must defer to tribal law on the domestic relations of Native Americans living on tribal land. Charlotte and her husband, Charles Kawbawgam, remembered as the last chief of the local Ojibwe, are buried in Presque Isle Park.",
+    "why": "No source opened for ‘paperwork gave him an interest’, the ‘lawful heir’ holding or ‘accounts differ on how much the family received’; Wikipedia (Laughing Whitefish) states the case’s rule."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "still marks the point above the Lower Harbor",
+    "now": "is still an active aid to navigation",
+    "why": "Wikipedia (Marquette Harbor Light) says it is an active aid; its position on ‘the point’ was not stated."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Lake Superior seen from the shore at Marquette, Michigan, in October 2011",
+    "now": "Lake Superior seen from Marquette, Michigan, in October 2011",
+    "why": "The Commons description says only ‘Marquette, MI. October 9, 2011’; ‘from the shore’ is not stated."
+   }
+  ],
+  "removed": [
+   {
+    "field": "history.deep[1]",
+    "claim": "Accounts differ on how much the family finally received.",
+    "why": "No source found."
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "the Marquette County Courthouse where the real trial was held",
+    "why": "Neither the film nor the Voelker page says where the 1952 trial sat."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "An MSU researcher began a cider-apple trial at an Upper Peninsula winery in 2019, noting the region’s long, cold winters are not hospitable to fruit",
+    "why": "The Good Fruit Grower article could not be found by search; the page host is not reachable."
+   },
+   {
+    "field": "experience.travelerFit",
+    "claim": "mountain biking on the Noquemanon trails",
+    "why": "No source opened or found for it."
+   }
+  ]
  }
 }

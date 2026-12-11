@@ -233,7 +233,7 @@ let imperialInText = 0;
 const IMPERIAL = /°F|\b\d[\d,.]*\s?(?:ft|feet|miles?|inches|gallons?)\b|\bacre-?f(?:ee|oo)t\b/i;
 {
   const { readdirSync, readFileSync } = await import("node:fs");
-  const BARE = /\b(\d+(?:\.\d+)?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty)[ -]degrees?\b(?!\s*(?:C\b|F\b|Celsius|Fahrenheit|of\s+latitude|(?:farther|further)\s+(?:north|south)|north|south|east|west))/i;
+  const BARE = /\b(\d+(?:\.\d+)?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty)[ -]degrees?\b(?!\s*(?:C\b|F\b|Celsius|Fahrenheit|of\s+latitude|(?:farther|further)\s+(?:north|south)|north|south|east|west|views?|panoram\w*|turns?|angles?|vistas?))/i;
   const walk = (o: unknown, path: string, out: Array<[string, string]>): void => {
     if (typeof o === "string") { out.push([path, o]); return; }
     if (Array.isArray(o)) { o.forEach((v, i) => walk(v, `${path}[${i}]`, out)); return; }
