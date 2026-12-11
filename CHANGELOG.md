@@ -4,6 +4,12 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### The older places, upgraded: eleventh six (Stanley, Mount Washington, Yuma, South Padre Island, Ely, Cannon Beach)
+
+- **Six more places brought to full depth:** Stanley (Idaho), the Mount Washington summit, Yuma, South Padre Island, Ely and Cannon Beach. Every statement was checked against a source by a separate checker (136 corrected, 19 removed), and a third check of 36 random statements found one wrong (where Ely’s 2011 Pagami Creek fire started), now fixed. Stanley’s reputation for cold is now stated exactly as the study behind it puts it, Mount Washington is described as the weather observatory it is, and Yuma’s and Cannon Beach’s elevations are the published 78 m and 14 m.
+- **Source notes in metric:** about 125 figures in source notes across the atlas were still in inches, feet or °F; they are now metric, and a check keeps them that way.
+- **Profiles open lighter again:** the place files the app downloads when you open a profile are split into smaller groups, so the biggest is about 55 KB.
+
 ### The older places, upgraded: tenth six (Charleston, Joseph, Fairbanks, Sitka, Valdez, Death Valley)
 
 - **Six more places brought to full depth:** Charleston, Joseph (Oregon), Fairbanks, Sitka, Valdez and Death Valley now have the same depth as the best places in the atlas: what makes each one’s climate different, risks with their sources, history, things to do and nearby contrasts. Every statement was checked against a source by a separate checker (125 corrected, 11 removed), and a third check of 36 random statements found none wrong. Death Valley’s famous 56.7 °C reading is now described as the record the World Meteorological Organization recognises, with the doubts about it noted; Valdez and Fairbanks show their stations’ official snowfall by month; Sitka shows both the station’s and the grid’s rainfall, which differ by about a third.

@@ -1,0 +1,336 @@
+{
+ "results": [
+  {
+   "place": "stanley-id",
+   "field": "place.settlementsWithinZone",
+   "claim": "Sawtooth City: mine opened 1878; 2,238 m; 36 km SSE by coordinates",
+   "verdict": "correct",
+   "evidence": "Wikipedia: 'Sawtooth City was founded after a mine was opened in the area on July 2, 1878'; altitude 7,342 ft (2,238 m); 'Most of the remaining structures were destroyed in the 2022 Ross Fork Fire.' Coordinates 43.8966, -114.8403 are 36.2 km at 168° (SSE) from Stanley's 44.2157, -114.9319.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sawtooth_City,_Idaho",
+   "fix": ""
+  },
+  {
+   "place": "stanley-id",
+   "field": "place.summaryImmersive",
+   "claim": "Stanley is surrounded by the Sawtooth National Recreation Area",
+   "verdict": "correct",
+   "evidence": "Wikipedia: 'Stanley is surrounded by the Sawtooth National Recreation Area.' Station-record check: NCEI 1991–2020 normals for STANLEY, ID (USC00108676) give 293.5 days/yr with Tmin ≤0 °C (32 °F) and 60.0 days with Tmin ≤ −17.8 °C (0 °F), matching 'about 294' and 'about 60'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Stanley,_Idaho",
+   "fix": ""
+  },
+  {
+   "place": "stanley-id",
+   "field": "place.risks.flood",
+   "claim": "Earlier melt raises late-winter and early-spring flows",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Idaho' (2016): 'As snowpack melts earlier, flows of fresh water in rivers and streams increase during late winter and early spring, but decrease during summer.' The level is labelled an editor's estimate.",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf",
+   "fix": ""
+  },
+  {
+   "place": "stanley-id",
+   "field": "place.thingsToDo",
+   "claim": "Stanley Lake 1,985 m, 5 km spur road from SH-21, three campgrounds, day use, boat launch, trails",
+   "verdict": "correct",
+   "evidence": "Wikipedia Stanley Lake: surface elevation 6,513 ft (1,985 m); spur road about 5 km (3 mi) from SH-21; three campgrounds, a day-use area, a boat launch and hiking trails. Coordinates 44.2439, -115.0589 are 10.6 km at 287° (WNW) from Stanley.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Stanley_Lake",
+   "fix": ""
+  },
+  {
+   "place": "stanley-id",
+   "field": "history.history",
+   "claim": "Tukudeka homelands along the Salmon in the Sawtooths; bighorn; weirs; 1879 Chinese miners; 51 to Fort Hall; enrolled in Shoshone-Bannock and Eastern Shoshone",
+   "verdict": "correct",
+   "evidence": "Wikipedia Tukudeka: homelands 'along the Salmon River in the Sawtooth Mountains'; expert mountain-sheep hunters; fished with weirs; 1879 five Chinese miners killed near Loon Creek, 'Despite a lack of evidence, the Tukudeka were blamed'; 'Fifty-one Tukudeka were captured and relocated to the Fort Hall Reservation'; enrolled today in the Shoshone-Bannock Tribes (Fort Hall) and Eastern Shoshone (Wind River). Stanley article confirms 23 prospectors, 1919 survey, 116 (2020) vs 63 (2010), 22-year-old mayor Hannah Stauts in 2005.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tukudeka",
+   "fix": ""
+  },
+  {
+   "place": "stanley-id",
+   "field": "history.deep",
+   "claim": "Four federal dams on the lower Snake, passed by juveniles and adults",
+   "verdict": "correct",
+   "evidence": "Wikipedia Salmon River (Idaho): chinook, steelhead and sockeye have not significantly recovered; 'Populations remain at risk in large part because of the negative effects of four federal dams and reservoirs on the lower Snake river, through which both juvenile salmon and returning adults must pass.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Salmon_River_(Idaho)",
+   "fix": ""
+  },
+  {
+   "place": "mount-washington-nh",
+   "field": "place.soil.notes",
+   "claim": "Bedrock Devonian banded schist and quartzite",
+   "verdict": "correct",
+   "evidence": "Wikipedia Mount Washington: 'Mount Washington is underlain by Devonian-era banded schist and quartzite.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington_(New_Hampshire)",
+   "fix": ""
+  },
+  {
+   "place": "mount-washington-nh",
+   "field": "profile.deepSections[0]",
+   "claim": "NWS: fastest surface wind observed in Western and Northern Hemispheres and at a staffed station",
+   "verdict": "correct",
+   "evidence": "NWS Charleston 'Today in Weather History', 12 April 1934: 231 mph gust atop Mount Washington, the fastest surface wind observed in the Western and Northern Hemispheres and the fastest ever recorded at a manned surface station. Wikipedia: 372 km/h; world record 1934–1996; hurricane-force gusts on average 110 days a year.",
+   "sourceUrl": "https://www.weather.gov/chs/todayinwxhistory",
+   "fix": ""
+  },
+  {
+   "place": "mount-washington-nh",
+   "field": "profile.climateChange",
+   "claim": "NH warmed 2–3 °F in a century; heavy-storm precipitation up 70% since 1958; more rain, less snow",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for New Hampshire' (2016): 'Most of the state has warmed two to three degrees (F) in the last century' (1.1–1.7 °C); Northeast 'precipitation from extremely heavy storms has increased 70 percent since 1958'; heavy downpours likely to keep rising; precipitation increase in winter and spring; 'Warmer winters may bring more rain and less snow to New Hampshire.'",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nh.pdf",
+   "fix": ""
+  },
+  {
+   "place": "mount-washington-nh",
+   "field": "place.thingsToDo[3]",
+   "claim": "Spring skiers from early April into July; wind drops snow into the ravines",
+   "verdict": "correct",
+   "evidence": "Wikipedia Tuckerman Ravine: spring skiers 'ski down the steep slope from early April into July'; 'the avalanche danger, peaking from late December to early March'. Climbing in on foot is the only access.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tuckerman_Ravine",
+   "fix": ""
+  },
+  {
+   "place": "mount-washington-nh",
+   "field": "place.thingsToDo[4]",
+   "claim": "Tip-Top House 1853, alone survived 1908 fire, now state historic site",
+   "verdict": "correct",
+   "evidence": "Wikipedia Mount Washington: 'In 1853, the Tip-Top House was erected'; after the 1908 fire 'The Tip-Top House alone survived the fire; today it is a state historic site, recently renovated for exhibits.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington_(New_Hampshire)",
+   "fix": ""
+  },
+  {
+   "place": "mount-washington-nh",
+   "field": "history.deep[2]",
+   "claim": "Grid power to the summit first in 2009",
+   "verdict": "correct",
+   "evidence": "Wikipedia Mount Washington: generator-room fire on 9 February 2003; cables installed in 2009, 'delivering grid power to the summit for the first time'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington_(New_Hampshire)",
+   "fix": ""
+  },
+  {
+   "place": "yuma-az",
+   "field": "risks.extremeHeat.note",
+   "claim": "MCAS 1991–2020: about 118 days ≥38 °C",
+   "verdict": "correct",
+   "evidence": "NCEI 1991–2020 annual normals, YUMA MCAS (USW00003145): ANN-TMAX-AVGNDS-GRTH100 = 118.2 days with Tmax ≥37.8 °C (100 °F).",
+   "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00003145.csv",
+   "fix": ""
+  },
+  {
+   "place": "yuma-az",
+   "field": "risks.extremeHeat.note",
+   "claim": "MCAS July normal high 41.5 °C",
+   "verdict": "correct",
+   "evidence": "NCEI 1991–2020 monthly normals, YUMA MCAS (USW00003145): July MLY-TMAX-NORMAL 106.7 °F = 41.5 °C. Wikipedia also gives the city record as 124 °F (51 °C) in 1995.",
+   "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00003145.csv",
+   "fix": ""
+  },
+  {
+   "place": "yuma-az",
+   "field": "place.settlementsWithinZone[Yuma]",
+   "claim": "95,548 (2020), 60.9% Hispanic or Latino",
+   "verdict": "correct",
+   "evidence": "Wikipedia Yuma: 2020 census population 95,548; Hispanic or Latino 60.9%; county seat of Yuma County.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Yuma,_Arizona",
+   "fix": ""
+  },
+  {
+   "place": "yuma-az",
+   "field": "risks.wildfire.note",
+   "claim": "EPA: higher temperatures and drought increase wildfire",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Arizona': 'Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires.' Other figures in the note also check: Bermuda Fire Feb 2019 1,300 acres (526 ha) near Mittry Lake (BLM); Refuge Fire May 2024 about 1,041 acres (421 ha), human-caused (FWS).",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+   "fix": ""
+  },
+  {
+   "place": "yuma-az",
+   "field": "risks.drought.note",
+   "claim": "Megadrought since 2000, driest since at least 800 CE; Lake Mead shortage; drier through century",
+   "verdict": "correct",
+   "evidence": "NOAA Climate.gov on Williams et al. 2022: '2000-2021 was the driest 22-year period since the year 800 in the Southwest'. EPA Arizona sheet: climate change 'likely to decrease the flow of water in the Colorado River'. Reclamation declared the first Lake Mead shortage in August 2021.",
+   "sourceUrl": "https://www.climate.gov/news-features/feed/2000-2021-was-driest-22-year-period-year-800-southwest",
+   "fix": ""
+  },
+  {
+   "place": "yuma-az",
+   "field": "place.thingsToDo[Imperial NWR]",
+   "claim": "30 miles (50 km) of the lower Colorado, last un-channeled section",
+   "verdict": "correct",
+   "evidence": "Wikipedia Imperial NWR: covers '30 miles (50 km) of the lower Colorado River in Arizona and California', including 'the last un-channeled section before the river enters Mexico'; backwater lakes and wetlands; refuge for migratory birds. FWS page: 'preserves 30 miles of wildlife habitat along the lower Colorado River.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Imperial_National_Wildlife_Refuge",
+   "fix": ""
+  },
+  {
+   "place": "south-padre-tx",
+   "field": "history.deep[3]",
+   "claim": "15 September 2001: four barges, two spans fell, 49 m gap near highest point, eight killed, cars fell 26 m; ferries; reopened 21 November; fibre-optic warning; renamed",
+   "verdict": "correct",
+   "evidence": "Wikipedia Queen Isabella Causeway: early morning of 15 September 2001, four loaded barges hit a support column; two 80-ft spans fell, leaving a 160-ft (49 m) gap; the collapsed sections were next to the highest point; 'Eight people were killed as their cars fell 85 feet (26 m) into the water'; fibre-optic collapse warning system installed; renamed as a memorial.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Queen_Isabella_Causeway",
+   "fix": ""
+  },
+  {
+   "place": "south-padre-tx",
+   "field": "history.history[0]",
+   "claim": "April 1554 storm wrecked three ships from Veracruz; Marcos de Mena left for dead, reached Pánuco; San Esteban site 26.617, −97.167",
+   "verdict": "correct",
+   "evidence": "Wikipedia San Esteban (1554 shipwreck): left Veracruz 9 April 1554; storm 29 April; three of four ships wrecked on Padre Island; Marcos de Mena 'was left for dead after receiving multiple arrow wounds', recovered and reached Pánuco; site 26.61667, -97.16667, which is 56.7 km due N of the town (text: 'about 57 km north'). NPS: 'approximately three hundred passengers and crew who died from hunger, thirst, and attacks by natives'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/San_Esteban_(1554_shipwreck)",
+   "fix": ""
+  },
+  {
+   "place": "south-padre-tx",
+   "field": "place.biome",
+   "claim": "Shoalgrass meadows in the lower Laguna Madre beside the island",
+   "verdict": "framing",
+   "evidence": "USGS-hosted study (Quammen & Onuf): shoalgrass covered 82% of the lower Laguna Madre bottom in 1965 but only 33% in 1988, while manatee grass rose from 9% to 27% and turtle grass from 1% to 7%. A 2021–22 USGS survey near South Padre Island found manatee grass considerably more abundant than turtle grass and shoalgrass. Shoalgrass is still a major species and dominates the shallow sand flats, but calling the lagoon's meadows 'shoalgrass meadows' misses the shift. (pubs.usgs.gov and springer were not reachable; figures are from search-indexed abstracts.)",
+   "sourceUrl": "https://www.usgs.gov/publications/laguna-madre-seagrass-changes-continue-decades-after-salinity-reduction",
+   "fix": "Beach, coastal dunes and sand flats of a young barrier island, facing the seagrass meadows of the lower Laguna Madre, where shoalgrass now shares the bottom with manatee grass and turtle grass"
+  },
+  {
+   "place": "south-padre-tx",
+   "field": "experience.seasons.summer",
+   "claim": "Hanna 2020 the first direct track since Dolly, July 23–24, 2008",
+   "verdict": "framing",
+   "evidence": "Wikipedia: Dolly made landfall on South Padre Island on 23 July 2008; Hanna made landfall on Padre Island on 25 July 2020 and then in Kenedy County. Both crossed the region, but 23 July does not fall in the last week of July. This is a minor wording issue. The temperature figures come from the datasheet and were not judged.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Dolly_(2008)",
+   "fix": "Hot and humid but rarely extreme: afternoons near 33°C and nights near 26°C, with only about six days a year above 35°C. Hurricanes Dolly in 2008 and Hanna in 2020 both crossed the region in late July, on 23 and 25 July."
+  },
+  {
+   "place": "south-padre-tx",
+   "field": "place.thingsToDo[0]",
+   "claim": "Rescue and rehabilitation centre; most patients juvenile greens; protects nests, mostly Kemp’s ridley, and releases hatchlings",
+   "verdict": "correct",
+   "evidence": "Wikipedia Sea Turtle, Inc.: founded by Ila Fox Loetscher in 1977; 'Most patients are juvenile Atlantic greens'; protects nests, 'most of which belong to the Kemp's ridley'; released 5,415 hatchlings in 2021.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sea_Turtle,_Inc.",
+   "fix": ""
+  },
+  {
+   "place": "south-padre-tx",
+   "field": "history.deep[2]",
+   "claim": "Refuge created 1946 for redhead ducks; aplomado reintroduction from 1985; ocelot",
+   "verdict": "correct",
+   "evidence": "Wikipedia Laguna Atascosa NWR: created in 1946 'to protect habitat for migratory birds and waterfowl, specifically redhead ducks'; in 1985 The Peregrine Fund 'began reintroducing captive-bred northern aplomado falcons'; the refuge is home to the endangered ocelot.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Laguna_Atascosa_National_Wildlife_Refuge",
+   "fix": ""
+  },
+  {
+   "place": "ely-mn",
+   "field": "hero.file",
+   "claim": "Public-domain U.S. government photo described as The Boundary Waters, Minnesota; Forest Service credit",
+   "verdict": "correct",
+   "evidence": "Wikimedia Commons file 'The Boundary Waters, Minnesota.jpg': description 'Photo credit: U.S. Forest Service'; category Boundary Waters Canoe Area Wilderness; public domain as a U.S. federal work (author field gives U.S. Department of the Interior, which posted it on Flickr). The alt text matches.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Boundary_Waters,_Minnesota.jpg",
+   "fix": ""
+  },
+  {
+   "place": "ely-mn",
+   "field": "history.deep",
+   "claim": "Molter: first visit 1930, home from 1934; exception; volunteer 1975; died 1986; cabins moved by dog sled and snowmobile",
+   "verdict": "correct",
+   "evidence": "Wikipedia Dorothy Molter: first visited in 1930 and lived there from 1934; given a special exception after public support; appointed a Forest Service volunteer in 1975; sold root beer to thousands of canoeists; died 1986; cabins hauled out by dog sled and, in a warm March, by snowmobile; rebuilt on the east side of Ely; 'lived for 56 years on Knife Lake'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Dorothy_Molter",
+   "fix": ""
+  },
+  {
+   "place": "ely-mn",
+   "field": "place.risks.wildfire",
+   "claim": "Pagami Creek 2011: lightning, over 92,000 acres (about 37,000 ha), origin 47.855 N 91.335 W, smoke to Chicago",
+   "verdict": "wrong",
+   "evidence": "USFS Superior NF: 'A lightning strike approximately 13 miles east of Ely started the Pagami Creek Wildfire' (about 21 km). Sept 2011 interagency updates give about 14 miles east (T63N R9W). The note's '40 km' matches Wikipedia's infobox point (47.855 N, 91.335 W, 40.1 km E of Ely), which marks the fire's general location, not its origin. Area is correct: 92,682 acres = about 37,500 ha (Wikipedia).",
+   "sourceUrl": "https://www.fs.usda.gov/r09/superior/fire/management/pagami-creek-wildfire",
+   "fix": "Large fires burn close to town: Pagami Creek in 2011 (about 37,000 ha, started by lightning about 21 km east), Greenwood in 2021 (about 10,800 ha, 14 buildings destroyed, the whole wilderness closed), and in July 2026 the Bear Trap fire about 32 km north, one of several fires that month; evacuations were ordered along the Echo Trail and, because of the separate Camp fire, along the Fernberg corridor."
+  },
+  {
+   "place": "ely-mn",
+   "field": "place.thingsToDo",
+   "claim": "International Wolf Center founded 1985 by biologists led by L. David Mech, opened 1993; howling trips, snowshoe treks",
+   "verdict": "correct",
+   "evidence": "Wikipedia International Wolf Center: 'Founded in 1985 by a group of biologists led by wolf biologist Dr. L. David Mech'; opened in Ely in June 1993; programs include 'howling trips, snowshoe treks'; viewing through large windows onto a 1.25-acre enclosure.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/International_Wolf_Center",
+   "fix": ""
+  },
+  {
+   "place": "ely-mn",
+   "field": "place.settlementsWithinZone",
+   "claim": "Winton 169 (2020), Minnesota Power dam on Garden Lake, named for a lumberman",
+   "verdict": "correct",
+   "evidence": "Wikipedia Winton: population 169 at the 2020 census; named for William C. Winton, a lumber businessman; 'a small hydroelectric dam on the edge of Garden Lake, one of 11 stations owned by Minnesota Power'. Coordinates 47.9264, -91.8008 are 5.5 km at 63° (ENE) from Ely.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Winton,_Minnesota",
+   "fix": ""
+  },
+  {
+   "place": "ely-mn",
+   "field": "place.risks.wildfire",
+   "claim": "Bear Trap fire 32 km north of Ely in July 2026",
+   "verdict": "framing",
+   "evidence": "News reports (KAXE, MPR, Fox 9, July 2026, read through search; those hosts were not reachable directly) put the Bear Trap Fire about 20 miles (32 km) north of Ely. The Fernberg corridor evacuation came after the separate Camp Fire reignited on 13 July and spread 4.5 miles in half a day. The first Echo Trail evacuations were tied to the Sioux Fire, although the Bear Trap Fire later kept Echo Trail zones under 'go' orders. The note credits both corridors' evacuations to the Bear Trap fire.",
+   "sourceUrl": "https://www.mprnews.org/story/2026/07/14/wildfire-northeast-of-ely-minnesota-prompts-evacuation-orders",
+   "fix": "Large fires burn close to town: Pagami Creek in 2011 (about 37,000 ha, started by lightning about 21 km east), Greenwood in 2021 (about 10,800 ha, 14 buildings destroyed, the whole wilderness closed), and in July 2026 the Bear Trap fire about 32 km north, one of several fires that month; evacuations were ordered along the Echo Trail and, because of the separate Camp fire, along the Fernberg corridor."
+  },
+  {
+   "place": "cannon-beach-or",
+   "field": "settlementsWithinZone",
+   "claim": "Arch Cape between Hug Point and Oswald West; tunnel about 374 m long completed 1940",
+   "verdict": "correct",
+   "evidence": "Wikipedia Arch Cape: 'between Hug Point State Recreation Site to the north and Oswald West State Park to the south'; 1,228-ft tunnel (374 m) begun in 1936, 'Work was completed in March 1940'. Coordinates 45.8289, -123.9622 are 7.0 km at 180° (S) from Cannon Beach.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Arch_Cape,_Oregon",
+   "fix": ""
+  },
+  {
+   "place": "cannon-beach-or",
+   "field": "place.risks.landslide",
+   "claim": "Park closed 11 December 2025 after an atmospheric-river landslide, reopened April 2026; Clatsop Loop west section closed 19 April 2026",
+   "verdict": "correct",
+   "evidence": "Wikipedia Ecola State Park: 'two large slides in 1962 and 1975, have eroded some of the original recreation areas'. OPRD (via search; stateparks.oregon.gov not reachable): park closed 11 December 2025 after an atmospheric-river landslide damaged Ecola Park Road and Indian Beach Road; reopened 6 April 2026; west section of the Clatsop Loop closed 19 April 2026 after a new slide. This is hazard history, not visitor hours.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ecola_State_Park",
+   "fix": ""
+  },
+  {
+   "place": "cannon-beach-or",
+   "field": "place.growability",
+   "claim": "Cole crops, root crops, lettuce, spinach, peas suit the coast; 75–85 day crops; tomatoes poor, cherry/grape better; windbreaks; cloches for tomatoes and peppers",
+   "verdict": "correct",
+   "evidence": "OSU Extension (via search; extension.oregonstate.edu not reachable): 'Cole crops, root crops, lettuce, peas, spinach, zucchini, leeks, and onions do well here'; Master Gardener Carla Albright: 'There are some things you can't do very well on the coast, like tomatoes', cherry or grape types ripen faster, short-season vegetables of 75–85 days, picket fencing and wind-hardy shrubs as windbreaks; 'In coastal areas, cloches may be essential for crops such as tomatoes, cucumbers, basil, and peppers.'",
+   "sourceUrl": "https://extension.oregonstate.edu/news/coastal-gardening-how-succeed-wind-microclimates",
+   "fix": ""
+  },
+  {
+   "place": "cannon-beach-or",
+   "field": "place.growability.growsWell",
+   "claim": "OSU guides for strawberries, blueberries, raspberries and blackberries on the coast",
+   "verdict": "correct",
+   "evidence": "OSU 'Growing berries on the Oregon Coast' series: EM 9177 overview, EM 9178 strawberries, EM 9179 blueberries, EM 9180 raspberries and blackberries. Each crop is covered (raspberries and blackberries share one guide).",
+   "sourceUrl": "https://extension.oregonstate.edu/catalog/em-9177-growing-berries-oregon-coast-overview",
+   "fix": ""
+  },
+  {
+   "place": "cannon-beach-or",
+   "field": "profile.deepSections[2]",
+   "claim": "DOGAMI: about 90% of Cannon Beach would survive; day visitors could add about 6,000 people",
+   "verdict": "correct",
+   "evidence": "DOGAMI Open-File Report O-24-12 (Gabel, Allan and O'Brien, 2024): 'We estimate 90% of the total population in Cannon Beach will survive due to the prevalence of high ground adjacent to most neighborhoods'; the model 'does not incorporate day visitors, which can increase the number of temporary residents ... in Cannon Beach by as much as ~6,000 people.'",
+   "sourceUrl": "https://pubs.oregon.gov/dogami/ofr/O-24-12/O-24-12_report.pdf",
+   "fix": ""
+  },
+  {
+   "place": "cannon-beach-or",
+   "field": "profile.climateChange",
+   "claim": "Oregon warmed about 1.1 °C; acidic coastal waters; Netarts Bay oysters; erosion threatens homes",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Oregon' (2016): most of the state 'has warmed about two degrees (F)' (about 1.1 °C); 'coastal waters will become more acidic'; upwelled water is relatively acidic, and at Whiskey Creek Hatchery in Netarts Bay acidic seawater 'reduced the growth rates and survival of young oysters'; 'Erosion will threaten homes and public property along the shore'; Northwest burned area likely to more than double by 2100.",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf",
+   "fix": ""
+  }
+ ],
+ "counts": {
+  "correct": 32,
+  "wrong": 1,
+  "framing": 3,
+  "unverifiable": 0,
+  "total": 36
+ },
+ "notes": "Upgrade batch 11 (Stanley, Mount Washington, Yuma, South Padre Island, Ely, Cannon Beach): 36 claims drawn at random (6 per place, seed 29, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block. 32 correct, 1 wrong (2.8%), 3 framing. Wrong: Ely's Pagami Creek fire started about 21 km east (Forest Service: 13 miles), not 40 km (Wikipedia's infobox point marks the fire area). Framing: the Fernberg corridor evacuation came from the separate Camp fire, not the Bear Trap fire; South Padre's lagoon is no longer shoalgrass-dominated (manatee and turtle grass have spread); Dolly and Hanna landed on 23 and 25 July, not 'the last week of July'. Outside the sample: Somerton is about 16 km south-southwest of Yuma, not 14 km west-southwest (the bearing check cannot read settlement notes that name the place only in another field; queued under 0h). All fixed."
+}
