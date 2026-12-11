@@ -121,7 +121,7 @@ const GOLD: { id: string; label: string; expected: Partial<PlaceCorpusRanks> }[]
       hotterSummersThanAtlasShare: 0.6897810218978102,
       milderWintersThanAtlasShare: 0.8832116788321168,
       colderWintersThanAtlasShare: 0.11678832116788321,
-      higherElevationThanAtlasShare: 0.8321167883211679,
+      higherElevationThanAtlasShare: 0.8357664233576643,
       lowerElevationThanAtlasShare: 0.16423357664233576,
       largerDiurnalThanAtlasShare: 0.708029197080292,
       higherResilienceShare: 0.7445255474452555,

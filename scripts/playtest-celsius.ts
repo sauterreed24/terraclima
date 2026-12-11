@@ -229,6 +229,8 @@ for (const p of PLACES) {
 // higher/below/warmer …" so the delta conversion applies, and keep temperatures out of section titles,
 // which are shown as written (round 22, Codex review of Felton).
 let bareDegrees = 0;
+let imperialInText = 0;
+const IMPERIAL = /°F|\b\d[\d,.]*\s?(?:ft|feet|miles?|inches|gallons?)\b|\bacre-?f(?:ee|oo)t\b/i;
 {
   const { readdirSync, readFileSync } = await import("node:fs");
   const BARE = /\b(\d+(?:\.\d+)?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty)[ -]degrees?\b(?!\s*(?:C\b|F\b|Celsius|Fahrenheit|of\s+latitude|(?:farther|further)\s+(?:north|south)|north|south|east|west))/i;
@@ -248,6 +250,12 @@ let bareDegrees = 0;
     for (const [where, text] of strings) {
       const m = BARE.exec(text);
       if (m) { bareDegrees++; console.log(`BARE-DEGREES ${where}: …${text.slice(Math.max(0, m.index - 60), m.index + 50)}…`); }
+      // Place text is metric only; the app converts. An imperial figure beside a metric one shows twice
+      // (or, for a °F difference, as a wrong absolute) in Fahrenheit mode (round 25).
+      if (!/\.(?:hero|citations)\b/.test(where)) {
+        const im = IMPERIAL.exec(text);
+        if (im) { imperialInText++; console.log(`IMPERIAL ${where}: …${text.slice(Math.max(0, im.index - 60), im.index + 40)}…`); }
+      }
     }
   }
 }
@@ -256,6 +264,7 @@ console.log(
   `\nF-mode: ${leaks === 0 ? "OK" : "FAIL"} ${leaks} leak${leaks === 1 ? "" : "s"} · ` +
     `imperial-distance: ${metricLeaks === 0 ? "OK" : "FAIL"} ${metricLeaks} leak${metricLeaks === 1 ? "" : "s"} · ` +
     `C-mode: ${mismatches === 0 ? "OK" : "FAIL"} ${mismatches} mismatch${mismatches === 1 ? "" : "es"} · ` +
-    `bare-degrees: ${bareDegrees === 0 ? "OK" : "FAIL"} ${bareDegrees}`,
+    `bare-degrees: ${bareDegrees === 0 ? "OK" : "FAIL"} ${bareDegrees} · ` +
+    `imperial-in-text: ${imperialInText === 0 ? "OK" : "FAIL"} ${imperialInText}`,
 );
-process.exit(leaks > 0 || metricLeaks > 0 || mismatches > 0 || bareDegrees > 0 ? 1 : 0);
+process.exit(leaks > 0 || metricLeaks > 0 || mismatches > 0 || bareDegrees > 0 || imperialInText > 0 ? 1 : 0);

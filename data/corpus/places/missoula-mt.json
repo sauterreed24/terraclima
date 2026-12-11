@@ -10,23 +10,22 @@
   "name": "Missoula (Valley Inversion)",
   "lat": 46.8721,
   "lon": -113.994,
-  "elevationM": 975,
-  "reliefContext": "Five-river confluence in a broad valley of northern Rockies — a textbook mountain-valley inversion setting.",
-  "biome": "Ponderosa pine-sage transition",
-  "koppen": "Dfb / BSk margin",
+  "elevationM": 966,
+  "reliefContext": "Missoula lies at an elevation of 966 m on the flat floor of the Missoula Valley, the bed of Glacial Lake Missoula, where the Clark Fork enters from Hellgate Canyon and the Bitterroot joins it on the city’s western edge. Mount Sentinel and Mount Jumbo rise steeply beside the city, and five ranges ring the valley.",
+  "biome": "Ponderosa pine with cottonwood and sandbar willow along the rivers; grassy slopes on the hills above town",
+  "koppen": "Dfb",
   "archetypes": [
    "basin-inversion",
-   "cold-air-pool",
-   "river-valley-moderation"
+   "cold-air-pool"
   ],
   "drivers": [
    "inversion",
    "cold-air-drainage",
-   "river-moderation"
+   "continentality"
   ],
-  "summaryShort": "A river-valley city defined by its winter inversions — fog-trapped cold below, sunny warmth on the ridges above.",
-  "summaryImmersive": "Missoula lies at 975 m where the Clark Fork, Bitterroot and Blackfoot valleys come together, ringed by mountains. In winter, cold air settles on the valley floor under a lid of warmer air, and fog and wood smoke can stay for a week or more while the ridges above are sunny. Winter afternoons average about 2°C and nights about −7°C. Summer is warm, dry and sunny, with afternoons near 28°C and cool nights near 10°C. About 420 mm of precipitation falls in a year, with the most in May and June. Wildfire smoke collects in the same bowl in August and September, and it is the main risk.",
-  "whyDistinct": "Ideal inversion geometry — multi-river valley between significant ranges — produces strong cold-air pooling and persistent air-quality events.",
+  "summaryShort": "A university city on the flat bed of a vanished glacial lake, where calm winter weather can pool cold air and smoke in the valley, and summer brings fire smoke.",
+  "summaryImmersive": "Higgins Avenue crosses the Clark Fork in the middle of a wide, flat valley, and steep grassy slopes climb straight from the edge of town: Mount Sentinel rises to an elevation of 1,572 m and Mount Jumbo to an elevation of 1,453 m. Faint level lines on both are shorelines of Glacial Lake Missoula, which filled this valley near the end of the last ice age. That flat floor gathers cold air. When high pressure settles in during winter, county air officials describe cold, dense air pooling under a warmer lid and holding wood smoke and exhaust until the next front. Winter afternoons average about 2 °C and nights about −7 °C. Summers are dry and bright, with July afternoons near 31 °C, nights near 10 °C and less than 20 mm of rain in July. In fire years the same valley collects smoke from the surrounding forests, as it did for weeks in 2017.",
+  "whyDistinct": "Missoula sits on a flat valley floor, an old lakebed, enclosed by the Bitterroot, Sapphire, Garnet and Rattlesnake ranges and the Reservation Divide. On calm winter days cold, dense air settles on that floor beneath warmer air; because the cold layer does not rise, it does not mix, and smoke from woodstoves and traffic builds up until a front clears it. Wildfire smoke can be caught the same way. The Continental Divide to the east keeps shallow arctic air out, which is why winters are milder than on Montana’s plains, but deep outbreaks pour down the valleys. No measurements of inversion strength were used here: the pooling is described by county air officials and inferred from the terrain.",
   "climate": {
    "tempHighC": [
     0.4,
@@ -117,63 +116,79 @@
    "hardinessZone": "5b"
   },
   "soil": {
-   "texture": "Silt loam",
+   "texture": "Silty clay loam and loam; very gravelly loams on stream terraces and alluvial fans",
    "drainage": "good",
    "phRange": [
-    6.4,
-    7.4
+    6.6,
+    8.2
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Soils in Missoula are mostly silty clay loam or loam; some terrace and fan loams (Bigarm series) are very gravelly and drain somewhat excessively, while less gravelly soils are well drained. Topsoils are usually near neutral and subsoils can be rich in calcium carbonate and alkaline. The pH range is an editor’s estimate from that description, not a published range."
   },
   "growability": {
    "score": 54,
    "hardinessZone": "5b",
    "growsWell": [
-    "Stone fruit",
-    "Hardy apples",
-    "Cool veg"
+    "Cold-hardy apples such as McIntosh and Honeycrisp",
+    "Zestar! apples",
+    "Heritage apples such as Wealthy",
+    "Cold-hardy vegetables",
+    "Native chokecherry and Douglas hawthorn"
    ],
    "tricky": [
-    "Long-season heat crops"
-   ]
+    "Crops needing more than about 138 frost-free days",
+    "Heat-loving crops in a season of about 1,090 growing degree days",
+    "Fire-blight-susceptible apple cultivars",
+    "Plants that dislike alkaline, calcium-rich subsoil"
+   ],
+   "orchard": "The Bitterroot and Flathead valleys are Montana’s established fruit-growing areas. Montana State University’s Western Agricultural Research Center advises choosing apples that bloom and ripen like McIntosh, Wealthy and Honeycrisp, and in its statewide Extension trial Zestar! had the best survival as of spring 2019.",
+   "homeGarden": "About 138 frost-free days and roughly 1,090 growing degree days (base 10 °C) favour cool-season and cold-hardy vegetables over heat-lovers. July brings less than 20 mm of rain, so summer beds need watering, and gravelly terrace soils dry out fast."
   },
   "risks": {
    "wildfire": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Lolo Peak Fire of 2017, started by lightning on Lolo Peak about 16 km southwest of Lolo, burned about 218 km² of forest, destroyed two homes and forced more than 3,000 people to evacuate. EPA expects heat and drought to make Montana’s fires more severe, frequent and extensive."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Floods come with snowmelt in May and June: in May 2018 the Clark Fork above Missoula reached major flood stage, and evacuation orders covered about 60 homes in the low-lying Orchard Homes neighbourhood."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "July averages less than 20 mm of rain and the longest dry spell of an average year is about 27 days; EPA reports Montana’s snowpack has shrunk at most sites since the 1950s, leaving less meltwater for late summer."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The atlas record averages about 10 days a year above 35 °C; the airport’s record of 42 °C was most recently reached on 30 June 2021, and EPA expects days above 38 °C in Montana to roughly double within 70 years."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −23 °C and the airport record is −36 °C (January 1957); the Weather Service notes that deep arctic air can cross the Divide and run down the valleys faster than models forecast."
    },
    "smoke": {
     "level": "very-high",
     "trend": "worsening",
-    "note": "Among the worst smoke climates in the inland West."
+    "note": "A University of Montana study logged about 500 hours of heavy smoke in Missoula in August and September 2017, a record-breaking period for local air quality; in winter, county health officials name woodstoves and fireplaces as the main source of particle pollution during inversions."
    },
    "storm": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No hurricane exposure and few damaging windstorms were found in sources; the main storm hazard is summer lightning, which started the Lolo Peak Fire in 2017. The wettest five-day spell of an average year is about 42 mm."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "In 2014 an avalanche off Mount Jumbo struck homes in Missoula, killing one person; steep slopes rise directly behind some neighbourhoods."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland in the northern Rocky Mountains, far from any coast; there is no coastal flooding or storm-surge exposure."
    }
   },
   "scores": {
@@ -187,103 +202,1092 @@
   "liveSignals": {
    "costPressure": 52,
    "accessFriction": 42,
-   "note": "University of Montana anchors a modest service base, but winter inversions and very-high wildfire smoke days define daily quality-of-life math. Providence St. Patrick Hospital covers acute care; Spokane and Salt Lake City remain the practical specialty-care anchors.",
+   "note": "Missoula is western Montana’s service hub: St. Patrick Hospital is the only Level II trauma centre in western Montana, the nearest Level I centre is Harborview in Seattle, Missoula Montana Airport served 913,198 passengers in 2023, and Jefferson Lines runs intercity buses; passenger trains stopped in 1979. During the 2017 Lolo Peak Fire, insurers stopped writing policies in the high-risk area near the fire.",
    "sources": [
     {
-     "label": "Providence — St. Patrick Hospital",
-     "url": "https://www.providence.org/locations/mt/st-patrick"
+     "label": "Wikipedia — Missoula, Montana (health care, airport, transportation)",
+     "url": "https://en.wikipedia.org/wiki/Missoula,_Montana"
     },
     {
-     "label": "Missoula City-County Air Quality",
-     "url": "https://www.ci.missoula.mt.us/"
+     "label": "Wikipedia — Lolo Peak Fire (evacuations and insurance)",
+     "url": "https://en.wikipedia.org/wiki/Lolo_Peak_Fire"
     }
    ]
   },
   "relocationFit": [
+   "university town",
    "outdoor culture seekers",
-   "mountain town romantics"
+   "anglers and paddlers",
+   "four-season mountain living"
   ],
   "travelFit": [
-   "river access"
+   "fly fishing and rafting",
+   "hiking and trail running",
+   "ski day trips",
+   "Lewis and Clark history"
   ],
-  "whoWouldLove": "Rocky-valley outdoor people.",
-  "whoMightNot": "Smoke-sensitive.",
-  "confidence": "high"
+  "whoWouldLove": "People who want a university city with three rivers, a commuter trail network and three ski areas within about 160 km, and who will trade grey winter spells and smoky late summers for dry, bright summers with cool nights.",
+  "whoMightNot": "Anyone with asthma, heart or lung disease who cannot leave during smoke or inversion episodes, gardeners who want a long warm season, and anyone who needs a Level I trauma centre close by.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "placeId": "west-glacier-mt",
+    "label": "West Glacier, MT",
+    "note": "About 180 km north, at the edge of Glacier National Park: the atlas record gives it about 789 mm of precipitation a year and snow on the ground on about 138 days, against about 416 mm and 71 days at Missoula."
+   },
+   {
+    "placeId": "lewiston-id",
+    "label": "Lewiston, ID",
+    "note": "About 237 km west-southwest and far lower: the atlas record gives Lewiston about 198 frost-free days a year against 138 at Missoula, and its coldest reading of an average year is about −14 °C rather than −23 °C."
+   },
+   {
+    "label": "Mount Sentinel",
+    "note": "Rises steeply beside the city to an elevation of 1,572 m, with Glacial Lake Missoula shorelines cut into its flank. On inversion days its upper slopes may sit above the cold pool, but no measurements were found to show how much warmer they are."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Missoula",
+    "role": "hub",
+    "population": "73,489 (2020)",
+    "note": "County seat since 1866 and home of the University of Montana, chosen in 1893 as the state’s first university; as of 2009 the largest employers were the university, the public schools and the two hospitals."
+   },
+   {
+    "name": "East Missoula",
+    "role": "town",
+    "population": "2,465 (2020)",
+    "note": "Unincorporated community bordered on the west by the city, with Interstate 90 along its southern edge and the Clark Fork on its east side."
+   },
+   {
+    "name": "Bonner-West Riverside",
+    "role": "town",
+    "population": "1,690 (2020)",
+    "note": "About 9 km east of downtown; its Salish name, Nʔaycčstm, means “Place of the Big Bull Trout.” A sawmill opened at Bonner in 1886, and the former Milltown Dam stood near here at the Blackfoot confluence."
+   },
+   {
+    "name": "Lolo",
+    "role": "town",
+    "population": "4,399 (2020)",
+    "note": "About 15 km southwest of downtown in the Bitterroot Valley; it is home to Travelers’ Rest State Park, where Lewis and Clark camped in 1805 and 1806."
+   },
+   {
+    "name": "Frenchtown",
+    "role": "village",
+    "population": "1,958 (2020)",
+    "note": "About 27 km northwest of downtown down the Clark Fork, named for the French Canadians who settled it."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Hike the Rattlesnake National Recreation Area",
+    "kind": "trail",
+    "season": "summer and autumn",
+    "note": "Lolo National Forest land just north of the city, set aside by Congress in 1980 with the Rattlesnake Wilderness; more than 115 km of trails, many open to riders, mountain bikers and cross-country skiers."
+   },
+   {
+    "label": "Ski Montana Snowbowl",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "A ski area in the Lolo National Forest about 16 km north of downtown, opened in December 1962; the terrain rises about 790 m from base to top, with steep expert runs and an unpaved access road."
+   },
+   {
+    "label": "Fish or raft the Clark Fork, Bitterroot and Blackfoot",
+    "kind": "water",
+    "season": "summer",
+    "note": "Three rivers meet around Missoula; the area is known for whitewater rafting and for fly fishing, helped by Norman Maclean’s A River Runs Through It."
+   },
+   {
+    "label": "Visit Travelers’ Rest State Park",
+    "kind": "historic",
+    "season": "spring to autumn",
+    "note": "A 21-hectare park run by Montana Fish, Wildlife & Parks about 16 km south-southwest of downtown; excavations in 2002 made it the only site on the Lewis and Clark National Historic Trail with physical proof of the explorers’ presence."
+   },
+   {
+    "label": "Tour the Smokejumper Visitor Center",
+    "kind": "culture",
+    "season": "summer",
+    "note": "Forest Service exhibits on smokejumping and wildland firefighting at the Aerial Fire Depot, about 0.8 km west of the airport terminal; check the Forest Service site for this year’s tour schedule."
+   },
+   {
+    "label": "Explore Fort Missoula",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The Army post founded in 1877 and used as a detention camp in the Second World War now holds the Historical Museum at Fort Missoula, the Rocky Mountain Museum of Military History and the Northern Rockies Heritage Center."
+   },
+   {
+    "label": "Shop the Missoula Farmers Market",
+    "kind": "food-drink",
+    "season": "summer",
+    "note": "Founded in 1972, the longest-standing downtown event, selling western Montana produce, with a People’s Market for arts and crafts alongside."
+   },
+   {
+    "label": "Walk the Kim Williams Nature Trail",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "Follows the old Milwaukee Railroad grade east out of town at the foot of Mount Sentinel, part of a city trail network of more than 35 km."
+   }
+  ]
  },
  "experience": {
-  "feel": "Missoula feels like a valley that holds its breath — five rivers converge in a broad basin ringed by mountains where winter inversions trap cold air and smoke for weeks, ridgetops bask 15°C warmer in sun, and the Clark Fork carries the memory of every fire season downstream.",
+  "feel": "Dry, bright summers with cool nights, and grey, still spells in winter when cold air and smoke settle on a flat valley floor ringed by steep hills.",
   "seasons": {
-   "winter": "Inversion season — highs near 0°C in the valley while ridges see sun, fog and 'red air' days that keep people indoors, and chinook thaws that can swing the mercury 20°C in hours.",
-   "spring": "Breakup and runoff — the rivers swell with snowmelt, afternoons climb through the teens, and the first warm ridge days feel like escape.",
-   "summer": "Warm, smoky, river-bright — highs near 29°C, afternoon thunderstorms, and wildfire smoke that can pool in the basin for days when high pressure locks the valleys.",
-   "autumn": "Color and first inversions — maples and cottonwoods flare along the rivers, the first cold-air pooling returns at night, and the community prepares for another winter of smoke and snow."
+   "winter": "Afternoons near 2 °C and nights near −7 °C, with snow on the ground on about 71 days. In calm high-pressure spells cold, smoky air pools on the valley floor until a front clears it; the coldest night of an average year is about −23 °C.",
+   "spring": "Afternoons climb from about 10 °C in March to about 20 °C in May, and nights from about −3 °C to 4 °C. May and June are the wettest months, with about 55 mm each, and snowmelt raises the rivers, in 2018 high enough to flood Orchard Homes.",
+   "summer": "Afternoons near 28 °C and nights near 10 °C, with July afternoons averaging about 31 °C and less than 20 mm of rain in July. In fire years smoke can fill the valley for weeks, as it did in August and September 2017.",
+   "autumn": "Afternoons fall from about 24 °C in September to about 6 °C in November, and nights drop below freezing by November. October and November each bring about 35 mm of precipitation."
   },
-  "travelerFit": "Visitors come for river access, mountain biking, and the classic Rocky Mountain valley town with real seasons.",
-  "residentFit": "It rewards outdoor culture seekers who accept very-high smoke days and the valley's air-quality math as the price of the surrounding peaks.",
-  "texture": "A real-tradeoff place: wildfire smoke ranks among the worst in the inland West; the inversion geometry that makes the place distinctive also concentrates the region's air-quality burden."
+  "travelerFit": "Visitors come for fly fishing and rafting on the Clark Fork, Bitterroot and Blackfoot, trails in the Rattlesnake National Recreation Area, skiing at Montana Snowbowl, and Lewis and Clark history at Travelers’ Rest.",
+  "residentFit": "It suits people who want a university city with two hospitals, including western Montana’s only Level II trauma centre, a commuter trail network and open hillsides, and who can live with winter air-stagnation spells and fire-season smoke.",
+  "texture": "The flat valley that makes Missoula easy to walk and bike is the same bowl that traps its air: wood smoke in winter, wildfire smoke in late summer. Homes at the forest edge carry fire risk, and near Lolo Peak in 2017 insurers stopped writing new policies."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Missoula AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid-only; station validation pending.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "Wikipedia — Missoula, Montana (geography, soils, climate, history, infrastructure)",
+    "kind": "other",
+    "note": "GNIS elevation 966 m; 2020 population 73,489; Missoula Airport 1991–2020 normals give about 100 cm of snowfall a year; record 42 °C most recently on 30 June 2021 and −36 °C on 26 January 1957.",
+    "url": "https://en.wikipedia.org/wiki/Missoula,_Montana"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Montana",
+    "kind": "usda",
+    "note": "The city marker sits on 5b shading with 6a patches nearby.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MT300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Montana (EPA 430-F-16-028, August 2016)",
+    "kind": "epa",
+    "note": "About 1.1 °C of warming in a century; snowpack declining since the 1950s; days above 38 °C likely to double in 70 years; wildfires likely more severe, frequent and extensive.",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mt.pdf"
+   },
+   {
+    "label": "NWS WFO Missoula — Petrescu (2003), forecasting an arctic front through western Montana",
+    "kind": "noaa",
+    "note": "Cold air must be deeper than the lowest gaps to cross the Divide; valleys act as conduits and fronts often arrive faster than models predict.",
+    "url": "https://www.weather.gov/media/wrh/online_publications/talite/talite0311.pdf"
+   },
+   {
+    "label": "Wikipedia — Glacial Lake Missoula",
+    "kind": "other",
+    "note": "Existed between 15,000 and 13,000 years ago behind an ice dam on the Clark Fork.",
+    "url": "https://en.wikipedia.org/wiki/Glacial_Lake_Missoula"
+   },
+   {
+    "label": "Wikipedia — Lolo Peak Fire (2017)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lolo_Peak_Fire"
+   },
+   {
+    "label": "Wikipedia — Hellgate Treaty (1855)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hellgate_Treaty"
+   },
+   {
+    "label": "Wikipedia — Fort Missoula",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Missoula"
+   },
+   {
+    "label": "Wikipedia — Mann Gulch fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mann_Gulch_fire"
+   },
+   {
+    "label": "Wikipedia — Milltown Reservoir Superfund Site",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Milltown_Reservoir_Superfund_Site"
+   },
+   {
+    "label": "Wikipedia — Smokejumper (first fire jumps, 1940)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Smokejumper"
+   },
+   {
+    "label": "USDA Forest Service — Missoula Smokejumper Visitor Center",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/science-technology/fire/smokejumpers/missoula/center"
+   },
+   {
+    "label": "Selimovic et al. (2019), Atmospheric Chemistry and Physics 19: 3905 — smoke measured in Missoula, 2017",
+    "kind": "academic",
+    "note": "Read from a search result: about 500 heavy-smoke hours in August–September 2017.",
+    "url": "https://acp.copernicus.org/articles/19/3905/2019/"
+   },
+   {
+    "label": "MSU Western Agricultural Research Center — apple cultivars recommended for Montana",
+    "kind": "academic",
+    "note": "Read from a search result: choose apples that bloom and ripen like McIntosh, Wealthy and Honeycrisp.",
+    "url": "https://agresearch.montana.edu/warc/guides/apples/apple_cultivars_grown_in_Montana.html"
+   },
+   {
+    "label": "Missoula County — history of Missoula’s air quality regulations",
+    "kind": "other",
+    "url": "https://www.missoulacounty.gov/news/new-podcast-episode-something-in-the-air-the-history-behind-missoulas-air-quality-regulations/",
+    "note": "Read from a search result: woodstoves and fireplaces are the main source of winter particle pollution."
+   },
+   {
+    "label": "Montana Public Radio — inversions prompt Montana air quality alerts (December 2015)",
+    "kind": "other",
+    "url": "https://www.mtpr.org/montana-news/2015-12-01/inversions-prompt-montana-air-quality-alerts",
+    "note": "Read from a search result."
+   },
+   {
+    "label": "Washington Times (AP) — Clark Fork reaches major flood level near Missoula (10 May 2018)",
+    "kind": "other",
+    "url": "https://www.washingtontimes.com/news/2018/may/10/clark-fork-reaches-major-flood-level-near-missoula/",
+    "note": "Read from a search result."
+   },
+   {
+    "label": "Montana Public Radio — Montana flood news roundup, 10 May 2018",
+    "kind": "other",
+    "url": "https://www.mtpr.org/montana-news/2018-05-10/montana-flood-news-roundup-for-may-10-2018",
+    "note": "Read from a search result: orders for 60 Orchard Homes houses; about 820 homes under a warning."
+   },
+   {
+    "label": "Boise State Public Radio — urban avalanche levels Montana home (March 2014)",
+    "kind": "other",
+    "url": "https://www.boisestatepublicradio.org/environment/2014-03-01/urban-avalanche-levels-montana-home-one-person-killed",
+    "note": "Read from a search result."
+   },
+   {
+    "label": "MSU Extension fruit research sites (WARC)",
+    "kind": "academic",
+    "url": "https://agresearch.montana.edu/warc/research_current/msu-ext-fruit-research-sites/",
+    "note": "Read from a search result: Zestar! best survival as of spring 2019."
+   },
+   {
+    "label": "Wikipedia — East Missoula, Montana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/East_Missoula,_Montana"
+   },
+   {
+    "label": "Wikipedia — Bonner-West Riverside, Montana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bonner-West_Riverside,_Montana"
+   },
+   {
+    "label": "Wikipedia — Lolo, Montana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lolo,_Montana"
+   },
+   {
+    "label": "Wikipedia — Frenchtown, Montana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Frenchtown,_Montana"
+   },
+   {
+    "label": "Wikipedia — Rattlesnake National Recreation Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rattlesnake_National_Recreation_Area"
+   },
+   {
+    "label": "Wikipedia — Montana Snowbowl",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Montana_Snowbowl"
+   },
+   {
+    "label": "Wikipedia — Travelers’ Rest State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Travelers%27_Rest_State_Park"
+   },
+   {
+    "label": "Wikipedia — Jeannette Rankin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jeannette_Rankin"
+   },
+   {
+    "label": "Wikimedia Commons — University Mountain from Higgins Avenue, Missoula, MT.jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:University_Mountain_from_Higgins_Avenue,_Missoula,_MT.jpg",
+    "note": "CC BY-SA 2.0, by w_lemay."
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are a Daymet V4 R1 1 km grid estimate for 1996–2025 that has not yet been checked against a station (grid-only, low confidence). Snowfall and temperature records quoted for comparison are Missoula Airport figures as reported by Wikipedia from NOAA. The winter inversion and cold-air pooling are described by local air officials and inferred from the terrain; no measurements of inversion strength or of hillside warmth were used. The hardiness zone is read from the 2023 USDA Montana map, which shades the city mostly 5b with 6a patches close by; the grid’s coldest night of an average year (−23.2 °C) sits on the 5b–6a line, so either may apply on a given lot. The Köppen class Dfb rests on a coldest-month mean of about −3.1 °C, just below the −3 °C boundary. The soil pH range is an editor’s estimate, and risk levels and scores are editorial. Smoke, flood, avalanche, air-quality and orchard facts rest partly on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Hotter summers with more smoke; milder winters.",
-   "outlook2100": "Continued aridification of summers.",
+   "outlook2050": "EPA reports that most of Montana has warmed about 1.1 °C in the past century, that snowpack has declined since the 1950s, and that heat and drought are likely to make wildfires more severe, frequent and extensive. For Missoula that points to earlier runoff, longer dry summers and more smoke; no downscaled projection for the city is used here.",
+   "outlook2100": "EPA expects days above 38 °C in Montana to roughly double within about 70 years and less snowmelt water for streams upstream of dams in dry years. The sources used here do not say whether winter inversions will become more or less frequent.",
    "keyShifts": [
     {
-     "variable": "Smoke days",
-     "direction": "up"
+     "variable": "Wildfire smoke",
+     "direction": "up",
+     "note": "EPA expects more severe, frequent and extensive Montana wildfires; their smoke collects in the valley, as in 2017."
     },
     {
-     "variable": "Fire risk",
-     "direction": "up"
+     "variable": "Mountain snowpack",
+     "direction": "down",
+     "note": "April snowpack has declined at most Montana monitoring sites since the 1950s (EPA)."
+    },
+    {
+     "variable": "Days above 38 °C",
+     "direction": "up",
+     "note": "EPA: likely to double in Montana within about 70 years."
+    },
+    {
+     "variable": "Summer afternoon temperatures",
+     "direction": "up",
+     "note": "The atlas record’s June–August afternoon highs average 0.5 °C warmer for 1996–2025 than for 1991–2020."
     }
    ],
-   "resilienceNote": "Valley geography makes air-quality increasingly central to livability."
-  }
- },
- "history": {
-  "why": "Five valleys meet at Missoula, a broad basin ringed by ranges, so winter high pressure can lid cold air hundreds of metres deep while ridgetops stay sunlit and warmer. The Clark Fork, Bitterroot, Blackfoot, and related waters supply the moisture and the fog. Summer reverses the script into heat and, increasingly, wildfire smoke that uses the same bowl. River-valley moderation is real compared with the high Divide; inversion geometry is why the city can feel trapped. It is a textbook mountain-valley climate, not a generic northern Rockies average.",
-  "immersive": "January fog sits on Higgins Avenue while the Rattlesnake ridgetops shine in sun a person can see but not feel. Woodsmoke and exhaust hang until a front finally scours the bowl. August can invert the discomfort: heat in the afternoon, then a smoke pall from a canyon fire that uses the same closed geometry. Between those seasons the rivers glitter and the larch on the benches turn gold. That is confluence topography. The university on the hill sits just high enough to remind the flats that altitude is a local escape from the pool.",
-  "seasons": {
-   "winter": "Grey, still, and bottled up — afternoons barely above freezing, nights near −7°C, and long spells when a lid of cold air settles over the valley and holds fog, frost and wood smoke against the town for days while the surrounding ridges bask in sunshine. Arctic air sometimes pours in through the Hellgate canyon on a howling east wind. Snow comes in modest helpings, and the ski hill above the inversion is often the sunniest place in the county.",
-   "summer": "Hot, dry and long-evening — afternoons near 30°C in July and August, nights cooling to about 10°C, and very little rain once June is out. People float the Clark Fork in inner tubes and fish the Blackfoot and Bitterroot, but August is also fire season, and in bad years smoke from fires in the surrounding forests pools in the same valley that traps winter fog."
+   "resilienceNote": "In the editor’s reading, the valley’s shape will keep trapping whatever smoke the region produces, so air quality is likely to matter more to livability here than heat; filtered indoor air and a plan to leave during long smoke episodes are the practical hedges."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Ridgetops above town (≈600 m higher)",
-    "note": "On winter inversion days Mount Sentinel and the Snowbowl ridges sit in bright sun above the fog, often warmer than the frosty valley floor below."
+    "id": "a-lakebed-that-holds-the-cold",
+    "title": "A lakebed that holds the cold",
+    "paragraphs": [
+     "Between about 15,000 and 13,000 years ago a dam of glacial ice blocked the Clark Fork and backed up Glacial Lake Missoula, a lake of roughly 7,770 km² holding about half as much water as Lake Michigan. Over the site of the University of Montana the water stood about 290 m deep, and horizontal wave-cut shorelines from that lake still mark the grassy faces of Mount Sentinel and Mount Jumbo.",
+     "The lake left the city its shape: a flat floor at an elevation of 966 m, closed in by steep hills and entered by rivers through narrow gaps such as Hellgate Canyon. On calm winter days dense, cold air gathers on that floor beneath warmer air above. This record has no measurements of how deep or how strong the inversions are; the description comes from county air officials and from the terrain itself, so it should be read as a pattern rather than a number."
+    ]
    },
    {
-    "label": "Hamilton (≈75 km S, Bitterroot Valley)",
-    "note": "Sheltered by the Bitterroot Range, Hamilton is a little drier and sunnier, with less of the lingering winter fog that clogs Missoula's basin."
+    "id": "smoke-in-the-bowl",
+    "title": "Smoke in the bowl: mills, woodstoves, wildfire",
+    "paragraphs": [
+     "Missoula has argued about its air for generations. The Hoerner-Waldorf pulp mill broke ground in 1956 and drew protests over its pollution, and a Life article 13 years later described residents driving with headlights on in daytime smog. By the early 1990s the loss of many log yards, together with new rules, had cleaned the air dramatically, and the pulp mill, by then Smurfit-Stone, closed in 2010.",
+     "What remains is the valley’s own winter pattern. County health officials name woodstoves and fireplaces as the main source of particle pollution in winter, when inversions hold smoke near the ground. Summer brings the larger threat: a University of Montana study measured about 500 hours of heavy wildfire smoke in Missoula in August and September 2017, a record-breaking stretch for the city’s air quality."
+    ]
+   },
+   {
+    "id": "river-slope-and-forest-edge",
+    "title": "River, slope and forest edge",
+    "paragraphs": [
+     "The rivers that make Missoula pleasant also flood it. Snowmelt peaks in late spring, and in May 2018 the Clark Fork above Missoula reached major flood stage; evacuation orders covered about 60 homes in the low-lying Orchard Homes neighbourhood, and about 820 homes in the county were under an evacuation warning. Buyers looking near the river should check the floodplain maps and the 2018 flood’s reach before committing.",
+     "The hills carry their own risks. In 2014 an avalanche off Mount Jumbo struck homes in the city and killed one person,. At the forest edge, the 2017 Lolo Peak Fire forced more than 3,000 people from their homes, destroyed two houses and led insurers to stop writing policies in the high-risk area, stalling dozens of home sales."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Missoula sits on the flat floor of an old glacial lake where the Clark Fork leaves Hellgate Canyon and meets the Bitterroot, with steep slopes on every side. On calm winter days cold, dense air settles on that floor beneath warmer air, and county air officials describe smoke from woodstoves and traffic building up until a front mixes it out. In late summer the same bowl collects smoke from forest fires. The Continental Divide to the east keeps shallow arctic air out, so winters are milder than on Montana’s plains, but deep outbreaks still run down the valleys. No measurements of inversion strength were used here; the pattern is described and inferred.",
   "history": [
-   "On the afternoon of 5 August 1949, fifteen smokejumpers from the Forest Service base at Missoula parachuted onto a grass fire in Mann Gulch, a steep side canyon of the Missouri north of Helena. As they walked down the slope, the fire jumped the gulch below them and came roaring uphill. Their foreman, Wag Dodge, did something none of them had seen before: he lit a fire in the grass ahead of him, lay down in its ashes, and shouted at the others to join him. They ran instead. Two outran the blaze, Dodge survived in his escape fire, and twelve smokejumpers and a fire guard died. Missoula's Norman Maclean, the writer of A River Runs Through It, spent his last years investigating the tragedy; Young Men and Fire was published after his death.",
-   "Missoula sits where five valleys meet, a crossroads the Salish, Pend d'Oreille and Kootenai peoples had travelled for thousands of years to reach the bison plains, the camas meadows and the fishing grounds of the Clark Fork. The narrow canyon east of town became known as Hell Gate, after the Blackfeet war parties that waylaid travellers there. In July 1855 the territorial governor Isaac Stevens summoned the tribes to Council Grove, west of today's city, and pressed them into a treaty that ceded the valley and created the Flathead Reservation to the north. The Bitterroot Salish under Chief Charlo refused to leave their home valley for decades, until they were finally moved in 1891.",
-   "A trading post at Hell Gate became a town after 1864, when two merchants built a sawmill and a flour mill on Rattlesnake Creek, and the Mullan Road brought wagon traffic between Fort Benton and the Columbia. The Northern Pacific arrived in 1883, the University of Montana was founded in 1893, and lumber and the railroad built the town. In 1916 Jeannette Rankin, who grew up on a ranch outside Missoula, became the first woman elected to Congress — four years before women could vote nationwide. She voted against entering both world wars, and in December 1941 was the only member of Congress to vote no."
+   "People have lived in the Missoula Valley for thousands of years; artifacts date the earliest to about 12,000 years ago. From the 1700s to the 1850s the land was used mainly by the Salish, Kootenai, Pend d’Oreille, Blackfeet and Shoshone, and parties bound for the bison plains crossed it often. Ambushes in the narrow canyon to the east led French trappers to call it Porte de l’Enfer, the Gate of Hell. The city’s name comes from nmesuletkw, the Salish name for the Clark Fork. In July 1855 Governor Isaac Stevens met the Salish, Pend d’Oreille and Kootenai at Council Grove and the Hellgate Treaty ceded much of their land; Chief Charlo kept the Bitterroot Salish in their valley until 1891.",
+   "Lewis and Clark camped at Travelers’ Rest, south of today’s city, in 1805 and 1806. In 1860 Christopher Higgins and Frank Worden opened a trading post called Hell Gate Village about 8 km west of today’s downtown, on the new Mullan Road across the Rockies. In 1864 the settlement moved east for better water to power a sawmill and flour mill; Missoula Mills became the county seat in 1866, the Army built Fort Missoula in 1877, and the Northern Pacific arrived and the town incorporated in 1883.",
+   "Lumber carried the economy for about a century, first for the railroad and its bridges, later through the big sawmill at Bonner and a pulp mill begun in 1956. The Forest Service made Missoula its regional headquarters in 1908, and the city became home to the smokejumpers. The University of Montana, chosen in 1893 as the state’s first university, and the hospitals became the leading employers as the mills closed. Jeannette Rankin, born near Missoula in 1880, became the first woman elected to Congress in 1916 and in 1941 cast the only vote against war with Japan."
   ],
   "deepTitle": "Five valleys",
   "deep": [
-   "In the summer of 1877 the Nez Perce were fleeing the army across the Bitterroot Mountains toward the buffalo country, and soldiers from the brand-new Fort Missoula threw up a log barricade across the Lolo trail to stop them. The Nez Perce climbed a ridge, walked around it and continued south, and the barricade was mockingly known ever after as Fort Fizzle. A few weeks later the army caught up with them at the Big Hole, and the long retreat continued toward its end in the Bears Paw Mountains.",
-   "Missoula's smokejumpers trace their history to 1940, when two men from the base, Rufus Robinson and Earl Cooley, made the first parachute jump onto a wildfire, in the Nez Perce National Forest of Idaho. The town became the national centre of fire science, with laboratories studying how fire behaves and a training base that still sends jumpers across the West. The Mann Gulch tragedy shaped that science: Dodge's escape fire, then unknown, became a technique taught to firefighters.",
-   "In the Second World War Fort Missoula became an internment camp for more than a thousand Italian men, mostly merchant seamen and World's Fair workers stranded in America when war broke out, and about a thousand Japanese immigrant men taken from their communities. The Italians, nicknamed the Bella Vista boys for the view, mostly remembered the place fondly; some married local women and stayed.",
-   "The Clark Fork carried more than water to Missoula. In 1908 a flood washed tonnes of mining waste from Butte and Anaconda downstream, where it settled behind the new Milltown Dam above town and slowly leaked arsenic into the groundwater. The dam was finally removed in 2008 as part of a giant Superfund cleanup, and the river now runs free again at the confluence. The valley that once collected mine waste still collects its own air, which is why Missoula has spent decades trying to tame woodstove smoke in its winter inversions."
+   "Fort Missoula was barely begun in the summer of 1877 when its commander, Captain Charles Rawn, was ordered to halt the advance of the non-treaty Nez Perce under Joseph, Looking Glass and other chiefs. His soldiers threw up an earth-and-log barricade in Lolo Canyon; the Nez Perce simply went around it, and the work was mocked ever after as Fort Fizzle. Soon after, troops from the fort joined the attack at the Big Hole, where they were defeated and besieged.",
+   "Smokejumping grew up here. The first fire jumps were made on 12 July 1940 by Rufus Robinson and Earl Cooley, flying out of the Forest Service’s Ninemile camp northwest of Missoula, and the operation later moved to the Missoula Smokejumper Base. On 5 August 1949 fifteen smokejumpers, flown from Hale Field in Missoula, parachuted onto a lightning fire in Mann Gulch, above the Missouri. The fire blew up the slope; foreman Wagner Dodge survived by lighting an escape fire, two men escaped through a crack in a rock ridge, and thirteen firefighters died, twelve of them smokejumpers. Norman Maclean’s Young Men and Fire, published after his death, retold it.",
+   "In 1941 the fort became a detention centre for non-military Italian men: merchant seamen, World’s Fair workers and the crew of a liner seized in the Panama Canal. More than 1,200 were held there, and they called the place Camp Bella Vista; they worked on farms, fought forest fires and worked in town. About 650 Japanese American men arrested as “enemy aliens” after Pearl Harbor were also held there briefly before transfer to other camps; the fort was decommissioned in 1947.",
+   "Milltown Dam, built about 8 km east of downtown where the Blackfoot meets the Clark Fork, was meant to power W. A. Clark’s sawmills at Bonner. A great flood soon washed millions of tons of mine waste from upstream into the river, and much of it settled behind the dam. Arsenic was found in Milltown’s groundwater, and the site joined the Superfund list in 1983, part of the Clark Fork complex reaching to Butte and Anaconda. Work began in June 2006; the dam and contaminated sediment were removed, and the confluence has been restored as a natural river channel and floodplain."
   ]
  },
  "hero": {
   "file": "University Mountain from Higgins Avenue, Missoula, MT.jpg",
-  "alt": "The M on Mount Sentinel above Missoula's dry-grass Clark Fork valley"
+  "alt": "Missoula, Montana, looking from Higgins Avenue toward University Mountain, photographed on 29 July 2023"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "GNIS elevation 966 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "Elevation 3,169 ft (966 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Clark Fork enters through Hellgate Canyon; Bitterroot joins on the western edge; five ranges",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "The Clark Fork River enters the Missoula Valley from the east through Hellgate Canyon … The Bitterroot River … join the Clark Fork on the western edge of Missoula.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Mount Sentinel 1,572 m and Mount Jumbo 1,453 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "Mount Sentinel and Mount Jumbo steeply rising to 5,158 feet (1,572 m) and 4,768 feet (1,453 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Wave-cut shorelines of Glacial Lake Missoula on Sentinel and Jumbo; flat lakebed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "ancient horizontal wave-cut shorelines on nearby Mount Sentinel and Mount Jumbo",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Ponderosa pine, cottonwoods and sandbar willows",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "Native riparian plant life includes sandbar willows and cottonwoods , with Montana's state tree, the ponderosa pine , also being prevalent.",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb: coldest month mean about −3.1 °C, warmest month mean 20.9 °C, no dry-summer criterion met",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Dec high 0.8, low −7.1; Jul high 31.0, low 10.8; Jul precip 18.7 mm vs Dec 36.7 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Wikipedia also gives Dfb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "Missoula has a humid continental climate ( Köppen climate classification Dfb )",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Milder winters than much of Montana because west of the Rockies",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "Winters are usually milder than much of the rest of the state due to Missoula's location west of the Rockies",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Shallow arctic air cannot cross the Divide; valleys are conduits",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/wrh/online_publications/talite/talite0311.pdf",
+    "quote": "If the cold air is not as deep as the lowest gaps, the cold air will not cross the divide … The valleys provide conduits for the cold dense air",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Winter high pressure produces inversions that trap pollution in the valley (local air officials)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mtpr.org/montana-news/2015-12-01/inversions-prompt-montana-air-quality-alerts",
+    "quote": "We have this high-pressure ridge which creates prime conditions for strong inversions to form",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 2 °C, nights near −7 °C; snow on the ground about 71 days; coldest night about −23 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 1.8, meanLowC −7; snowpackDays 71.2; coldestNightOfAnAverageYearC −23.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 28 °C, nights near 10 °C; July highs 31 °C; July rain 18.7 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 28.2, meanLowC 9.6; Jul high 31; Jul precip 18.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March high 9.6, May 19.5; lows −3.1 to 4.0; May 53.5 mm, June 56.2 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 9.6, May 19.5; lowC Mar −3.1, May 4; precip May 53.5, Jun 56.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September high 23.5, November 5.6; November low −3.8; Oct 34.6, Nov 36 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 23.5, Nov 5.6; lowC Nov −3.8; precip Oct 34.6, Nov 36",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "138 frost-free days, 1,090 growing degree days, annual precipitation 416 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 138; growingDegreeDaysBase10C 1090; precipMm 416.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "About 10 days above 35 °C, longest dry spell about 27 days, wettest 5-day about 42 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 9.6; longestDrySpellDays 26.7; wettest5DayMm 41.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "June–August highs 0.5 °C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020 jjaHighDeltaC 0.5 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.hardinessZone",
+    "claim": "2023 USDA map shades Missoula mostly 5b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/MT300_HS.png",
+    "quote": "Missoula dot on light-blue 5b shading (−26.1 to −23.3 °C), with green 6a patches nearby",
+    "via": "page"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Silty clay loam or loam; Bigarm gravelly loams; neutral topsoil, calcareous alkaline subsoil",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "Topsoils usually have neutral pH while subsoils may be rich in calcium carbonate and therefore alkaline.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Choose apples that bloom and ripen like McIntosh, Wealthy and Honeycrisp",
+    "verdict": "supported",
+    "sourceUrl": "https://agresearch.montana.edu/warc/guides/apples/apple_cultivars_grown_in_Montana.html",
+    "quote": "choose cultivars with bloom and ripening times similar to cultivars proven to succeed in Montana like McIntosh, Wealthy, and Honeycrisp",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Zestar! best survival as of spring 2019; Bitterroot and Flathead already fruit-producing",
+    "verdict": "supported",
+    "sourceUrl": "https://agresearch.montana.edu/warc/research_current/msu-ext-fruit-research-sites/",
+    "quote": "As of spring 2019, the best-performing apple cultivar for survival … was 'Zestar!' … outside of the already fruit-producing Bitterroot and Flathead valleys",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Native chokecherry and Douglas hawthorn",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "shrubs and berry plants such as Douglas hawthorn , chokecherry , and western snowberries",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Lolo Peak Fire: lightning, 218 km², two homes destroyed, over 3,000 evacuated, 10 miles SW of Lolo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lolo_Peak_Fire",
+    "quote": "began by lightning strikes on the western flank of Lolo Peak , 10 miles southwest of Lolo … Two homes were destroyed, over 3,000 people were evacuated",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Insurers stopped writing policies near Lolo Peak in 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lolo_Peak_Fire",
+    "quote": "Insurance companies stopped writing policies for the high risk area around Lolo Peak, impacting 181 active listings and 67 houses pending sales.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "EPA: wildfires more severe, frequent, extensive",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mt.pdf",
+    "quote": "Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires in Montana",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Clark Fork at major flood stage May 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://www.washingtontimes.com/news/2018/may/10/clark-fork-reaches-major-flood-level-near-missoula/",
+    "quote": "The river reached major flood stage on Thursday, May 10, for only the sixth time since measurements have been taken.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Evacuation orders for 60 Orchard Homes homes; about 820 under warning",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mtpr.org/montana-news/2018-05-10/montana-flood-news-roundup-for-may-10-2018",
+    "quote": "Evacuation orders were issued for 60 homes earlier this week in Missoula's Orchard Homes neighborhood … about 820 homes were under an evacuation warning",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Montana snowpack declining since the 1950s",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mt.pdf",
+    "quote": "Since the 1950s, the snowpack in Montana has been decreasing.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Airport record 42 °C, most recently 30 June 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "up to 107 °F (42 °C) , most recently on June 30, 2021",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Days above 38 °C likely to double in 70 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mt.pdf",
+    "quote": "Over the next 70 years, the number of days above 100°F in Montana is likely to double.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Airport record −36 °C on 26 January 1957",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "Record temperatures range from −33 °F (−36 °C) on January 26, 1957",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Arctic fronts move through faster than models forecast",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/wrh/online_publications/talite/talite0311.pdf",
+    "quote": "This was 3 hours faster than the MesoEta forecast at Kalispell, 15 to 18 hours faster at Missoula",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "About 500 hours of heavy smoke in August–September 2017, record-breaking",
+    "verdict": "supported",
+    "sourceUrl": "https://acp.copernicus.org/articles/19/3905/2019/",
+    "quote": "experienced heavy smoke impacts for ∼ 500 h (up to 471 µg m−3 hourly average PM2.5)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Woodstoves and fireplaces the main winter particulate source",
+    "verdict": "supported",
+    "sourceUrl": "https://www.missoulacounty.gov/news/new-podcast-episode-something-in-the-air-the-history-behind-missoulas-air-quality-regulations/",
+    "quote": "The health department says residential woodstoves and fireplaces are the main source of winter particulate pollution in Missoula.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "2014 Mount Jumbo avalanche hit homes, one person killed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.boisestatepublicradio.org/environment/2014-03-01/urban-avalanche-levels-montana-home-one-person-killed",
+    "quote": "Urban avalanche levels Montana home, one person killed",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "St. Patrick only Level II trauma centre in western Montana; nearest Level I Harborview",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "It is the only Level II trauma center in western Montana … The nearest Level I trauma center to Missoula is Harborview Medical Center in Seattle",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Airport 913,198 passengers in 2023; Jefferson Lines; rail ended 1979",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "serving 913,198 passengers in 2023 … bus carrier Jefferson Lines … until 1979 when Amtrak discontinued its North Coast Hiawatha",
+    "via": "page"
+   },
+   {
+    "field": "place.whoWouldLove",
+    "claim": "Three ski areas within 160 km; trails over 35 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "There are also three ski areas within 100 miles (160 km) … 22 miles (35 km) of trails",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Missoula]",
+    "claim": "73,489 (2020); county seat 1866; university 1893; 2009 employers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "As of the 2020 census , Missoula had a population of 73,489.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[East Missoula]",
+    "claim": "2,465 (2020); bordered west by city; I-90 south edge; Clark Fork east",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/East_Missoula,_Montana",
+    "quote": "bordered to the west by the city of Missoula. The Clark Fork River borders the community to the east",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Bonner-West Riverside]",
+    "claim": "1,690 (2020); Salish name; sawmill 1886; about 9 km east",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bonner-West_Riverside,_Montana",
+    "quote": "Salish : Nʔaycčstm , \"Place of the Big Bull Trout\" … built a sawmill in Bonner in 1886",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Lolo]",
+    "claim": "4,399 (2020); home to Travelers’ Rest; about 15 km southwest (coordinates give 14.5 km at 215°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lolo,_Montana",
+    "quote": "The population was 4,399 at the 2020 census … It is home to Travelers' Rest State Park",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Frenchtown]",
+    "claim": "1,958 (2020); French Canadian settlers; about 27 km northwest (coordinates 26.8 km at 312°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Frenchtown,_Montana",
+    "quote": "Early settlers gave the location a generic name based on the ethnicity or language of the original settlers, namely French Canadians .",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Rattlesnake]",
+    "claim": "Lolo NF; Congress 19 October 1980; more than 73 miles (117 km) of trails",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rattlesnake_National_Recreation_Area",
+    "quote": "There are more than 73 miles of hiking trails … open to horseback riders, mountain bikers, and cross-country skiers.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Snowbowl]",
+    "claim": "Lolo NF; opened December 1962; 790 m vertical; unpaved road; about 16 km north (coordinates 16.5 km at 358°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Montana_Snowbowl",
+    "quote": "When the resort first opened in December 1962 … a 2,600-foot (790 m) vertical rise … still unpaved",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Travelers’ Rest]",
+    "claim": "21 ha; Montana FWP; 2002 finds; about 16 km south-southwest (coordinates 16.2 km at 204°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Travelers%27_Rest_State_Park",
+    "quote": "the 51-acre (21 ha) Travelers' Rest State Park , which is operated by the Montana Department of Fish, Wildlife and Parks",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Smokejumper]",
+    "claim": "Exhibits; ½ mile west of the terminal",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/science-technology/fire/smokejumpers/missoula/center",
+    "quote": "follow signs to the Smokejumper Base located ½ mile west of the airport terminal",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Fort Missoula]",
+    "claim": "Three museums at the fort",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "Fort Missoula is home to the Historic Museum … the Rocky Mountain Museum of Military History and the Northern Rockies Heritage Center",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Farmers Market]",
+    "claim": "Founded 1972, longest-standing downtown event; People’s Market",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "The longest-standing event downtown has been the Missoula Farmers Market that was founded in 1972",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Kim Williams]",
+    "claim": "Milwaukee Railroad grade east beside Mount Sentinel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "continues east out of town as the Kim Williams Nature Trail beside Mount Sentinel",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[rivers]",
+    "claim": "Three rivers; rafting and fly fishing helped by A River Runs Through It",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "Located at the confluence of three rivers … popular for white water rafting and, thanks largely to the novel",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "West Glacier 789 mm and 138 snow days; about 180 km north (coordinates 180 km at 0°)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "west-glacier-mt precipMm 789.2, snowpackDays 137.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Lewiston 198 frost-free days, coldest night −13.9 °C; about 237 km west-southwest (259°)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "lewiston-id frostFreeDays 198, coldestNightOfAnAverageYearC −13.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[lakebed]",
+    "claim": "Lake 15,000–13,000 years ago, 7,770 km², half of Lake Michigan",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Glacial_Lake_Missoula",
+    "quote": "between 15,000 and 13,000 years ago. The lake measured about 3,000 square miles (7,770 km2) … half the volume of Lake Michigan",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[lakebed]",
+    "claim": "290 m deep over the university",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "At the location of present-day University of Montana, the lake once had a depth of 950 feet (290 m) .",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[smoke]",
+    "claim": "Hoerner-Waldorf 1956; Life article; air cleaner by early 1990s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "groundbreaking of the Hoerner-Waldorf pulp mill in 1956 … An article in Life 13 years later",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[smoke]",
+    "claim": "Smurfit-Stone closed 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "the closing of the Smurfit-Stone Container pulp mill in 2010",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Montana warmed about 1.1 °C in a century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mt.pdf",
+    "quote": "In the past century, most of the state has warmed about two degrees (F).",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Less water upstream of dams in droughts",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mt.pdf",
+    "quote": "upstream of these dams, as the snowpack declines, less water is available during droughts",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Archaeology 12,000 years; tribes; Porte de l’Enfer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "Archaeological artifacts date the earliest inhabitants of the Missoula Valley to 12,000 years ago",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Hell Gate Village 1860, 8 km west; move 1864; county seat 1866; nmesuletkw",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "In 1860, Hell Gate Village was established 5 miles (8 km) west of present-day downtown by Christopher P. Higgins and Frank Worden",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Fort 1877; railroad and incorporation 1883; university 1893; Forest Service regional office 1908",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "Growth accelerated with the arrival of the Northern Pacific Railway in 1883, and by charter, Missoula incorporated a municipal government as a town, the same year.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Council Grove, July 1855; Charlo stayed until 1891",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hellgate_Treaty",
+    "quote": "On 7 July 1855, the tribes met with Stevens at Council Grove … allowed the tribe to remain in the Bitterroot until 1891",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Rankin born near Missoula 1880; elected 1916; sole vote against war on Japan",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jeannette_Rankin",
+    "quote": "In 1941, she was the sole member of Congress to vote against the declaration of war on Japan",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[Fort Fizzle]",
+    "claim": "Rawn ordered to halt the Nez Perce; barricade in Lolo Canyon; Big Hole",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Missoula",
+    "quote": "simply went around the soldiers' hastily constructed earth and log barricade in Lolo Canyon (later called \"Fort Fizzle\")",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[Bella Vista]",
+    "claim": "Over 1,200 Italians; Camp Bella Vista; 650 Japanese American men; decommissioned 1947",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Missoula",
+    "quote": "Fort Missoula housed over 1,200 Italian internees, who referred to the fort as \"Camp Bella Vista.\"",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[smokejumpers]",
+    "claim": "First fire jumps 12 July 1940 by Robinson and Cooley out of Ninemile",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Smokejumper",
+    "quote": "The first fire jumps were made by Rufus Robinson and Earl Cooley … on July 12, 1940, out of Ninemile",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[Mann Gulch]",
+    "claim": "5 August 1949; 15 jumpers from Hale Field; escape fire; 13 died",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mann_Gulch_fire",
+    "quote": "A team of 15 smokejumpers parachuted in that afternoon.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[Mann Gulch]",
+    "claim": "Young Men and Fire published posthumously",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mann_Gulch_fire",
+    "quote": "his posthumously published book Young Men and Fire (1992)",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[Milltown]",
+    "claim": "Dam for Clark’s Bonner sawmills; flood of mine waste; NPL 1983; work began June 2006; restoration",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Milltown_Reservoir_Superfund_Site",
+    "quote": "work began on the Milltown Site on June 1, 2006 with a drawdown of the Milltown Reservoir.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[Milltown]",
+    "claim": "About 8 km east of downtown (coordinates 7.7 km at 90°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Milltown_Reservoir_Superfund_Site",
+    "quote": "Milltown Dam ( 46°52′18″N 113°53′33″W )",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "CC BY-SA 2.0; description names Missoula, Montana; 29 July 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:University_Mountain_from_Higgins_Avenue,_Missoula,_MT.jpg",
+    "quote": "English: Missoula, Montana … 29 July 2023 … Creative Commons Attribution-Share Alike 2.0 Generic license",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The lightning-started Lolo Peak Fire of 2017 burned about 218 km² of forest about 16 km southwest of Lolo,",
+    "now": "The Lolo Peak Fire of 2017, started by lightning on Lolo Peak about 16 km southwest of Lolo, burned about 218 km² of forest,",
+    "why": "The fire started 10 miles southwest of Lolo; it did not burn only at that spot."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "about 65 homes in the low-lying Orchard Homes neighbourhood were under evacuation orders",
+    "now": "evacuation orders covered about 60 homes in the low-lying Orchard Homes neighbourhood",
+    "why": "Reports say the orders issued on 8 May covered 60 homes; the figure of about 65 is for homes still under modified orders weeks later."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "the airport reached a record 42 °C on 30 June 2021",
+    "now": "the airport’s record of 42 °C was most recently reached on 30 June 2021",
+    "why": "Wikipedia gives 107 °F as the record, reached most recently on 30 June 2021, so 2021 matched it and did not set it."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "in winter, residential wood burning is the main source of fine particles during inversions.",
+    "now": "in winter, county health officials name woodstoves and fireplaces as the main source of particle pollution during inversions.",
+    "why": "The search results attribute this to county health officials, not to a dated 2007 analysis."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "killing one person, and a slow-moving landslide has repeatedly closed Frontage Road east of the city; steep slopes rise directly behind some neighbourhoods.",
+    "now": "killing one person; steep slopes rise directly behind some neighbourhoods.",
+    "why": "The Frontage Road slide is near Bearmouth, far east of Missoula, so it is not a hazard of the city."
+   },
+   {
+    "field": "place.settlementsWithinZone[Missoula].note",
+    "was": "the largest employers are the university, the public schools and the two hospitals.",
+    "now": "as of 2009 the largest employers were the university, the public schools and the two hospitals.",
+    "why": "Wikipedia dates the employer list to 2009."
+   },
+   {
+    "field": "place.settlementsWithinZone[East Missoula].note",
+    "was": "with Interstate 90 along its southern edge and the Clark Fork beyond.",
+    "now": "with Interstate 90 along its southern edge and the Clark Fork on its east side.",
+    "why": "Wikipedia says the Clark Fork borders the community to the east."
+   },
+   {
+    "field": "place.settlementsWithinZone[Lolo].note",
+    "was": "Travelers’ Rest State Park, where Lewis and Clark camped in 1805 and 1806, is just south of the community.",
+    "now": "it is home to Travelers’ Rest State Park, where Lewis and Clark camped in 1805 and 1806.",
+    "why": "Wikipedia places the park in Lolo, and its coordinates lie east-southeast of the Lolo marker, not south."
+   },
+   {
+    "field": "place.thingsToDo[Travelers’ Rest].note",
+    "was": "the only site on the Lewis and Clark trail with physical proof of the expedition’s camp.",
+    "now": "the only site on the Lewis and Clark National Historic Trail with physical proof of the explorers’ presence.",
+    "why": "Matches the source’s wording."
+   },
+   {
+    "field": "place.thingsToDo[Smokejumper].note",
+    "was": "about 800 m west of the airport terminal",
+    "now": "about 0.8 km west of the airport terminal",
+    "why": "The Forest Service says ½ mile; phrased as a distance the app can convert."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "The Bitterroot and Flathead valleys grow most of Montana’s fruit.",
+    "now": "The Bitterroot and Flathead valleys are Montana’s established fruit-growing areas.",
+    "why": "MSU describes them as the already fruit-producing valleys; it does not say they grow most of the state’s fruit."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "in its Extension trial Zestar! survived best as of 2019; it also rates cultivars for fire blight.",
+    "now": "in its statewide Extension trial Zestar! had the best survival as of spring 2019.",
+    "why": "The fire-blight rating claim was not confirmed for these cultivars."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[summer].note",
+    "was": "The atlas record’s June–August means are 0.5 °C warmer for 1996–2025 than for 1991–2020.",
+    "now": "The atlas record’s June–August afternoon highs average 0.5 °C warmer for 1996–2025 than for 1991–2020.",
+    "why": "The datasheet’s 0.5 °C change is for afternoon highs, not daily means."
+   },
+   {
+    "field": "profile.deepSections[smoke-in-the-bowl]",
+    "was": "A 2007 county analysis named residential wood burning as the main source of fine particles in winter, when inversions hold smoke near the ground.",
+    "now": "County health officials name woodstoves and fireplaces as the main source of particle pollution in winter, when inversions hold smoke near the ground.",
+    "why": "No 2007 analysis stating this was found; the attribution to county health officials was."
+   },
+   {
+    "field": "profile.deepSections[river-slope-and-forest-edge]",
+    "was": "about 65 homes in the low-lying Orchard Homes neighbourhood were under evacuation orders and hundreds more under warnings.",
+    "now": "evacuation orders covered about 60 homes ... about 820 homes ... under an evacuation warning",
+    "why": "Initial orders covered 60 homes; the warning figure reported was about 820."
+   },
+   {
+    "field": "history.deep[Mann Gulch]",
+    "was": "foreman Wag Dodge survived by lighting an escape fire, two men escaped through a crevice, and thirteen died.",
+    "now": "…thirteen firefighters died, twelve of them smokejumpers.",
+    "why": "The thirteen dead included a Forest Service fire guard who was not one of the fifteen jumpers."
+   },
+   {
+    "field": "history.deep[Bella Vista]",
+    "was": "In 1941 the fort became a detention centre for Italian men stranded in the country by the war:",
+    "now": "In 1941 the fort became a detention centre for non-military Italian men:",
+    "why": "The source says non-military Italian men; “stranded” is not in it."
+   },
+   {
+    "field": "history.deep[Bella Vista]",
+    "was": "Japanese immigrant men arrested as enemy aliens after Pearl Harbor were also held at the fort",
+    "now": "About 650 Japanese American men arrested as “enemy aliens” … held there briefly",
+    "why": "Matches the Fort Missoula article’s wording and figure."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "A slow-moving landslide has repeatedly closed Frontage Road east of the city",
+    "why": "The reported slide is near Bearmouth, about 70 km east of Missoula, not a hazard of the city itself."
+   },
+   {
+    "field": "profile.deepSections[smoke-in-the-bowl]",
+    "claim": "In 2017 inversions also pressed the smoke against the valley floor",
+    "why": "Not stated in the study abstract or any source found."
+   },
+   {
+    "field": "profile.deepSections[river-slope-and-forest-edge]",
+    "claim": "A slow-moving landslide has repeatedly closed Frontage Road east of town",
+    "why": "The slide is near Bearmouth, far east of Missoula."
+   }
+  ]
  }
 }

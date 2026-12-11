@@ -128,7 +128,7 @@
    "extremeCold": {
     "level": "high",
     "trend": "improving",
-    "note": "The coldest night of an average year is near −31 °C and the station record is −39 °C; the state climate assessment counts about 33 days a year below −18 °C (0 °F) at Lake Placid historically, falling to 9–15 by the 2050s."
+    "note": "The coldest night of an average year is near −31 °C and the station record is −39 °C; the state climate assessment counts about 33 days a year below −18 °C at Lake Placid historically, falling to 9–15 by the 2050s."
    },
    "smoke": {
     "level": "low",
@@ -444,11 +444,11 @@
   ],
   "confidenceNotes": "Measured: monthly temperature and precipitation come from the Daymet 1 km grid for 1996–2025, checked against GHCN-Daily USC00304555 (LAKE PLACID 2 S, 2.1 km away, 28 overlapping years); monthly temperatures agree within 0.4 °C on average and precipitation within 5 %, so no correction was applied. Annual snowfall and days with snowfall come from NOAA’s 1991–2020 normals for that station, read from NCEI; record temperatures and snow depth come from the station table reproduced on Wikipedia, whose 97 snowy days is a typo for 57. Snow-on-the-ground days come from the grid. Inferred: cold-air pooling on the village’s lower ground is reasoned from terrain and from reporting on Lake Clear, not measured here. Editorial: the hardiness zone is read from the 2023 USDA state map (the station’s and grid’s extreme lows sit near the 4a/4b line), the soil pH range is an estimate, and the risk levels and scores are editor’s judgements.",
   "climateChange": {
-   "outlook2050": "The New York State Climate Impacts Assessment projects average temperatures in the Adirondacks about 2.6–3.7 °C (4.6–6.6 °F) above the 1981–2010 baseline by the 2050s, with days below −18 °C (0 °F) at Lake Placid falling from about 33 a year to 9–15.",
-   "outlook2100": "By the 2080s the assessment’s regional range is about 3.4–5.9 °C (6.1–10.6 °F) of warming, with 2–11 days a year below −18 °C at Lake Placid; its Adirondack fact sheet lists less snowfall and lake ice among the key changes for the region.",
+   "outlook2050": "The New York State Climate Impacts Assessment projects average temperatures in the Adirondacks about 2.6–3.7 °C above the 1981–2010 baseline by the 2050s, with days below −18 °C at Lake Placid falling from about 33 a year to 9–15.",
+   "outlook2100": "By the 2080s the assessment’s regional range is about 3.4–5.9 °C of warming, with 2–11 days a year below −18 °C at Lake Placid; its Adirondack fact sheet lists less snowfall and lake ice among the key changes for the region.",
    "keyShifts": [
     {
-     "variable": "Days below −18 °C (0 °F)",
+     "variable": "Days below −18 °C",
      "direction": "down",
      "note": "About 33 a year historically at Lake Placid; 9–15 projected for the 2050s and 2–11 for the 2080s."
     },

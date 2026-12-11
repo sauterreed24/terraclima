@@ -1,0 +1,346 @@
+{
+ "results": [
+  {
+   "place": "gunnison-co",
+   "field": "profile.climateChange",
+   "claim": "Most of Colorado warmed 1–2 °F in the last century; April snowpack down 20–60%; summer rain more likely to decrease",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Colorado' (Aug 2016, EPA 430-F-16-008, per search excerpts): most of the state warmed 1–2 °F (0.56–1.1 °C) in the last century; April snowpack map 1955–2013 shows declines in the −20 to −60% bins at most sites; 'rainfall during summer is more likely to decrease than increase in Colorado, and periods without rain are likely to become longer.' Text's 0.5–1 °C, 20–60% and summer-rain statements match. (EPA snapshot host is blocked here; evidence from search-engine excerpts of the EPA PDF.)",
+   "sourceUrl": "https://19january2021snapshot.epa.gov/sites/static/files/2016-08/documents/climate-change-co.pdf",
+   "fix": ""
+  },
+  {
+   "place": "gunnison-co",
+   "field": "place.risks.storm",
+   "claim": "About ten days of measurable precipitation each in July and August",
+   "verdict": "correct",
+   "evidence": "NOAA 1991–2020 normals for Gunnison (Wikipedia climate box, source NOAA): days with ≥0.01 in precipitation July 10.1, August 10.7; July 1.31 in and August 1.45 in are the two wettest months. InciWeb: 2023 Lowline Fire was lightning-caused, corrected location 'north northwest of Gunnison'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+   "fix": ""
+  },
+  {
+   "place": "gunnison-co",
+   "field": "profile.deepSections",
+   "claim": "Blue Mesa Dam begun 1962, finished four years later",
+   "verdict": "correct",
+   "evidence": "Blue Mesa Dam infobox (USBR data): construction began 1962, opened 1966 — 'begun in 1962 and finished four years later' matches.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Blue_Mesa_Dam",
+   "fix": ""
+  },
+  {
+   "place": "gunnison-co",
+   "field": "history.history",
+   "claim": "Curecanti established 1965",
+   "verdict": "correct",
+   "evidence": "Curecanti NRA established 6 February 1965 by a cooperative agreement between NPS and the Bureau of Reclamation to manage the three reservoirs built in the 1960s.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Curecanti_National_Recreation_Area",
+   "fix": ""
+  },
+  {
+   "place": "gunnison-co",
+   "field": "place.thingsToDo",
+   "claim": "South Rim Visitor Center 101 km from Gunnison",
+   "verdict": "correct",
+   "evidence": "NPS Black Canyon directions page: distances measured from the South Rim Visitor Center — 'Gunnison, CO 63 miles 101 km'.",
+   "sourceUrl": "https://www.nps.gov/blca/planyourvisit/directions.htm",
+   "fix": ""
+  },
+  {
+   "place": "gunnison-co",
+   "field": "place.thingsToDo",
+   "claim": "Float Almont to Gunnison about 16 km; whitewater park below the US 50 bridge",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Gunnison): 'rent a raft in Almont and drift 10 miles (16 km) down the Gunnison River to the town of Gunnison. Below the Hwy 50 bridge on the Gunnison river is the whitewater park.' Outfitter mileage also gives Almont to North Bridge 10 miles.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+   "fix": ""
+  },
+  {
+   "place": "crested-butte-co",
+   "field": "place.liveSignals.note",
+   "claim": "35.1% of 1,188 housing units vacant; rental vacancy 6.0%; free bus to the resort; served by the Gunnison airport",
+   "verdict": "correct",
+   "evidence": "2020 census (Wikipedia, Census DP): 1,188 housing units, 35.1% vacant, rental vacancy 6.0%. Served by Gunnison–Crested Butte Regional Airport; the town runs a free bus to the ski resort. Gunnison Valley Health: 24-bed critical access hospital owned by Gunnison County, clinics in Crested Butte and Mount Crested Butte. Straight-line distance Crested Butte–Gunnison from file coordinates 36.4 km, bearing 171° (S).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+   "fix": ""
+  },
+  {
+   "place": "crested-butte-co",
+   "field": "place.risks.flood",
+   "claim": "Flooding year-round, especially spring snowmelt or blockage; Coal Creek main risk, some along the Slate River",
+   "verdict": "correct",
+   "evidence": "Town of Crested Butte floodplain page (host blocked; content via search excerpt): flooding can occur year-round, mainly during spring snowmelt or when debris or ice blocks a watercourse; Coal Creek is the primary risk, with some risk along the Slate River.",
+   "sourceUrl": "https://townofcrestedbutte.colorado.gov/floodplain-information",
+   "fix": ""
+  },
+  {
+   "place": "crested-butte-co",
+   "field": "place.summaryImmersive",
+   "claim": "Wildflower Capital of Colorado named by the General Assembly in 1990",
+   "verdict": "correct",
+   "evidence": "Wikipedia citing the Town of Crested Butte: 'The Colorado General Assembly in 1990 designated Crested Butte the Wildflower Capital of Colorado.' Other facts in the field (old town hall 1883, Big Mine closed 1952, historic district 1974) also match the article.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+   "fix": ""
+  },
+  {
+   "place": "crested-butte-co",
+   "field": "place.growability.homeGarden",
+   "claim": "Cool-season vegetables most successful; direct sow around late May; floating row covers for potatoes and green beans",
+   "verdict": "correct",
+   "evidence": "CSU Extension fact sheet 7.248 'Vegetable Gardening in the Mountains': cool-season vegetables are the most successful in mountain gardens; recommends floating row covers. CSU Extension Gilpin County 'Vegetables that Grow Well over 7,000 ft': green beans and potatoes favour the warmth of floating row covers; direct sow around late May with short days-to-harvest varieties. (CSU hosts blocked here; content via search excerpts.)",
+   "sourceUrl": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains",
+   "fix": ""
+  },
+  {
+   "place": "crested-butte-co",
+   "field": "place.risks.landslide",
+   "claim": "Colorado has more avalanche deaths than any other state",
+   "verdict": "correct",
+   "evidence": "CAIC statistics: Colorado 328 avalanche deaths 1950–51 to 2025–26, ahead of Alaska (179) and Utah (142). Colorado Sun/CBS: on 11 Feb 2024 Gunnison resident Eric Freson, 36, was killed by an avalanche east of Ohio Peak in the Anthracite Range near Crested Butte.",
+   "sourceUrl": "https://avalanche.state.co.us/accidents/statistics-and-reporting",
+   "fix": ""
+  },
+  {
+   "place": "crested-butte-co",
+   "field": "history.history[0]",
+   "claim": "Ute summer residence; trappers and surveyors; Gunnison expedition 1853; post office 26 May 1879",
+   "verdict": "correct",
+   "evidence": "Wikipedia: East River Valley 'once used as a summer residence by the Ute people'; beaver trappers then surveyors; Capt. John Gunnison led an expedition in 1853; post office opened May 26, 1879; town incorporated July 15, 1880.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+   "fix": ""
+  },
+  {
+   "place": "leadville-co",
+   "field": "profile.deepSections.mining-legacy",
+   "claim": "California Gulch 18 sq mi (about 47 km²), NPL 1983, over 80% cleaned up incl. the city; 2,300 acres (about 930 ha) of ranch land bought",
+   "verdict": "correct",
+   "evidence": "EPA Superfund reuse page: 18-square-mile (46.6 km²) site including Leadville; added to the NPL in 1983; 'Cleanup actions across over 80% of the site, including the city of Leadville, are complete. EPA took those areas off the NPL'; state and local governments bought more than 2,300 acres (931 ha) of ranch land; Mineral Belt Trail opened 2000. NOTE: the third paragraph of the same section is wrong on Climax (see incidental).",
+   "sourceUrl": "https://www.epa.gov/superfund-redevelopment-initiative/superfund-sites-reuse-colorado",
+   "fix": ""
+  },
+  {
+   "place": "leadville-co",
+   "field": "history.deep[1]",
+   "claim": "1880 strike from May shut most of the district",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Leadville): the Leadville strike of 1880 shut down most of the district from May 26, 1880; the 1896–97 strike caused at least five deaths and the burning of the Coronado Mine. Ice Palace opened 1 January 1896 with two 90-ft (27 m) towers, last crowd 28 March 1896, dismantled October 1896.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+   "fix": ""
+  },
+  {
+   "place": "leadville-co",
+   "field": "profile.climateChange.keyShifts",
+   "claim": "Wildfire severity, frequency and extent likely to increase; summer rain more likely to decrease; longer rainless periods",
+   "verdict": "correct",
+   "evidence": "EPA Colorado fact sheet (search excerpts): higher temperatures and drought likely to increase severity, frequency and extent of wildfires; summer rainfall 'more likely to decrease than increase', 'periods without rain are likely to become longer'. Willow Fire (started 28 June 2026, six miles west of Leadville) reached about 7,389 acres (≈2,990 ha).",
+   "sourceUrl": "https://19january2021snapshot.epa.gov/sites/static/files/2016-08/documents/climate-change-co.pdf",
+   "fix": ""
+  },
+  {
+   "place": "leadville-co",
+   "field": "place.settlementsWithinZone.Leadville North",
+   "claim": "1,892 (2020); SH 91 begins there and runs 35 km by road to I-70 at Copper Mountain; US 24 50 km to Minturn",
+   "verdict": "correct",
+   "evidence": "Wikipedia: Leadville North CDP population 1,892 (2020); CDP coordinates are 1.7 km at 289° (WNW) of the file's Leadville point; 'SH 91 has its southern terminus in Leadville North and leads north-northeast 22 mi (35 km) to I-70 at Copper Mountain' (SH 91 article gives 22.58 mi ≈ 36 km). Text does not mention US 24/Minturn.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Leadville_North,_Colorado",
+   "fix": ""
+  },
+  {
+   "place": "leadville-co",
+   "field": "place.risks.drought.note",
+   "claim": "Colorado activated Phase 3 of its drought plan, a statewide drought emergency, on 4 June 2026 after record-low snowpack",
+   "verdict": "correct",
+   "evidence": "Colorado Sun / Colorado Politics, 4 June 2026: Gov. Polis activated Phase 3 of the Colorado Drought Response Plan and declared a statewide drought emergency, driven by record-low snowpack (peak about 58% of normal).",
+   "sourceUrl": "https://coloradosun.com/2026/06/04/colorado-declares-statewide-drought-emergency/",
+   "fix": ""
+  },
+  {
+   "place": "leadville-co",
+   "field": "place.growability.growsWell",
+   "claim": "Root vegetables grow very well even at higher elevations",
+   "verdict": "correct",
+   "evidence": "CSU Extension PlantTalk 'Root Vegetables': 'Root vegetables grow very well in Colorado, even in higher elevations where long-season vegetables have little chance of success'; CSU lists radishes, carrots and beets.",
+   "sourceUrl": "https://planttalk.colostate.edu/topics/vegetables/1813-root-vegetables",
+   "fix": ""
+  },
+  {
+   "place": "durango-co",
+   "field": "profile.deepSections[2]",
+   "claim": "Lake Nighthorse filled to satisfy Southern Ute water-rights claims under the 2000 Settlement Act amendments",
+   "verdict": "framing",
+   "evidence": "Lake Nighthorse is the storage reservoir of the Animas–La Plata Project, which Reclamation/Wikipedia describe as 'designed to fulfill the water rights settlement of the Ute Mountain and Southern Ute tribes' under the Colorado Ute Settlement Act Amendments of 2000 (Public Law 106-554). The text names only the Southern Ute, omitting the Ute Mountain Ute co-beneficiary. Other facts in the section (3 million US gal ≈ 11 million L; closed to recreation until 14 August; Durango back to pre-spill levels by 11 August) check out.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Animas-La_Plata_Water_Project",
+   "fix": "Water from the river is also pumped to Lake Nighthorse, a reservoir built under the Animas–La Plata Project to settle the water-rights claims of the Southern Ute and Ute Mountain Ute tribes under the 2000 amendments to the Colorado Ute Settlement Act."
+  },
+  {
+   "place": "durango-co",
+   "field": "place.liveSignals.note",
+   "claim": "3,544 students in fall 2024; 23rd cycling national championship in 2017",
+   "verdict": "correct",
+   "evidence": "2020 census (Wikipedia): 9,150 housing units, 10.8% vacant, rental vacancy 7.9%. Fort Lewis College: 3,544 students (Fall 2024). The text does not mention the cycling championship.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Lewis_College",
+   "fix": ""
+  },
+  {
+   "place": "durango-co",
+   "field": "place.liveSignals.note",
+   "claim": "Mercy Medical Center fourth-largest employer; DRO near Ignacio",
+   "verdict": "correct",
+   "evidence": "Wikipedia top-employers table: Mercy Medical Center ranks 4th (901 employees), so 'among the county's largest employers' holds. DRO is 'located near Ignacio'. NPS Mesa Verde: 'The closest bus terminal is located in Durango, Colorado.'",
+   "sourceUrl": "https://www.nps.gov/meve/planyourvisit/directions.htm",
+   "fix": ""
+  },
+  {
+   "place": "durango-co",
+   "field": "place.whyDistinct",
+   "claim": "June usually driest on the Western Slope; high-based storms and virga",
+   "verdict": "correct",
+   "evidence": "NWS Grand Junction monsoon page: 'June is usually the driest month on the Western Slope… many of the thunderstorms are high-based and produce rain that evaporates in the drier air underneath… virga'; monsoon 'generally begins around the second week of July'. NOAA 1991–2020 normals for Durango: June 0.53 in, the driest month.",
+   "sourceUrl": "https://www.weather.gov/gjt/monsoon",
+   "fix": ""
+  },
+  {
+   "place": "durango-co",
+   "field": "profile.deepSections[2]",
+   "claim": "Upper Animas already devoid of fish; Superfund listing opposed for fear of hurting tourism",
+   "verdict": "correct",
+   "evidence": "Wikipedia (2015 Gold King Mine spill): 'Prior to the spill, the Upper Animas water basin had already become devoid of fish'; in the 1990s an EPA Superfund nomination failed for lack of community support because locals feared it would reduce tourism; Silverton and San Juan County then passed a joint resolution seeking Superfund money.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/2015_Gold_King_Mine_waste_water_spill",
+   "fix": ""
+  },
+  {
+   "place": "durango-co",
+   "field": "place.thingsToDo[6]",
+   "claim": "Snowdown: five-day midwinter festival, Parade of Lights, theme each year since 1983",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Durango): Snowdown is 'an annual midwinter event popular for its Parade of Lights… Since 1983, each year's festival has been given a unique theme. The event lasts 5 days.' No fees, hours or dates appear.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Durango,_Colorado",
+   "fix": ""
+  },
+  {
+   "place": "cody-wy",
+   "field": "history.deep[2]",
+   "claim": "National Historic Landmark 2006",
+   "verdict": "correct",
+   "evidence": "NPS place page lists Heart Mountain Relocation Center as a National Historic Landmark; Wikipedia infobox and NPS NHL record give designation 20 September 2006 (the Foundation and one Wikipedia sentence say 2007, but the federal designation date is 2006). Interpretive center opened 20 August 2011.",
+   "sourceUrl": "https://www.nps.gov/places/heart-mountain-relocation-center.htm",
+   "fix": ""
+  },
+  {
+   "place": "cody-wy",
+   "field": "history.deep[3]",
+   "claim": "Cody calls itself the Rodeo Capital of the World",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Cody): 'Cody calls itself the \"Rodeo Capital of the World\"'. Cody Stampede Rodeo / Cody Yellowstone: the Stampede has been the centre of the town's Independence Day celebration since 1919; Carly Downing, a former Wild West show performer, started the 'Pup Rodeo' in 1938. Buffalo Bill Memorial Association 1917, log-cabin museum 1927, George Horse Capture (A'aninin) first curator of the Plains Indian Museum.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Cody,_Wyoming",
+   "fix": ""
+  },
+  {
+   "place": "cody-wy",
+   "field": "place.settlementsWithinZone",
+   "claim": "Cody 10,028 (2020), county seat, incorporated 1901, Yellowstone Regional Airport",
+   "verdict": "correct",
+   "evidence": "Wikipedia: population 10,028 (2020); county seat of Park County; founded 1896; CB&Q spur completed in 1901 and Cody incorporated the same year; served by Yellowstone Regional Airport.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Cody,_Wyoming",
+   "fix": ""
+  },
+  {
+   "place": "cody-wy",
+   "field": "place.risks.flood",
+   "claim": "January 2023 ice threatened South Fork bridge and homes, second time in four years",
+   "verdict": "correct",
+   "evidence": "Cowboy State Daily, 26 Jan 2023: ice build-up at the Lower South Fork bridge threatened to back the Shoshone River into homes on Lower Southfork Road, and the county considered closing the bridge. (The 'second time in four years' detail in the summary is not in the text; the bridge was also closed for ice in March 2019.)",
+   "sourceUrl": "https://cowboystatedaily.com/2023/01/26/ice-build-up-threatens-to-flood-break-though-bridge-near-cody/",
+   "fix": ""
+  },
+  {
+   "place": "cody-wy",
+   "field": "profile.climateChange",
+   "claim": "EPA: most of the state warmed 1–3 °F (about 0.5–1.7 °C); snowpack declining since the 1950s; irrigated farmland would need more water",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Wyoming' (Aug 2016, EPA 430-F-16-052, search excerpts): most of the state warmed 1–3 °F (0.56–1.7 °C), more than most of the contiguous US; about twice as many hot days by 2050; 'Since the 1950s, the snowpack in Wyoming has been decreasing… declined at most monitoring sites'; 'Irrigated farmland would thus need more water.' (EPA snapshot host is blocked here.)",
+   "sourceUrl": "https://19january2021snapshot.epa.gov/sites/static/files/2016-08/documents/climate-change-wy.pdf",
+   "fix": ""
+  },
+  {
+   "place": "cody-wy",
+   "field": "place.thingsToDo",
+   "claim": "Cody Nite Rodeo begun 1938 as the Pup Rodeo by Carly Downing; Stampede from 1919",
+   "verdict": "correct",
+   "evidence": "Cody Stampede Rodeo / Cody Yellowstone history: Cody Nite Rodeo founded in 1938 as the 'Pup Rodeo' by Carly Downing; the Cody Stampede dates from 1919. The entry names a season but gives no fees, hours or dates.",
+   "sourceUrl": "https://codystampederodeo.com/p/about/214",
+   "fix": ""
+  },
+  {
+   "place": "missoula-mt",
+   "field": "history.history",
+   "claim": "Council Grove, July 1855; Charlo stayed until 1891",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Treaty of Hellgate): the tribes met Governor Isaac Stevens at Council Grove near Missoula on 7 July 1855; the treaty was signed on 16 July 1855; 'The diplomacy of Chief Charlo allowed the tribe to remain in the Bitterroot until 1891'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hellgate_Treaty",
+   "fix": ""
+  },
+  {
+   "place": "missoula-mt",
+   "field": "profile.climateChange",
+   "claim": "Montana warmed about 1.1 °C in a century",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Montana' (2016, search excerpts): 'In the past century, most of the state has warmed about two degrees (F)' = 1.1 °C; the number of days above 100 °F is likely to double.",
+   "sourceUrl": "https://19january2021snapshot.epa.gov/sites/production/files/2016-09/documents/climate-change-mt.pdf",
+   "fix": ""
+  },
+  {
+   "place": "missoula-mt",
+   "field": "place.risks.drought",
+   "claim": "Montana snowpack declining since the 1950s",
+   "verdict": "correct",
+   "evidence": "EPA Montana fact sheet (search excerpts): 'Since the 1950s, the snowpack in Montana has…' declined, with an April snowpack chart for 1955–2013 (same wording as the companion Wyoming sheet: 'declined at most monitoring sites').",
+   "sourceUrl": "https://19january2021snapshot.epa.gov/sites/production/files/2016-09/documents/climate-change-mt.pdf",
+   "fix": ""
+  },
+  {
+   "place": "missoula-mt",
+   "field": "history.deep[Mann Gulch]",
+   "claim": "5 August 1949; 15 jumpers from Hale Field; escape fire; 13 died",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Mann Gulch fire): 5 August 1949; the C-47 flew from Hale Field in Missoula; 15 smokejumpers parachuted in; Dodge lit an escape fire; Sallee and Rumsey escaped through a crevice in the rock ridge; 13 died (12 smokejumpers plus fire guard Jim Harrison); Maclean's Young Men and Fire was published posthumously in 1992. Smokejumper article: first fire jumps by Rufus Robinson and Earl Cooley on 12 July 1940, out of Ninemile.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mann_Gulch_fire",
+   "fix": ""
+  },
+  {
+   "place": "missoula-mt",
+   "field": "place.risks.extremeCold",
+   "claim": "Arctic fronts move through faster than models forecast",
+   "verdict": "correct",
+   "evidence": "NWS WFO Missoula Western Region Technical Attachment (Petrescu, 2003): the Feb 2002 arctic front arrived '15 to 18 hours faster [than the MesoEta] at Missoula'; 'Often, this arctic intrusion will occur much more quickly than the models indicate, as the models do not resolve the gaps and low areas along the divide.' Airport record low −33 °F (−36.1 °C) on 26 January 1957 (NOAA via Wikipedia).",
+   "sourceUrl": "https://www.weather.gov/media/wrh/online_publications/talite/talite0311.pdf",
+   "fix": ""
+  },
+  {
+   "place": "missoula-mt",
+   "field": "place.thingsToDo[Travelers’ Rest]",
+   "claim": "21 ha; Montana FWP; 2002 finds; about 16 km south-southwest (coordinates 16.2 km at 204°)",
+   "verdict": "correct",
+   "evidence": "Wikipedia: Travelers' Rest State Park is 51 acres (20.6 ha), operated by Montana Fish, Wildlife and Parks; findings in 2002 make it 'the only site on the Lewis and Clark National Historic Trail that has yielded physical proof of the explorers' presence'. From the file's Missoula point to the park coordinates (46.7389, −114.0806): 16.2 km at 204° = SSW.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Travelers%27_Rest_(Lolo,_Montana)",
+   "fix": ""
+  }
+ ],
+ "counts": {
+  "correct": 35,
+  "wrong": 0,
+  "framing": 1,
+  "unverifiable": 0,
+  "total": 36
+ },
+ "incidental": [
+  {
+   "place": "leadville-co",
+   "field": "profile.deepSections.mining-legacy (paragraph 3)",
+   "verdict": "wrong",
+   "evidence": "Text says the Climax mine 'reopened in 2008, resumed production in 2010'. Wikipedia's Climax mine article (citing Summit Daily and Climax Molybdenum, May 2012): the mine was shut 1995–2012; Freeport deferred the planned restart in November 2008; it reopened and resumed molybdenum shipments on 10 May 2012 after a 17-year shutdown. The 2008/2010 dates come from an outdated line in the Leadville article.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Climax_mine",
+   "fix": "It reopened in May 2012 after a 17-year shutdown and is expected to run for about thirty years."
+  }
+ ],
+ "notes": "Upgrade batch 7 (Gunnison, Crested Butte, Leadville, Durango, Cody, Missoula): 36 claims drawn at random (6 per place, seed 20261219, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block (it was stopped once by the usage limit and resumed). 35 correct, 0 wrong, 1 framing: Lake Nighthorse settles the claims of both the Southern Ute and Ute Mountain Ute tribes, not the Southern Ute alone. Outside the sample the agent found one wrong fact in a sampled field: Leadville's Climax mine reopened in May 2012 after a 17-year shutdown, not 2008/2010 (owner verified on Wikipedia). Both fixed. While fixing them the owner found Durango's Gold King figure given in US gallons, which led to an atlas-wide sweep of imperial figures and to a converter fix (see the round 25 log)."
+}

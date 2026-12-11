@@ -10,21 +10,22 @@
   "name": "Crested Butte",
   "lat": 38.8697,
   "lon": -106.9878,
-  "elevationM": 2707,
-  "reliefContext": "Upper East River valley above Gunnison; surrounded by 3500 m peaks.",
-  "biome": "Subalpine spruce-fir and aspen",
-  "koppen": "Dfc",
+  "elevationM": 2720,
+  "reliefContext": "Crested Butte sits at an elevation of 2,720 m on the west side of the Slate River valley, along Coal Creek, in north-central Gunnison County. The ski town of Mount Crested Butte lies about 5 km north-northeast, the old silver camp of Gothic about 10 km north, and Gunnison, the county seat, about 36 km south and about 370 m lower.",
+  "biome": "Subalpine spruce–fir and aspen forest with mountain meadows",
+  "koppen": "Dsc / Dfc margin",
   "archetypes": [
-   "alpine-tundra",
-   "cold-air-pool"
+   "cold-air-pool",
+   "subarctic-continental"
   ],
   "drivers": [
+   "cold-air-drainage",
    "elevation-lapse-rate",
-   "cold-air-drainage"
+   "orographic-lift"
   ],
-  "summaryShort": "Colorado's wildflower capital — a subalpine basin with deep powder, crystalline summers, and near-alpine lows.",
-  "summaryImmersive": "Crested Butte sits at 2707 m near the head of the East River valley, surrounded by peaks of about 3500 m. Winter is long and deep. About 400 cm of snow falls in a year, afternoons average about −3°C and nights about −20°C. Even so, on calm winter mornings the town is often warmer than Gunnison, 45 km down the valley, where the coldest air collects. Summer is short and cool, with afternoons near 23°C and nights near 3°C, and July is known for wildflower meadows. Frost can come in any month and the frost-free season is about 74 days. Altitude and winter cold are the things to weigh.",
-  "whyDistinct": "Combination of extreme elevation and subalpine basin geometry; paradoxically warmer than Gunnison downvalley on strong inversion nights.",
+  "summaryShort": "A former coal town at an elevation of 2,720 m, with long snowbound winters, nights as cold as Gunnison’s despite the extra height, and short flowering summers.",
+  "summaryImmersive": "The old town hall dates from 1883; the Big Mine, the last large coal mine, closed in 1952, the town shrank, and in 1974 its core was listed as a historic district. At an elevation of 2,720 m, winter sets the terms. From December to February afternoons average about −3 °C and nights about −20 °C, and the town station’s 1991–2020 normal is about 516 cm of snowfall a year. Cold air appears to collect here: the station runs 3–6 °C colder at night than the surrounding 1 km grid, and its January nights match those of Gunnison, about 370 m lower. Summer is short and bright, with afternoons near 23 °C, nights near 3 °C and only about 74 frost-free days. In 1990 the state legislature named the town the Wildflower Capital of Colorado, and the ski area on the mountain to the north-northeast carries the winter economy.",
+  "whyDistinct": "Height alone should make Crested Butte’s nights colder than Gunnison’s, about 370 m below; in the 1991–2020 station normals both have January nights near −21 °C. On clear, calm nights air chilled against snowy slopes grows dense and drains downhill, so valley floors collect it. The town station runs 3–6 °C colder at night than the 1 km grid, which fits that pattern, though no local inversion study was found. Days follow altitude instead: July afternoons average about 25 °C, roughly 2 °C cooler than Gunnison’s. The town also gets more than twice Gunnison’s precipitation, in the editor’s reading because storms are forced up over the surrounding mountains.",
   "climate": {
    "tempHighC": [
     -0.4,
@@ -115,60 +116,77 @@
    "hardinessZone": "4a"
   },
   "soil": {
-   "texture": "Glacial till / mountain loam",
+   "texture": "Gravelly loams on outwash terraces, fans and till plains; the Gateview series is very deep and well to somewhat excessively drained",
    "drainage": "good",
    "phRange": [
-    6,
-    6.8
+    5.6,
+    7.8
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The Gateview series, whose type location is about 3 km south of Crested Butte, formed in alluvium and colluvium from sedimentary rocks and mixed glacial material, with a gravelly loam surface. Its published reaction runs from moderately acid to slightly alkaline, given here as pH 5.6–7.8 by converting the NRCS reaction classes, which is the editor’s conversion rather than a measured range; soils on other landforms in town may differ, and the series description was read from a search result."
   },
   "growability": {
    "score": 18,
    "hardinessZone": "4a",
    "growsWell": [
-    "Hardy alpine perennials"
+    "Quick-maturing cool-season vegetables",
+    "Potatoes and green beans under floating row covers",
+    "Native subalpine wildflowers"
    ],
    "tricky": [
-    "Most gardens"
-   ]
+    "Tomatoes, squash and other warm-season crops outside containers or row covers",
+    "Tree fruit",
+    "Anything planted in low spots where cold air settles",
+    "Plants that need more than about 74 frost-free days"
+   ],
+   "orchard": "No orchard was found in the upper valley. With about 74 frost-free days, about 351 growing degree days (base 10 °C) and a coldest night near −32 °C in an average year, the editor would not expect tree fruit to ripen reliably here.",
+   "homeGarden": "Colorado State University Extension calls cool-season vegetables the most successful mountain crops and suggests short-season varieties sown directly around late May, with floating row covers for warmth-loving crops such as potatoes and green beans. The town station’s average coldest July night is about −0.4 °C, so frost cover stays useful all summer."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The town’s drinking water comes from two surface intakes in the Coal Creek watershed, and the town says wildfire mapping places part of its source water area in the highest hazard rating; a fire there would be catastrophic for its water supply."
    },
    "flood": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The town says flooding can come in any season, especially during spring snowmelt or when debris or ice block a channel; Coal Creek is the main flood risk, with some along the Slate River."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "EPA reports April snowpack down 20–60% at most Colorado monitoring sites and expects droughts to grow more severe; the town’s water and ski economy both depend on snow."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The station-corrected record has no days above 35 °C, summer nights average about 3 °C, and the town station’s record high is 33 °C."
    },
    "extremeCold": {
     "level": "high",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year reaches about −32 °C in the station-corrected record, frost comes on about 259 nights a year, and the town station’s record low is −44 °C."
    },
    "smoke": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "In August 2020 smoke from the Grizzly Creek fire, carried south on north winds, reached Crested Butte, and the 2023 Lowline fire brought daily smoke outlooks to the Gunnison area."
    },
    "storm": {
-    "level": "elevated",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Heavy snow is the routine storm: the town station’s 1991–2020 normal is about 516 cm of snowfall a year, and July and August bring rain on about 10–12 days each."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "stable"
+    "level": "elevated",
+    "trend": "stable",
+    "note": "Slope danger here is mostly snow avalanche: a Gunnison skier was killed in the Anthracite Range near Crested Butte in February 2024, and Colorado has more avalanche deaths than any other state."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland mountain town far from any coast; no coastal exposure."
    }
   },
   "scores": {
@@ -182,101 +200,1047 @@
   "liveSignals": {
    "costPressure": 74,
    "accessFriction": 62,
-   "note": "Resort-town worker housing and seasonal employment dominate Crested Butte's lived economy; Gunnison Valley Health and a long winter drive to Montrose handle most medical needs. Smoke from West Slope fires and shrinking snowpack are the long-tail climate risks.",
+   "note": "In the 2020 census about 35% of the town’s 1,188 housing units were vacant, while the rental vacancy rate was 6%. Gunnison Valley Health, a 24-bed critical access hospital owned by Gunnison County, is about 36 km south in Gunnison and runs clinics in Crested Butte and Mount Crested Butte; the town is served by Gunnison–Crested Butte Regional Airport, and a free town bus runs to the ski resort.",
    "sources": [
     {
-     "label": "Town of Crested Butte — housing",
-     "url": "https://www.crestedbutte-co.gov/170/Housing"
+     "label": "Wikipedia — Crested Butte, Colorado (2020 census housing; transport)",
+     "url": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado"
     },
     {
-     "label": "Gunnison Valley Health",
-     "url": "https://www.gunnisonvalleyhealth.org/"
+     "label": "Wikipedia — Gunnison Valley Health (beds, ownership, clinics)",
+     "url": "https://en.wikipedia.org/wiki/Gunnison_Valley_Health"
     }
    ]
   },
   "relocationFit": [
    "skiers",
-   "alpine devotees"
+   "backcountry athletes",
+   "mountain bikers",
+   "naturalists"
   ],
   "travelFit": [
-   "wildflowers",
-   "powder skiing"
+   "powder skiing",
+   "wildflower hikes",
+   "mountain biking",
+   "autumn aspen drives",
+   "historic mining town"
   ],
-  "whoWouldLove": "Alpine people.",
-  "whoMightNot": "Anyone needing accessible services.",
-  "confidence": "high"
+  "whoWouldLove": "Skiers, backcountry travellers, mountain bikers and wildflower walkers who want a small walkable town with a long snow season, cool summer nights and a ski hill a free bus ride away.",
+  "whoMightNot": "Anyone who needs a full hospital close by, a long gardening season, mild winters or easy breathing, or who cannot absorb resort-town housing costs and a seasonal job market.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "placeId": "gunnison-co",
+    "label": "Gunnison, CO",
+    "note": "About 36 km south and about 370 m lower, in the broad valley where the county seat sits. The atlas record gives January nights near −21 °C, the same as Crested Butte’s, July afternoons near 27 °C, about 285 mm of precipitation a year against about 645 mm here, and about 88 frost-free days."
+   },
+   {
+    "placeId": "leadville-co",
+    "label": "Leadville, CO",
+    "note": "About 74 km northeast and higher still, at an elevation of about 3,094 m in the atlas record, yet its winter nights average about −14 °C against about −20 °C here: which fits the reading that Crested Butte’s valley holds cold air."
+   },
+   {
+    "label": "Aspen, CO",
+    "note": "About 39 km north-northeast across the Elk Mountains, at an elevation just below 2,400 m; a resort city of 7,004 (2020) that Crested Butte riders reached over Pearl Pass in 1976 on the ride later counted among mountain biking’s beginnings."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Crested Butte",
+    "role": "hub",
+    "population": "1,639 (2020)",
+    "note": "Home rule town incorporated on 15 July 1880; it outlasted many nearby camps as the area’s supply town, and its old core is a historic district."
+   },
+   {
+    "name": "Mount Crested Butte",
+    "role": "resort",
+    "population": "941 (2020)",
+    "note": "Separate town incorporated in 1973, about 5 km north-northeast, home of Crested Butte Mountain Resort; a free bus links it to Crested Butte."
+   },
+   {
+    "name": "Gothic",
+    "role": "ghost-town",
+    "note": "Silver camp of 1879 about 10 km north, nearly empty by 1914; since 1928 home of the Rocky Mountain Biological Laboratory, with about 180 people in residence in the summer field season."
+   },
+   {
+    "name": "Gunnison",
+    "role": "hub",
+    "population": "6,560 (2020)",
+    "note": "County seat about 36 km south (43 km by road on Highway 135), with Western Colorado University, the county hospital and the regional airport."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Ski Crested Butte Mountain Resort",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Owned by Vail Resorts, which announced the purchase in June 2018; Wikipedia gives its top elevation as 3,707 m and a vertical of about 931 m."
+   },
+   {
+    "label": "Ski or skate at the Crested Butte Nordic Center",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "The town’s Nordic centre runs cross-country ski trails and an ice rink."
+   },
+   {
+    "label": "Drive Kebler Pass for autumn aspens",
+    "kind": "vista",
+    "season": "autumn",
+    "note": "Gunnison County Road 12, mostly gravel, crosses the pass at an elevation of 3,050 m on the way west to Highway 133; the road closes in winter."
+   },
+   {
+    "label": "Visit the Rocky Mountain Biological Laboratory at Gothic",
+    "kind": "nature",
+    "season": "summer",
+    "note": "A field station in an old silver camp where marmots have been studied since 1962 and flowering times recorded since 1973."
+   },
+   {
+    "label": "Walk the wildflower meadows in July",
+    "kind": "nature",
+    "season": "summer",
+    "note": "The town has been the state’s official Wildflower Capital since 1990 and holds a wildflower festival each summer; trails near town are kept by the Crested Butte Land Trust."
+   },
+   {
+    "label": "Crested Butte Mountain Heritage Museum",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A local history museum in a historic building on Elk Avenue, with an exhibit on the area’s mountain biking history."
+   },
+   {
+    "label": "Stroll the historic district",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Listed on the National Register in 1974, with its boundaries redrawn in 2002, it takes in much of the old mining-era town."
+   }
+  ]
  },
  "experience": {
-  "feel": "Crested Butte feels like a subalpine flower bowl — 2707 m in its own valley where July highs sit in the low 20s, wildflower blooms rival anywhere in the Rockies, and winter mornings can paradoxically run warmer than Gunnison's cold pool below.",
+  "feel": "Thin, dry, bright air at an elevation of 2,720 m: winter afternoons below freezing and nights near −20 °C, summer afternoons near 23 °C that fall to near 3 °C by dawn.",
   "seasons": {
-   "winter": "Deep powder — highs near 0°C, nights near −20°C, snow that defines the ski economy, and inversions that occasionally lift the basin above Gunnison's freezer.",
-   "spring": "Mud and anticipation — highs climb through single digits into the low teens, snowpack retreating, and locals counting days to wildflower season.",
-   "summer": "Wildflower capital — highs near 22°C, afternoon thunderstorms, and alpine meadows that peak in July when the rest of Colorado swelters.",
-   "autumn": "Brief gold — aspen flare against 3500 m peaks, first snow on the ridges, and the resort town exhaling after summer crowds."
+   "winter": "Afternoons near −3 °C and nights near −20 °C from December to February, and the coldest night of an average year reaches about −32 °C. Snow, about 516 cm in an average year at the town station, closes the Kebler Pass road and keeps the lifts turning.",
+   "spring": "A slow thaw. April afternoons reach about 8 °C while nights stay near −7 °C, and snow still falls in May, about 17 cm on average at the town station; the frost-free season that follows is only about 74 days long.",
+   "summer": "Afternoons near 23 °C and nights near 3 °C, with July afternoons averaging about 25 °C. The town station records rain on about 10 days in July and 12 in August, and frost is possible even in midsummer.",
+   "autumn": "Afternoons fall from about 20 °C in September to 13 °C in October and 5 °C in November, and nights drop below freezing. Aspens on Kebler Pass usually turn in late September or early October, before the road closes."
   },
-  "travelerFit": "Visitors come for wildflower hikes, powder skiing, and one of Colorado's most intact Victorian downtowns.",
-  "residentFit": "It rewards alpine devotees who accept resort-town housing costs, seasonal employment, and Gunnison Valley Health for most medical needs.",
-  "texture": "A real-tradeoff place: worker housing and smoke from West Slope fires are the lived concerns behind the crystalline summers."
+  "travelerFit": "Visitors come for skiing at Crested Butte Mountain Resort and on the town’s Nordic trails, summer wildflower walks and mountain biking, autumn aspens on Kebler Pass, and the old mining town itself.",
+  "residentFit": "It suits people who live for snow and trails and accept resort-town housing, a year-round town of about 1,600 people, and a 24-bed county hospital about 36 km south in Gunnison.",
+  "texture": "The snow that drives the economy also sets the risks: avalanches in the backcountry, spring floods on Coal Creek, a water supply drawn from a watershed partly mapped at the highest wildfire hazard, and a snowpack EPA expects to keep shrinking."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Crested Butte 3W coop",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USC00051959, Crested Butte (generated climate record)",
+    "kind": "daymet",
+    "note": "Town station 1 km away, 35 overlapping years; station nights run 3–6 °C colder than the grid.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Crested Butte (USC00051959)",
+    "kind": "noaa",
+    "note": "Snowfall normal 203.0 in (about 516 cm); precipitation 23.76 in (about 605 mm); snow depth of 1 in (2.5 cm) or more on about 164 days.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00051959&format=csv"
+   },
+   {
+    "label": "Wikipedia — Crested Butte, Colorado (history, 2020 census, GNIS elevation, station climate table)",
+    "kind": "other",
+    "note": "GNIS elevation 8,924 ft (2,720 m); January mean minimum −21.4 °C; record low −44 °C; record high 33 °C.",
+    "url": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Gunnison, Colorado (1991–2020 station climate table)",
+    "kind": "other",
+    "note": "January mean minimum −21.3 °C; precipitation about 269 mm and snowfall about 115 cm a year.",
+    "url": "https://en.wikipedia.org/wiki/Gunnison,_Colorado"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Colorado (EPA 430-F-16-008, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf"
+   },
+   {
+    "label": "Wikipedia — Rocky Mountain Biological Laboratory",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rocky_Mountain_Biological_Laboratory"
+   },
+   {
+    "label": "Wikipedia — Gothic, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gothic,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Crested Butte Mountain Resort",
+    "kind": "other",
+    "note": "Summit 12,162 ft (3,707 m); vertical 3,055 ft (931 m).",
+    "url": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+   },
+   {
+    "label": "Wikipedia — Mount Crested Butte, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Crested_Butte,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Gunnison Valley Health",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gunnison_Valley_Health"
+   },
+   {
+    "label": "Wikipedia — Kebler Pass",
+    "kind": "other",
+    "note": "Pass elevation 10,007 ft (3,050 m).",
+    "url": "https://en.wikipedia.org/wiki/Kebler_Pass"
+   },
+   {
+    "label": "Wikimedia Commons — File:Crested Butte.jpg (CC0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Crested_Butte.jpg"
+   },
+   {
+    "label": "Town of Crested Butte — Floodplain information",
+    "kind": "other",
+    "note": "Read from a search result.",
+    "url": "https://townofcrestedbutte.colorado.gov/floodplain-information"
+   },
+   {
+    "label": "Town of Crested Butte — Wildfire Ready Action Plan",
+    "kind": "other",
+    "note": "Read from a search result.",
+    "url": "https://townofcrestedbutte.colorado.gov/wildfire-ready-action-plan"
+   },
+   {
+    "label": "Crested Butte News — CO wildfires bring smoke and its negative impacts to area (August 2020)",
+    "kind": "other",
+    "note": "Read from a search result.",
+    "url": "https://crestedbuttenews.com/2020/08/co-wildfires-bring-smoke-and-its-negative-impacts-to-area/"
+   },
+   {
+    "label": "Colorado Sun — Backcountry skier killed in avalanche near Crested Butte (February 2024)",
+    "kind": "other",
+    "note": "Read from a search result.",
+    "url": "https://coloradosun.com/2024/02/11/backcountry-skier-killed-avalanche-crested-butte/"
+   },
+   {
+    "label": "Colorado Public Radio — Crested Butte celebrates permanent protections for its Red Lady (October 2024)",
+    "kind": "other",
+    "note": "Read from a search result.",
+    "url": "https://cpr.org/2024/10/08/crested-butte-celebrates-permanent-protections-for-its-red-lady-a-victory-47-years-in-the-making"
+   },
+   {
+    "label": "ScienceDaily — summary of Inouye (2008), Ecology, on frost damage to Rocky Mountain wildflowers",
+    "kind": "academic",
+    "note": "Read from a search result: 36.1% of buds frosted in 1992–1998, 73.9% in 1999–2006.",
+    "url": "https://www.sciencedaily.com/releases/2008/03/080305105157.htm"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Gateview series",
+    "kind": "usda",
+    "note": "Read from a search result; type location 2 miles (about 3 km) south of Crested Butte.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GATEVIEW.html"
+   },
+   {
+    "label": "Plantmaps — Crested Butte climate data (USDA 2023 zone 4a)",
+    "kind": "other",
+    "note": "Read from a search result; agrees with the grid’s coldest night of an average year (−32.2 °C).",
+    "url": "https://www.plantmaps.com/en/clim/c/us/colorado/crested-butte/climate-data"
+   },
+   {
+    "label": "Colorado State University Extension — Vegetable gardening in the mountains",
+    "kind": "other",
+    "note": "Read from a search result.",
+    "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains"
+   },
+   {
+    "label": "Colorado Encyclopedia — Jokerville Mine Explosion",
+    "kind": "other",
+    "note": "Read from a search result: methane blamed; mine closed about a year; new entrance about half a mile (800 m) west.",
+    "url": "https://encyclopediastg.exemplifi.io/article/jokerville-mine-explosion"
+   },
+   {
+    "label": "Crested Butte News — Jokerville memorial (“These are guys who built America”)",
+    "kind": "other",
+    "note": "Read from a search result: 59 killed; worst at the time, now third deadliest in Colorado.",
+    "url": "https://crestedbuttenews.com/?p=20547"
+   },
+   {
+    "label": "The Columbian (Colorado Springs Gazette) — Crested Butte got its start in mining (February 2024)",
+    "kind": "other",
+    "note": "Read from a search result: CF&I Big Mine closed in 1952, ending the coal era.",
+    "url": "https://columbian.com/news/2024/feb/10/outdoor-recreation-mecca-crested-butte-colo-got-its-start-in-mining"
+   },
+   {
+    "label": "drgw.net — Crested Butte Branch history",
+    "kind": "other",
+    "note": "Read from a search result: built 1881 to tap the coal fields; track pulled up in 1955 (a state register entry gives 1954 for abandonment).",
+    "url": "https://drgw.net/info/CrestedButteBranch"
+   },
+   {
+    "label": "NRHP — Town of Crested Butte (NRIS 74002279), listed 29 May 1974",
+    "kind": "other",
+    "note": "Read from a search result; the 2002 boundary increase and decrease is NRIS 01000738.",
+    "url": "https://historypointer.com/nris/resource/74002279"
+   },
+   {
+    "label": "Freehub — 40 Pearls Later",
+    "kind": "other",
+    "note": "Read from a search result: 15 started in 1976 and all but seven dropped out before base camp; Marin riders came in 1978.",
+    "url": "https://freehub.com/articles/40-pearls-later"
+   },
+   {
+    "label": "Crested Butte Land Trust — Saving Red Lady",
+    "kind": "other",
+    "note": "Read from a search result: land exchange, easement and mineral extinguishment completed 29 August 2024.",
+    "url": "https://cblandtrust.org/saving-red-lady/"
+   },
+   {
+    "label": "Colorado Sun — Crested Butte’s Red Lady mine fight (July 2024)",
+    "kind": "other",
+    "note": "Read from a search result: the company keeps the parcels with the Keystone Mine water treatment plant; state, county and town keep safeguarding the water.",
+    "url": "https://coloradosun.com/2024/07/12/crested-butte-red-lady-mine-fight-2/"
+   },
+   {
+    "label": "Colorado Avalanche Information Center — Statistics and reporting",
+    "kind": "other",
+    "note": "Read from a search result: Colorado leads U.S. states in avalanche deaths since 1950–51.",
+    "url": "https://avalanche.state.co.us/accidents/statistics-and-reporting"
+   },
+   {
+    "label": "InciWeb — Lowline Fire smoke outlook, 6 August 2023",
+    "kind": "other",
+    "note": "Read from a search result.",
+    "url": "https://inciweb.wildfire.gov/incident-publication/cogmf-lowline-fire/smoke-outlook-august-6-2023"
+   },
+   {
+    "label": "CSU Extension, Gilpin County — Vegetables that grow well over 7,000 ft",
+    "kind": "other",
+    "note": "Read from a search result: direct sow around late May; potatoes, green beans and some squash under floating row covers.",
+    "url": "https://gilpin.extension.colostate.edu/programs/mtn-hort/vegetables-over-7000/"
+   },
+   {
+    "label": "Crested Butte Mountain Heritage Museum — The Evolution of 331 Elk Ave",
+    "kind": "other",
+    "note": "Read from a search result.",
+    "url": "https://crestedbuttemuseum.com/?p=15873"
+   },
+   {
+    "label": "Uncover Colorado — Kebler Pass aspen grove",
+    "kind": "other",
+    "note": "Read from a search result: peak colour usually late September into early October.",
+    "url": "https://www.uncovercolorado.com/kebler-pass-aspen-grove"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025 with temperature corrected to GHCN-Daily USC00051959 (Crested Butte, 1 km away, 35 overlapping years), whose nights run 3–6 °C colder than the grid: a cold-air pool. Snowfall, snow-depth days and the Gunnison comparison come from NOAA 1991–2020 station normals, a different period. The grid keeps snow on the ground about 250 days a year, longer than the station’s count of about 164 days with at least 2.5 cm of snow depth; the two measure different things. Köppen is Dsc on the grid by a narrow margin and Dfc on the station normals. The cold-air explanation and the orographic reading of the precipitation gap are inferences, not measurements. The pH range converts the Gateview series’ published reaction classes (moderately acid to slightly alkaline) to numbers; the hardiness zone, risk levels and scores are editorial; several risk, soil and history facts rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Snowpack decline; longer summers.",
-   "outlook2100": "Tree-line migration up-slope.",
+   "outlook2050": "EPA reports that most of Colorado has warmed about 0.5–1 °C in the last century, that April snowpack has fallen 20–60% at most monitoring sites, and that droughts and wildfires are likely to grow more severe. In the station-corrected record the change at Crested Butte so far is small: summer afternoons about 0.3 °C warmer than the 1991–2020 mean. No downscaled projection for the town is used here.",
+   "outlook2100": "EPA expects shrinking snowpack to shorten ski seasons and let subalpine fir and other trees grow higher, shrinking and fragmenting alpine tundra. Near Gothic, earlier snowmelt has already exposed some wildflowers to more June frosts; how far these trends run by 2100 is not known from the sources consulted.",
    "keyShifts": [
     {
-     "variable": "Snowpack",
-     "direction": "down"
+     "variable": "April snowpack",
+     "direction": "down",
+     "note": "Down 20–60% at most Colorado monitoring sites over recent decades (EPA)."
+    },
+    {
+     "variable": "Wildfire risk",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of Colorado wildfires."
+    },
+    {
+     "variable": "Frost damage to early-budding wildflowers",
+     "direction": "up",
+     "note": "At the Gothic field station the share of frosted Helianthella buds rose from about 36% in 1992–1998 to about 74% in 1999–2006 as snow melted earlier."
+    },
+    {
+     "variable": "Tree line",
+     "direction": "up",
+     "note": "EPA expects less snowpack to let subalpine fir grow at higher elevations, squeezing alpine tundra."
     }
    ],
-   "resilienceNote": "Elevation protects temperature but snow industry threatened."
-  }
- },
- "history": {
-  "why": "Crested Butte occupies a higher East River pocket, about 360 m above Gunnison, surrounded by peaks near 3500 m. Elevation makes summers short and winters deep; orographic snow on the west Elk Range feeds the ski hill. Paradoxically, on strong inversion nights the village can sit above Gunnison's colder pool. Monsoon-fed wildflower meadows are a July fact of snowmelt plus summer rain. The climate is subalpine Dfc, not a softer marketing season pasted onto a mining town.",
-  "immersive": "July paintbrush and lupine crowd the Gothic Road while the butte's namesake summit still holds a snow seam. The air is thin enough that afternoon walking is a slower gear, then a thunderstorm erases the sun for twenty minutes and the petals steam. Winter reverses the palette to spruce, powder, and a grid of colored miners' houses. That swing is elevation in a closed high valley. Gunnison, downriver, can be colder at dawn; here the snow is deeper. The flowers are not a festival logo. They are snowpack plus monsoon on subalpine till.",
-  "seasons": {
-   "winter": "Deep and frozen — afternoons hovering around freezing, nights near −20°C and far colder on still mornings, and snow that stacks up all winter until banks bury the miners' cabins to the eaves. Storms rolling in from the west unload on the Elk Mountains; between them the sky turns a thin, brilliant blue. The road over Kebler Pass closes for the season, and the valley becomes a cul-de-sac.",
-   "summer": "Short, cool, and flowering — afternoons near 23°C, nights near 6°C with frost never quite ruled out, and meadows that erupt in lupine, paintbrush and mule's ears through July. Thunderstorms roll over the peaks most monsoon afternoons, so hikers and bikers aim to be off the ridges by early afternoon."
+   "resilienceNote": "In the editor’s reading, altitude keeps summers cool and heat risk very low, but the town’s water, its ski economy and its wildflower seasons all hang on snowpack, the variable most exposed to warming."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Gunnison (≈45 km S, ≈360 m lower)",
-    "note": "Down in the broad basin, Gunnison gets less than half the precipitation and far less snow, warmer summer afternoons — and, on still winter nights, the colder pool."
+    "id": "high-town-holds-the-cold",
+    "title": "A high town that holds the cold",
+    "paragraphs": [
+     "On a still January night the town station at Crested Butte averages about −21 °C in NOAA’s 1991–2020 normals, and Gunnison, about 36 km south and about 370 m lower, averages about the same. Height usually buys colder nights, so the match is the clue that both towns sit where cold air gathers. Air chilled against snowy slopes on clear, calm nights grows dense and slides downhill, filling valley floors before dawn.",
+     "The atlas’s own record supports that reading. When the 1 km Daymet grid was checked against the town station over 35 overlapping years, the station’s nights ran 3–6 °C colder than the grid, so the temperatures here are corrected to the station. Leadville, about 74 km northeast and higher still, has winter nights near −14 °C in the atlas record against about −20 °C here. No local study of the inversion was found, so its depth and frequency are not measured.",
+     "Days behave differently. Sun warms the thin air quickly, and in the station-corrected record summer days and nights differ by about 20 °C on average. July afternoons average about 25 °C, roughly 2 °C cooler than Gunnison’s, and the town station’s record high is only 33 °C, so the heat that worries lower Colorado barely reaches this valley."
+    ]
    },
    {
-    "label": "Aspen (≈30 km N across the Elk Mountains)",
-    "note": "Just over the range as the crow flies — a long hike or a very long drive — with a similar subalpine climate and a far bigger resort economy."
+    "id": "snow-meltwater-coal-creek",
+    "title": "Snow, meltwater and Coal Creek",
+    "paragraphs": [
+     "Crested Butte gets more than twice Gunnison’s precipitation: about 605 mm a year at the town station against about 269 mm at Gunnison in the 1991–2020 normals. Most of the difference falls as snow. The town station’s normal is about 516 cm of snowfall a year against about 115 cm at Gunnison, and Wikipedia, citing the Crested Butte News, records about 1,054 cm in the winter of 1977–78. In the editor’s reading, storms are wrung out as they rise over the surrounding mountains.",
+     "That snow stays. The station counts snow at least 2.5 cm deep on about 164 days a year, and the grid record allows only about 74 frost-free days. When it melts, it runs off quickly: the town names Coal Creek as its main flood risk, especially in spring snowmelt or when debris or ice block a channel, and the Slate River carries some risk too.",
+     "Coal Creek is also the town’s water supply, drawn from two surface intakes in a watershed where wildfire mapping places part of the source water area in the highest hazard rating. That is why the town has drawn up a wildfire plan for its water. Above town, the old Keystone Mine drains into the watershed, and the 2024 agreements that ended mining on Mount Emmons left the mine’s water treatment plant running under continued oversight by the state, the county and the town."
+    ]
+   },
+   {
+    "id": "wildflowers-and-frost",
+    "title": "Wildflowers, frost and a field station",
+    "paragraphs": [
+     "In 1990 the Colorado General Assembly named Crested Butte the Wildflower Capital of Colorado, and a wildflower festival is now part of its summer. The flowering season is squeezed between late snowmelt and early frost: June is the driest month in the grid record, at about 23 mm, and the town station’s average coldest July night is about −0.4 °C, so frost can touch even midsummer meadows.",
+     "About 10 km north, scientists at the Rocky Mountain Biological Laboratory in Gothic keep one of North America’s longest-running records of flowering times, started in 1973 and continued by David Inouye and his collaborators. His 2008 study found that earlier snowmelt was exposing early-budding plants to June frosts: in Helianthella quinquenervis, a sunflower relative, the share of frosted buds rose from about 36% in 1992–1998 to about 74% in 1999–2006. For some of these flowers, warming has raised the risk of frost rather than removed it."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Crested Butte sits at an elevation of 2,720 m on the west side of the Slate River valley, along Coal Creek. Its days follow altitude: summer afternoons near 23 °C, winter afternoons below freezing. Its nights follow the ground. On clear, calm nights cold air drains off the slopes and probably collects on the valley floor; the town station’s January nights average about −21 °C, the same as Gunnison’s 370 m lower, and run 3–6 °C colder than the regional grid. Storms crossing the surrounding mountains leave more than twice Gunnison’s precipitation, much of it as snow that lies on the ground for over five months of the year.",
   "history": [
-   "In the autumn of 1976 a group of Crested Butte locals took their battered old balloon-tyred bicycles over Pearl Pass, a rough 3,800-m mining road, and coasted down the other side into Aspen, partly to prove that they could and partly to tweak the swankier town's nose. Riders from Marin County in California joined them in 1978, and the Pearl Pass Tour became one of the founding rides of mountain biking. For a quarter of a century the town was home to the Mountain Bike Hall of Fame, which opened here in 1988 — an unexpected legacy for a place that had nearly been a ghost town thirty years before.",
-   "The East River valley was Ute summer country until the 1870s, when silver and gold strikes in the Elk Mountains filled the hills with prospectors and the Utes were pushed out of western Colorado. Crested Butte was founded as a supply town for the mining camps, and in 1881 the Denver and Rio Grande arrived to haul away something more durable than silver: high-quality coal for the steel mills in Pueblo. On 24 January 1884 an explosion in the Jokerville Mine killed fifty-nine men, many of them boys. The town survived on coal anyway. Welsh, Italian, Slovenian and Croatian miners built lodges, saloons and the brightly painted wooden houses that line the streets today, and the Big Mine ran from 1894 until it closed in 1952.",
-   "When the mine closed, the railroad tore up its tracks and the town nearly died. Then in 1961 two businessmen, Fred Rice and Dick Eflin, bought a ranch below the mountain and started a ski area. Through the 1970s the town fought off a giant molybdenum mine planned for Mount Emmons, the peak locals call the Red Lady, which overlooks Main Street. The poverty of the 1950s left the Victorian mining town intact, and it became a National Historic District in 1974. In 1990 the state legislature named Crested Butte the Wildflower Capital of Colorado; in 2018 the ski area was sold to Vail Resorts."
+   "The East River valley was a summer home of the Ute people before European Americans arrived. Beaver trappers and surveyors came first, and Captain John Gunnison led an expedition into the area in 1853. Miners, ranchers and farmers followed in the 1870s and forced the Ute out of the Gunnison country. Coal and silver mines opened in the surrounding mountains, the Crested Butte post office opened on 26 May 1879, and the town was incorporated on 15 July 1880.",
+   "Coal outlasted silver. The Denver and Rio Grande built a narrow-gauge branch to the town in 1881 to reach the coal fields, and when silver mining declined and many nearby camps failed, Crested Butte survived as the supply town for the area. The Big Mine, worked by the Colorado Fuel and Iron Company, closed in 1952, ending the coal era; the railway branch was abandoned in the mid-1950s, and the town shrank, from 730 people in 1950 to 289 in 1960. From 1966 its school taught only up to fifth grade.",
+   "Recovery came from the mountain north-northeast of town. Two men, Fred Rice and Dick Eflin, bought the Malensek Ranch there in 1960, the Forest Service approved a permit the following year, and the ski area, in what is now the separate town of Mount Crested Butte, turned the economy toward tourism. The old town was listed as a historic district in 1974, the legislature named it Colorado’s Wildflower Capital in 1990, a high school returned in 1997, and in 2018 Vail Resorts announced it would buy the ski resort."
   ],
   "deepTitle": "Coal, bikes, flowers",
   "deep": [
-   "The Jokerville disaster was one of the worst mining accidents in Colorado's history. Coal dust and methane exploded early in the morning shift, and rescuers spent days bringing out bodies; the dead were buried in the town cemetery, where their graves are still visited. The mine was reopened but never prospered, and the disaster fed the labour organising that made Crested Butte a union town for the rest of its coal years.",
-   "The Big Mine, run by the Colorado Fuel and Iron Company, produced coking coal that fed blast furnaces across the state. At its peak hundreds of men worked underground, and the company dominated the town's life until steelmaking changed and the need for Crested Butte coal disappeared almost overnight. By the mid-1950s many storefronts were empty — which is exactly why so many nineteenth-century buildings were still standing when skiers and artists arrived to save them.",
-   "The Red Lady fight became a model for small-town environmental campaigns in the West. When the mining company AMAX proposed a molybdenum mine on Mount Emmons in the late 1970s, residents organised, lobbied and sued, arguing that the mine would poison the water and destroy the town's character. The company eventually withdrew, and decades later the mineral claims were permanently retired in a deal that protected the mountain.",
-   "Gothic, an abandoned silver camp a few kilometres up the valley, has been home since 1928 to the Rocky Mountain Biological Laboratory, where scientists study wildflowers, marmots and pollinators. Their long records are among the best evidence anywhere of how mountain springs are arriving earlier: snow is melting and flowers are blooming weeks ahead of where they were half a century ago, which has consequences for every hummingbird and bee that depends on them."
+   "On 24 January 1884 an explosion, blamed on methane gas, tore through the Jokerville Mine and killed 59 men; some accounts give 60 or more. At the time it was the worst mining disaster in Colorado’s history, and it is still ranked among the state’s three deadliest. The mine stayed closed for about a year, until a new entrance was dug about 800 m to the west.",
+   "Mount Emmons, called the Red Lady, rises near town, and from the 1970s mining companies tried to take molybdenum from it. In 1977 the town elected W Mitchell mayor, and he led the campaign that stopped AMAX from building a billion-dollar mine; the High Country Citizens’ Alliance formed the same year. The claims changed hands for decades until, in August 2024, the Mount Emmons Mining Company, a Freeport-McMoRan subsidiary, completed a land exchange, a conservation easement and the extinguishment of its mineral rights, which together bar mining on the mountain for good.",
+   "In 1976 a small group of Crested Butte riders on old balloon-tyred bicycles, which they called klunkers, set out over Pearl Pass for Aspen; accounts say they were answering Aspen motorcyclists who had ridden the pass the other way and boasted about it. About 15 started, and only seven reached the base camp below the summit. Riders from Marin County, California, read about the trip and joined in 1978, linking two of the places where mountain biking began. The Mountain Bike Hall of Fame stayed in Crested Butte until it moved to Fairfax, California, in 2014.",
+   "Gothic began as a silver camp. After a blast at the nearby Sylvanite Mine in 1879 threw out strands of wire silver, the camp was incorporated that July and boomed through the 1880s with more than 100 residents. The silver crash of 1893 emptied it, and by 1914 one resident remained. In 1928 the Rocky Mountain Biological Laboratory was founded on the ruins; its study of yellow-bellied marmots, begun in 1962, is among the longest-running studies of individually identified mammals in the world."
   ]
  },
  "hero": {
   "file": "Crested Butte.jpg",
-  "alt": "Crested Butte mountain town in the high Elk Mountains",
+  "alt": "The town of Crested Butte with Mount Crested Butte behind it, photographed on 27 October 2010",
   "focusY": 30
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near −3 °C, nights near −20 °C; coldest night of an average year about −32 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC −2.5, meanLowC −19.8; coldestNightOfAnAverageYearC −32.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 23 °C, nights near 3 °C; July afternoons about 25 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 23.4, meanLowC 3.2; July highC 25",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "April afternoons about 8 °C, nights near −7 °C; about 74 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "April highC 8.3, lowC −7; frostFreeDays 74",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Afternoons about 20 °C in September, 13 °C in October, 5 °C in November",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "September highC 19.5, October 12.7, November 4.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Frost on about 259 nights; no days above 35 °C; 351 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 259.1; daysAbove35C 0; growingDegreeDaysBase10C 351",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Station nights run 3–6 °C colder than the 1 km grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Cold-air pool; town station nights 3–6°C colder than the grid.",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "June is the driest month in the grid record, about 23 mm; summer day–night swing about 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "June precipMm 23.3; summerDayNightSwingC 20.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Gunnison atlas record: January nights near −21 °C, July afternoons near 27 °C, about 285 mm, 88 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "gunnison-co lowC Jan −21.2, July highC 27, precipMm 285.7, frostFreeDays 88",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Leadville atlas record: elevation 3,094 m, winter nights about −14 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "leadville-co authoredM 3094; winter meanLowC −14",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer afternoons about 0.3 °C warmer than the 1991–2020 mean",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.3, janLowDeltaC 0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "GNIS elevation 8,924 ft (2,720 m)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+    "quote": "Elevation[3] | 8,924 ft (2,720 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 1,639 (2020); incorporated 15 July 1880",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+    "quote": "The town population was 1,639 at the 2020 United States census … incorporated on July 15, 1880",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "West side of the Slate River valley along Coal Creek, north-central Gunnison County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+    "quote": "Crested Butte is in north-central Gunnison County on the west side of the valley of the Slate River, along Coal Creek.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "43 km by road to Gunnison on Highway 135",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+    "quote": "Colorado State Highway 135 runs south from Crested Butte 27 miles (43 km) to Gunnison, the county seat.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Station January mean daily minimum −21.4 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+    "quote": "Mean daily minimum °F (°C)| −6.5 (−21.4)",
+    "via": "page"
+   },
+   {
+    "field": "risks.extremeHeat / extremeCold",
+    "claim": "Station record high 33 °C, record low −44 °C; average coldest July night −0.4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+    "quote": "Record high … 91 (33) … Record low … −47 (−44) … Mean minimum … Jul 31.3 (−0.4)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Station precipitation 605 mm, snowfall 516 cm, May snowfall 17 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+    "quote": "Average precipitation … 23.76 (605) … Average snowfall … May 6.7 (17) … 203.0 (516)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Rain on about 10 days in July and 12 in August",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+    "quote": "Average precipitation days (≥ 0.01 in) … Jul 10.4 | Aug 12.0",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Record snowfall 415 in (about 1,054 cm) in 1977–78, citing the Crested Butte News",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+    "quote": "The record snowfall amount was 415 inches in the 1977/1978 winter season.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Snow at least 1 in (2.5 cm) deep on about 164 days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00051959&format=csv",
+    "quote": "ANN-SNWD-AVGNDS-GE001WI 163.6; ANN-SNOW-NORMAL 203.0; ANN-PRCP-NORMAL 23.76",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Wildflower Capital of Colorado named by the General Assembly in 1990",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+    "quote": "The Colorado General Assembly in 1990 designated Crested Butte the Wildflower Capital of Colorado.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Ute summer residence; trappers and surveyors; Gunnison expedition 1853; post office 26 May 1879",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+    "quote": "once used as a summer residence by the Ute people … leading an expedition in 1853 … post office opened on May 26, 1879",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Miners, ranchers and farmers forced the Ute out of the Gunnison area",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "ranchers and farmers were among the others that led to the Ute people becoming forced out of the area",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "School K–5 only from 1966; population 730 in 1950 and 289 in 1960",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+    "quote": "(from 1966 until 1990), the Crested Butte public school only facilitated K-5 students … 1950|730 … 1960|289",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Ski area on the former Malensek Ranch; high school added in 1997",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+    "quote": "constructed on the former Malensek Ranch … in 1997 … addition of a public high school",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Rice and Eflin bought a ranch in 1960; Forest Service permit the following year; Vail Resorts announced purchase in 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort",
+    "quote": "opened in 1960 when two men—Fred Rice and Dick Eflin—purchased a ranch … On June 4, 2018, Vail Resorts announced plans to acquire",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Top elevation 3,707 m; vertical 931 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort",
+    "quote": "Vertical| 3,055 ft (931 m)| Top elevation|12,162 feet (3,707 m)",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "W Mitchell elected 1977 and stopped AMAX’s billion-dollar mine; HCCA formed 1977",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+    "quote": "In 1977, W Mitchell was elected mayor … stopped AMAX … from building a billion-dollar molybdenum mine",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Mountain Bike Hall of Fame moved to Fairfax, California, in 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+    "quote": "The Mountain Bike Hall of Fame was located in Crested Butte before moving in 2014 to Fairfax, California.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Town Nordic Center with ice rink and cross-country trails; Land Trust trails; Wildflower Festival",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+    "quote": "The town of Crested Butte has a Nordic Center which has an ice skating rink as well as cross-country skiing trails.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "35.1% of 1,188 housing units vacant; rental vacancy 6.0%; free bus to the resort; served by the Gunnison airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crested_Butte,_Colorado",
+    "quote": "There were 1,188 housing units, of which 35.1% were vacant … rental vacancy rate was 6.0%",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Gunnison Valley Health: 24-bed critical access hospital owned by the county, clinics in Crested Butte and Mount Crested Butte",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison_Valley_Health",
+    "quote": "It has 24 beds … owned and operated by the County of Gunnison … operates clinics in Crested Butte, Mount Crested Butte",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Gunnison population 6,560 (2020); elevation 2,350 m; county seat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "Elevation[4]|7,710 ft (2,350 m)| … Population … 6,560 … county seat of and the most populous municipality",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Gunnison January mean minimum −21.3 °C, July mean maximum 26.6 °C, precipitation 269 mm, snowfall about 115 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gunnison,_Colorado",
+    "quote": "Mean daily minimum °F (°C)| −6.4 (−21.3) … 79.9 (26.6) … 10.60 (269) … 45.5 (114.91)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Mount Crested Butte: population 941 (2020), incorporated 1973, home of the ski resort",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Crested_Butte,_Colorado",
+    "quote": "Mount Crested Butte is the home of the Crested Butte Mountain Resort. The population was 941 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Gothic: Sylvanite blast 1879, incorporated July 1879, over 100 residents, silver crash 1893, one resident by 1914",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gothic,_Colorado",
+    "quote": "incorporated on July 17, 1879 … had over 100 residents … crashed in 1893 … By 1914, town had one resident.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "RMBL founded 1928; about 180 people in residence in summer; marmot study since 1962; flowering record since 1973",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rocky_Mountain_Biological_Laboratory",
+    "quote": "founded in 1928 … Approximately 180 people are in residence there during the summer field season.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Marmot study second-longest study of individually identified mammals",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rocky_Mountain_Biological_Laboratory",
+    "quote": "“second-longest study of individually identified mammals in the world, after Jane Goodall's chimpanzee study”",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Kebler Pass 3,050 m on County Road 12, mostly gravel, closed in winter, meets Highway 133",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kebler_Pass",
+    "quote": "It is a mostly gravel road and is closed during the winter months.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Aspen population 7,004 (2020), elevation just below 8,000 ft (2,400 m)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Aspen,_Colorado",
+    "quote": "along the Roaring Fork River at an elevation just below 8,000 feet (2,400 m)",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons description names the town; CC0; dated 27 October 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crested_Butte.jpg",
+    "quote": "English: The town of Crested Butte with Mt. Crested Butte behind it. … CC0 1.0 Universal",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "April snowpack down 20–60% at most Colorado sites; droughts more severe",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "The amount of snowpack measured in April has declined by 20 to 60 percent at most monitoring sites in Colorado.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Shrinking snowpack shortens ski seasons and lets subalpine fir grow higher, shrinking alpine tundra",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "enables subalpine fir and other high-altitude trees to grow at higher elevations. The upward movement of the tree line will shrink the extent of alpine tundra",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Most of Colorado warmed 1–2 °F (about 0.5–1 °C) in the last century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "Most of the state has warmed one or two degrees (F) in the last century.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Flooding year-round, especially spring snowmelt or blockage; Coal Creek main risk, some along the Slate River",
+    "verdict": "supported",
+    "sourceUrl": "https://townofcrestedbutte.colorado.gov/floodplain-information",
+    "quote": "identifies Coal Creek as the primary flood risk area, with some risk also along the Slate River",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Town water from two surface intakes in Coal Creek watershed; part of source water area in highest hazard",
+    "verdict": "supported",
+    "sourceUrl": "https://townofcrestedbutte.colorado.gov/wildfire-ready-action-plan",
+    "quote": "the Town obtains its drinking water from two surface water intakes in the Coal Creek Watershed",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "August 2020 Grizzly Creek fire smoke pushed south into Crested Butte by north winds",
+    "verdict": "supported",
+    "sourceUrl": "https://crestedbuttenews.com/2020/08/co-wildfires-bring-smoke-and-its-negative-impacts-to-area/",
+    "quote": "north winds have been pushing the smoke south into Crested Butte",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "2023 Lowline fire smoke outlooks for Gunnison",
+    "verdict": "supported",
+    "sourceUrl": "https://inciweb.wildfire.gov/incident-publication/cogmf-lowline-fire/smoke-outlook-august-6-2023",
+    "quote": "MODERATE air quality Sunday morning in Gunnison",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Gunnison skier killed in an avalanche in the Anthracite Range near Crested Butte, February 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://coloradosun.com/2024/02/11/backcountry-skier-killed-avalanche-crested-butte/",
+    "quote": "A backcountry skier was caught and killed in an avalanche southwest of Crested Butte",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Colorado has more avalanche deaths than any other state",
+    "verdict": "supported",
+    "sourceUrl": "https://avalanche.state.co.us/accidents/statistics-and-reporting",
+    "quote": "328 avalanche deaths in Colorado from 1950-51 through 2025-26, ahead of Alaska at 179",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2]",
+    "claim": "Helianthella buds frosted 36.1% in 1992–1998 vs 73.9% in 1999–2006",
+    "verdict": "supported",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2008/03/080305105157.htm",
+    "quote": "From 1992 to 1998, an average of 36.1 percent of aspen sunflower buds were frosted … 73.9 percent",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Gateview series: very deep, well to somewhat excessively drained; type location 2 miles south of Crested Butte; moderately acid to slightly alkaline",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GATEVIEW.html",
+    "quote": "Reaction: moderately acid to slightly alkaline … two miles south of Crested Butte",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "USDA 2023 zone 4a (2012: 3b); consistent with the grid’s coldest night of −32.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/colorado/crested-butte/climate-data",
+    "quote": "Plant Hardiness Zone - 2012 was listed as Zone 3b",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Cool-season vegetables most successful; direct sow around late May; floating row covers for potatoes and green beans",
+    "verdict": "supported",
+    "sourceUrl": "https://gilpin.extension.colostate.edu/programs/mtn-hort/vegetables-over-7000/",
+    "quote": "green beans, potatoes, and some squash … floating row covers; direct sow around late May",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Jokerville explosion 24 January 1884 killed 59; worst at the time, now third deadliest",
+    "verdict": "supported",
+    "sourceUrl": "https://crestedbuttenews.com/?p=20547",
+    "quote": "At the time, it was the worst mining disaster in Colorado. It is now ranked the state's third deadliest.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Mine closed about a year; new entrance about half a mile west; methane blamed",
+    "verdict": "supported",
+    "sourceUrl": "https://encyclopediastg.exemplifi.io/article/jokerville-mine-explosion",
+    "quote": "shut for about a year, until another entrance was dug roughly a half-mile west",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "CF&I Big Mine closed in 1952, ending the coal era",
+    "verdict": "supported",
+    "sourceUrl": "https://columbian.com/news/2024/feb/10/outdoor-recreation-mecca-crested-butte-colo-got-its-start-in-mining",
+    "quote": "Colorado Fuel and Iron Co. Big Mine closed in 1952, ending Crested Butte's coal mining era",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "D&RG branch built 1881 to tap the coal fields; pulled up 1955",
+    "verdict": "supported",
+    "sourceUrl": "https://drgw.net/info/CrestedButteBranch",
+    "quote": "built in 1881 … to tap the coal mining regions … the route was pulled up in 1955",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Town listed on the National Register on 29 May 1974",
+    "verdict": "supported",
+    "sourceUrl": "https://historypointer.com/nris/resource/74002279",
+    "quote": "Town of Crested Butte was added to the National Register on May 29, 1974",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "1976 Pearl Pass tour answered Aspen motorcyclists; 15 started, seven reached base camp; Marin riders 1978",
+    "verdict": "supported",
+    "sourceUrl": "https://freehub.com/articles/40-pearls-later",
+    "quote": "15 klunker riders started and all but seven dropped out before reaching basecamp",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Land exchange, easement and mineral extinguishment completed August 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://cblandtrust.org/saving-red-lady/",
+    "quote": "land exchange, conservation easement, and mineral extinguishment agreement were completed on August 29, 2024",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Mine’s water treatment plant stays under oversight by state, county and town",
+    "verdict": "supported",
+    "sourceUrl": "https://coloradosun.com/2024/07/12/crested-butte-red-lady-mine-fight-2/",
+    "quote": "Colorado Water Quality Control Division, Gunnison County and Crested Butte will continue to safeguard water at the mine's treatment plant",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Museum on Elk Avenue with a mountain biking exhibit",
+    "verdict": "supported",
+    "sourceUrl": "https://crestedbuttemuseum.com/?p=15873",
+    "quote": "331 Elk Avenue … the museum still has a mountain biking exhibit",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Kebler Pass aspens usually peak late September into early October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uncovercolorado.com/kebler-pass-aspen-grove",
+    "quote": "Kebler Pass usually peaks in late September into early October",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Crested Butte 4.9 km NNE (29°), Gothic 10.0 km N (359°), Gunnison 36.2 km S (171°), Leadville 73.5 km NE (55°), Aspen 38.5 km NNE (20°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gothic,_Colorado",
+    "quote": "Coordinates: 38°57′33″N 106°59′23″W; bearings computed by check-bearings.py and by hand",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "The wooden storefronts of the old town date from the coal years; the last big mine closed in 1952, the town shrank, and in 1974 its core was listed as a historic district.",
+    "now": "The old town hall dates from 1883; the Big Mine, the last large coal mine, closed in 1952, the town shrank, and in 1974 its core was listed as a historic district.",
+    "why": "No source dates the storefronts as a group; Wikipedia captions the Old Town Hall as built 1883, and the 1952 closure is reported for CF&I’s Big Mine."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "a sign of how strongly Crested Butte’s valley holds cold air.",
+    "now": "which fits the reading that Crested Butte’s valley holds cold air.",
+    "why": "The cold-air explanation is an inference; stated as one."
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "was": "Home rule town incorporated on 15 July 1880 as a supply town for the mining camps; its old core is a historic district and its year-round services serve the upper valley.",
+    "now": "Home rule town incorporated on 15 July 1880; it outlasted many nearby camps as the area’s supply town, and its old core is a historic district.",
+    "why": "Wikipedia says the town survived the silver decline because it served as a supply town, not that it was incorporated as one."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "built around Crested Butte Mountain Resort",
+    "now": "home of Crested Butte Mountain Resort",
+    "why": "Wording of the Mount Crested Butte article."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "Owned by Vail Resorts since its 2018 purchase; lifts rise to an elevation of 3,707 m, about 931 m above the base.",
+    "now": "Owned by Vail Resorts, which announced the purchase in June 2018; Wikipedia gives its top elevation as 3,707 m and a vertical of about 931 m.",
+    "why": "Source gives the June 2018 announcement and a top elevation, not a lift top; its base (2,858 m) and vertical figures do not add up, so “above the base” was dropped."
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "in a nineteenth-century building in the old town",
+    "now": "in a historic building on Elk Avenue",
+    "why": "The museum’s own history dates a blacksmith shop on the corner to 1883 but the building’s date is not clear in the sources found."
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "was": "Listed in 1974 and enlarged in 2002 to take in 313 buildings and other structures, mostly from the late 19th and early 20th centuries.",
+    "now": "Listed on the National Register in 1974, with its boundaries redrawn in 2002, it takes in much of the old mining-era town.",
+    "why": "The 2002 action was a boundary increase and decrease; the 313-building figure appears only in one encyclopedia snippet and the period claim had no source."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "the nearest airport is Gunnison–Crested Butte Regional",
+    "now": "the town is served by Gunnison–Crested Butte Regional Airport",
+    "why": "Wikipedia says the town is served by that airport; “nearest” was not stated."
+   },
+   {
+    "field": "experience.texture",
+    "was": "a water supply in a watershed rated at the highest wildfire hazard",
+    "now": "a water supply drawn from a watershed partly mapped at the highest wildfire hazard",
+    "why": "The town’s page rates part of the source water area, not the whole watershed."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "a watershed that wildfire mapping places in the highest hazard category … agreements … meant to keep the Coal Creek water treatment plant secure",
+    "now": "part of the source water area in the highest hazard rating … the mine’s water treatment plant running under continued oversight",
+    "why": "The plant is the Mount Emmons mine’s treatment plant for Keystone Mine drainage, not the town’s water plant; hazard rating covers part of the area."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "incorporated on 15 July 1880 as a supply centre for the camps",
+    "now": "incorporated on 15 July 1880",
+    "why": "Supply-town role is stated separately in the source, not as the reason for incorporation."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "coal was the town’s main industry through the 1880s and 1890s … closed in 1952 as oil and gas replaced coal, the railway branch closed in 1955",
+    "now": "survived as the supply town … closed in 1952, ending the coal era; the railway branch was abandoned in the mid-1950s",
+    "why": "No source for the 1880s–1890s industry claim or the oil-and-gas cause; sources split between 1954 and 1955 for the branch."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "gas and coal dust ignited by a lamp … the deaths helped push Colorado to require mining companies to report fatalities",
+    "now": "an explosion, blamed on methane gas … ranked among the state’s three deadliest",
+    "why": "Sources name methane (fire damp) without a lamp; the reporting-law claim was not found; it now ranks third deadliest."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "gave up its mining rights and more than 240 hectares in Gunnison and Saguache counties",
+    "now": "completed a land exchange, a conservation easement and the extinguishment of its mineral rights",
+    "why": "No source places the land in Saguache County; sources give conflicting acreages (551, 624, 885 acres)."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "After wire silver was found at the nearby Sylvanite Mine in 1879",
+    "now": "After a blast at the nearby Sylvanite Mine in 1879 threw out strands of wire silver",
+    "why": "Wording of the Gothic article."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Gunnison County’s 2025 plan calls the county “highly susceptible” to fire; the whole watershed is in the highest hazard category",
+    "why": "The phrase was not found in any search of the plan; the town’s page puts only part of the source water area in the highest rating."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Fast radishes such as Saxa II; short-season potatoes such as Caribe",
+    "why": "No source found naming these varieties for mountain gardens."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "CSU suggests warm spots such as decks for container tomatoes",
+    "why": "Not found in CSU pages; the Gilpin County page reports failing with tomatoes."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Coal Creek winds through town under about a dozen bridges",
+    "why": "No source found."
+   }
+  ]
  }
 }
