@@ -70,18 +70,18 @@
     22
    ],
    "snowCm": [
-    22,
-    25,
-    35,
-    25,
-    4,
+    28.7,
+    38.1,
+    39.9,
+    37.3,
+    5.1,
     0,
     0,
     0,
-    0,
-    8,
-    22,
-    25
+    2.5,
+    17.8,
+    33.3,
+    33
    ],
    "humidity": [
     54,
@@ -328,7 +328,7 @@
  "experience": {
   "feel": "Dry and changeable. Winter afternoons near 9 °C can turn on a chinook wind, summer afternoons near 30 °C cool to about 14 °C after dark, and the air stays dry for most of the year.",
   "seasons": {
-   "winter": "Afternoons near 9 °C and nights near −5 °C, with snow on the ground on about 55 days a year. The Boulder station averages about 220 cm of snowfall a season, but snow cover is usually shallow, and strong sun and chinook winds clear it fast.",
+   "winter": "Afternoons near 9 °C and nights near −5 °C, with snow on the ground on about 55 days a year. The Boulder station’s 1991–2020 normal is about 236 cm of snowfall a season, but snow cover is usually shallow, and strong sun and chinook winds clear it fast.",
    "spring": "The wettest season, with about 71 mm in April and 77 mm in May. Afternoons climb from about 14 °C in March to 22 °C in May, and nights from about −1 °C to 7 °C.",
    "summer": "Afternoons near 30 °C and nights near 14 °C, a day–night swing of about 16 °C in dry air. About 12 days a year pass 35 °C, and afternoon thunderstorms are frequent.",
    "autumn": "Afternoons ease from about 27 °C in September to 13 °C in November, and nights from 10 °C to −1 °C. September brings about 50 mm of precipitation, more than any summer month."
@@ -525,6 +525,12 @@
     "label": "CSU PlantTalk — Fireblight",
     "kind": "other",
     "url": "https://planttalk.colostate.edu/topics/insects-diseases/1411-fireblight"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Boulder, CO (USC00050848), monthly normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of 1,672 m; snowfall about 236 cm a year; March is the snowiest month, at about 40 cm.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00050848.csv"
    }
   ],
   "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the generated record is grid-only, station validation is pending, and the sheet rates its own confidence low. The grid cell sits at an elevation of 1,631 m against the town’s published 1,606 m. The sheet supports Köppen Cfa, but Boulder lies near the semi-arid (BSk) boundary, and Wikipedia gives both. Snowfall, record temperatures and the Denver comparison are station figures quoted from Wikipedia’s summaries of NOAA records. The milder 6a foothill strip is read from the USDA map; its cause is the editor’s inference. Risk levels are editorial.",
