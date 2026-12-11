@@ -11,22 +11,21 @@
   "lat": 32.7765,
   "lon": -79.9311,
   "elevationM": 3,
-  "reliefContext": "Tidal estuary lowcountry at the meeting of the Ashley and Cooper rivers; Atlantic hurricane coast.",
-  "biome": "Subtropical estuarine / live oak-palmetto",
-  "koppen": "Cfa (humid subtropical)",
+  "reliefContext": "A low peninsula where the Ashley and Cooper rivers meet Charleston Harbor, which runs about 11 km southeast to the Atlantic between Sullivan’s Island and Morris Island; the tidal Wando, Cooper, Stono and Ashley rivers mark a drowned coastline.",
+  "biome": "Coastal salt marsh and tidal creeks around a city shaded by live oaks hung with Spanish moss",
+  "koppen": "Cfa",
   "archetypes": [
    "hurricane-coast",
-   "river-valley-moderation",
-   "humidity-refuge"
+   "river-valley-moderation"
   ],
   "drivers": [
    "sea-breeze",
-   "hurricane-track",
-   "river-moderation"
+   "river-moderation",
+   "hurricane-track"
   ],
-  "summaryShort": "A subtropical estuary city where sea-breeze moderates otherwise oppressive summer humidity — and hurricanes define autumn.",
-  "summaryImmersive": "Charleston sits on a low peninsula where the Ashley and Cooper rivers meet the Atlantic. Summer is long, hot and humid, with afternoons near 30°C and nights that stay near 25°C. A sea breeze usually arrives by early afternoon and keeps the city a few degrees cooler than inland South Carolina. Winter is mild, with afternoons near 16°C and only an occasional frost. About 1280 mm of rain falls in a year, most heavily in July and August. Much of the city is barely above high tide, so some streets flood on the highest tides of the year, and hurricanes are the major risk.",
-  "whyDistinct": "Estuarine geometry with tidal exchange combines with Atlantic sea-breeze to moderate otherwise severe low-country summer heat.",
+  "summaryShort": "Charleston’s old city fills a low peninsula between two tidal rivers, where the harbour keeps winter nights milder than inland and the highest tides already flood low streets.",
+  "summaryImmersive": "Charleston’s old city fills a low peninsula where the Ashley and Cooper rivers meet the harbour, its steeples, piazzas and pastel row houses shaded by live oaks. Summer is long and heavy: afternoons near 30 °C, nights near 25 °C, and thunderstorms that often build where the sea breeze pushes inland. Winter is short and soft, with afternoons near 16 °C, nights near 8 °C and frost on only about seven nights a year. About 1,280 mm of rain falls in a year, nearly half of it from June to September. The water that softens the air is also the hazard. At the harbour gauge the National Weather Service counted 52 tides above the minor flood threshold in 2025, against eight or fewer in every year of the 1970s, and in 1989 Hurricane Hugo came ashore at Sullivan’s Island, at the mouth of the harbour.",
+  "whyDistinct": "Tidal water wraps three sides of the old city: the Ashley River, the Cooper River and the harbour. NOAA’s 1991–2020 normals show what that does. The downtown station averages a January mean minimum of 6.4 °C and about 6 nights a year at or below freezing; Charleston International Airport, about 17 km northwest, averages 3.8 °C and about 22 such nights, and its July afternoons run about 2 °C hotter. On summer afternoons the land heats faster than the sea, and the sea breeze pushes cooler ocean air inland, often lifting the warm, moist air ahead of it into thunderstorms. How much the dense old city adds warmth of its own has not been separated out here.",
   "climate": {
    "tempHighC": [
     14.4,
@@ -103,63 +102,77 @@
    "hardinessZone": "9a"
   },
   "soil": {
-   "texture": "Sandy loam / marsh muck",
+   "texture": "Sandy coastal-plain soils and marsh muck, with much made ground (fill) on the old peninsula",
    "drainage": "moderate",
    "phRange": [
-    5.2,
-    6.2
+    4.5,
+    6
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Clemson’s Home & Garden Information Center gives pH 4.5–6.0 as typical of South Carolina soils, a statewide range rather than a Charleston survey, and advises testing rather than assuming. Some coastal soils are Spodosols, whose organic-rich subsoil lacks most benefits of organic matter. In 1886 buildings on made ground were damaged far more often than those on natural ground."
   },
   "growability": {
    "score": 72,
    "hardinessZone": "9a",
    "growsWell": [
-    "Figs",
-    "Citrus (marginal)",
-    "Southern vegetables",
-    "Azaleas"
+    "Common figs, the only type Clemson recommends in South Carolina",
+    "Satsuma mandarins and kumquats, among the hardiest citrus",
+    "Azaleas and blueberries in acid soil near pH 5.0–5.5",
+    "Warm-season vegetables in soil limed toward pH 6.0–6.5"
    ],
    "tricky": [
-    "Cool-climate crops"
-   ]
+    "Meyer lemons and other less hardy citrus: a Christmas 2022 freeze near −8.6 °C killed every Meyer lemon in Clemson’s trial",
+    "Moving citrus plants: Charleston County is inside the citrus greening quarantine",
+    "Plants rated only for zone 9b or warmer"
+   ],
+   "orchard": "Clemson’s extension recommends only common figs in South Carolina, because the tiny wasp that pollinates other types cannot survive here; plant them in full sun on well-drained ground. Mature satsumas are hardy to about −9 °C and kumquats to about the same, and in-ground citrus on the coast can be covered during cold snaps. Citrus plants may not be taken out of Charleston, Beaufort or Colleton counties because of the citrus greening quarantine.",
+   "homeGarden": "The 2023 USDA map puts the Charleston coast in zone 9a, with zone 8b farther inland. Clemson notes that vegetables and most ornamentals do best at pH 6.0–6.5 while azaleas and blueberries prefer 5.0–5.5, so a soil test before liming is the usual first step. In the editor’s reading, long humid summers, heavy rain and salt-laden storms limit a garden here more than winter cold does."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The city is ringed by marsh and open water; no Charleston-specific wildfire source was used, so this level is the editor’s judgement."
    },
    "flood": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The wettest five-day spell of an average year brings about 161 mm in the station-corrected record; Matthew in October 2016 dropped widespread 150–300 mm, and EPA notes Southeastern heavy-downpour totals rose 27% from 1958."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Rain falls in every month, from about 60 mm in November to 173 mm in August, though the longest dry spell of an average year runs about 25 days."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Only one or two days a year pass 35 °C in the station-corrected record, but about 150 nights stay above 20 °C; EPA expects 30–60 days a year above 35 °C across much of South Carolina within 70 years."
    },
    "extremeCold": {
-    "level": "very-low",
-    "trend": "improving"
+    "level": "low",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −3 °C in the station-corrected record; the city’s record low is −14 °C, on 14 February 1899."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "No recurring wildfire-smoke source was identified for the city; this level is the editor’s judgement."
    },
    "storm": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Hugo came ashore at Sullivan’s Island on 21–22 September 1989 as a Category 4 hurricane, with a downtown gust near 174 km/h; EPA expects hurricane wind speeds and rainfall rates to rise."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Flat, low ground without slopes to fail; the geological hazard here is earthquake shaking and liquefaction, as in 1886."
    },
    "coastal": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "NOAA’s 1901–2024 trend at the harbour gauge is 3.51 mm a year, putting the sea about 0.35 m higher than a century ago; NWS counted 89 tides above minor flood level in 2019, against eight or fewer a year in the 1970s."
    }
   },
   "scores": {
@@ -171,109 +184,649 @@
    "tradeoff": 58
   },
   "relocationFit": [
-   "Southern urbanites"
+   "walkable historic city",
+   "mild winters",
+   "coastal living",
+   "food culture"
   ],
   "travelFit": [
    "history",
-   "food"
+   "food",
+   "architecture",
+   "beaches",
+   "Gullah Geechee heritage"
   ],
-  "whoWouldLove": "Those drawn to gentle Southern coastal culture.",
-  "whoMightNot": "Hurricane- or SLR-averse.",
+  "whoWouldLove": "People who want mild winters, a walkable historic city, Lowcountry seafood and Gullah Geechee food, and harbour, marsh and beaches close at hand all year.",
+  "whoMightNot": "Anyone who wilts in long humid summers, wants low-risk ground to own a house on, or is unwilling to plan for hurricanes, tidal flooding and rising insurance.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 72,
    "accessFriction": 58,
+   "note": "The city counted 150,227 people in 2020 and an estimated 159,423 in 2025. From 1980 to 2010 the peninsula shifted from two-thirds Black to two-thirds white as prices and rents rose, and EPA expects rising seas to push flood-insurance rates up.",
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Charleston",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Charleston, South Carolina (2020 census, 2025 estimate, gentrification)",
+     "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "US EPA — What Climate Change Means for South Carolina (EPA 430-F-16-042, 2016)",
+     "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-sc.pdf"
+    },
+    {
+     "label": "Wikipedia — North Charleston, South Carolina (2020 census)",
+     "url": "https://en.wikipedia.org/wiki/North_Charleston,_South_Carolina"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "columbia-sc",
+    "label": "Columbia, SC",
+    "note": "About 170 km northwest in the Midlands, beyond the sea breeze: its atlas record averages 32.6 °C on June–August afternoons, about 19 days a year above 35 °C, and frost on about 42 nights, against about 7 on the Charleston peninsula."
+   },
+   {
+    "placeId": "savannah-ga",
+    "label": "Savannah, GA",
+    "note": "About 134 km southwest, another old port on a tidal river: its atlas record averages 32.7 °C on June–August afternoons and 5.7 °C on December–February nights, hotter by day and cooler by night than downtown Charleston."
+   },
+   {
+    "label": "Charleston International Airport, North Charleston",
+    "note": "About 17 km northwest, away from the harbour: NOAA’s 1991–2020 normals give a January mean minimum of 3.8 °C and about 22 nights a year at or below freezing, against 6.4 °C and about 6 at the downtown station."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Charleston",
+    "role": "hub",
+    "population": "150,227 (2020)",
+    "note": "Founded as Charles Town in 1670 and moved to the peninsula in 1680; the city now also spans West Ashley, James Island, part of Johns Island and Daniel Island."
+   },
+   {
+    "name": "North Charleston",
+    "role": "town",
+    "population": "114,852 (2020)",
+    "note": "About 17 km northwest; the state’s third-most populous city, home to Charleston International Airport and to the raised submarine H. L. Hunley at the Warren Lasch Conservation Center."
+   },
+   {
+    "name": "Mount Pleasant",
+    "role": "town",
+    "population": "90,801 (2020)",
+    "note": "Across the Cooper River, its centre about 13 km east-northeast; it doubled in population between 1990 and 2000, and Patriots Point, with the carrier USS Yorktown, lies at the foot of the Ravenel Bridge."
+   },
+   {
+    "name": "Sullivan’s Island",
+    "role": "town",
+    "population": "1,891 (2020)",
+    "note": "About 9 km east at the harbour entrance; site of Fort Moultrie and the 1776 battle, and where Hugo came ashore in 1989."
+   },
+   {
+    "name": "Folly Beach",
+    "role": "resort",
+    "population": "2,078 (2020)",
+    "note": "About 15 km south-southwest on Folly Island; known locally as “the Edge of America” and for surf spots such as the Washout."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Take the ferry to Fort Sumter",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Where the Civil War began on 12 April 1861; the fort stands on an island at the harbour entrance and is reached only by Fort Sumter Tours ferries from Liberty Square downtown or from Patriots Point in Mount Pleasant."
+   },
+   {
+    "label": "Visit Fort Moultrie on Sullivan’s Island",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Reached by car; patriots in a palmetto-log fort here defeated the Royal Navy in 1776, and the site spans 171 years of coastal defence to 1947. Fort Sumter cannot be reached from here."
+   },
+   {
+    "label": "Walk past Rainbow Row on East Bay Street",
+    "kind": "urban",
+    "season": "spring",
+    "note": "Thirteen 18th-century houses that formed the commercial centre of the colonial town; they are private homes, not open to the public."
+   },
+   {
+    "label": "Charles Towne Landing State Historic Site",
+    "kind": "historic",
+    "season": "shoulder seasons",
+    "note": "In West Ashley on the original 1670 settlement site, with ongoing archaeology, an exhibit hall and the Animal Forest, a zoo of species native to Carolina in the 1670s."
+   },
+   {
+    "label": "Charles Pinckney National Historic Site",
+    "kind": "historic",
+    "season": "shoulder seasons",
+    "note": "A National Park Service site at Snee Farm in Mount Pleasant that tells of the Constitution’s signer and the Africans he enslaved, with a loop trail about 400 m long under live oaks."
+   },
+   {
+    "label": "Spoleto Festival USA",
+    "kind": "culture",
+    "season": "late spring",
+    "note": "Founded in 1977 by Gian Carlo Menotti: a 17-day arts festival of more than 100 performances in the city’s theatres and churches, with the local Piccolo Spoleto alongside."
+   },
+   {
+    "label": "Surf or fish at Folly Beach",
+    "kind": "water",
+    "season": "summer",
+    "note": "About 15 km south-southwest on Folly Island; Charleston County runs Folly Beach County Park and the Folly Beach Fishing Pier."
+   }
+  ]
  },
  "experience": {
-  "feel": "Charleston feels like a city built by and for the water: on its low peninsula between the Ashley and Cooper rivers, the harbour and the afternoon sea breeze take the edge off long, humid summers, while hurricanes and king tides are the price of the setting.",
+  "feel": "Soft, humid air for most of the year, with tidal water on three sides of the old city: winter nights near 8 °C, summer nights near 25 °C, and a sea breeze on many summer afternoons.",
   "seasons": {
-   "winter": "Mild and bright, with afternoons near 16°C and nights near 8°C. Camellias bloom straight through it, and a hard freeze is unusual.",
-   "spring": "The best of the year. Azaleas and wisteria flower in March and April, afternoons run near 23°C, and the heavy humidity has not yet arrived.",
-   "summer": "Hot, wet and heavy: about 30°C by day, 25°C at night, with thunderstorms on many afternoons. The sea breeze off the harbor is the difference between the peninsula and the inland suburbs.",
-   "autumn": "September is still summer, and the peak of hurricane season. October brings the first dry air, afternoons near 25°C, and the highest tides of the year in the streets."
+   "winter": "Afternoons near 16 °C and nights near 8 °C, with frost on about seven nights a year and the coldest night of an average year near −3 °C. Measurable snow comes about once a decade at the airport on the median, and freezing rain is more common.",
+   "spring": "Afternoons climb from about 19 °C in March to 26 °C in May and nights from 11 °C to 20 °C, with only 80–90 mm of rain a month. Spoleto Festival USA fills the theatres and churches for 17 days in late spring.",
+   "summer": "Afternoons near 30 °C and nights near 25 °C, with about 150 nights a year above 20 °C but only one or two days above 35 °C. June to August brings about 470 mm of rain, much of it in thunderstorms; cooler air and a breeze usually follow the sea breeze inland.",
+   "autumn": "September is still summer, with afternoons near 28 °C and about 150 mm of rain, at the height of the season for landfalling storms. October eases to afternoons near 25 °C, and with September it brings the most tidal flooding at the harbour gauge."
   },
-  "travelerFit": "People come for the old city: its houses, churches, restaurants and harbor forts, plus the barrier-island beaches. March to May and October to November are the comfortable months.",
-  "residentFit": "It suits people who love a walkable historic city with warm water nearby, and who are prepared for humidity, hurricane planning and streets that flood at high tide.",
-  "texture": "Water is the issue. Much of the peninsula is filled marsh barely above the tide, so heavy rain at high tide floods streets many times a year, and a major hurricane surge is the larger risk behind that."
+  "travelerFit": "Visitors come for the old city’s streets and churches, Rainbow Row, the forts at the harbour mouth, Gullah Geechee history and food, and the beaches at Folly Beach and Sullivan’s Island. Spring and October are the gentlest months; August to October carries hurricane risk.",
+  "residentFit": "It suits people who want a walkable historic city with water on every side and mild winters, and who accept long humid summers, flood insurance, a hurricane plan and the chance that a high tide closes a street.",
+  "texture": "The water that softens the nights is the hazard. Tides above the minor flood threshold at the harbour gauge, eight or fewer a year in the 1970s, numbered 89 in 2019, and Hugo’s 1989 surge set the highest tide in that record since 1921. The ground itself is not entirely still: the 1886 earthquake damaged some 2,000 buildings."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Charleston Int'l AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USW00013782 (downtown Charleston, 0.7 km; generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/",
-    "note": "Cross-checks the summer-peaked Lowcountry precipitation regime."
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly: Charleston City (USW00013782) and Charleston Intl AP (USW00013880)",
+    "kind": "noaa",
+    "note": "January mean minimum 6.4 °C downtown and 3.8 °C at the airport; July mean maximum 30.8 °C and 32.9 °C.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00013782,USW00013880&format=csv&dataTypes=MLY-TMIN-NORMAL,MLY-TMAX-NORMAL,MLY-PRCP-NORMAL"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual: freezing nights and precipitation, downtown and airport",
+    "kind": "noaa",
+    "note": "Nights at or below 0 °C: 6.1 downtown, 22.4 at the airport; annual precipitation about 1,124 mm downtown and 1,334 mm at the airport.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00013782,USW00013880&format=csv&includeStationLocation=1&includeStationName=1&dataTypes=ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMIN-AVGNDS-LSTH032"
+   },
+   {
+    "label": "NWS Charleston — Coastal Flood Event Database, Charleston Harbor gauge (1 October 1921 – 30 November 2026)",
+    "kind": "noaa",
+    "note": "Minor flood threshold about 2.1 m above mean lower low water; 89 events in 2019, 52 in 2025.",
+    "url": "https://www.weather.gov/chs/coastalflood"
+   },
+   {
+    "label": "NWS Charleston — Charleston Harbor tide events at or above minor flood stage (CSV)",
+    "kind": "noaa",
+    "note": "Highest tides about 3.8 m above mean lower low water on 22 September 1989, 3.1 m on 11 August 1940 and 3.0 m on 11 September 2017.",
+    "url": "https://www.weather.gov/source/chs/charleston_tide_events.csv"
+   },
+   {
+    "label": "NWS Charleston — SC Lowcountry / GA Coastal Empire tropical cyclone history",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/chs/TChistory"
+   },
+   {
+    "label": "NWS Charleston — local forecast challenges: the sea breeze",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/chs/science"
+   },
+   {
+    "label": "NOAA CO-OPS — U.S. linear relative sea-level trends (Charleston 8665530: 3.51 ± 0.19 mm/yr, 1901–2024)",
+    "kind": "noaa",
+    "note": "Read from search results; the NOAA tides site could not be opened from this session.",
+    "url": "https://tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf"
+   },
+   {
+    "label": "US EPA — What Climate Change Means for South Carolina (EPA 430-F-16-042, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-sc.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, South Carolina",
+    "kind": "usda",
+    "note": "Charleston coast shaded 9a, with 8b inland.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/SC300_HS.png"
+   },
+   {
+    "label": "Wikipedia — Charleston, South Carolina (history, topography, climate, 2020 census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+   },
+   {
+    "label": "Wikipedia — 1886 Charleston earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1886_Charleston_earthquake"
+   },
+   {
+    "label": "NPS — Fort Sumter and Fort Moultrie National Historical Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/fosu/index.htm"
+   },
+   {
+    "label": "NPS — Gullah Geechee Cultural Heritage Corridor",
+    "kind": "other",
+    "url": "https://www.nps.gov/guge/index.htm"
+   },
+   {
+    "label": "Clemson HGIC — Changing the pH of your soil (via search results)",
+    "kind": "academic",
+    "url": "https://hgic.clemson.edu/factsheet/changing-the-ph-of-your-soil/"
+   },
+   {
+    "label": "Clemson HGIC — In-ground citrus production (via search results)",
+    "kind": "academic",
+    "url": "https://hgic.clemson.edu/factsheet/in-ground-citrus-production/"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025 with temperature corrected to GHCN-Daily USW00013782, the downtown station 0.7 km away (35 overlapping years). The downtown-versus-airport contrast comes from NOAA’s 1991–2020 normals for that station and Charleston International Airport. Tidal-flood counts are NWS tallies at the harbour gauge since 1921; the NOAA sea-level trend was read from search results because the NOAA tides site could not be opened. The hardiness zone is read from the 2023 USDA map; the soil pH range is Clemson’s statewide typical range; how much of the downtown warmth is urban rather than maritime is not measured; risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Sea-level rise already pressuring tidal neighborhoods; stronger hurricanes.",
-   "outlook2100": "Major coastal-adaptation challenge.",
+   "outlook2050": "EPA notes that South Carolina’s land is sinking, so the sea is rising faster here than the global average, and that Charleston’s streets are increasingly prone to flooding at high tide. It also expects heavier downpours, after Southeastern heavy-rainstorm totals rose 27% from 1958. No downscaled projection for Charleston is used here.",
+   "outlook2100": "EPA expects the sea along the South Carolina coast to rise about 0.3–1.2 m higher over the next century if warming continues, and much of the state to see about 30–60 days a year above 35 °C within seventy years, against about 15 now; the downtown station-corrected record averages only one or two.",
    "keyShifts": [
     {
      "variable": "Sea level",
-     "direction": "up"
+     "direction": "up",
+     "note": "NOAA’s trend at the harbour gauge is 3.51 mm a year (1901–2024); EPA expects a further rise of about 0.3–1.2 m within a century."
     },
     {
-     "variable": "Hurricane intensity",
-     "direction": "up"
+     "variable": "High-tide flooding",
+     "direction": "up",
+     "note": "NWS counts of tides above the minor flood threshold rose from eight or fewer a year in the 1970s to 89 in 2019."
+    },
+    {
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "EPA: about 30–60 a year across much of South Carolina within 70 years, against about 15 now."
+    },
+    {
+     "variable": "Hurricane wind and rain",
+     "direction": "up",
+     "note": "EPA expects hurricane wind speeds and rainfall rates to increase as the climate warms."
+    },
+    {
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "Southeastern heavy-rainstorm totals rose 27% from 1958, and EPA expects the trend to continue."
     }
    ],
-   "resilienceNote": "Cultural and architectural resilience is high; physical exposure is the vulnerability."
-  }
- },
- "history": {
-  "why": "Charleston occupies the peninsula where the Ashley and Cooper rivers meet a tidal estuary, a few meters above the Atlantic. Afternoon sea breezes slide up that harbor and knock the edge off Lowcountry heat that inland South Carolina still feels. Tidal exchange keeps winter nights milder than the interior. The same geometry exposes the city to storm surge and to humidity that the breeze cannot erase. Estuarine fetch plus a reliable coastal wind is the mechanism; hurricane track is the risk that organizes architecture, insurance, and memory.",
-  "immersive": "Spartina, palmetto, and a harbor breeze arrive together on the Charleston peninsula: salt in the air by mid-morning, thunderheads over the Atlantic by afternoon, live oaks holding the shade. The Ashley and Cooper are tidal rivers, so the city feels the ocean twice a day even when the wind is light. Summer relief is that sea breeze, not dry air. Winters are gentle enough for camellias; the serious season is hurricane autumn, when the same estuary that moderates heat becomes a surge funnel. Gullah Geechee language and food are as native to this water as the dolphin at the harbor mouth. Elevation is almost none; culture is everything built on top of that fact.",
-  "feel": "Charleston feels like a city steeped in heat, history and salt marsh. Its pastel row houses, church steeples and wrought-iron gates crowd a low peninsula between two rivers, shaded by live oaks draped in Spanish moss, and the sulphurous smell of pluff mud drifts in with every tide. The air is soft and humid for much of the year: summers are long, hot and steamy, broken by thunderstorms, winters are short and mild, and spring and autumn are glorious, with gardens in bloom and long evenings on the piazzas.",
-  "seasons": {
-   "winter": "Mild and often damp — afternoons near 17°C, nights near 6°C, and gentle rain more often than cold, though a few frosty nights each winter can still cover the marshes in white. Camellias bloom in the gardens, the oyster roasts begin, and the low winter light turns the pastel houses of Rainbow Row golden. Snow comes perhaps once a decade, and the city stops when it does.",
-   "spring": "The city's showpiece season — afternoons rising from about 21°C in March to 28°C by late May, azaleas, wisteria and jasmine blooming in the walled gardens, and the Spoleto Festival filling the theatres and churches in late spring. The humidity creeps back by May, along with the first afternoon thunderstorms.",
-   "summer": "Hot, heavy and stormy — afternoons near 32°C, nights that barely fall below 24°C, and humidity that makes the air feel like warm soup. Afternoon thunderstorms roll in off the swamps almost daily, briefly flooding the low streets at high tide. The sea breeze is the saving grace near the harbour and on the islands, and people head for the beaches or the shade of live oaks draped in Spanish moss.",
-   "autumn": "Two seasons in one — August and September are the heart of hurricane season, hot and watchful, with storms sometimes spinning up the coast; then October brings Charleston's finest weather, with afternoons near 25°C, lower humidity, clear blue skies and cool nights. By November the marsh grass turns gold and the shrimp boats are bringing in the last of the season's catch."
+   "resilienceNote": "In the editor’s reading, the harbour will keep softening winter nights, but the same water sets the limits. EPA singles out Charleston and the barrier islands as especially vulnerable to storms and sea-level rise, so the city’s future depends on drainage, seawalls and raised buildings more than on its climate."
   },
-  "residentFit": "It suits people who love history, food and the Lowcountry water — boaters, chefs, preservationists and retirees — and who accept hot, humid summers, tidal flooding on downtown streets and a real hurricane plan.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Folly Beach & the sea islands (≈15 km S)",
-    "note": "On the barrier islands the ocean breeze trims summer afternoons by a few degrees and keeps winter nights milder than on the inland marshes."
+    "id": "water-on-three-sides",
+    "title": "Water on three sides",
+    "paragraphs": [
+     "The National Weather Service office in Charleston lists the sea breeze first among its local forecast challenges. The land heats faster than the sea, and cooler ocean air pushes inland behind a boundary that forces warm, moist air upward into showers and thunderstorms. Cooler temperatures, clearing skies and a breeze typically follow it. In the station-corrected record downtown, afternoons in summer average near 30 °C and only one or two days a year pass 35 °C.",
+     "The water works at night too. NOAA’s 1991–2020 normals for the downtown station give a January mean minimum of 6.4 °C and about 6 nights a year at or below freezing; for Charleston International Airport, about 17 km northwest in North Charleston, they give 3.8 °C and about 22 such nights, a July mean maximum of 32.9 °C against 30.8 °C downtown, and more rain, about 1,334 mm a year against 1,124 mm. Wikipedia credits the milder downtown to stronger maritime influence; how much the dense old city adds has not been measured here."
+    ]
    },
    {
-    "label": "Columbia (≈170 km NW)",
-    "note": "Inland in the Midlands, summer afternoons run about 3°C hotter and winter nights are noticeably colder, without the sea breeze to temper either."
+    "id": "counting-high-tides",
+    "title": "Counting the high tides",
+    "paragraphs": [
+     "Since 1 October 1921 the National Weather Service has logged every tide at the Charleston Harbor gauge that reached its minor flood threshold, a level about 2.1 m above mean lower low water. In no year of the 1970s did the count pass eight. It reached 58 in 2015, a record 89 in 2019, then 70 in 2022 and 75 in 2023; 2025 brought 52. Over the whole record October and September have the most such tides.",
+     "Behind the rising count is the sea itself. NOAA’s linear trend at the same gauge is 3.51 mm a year for 1901–2024, which puts the sea there about 0.35 m higher than a century earlier. EPA notes that the land in South Carolina is sinking, so the local rise outpaces the global average, that Charleston’s streets are increasingly prone to flooding at high tide, and that the sea is likely to rise about 0.3–1.2 m higher along the state’s coast over the next century."
+    ]
+   },
+   {
+    "id": "a-long-record-of-storms",
+    "title": "A long record of storms",
+    "paragraphs": [
+     "The Weather Service’s local storm history begins before official records. It calls the Great Hurricane of 13–15 September 1752, which came ashore just south of Charleston near high tide with a surge about 5 m high above mean low water, likely the worst storm ever to hit the city. Of 41 tropical cyclones that made landfall in its forecast area from 1851 through 2018, 17 came ashore in Charleston County, most in August and September.",
+     "Gracie came ashore near Beaufort in September 1959 as a Category 4; its surge at Charleston Harbor was about 2.7 m high, but it arrived near low tide, which the Weather Service says spared the city far worse flooding. Hugo crossed the coast at Sullivan’s Island on 21–22 September 1989 as a Category 4 with sustained winds near 225 km/h. Downtown recorded a gust near 174 km/h, the harbour gauge a tide about 3.8 m above mean lower low water, the highest since 1921, and three-quarters of the homes in the historic district were damaged.",
+     "More recent storms have hurt mostly through water. Matthew came ashore near McClellanville in October 2016 as a Category 1 and dropped widespread 150–300 mm of rain, and the harbour gauge reached about 2.8 m above mean lower low water. Irma’s centre tracked up Florida’s west coast into southwest Georgia in September 2017, yet on 11 September it still pushed the tide at the gauge to about 3.0 m above mean lower low water, the third-highest in the record."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Charleston’s weather is shaped by the water around it. The old city fills the end of a peninsula between the Ashley and Cooper rivers, and the harbour runs about 11 km southeast to the Atlantic. On summer afternoons the land heats faster than the sea, and the sea breeze pushes cooler, damp air inland, often setting off thunderstorms along its edge. On winter nights the surrounding water holds warmth: NOAA’s 1991–2020 normals give the downtown station about 6 freezing nights a year, against about 22 at the airport 17 km inland. The same water brings the hazards, from tides that now top the minor flood threshold dozens of times a year to hurricane surge.",
   "history": [
-   "On the night of 17 February 1864, eight Confederate sailors squeezed into an iron tube barely more than a metre high, cranked its propeller by hand, and crept out of Charleston harbour toward the Union warship Housatonic, part of the fleet blockading the city. The H.L. Hunley rammed a torpedo into the ship's side and sank it, becoming the first submarine in history to sink an enemy warship. Then it vanished. Its fate was a mystery for 131 years until divers found it in 1995 buried in sand off Sullivan's Island; it was raised in 2000, and the remains of its crew were buried in Charleston with full honours. Why the Hunley sank, no one knows for sure.",
-   "The Kiawah and other Cusabo peoples welcomed English settlers to the Ashley River in 1670, and by 1680 Charles Town had moved to the peninsula between the Ashley and Cooper rivers. It grew rich on rice, grown in tidal fields by enslaved Africans whose knowledge of rice farming made the Lowcountry one of the wealthiest places in the colonies. As many as two in five of the enslaved Africans brought into British North America may have arrived through its harbour. The Gullah Geechee culture, with its own language and traditions, grew on the sea islands, and resistance never stopped: in 1739 the Stono Rebellion broke out south of the city, and in 1822 a free Black carpenter named Denmark Vesey was hanged for planning an uprising.",
-   "In April 1861 Confederate guns in Charleston fired on Fort Sumter and started the Civil War. A year later an enslaved pilot named Robert Smalls took over the Confederate steamer Planter while its white officers slept ashore, picked up his family and sailed past the forts to the Union fleet; he later served five terms in Congress. After the war the city was poor, and on 31 August 1886 an earthquake wrecked much of it; the iron bolts used to brace damaged buildings are still visible on many houses. Charleston gave its name to the dance craze of the 1920s, and Porgy and Bess grew from a novel set in its alleys. Hurricane Hugo in 1989 and rising seas have tested it since, and in 2015 a gunman killed nine worshippers at Emanuel AME Church, the congregation Vesey had helped to build."
+   "The Cusabo peoples, among them the Kiawah, and the Ittiwan lived around the harbour before colonists came; the settlers called them “Settlement Indians”. In 1670 English colonists, many of them planters from Barbados and Bermuda, founded Charles Town at Albemarle Point on the west bank of the Ashley River, now Charles Towne Landing. They declared war on the Cusabo in October 1671 and allied with them only in 1679. A second village on Oyster Point, where the Ashley and Cooper rivers meet, replaced the first in 1680: it was easier to defend and had a fine natural harbour, and by 1690 it was the fifth-largest town in North America.",
+   "The land was unsuited to tobacco, so planters turned to rice and paid premiums for enslaved people from Africa’s “Rice Coast” who knew how to grow it; enslaved people from the Caribbean showed Eliza Lucas how to raise indigo in 1747. By 1708 most of the colony’s people were Black Africans, and about 40% of the estimated 400,000 captive Africans brought to North America are thought to have landed at Sullivan’s Island. On that labour Charleston became the wealthiest city in the Thirteen Colonies; in 1770 it had 11,000 inhabitants, half of them enslaved. Resistance never stopped, from the Stono Rebellion of 1739 to the uprising Denmark Vesey planned in 1822.",
+   "The descendants of the rice workers are the Gullah, who created their own language and culture; the Gullah Geechee Cultural Heritage Corridor, created by Congress in 2006, runs from Pender County, North Carolina, to St. Johns County, Florida. Black Methodists founded the church now known as Mother Emanuel, and Vesey’s plot grew among its members. The Civil War began when Confederate batteries fired on Fort Sumter on 12 April 1861. In 1875 Black residents were 57% of the city; from 1980 to 2010 the peninsula shifted from two-thirds Black to two-thirds white. On 17 June 2015 a white supremacist killed nine Black worshippers at Emanuel AME, among them its pastor, state senator Clementa Pinckney."
   ],
-  "deepTitle": "Rice and ruin",
+  "deepTitle": "Harbour stories",
   "deep": [
-   "Rice cultivation in the Lowcountry depended on a sophisticated system of dikes, canals and floodgates that let planters flood and drain their fields with the tide. Many historians believe the knowledge came from the enslaved people themselves, many of whom were taken from the rice-growing regions of West Africa. The work was brutal, the mortality high, and the wealth it produced built the mansions of the planter elite that line Charleston's streets today.",
-   "Robert Smalls's escape on the Planter in May 1862 was one of the most daring acts of the war. Dressed in the captain's straw hat and imitating his stance, Smalls gave the correct signals as he passed Fort Sumter, then raised a white sheet as he approached the Union ships. He went on to pilot the Planter for the Union navy, bought his former owner's house in Beaufort after the war, and fought for the rights of Black Carolinians in Congress.",
-   "The earthquake of 1886, estimated at around magnitude 7, was the most destructive ever recorded in the southeastern United States. It killed about sixty people and damaged nearly every building in the city. Scientists still study the source fault, which is buried deep beneath the coastal plain, and the city's buildings now follow stricter rules to withstand the next one.",
-   "In 1925 the Charleston writer DuBose Heyward published Porgy, a novel about Black life on a courtyard he called Catfish Row, based on a real alley called Cabbage Row. George Gershwin spent the summer of 1934 on Folly Beach, listening to Gullah music in the churches of nearby James Island, and the opera Porgy and Bess opened in New York the next year. Today Charleston is one of America's most visited cities, and the Gullah Geechee Cultural Heritage Corridor works to protect the culture and land of the descendants of the people who built it."
+   "Before dawn on 13 May 1862 Robert Smalls, an enslaved pilot, took the Confederate transport Planter out of Charleston while its three white officers spent the night ashore. Crew members’ families had hidden aboard another steamer and were picked up on the way. Wearing a straw hat like the captain’s and copying his manner, Smalls gave the right whistle signals past the harbour forts, passed Fort Sumter at about 4:30 a.m., and raised a white bed sheet brought by his wife as he reached the Union fleet. He later served in the U.S. House of Representatives.",
+   "On 17 February 1864 the Confederate submarine H. L. Hunley attacked the Union sloop Housatonic on blockade duty in the outer harbour and sank it, the first combat submarine to sink a warship, though it was not fully submerged. Hunley was lost with all eight of its crew; 21 men died in its three sinkings. Found in 1995 and raised in 2000, it is on display at the Warren Lasch Conservation Center in North Charleston, on the Cooper River.",
+   "At about 9:50 p.m. on 31 August 1886 an earthquake now estimated at magnitude 6.9–7.3 struck, with its epicentre about 15 km north-northwest of the old city. It caused about 60 deaths and damaged some 2,000 buildings; brick buildings took 81% of the damage, and those on made ground fared worse than those on natural ground. Sand boils erupted where the ground liquefied. Owners tied cracked walls together with iron “earthquake bolts”, still found in many period houses, and one estimate puts quakes of that size here at every 500–600 years.",
+   "The city’s music travelled. The dances of Gullah dock workers inspired James P. Johnson’s “Charleston” and the dance craze of the 1920s, and the Jenkins Orphanage Band toured the United States and Europe and marched in Theodore Roosevelt’s and William Taft’s inaugural parades. DuBose Heyward’s 1925 novel Porgy, set among Charleston’s Gullah community, became a play in 1927 and then George Gershwin’s Porgy and Bess (1935), partly written at Folly Beach."
   ]
  },
  "hero": {
   "file": "Rainbow Row Charleston July 2024 1.jpg",
-  "alt": "Rainbow Row's pastel houses along Charleston's harbor streets"
- }
+  "alt": "Rainbow Row’s pastel houses on East Bay Street, Charleston, South Carolina, in July 2024"
+ },
+ "draftSources": [
+  {
+   "field": "place.reliefContext",
+   "claim": "Harbor runs about 7 mi (11 km) southeast to the Atlantic between Sullivan’s Island and Morris Island; tidal rivers evidence of a drowned coastline",
+   "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+  },
+  {
+   "field": "place.biome",
+   "claim": "Salt marshes on the South Carolina coast",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-sc.pdf"
+  },
+  {
+   "field": "place.biome",
+   "claim": "Spanish moss draping live oaks (Snee Farm, Mount Pleasant)",
+   "url": "https://www.nps.gov/chpi/index.htm"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Downtown Jan min 43.6 °F (6.4 °C), airport 38.9 °F (3.8 °C); July max 87.5 vs 91.3 °F",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00013782,USW00013880&format=csv&dataTypes=MLY-TMIN-NORMAL,MLY-TMAX-NORMAL,MLY-PRCP-NORMAL"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Nights ≤32 °F: 6.1 downtown, 22.4 airport (1991–2020); airport at 32.8986, −80.0403, about 17 km NW",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00013782,USW00013880&format=csv&includeStationLocation=1&includeStationName=1&dataTypes=ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMIN-AVGNDS-LSTH032"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Sea breeze: cooler ocean air moves inland; boundary forces warm moist air upward into showers and thunderstorms",
+   "url": "https://www.weather.gov/chs/science"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "52 events at or above the 7.0 ft MLLW minor flood threshold in 2025; 1970–1979 annual totals 1–8",
+   "url": "https://www.weather.gov/chs/coastalflood"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Hugo landfall at Sullivan’s Island, SC as a Cat 4, 21–22 Sep 1989",
+   "url": "https://www.weather.gov/chs/TChistory"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Pastel row houses: Rainbow Row on East Bay Street",
+   "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+  },
+  {
+   "field": "place.koppen",
+   "claim": "Charleston has a humid subtropical climate (Köppen Cfa)",
+   "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+  },
+  {
+   "field": "place.climate.hardinessZone",
+   "claim": "Charleston coast shaded zone 9a on the 2023 USDA map",
+   "url": "https://planthardiness.ars.usda.gov/system/files/SC300_HS.png"
+  },
+  {
+   "field": "place.soil.phRange",
+   "claim": "South Carolina soils typically acidic, pH 4.5–6.0, test rather than assume (search result)",
+   "url": "https://hgic.clemson.edu/factsheet/changing-the-ph-of-your-soil/"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Coastal Spodosols with organic-rich subsoil lacking benefits of organic matter (search result)",
+   "url": "https://hgic.clemson.edu/factsheet/changing-the-ph-of-your-soil/"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Buildings on made ground significantly more likely to be damaged in 1886",
+   "url": "https://en.wikipedia.org/wiki/1886_Charleston_earthquake"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Only common figs recommended in SC; pollinating wasp cannot survive SC conditions; full sun, well-drained (search result)",
+   "url": "https://hgic.clemson.edu/factsheet/figs/"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Satsuma hardy to 15 °F (about −9 °C) when mature; kumquats about 15 °F; coastal in-ground citrus can be covered in cold snaps; citrus cannot leave Charleston, Beaufort or Colleton counties (citrus greening quarantine) (search result)",
+   "url": "https://hgic.clemson.edu/factsheet/in-ground-citrus-production/"
+  },
+  {
+   "field": "place.growability.tricky",
+   "claim": "Christmas 2022 event at 16.5 °F (about −8.6 °C) killed all Meyer trees in the experiment (search result)",
+   "url": "https://hgic.clemson.edu/cold-tolerance-in-citrus/"
+  },
+  {
+   "field": "place.growability.homeGarden",
+   "claim": "Vegetables and most ornamentals best at pH 6.0–6.5; azaleas, blueberries 5.0–5.5 (search result)",
+   "url": "https://hgic.clemson.edu/factsheet/changing-the-ph-of-your-soil/"
+  },
+  {
+   "field": "place.risks.flood",
+   "claim": "Matthew Oct 2016: widespread 6 to 12 inches (about 150–300 mm) of rain",
+   "url": "https://www.weather.gov/chs/TChistory"
+  },
+  {
+   "field": "place.risks.flood",
+   "claim": "Heavy rainstorm precipitation in the Southeast up 27% since 1958",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-sc.pdf"
+  },
+  {
+   "field": "place.risks.extremeHeat",
+   "claim": "Above 95 °F (35 °C) about 30–60 days per year in much of SC in 70 years vs about 15 today",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-sc.pdf"
+  },
+  {
+   "field": "place.risks.extremeCold",
+   "claim": "City record low 7 °F (−14 °C) on 14 February 1899",
+   "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+  },
+  {
+   "field": "place.risks.storm",
+   "claim": "Hugo peak gust in downtown Charleston 108 mph (about 174 km/h)",
+   "url": "https://www.weather.gov/chs/TChistory"
+  },
+  {
+   "field": "place.risks.storm",
+   "claim": "Hurricane wind speeds and rainfall rates likely to increase",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-sc.pdf"
+  },
+  {
+   "field": "place.risks.landslide",
+   "claim": "Liquefaction and sand boils in 1886",
+   "url": "https://en.wikipedia.org/wiki/1886_Charleston_earthquake"
+  },
+  {
+   "field": "place.risks.coastal",
+   "claim": "Charleston 8665530 trend 3.51 ± 0.19 mm/yr, 1901–2024, 1.15 ft/century (search result)",
+   "url": "https://tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf"
+  },
+  {
+   "field": "place.risks.coastal",
+   "claim": "89 events in 2019 (top year); 1970s annual totals at most 8",
+   "url": "https://www.weather.gov/chs/coastalflood"
+  },
+  {
+   "field": "place.nearbyContrasts",
+   "claim": "Columbia and Savannah figures from their atlas datasheets; distances computed from corpus coordinates (170 km NW, 134 km SW)",
+   "url": "https://en.wikipedia.org/wiki/Columbia,_South_Carolina"
+  },
+  {
+   "field": "place.nearbyContrasts",
+   "claim": "Airport normals 1991–2020: Jan min 38.9 °F, 22.4 nights ≤32 °F",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00013782,USW00013880&format=csv&includeStationLocation=1&includeStationName=1&dataTypes=ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMIN-AVGNDS-LSTH032"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Charleston 150,227 (2020); founded 1670, moved 1680; city spans West Ashley, James Island, part of Johns Island, Daniel Island",
+   "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "North Charleston 114,852 (2020), third-most populous city in SC",
+   "url": "https://en.wikipedia.org/wiki/North_Charleston,_South_Carolina"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Hunley on display in North Charleston at the Warren Lasch Conservation Center",
+   "url": "https://en.wikipedia.org/wiki/H._L._Hunley_(submarine)"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Hugo’s airport gust measured in North Charleston at the airport",
+   "url": "https://www.weather.gov/chs/TChistory"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Mount Pleasant 90,801 (2020); doubled 1990–2000; Patriots Point with USS Yorktown at foot of the Ravenel Bridge",
+   "url": "https://en.wikipedia.org/wiki/Mount_Pleasant,_South_Carolina"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Sullivan’s Island 1,891 (2020); battle at Fort Sullivan 28 June 1776, renamed Fort Moultrie",
+   "url": "https://en.wikipedia.org/wiki/Sullivan%27s_Island,_South_Carolina"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Folly Beach 2,078 (2020); “the Edge of America”; the Washout surf spot",
+   "url": "https://en.wikipedia.org/wiki/Folly_Beach,_South_Carolina"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Fort Sumter reached only by Fort Sumter Tours ferries from the Fort Sumter Visitor Center (Liberty Square) or Patriots Point; Fort Sumter cannot be reached from Fort Moultrie",
+   "url": "https://www.nps.gov/fosu/planyourvisit/directions.htm"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Fort Moultrie palmetto log fort defeated the Royal Navy in 1776; spans 171 years 1776–1947; Confederacy fired on Fort Sumter 12 April 1861",
+   "url": "https://www.nps.gov/fosu/index.htm"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Rainbow Row: 13 houses along East Bay Street, colonial commercial center, mid-18th century, not open to the public",
+   "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Charles Towne Landing State Historic Site in West Ashley: original settlement site, exhibit hall, archaeology, Animal Forest zoo of 1670s species",
+   "url": "https://en.wikipedia.org/wiki/Charles_Towne_Landing"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Charles Pinckney NHS at Snee Farm; enslaved Africans; .25 mile (about 400 m) loop trail",
+   "url": "https://www.nps.gov/chpi/index.htm"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Spoleto Festival USA founded 1977 by Menotti; 17-day festival, over 100 performances; Piccolo Spoleto at the same time",
+   "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Charleston County operates Folly Beach County Park and Folly Beach Fishing Pier",
+   "url": "https://en.wikipedia.org/wiki/Folly_Beach,_South_Carolina"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "2020 census 150,227; 2025 estimate 159,423; peninsula two-thirds Black to two-thirds white 1980–2010 with rising prices and rents",
+   "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "Rising sea level likely to increase flood insurance rates",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-sc.pdf"
+  },
+  {
+   "field": "experience.seasons.winter",
+   "claim": "Measurable snow median once per decade at the airport; freezing rain more common",
+   "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+  },
+  {
+   "field": "experience.seasons.spring",
+   "claim": "Spoleto Festival USA held annually in late spring, 17 days",
+   "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+  },
+  {
+   "field": "experience.seasons.summer",
+   "claim": "Cooler temperatures, clearing skies and breezy conditions typically follow the sea breeze",
+   "url": "https://www.weather.gov/chs/science"
+  },
+  {
+   "field": "experience.seasons.autumn",
+   "claim": "Most landfalls in August (12) and September (12); tidal flood events by month: October 288, September 259 (1921–2026)",
+   "url": "https://www.weather.gov/chs/coastalflood"
+  },
+  {
+   "field": "experience.texture",
+   "claim": "1886 earthquake damaged 2,000 buildings",
+   "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+  },
+  {
+   "field": "experience.texture",
+   "claim": "Highest tide in the database: 12.52 ft MLLW on 22 Sep 1989",
+   "url": "https://www.weather.gov/source/chs/charleston_tide_events.csv"
+  },
+  {
+   "field": "profile.climateChange",
+   "claim": "Land sinking in SC; sea likely to rise 1–4 ft (0.3–1.2 m) next century; Charleston streets increasingly prone to flooding at high tide; Charleston and barrier islands especially vulnerable",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-sc.pdf"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "1752 Great Hurricane surge ~17 ft MLW (about 5.2 m), likely worst storm; 41 landfalls 1851–2018, 17 in Charleston County",
+   "url": "https://www.weather.gov/chs/TChistory"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "Gracie 1959 Cat 4 near Beaufort, surge ~9 ft (2.7 m) at Charleston Harbor, at low tide; Hugo 140 mph (225 km/h) sustained",
+   "url": "https://www.weather.gov/chs/TChistory"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "Three-quarters of the homes in the historic district damaged by Hugo",
+   "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "Tides 9.29 ft (2.8 m) on 8 Oct 2016 and 9.92 ft (3.0 m) on 11 Sep 2017; 10.23 ft on 11 Aug 1940",
+   "url": "https://www.weather.gov/source/chs/charleston_tide_events.csv"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "Irma moved up the west coast of FL into southwest GA; Matthew landfall near McClellanville as Cat 1",
+   "url": "https://www.weather.gov/chs/TChistory"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "Downtown climate milder than the airport due to more substantial maritime influence",
+   "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+  },
+  {
+   "field": "history.history",
+   "claim": "Cusabo (incl. Kiawah) and Ittiwan; ‘Settlement Indians’; 1670 Albemarle Point; war Oct 1671, alliance 1679; Oyster Point replaced it 1680; fifth largest by 1690",
+   "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+  },
+  {
+   "field": "history.history",
+   "claim": "Rice Coast; Eliza Lucas indigo 1747; majority Black by 1708; 40% of 400,000 landed at Sullivan’s Island; wealthiest city; 1770 11,000 half enslaved; Stono 1739; Vesey 1822",
+   "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+  },
+  {
+   "field": "history.history",
+   "claim": "Corridor designated 12 Oct 2006, runs from Pender County NC to St. Johns County FL",
+   "url": "https://www.nps.gov/guge/index.htm"
+  },
+  {
+   "field": "history.history",
+   "claim": "Mother Emanuel founding; Fort Sumter 12 April 1861; 57% Black in 1875; 1980–2010 shift; 17 June 2015 shooting",
+   "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Smalls: 13 May 1862, officers ashore, families on another steamer, straw hat, signals, Fort Sumter 4:30 a.m., white bed sheet; U.S. House",
+   "url": "https://en.wikipedia.org/wiki/Robert_Smalls"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Hunley: 17 Feb 1864, Housatonic, first combat submarine to sink a warship, eight crew, 21 deaths, found 1995, raised 2000, Warren Lasch Conservation Center",
+   "url": "https://en.wikipedia.org/wiki/H._L._Hunley_(submarine)"
+  },
+  {
+   "field": "history.deep",
+   "claim": "1886: 9:50 p.m., Mw 6.9–7.3, epicentre 32.9 N 80.0 W (about 15 km NNW), 60 deaths, 2,000 buildings, brick 81%, made ground, sand boils, earthquake bolts, 500–600 years",
+   "url": "https://en.wikipedia.org/wiki/1886_Charleston_earthquake"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Charleston dance, Jenkins Orphanage Band, Porgy 1925, play 1927, Porgy and Bess 1935 partly written at Folly Beach",
+   "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+  },
+  {
+   "field": "hero",
+   "claim": "CC0 photo, description ‘Charleston, South Carolina’, category Rainbow Row, Charleston",
+   "url": "https://commons.wikimedia.org/wiki/File:Rainbow_Row_Charleston_July_2024_1.jpg"
+  }
+ ]
 }
