@@ -10,6 +10,7 @@ All notable changes to Terraclima are tracked here.
 - **Corrections that matter for a move:**
   - **Marquette’s snow:** the old text claimed “close to 4 m a year in the city”. The city station’s 1991–2020 normal is about 2.6 m. About twice that falls at the Weather Service office in the hills about 12 km west, and the profile now gives both.
   - **Marquette’s elevation and zone:** elevation is now the published 203 m, and the garden zone is 5b, with warmer 6a patches right on the shore.
+- **Faster profiles:** opening a place’s profile now downloads about 178 KB instead of 270 KB, and on a slow phone the figures appear about half a second sooner. The upgraded places had made some shared profile files heavy, so the places are now split into smaller groups, and a build check stops any group from growing too large again.
 - **Checked a third time:** a separate pass re-verified 36 randomly chosen statements and found 2 wrong, both the same mistake in Marquette. Its freeze dates and cold-day counts came from the older 1981–2010 station normals but were presented as current. They now use 1991–2020: last spring freeze around 8 May, first autumn freeze around 21 October, and about 10 nights a year at or below −18 °C. Two looser phrasings were also fixed. The writing rules now require every station figure to name its period.
 
 ### The older places, upgraded: eighth six (Bozeman, Logan, Moab, Canaan Valley, Redfield, Syracuse)
