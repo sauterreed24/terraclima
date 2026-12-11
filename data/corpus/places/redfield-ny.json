@@ -10,9 +10,9 @@
   "name": "Tug Hill Plateau",
   "lat": 43.545,
   "lon": -75.892,
-  "elevationM": 540,
-  "reliefContext": "Elevated plateau east of Lake Ontario — the landfall for the continent's most extreme lake-effect snow.",
-  "biome": "Northern hardwood-conifer forest",
+  "elevationM": 347,
+  "reliefContext": "Tug Hill is a cuesta of tilted sedimentary rock between Lake Ontario and the Black River valley, rising from an elevation of about 110 m in the west to more than 610 m in the east. The atlas point lies at the Salmon River Reservoir on its western slope, about 6 km west-northwest of Redfield hamlet.",
+  "biome": "Northern hardwood forest, mostly second-growth, closing over the plateau’s core",
   "koppen": "Dfb",
   "archetypes": [
    "lake-effect-snowbelt"
@@ -21,9 +21,9 @@
    "lake-effect",
    "orographic-lift"
   ],
-  "summaryShort": "The snowiest place east of the Rockies — the Tug Hill plateau routinely receives over 6 meters of snow a winter.",
-  "summaryImmersive": "Tug Hill is the textbook lake-effect amplifier. Cold continental air sweeps southeast across 250 km of unfrozen Lake Ontario, picks up moisture and heat from the relatively warm water, then is forced to rise over the plateau's 500 m uplift. The result: among the heaviest snowfalls in North America outside of the Pacific mountain ranges. Redfield and Boylston routinely record 6 m of annual snowfall; single storms of 1.5 m are not unusual. Summers are mild and wet.",
-  "whyDistinct": "Combination of long water fetch (Lake Ontario), cold continental outbreaks, and Tug Hill orographic lift produces prodigious, persistent lake-effect snow.",
+  "summaryShort": "A forested upland east of Lake Ontario where lake-effect snow bands can stall; the Weather Service counted about 358 cm at Redfield in ten days of February 2007.",
+  "summaryImmersive": "In February 2007 the snow off Lake Ontario did not stop for ten days. The bands drifted north and south across Oswego County, and when the Weather Service added up the totals, Redfield had about 358 cm and Parish about 307 cm; buildings collapsed under the weight, and Oswego and Lewis counties were declared disaster areas. Redfield sits on the western slope of Tug Hill, a tilted upland of sedimentary rock that rises from an elevation of about 110 m near the lake to more than 610 m in the east. Cold air crossing the open lake gathers heat and moisture, and the climb onto the hill adds lift. Snowfall on the plateau averages more than 5 m a winter. Summers are green, mild and wet, the core is unbroken second-growth forest, and below the Lighthouse Hill Dam at Altmar the Salmon River fills each autumn with salmon running up from the lake.",
+  "whyDistinct": "Lake-effect snow forms when air much colder than an open lake crosses it: the lowest layer takes up heat and vapour, rises, and drops snow downwind, usually within about 40 km of the shore. Tug Hill stands in that zone east of Lake Ontario, and its ground climbs from about 110 m to more than 610 m; the Weather Service’s Buffalo office describes lake effect and orographic enhancement together giving higher totals on the plateau. In February 2007 Redfield’s storm total was about 1.7 times Oswego’s, on the lakeshore. How much of the snow at Redfield itself is owed to the climb is an inference from terrain: no local study separates the two.",
   "climate": {
    "tempHighC": [
     -3.1,
@@ -111,72 +111,81 @@
    ],
    "annualPrecipMm": 1138,
    "frostFreeDays": 120,
-   "hardinessZone": "4b"
+   "hardinessZone": "5a"
   },
   "soil": {
-   "texture": "Glacial till over shale",
-   "drainage": "moderate",
+   "texture": "Stony glacial till over sandstone, siltstone, shale and limestone; often shallow and wet",
+   "drainage": "poor",
    "phRange": [
-    5.4,
-    6.4
+    4.5,
+    5.5
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Soils in the Salmon River basin formed in glacial till left about 12,000 years ago and are generally stony, acidic and poorly drained; across the Tug Hill core, shallow depth, stoniness, poor drainage, strong acidity or low fertility make almost all soils unsuitable for farming. No published pH range was found: the 4.5–5.5 range is an editor’s estimate from the description ‘strong acidity’."
   },
   "growability": {
    "score": 36,
-   "hardinessZone": "4b",
+   "hardinessZone": "5a",
    "growsWell": [
-    "Cool-tolerant crops",
-    "Maple syrup"
+    "Maple syrup from the hardwood forest, among the products the Tug Hill region’s communities sell",
+    "Hardy, short-season vegetables in raised or drained beds (editor’s reading of about 159 frost-free days at reservoir level)",
+    "Field crops only on the better-drained, more fertile northern and western fringes of the plateau, where the region’s farming now concentrates"
    ],
    "tricky": [
-    "Warm-season crops"
-   ]
+    "Warm-season crops that need a long, hot summer: the grid estimate gives only about 1,200 growing degree days above 10°C",
+    "Anything planted in the core’s wet, stony, strongly acid till without drainage and lime",
+    "Plants not hardy to zone 5a at reservoir level, or to 4b on the higher ground just east, on the 2023 USDA map"
+   ],
+   "orchard": "Orchards are not a feature of the plateau: farming on Tug Hill is concentrated on its outlying northern and western fringes, where soils drain better and are more fertile. In the editor’s reading, hardy apples on a well-drained slope are the realistic fruit, and maple is the tree crop the region sells.",
+   "homeGarden": "The 2023 USDA map puts the atlas point in zone 5a, with 4b on the higher ground just to the east. The grid estimate gives about 159 frost-free days at reservoir level, and higher ground to the east is likely shorter. Raised beds and lime help on wet, acidic till; spring bloom at the Tug Hill Wildlife Management Area typically peaks around 13 May."
   },
   "risks": {
    "wildfire": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "Humid forest with rain or snow in every month, about 100–150 mm a month in the grid estimate; no notable local wildfires were found in the sources read."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Rain on melting snow from 29 December 1984 to 2 January 1985, up to about 175 mm near the headwaters, destroyed bridges near Redfield and Osceola; on 30 September 2010 about 68–165 mm fell within hours and the river nearly topped the Short Bridge in Pulaski. EPA expects heavier downpours and more winter and spring flooding."
    },
    "drought": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "mixed",
+    "note": "Precipitation is spread through the year, about 1,480 mm in the grid estimate, with the longest dry spell about 14 days; EPA expects earlier snowmelt and more evaporation to intensify summer and autumn drought in New York."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid estimate has no days above 35°C and about two nights a year above 20°C; the Tug Hill Wildlife Management Area’s highest reading since 1981 is 32.9°C, in August 2002."
    },
    "extremeCold": {
     "level": "high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −26.5°C in the grid estimate at reservoir level; the PRISM record for the higher Tug Hill Wildlife Management Area has a lowest reading of −36.8°C since 1981, and lake-effect storms bring wind chills and whiteouts."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "There is no recurring local smoke source, but smoke from Quebec’s wildfires pushed the air quality index above 400 in Syracuse in June 2023, with alerts across most of New York."
    },
    "storm": {
-    "level": "high",
-    "trend": "stable"
+    "level": "very-high",
+    "trend": "mixed",
+    "note": "Lake-effect storms are the defining hazard: in February 2007 about 358 cm fell at Redfield in ten days, several buildings collapsed under the snow, and Oswego and Lewis counties were declared disaster areas."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Streams here have cut steep gorges, locally called gulfs, into the bedrock; the gorge walls at Salmon River Falls are fenced off, but no landslide record was found."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland: the Salmon River reaches Lake Ontario at Port Ontario, about 25 km west, and the reservoir’s surface sits at an elevation of about 286 m."
    }
   },
-  "localContrast": [
-   {
-    "radiusKm": 40,
-    "note": "vs. Lake Ontario shoreline: similar cold, 3x less snow."
-   }
-  ],
   "scores": {
    "hiddenGem": 80,
    "microclimateUniqueness": 96,
@@ -187,120 +196,958 @@
   },
   "liveSignals": {
    "costPressure": 32,
-   "accessFriction": 58,
-   "note": "Tug Hill snow records draw die-hards, but Oswego County's remote plateau roads, roof-load winters, and Syracuse-or-Watertown specialty-care distance are the lived-friction story behind the lake-effect superlatives.",
+   "accessFriction": 62,
+   "note": "Redfield is a small, shrinking town of a few hundred people, against 1,324 in 1870. Pulaski, about 19 km west, is a village of 2,186 (2020) near I-81. Lake-effect storms strain buildings and make winter travel hard: in February 2007 the governor declared Oswego and Lewis counties disaster areas. Oswego County had 117,525 people in 2020.",
    "sources": [
     {
-     "label": "NWS Buffalo — lake-effect climatology",
-     "url": "https://www.weather.gov/buf/lakeeffect"
+     "label": "Wikipedia — Redfield, New York (population history, 2007 storm)",
+     "url": "https://en.wikipedia.org/wiki/Redfield,_New_York"
     },
     {
-     "label": "Oswego County — emergency management",
-     "url": "https://www.oswegocounty.com/departments/emergency_management/"
+     "label": "Wikipedia — Pulaski, New York (2020 population, I-81, fishing economy)",
+     "url": "https://en.wikipedia.org/wiki/Pulaski,_New_York"
     },
     {
-     "label": "NYS DOT — Tug Hill winter travel advisories",
-     "url": "https://www.dot.ny.gov/"
+     "label": "NWS Buffalo — February 2007 lake-effect event (disaster declarations, collapsed buildings)",
+     "url": "https://www.weather.gov/buf/HistoryFEB02.html"
+    },
+    {
+     "label": "Wikipedia — Oswego County, New York (2020 census population)",
+     "url": "https://en.wikipedia.org/wiki/Oswego_County,_New_York"
     }
    ]
   },
   "relocationFit": [
    "serious winter people",
-   "snowmobilers"
+   "snowmobilers",
+   "anglers and hunters",
+   "remote, forest-loving households"
   ],
   "travelFit": [
    "snowmobiling",
-   "snow-record chasing"
+   "salmon and steelhead fishing",
+   "waterfalls",
+   "lake-effect snow watching",
+   "summer whitewater"
   ],
-  "whoWouldLove": "Anyone who finds 6 m of annual snow romantic rather than punishing.",
-  "whoMightNot": "Anyone else.",
-  "confidence": "high"
+  "whoWouldLove": "People who want deep, reliable snow for snowmobiling and winter woods, anglers drawn by the salmon and steelhead runs, and anyone content with forest and few neighbours.",
+  "whoMightNot": "Anyone who needs dependable winter driving, shops and hospitals close at hand, or a long gardening season; lake-effect storms can bury the plateau for days and make roads treacherous.",
+  "confidence": "low",
+  "nearbyContrasts": [
+   {
+    "placeId": "syracuse-ny",
+    "label": "Syracuse, NY",
+    "note": "About 59 km south-southwest, on lower ground at an elevation of about 125 m. Lake-effect snow still reaches it, averaging about 294 cm a year, but its atlas record has snow on the ground on about 109 days and about 174 frost-free days, against about 168 and 159 in the grid estimate here."
+   },
+   {
+    "label": "Pulaski, NY (lake plain)",
+    "note": "About 19 km west, on the lake plain about 5 km from Lake Ontario’s shore. NOAA’s 1991–2020 normals for Pulaski give about 1,220 mm of precipitation a year, against about 1,480 mm in the grid estimate here; in the editor’s reading the difference reflects the extra lift inland."
+   },
+   {
+    "label": "Hooker, Town of Montague (plateau top)",
+    "note": "The hamlet lies about 20 km northeast, higher and deeper in the snowbelt. NOAA’s 1991–2020 snowfall normal for the Hooker station, at an elevation of about 450 m, is about 578 cm a year, and Hooker holds New York’s single-season record of about 1,186 cm, set in 1976–77."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Redfield",
+    "role": "hamlet",
+    "note": "On Route 17 north of the Salmon River, about 6 km east-southeast of the atlas point. The Town of Redfield was set off from the Town of Mexico in 1800; its population peaked at 1,324 in 1870."
+   },
+   {
+    "name": "Altmar",
+    "role": "hamlet",
+    "population": "357 (2020)",
+    "note": "Seat of the Town of Albion, about 9.5 km west-southwest; settled in 1813 and once incorporated as the village of Sand Bank. The Salmon River Fish Hatchery lies just north of it."
+   },
+   {
+    "name": "Pulaski",
+    "role": "village",
+    "population": "2,186 (2020)",
+    "note": "On US 11 near I-81, about 19 km west on the lake plain; its commerce revolves around fishing tourism, and it sits on a snowmobile trail system that links across central and northern New York."
+   },
+   {
+    "name": "North Osceola",
+    "role": "hamlet",
+    "note": "A hamlet in the Town of Osceola, Lewis County, on the plateau; the Weather Service’s list for the February 2007 storm gives it about 269 cm."
+   },
+   {
+    "name": "Hooker",
+    "role": "hamlet",
+    "note": "A hamlet in the southwestern part of the Town of Montague, about 20 km northeast; holder of New York’s single-season snowfall record, about 1,186 cm in 1976–77."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Salmon River Falls Unique Area",
+    "kind": "vista",
+    "season": "spring to autumn",
+    "note": "A waterfall about 34 m high, about 4 km west of the atlas point, in an area run by the state Department of Environmental Conservation, with trails to the top and the base. The gorge edges are fenced; at least five people died at the falls between 1994 and 2013."
+   },
+   {
+    "label": "Ice climbing below the falls",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "In winter the ice formations along the gorge edge below Salmon River Falls draw climbers; climbing the face of the falls itself is prohibited."
+   },
+   {
+    "label": "The autumn salmon run",
+    "kind": "water",
+    "season": "autumn",
+    "note": "Chinook and coho salmon run from Lake Ontario up to the Lighthouse Hill Dam at Altmar, peaking from mid-September to early November; state easements give anglers access along about 19 km of shoreline, and steelhead and brown trout that follow stay through winter, with a second peak when they spawn from mid-March to early April."
+   },
+   {
+    "label": "Salmon River Fish Hatchery",
+    "kind": "wildlife",
+    "season": "autumn",
+    "note": "Built in 1980 on Beaverdam Brook near Altmar; it takes Chinook, coho and steelhead broodstock straight from fish running up the river and raises nearly three million young fish a year for New York’s waters."
+   },
+   {
+    "label": "Snowmobiling the Tug Hill trails",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Pulaski sits on an extensive trail system linked across central and northern New York, and the Town of Montague is known for its trails; its winter tourism is helped by the reliable snowfall across Tug Hill."
+   },
+   {
+    "label": "Fishing the Salmon River Reservoir",
+    "kind": "water",
+    "season": "summer",
+    "note": "The reservoir, formed in 1912, holds bass, walleye and trout; there is a concrete launch off Orwell-Redfield Road west of the hamlet and access from County Route 17 in Redfield."
+   },
+   {
+    "label": "Whitewater on the lower Salmon River",
+    "kind": "water",
+    "season": "summer",
+    "note": "Planned summer releases from the Lighthouse Hill Dam, part of the 1996 relicensing agreement, raise the river for rafting and kayaking below Altmar."
+   }
+  ]
  },
  "experience": {
-  "feel": "Tug Hill feels like the snowiest place east of the Rockies — a 540 m plateau where cold air crosses 250 km of open Lake Ontario, picks up moisture, then gets forced upward into bands that routinely bury Redfield under 6 m of snow a winter.",
+  "feel": "Snow sets the measure of the year: by the grid estimate there is snow on the ground on about 168 days, and the summers that follow are mild, green and wet, with about 1,480 mm of precipitation spread across every month.",
   "seasons": {
-   "winter": "The defining season — afternoons near −3°C, nights near −11°C, and lake-effect bands that can drop 1.5 m in a single storm. Roof loads, snowmobile trails, and plow schedules are the rhythm of life.",
-   "spring": "Slow and soggy — snowpack lingers into April, then the plateau greens in a rush as afternoons climb through the low teens.",
-   "summer": "Mild and wet by eastern standards — highs near 24°C, humid afternoons, and a brief window when the snow machine finally stops.",
-   "autumn": "Lake-effect ramps back up — the first heavy bands in November, hardwood color on the plateau, and a crisp return to single-digit afternoons by December."
+   "winter": "By the grid estimate for this part of the plateau, afternoons near 0°C and nights near −9°C, and in an average year the coldest night is about −26.5°C. Lake-effect bands come and go with the wind; the one that kept returning in February 2007 left about 358 cm at Redfield in ten days.",
+   "spring": "Afternoons climb from about 4°C in March to 19°C in May in the grid estimate, and nights from about −6°C to 7°C. On the lake plain at Pulaski winter conditions often last into mid-April, and bloom at the Tug Hill Wildlife Management Area typically peaks around 13 May.",
+   "summer": "Mild and wet: afternoons near 25°C and nights near 14°C in the grid estimate, with about 360 mm of rain over June to August and about two nights a year above 20°C. The Tug Hill Wildlife Management Area’s highest reading since 1981 is 32.9°C, in August 2002.",
+   "autumn": "Afternoons fall from about 21.5°C in September to 7°C in November in the grid estimate, and October is the wettest month at about 150 mm. Fall colour at the Tug Hill Wildlife Management Area usually peaks around 30 September, while the salmon run fills the river below Altmar."
   },
-  "travelerFit": "Visitors come for snowmobiling, snow-record chasing, and one of the continent's most extreme lake-effect snow climates outside the Pacific ranges.",
-  "residentFit": "It rewards serious winter people and snowmobilers who find 6 m of annual snow romantic rather than punishing — and almost no one else.",
-  "texture": "A snow superlative with a volatile future — the main things to weigh are roof-load winters, remote plateau roads, and lake-ice decline shifting snow toward rain-on-snow."
+  "travelerFit": "Visitors come for the autumn salmon and spring steelhead runs below Altmar, for Salmon River Falls, for summer whitewater releases and reservoir fishing, and in winter for snowmobile trails and lake-effect snow at its most intense.",
+  "residentFit": "It suits people who want forest, fishing and a snowmobile-and-hunting-camp winter, and who can live with long plowing seasons, few neighbours and a drive to larger towns for most services.",
+  "texture": "The snow that defines Tug Hill is also its hazard: storm totals of several metres load roofs until buildings collapse and make travel treacherous, and rain on melting snow has flooded the Salmon River, as in the winter of 1984–85. Warmer winters may bring more lake-effect snow before they bring less."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Redfield coop",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Validation status: reviewed exception at low confidence; grid cell at an elevation of 288 m, near the reservoir’s surface, with no representative station. Snow figures from this grid are snow on the ground, not snowfall.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "NWS Buffalo lake-effect research",
-    "kind": "academic"
+    "label": "NWS Buffalo — weather history, February 2007 lake-effect event",
+    "kind": "noaa",
+    "note": "Storm totals off Lake Ontario: Redfield 141 in (about 358 cm), Parish 121 in (about 307 cm), North Osceola and Mexico 106 in (about 269 cm), Oswego 84 in (about 213 cm), Watertown 26 in (about 66 cm); disaster declarations and collapsed buildings.",
+    "url": "https://www.weather.gov/buf/HistoryFEB02.html"
    },
    {
-    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "label": "NWS Buffalo — weather history, 13 February (Tug Hill orographic enhancement)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "note": "Describes lake effect and orographic enhancement giving higher snowfall over the Tug Hill Plateau.",
+    "url": "https://www.weather.gov/buf/HistoryFEB13.html"
+   },
+   {
+    "label": "Wikipedia — Tug Hill (geology, history, soils, PRISM table for the Tug Hill Wildlife Management Area, snowfall records)",
+    "kind": "other",
+    "note": "PRISM 1981–2010 normals for the Tug Hill Wildlife Management Area, at an elevation of 586 m: record low −36.8°C, record high 32.9°C; average snowfall above 200 in (about 5.1 m) a winter.",
+    "url": "https://en.wikipedia.org/wiki/Tug_Hill"
+   },
+   {
+    "label": "Wikipedia — Montague, New York (Hooker 1991–2020 normals; 1997 and 1976–77 records)",
+    "kind": "other",
+    "note": "NOAA snowfall normal for Hooker 227.7 in (about 578 cm); seasonal record 466.9 in (about 1,186 cm) in 1976–77.",
+    "url": "https://en.wikipedia.org/wiki/Montague,_New_York"
+   },
+   {
+    "label": "Wikipedia — Redfield, New York (elevation, population, 2007 storm)",
+    "kind": "other",
+    "note": "Town elevation 347 m (GNIS 0979410); 550 people in 2010.",
+    "url": "https://en.wikipedia.org/wiki/Redfield,_New_York"
+   },
+   {
+    "label": "Wikipedia — Salmon River (New York) (dams, floods, hatchery, fishery, Indigenous and colonial history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Salmon_River_(New_York)"
+   },
+   {
+    "label": "Wikipedia — Salmon River Reservoir (1912 dam, surface elevation, access)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Salmon_River_Reservoir"
+   },
+   {
+    "label": "Wikipedia — Salmon River Falls (unique area, history, ice climbing)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Salmon_River_Falls"
+   },
+   {
+    "label": "Wikipedia — Lake-effect snow (mechanism, fetch, Tug Hill storm totals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake-effect_snow"
+   },
+   {
+    "label": "Wikipedia — Pulaski, New York (NOAA 1991–2020 normals, population)",
+    "kind": "other",
+    "note": "Annual precipitation normal 48.04 in (about 1,220 mm).",
+    "url": "https://en.wikipedia.org/wiki/Pulaski,_New_York"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New York",
+    "kind": "usda",
+    "note": "Editor’s reading at the atlas point: zone 5a (−28.9 to −26.1°C), with 4b (−31.7 to −28.9°C) on higher ground just east.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NY300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for New York (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/production/files/2016-09/documents/climate-change-ny.pdf"
+   },
+   {
+    "label": "Wikipedia — Smoke from the 2023 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Smoke_from_the_2023_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Altmar, New York (2020 population, history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Altmar,_New_York"
+   },
+   {
+    "label": "Wikipedia — Osceola, New York (North Osceola)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Osceola,_New_York"
+   },
+   {
+    "label": "Wikipedia — Oswego County, New York (2020 population)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oswego_County,_New_York"
+   },
+   {
+    "label": "EPA — Climate Change Indicators: Great Lakes Ice Cover (January 2025 snapshot)",
+    "kind": "epa",
+    "url": "https://19january2025snapshot.epa.gov/climate-indicators/climate-change-indicators-great-lakes-ice-cover"
+   },
+   {
+    "label": "NYS DEC — Climate change effects and impacts (lake-effect snow outlook)",
+    "kind": "other",
+    "url": "https://dec.ny.gov/environmental-protection/climate-change/effects-impacts"
+   },
+   {
+    "label": "Tug Hill Commission — What is the Tug Hill Commission?",
+    "kind": "other",
+    "url": "https://tughill.org/about/what-is-the-tug-hill-commission/"
+   },
+   {
+    "label": "NOAA press release, 1 May 1997 — Montague 24-hour snowfall review (archived)",
+    "kind": "noaa",
+    "url": "https://webarchive.library.unt.edu/eot2008/20080916065612/http:/www.publicaffairs.noaa.gov/pr97/may97/noaa97-r215.html"
+   },
+   {
+    "label": "TopoQuest — Hooker, Lewis County (GNIS 972623 coordinates)",
+    "kind": "other",
+    "url": "https://topoquest.com/place-detail.php?id=972623"
+   },
+   {
+    "label": "Wikimedia Commons — North Branch Salmon River, Tug Hill region (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:North_Branch_Salmon_River,_Tug_Hill_region,_NY_(winter).JPG"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Temperature and precipitation figures are a Daymet V4 R1 1 km grid estimate for 1996–2025, not measurements at Redfield: no representative station exists, and the sheet’s validation status is a reviewed exception at low confidence. The grid cell lies at an elevation of 288 m, near the Salmon River Reservoir’s surface (286 m), about 59 m below the town’s published elevation of 347 m and about 252 m below the 540 m plateau height against which the record was validated; much of the plateau to the east is higher and likely colder and snowier. Snowfall comes only from named sources: NOAA normals for Hooker, NWS Buffalo storm totals and published summaries. The hardiness zone (5a, with 4b just east) is the editor’s reading of the 2023 USDA map, the soil pH range is an editor’s estimate, and risk levels are editorial.",
   "climateChange": {
-   "outlook2050": "Lake-effect intensifies near-term (less ice on Ontario); longer-term snow shifts to rain.",
-   "outlook2100": "Decline in persistent snowpack.",
+   "outlook2050": "EPA expects heavy downpours to keep becoming more frequent in New York, with more precipitation in winter and spring and more winter and spring flooding as snow melts earlier. New York’s Department of Environmental Conservation expects lake-effect snow to increase for the next few decades as Lake Ontario freezes less.",
+   "outlook2100": "The Department of Environmental Conservation expects lake-effect snow eventually to decrease with continued warming, and EPA notes that scientists are not certain whether the recent rise will continue. No downscaled projection for the plateau is included here.",
    "keyShifts": [
     {
-     "variable": "Lake ice",
-     "direction": "down"
+     "variable": "Lake Ontario ice cover",
+     "direction": "down",
+     "note": "EPA reports that ice cover on all five Great Lakes has lasted fewer days since 1973, with the duration on Lake Ontario falling by almost a full day a year."
     },
     {
-     "variable": "Snowfall",
-     "direction": "mixed"
+     "variable": "Lake-effect snow",
+     "direction": "mixed",
+     "note": "EPA says lake-effect snow has increased with the longer ice-free season; the state expects more for a few decades, then less."
+    },
+    {
+     "variable": "Heavy precipitation and flooding",
+     "direction": "up",
+     "note": "Precipitation from extremely heavy storms in the Northeast rose 70% from 1958, and EPA expects heavy downpours and winter and spring flooding to increase."
+    },
+    {
+     "variable": "Winter nights",
+     "direction": "up",
+     "note": "In the grid record January nights are 0.3°C milder in 1996–2025 than in 1991–2020, a small shift; EPA reports that most of New York warmed by about 0.6–1.7°C in the last century."
     }
    ],
-   "resilienceNote": "Snow-economy increasingly volatile."
+   "resilienceNote": "In the editor’s reading, the plateau’s height and its place downwind of the lake should keep it the snowiest ground in the region while winters stay cold enough for snow, but the snowpack, the snowmobile economy and the timing of floods all depend on how close winter sits to freezing."
   },
   "deepSections": [
    {
-    "id": "redfield-fetch-lift",
-    "title": "Lake Ontario fetch plus plateau lift",
+    "id": "redfield-lake-and-lift",
+    "title": "Open water, cold air and a tilted upland",
     "paragraphs": [
-     "The Tug Hill machine starts over open water. Cold air crosses Lake Ontario long enough to pick up heat and moisture, then reaches the plateau and is forced upward. That final lift turns lake-effect bands from heavy snow into extreme snow.",
-     "Small wind-direction changes decide who gets buried. A band parked over Redfield can miss Syracuse or Watertown entirely, which is why regional snowfall maps look streaked rather than smooth."
+     "Lake-effect snow begins over open water. When air much colder than the lake moves across it, the lowest layer is warmed and moistened, rises through the colder air above, and drops snow on the downwind shore. A fetch of at least about 100 km is usually needed, and the snow usually falls within about 40 km of the lake. As a lake freezes, or even cools toward freezing, the supply of heat and vapour falls away.",
+     "Tug Hill adds a second push. The upland is a cuesta, sedimentary rock tilted up to the east, rising from an elevation of about 110 m near the lake to more than 610 m. The Weather Service’s Buffalo office has written of lake effect and orographic enhancement giving higher totals on the plateau. The bands are narrow and wander with the wind: in February 2007 they moved north and south off Lake Ontario, as far north as Watertown, for more than a week without breaking up.",
+     "How much of Redfield’s snow is owed to the climb rather than to the lake is not measured locally; it is an inference from terrain and from the regional pattern. The storm totals that were measured point the same way: in February 2007 the Weather Service listed about 358 cm at Redfield, about 213 cm at Oswego on the lakeshore and about 66 cm at Watertown."
     ]
    },
    {
-    "id": "redfield-snow-economy",
-    "title": "A snow economy with a volatile future",
+    "id": "redfield-counting-snow",
+    "title": "Counting the snow: normals, records and disputes",
     "paragraphs": [
-     "Deep snow supports snowmobiling, forestry access rhythms, and a winter identity that few eastern towns can match. It also loads roofs, narrows roads, and makes emergency logistics a climate design problem.",
-     "Near-term warming can intensify lake-effect events while Lake Ontario stays ice-free longer, but the late-century signal points toward more rain-on-snow and shorter continuous snowpack. Tug Hill is likely to keep its heavy snow for now and lose its continuous snowpack later."
+     "The Daymet grid behind this record tracks snow on the ground, not snowfall, so snowfall figures here come from stations and published summaries. NOAA’s 1991–2020 normal for the Hooker station in the Town of Montague, at an elevation of about 450 m, is about 578 cm a year, with about 154 cm in January alone. Published summaries put the plateau’s average above 5 m a winter, and the snowiest area, where the towns of Montague, Osceola, Redfield and Worth meet, above about 760 cm.",
+     "Records here are argued over. Hooker’s 1976–77 season, about 1,186 cm, is New York’s single-season record. On 11–12 January 1997 a volunteer observer in Montague added six valid observations to a 24-hour total of about 196 cm; the Weather Service accepted the observations but ruled that the sum was not a climatological record, because the readings had been taken too often. Redfield’s 358 cm in February 2007 is likewise described as unofficial."
+    ]
+   },
+   {
+    "id": "redfield-salmon-river",
+    "title": "A river dammed for power and stocked for salmon",
+    "paragraphs": [
+     "The Salmon River rises on Tug Hill in the Town of Montague and runs about 71 km to Lake Ontario at Port Ontario. Between 1912 and 1930 two hydroelectric dams were built: the upper one formed the Salmon River Reservoir at the atlas point, and a pipeline about 3 km long carried most of the water past Salmon River Falls, leaving the falls nearly dry for decades. The state took over the falls in 1993, and more water has gone over them since 1996.",
+     "Native Atlantic salmon were gone from the river by 1872 and from Lake Ontario by 1898. Modern stocking began with coho in 1968 and Chinook in 1970, and runs grew large once sea-lamprey control succeeded in 1972. The Salmon River Fish Hatchery near Altmar opened in 1980; the Lighthouse Hill Dam is now the upstream limit for the runs, and natural reproduction of Atlantic salmon was seen again in 2009.",
+     "Water arrives here in sudden excess. Between 29 December 1984 and 2 January 1985, rapid snowmelt and as much as about 175 mm of rain near the headwaters destroyed bridges near Redfield and Osceola. On 30 September 2010 about 68–165 mm fell within hours; the river in Pulaski nearly topped the Short Bridge, with a flow only slightly below the 1984 flood’s."
     ]
    }
   ]
  },
  "history": {
-  "why": "Tug Hill is a cuesta of sedimentary rock rising east of Lake Ontario, a plateau that intercepts northwest flow after a long over-water fetch. Cold air crossing unfrozen Ontario picks up heat and moisture, then is forced upward over several hundred meters of uplift. That orographic kick turns lake-effect bands into some of the heaviest persistent snows east of the Rockies. Redfield sits on the snowy core rather than the milder lake plain. Poor soils and a short growing season follow from the same height and cloudiness that make winter the region’s defining season.",
-  "immersive": "Tug Hill is the textbook lake-effect amplifier. Cold continental air sweeps southeast across 250 km of unfrozen Lake Ontario, picks up moisture and heat from the relatively warm water, then is forced to rise over the plateau's 500 m uplift. The result is among the heaviest snowfalls in North America outside of the Pacific mountain ranges. Redfield and Boylston routinely record 6 m of annual snowfall; single storms of 1.5 m are not unusual. Summers are mild and wet, with a short growing season on thin soils. Hamlets here budget for unplowed roads, snowmobile traffic, and isolation when a band stalls. The plateau is a cuesta first and a community second, and the weather still writes the budget.",
-  "seasons": {
-   "summer": "Mild, green and quietly humid — afternoons near 25°C, nights around 14°C, frequent thunderstorms, and forests so lush it is hard to picture the snowbanks that buried the road signs a few months earlier. Black flies and mosquitoes own June; by July the streams run clear, the Salmon River draws anglers, and the hamlet's only traffic jam is a logging truck."
-  },
+  "why": "Redfield lies on the western slope of Tug Hill, an upland of tilted sedimentary rock east of Lake Ontario. In winter, air much colder than the open lake crosses it, gathers heat and moisture, and drops snow in narrow bands; where those bands meet the rising ground, the Weather Service describes orographic enhancement adding to the totals. The result is a plateau whose snowfall averages more than 5 m a winter and whose storm totals can exceed 3 m. The same height, wet acid till and short season that favour snow drove most farming off the core by 1930, leaving forest, reservoirs and a winter of snowmobiles and hunting camps.",
   "history": [
-   "On 11 and 12 January 1997, a lake-effect snow band parked over the village of Montague, in the heart of the Tug Hill Plateau a few kilometres from Redfield. A local weather observer measured the snowfall six times as it piled up and reported 196 cm of snow in twenty-four hours, which would have been a North American record. A national panel of experts examined the claim and threw it out, not because they doubted the snow had fallen but because the observer had measured it too often, so that the settling of the fresh snow did not count against him. The episode only confirmed what the people of Tug Hill already knew: nowhere east of the Rockies gets snow quite like this.",
-   "The plateau was hunting and fishing ground for the Oneida and Onondaga nations of the Haudenosaunee, who kept their villages on the lakes and rivers below. After the American Revolution the state sold their lands to speculators such as Alexander Macomb and William Constable, whose giant purchase of 1791 covered most of northern New York, and settlers began trickling up onto the hill. Redfield, named after one of its first settlers, was organised as a town in 1800. Farmers cleared the forest, cut timber, and raised dairy cattle and sheep, and the population of the surrounding region peaked around 1870. Some say the name Tug Hill comes from the long tug it took a team of horses to haul a wagon up the slope.",
-   "The farms never had much of a chance. Thin soils, short summers and the snow drove most families off the high plateau by 1930, and the state bought many of their abandoned fields to plant as state forests. In 1913 a dam on the Salmon River flooded some of Redfield's best farmland to create a reservoir. Today the hill is one of the largest unbroken forests in New York outside the Adirondacks, and Redfield's winter economy runs on the snow itself — snowmobile trails, hunting camps, and a stream of visitors coming to see what it looks like when a lake-effect band unloads. In February 2007 an unofficial 358 cm fell on Redfield in ten days."
+   "Before European colonization the Tug Hill country was held by the Iroquois Confederacy, chiefly the Onondaga and Oneida nations, who used it as seasonal hunting and fishing ground while their permanent settlements lay mainly to the south and west. At the falls of the Salmon River, Onondaga, Oneida and Cayuga fishers took Atlantic salmon that could climb no further; one Iroquois name recorded for the river means ‘where swim the sweet fish’. These lands were seized from the Iroquois after the American Revolution.",
+   "The speculator William Constable bought a vast tract in and around the region and resold it to New Englanders and newly arrived immigrants. The Town of Redfield was set off from the Town of Mexico in 1800. Cheap land, timber and farmland drew settlers from 1820 to 1880, and dairying and timber industries flourished; Redfield’s population peaked at 1,324 in 1870, and the wider region’s reached about 80,000 around the same time.",
+   "Rugged ground, poor soils and hard winters undid the farms: by 1930 most of the region’s agriculture and industry had retreated to the more fertile valleys on its northwestern edge, and forest closed over the abandoned clearings. Redfield’s population fell to 386 by 1970 before recovering a little. In 1972 the state created the Tug Hill Commission, a non-regulatory state agency that gives the region’s local governments technical help."
   ],
-  "deepTitle": "The snow machine",
+  "deepTitle": "Snow, salmon, forest",
   "deep": [
-   "Lake-effect snow happens when frigid air sweeps across Lake Ontario's unfrozen water, soaking up heat and moisture over some 250 km of open lake. When that air reaches the shore and is forced up the slope of Tug Hill, it cools and dumps its load in narrow bands that can drop several centimetres an hour while places a few kilometres away see sunshine. The snowiest parts of the plateau average somewhere around 5 to 6 m of snow a year, and in the great winter of 1976–77 the hamlet of Hooker measured nearly 12 m of snow.",
-   "Living with that much snow is a craft. Roofs are built steep and strong, plough crews work around the clock during storms, and residents keep their cars stocked with shovels and sand. Schools close rarely; roads close more often, especially Route 177 across the top of the plateau, when whiteouts make driving impossible. The snow's depth turns ordinary houses into snow caves and mailboxes into buried treasure.",
-   "The Salmon River below Redfield is famous among anglers for its runs of Chinook and coho salmon and steelhead, which come up from Lake Ontario every autumn. The salmon are not native: they were stocked by the state from the 1960s to replace the Atlantic salmon that had disappeared from the lake in the nineteenth century, and the river's hatchery at Altmar keeps the fishery going. On peak days the riverbanks near Pulaski are lined with anglers shoulder to shoulder.",
-   "The Tug Hill Commission, created by the state in 1972, helps the plateau's small towns plan together rather than see the hill carved into scattered lots or locked up as a park. Much of the land remains working forest, managed for timber and open to hunters and snowmobilers. The future hangs partly on the lake: as Lake Ontario freezes less often in a warming climate, the lake-effect machine may run even longer into the winter, bringing more snow to Tug Hill before it brings less."
+   "Early French maps called the Salmon River La Famine, after the hunger of colonists who passed through in 1656, and an account of 1688 described it as the place where most of the Iroquois set out ‘upon the trail of the beaver’ into the Lesser Wilderness, the old name for Tug Hill. Jesuit records from 1657 note Iroquois fishers taking salmon in great numbers and drying or smoking them for winter.",
+   "The plateau’s farm era was tied to transport. Railroads and the Black River Canal, completed in 1851, carried food and timber out of the region, often to New York City. When the farms failed, planted and natural forest hid almost every trace of them, and the core became an unbroken, mostly second-growth northern hardwood forest, with few roads and fewer villages.",
+   "Salmon River Falls has had several lives. A tourist lodge and dance hall called the Cataract House operated near the falls from 1860 to 1888; after the hydroelectric works of 1912–1930 diverted the water, the site was known by the 1960s for graffiti, cliff diving and unregulated camping. New York took ownership in 1993 and added parking, wheelchair-accessible trails and interpretive kiosks.",
+   "February 2007 showed what the snow can do to the plateau’s communities. For about ten days lake-effect bands wandered between Oswego and Watertown without breaking up; the governor declared Oswego and Lewis counties disaster areas, President Bush declared a federal snow emergency, and several buildings collapsed under the weight."
   ]
  },
  "hero": {
   "file": "North Branch Salmon River, Tug Hill region, NY (winter).JPG",
-  "alt": "Winter river ice on Tug Hill, the lake-effect snow engine of upstate New York"
+  "alt": "The North Branch of the Salmon River in winter, seen from the Harvester Mill Road bridge north of Redfield in the Tug Hill region, January 2009"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Town of Redfield published elevation 347 m (GNIS 0979410)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Redfield,_New_York",
+    "quote": "Elevation 1,138 ft (347 m) … GNIS feature ID 0979410",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb: warmest month mean about 20.3 °C (<22), coldest about −6.6 °C, five months with means ≥10 °C, precipitation every month",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul high 25.9 low 14.7; Jan high −2 low −11.2; May–Sep means above 10 °C; driest month 101.9 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Tug Hill classified Dfb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tug_Hill",
+    "quote": "According to the Köppen climate classification system, the Tug Hill Plateau has a Warm-summer, Humid continental climate (Dfb).",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Tug Hill is a cuesta rising from about 110 m in the west to more than 610 m in the east; separated from the Adirondacks by the Black River Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tug_Hill",
+    "quote": "it is not a plateau, but rather a cuesta … rising from about 350 feet (110 m) on the west to over 2,000 feet (610 m) in the east.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Atlas point at the Salmon River Reservoir, about 6 km west-northwest of Redfield hamlet",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Redfield,_New_York",
+    "quote": "Coordinates: 43.53306; -75.82167 (hamlet); atlas point 43.545, −75.892: 5.8 km at 283°",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Core is unbroken, generally second-growth northern hardwood forest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tug_Hill",
+    "quote": "The core Tug Hill region encompasses 150,000 acres (610 km2) of unbroken, generally second-growth, northern hardwood forest",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "About 358 cm at Redfield in ten days of February 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/buf/HistoryFEB02.html",
+    "quote": "Snowfall totals off Lake Ontario: Redfield 141 inches; Parish 121 inches; North Osceola and Mexico 106 inches; Oswego 84 inches; and Watertown 26 inches.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Disaster areas declared for Oswego and Lewis counties; buildings collapsed; federal snow emergency",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/buf/HistoryFEB02.html",
+    "quote": "The Governor of New York declared Oswego and Lewis counties Disaster Areas. President Bush declared a Federal Snow Emergency … several reports of collapsed buildings.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Tug Hill snowfall averages more than 5 m a winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tug_Hill",
+    "quote": "snowfall totals for the Tug Hill region average more than 200 inches (16.7 ft; 5.1 m) per winter.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Lake effect and orographic enhancement give higher totals on the plateau",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/buf/HistoryFEB13.html",
+    "quote": "Lake effect and orographic enhancement resulted in higher snowfall amounts over the Tug Hill Plateau.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Lake-effect mechanism; fetch of at least about 100 km; snow usually within about 40 km of the lake; freezing reduces it",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake-effect_snow",
+    "quote": "typically, a fetch of at least 100 km (60 mi) is required … usually within 40 km (25 mi) of the lake",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Snowiest area where Montague, Osceola, Redfield and Worth meet averages above 760 cm; Syracuse averages 294 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake-effect_snow",
+    "quote": "near the junction of the towns of Montague, Osceola, Redfield, and Worth, average over 300 inches (760 cm) … averages 115.6 inches (294 cm)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Hooker station 1991–2020 snowfall normal 578 cm, January 154 cm, station at 450 m; single-season state record 1,186 cm in 1976–77",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Montague,_New_York",
+    "quote": "Elevation: 1,478 ft (450 m) (1991–2020 normals) … 60.6 (154) … 227.7 (578.1); Hooker holds the state record … 466.9 inches (11.86m)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Montague 11–12 January 1997: six valid operational observations summed to 77 in (about 196 cm), not accepted as a climatological record",
+    "verdict": "supported",
+    "sourceUrl": "https://webarchive.library.unt.edu/eot2008/20080916065612/http:/www.publicaffairs.noaa.gov/pr97/may97/noaa97-r215.html",
+    "quote": "the volunteer observer took six valid operational observations within a 24-hour period, which when added together totaled 77 inches",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Redfield’s 2007 total described as unofficial",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Redfield,_New_York",
+    "quote": "Redfield had an unofficial total of 141 inches (360 cm) of snow over 10 days in early February 2007",
+    "via": "page"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Salmon River region soils from glacial till about 12,000 years ago; stony, acidic, poorly drained; bedrock limestone, shale, siltstone, sandstone; gorges called gulfs",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salmon_River_(New_York)",
+    "quote": "Soils in the Salmon River region are generally stony, acidic, and poorly drained.",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Core soils unsuitable for farming: shallow depth, stoniness, poor drainage, strong acidity, low fertility; farming on northern and western fringes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tug_Hill",
+    "quote": "shallow depth, stoniness, rough topography, poor or excessive drainage, strong acidity and/or low fertility",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA map: atlas point and Redfield hamlet in the 5a shade, 4b just east (editor’s reading of the state map)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NY300_HS.png",
+    "quote": "Legend 5a −28.9 to −26.1 °C; map colour at 43.545, −75.892 matches 5a; 4b band begins a few km east",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Coldest night of an average year −26.5 °C, inside the 5a band",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC −26.5 (grid estimate at 288 m)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Spring bloom peaks around 13 May and fall colour around 30 September at the Tug Hill WMA; maple syrup products",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tug_Hill",
+    "quote": "The spring bloom typically peaks around May 13 and fall color usually peaks around September 30.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability",
+    "claim": "Frost-free days about 159; growing degree days about 1,200 above 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 159; growingDegreeDaysBase10C 1203",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 0 °C, nights near −9 °C, coldest night about −26.5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC −0.4, meanLowC −9.4; coldestNightOfAnAverageYearC −26.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Afternoons 4 °C in March to 19 °C in May; nights −6 °C to 7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Mar high 4.4, May high 19; Mar low −6, May low 6.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 25 °C, nights near 14 °C, about 360 mm, about two nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 24.8, meanLowC 13.5, precipMm 362.4; nightsAbove20C 1.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Afternoons 21.5 °C in September to 7 °C in November; October wettest at about 150 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep high 21.5, Nov high 7.3; Oct precip 151.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "Snow on the ground on about 168 days; about 1,480 mm of precipitation",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "snowpackDays 167.5; annual precipMm 1480.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Tug Hill WMA highest since 1981 32.9 °C on 14 August 2002; lowest −36.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tug_Hill",
+    "quote": "the highest air temperature at the Tug Hill Wildlife Management Area was 91.3 °F (32.9 °C) on 08/14/2002 … coldest … −34.3 °F (−36.8 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "1984–85 flood, up to about 175 mm near headwaters, bridges destroyed near Redfield and Osceola; 2010 flood 68–165 mm, Short Bridge nearly overtopped",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salmon_River_(New_York)",
+    "quote": "as much as 6.90 inches [17.5 cm] near the Salmon River's headwaters … destroying bridges near Redfield and Osceola",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "EPA expects heavier downpours and more winter and spring flooding; drought in summer and fall",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/production/files/2016-09/documents/climate-change-ny.pdf",
+    "quote": "changing the climate is likely to intensify flooding during winter and spring, and drought during summer and fall.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Extremely heavy storm precipitation in the Northeast up 70% since 1958; NY warmed 1–3 °F (about 0.6–1.7 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/production/files/2016-09/documents/climate-change-ny.pdf",
+    "quote": "precipitation from extremely heavy storms has increased 70 percent since 1958",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Lake-effect snow has increased with the longer ice-free season; scientists not certain it will continue",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/production/files/2016-09/documents/climate-change-ny.pdf",
+    "quote": "the amount of lake effect snow has increased with the longer ice-free season on the Great Lakes. Although scientists are not certain whether this trend will continue",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "DEC: lake-effect snow to increase for a few decades, then decrease with continued warming",
+    "verdict": "supported",
+    "sourceUrl": "https://dec.ny.gov/environmental-protection/climate-change/effects-impacts",
+    "quote": "Lake effect snow will increase snowfall amounts in the next few decades … will eventually decrease with continued global warming",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Lake Ontario ice duration falling almost a full day a year since 1973",
+    "verdict": "supported",
+    "sourceUrl": "https://19january2025snapshot.epa.gov/climate-indicators/climate-change-indicators-great-lakes-ice-cover",
+    "quote": "from about one-fifth of a day per year in Lake Huron to almost a full day per year in Lake Ontario and Lake Superior",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Quebec smoke triggered alerts for most of New York; AQI above 400 in Syracuse in June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Smoke_from_the_2023_Canadian_wildfires",
+    "quote": "triggered air quality alerts for most of New York … The air quality index surpassed 400 in New York City; Syracuse, New York",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Salmon River mouth at Port Ontario about 25 km west; reservoir surface at 286 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salmon_River_Reservoir",
+    "quote": "Surface elevation 938 ft (286 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Pulaski 2,186 (2020), on US 11 near I-81; Lake Ontario shore three miles west; winter often mid-November to mid-April",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pulaski,_New_York",
+    "quote": "The population was 2,186 at the 2020 census. … The village is located on US 11 and is close to I-81.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Oswego County 117,525 in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oswego_County,_New_York",
+    "quote": "As of the 2020 United States census, the population was 117,525.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Redfield population 1,324 in 1870; 386 in 1970; town set off from Mexico in 1800",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Redfield,_New_York",
+    "quote": "The Town of Redfield was incorporated from part of the Town of Mexico in 1800.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Pulaski NOAA 1991–2020 annual precipitation 1,220 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pulaski,_New_York",
+    "quote": "Average precipitation inches (mm) … 48.04 (1,220)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Syracuse 59 km SSW at 125 m; snow on the ground about 109 days and 174 frost-free days in its atlas record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "syracuse-ny: snowpackDays 108.7, frostFreeDays 174; 59.0 km at 200°",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Hooker hamlet at 43.693, −75.744: about 20 km northeast of the atlas point",
+    "verdict": "supported",
+    "sourceUrl": "https://topoquest.com/place-detail.php?id=972623",
+    "quote": "N43.69257° W75.74380° (NAD83) … elevation of 1765 ft",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Altmar 357 (2020), seat of Albion, settled 1813, incorporated 1876 as Sand Bank; 9.5 km WSW",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Altmar,_New_York",
+    "quote": "The community was first settled in 1813 by Peter Henderson. The village was incorporated in 1876 as “Sand Bank.”",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "North Osceola is a hamlet in the Town of Osceola, Lewis County; 106 in (about 269 cm) in February 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Osceola,_New_York",
+    "quote": "North Osceola – A hamlet in the west-central part of the town.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Hooker is a hamlet in the southwestern part of Montague; Montague known for snowmobile trails",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Montague,_New_York",
+    "quote": "Hooker – A hamlet in the southwestern part of the town.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Salmon River Falls 34 m, DEC unique area, trails to base and top, gorge edges fenced, at least five deaths 1994–2013, ice climbing below, face prohibited",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salmon_River_Falls",
+    "quote": "the falls were the location of at least five deaths between 1994 and 2013",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Falls about 4 km west of the atlas point",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salmon_River_Falls",
+    "quote": "Coordinates 43.5478478; -75.9407509; 3.9 km at 275° from atlas point",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Fall runs peak mid-September to early November; easements on about 19 km of shoreline; hatchery built 1980 on Beaverdam Brook, nearly three million fish a year; 1996 relicensing summer releases",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salmon_River_(New_York)",
+    "quote": "Fishing activity is greatest during the fall salmon runs, which peak between mid September and early November.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Reservoir from a 1912 dam; bass, walleye, trout; concrete ramp off Orwell-Redfield Road; access from County Route 17 in Redfield",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salmon_River_Reservoir",
+    "quote": "Access is permitted by a concrete ramp off Orwell-Redfield Road, five miles (8.0 km) west of Redfield, and from County Route 17",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Pulaski on an extensive snowmobile trail system linked across central and northern New York",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pulaski,_New_York",
+    "quote": "Pulaski is also located on an extensive snowmobile trail system which connects to other trail systems throughout central and northern New York.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Salmon River rises in Montague, runs 71 km to Port Ontario; dams 1912–1930; 3 km pipeline; salmon gone by 1872/1898; coho 1968, Chinook 1970; lamprey control 1972; Atlantic reproduction 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salmon_River_(New_York)",
+    "quote": "it flows 44 miles (71 km) westward through two hydroelectric dams and over the 110-foot (34 m) Salmon River Falls",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "State ownership of the falls 1993; more water released from 1996; Cataract House 1860–1888",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salmon_River_Falls",
+    "quote": "Ownership of the falls was transferred to New York State in 1993, and additional water was allowed to be released over the falls starting in 1996.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Iroquois Confederacy, Onondaga and Oneida; seasonal hunting and fishing grounds; Constable purchase; settlement 1820–1880; peak about 80,000 around 1870; by 1930 farming on northwestern edge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tug_Hill",
+    "quote": "around 1870, the region's population peaked at 80,000.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Onondaga, Oneida and Cayuga fished the falls for salmon blocked upstream",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salmon_River_Falls",
+    "quote": "utilized by the Onondaga, Oneida, and Cayuga tribes of the Iroquois Confederacy as seasonal fishing grounds",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Tug Hill Commission created in 1972 as a non-regulatory state agency giving local governments technical help",
+    "verdict": "supported",
+    "sourceUrl": "https://tughill.org/about/what-is-the-tug-hill-commission/",
+    "quote": "a non-regulatory state agency that provides technical assistance to the region's local governments",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep",
+    "claim": "La Famine (1656); 1688 ‘trail of the beaver’ into the Lesser Wilderness; Jesuit records of 1657; ‘where swim the sweet fish’",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salmon_River_(New_York)",
+    "quote": "described in 1688 as “the place where the greater part of the Iroqouis embarked to go upon the trail of the beaver”",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Black River Canal completed 1851; exports often to New York City",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tug_Hill",
+    "quote": "the completion of the Black River Canal in 1851 allowed for increased exports of food and timber products",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file shows the North Branch of the Salmon River from the Harvester Mill Road bridge north of Redfield, January 2009; CC BY-SA 4.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_Branch_Salmon_River,_Tug_Hill_region,_NY_(winter).JPG",
+    "quote": "View of the North Branch of the Salmon River, taken from bridge on Harvester Mill Road, north of Redfield, NY in the Tug Hill region, in January of 2009.",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "below the dams at Altmar",
+    "now": "below the Lighthouse Hill Dam at Altmar",
+    "why": "Only one dam is at Altmar (Lighthouse Hill); the other forms the Salmon River Reservoir upstream (Wikipedia, Salmon River)."
+   },
+   {
+    "field": "history.immersive",
+    "was": "below the dams at Altmar",
+    "now": "below the Lighthouse Hill Dam at Altmar",
+    "why": "Only one dam is at Altmar (Lighthouse Hill); the other forms the Salmon River Reservoir upstream (Wikipedia, Salmon River)."
+   },
+   {
+    "field": "place.climate.hardinessZone / place.growability.hardinessZone",
+    "was": "4b",
+    "now": "5a",
+    "why": "On the 2023 USDA New York map the atlas point and Redfield hamlet fall in the 5a shade, with 4b on higher ground just east; the grid’s coldest night of an average year (−26.5 °C) also lies in the 5a band (−28.9 to −26.1 °C)."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "Plants not hardy to zone 4b on the 2023 USDA map",
+    "now": "Plants not hardy to zone 5a at reservoir level, or to 4b on the higher ground just east, on the 2023 USDA map",
+    "why": "Zone corrected to 5a from the 2023 USDA map."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 2023 USDA map puts the atlas point in zone 4b, with 5a on lower ground to the west.",
+    "now": "The 2023 USDA map puts the atlas point in zone 5a, with 4b on the higher ground just to the east.",
+    "why": "Zone read again from the 2023 USDA New York map."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Maple syrup from the hardwood forest, sold across the Tug Hill region",
+    "now": "Maple syrup from the hardwood forest, among the products the Tug Hill region’s communities sell",
+    "why": "Source lists maple syrup products among the region’s offerings; ‘sold across the region’ overstated it."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "on 30 September 2010 about 68–165 mm fell within hours and flooded Pulaski.",
+    "now": "on 30 September 2010 about 68–165 mm fell within hours and the river nearly topped the Short Bridge in Pulaski.",
+    "why": "Source says the Short Bridge was nearly overtopped and a retaining wall washed away, not that Pulaski flooded."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "above 400 in Syracuse on 7 June 2023",
+    "now": "above 400 in Syracuse in June 2023",
+    "why": "Source gives the AQI above 400 in Syracuse during the early-June episode without tying it to 7 June."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Redfield is a small, shrinking town: 550 people at the 2010 census, against 1,324 in 1870. Pulaski, about 19 km west, is a village of 2,186 (2020) near I-81. Lake-effect storms close roads and strain buildings: in February 2007 the governor declared Oswego and Lewis counties disaster areas. Oswego County had 117,525 people in 2020.",
+    "now": "Redfield is a small, shrinking town of a few hundred people, against 1,324 in 1870. Pulaski, about 19 km west, is a village of 2,186 (2020) near I-81. Lake-effect storms strain buildings and make winter travel hard: in February 2007 the governor declared Oswego and Lewis counties disaster areas. Oswego County had 117,525 people in 2020.",
+    "why": "House rule wants 2020 populations; no census page for the Town of Redfield’s 2020 count could be opened, so the 2010 figure was dropped. ‘Close roads’ was unsourced; Pulaski’s page describes adverse winter travel."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "lake-effect storms can bury the plateau for days and close roads.",
+    "now": "lake-effect storms can bury the plateau for days and make roads treacherous.",
+    "why": "Road closures were not sourced; adverse winter travel is (Wikipedia, Pulaski)."
+   },
+   {
+    "field": "place.nearbyContrasts[Hooker]",
+    "was": "About 37 km north-northeast, at an elevation of about 450 m deeper in the snowbelt. Its NOAA 1991–2020 snowfall normal is about 578 cm a year, and the hamlet holds New York’s single-season record of about 1,186 cm, set in 1976–77.",
+    "now": "The hamlet lies about 20 km northeast, higher and deeper in the snowbelt. NOAA’s 1991–2020 snowfall normal for the Hooker station, at an elevation of about 450 m, is about 578 cm a year, and Hooker holds New York’s single-season record of about 1,186 cm, set in 1976–77.",
+    "why": "Hooker hamlet (43.693, −75.744) is about 20 km northeast of the atlas point; the 37 km NNE figure came from the climate station’s listed coordinates, which are not the hamlet."
+   },
+   {
+    "field": "place.settlementsWithinZone[Hooker]",
+    "was": "In the Town of Montague, about 37 km north-northeast; holder of New York’s single-season snowfall record, about 1,186 cm in 1976–77.",
+    "now": "A hamlet in the southwestern part of the Town of Montague, about 20 km northeast; holder of New York’s single-season snowfall record, about 1,186 cm in 1976–77.",
+    "why": "Straight-line distance and bearing to the hamlet’s coordinates: 20 km at 36°."
+   },
+   {
+    "field": "place.settlementsWithinZone[Redfield]",
+    "was": "On County Route 17 north of the Salmon River, about 6 km east-southeast of the atlas point. The Town of Redfield, set off from the Town of Mexico in 1800, had 550 people at the 2010 census, against 1,324 in 1870.",
+    "now": "On Route 17 north of the Salmon River, about 6 km east-southeast of the atlas point. The Town of Redfield was set off from the Town of Mexico in 1800; its population peaked at 1,324 in 1870.",
+    "why": "2010 population dropped (house rule asks for 2020 counts, none opened); Wikipedia says ‘Route 17’."
+   },
+   {
+    "field": "place.thingsToDo[salmon run]",
+    "was": "and steelhead return from late winter into spring.",
+    "now": "and steelhead and brown trout that follow stay through winter, with a second peak when they spawn from mid-March to early April.",
+    "why": "Source describes steelhead entering as the salmon runs fade and spawning mid-March to early April."
+   },
+   {
+    "field": "place.thingsToDo[hatchery]",
+    "was": "Opened in 1980 on Beaverdam Brook",
+    "now": "Built in 1980 on Beaverdam Brook",
+    "why": "Source gives the build year, not an opening date."
+   },
+   {
+    "field": "place.thingsToDo[snowmobiling]",
+    "was": "reliable Tug Hill snow keeps the system running.",
+    "now": "its winter tourism is helped by the reliable snowfall across Tug Hill.",
+    "why": "Matched to the source’s wording."
+   },
+   {
+    "field": "experience.texture",
+    "was": "storm totals of several metres load roofs, close roads and cut off hamlets,",
+    "now": "storm totals of several metres load roofs until buildings collapse and make travel treacherous,",
+    "why": "‘Close roads and cut off hamlets’ was unsourced; collapsed buildings are in the NWS account."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 250 m below the 540 m plateau height this record formerly used;",
+    "now": "about 252 m below the 540 m plateau height against which the record was validated;",
+    "why": "The datasheet gives authored 540 m, grid cell 288 m, difference −252 m."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[ice]",
+    "was": "EPA reports that the Great Lakes now stay frozen for fewer days than in the early 1970s, with a statistically significant decline on Lake Ontario of almost a day a year since 1973.",
+    "now": "EPA reports that ice cover on all five Great Lakes has lasted fewer days since 1973, with the duration on Lake Ontario falling by almost a full day a year.",
+    "why": "EPA’s indicator maps significance by area and does not state a lake-wide significant trend for Lake Ontario."
+   },
+   {
+    "field": "profile.deepSections[lake-and-lift]",
+    "was": "in February 2007 they shifted between Oswego, the plateau and Watertown for a week without breaking up.",
+    "now": "in February 2007 they moved north and south off Lake Ontario, as far north as Watertown, for more than a week without breaking up.",
+    "why": "NWS describes bands moving up and down off Lake Ontario from 3 to 12 February."
+   },
+   {
+    "field": "profile.deepSections[counting-snow]",
+    "was": "NOAA’s 1991–2020 normal for Hooker, in the Town of Montague at an elevation of about 450 m,",
+    "now": "NOAA’s 1991–2020 normal for the Hooker station in the Town of Montague, at an elevation of about 450 m,",
+    "why": "The 450 m figure is the station’s; the hamlet stands higher."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "a small non-regulatory agency that helps the region’s local governments protect natural resources and plan development.",
+    "now": "a non-regulatory state agency that gives the region’s local governments technical help.",
+    "why": "Matched to the Commission’s own description; ‘small’ was unsourced."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "and the core became one of the state’s great unbroken woods, mostly second-growth northern hardwoods,",
+    "now": "and the core became an unbroken, mostly second-growth northern hardwood forest,",
+    "why": "The comparison with the rest of the state was unsourced."
+   },
+   {
+    "field": "hero.alt",
+    "was": "The North Branch of the Salmon River after fresh snow, north of Redfield on the Tug Hill Plateau, January 2009",
+    "now": "The North Branch of the Salmon River in winter, seen from the Harvester Mill Road bridge north of Redfield in the Tug Hill region, January 2009",
+    "why": "Commons description names the bridge and the Tug Hill region but does not say fresh snow or plateau."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note / settlementsWithinZone[Redfield]",
+    "claim": "550 people at the 2010 census",
+    "why": "House rule asks for 2020 census counts; the only 2020 figure found (474) came from a secondary site in a search snippet."
+   }
+  ]
  }
 }

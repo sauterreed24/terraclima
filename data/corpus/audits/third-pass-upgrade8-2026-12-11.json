@@ -1,0 +1,336 @@
+{
+ "results": [
+  {
+   "place": "bozeman-mt",
+   "field": "settlementsWithinZone.Bozeman",
+   "claim": "53,293 (2020); fourth-largest city; county seat",
+   "verdict": "correct",
+   "evidence": "Wikipedia Bozeman: 2020 census 53,293; county seat of Gallatin County; 'Montana's fourth-largest city'; MSU's largest campus is in Bozeman.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+   "fix": ""
+  },
+  {
+   "place": "bozeman-mt",
+   "field": "settlementsWithinZone.Bozeman",
+   "claim": "Incorporated April 1883",
+   "verdict": "correct",
+   "evidence": "Wikipedia Bozeman: 'Bozeman became an incorporated Montana city in April 1883.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+   "fix": ""
+  },
+  {
+   "place": "bozeman-mt",
+   "field": "settlementsWithinZone.Three Forks",
+   "claim": "1,989 (2020); founded 17 September 1908 by Milwaukee Land Company",
+   "verdict": "correct",
+   "evidence": "Wikipedia Three Forks: population 1,989 at 2020 census; 'founded September 17, 1908 by John Q. Adams, agent for the Milwaukee Land Company', which platted the town and held a lot sale that day. Computed from Bozeman 45.677,-111.0429 to Three Forks 45.8806,-111.5628: 46.2 km at 299° (WNW), matching 'about 46 km west-northwest'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Three_Forks,_Montana",
+   "fix": ""
+  },
+  {
+   "place": "bozeman-mt",
+   "field": "profile.climateChange",
+   "claim": "Montana warmed about 1.1 °C in a century; snow melting earlier; April snowpack down since 1950s",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Montana' (EPA 430-F-16-028): 'most of the state has warmed about two degrees (F)' (= 1.1 °C); 'snow is melting earlier in spring'; April snowpack 1955–2013 'has declined at most monitoring sites'; 'number of days above 100°F [38 °C] in Montana is likely to double' over 70 years; higher temperatures and drought likely to increase 'severity, frequency, and extent' of wildfires.",
+   "sourceUrl": "https://www.epa.gov/sites/production/files/2016-09/documents/climate-change-mt.pdf",
+   "fix": ""
+  },
+  {
+   "place": "bozeman-mt",
+   "field": "place.growability.orchard",
+   "claim": "Most of Montana 135 or fewer frost-free days; orchards need irrigation",
+   "verdict": "correct",
+   "evidence": "MSU Extension/WARC: 'much of the state having only 135 or fewer frost-free days on average'; irrigation is 'a necessity in any Montana orchard'. MSU Small Farms: Horticulture Farm 'located at the BART Farm on the west side of Bozeman'; research orchard of 22 apple, plum and pear varieties; small-fruit trial of 21 varieties of haskap, saskatoon, dwarf sour cherry and red and black currant.",
+   "sourceUrl": "https://agresearch.montana.edu/warc/guides/summary_of_Montana_growing_conditions.html",
+   "fix": ""
+  },
+  {
+   "place": "bozeman-mt",
+   "field": "history.history",
+   "claim": "Crow autonym Apsáalooke",
+   "verdict": "correct",
+   "evidence": "Wikipedia Crow people: autonym 'Apsáalooke'. Wikipedia Bozeman: Gallatin Valley 'primarily within the territory of the Crow people'; 'Valley of the Flowers'; platted August 1864 by Bozeman, Rouse and Beall; Story drove ~1,000 longhorns 1866; NP 1883; college 1893; ~75% of US seed peas; MSU 1965; Bridger Bowl 1955; Museum of the Rockies 1957; growth 37,280→53,293 (+43%). Bozeman Pass: Sacagawea led Clark through the pass on 15 July 1806. BZN: opened 1941 as Gallatin Field, renamed 2011, Montana's busiest since 2013. MSU fall 2025 headcount 17,165.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Crow_people",
+   "fix": ""
+  },
+  {
+   "place": "logan-ut",
+   "field": "place.nearbyContrasts[2]",
+   "claim": "Alta at 2,600 m in Little Cottonwood Canyon",
+   "verdict": "correct",
+   "evidence": "Wikipedia Alta, Utah: 40.5808,-111.6372, elevation 2,600 m (infobox), mining town in Little Cottonwood Canyon. Computed from Logan 41.737,-111.8338: 129.6 km at 173° (S), matching 'about 130 km south'. Grid figures not judged.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Alta,_Utah",
+   "fix": ""
+  },
+  {
+   "place": "logan-ut",
+   "field": "place.risks.wildfire",
+   "claim": "EPA: higher temperatures and drought likely to increase wildfire severity, frequency and extent",
+   "verdict": "framing",
+   "evidence": "EPA 'What Climate Change Means for Utah': 'Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires' – supports the EPA clause. But the Canyon Road Fire started late on Friday 31 July 2026 near Canyon Road by USU; evacuations of ~100 people began about 11:30 p.m. that night; US 89 closed 400 East–1500 East; eight Utah Conservation Corps vehicles destroyed; mostly out by 1 August (KSL, KUTV, Fox13, Salt Lake Tribune 1 Aug 2026). 'In August 2026' misdates the start and evacuations.",
+   "sourceUrl": "https://www.ksl.com/article/51604826/fire-in-logan-forces-evacuations-near-usu-closes-us-89",
+   "fix": "On the night of 31 July 2026 the Canyon Road Fire forced evacuations in Logan near Utah State University, closed US 89 through town and destroyed several vehicles; EPA expects higher temperatures and drought to make Utah wildfires more frequent and severe."
+  },
+  {
+   "place": "logan-ut",
+   "field": "place.settlementsWithinZone",
+   "claim": "North Logan 10,986 (2020), residential subdivisions, settled 1890, named for the Logan River; about 5 km NNE",
+   "verdict": "correct",
+   "evidence": "Wikipedia North Logan: 2020 population 10,986; 'mainly composed of residential sub-divisions'; first settled 1890; named for the Logan River; coordinates 41°46′33″N 111°48′24″W. Computed from Logan 41.737,-111.8338: 4.9 km at 28° (NNE), matching 'about 5 km north-northeast'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/North_Logan,_Utah",
+   "fix": ""
+  },
+  {
+   "place": "logan-ut",
+   "field": "history.deep",
+   "claim": "Connor treated as hero, promoted brigadier general; Sagwitch band joined LDS church and helped establish Washakie",
+   "verdict": "correct",
+   "evidence": "Wikipedia Bear River Massacre: Connor and volunteers 'treated as heroes'; also called Battle of Bear River; promoted to brigadier general; many survivors 'baptized and joined the LDS Church' and helped establish Washakie; NHL 1990; Northwestern Band acquired site 2018, removing invasive plants and planting natives. Wikipedia Sagwitch: survived 'with a few painful injuries'; 'Dadabaychee, his third wife was killed by the army'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bear_River_Massacre",
+   "fix": ""
+  },
+  {
+   "place": "logan-ut",
+   "field": "place.koppen",
+   "claim": "Logan classified Dsa",
+   "verdict": "correct",
+   "evidence": "Wikipedia Logan, Utah: humid continental climate, Köppen Dsa.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Logan,_Utah",
+   "fix": ""
+  },
+  {
+   "place": "logan-ut",
+   "field": "history.deep",
+   "claim": "Creamery since 1888 in Old Main; Wilster 1921; dairy technology by 1922; SDL a UARC; Utah Water Research Laboratory",
+   "verdict": "correct",
+   "evidence": "USU Aggie Ice Cream history: creamery established as a teaching lab in Old Main's basement at the 1888 founding; Gustav Wilster joined in 1921; 'by 1922, students studied dairy technology, … ice cream manufacture, … cheese manufacture'. Wikipedia USU: SDL is one of the DoD's University Affiliated Research Centers; UWRL 'one of the oldest and largest water research facilities in the United States'; Aggie Ice Cream a campus tradition.",
+   "sourceUrl": "https://aggieicecream.usu.edu/who-we-are/history/history",
+   "fix": ""
+  },
+  {
+   "place": "moab-ut",
+   "field": "place.liveSignals.note",
+   "claim": "Second-home concerns: property values, cost of living, low- and middle-income workers",
+   "verdict": "wrong",
+   "evidence": "Wikipedia Moab: 2020 population 5,366; 31 mi (50 km) south of I-70 at Crescent Junction via US 191; residents worry about 'skyrocketing property values, a rising cost of living, and corresponding effects on local low- and middle-income workers' from second homes – all supported. USGS (Aug 2019): surface water fully appropriated, so new growth relies on groundwater – supported. But 'the town has never had passenger rail service' is false now: the Rocky Mountaineer's Rockies to the Red Rocks train began Denver–Moab passenger service on 15 August 2021 with an overnight stop at Moab; the route passed to Canyon Spirit on 21 April 2026 and runs on to Salt Lake City.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Rocky_Mountaineer",
+   "fix": "Moab had 5,366 residents at the 2020 census. US 191 reaches Interstate 70 at Crescent Junction about 50 km by road to the north; the only passenger trains are tourist excursions, which have stopped overnight at Moab since August 2021. Wikipedia records residents’ concern that second homes are pushing up property values and living costs for low- and middle-income workers, and USGS notes that new growth must rely on groundwater."
+  },
+  {
+   "place": "moab-ut",
+   "field": "place.reliefContext",
+   "claim": "Mount Peale 3,877 m; La Sal range southeast of Moab",
+   "verdict": "correct",
+   "evidence": "Wikipedia Mount Peale: highest point of the La Sal Mountains, 38°26′18″N 109°13′45″W, 3,879 m (12,726 ft, NAVD 88); the long-cited USGS figure 12,721 ft = 3,877 m, so the text's 3,877 m is within datum difference. Computed from Moab 38.5733,-109.5498: 31.7 km at 118° (ESE), matching 'about 32 km east-southeast' (Wikipedia: 'about 20 mi (32 km) southeast'). Moab elevation 1,227 m per Wikipedia.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Peale",
+   "fix": ""
+  },
+  {
+   "place": "moab-ut",
+   "field": "history.deep[1]",
+   "claim": "Unlined pond, pile over 27 m, ammonia, DOE 2001, April 2009, over 16 million tons by June 2026",
+   "verdict": "correct",
+   "evidence": "Wikipedia Moab uranium mill tailings pile: slurry in an 'unlined pond adjacent to the river'; pile 'over 90 ft (27 m) tall'; ammonia leaching suspected; mill sold 1962 and renamed Atlas; closed 1984; DOE took over 2001; first relocation April 2009 to a cell near Crescent Junction; 'over 16 million tons' hauled as of June 2026 (16 million short tons = 14.5 million tonnes, so 'more than 14 million tonnes' holds). DOE reported 17 million tons by late September 2026.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Moab_uranium_mill_tailings_pile",
+   "fix": ""
+  },
+  {
+   "place": "moab-ut",
+   "field": "history.history[0]",
+   "claim": "Hunter-gatherers 10,000 years ago; Puebloan farming peaked 500–1300 CE; Fremont to the northwest",
+   "verdict": "correct",
+   "evidence": "NPS Arches 'Native Americans': 'Hunter-gatherers migrated into the area about 10,000 years ago'; 'farming climaxed between 500 CE and 1300 CE'; 'The Fremont-era cultures were contemporaries of the ancestral Puebloans who lived just to the northwest'; NPS names Hopi, Zuni, Ute and Paiute tribes.",
+   "sourceUrl": "https://www.nps.gov/arch/learn/historyculture/prehistoric-visitors.htm",
+   "fix": ""
+  },
+  {
+   "place": "moab-ut",
+   "field": "place.risks.extremeHeat/extremeCold",
+   "claim": "Records 46 °C on 7 July 1989 and −31 °C on 22 January 1930",
+   "verdict": "correct",
+   "evidence": "Wikipedia Moab climate box (NOAA/xmACIS): record high 114 °F (45.6 °C) on 7 July 1989; record low −24 °F (−31.1 °C) on 22 January 1930. Grid figures not judged.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Moab,_Utah",
+   "fix": ""
+  },
+  {
+   "place": "moab-ut",
+   "field": "place.risks.smoke",
+   "claim": "Utah DAQ: smoke from California and the Northwest",
+   "verdict": "correct",
+   "evidence": "KSL quoting Utah Division of Air Quality director Bryce Bird: smoke 'coming from wildfires in California, the Northwest, and other parts of Utah'. National Parks Traveler (31 Jul 2025): smoke from fires including Dragon Bravo prompted poor-air-quality warnings at Canyonlands.",
+   "sourceUrl": "https://www.ksl.com/article/50719986/smoky-skies-return-to-utah--but-for-how-long",
+   "fix": ""
+  },
+  {
+   "place": "canaan-valley-wv",
+   "field": "hero",
+   "claim": "CanaanValley3.JPG shows the northern half of Canaan Valley from Harmon Knob, 24 May 2015, CC BY-SA 4.0",
+   "verdict": "correct",
+   "evidence": "Wikimedia Commons File:CanaanValley3.JPG: 'View of the northern half of Canaan Valley, Tucker County, West Virginia, USA. Photo taken from atop Harmon Knob'; taken 24 May 2015; CC BY-SA 4.0 (author Valerius Tygart).",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:CanaanValley3.JPG",
+   "fix": ""
+  },
+  {
+   "place": "canaan-valley-wv",
+   "field": "history.history / risks.wildfire",
+   "claim": "Babcock clearcut from 1907; fires continuous by 1910; ground burned six months in 1914",
+   "verdict": "correct",
+   "evidence": "Wikipedia Edward V. Babcock / Babcock Lumber Company: Babcock Lumber and Boom Company operated out of Davis from 1907 and devastated Tucker County including Canaan Valley; 'By 1910, fires burned continuously — in some areas for years'; 'In 1914 … the ground burned continually for 6 months', leaving thin mineral soil and bare rock. Wikipedia Canaan Valley: red spruce logged 1888–1922.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Babcock_Lumber_Company",
+   "fix": ""
+  },
+  {
+   "place": "canaan-valley-wv",
+   "field": "profile.deepSections[2]",
+   "claim": "1923 WVPTC purchase of 13,230 acres; 1970 permits; about 8,000 acres flooded; Corps denial; Supreme Court 1988; 2002 sale of 12,000 acres",
+   "verdict": "correct",
+   "evidence": "Wikipedia Canaan Valley: 1923 WVPTC bought 13,230 acres (= 5,354 ha); permits sought 1970; reservoir would flood ~8,000 acres (= 3,237 ha) incl. all the wetland; Corps denied CWA permit the year after the 1977 licence (1978); Supreme Court declined 1988; Allegheny sold 12,000 acres (= 4,856 ha) in 2002. FWS: 18,986 acres, established 1994, 500th refuge, largest wetland complex in WV and central Appalachians, 580 plant and 288 animal species; FWS survey page: ~80 known Cheat Mountain salamander populations, 5 on the refuge; more than 300,000 trees planted.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Canaan_Valley",
+   "fix": ""
+  },
+  {
+   "place": "canaan-valley-wv",
+   "field": "place.soil.notes",
+   "claim": "Peat up to about 3 m thick, mostly less than 2 m",
+   "verdict": "wrong",
+   "evidence": "The 0.4–3.0 m / 'most less than 2.0 m' figures come from Schaney et al., Quaternary Science Reviews 241 (2020) 106387: 'Organic soil thickness in the cores within the five CVNWR peatlands ranged from 0.4 to 3.0 m; with most being less than 2.0 m.' The 2015 Southeastern Naturalist papers give different figures (terrace peat about 1.5–3 m or 1.5–4 m thick). The thickness is right but the study date is wrong.",
+   "sourceUrl": "https://www.fs.usda.gov/nrs/pubs/jrnl/2020/nrs_2020_schaney_001.pdf",
+   "fix": "The Canaan Valley peat series, described from a Tucker County profile, is classed as ultra to extremely acid, with peat layers near pH 3; a 2020 study of cores from five refuge peatlands found the peat 0.4–3 m thick, mostly less than 2 m. The range shown is the editor’s reading of those acidity classes; upland mineral soils were not checked."
+  },
+  {
+   "place": "canaan-valley-wv",
+   "field": "profile.climateChange / risks",
+   "claim": "WV warmed 0.5–1°F; heavy-storm precipitation up more than 25 % since 1958; shorter snow season; brook trout habitat shrinking; landslides with flood disasters",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for West Virginia' (EPA 430-F-16-050): 'most of the state has warmed one-half to one degree (F)' (= 0.28–0.56 °C, text 0.3–0.6 °C); 'precipitation from extremely heavy storms in the eastern United States has increased by more than 25 percent since 1958'; higher temperatures 'likely to shorten the season when the ground is covered by snow … skiing'; brook-trout habitat 'likely to shrink as some streams become too warm'; flood disasters 'often been associated with heavy rainstorms that also caused landslides and mudslides'.",
+   "sourceUrl": "https://www.epa.gov/sites/production/files/2016-09/documents/climate-change-wv.pdf",
+   "fix": ""
+  },
+  {
+   "place": "canaan-valley-wv",
+   "field": "place.whyDistinct / nearbyContrasts",
+   "claim": "Canaan Valley #2 record lows −4, −3, −4°C in Jun–Aug (since 1944), −33°C in January, high 37°C; Davis 3SE record lows 0, 4, 5°C (since 2002)",
+   "verdict": "correct",
+   "evidence": "Wikipedia Canaan Valley climate tables (NOAA/xmACIS): Canaan Valley #2, extremes 1944–present: record lows Jun 24 °F (−4 °C), Jul 27 °F (−3 °C), Aug 25 °F (−4 °C), Jan −27 °F (−33 °C); record high 98 °F (37 °C). Davis 3SE (Canaan Mountain), extremes 2002–present: record lows Jun 32 °F (0 °C), Jul 40 °F (4 °C), Aug 41 °F (5 °C).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Canaan_Valley",
+   "fix": ""
+  },
+  {
+   "place": "redfield-ny",
+   "field": "place.soil.notes",
+   "claim": "Core soils unsuitable for farming: shallow depth, stoniness, poor drainage, strong acidity, low fertility; farming on northern and western fringes",
+   "verdict": "correct",
+   "evidence": "Wikipedia Tug Hill: 'Almost all the soils have some combination of factors which render them unsuitable for agriculture, including shallow depth, stoniness, rough topography, poor or excessive drainage, strong acidity and/or low fertility'; farming is concentrated in 'the outlying northern and western portions of the region'. Wikipedia Salmon River (NY): soils 'generally stony, acidic, and poorly drained', from glacial till about 12,000 years ago.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tug_Hill",
+   "fix": ""
+  },
+  {
+   "place": "redfield-ny",
+   "field": "place.summaryImmersive",
+   "claim": "Tug Hill snowfall averages more than 5 m a winter",
+   "verdict": "correct",
+   "evidence": "Wikipedia Tug Hill: snowfall averages 'more than 200 inches (16.7 ft; 5.1 m) per winter'; rises from about 350 ft (110 m) in the west to over 2,000 ft (610 m) in the east. NWS Buffalo Feb 2007 page: Redfield 141 in (358 cm), Parish 121 in (307 cm); Oswego and Lewis counties declared disaster areas; collapsed buildings reported.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tug_Hill",
+   "fix": ""
+  },
+  {
+   "place": "redfield-ny",
+   "field": "place.thingsToDo",
+   "claim": "Salmon River Falls 34 m, DEC unique area, trails to base and top, gorge edges fenced, at least five deaths 1994–2013, ice climbing below, face prohibited",
+   "verdict": "correct",
+   "evidence": "Wikipedia Salmon River Falls: 110 ft (34 m); 112-acre Unique Area managed by NYS DEC; 'improved trails leading to both the base and the top'; fencing near gorge edges; 'at least five deaths between 1994 and 2013'; ice climbing allowed along gorge edge downstream, 'climbers are prohibited from ascending the face of the falls'. Falls at 43.5478,-75.9408; computed from Redfield point 43.545,-75.892: 3.9 km at 275° (W), matching 'about 4 km west'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Salmon_River_Falls",
+   "fix": ""
+  },
+  {
+   "place": "redfield-ny",
+   "field": "place.soil",
+   "claim": "Salmon River region soils from glacial till about 12,000 years ago; stony, acidic, poorly drained; bedrock limestone, shale, siltstone, sandstone; gorges called gulfs",
+   "verdict": "correct",
+   "evidence": "Wikipedia Salmon River (New York): soils from glacial till deposited about 12,000 years ago, 'generally stony, acidic, and poorly drained'; sedimentary bedrock of limestone, shale, siltstone and sandstone; streams cut deep channels called 'gulfs'. Tug Hill Commission Salmon River analysis: glaciation ended ~11,000–13,000 years ago.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Salmon_River_(New_York)",
+   "fix": ""
+  },
+  {
+   "place": "redfield-ny",
+   "field": "history.history",
+   "claim": "Tug Hill Commission created in 1972 as a non-regulatory state agency giving local governments technical help",
+   "verdict": "correct",
+   "evidence": "Tug Hill Commission and NY Executive Law Art. 37: Commission created in 1972 (Chapter 972, Laws of 1972) as a non-regulatory state agency that gives technical help to the region's local governments. Wikipedia Redfield: formed from Mexico in 1800; 1,324 people in 1870 (peak), 386 in 1970.",
+   "sourceUrl": "https://tughill.org/about/what-is-the-tug-hill-commission/",
+   "fix": ""
+  },
+  {
+   "place": "redfield-ny",
+   "field": "place.whyDistinct",
+   "claim": "Lake effect and orographic enhancement give higher totals on the plateau",
+   "verdict": "correct",
+   "evidence": "NWS Buffalo winter summaries and area forecast discussions cite orographic lift/effects over the Tug Hill (e.g. 2003–04 summary: snow 'much due to orographic effects'); NWS Eastern Region technical attachment 2018-01 describes strong orographic enhancement of lake-effect snowfall on Tug Hill; Monthly Weather Review (2015) finds inland/orographic intensification over Tug Hill. Wikipedia lake-effect snow: snow 'usually within 40 km (25 mi) of the lake'. NWS Feb 2007: Redfield 141 in vs Oswego 84 in = 1.68× (about 1.7).",
+   "sourceUrl": "https://www.weather.gov/buf/wintersummary0304",
+   "fix": ""
+  },
+  {
+   "place": "syracuse-ny",
+   "field": "place.summaryShort",
+   "claim": "Airport 1991–2020 snowfall normal about 325 cm",
+   "verdict": "correct",
+   "evidence": "Wikipedia Syracuse climate box (NOAA 1991–2020 normals, Syracuse Hancock Intl): annual snowfall 127.8 in (= 324.6 cm); 'receives the most annual average snow of any metropolitan area in the United States'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse,_New_York",
+   "fix": ""
+  },
+  {
+   "place": "syracuse-ny",
+   "field": "experience.seasons.winter",
+   "claim": "December–February snowfall normal about 241 cm; snow depth ≥1 in on about 80 days",
+   "verdict": "correct",
+   "evidence": "Same NOAA 1991–2020 normals: Dec 30.6 + Jan 34.0 + Feb 30.3 = 94.9 in (= 241 cm), matching 'about 240 cm'. The text's 109 days of snow cover is from the grid and was not judged; the text does not state the '80 days ≥1 in' in the claim summary.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse,_New_York",
+   "fix": ""
+  },
+  {
+   "place": "syracuse-ny",
+   "field": "place.nearbyContrasts[0]",
+   "claim": "Tug Hill cuesta rises from about 110 m to over 610 m",
+   "verdict": "correct",
+   "evidence": "Wikipedia Tug Hill: rises 'from about 350 feet (110 m) on the west to over 2,000 feet (610 m) in the east'; a cuesta. Computed Syracuse 43.0481,-76.1474 to Redfield 43.545,-75.892: 59.0 km at 20° (NNE), matching. NWS Buffalo 2003–04 summary: 200–250 in over most of Tug Hill was 'about 70 inches less than usual', so usual totals of about 270–320 in support 'snowiest parts average over 760 cm'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tug_Hill",
+   "fix": ""
+  },
+  {
+   "place": "syracuse-ny",
+   "field": "place.risks.landslide",
+   "claim": "27 April 1993 Tully Valley slide about 12 miles south; three homes destroyed; 50 acres; debris up to 15 ft",
+   "verdict": "correct",
+   "evidence": "USGS Fact Sheet 013-98: on 27 April 1993 a landslide in glacial lake clays at the foot of Bare Mountain, LaFayette, 'about 12 miles [19 km] south of Syracuse', destroyed three homes, forced evacuation of four others, covered ~50 acres and buried Tully Farms Road ~15 ft deep (another USGS study gives 24 km).",
+   "sourceUrl": "https://www.usgs.gov/publications/landslide-hazards-glacial-lake-clays-tully-valley-new-york",
+   "fix": ""
+  },
+  {
+   "place": "syracuse-ny",
+   "field": "profile.confidenceNotes",
+   "claim": "Airport normals: annual high 57.6 °F, low 39.4 °F, precipitation 39.88 in",
+   "verdict": "correct",
+   "evidence": "NOAA 1991–2020 normals for Syracuse Hancock (via Wikipedia climate box): mean daily max 57.6 °F (14.2 °C), mean daily min 39.4 °F (4.1 °C), precipitation 39.88 in (= 1,013 mm; text 'about 1,015 mm'). The grid comparison was not judged.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse,_New_York",
+   "fix": ""
+  },
+  {
+   "place": "syracuse-ny",
+   "field": "place.whyDistinct",
+   "claim": "Fetch of at least 100 km typically required",
+   "verdict": "correct",
+   "evidence": "Wikipedia Lake-effect snow: 'typically, a fetch of at least 100 km (60 mi) is required to produce lake-effect precipitation.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lake-effect_snow",
+   "fix": ""
+  }
+ ],
+ "counts": {
+  "correct": 33,
+  "wrong": 2,
+  "framing": 1,
+  "unverifiable": 0,
+  "total": 36
+ },
+ "notes": "Upgrade batch 8 (Bozeman, Logan, Moab, Canaan Valley, Redfield, Syracuse): 36 claims drawn at random (6 per place, seed 20261220, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block. 33 correct, 2 wrong (5.6%, above the 2% line), 1 framing. Wrong: Moab 'has never had passenger rail service' (tourist trains have stopped overnight in Moab since 2021; owner verified on Wikipedia) and Canaan Valley's peat thickness credited to a 2015 study (it is a 2020 study). Framing: Logan's Canyon Road Fire began on the night of 31 July 2026, not in August. All fixed. The wrong items are different kinds; the absence claim is a kind the workflow now forbids without a source stating the absence. Outside the sample: a lead that the Salmon River Fish Hatchery is closing for renovation (unverified; no change)."
+}

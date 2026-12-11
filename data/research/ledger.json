@@ -1,7 +1,7 @@
 {
   "version": 1,
   "baseSha": "4ac96e6654c4b9bc3f3654844c7c147538bca7c3",
-  "updatedOn": "2026-12-10",
+  "updatedOn": "2026-12-11",
   "batchSizeHint": [
     12,
     20
@@ -991,18 +991,12 @@
       "placeId": "bozeman-mt",
       "country": "USA",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -1015,16 +1009,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
-      "claimCount": 23,
+      "sourceCount": 47,
+      "claimCount": 24,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=77"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=78"
     },
     {
       "placeId": "broken-bow-ok",
@@ -1295,18 +1287,12 @@
       "placeId": "canaan-valley-wv",
       "country": "USA",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -1319,16 +1305,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
-      "claimCount": 23,
+      "sourceCount": 37,
+      "claimCount": 24,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=15"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=25"
     },
     {
       "placeId": "cannon-beach-or",
@@ -4759,18 +4743,12 @@
       "placeId": "logan-ut",
       "country": "USA",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -4783,16 +4761,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
-      "claimCount": 23,
+      "sourceCount": 45,
+      "claimCount": 25,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=24"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=63"
     },
     {
       "placeId": "lone-pine-ca",
@@ -5436,18 +5412,12 @@
       "placeId": "moab-ut",
       "country": "USA",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -5460,16 +5430,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 21,
+      "sourceCount": 49,
+      "claimCount": 24,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=50"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=82"
     },
     {
       "placeId": "mobile-al",
@@ -7547,18 +7515,12 @@
       "placeId": "redfield-ny",
       "country": "USA",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -7571,16 +7533,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
-      "claimCount": 23,
+      "sourceCount": 28,
+      "claimCount": 24,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=1"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=2"
     },
     {
       "placeId": "revelstoke-bc",
@@ -8668,18 +8628,12 @@
       "placeId": "syracuse-ny",
       "country": "USA",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8692,16 +8646,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 21,
+      "sourceCount": 43,
+      "claimCount": 24,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=93"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=9"
     },
     {
       "placeId": "taos-nm",

@@ -11,22 +11,22 @@
   "lat": 39.05,
   "lon": -79.45,
   "elevationM": 980,
-  "reliefContext": "High Allegheny plateau basin; the highest valley east of the Mississippi, ringed by ridges, with cold-air pooling unusual for the Appalachians.",
-  "biome": "Boreal relict: balsam fir, red spruce, cranberry bogs",
-  "koppen": "Dfb (near-subarctic anomaly)",
+  "reliefContext": "A flat-floored, bathtub-shaped valley about 21 km long and 4.8–8 km wide, carved into the Blackwater Anticline, with its floor at an elevation of about 980 m between Canaan Mountain to the west and Cabin Mountain to the east. The rim rises about 380 m above the floor to Weiss Knob, and the Blackwater River leaves through a gap between Brown and Canaan mountains.",
+  "biome": "Shrub swamps, bogs, beaver ponds and wet meadows holding northern species such as large cranberry, Canadian blueberry and cotton grass, ringed by red spruce and northern hardwood forest recovering from logging-era clearcutting and fire.",
+  "koppen": "Dfb",
   "archetypes": [
    "cold-air-pool",
-   "frost-hollow",
-   "alpine-tundra"
+   "frost-hollow"
   ],
   "drivers": [
+   "elevation-lapse-rate",
    "cold-air-drainage",
    "inversion",
-   "elevation-lapse-rate"
+   "orographic-lift"
   ],
-  "summaryShort": "The coldest valley east of the Mississippi — a boreal-relict bog basin with January means near −6°C at 39° latitude.",
-  "summaryImmersive": "Canaan Valley is a geological and climatic anomaly: a 980-meter-high plateau basin in West Virginia that behaves meteorologically like northern Maine or eastern Canada. Summer afternoons rarely exceed 23°C; winter lows routinely fall below −25°C; frost is possible every month. The flora reflects this: red spruce, balsam fir, cranberry bogs, and sphagnum moss — Appalachian remnants of Pleistocene climate. The cold pool forms because the valley is surrounded by higher ridges that trap clear-night radiative cooling, and because the peat soils conduct poorly.",
-  "whyDistinct": "Combination of high plateau elevation, closed basin geometry, boreal peat soils, and exposure to Canadian air masses produces an anomalously cold climate at southern latitude.",
+  "summaryShort": "A flat, boggy basin in West Virginia’s Alleghenies, at an elevation of about 980 m, where researchers report frequent inversions on clear nights and northern bog plants grow.",
+  "summaryImmersive": "Mist lifts off beaver ponds and shrub swamps at dawn, and the boardwalk crosses ground that would look at home much farther north: large cranberry, Canadian blueberry, sedges and mosses. Canaan Valley is a flat basin about 21 km long at an elevation of about 980 m, ringed by ridges of the Allegheny Mountains. Its own record, a 1 km grid average for 1996–2025, gives July afternoons near 25°C, January nights near −9°C, about 1,530 mm of precipitation and snow on the ground on about 140 days a year. On clear, calm nights cold air can settle on the floor, and the valley’s weather station has recorded frost in every summer month. Most of the floor is now a national wildlife refuge, with a state park and two downhill ski areas in the valley, a Nordic centre in Davis, and the small towns of Davis and Thomas just to the north.",
+  "whyDistinct": "Elevation sets the baseline: at about 980 m the floor is far cooler than West Virginia’s river valleys. Shape adds the rest. Ridges stand about 380 m above a nearly flat floor that drains through a single gap, so on clear, calm nights air cooled by the ground can collect there instead of draining away. Researchers have reported unusually frequent and intense inversions in the valley, and its station has recorded frost in June, July and August, while the Davis 3SE station, about 140 m higher and with a shorter record since 2002, has not fallen below about 0°C in summer. Northwest winds off the Great Lakes add upslope snow in winter.",
   "climate": {
    "tempHighC": [
     -0.4,
@@ -114,76 +114,89 @@
    ],
    "annualPrecipMm": 1232,
    "frostFreeDays": 95,
-   "hardinessZone": "4b",
+   "hardinessZone": "5b",
    "diurnalSummerC": 15
   },
   "soil": {
-   "texture": "Peaty histosols over sandstone",
+   "texture": "Peat (Histosols) in the bogs and wetlands, mineral soils over shale and sandstone on the floor margins and slopes",
    "drainage": "poor",
    "phRange": [
-    4.2,
-    5.4
+    3.0,
+    4.5
    ],
    "waterHolding": "high",
-   "notes": "Cranberry bog muck; strongly acid."
+   "notes": "The Canaan Valley peat series, described from a Tucker County profile, is classed as ultra to extremely acid, with peat layers near pH 3; a 2020 study of cores from five refuge peatlands found the peat 0.4–3 m thick, mostly less than 2 m. The range shown is the editor’s reading of those acidity classes; upland mineral soils were not checked."
   },
   "growability": {
    "score": 30,
-   "hardinessZone": "4b",
+   "hardinessZone": "5b",
    "growsWell": [
-    "Blueberries",
-    "Cranberries",
-    "Cool-crops",
-    "Boreal natives"
+    "Lettuce, spinach, peas and other cool-season greens",
+    "Potatoes and cabbage-family crops",
+    "Native blueberries and cranberries on acid ground",
+    "Red spruce and other cold-hardy natives"
    ],
    "tricky": [
-    "Most conventional crops"
-   ]
+    "Tomatoes, peppers, squash and other frost-tender crops",
+    "Tree fruit, whose blossoms meet late freezes",
+    "Anything needing a long, warm season"
+   ],
+   "orchard": "Tree fruit is a gamble here. The National Weather Service maps the last spring freeze in Tucker County as late as mid June (11–20 June) in one year in ten, and the first autumn freeze as early as mid to late August, so blossoms and ripening fruit both face frost.",
+   "homeGarden": "The 2023 USDA state map shows two small 5b pockets on the valley floor within zone 6a; the ZIP code of Davis is listed as 6a, and the atlas record’s coldest night of an average year, about −23°C, sits on the 5b/6a line. The Weather Service puts the average first autumn freeze in eastern Tucker County in mid September, so in the editor’s reading cool-season crops, row covers and transplants started indoors make the most of a short, wet season."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Logging slash and dried humus burned for months in the 1910s, and in 1914 the ground in Tucker County burned for six months; in the editor’s reading the wet floor rarely burns today, and the refuge uses spring prescribed burns on its grasslands."
    },
    "flood": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "worsening",
+    "note": "The November 1985 flood exceeded all earlier floods on the Cheat River and most of its tributaries; in Parsons, downstream, 18 stores never reopened. EPA expects heavier downpours and more winter and spring flooding in West Virginia."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "mixed",
+    "note": "Rain and snow fall in every month, about 99–164 mm on average, and the longest dry spell in an average year is about 13 days; EPA still expects drier summer and autumn soils as snow melts earlier and evaporation rises."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The atlas record has no days above 35°C in an average year; the Canaan Valley #2 station’s highest reading since 1944 is 37°C, and EPA expects more hot days statewide."
    },
    "extremeCold": {
     "level": "high",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −23°C in the atlas record; the valley station averages about 159 nights a year below freezing and recorded −33°C in January, and the atlas shows no change in January nights since 1991–2020."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In the editor’s reading no local smoke source recurs, but smoke from Canadian wildfires put most of West Virginia in the unhealthy (red) air-quality range on 29 June 2023, under a statewide advisory issued on 28 June."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Northwest winds off the Great Lakes bring upslope snow and prolonged blizzards; Superstorm Sandy left snow about 64 cm deep at Canaan Heights, near Davis, in October 2012."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The valley floor is flat, but the ridges around it are steep, and EPA notes that West Virginia’s flood disasters often come with landslides and mudslides; in the editor’s reading, risk is greatest on cut slopes along mountain roads."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland and at an elevation of about 980 m; no coastal exposure."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 50,
-    "winterLowDeltaC": -6,
-    "summerHighDeltaC": -5,
-    "note": "vs. surrounding lower-elevation Appalachian valleys"
+    "radiusKm": 80,
+    "winterLowDeltaC": -3,
+    "summerHighDeltaC": -4.3,
+    "note": "Against Morgantown, about 78 km northwest at an elevation of about 270 m on the Monongahela River (atlas records for both places)."
    }
   ],
   "scores": {
@@ -197,115 +210,937 @@
   "liveSignals": {
    "costPressure": 38,
    "accessFriction": 52,
-   "note": "Canaan Valley State Park and ski tourism anchor the economy, but Tucker County's remote Allegheny plateau location, limited specialty care beyond Elkins, and short growing season are the live-here filter behind the boreal cold-pool fame.",
+   "note": "Corridor H (US 48) passes Davis; its four-lane section from just east of Davis to Wardensville opened in stages in 2002–2016, and the Potomac Valley Transit Authority began serving the town on 29 January 2026. A data center planned for Davis and Thomas has been criticised for light, water and air pollution. Tucker County had 6,762 people in 2020, with a median age of 49.7.",
    "sources": [
     {
-     "label": "Canaan Valley Resort State Park",
-     "url": "https://wvstateparks.com/park/canaan-valley-resort-state-park/"
+     "label": "Wikipedia — Davis, West Virginia (transit, planned data center)",
+     "url": "https://en.wikipedia.org/wiki/Davis,_West_Virginia"
     },
     {
-     "label": "Tucker County — community profile",
-     "url": "https://tuckercountycommission.com/"
+     "label": "Wikipedia — Corridor H (US 48 through Davis and Thomas)",
+     "url": "https://en.wikipedia.org/wiki/Corridor_H"
     },
     {
-     "label": "Davis Health System — regional hospital",
-     "url": "https://www.davishealthsystem.org/"
+     "label": "Wikipedia — Tucker County, West Virginia (2020 census population and age)",
+     "url": "https://en.wikipedia.org/wiki/Tucker_County,_West_Virginia"
     }
    ]
   },
   "relocationFit": [
-   "boreal-ecosystem lovers",
-   "writers who want solitude"
+   "Nordic skiers",
+   "naturalists and birders",
+   "cool-summer seekers",
+   "people who want long, snowy winters"
   ],
   "travelFit": [
    "Blackwater Falls",
-   "cross-country skiing"
+   "cross-country skiing",
+   "wildlife refuge boardwalks",
+   "mountain biking",
+   "downhill skiing"
   ],
-  "whoWouldLove": "Anyone fascinated by climate anomalies and deep ecological rarity.",
-  "whoMightNot": "Those who want a predictable growing season.",
-  "confidence": "high"
+  "whoWouldLove": "Skiers, birders, botanists and anyone who wants cool summer nights, a long snowy winter and a national wildlife refuge on the doorstep, a short drive from two state parks.",
+  "whoMightNot": "Gardeners who want tomatoes and fruit trees, anyone who dislikes deep cold, wet ground and months of snow, and people who need a city’s services, shops and hospitals close at hand.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "placeId": "oakland-md",
+    "label": "Oakland, MD",
+    "note": "About 40 km north, at an elevation of about 750 m in Maryland’s Garrett County highlands. Its atlas record is only a little milder: winter nights near −6.5°C and about 161 frost-free days, against about −7°C and 146 here."
+   },
+   {
+    "placeId": "morgantown-wv",
+    "label": "Morgantown, WV",
+    "note": "About 78 km northwest, at an elevation of about 270 m on the Monongahela River. Its atlas record gives summer afternoons near 28°C against about 24°C here, and snow on the ground on about 58 days against about 140."
+   },
+   {
+    "label": "Davis 3SE (NOAA station above the valley floor)",
+    "note": "At an elevation of about 1,130 m, about 140 m above the valley-floor station. Its 2002–2020 record lows for June, July and August are 0°C, 4°C and 5°C; the valley-floor Canaan Valley #2 station, in a longer record since 1944, has recorded −4°C, −3°C and −4°C in the same months."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Davis",
+    "role": "hub",
+    "population": "600 (2020)",
+    "note": "Incorporated in 1889 on the Blackwater River at the valley’s northern end, where the West Virginia Central and Pittsburg Railway arrived in 1884; named for Senator Henry Gassaway Davis or his family."
+   },
+   {
+    "name": "Thomas",
+    "role": "town",
+    "population": "611 (2020)",
+    "note": "A former coal town about 3 km northwest of Davis, platted in 1884 and named for Thomas Beall Davis, the senator’s brother; by 1915 nine mines worked within 1.6 km of the coal company’s office."
+   },
+   {
+    "name": "Canaan Valley Resort State Park",
+    "role": "resort",
+    "note": "Established in 1971 at the southern end of the valley around the ski slopes, about 3 km south-southwest; it has a lodge (opened 1977), cabins, campsites and an 18-hole golf course built in 1972."
+   },
+   {
+    "name": "Tucker County",
+    "role": "waypoint",
+    "population": "6,762 (2020)",
+    "note": "The county around the valley, West Virginia’s fourth-least populous; the county seat, Parsons, lies downstream on the Cheat River."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See Blackwater Falls",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The Blackwater River drops about 19 m where it leaves the valley for Blackwater Canyon, in a state park just southwest of Davis; the falls often ice over completely in winter."
+   },
+   {
+    "label": "Walk the Freeland Boardwalk Trail",
+    "kind": "wildlife",
+    "season": "spring to autumn",
+    "note": "A boardwalk trail in Canaan Valley National Wildlife Refuge, which keeps about 55 km of trails for walking, biking, riding, cross-country skiing and snowshoeing; dogs are not allowed on this one trail."
+   },
+   {
+    "label": "Ski the groomed trails at White Grass",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "A Nordic centre in Davis that opened in 1959 as the Weiss Knob downhill area and reopened for cross-country skiing as White Grass in 1979; it grooms more than 50 km of trails each winter."
+   },
+   {
+    "label": "Ski Canaan Valley Resort",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "The state-park ski area, opened in 1971 on the original Weiss Knob site, with a vertical drop of about 260 m and snow tubing."
+   },
+   {
+    "label": "Look into Blackwater Canyon from Lindy Point",
+    "kind": "vista",
+    "season": "spring to autumn",
+    "note": "A nature trail near the Blackwater Falls State Park lodge leads to this overlook with a view south into the canyon."
+   },
+   {
+    "label": "Hike Dolly Sods Wilderness",
+    "kind": "trail",
+    "season": "summer to autumn",
+    "note": "About 9 km southeast, a high plateau of heath barrens, wind-flagged trees, grassy meadows and old sphagnum bogs in the Monongahela National Forest, much of it at an elevation of nearly 1,200 m."
+   },
+   {
+    "label": "Visit the Fairfax Stone",
+    "kind": "historic",
+    "season": "spring to autumn",
+    "note": "A four-acre state park about 5 km north of Thomas, at the source of the North Branch of the Potomac, marking the boundary stone first placed in October 1746; no buildings or restrooms."
+   },
+   {
+    "label": "Ride the mountain-bike trails around Davis",
+    "kind": "trail",
+    "season": "summer",
+    "note": "Trails such as the Plantation Trail and Moon Rocks start near town, with more in Blackwater Falls State Park."
+   }
+  ]
  },
  "experience": {
-  "feel": "Canaan Valley feels like northern Maine dropped into West Virginia — a 980 m plateau basin where summer afternoons rarely exceed 24°C, winter nights often fall well below −15°C, and red spruce, balsam fir, and cranberry bogs survive as Pleistocene relicts at 39° north.",
+  "feel": "Cool, damp and northern. Summer afternoons reach about 24°C and nights fall near 12°C; winter afternoons hover near 3°C, nights near −7°C, and snow lies on the ground on about 140 days a year.",
   "seasons": {
-   "winter": "Severe and boreal — afternoons near freezing, nights near −7°C and often far colder as cold pools form on clear nights, with cross-country skiing on some of the East's best Nordic terrain.",
-   "spring": "Late and cautious — frost possible into May, bogs greening slowly, and the first warm afternoons in June feeling like a gift after a long cold season.",
-   "summer": "Cool and lush — highs near 24°C, evenings in the low teens, and a mountain-biking and hiking season that never overheats even in August.",
-   "autumn": "Brief and golden — hardwood color on the surrounding ridges, the first hard frosts arriving early, and boreal relict ecosystems preparing for another long winter."
+   "winter": "Afternoons near 3°C and nights near −7°C, often much colder on clear nights; the coldest night of an average year reaches about −23°C. NOAA’s 1991–2020 normal at the Canaan Valley #2 station is about 375 cm of snowfall a year, and northwest winds bring upslope snow.",
+   "spring": "Slow to arrive: afternoons climb from about 8°C in March to 19°C in May, while nights stay near or below freezing until May. In one year in ten the last freeze in Tucker County comes as late as mid June.",
+   "summer": "Afternoons near 24°C and nights near 12°C, with no days above 35°C in an average year. The valley station has still recorded frost in June, July and August, and cotton grass blooms in the wetlands in late August.",
+   "autumn": "Afternoons fall from about 21°C in September to 9°C in November. The first freeze usually comes in mid September in eastern Tucker County, and autumn is the driest season, at about 315 mm."
   },
-  "travelerFit": "Visitors come for Blackwater Falls, Canaan Valley Resort cross-country skiing, and one of the most ecologically rare cold-pool basins in eastern North America.",
-  "residentFit": "It rewards boreal-ecosystem lovers and solitude seekers who accept a frost-free season of under five months and remote Allegheny plateau logistics.",
-  "texture": "An Appalachian climate anomaly of global conservation value — the main things to weigh are brutal winter cold, a very short growing season, and limited specialty care beyond Elkins."
+  "travelerFit": "Visitors come for Blackwater Falls, the boardwalks and trails of the national wildlife refuge, downhill and Nordic skiing in a reliably snowy winter, mountain biking around Davis, and Dolly Sods to the southeast.",
+  "residentFit": "It suits skiers, naturalists and people who prefer cool summers, provided they accept a short, frosty growing season, wet ground, months of snow and small towns with few services.",
+  "texture": "The same cold, wet floor that keeps northern bog plants alive makes for frost in summer, snow on the ground for about five months and wetlands across much of the valley floor."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Davis 3SE coop",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Validation status: reviewed exception, awaiting a reviewed station mapping; grid cell at an elevation of 988 m.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "USGS Allegheny relict bogs",
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Canaan Valley #2 (USC00461397), annual normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of 992 m; about 159 nights a year below freezing; annual precipitation 56.2 in (about 1,430 mm).",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00461397&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-TMIN-AVGNDS-LSTH032,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL"
+   },
+   {
+    "label": "Wikipedia — Canaan Valley (geography, geology, climate tables for Canaan Valley #2 and Davis 3SE, history, ecology)",
+    "kind": "other",
+    "note": "Climate tables cite NOAA normals and xmACIS; snowfall normal 147.6 in (about 375 cm).",
+    "url": "https://en.wikipedia.org/wiki/Canaan_Valley"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, West Virginia",
+    "kind": "usda",
+    "note": "Editor’s reading of the state map: two small 5b pockets on the Canaan Valley floor within zone 6a. A ZIP lookup for Davis (26260) gives 6a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/WV300_HS.png"
+   },
+   {
+    "label": "U.S. Fish & Wildlife Service — Canaan Valley National Wildlife Refuge",
+    "kind": "other",
+    "note": "Established 1994 as the 500th refuge; 18,986 acres (about 7,700 ha); largest wetland complex in West Virginia and the central Appalachians.",
+    "url": "https://www.fws.gov/refuge/canaan-valley"
+   },
+   {
+    "label": "U.S. Fish & Wildlife Service — Canaan Valley NWR, Our Work (red spruce and Upper Blackwater restoration)",
+    "kind": "other",
+    "url": "https://www.fws.gov/locations/canaan-valley-national-wildlife-refuge/our-work"
+   },
+   {
+    "label": "National Weather Service Charleston — Spring freeze dates",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/rlx/springfreeze"
+   },
+   {
+    "label": "National Weather Service Charleston — Fall freeze dates",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/rlx/fallfreeze"
+   },
+   {
+    "label": "EPA — What Climate Change Means for West Virginia (EPA 430-F-16-050, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/production/files/2016-09/documents/climate-change-wv.pdf"
+   },
+   {
+    "label": "USGS — Depositional aspects of the November 1985 flood on Cheat River and Black Fork, West Virginia",
     "kind": "usgs",
-    "url": "https://www.usgs.gov/"
+    "url": "https://www.usgs.gov/publications/depositional-aspects-november-1985-flood-cheat-river-and-black-fork-west-virginia"
+   },
+   {
+    "label": "Wikipedia — 1985 Election Day floods",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1985_Election_Day_floods"
+   },
+   {
+    "label": "Wikipedia — Canaan Valley National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Canaan_Valley_National_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — Blackwater Falls State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Blackwater_Falls_State_Park"
+   },
+   {
+    "label": "Wikipedia — Canaan Valley Resort State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Canaan_Valley_Resort_State_Park"
+   },
+   {
+    "label": "Wikipedia — Tucker County, West Virginia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tucker_County,_West_Virginia"
+   },
+   {
+    "label": "Wikimedia Commons — CanaanValley3.JPG (hero photograph, CC BY-SA 4.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:CanaanValley3.JPG"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Davis 3SE (USC00462211), station location",
+    "kind": "noaa",
+    "note": "Station at 39.098° N, 79.432° W, at an elevation of 1,132 m.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00462211&format=csv&dataTypes=ANN-TMIN-NORMAL&includeStationLocation=1&includeStationName=1"
+   },
+   {
+    "label": "National Weather Service Charleston — 10 % spring freeze map (last 32°F, i.e. 0°C)",
+    "kind": "noaa",
+    "note": "Latest class, over the Canaan Valley area: 11–20 June.",
+    "url": "https://www.weather.gov/images/rlx/Climate/10spring.gif"
+   },
+   {
+    "label": "National Weather Service Charleston — 10 % fall freeze map",
+    "kind": "noaa",
+    "note": "Earliest class, over the Canaan Valley area: 15–30 August.",
+    "url": "https://www.weather.gov/images/rlx/Climate/10fall.gif"
+   },
+   {
+    "label": "National Weather Service Charleston — average first fall freeze map",
+    "kind": "noaa",
+    "note": "Pocket over the Canaan Valley area: 10–20 September.",
+    "url": "https://www.weather.gov/images/rlx/Climate/50fall.gif"
+   },
+   {
+    "label": "Wikipedia — Davis, West Virginia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Davis,_West_Virginia"
+   },
+   {
+    "label": "Wikipedia — Thomas, West Virginia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thomas,_West_Virginia"
+   },
+   {
+    "label": "Wikipedia — West Virginia Central and Pittsburg Railway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/West_Virginia_Central_and_Pittsburg_Railway"
+   },
+   {
+    "label": "Wikipedia — Fairfax Stone Historical Monument State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fairfax_Stone_Historical_Monument_State_Park"
+   },
+   {
+    "label": "Wikipedia — Dolly Sods Wilderness",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dolly_Sods_Wilderness"
+   },
+   {
+    "label": "Wikipedia — Shawnee Trail (West Virginia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shawnee_Trail_(West_Virginia)"
+   },
+   {
+    "label": "Wikipedia — Henry G. Davis",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Henry_G._Davis"
+   },
+   {
+    "label": "Wikipedia — Corridor H",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Corridor_H"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Canaan Valley series (read via search result)",
+    "kind": "usda",
+    "note": "Reaction ultra acid to extremely acid; type pedon near pH 2.9–3.3.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CANAAN_VALLEY.html"
+   },
+   {
+    "label": "GSA 2015 Annual Meeting abstract — radiocarbon dating Histosols in Canaan Valley NWR (read via search result)",
+    "kind": "academic",
+    "note": "Peat 0.4–3.0 m thick, mostly less than 2 m.",
+    "url": "https://gsa.confex.com/gsa/2015AM/webprogram/Paper268178.html"
+   },
+   {
+    "label": "e-WV: The West Virginia Encyclopedia — Superstorm Sandy snow (read via search result)",
+    "kind": "other",
+    "note": "Maximum snow depth 25 in (about 64 cm) at Canaan Heights near Davis.",
+    "url": "https://wvencyclopedia.org/entries/2304"
+   },
+   {
+    "label": "WVDEP — statewide air-quality advisory remains in effect, June 2023 (read via search result)",
+    "kind": "other",
+    "note": "AQI for most of West Virginia 151–200 (red) on 29 June 2023.",
+    "url": "https://dep.wv.gov/news/Pages/Air-Quality-Update---WVDEP,-DHHR-statewide-air-quality-advisory-remains-in-effect.aspx"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the sheet’s validation status is a reviewed exception awaiting a reviewed station mapping, at moderate confidence, and the grid cell lies 8 m above the stated elevation. Station figures come from NOAA’s Canaan Valley #2 and Davis 3SE records, whose periods differ from the grid. The valley’s cold-air pooling is reported by researchers and shown in station record lows, not in monthly means. The hardiness zone is the editor’s reading of the 2023 state map, the soil pH range is an editor’s reading of published acidity classes, and risk levels are editorial.",
   "climateChange": {
-   "outlook2050": "Warmer winters, longer growing seasons; boreal relict ecosystems under stress.",
-   "outlook2100": "Risk of losing spruce-fir community; climate shifting out of cold-pool regime.",
+   "outlook2050": "EPA reports that most of West Virginia warmed by about 0.3–0.6°C over the last century and expects heavier downpours, earlier snowmelt and a shorter season of snow cover, which could shorten ski seasons. The atlas record itself shows almost no change in summer afternoons or January nights between 1991–2020 and 1996–2025.",
+   "outlook2100": "EPA expects habitat for brook trout and other cold-water fish to shrink as streams warm, and forest composition to shift. No downscaled projection for the valley is held here; the refuge is replanting red spruce partly to make those forests more resilient to rising temperatures.",
    "keyShifts": [
     {
-     "variable": "Winter cold extremes",
-     "direction": "down"
+     "variable": "Heavy downpours",
+     "direction": "up",
+     "note": "EPA: precipitation from extremely heavy storms in the eastern United States rose by more than 25% after 1958, and downpours are likely to keep increasing."
     },
     {
-     "variable": "Ecosystem composition",
-     "direction": "mixed"
+     "variable": "Snow-cover season",
+     "direction": "down",
+     "note": "EPA expects higher temperatures to shorten the season when the ground is snow-covered, with effects on skiing."
+    },
+    {
+     "variable": "Cold-water stream habitat",
+     "direction": "down",
+     "note": "EPA expects suitable habitat for native brook trout to shrink as some streams become too warm; the refuge surveys its streams for brook trout."
+    },
+    {
+     "variable": "Red spruce forest",
+     "direction": "mixed",
+     "note": "The refuge reports more than 300,000 trees planted in its red spruce restoration, partly to safeguard the forest against rising temperatures, after logging removed it a century ago."
     }
    ],
-   "resilienceNote": "An increasingly rare climate pocket; conservation value is high."
+   "resilienceNote": "In the editor’s reading, the cold pool depends on the basin’s shape and on clear, calm nights, so it should persist as the background warms; what may change first is the length of the snow season and the stream temperatures that brook trout and the wetlands depend on."
   },
   "deepSections": [
    {
-    "id": "canaan-boreal-basin",
-    "title": "A boreal basin inside the central Appalachians",
+    "id": "canaan-cold-floor",
+    "title": "Cold nights on a flat valley floor",
     "paragraphs": [
-     "Canaan Valley behaves colder than its latitude because elevation and shape work together. The basin floor radiates freely on clear nights, while surrounding ridges slow the export of dense air. Peat and wetland surfaces then reinforce the cool, damp microclimate.",
-     "That is why red spruce, balsam fir, sphagnum, and cranberry bog communities persist here while warmer Appalachian valleys nearby support very different forests. The anomaly is ecological, not just statistical."
+     "Canaan Valley’s floor is nearly flat and lies at an elevation of about 980 m, with ridges rising about 380 m above it and a single outlet where the Blackwater River cuts through to its falls. On clear, calm nights the ground loses heat quickly and the air touching it grows dense. In a closed basin that air has little way out, and researchers have described some of the most frequent and intense temperature inversions in eastern North America here.",
+     "Monthly means barely show it. In NOAA’s records, average January nights on the valley floor and at the Davis 3SE station, about 140 m higher, are both near −8°C to −9°C. The difference appears on the extreme nights: the valley station, recording since 1944, has seen −3°C in July and −33°C in January, while the Davis 3SE station, recording since 2002, has not fallen below 4°C in July. The periods differ, so the comparison is indicative rather than exact. The 2023 USDA hardiness map also marks two colder 5b pockets on the valley floor within the surrounding 6a."
     ]
    },
    {
-    "id": "canaan-conservation-pressure",
-    "title": "Cold refuge under a warming ceiling",
+    "id": "canaan-snow-season",
+    "title": "Snow, wet ground and a short season",
     "paragraphs": [
-     "Warming does not erase the basin shape, but it does raise the background climate that the cold pool starts from. Snowpack duration, spruce-fir stress, and wetland hydrology become the key variables to watch.",
-     "For visitors and residents, the practical trade is solitude and cool summer air in exchange for a short growing season, persistent wet ground, and winter conditions that can feel much farther north than West Virginia suggests."
+     "Snow defines the valley’s year. NOAA’s 1991–2020 normal at the Canaan Valley #2 station is about 375 cm of snowfall, with snow falling on about 51 days a year, and the atlas record has snow on the ground on about 140 days. Prolonged northwest winds off the Great Lakes lift moist air up the mountains and can bring blizzards, and nor’easters occasionally reach the valley from the east. In late October 2012 Superstorm Sandy left snow about 64 cm deep near Davis.",
+     "The growing season is correspondingly short. The atlas record gives about 146 days between the last and first frosts in an average year and about 147 frost days a year, while the Weather Service maps the average first autumn freeze in eastern Tucker County in mid September and, in one year in ten, the last spring freeze as late as mid June. Precipitation is plentiful, about 1,530 mm a year, and the wettest months are May and July."
+    ]
+   },
+   {
+    "id": "canaan-wetland-refuge",
+    "title": "A wetland kept whole by a power company",
+    "paragraphs": [
+     "In 1923 the West Virginia Power and Transmission Company, later Allegheny Power, bought about 5,350 ha in the northern half of the valley, planning a hydroelectric project. The purchase kept that land from being drained and built on. When Allegheny Power sought permits in 1970 for a hydroelectric project, licensed in 1977 as a pumped-storage plant, the reservoir would have flooded about 3,200 ha, including all of the wetland. The Army Corps of Engineers denied a Clean Water Act permit in 1978, and the Supreme Court declined to hear the appeal in 1988.",
+     "The refuge followed in 1994, the 500th in the country, and grew in 2002 when Allegheny sold about 4,900 ha to the government. It now covers 18,986 acres, about 7,700 ha, and protects the largest wetland complex in West Virginia and the central Appalachians, with about 580 plant species and 288 animal species. Five of the 80 known populations of the threatened Cheat Mountain salamander live on the refuge, and volunteers have helped plant more than 300,000 trees to bring back red spruce forest."
     ]
    }
   ]
  },
  "history": {
-  "why": "Canaan is a high Allegheny plateau basin, a canoe-shaped trough near 980 m ringed by Cabin, Canaan, and Brown mountains. Cold air drains off those ridges on clear nights and ponds on the peat-rich floor, where sphagnum and cranberry muck conduct heat poorly. The geometry is a frost hollow more typical of boreal country than of 39° north. Elevation already cuts summer warmth; the closed basin then adds inversions that can frost any month. Relict red spruce, balsam fir, and bog plants persist because this cold pool has outlasted the retreat of Pleistocene climate from the surrounding ridges.",
-  "immersive": "Walk the valley boardwalks and the air feels a latitude farther north: red spruce, yellow birch, and cranberry in standing water, with fog hanging after a clear night. Ridges around the basin trap radiatively cooled air so that dawn on the peat flats can be sharp even in July. Davis, on the Blackwater rim, sits slightly above the deepest pool, yet the same Allegheny height keeps afternoons modest. Snow lingers on north-facing Cabin Mountain slopes into spring, which is why downhill skiing took root here. The tradeoff is a short, uncertain growing season and a wetland complex that floods, freezes, and stores water in ways a typical Appalachian cove does not.",
+  "why": "Canaan Valley is a flat-floored, bathtub-shaped basin carved into the Blackwater Anticline, with its floor at an elevation of about 980 m between Canaan Mountain to the west and Cabin Mountain to the east. The Blackwater River leaves only through a gap between Brown and Canaan mountains. On clear, calm nights air chilled by the ground can collect on that enclosed floor, and researchers describe unusually frequent and intense inversions here; the valley station has recorded frost in June, July and August. That cold, wet floor of peat bogs and shrub swamps is why plants of far northern bogs still grow at 39° north.",
+  "immersive": "On the refuge boardwalks the ground underfoot is water, peat and shrub swamp, with large cranberry, sedges and mosses, and red spruce on the higher ground around it. After a clear, calm night the air on the floor can be much colder than on the ridges above, and the valley station has recorded frost even in July. The valley side of Cabin Mountain, shaded from the sun, often holds snow into April, and skiers began cutting slopes there in 1950. The tradeoff is a short, uncertain growing season and a wetland that floods, freezes and stays wet in ways a typical Appalachian valley does not.",
   "seasons": {
-   "summer": "Cool and green, with a northern edge — afternoons near 24°C, but nights that drop to about 12°C on the valley floor and occasionally flirt with frost even in July, when cold air drains off the ridges into the bogs. Thunderstorms roll through often, mist lifts off the wetlands at dawn, and wild blueberries ripen on the high ground by August."
+   "summer": "Cool and green, with a northern edge: afternoons near 24°C and nights near 12°C on the valley floor, and frost recorded at the valley station even in July. In late August cotton grass, a sedge found mostly in Alaska and Canada, blooms in the wetlands."
   },
   "history": [
-   "In October 1746 a survey party struggled across these mountains to mark the western boundary of Lord Fairfax's vast Virginia estate, and planted a stone at the source of the Potomac's North Branch. One surveyor, Thomas Lewis, kept a journal that is one of the best complaints ever written about the Alleghenies: endless rain, laurel thickets so dense the men had to crawl, horses tumbling down rocks, and the general impression of a country nobody in their right mind would try to settle. For a long time, nobody did. The high valley beside his route stayed a wilderness of red spruce, bogs and rhododendron for more than a century, and the settlers who eventually ventured in named it, perhaps hopefully, Canaan — the promised land.",
-   "The Shawnee and Seneca had hunted these ridges, but the cold, wet valley floor never held villages; the last elk in the eastern mountains survived here until the nineteenth century. Then came the railroad. In 1884 the West Virginia Central reached the Blackwater River, and the coal baron Henry Gassaway Davis — later, at eighty, the oldest major-party candidate for vice president in American history — laid out a town named after himself. Lumber companies cut the great spruce forests of the valley in a few decades, and fires that followed burned not only the slash but the thick organic soil beneath it, leaving bare rock and stumps where the forest had stood for millennia.",
-   "By the 1920s the timber was gone and the valley was a burnt-over pasture with a few farms and hunting camps. Its revival came slowly: a state park in 1963, a state-park ski resort in 1971 (private ski areas had run in the valley since 1951), and a long fight in the 1970s and 1980s over an electric utility's plan to flood the valley for a pumped-storage power project. The plan was defeated, and in 1994 Canaan Valley became the five-hundredth national wildlife refuge in the country, protecting the largest wetland in West Virginia — and the coldest, most northern-feeling valley in the eastern United States."
+   "The Shawnee Trail, a branch of the Great Indian Warpath used by the Shawnee, Tuscarora and Seneca nations for trade and war, crossed the Allegheny crests to the south, near the future site of Harman. The first Europeans known to have seen Canaan Valley were the surveyors of the Fairfax Line, who crossed Canaan Mountain with great difficulty in 1746 and set the Fairfax Stone at the source of the Potomac’s North Branch. Local legend credits a German settler, Henry Fansler, with naming the valley in 1748; he farmed on Freeman Creek for three years before hard winters drove him out. The last wild elk in what became West Virginia were probably killed here about 1843, and the first lasting settler, Solomon Cosner, arrived only in 1864.",
+   "The railroad changed everything. By 1884 Henry Gassaway Davis’s West Virginia Central and Pittsburg Railway reached the site of the future town of Davis, which became a centre of logging, sawmills and tanning. Lumbermen cleared the valley floor’s dense red spruce between 1888 and 1922, and from 1907 the Babcock Lumber Company, working out of Davis, clearcut the ridges of Tucker County. Fires followed the slash: by 1910 they burned continuously in places, and in 1914 the ground burned for six months, leaving bare rock and thin mineral soil.",
+   "Recovery came slowly. The southern third of the valley joined the new Monongahela National Forest in 1920, West Virginia Route 32 crossed the south end from Davis to Harman in 1932, and electricity arrived in 1938. Skiers from Washington began cutting slopes on Cabin Mountain in the early 1950s, and Canaan Valley Resort State Park opened around the ski slopes in 1971. The valley became a National Natural Landmark in 1974, and after a long fight over a pumped-storage power project, Canaan Valley National Wildlife Refuge was established in 1994."
   ],
   "deepTitle": "Spruce, fire, refuge",
   "deep": [
-   "The Fairfax Stone, which Lewis's party set up in 1746, marked one of the strangest boundaries in colonial history. Thomas, Lord Fairfax, owned some 21,000 square kilometres of northern Virginia granted to his family by the king, and the stone fixed the western end of a line that defined his empire. A young surveyor named George Washington worked for Fairfax a few years later, and the stone's site is now a tiny state park a short drive north of Davis.",
-   "Henry Gassaway Davis built a fortune in coal, timber and railroads and served as a U.S. senator from West Virginia. His company towns of Davis and Thomas boomed with mills and miners, and his railroad carried the valley's spruce out by the trainload. In 1904, already eighty years old, he was the Democratic nominee for vice president alongside Alton Parker; they lost in a landslide to Theodore Roosevelt.",
-   "Logging on the scale practised here destroyed more than the trees. Without the dense canopy, the deep humus that had built up over centuries dried out and burned, sometimes smouldering underground for months. The Blackwater River, stained dark as tea by the tannins of hemlock and spruce, still pours over Blackwater Falls just outside Davis, and red spruce has slowly returned to parts of the valley, but ecologists consider the forests only partly recovered a century later.",
-   "The battle over the pumped-storage project ran for nearly two decades. Allegheny Power wanted to dam the Blackwater and turn much of the valley into a reservoir; conservationists argued that the wetlands were irreplaceable. Federal agencies eventually denied the key permit, and the land passed to the Fish and Wildlife Service. Today the refuge protects woodcock, beaver, and boreal plants such as cranberry, which persist this far south only because the valley's cold-air pool keeps nights so chilly — a refuge that warming summers may test."
+   "The Fairfax Stone, first placed on 23 October 1746 by a party led by Peter Jefferson, Thomas Jefferson’s father, and Thomas Lewis, settled a boundary dispute over Lord Fairfax’s Northern Neck grant. From it the Fairfax Line ran about 124 km southeast to the source of the Rappahannock. The spot is now a four-acre state park a few kilometres north of Thomas, with no buildings, at the source of the North Branch of the Potomac.",
+   "Henry Gassaway Davis, born in Maryland in 1823, was a railroad builder who served in the U.S. Senate from 1871 to 1883 and, with his son-in-law Stephen B. Elkins, built Davis Coal and Coke into one of the largest coal companies in the world. Thomas, named for his brother, had nine producing mines within about 1.6 km of the company office at its 1915 peak. In 1904 the Democrats nominated Davis, then 80, for vice president alongside Alton B. Parker, making him the oldest person ever on a major party’s national ticket.",
+   "The naturalist Maurice Brooks wrote that the ground fire after logging smouldered for months, that Davis was saved only by trenches kept filled with water from the Blackwater River, and that the soil left behind was often well below the old forest floor. In the late 1930s the Civilian Conservation Corps trucked dark muck from the valley up Canaan Mountain to plant spruce seedlings where no soil remained, and by the 1940s a young spruce forest stood on the slopes.",
+   "Skiing came from the air: members of the Washington Ski Club chose the Canaan side of Cabin Mountain in 1950–51 on the strength of pilots’ reports. Their Cabin Mountain Ski Area, with two rope tows, was the first commercial ski area south of the Mason–Dixon line. In 1959 the Weiss Knob ski area installed West Virginia’s first snowmaking equipment, and that first season about 1,050 cm of snow fell and buried it."
   ]
  },
  "hero": {
   "file": "CanaanValley3.JPG",
-  "alt": "The northern half of Canaan Valley seen from Harmon Knob, West Virginia"
+  "alt": "The northern half of Canaan Valley, West Virginia, seen from Harmon Knob on 24 May 2015"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons near 25°C, January nights near −9°C, about 1,530 mm precipitation, snow on the ground on about 140 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "warmestMonthHighC 24.6; coldestMonthLowC −8.6; annual precipMm 1529.4; snowpackDays 140.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel / seasons.winter / seasons.summer",
+    "claim": "Winter afternoons near 3°C, nights near −7°C; summer afternoons near 24°C, nights near 12°C; coldest night about −23°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 2.5, meanLowC −7.2; summer meanHighC 23.8, meanLowC 12.3; coldestNightOfAnAverageYearC −22.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring / autumn",
+    "claim": "March 8°C to May 19°C; September 21°C to November 9°C; autumn driest at about 315 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 8, May 19.1, Sep 20.9, Nov 8.6; autumn precipMm 313.8 (lowest season)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "About 99–164 mm in every month; longest dry spell about 13 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm min 98.6 (Nov), max 163.6 (Jul); longestDrySpellDays 12.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "About 146 frost-free days, about 147 frost days, wettest months May and July",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 146; frostDays 147.4; precipMm May 163.0, Jul 163.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat / extremeCold; profile.climateChange.outlook2050",
+    "claim": "No days above 35°C; almost no change in summer afternoons or January nights since 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 0; jjaHighDeltaC −0.1; janLowDeltaC 0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldest month mean about −3.9°C; warmest month mean about 19°C; five months above 10°C; no dry season",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.localContrast / nearbyContrasts (Morgantown, Oakland)",
+    "claim": "Morgantown summer afternoons near 28°C, snow on the ground about 58 days; Oakland winter nights near −6.5°C, 161 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "morgantown-wv summer meanHighC 28.1, winter meanLowC −4.2, snowpackDays 58; oakland-md winter meanLowC −6.5, frostFreeDays 161",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.reliefContext / place.elevationM",
+    "claim": "Valley about 21 km long, 4.8–8 km wide, floor about 980 m, ridges 380 m higher to Weiss Knob, Blackwater Anticline, exits between Brown and Canaan mountains",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Canaan_Valley",
+    "quote": "about 13 miles (21 km) long and 3 to 5 miles (4.8 to 8.0 km) wide … average valley floor elevation is 3,200 feet (980 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct / deepSections[0]",
+    "claim": "Researchers report some of the most frequent and intense inversions in eastern North America",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Canaan_Valley",
+    "quote": "the valley is prone to some of the most frequent and intense temperature inversions in eastern North America",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct / nearbyContrasts",
+    "claim": "Canaan Valley #2 record lows −4, −3, −4°C in Jun–Aug (since 1944), −33°C in January, high 37°C; Davis 3SE record lows 0, 4, 5°C (since 2002)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Canaan_Valley",
+    "quote": "Record low °F (°C) … 24 (−4) | 27 (−3) | 25 (−4) … Davis 3SE … 32 (0) | 40 (4) | 41 (5)",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter / deepSections[1]",
+    "claim": "1991–2020 snowfall normal about 375 cm, snow falling on about 51 days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Canaan_Valley",
+    "quote": "Average snowfall inches (cm) … 147.6 (374.11) … Average snowy days … 50.9",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "About 159 nights a year below freezing at Canaan Valley #2; annual precipitation 1,427 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00461397&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-TMIN-AVGNDS-LSTH032,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL",
+    "quote": "ANN-PRCP-NORMAL 56.20; ANN-TMIN-AVGNDS-LSTH032 158.7",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Davis 3SE at an elevation of about 1,130 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00462211&format=csv&dataTypes=ANN-TMIN-NORMAL&includeStationLocation=1&includeStationName=1",
+    "quote": "DAVIS 3SE, WV US, 39.0981, −79.4322, 1132.3",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA map shows 5b pockets on the valley floor within 6a",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/WV300_HS.png",
+    "quote": "State map: two light-blue (5b) pockets in eastern Tucker County inside green (6a)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard / experience.seasons.spring",
+    "claim": "Last freeze in one year in ten as late as mid June",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/images/rlx/Climate/10spring.gif",
+    "quote": "10 Percent range for the last 32 degree temperature in spring … 6/11 to 6/20",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard / seasons.autumn",
+    "claim": "First freeze in one year in ten as early as mid to late August; median mid September",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/images/rlx/Climate/10fall.gif",
+    "quote": "10 Percent chance of a 32 degree temperature for fall … 8/15 to 8/30; average first 32 degree F … 9/10 to 9/20",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.phRange / notes",
+    "claim": "Canaan Valley peat ultra to extremely acid, near pH 3",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CANAAN_VALLEY.html",
+    "quote": "soil reaction of ultra acid to extremely acid … surface peat layer is recorded at pH 2.92",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Peat up to about 3 m thick, mostly less than 2 m",
+    "verdict": "supported",
+    "sourceUrl": "https://gsa.confex.com/gsa/2015AM/webprogram/Paper268178.html",
+    "quote": "peat thickness ranges from 0.4 to 3.0 m, and that total thickness across most of the peatlands is under 2 m",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.biome / history.seasons.summer",
+    "claim": "Large cranberry, Canadian blueberry, cotton grass blooming in late August, a sedge found mostly in Alaska and Canada",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Canaan_Valley",
+    "quote": "the large cranberry and the Canadian blueberry … Late August experiences impressive blooms of cotton grass, a sedge otherwise found mostly in Alaska and Canada",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2] / place.thingsToDo[1]",
+    "claim": "Refuge established 1994, 500th, 18,986 acres, 580 plant and 288 animal species, largest wetland complex in WV and central Appalachians; dogs barred from Freeland Boardwalk",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/canaan-valley",
+    "quote": "established in 1994, is the nation's 500th refuge and currently encompasses 18,986 acres … 580 plant species and 288 animal species",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]; climateChange; deepSections[2]",
+    "claim": "Over 34 miles of trails; spring prescribed burns; 300,000 trees planted; 5 of 80 Cheat Mountain salamander populations; brook trout stream surveys",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/locations/canaan-valley-national-wildlife-refuge/our-work",
+    "quote": "manages over 34 miles of trails … more than 300,000 trees planted … Of the 80 known populations, the refuge hosts five",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "1923 WVPTC purchase of 13,230 acres; 1970 permits; about 8,000 acres flooded; Corps denial; Supreme Court 1988; 2002 sale of 12,000 acres",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Canaan_Valley",
+    "quote": "bought 13,230 acres … in the northern half of the Valley … flooding of about 8,000 acres … including all of the wetland",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Fairfax Line surveyors 1746; Fansler 1748, Freeman Creek three years; elk about 1843; Cosner 1864; logging 1888–1922; MNF 1920; WV 32 in 1932; electricity 1938; NNL 1974",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Canaan_Valley",
+    "quote": "Solomon W. Cosner began living at Fansler's old homestead in 1864",
+    "via": "page"
+   },
+   {
+    "field": "history.history / risks.wildfire",
+    "claim": "Babcock clearcut from 1907; fires continuous by 1910; ground burned six months in 1914",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucker_County,_West_Virginia",
+    "quote": "In 1914, with the county virtually denuded of standing trees, the ground burned continually for 6 months",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Brooks on months-long ground fire, trenches saving Davis, soil lowered; CCC trucked muck soil up Canaan Mountain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Canaan_Valley",
+    "quote": "The village of Davis was saved by a series of deep trenches around it, these kept filled with water carried from the Blackwater River",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Shawnee Trail used by Shawnee, Tuscarora and Seneca, crossed Allegheny crests near future Harman",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Trail_(West_Virginia)",
+    "quote": "crossed the crests of the Allegheny Mountains … This segment passed near the future sites of Harman and Bowden",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3] / thingsToDo / settlements",
+    "claim": "Washington Ski Club 1950–51 on pilots’ reports; Cabin Mountain Ski Area first south of Mason–Dixon; 1959 snowmaking, 412 in (1,050 cm); resort park 1971, golf 1972, vertical 259 m, tubing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Canaan_Valley_Resort_State_Park",
+    "quote": "the first snowmaking equipment in West Virginia; in its first season, 412 inches (1,050 cm) of snow fell",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0] / thingsToDo",
+    "claim": "Davis incorporated 1889, 600 (2020), named for H. G. Davis or family; White Grass 1959/1979, over 50 km groomed; Plantation Trail, Moon Rocks; PVTA from 29 Jan 2026; data center criticism",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Davis,_West_Virginia",
+    "quote": "Originally opened in 1959 as the Weiss Knob Ski Area … reopened in 1979 as White Grass … over 50 kilometers of groomed trails",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Railway reached site of Davis by 1884; logging, sawmills, tanning",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/West_Virginia_Central_and_Pittsburg_Railway",
+    "quote": "By 1884 the line reached Fairfax, WV and the location of the future town of Davis",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Thomas platted 1884, named for Thomas Beall Davis, nine mines within a mile in 1915, 611 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thomas,_West_Virginia",
+    "quote": "At the peak of its operations in 1915, there were nine producing mines within a mile of the company's office",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3] / liveSignals",
+    "claim": "Tucker County 6,762 (2020), fourth-least populous, seat Parsons, median age 49.7",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucker_County,_West_Virginia",
+    "quote": "the population was 6,762, making it West Virginia's fourth-least populous county. Its county seat is Parsons",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0] / [4]",
+    "claim": "Falls about 19 m, ice over, park about 3 km southwest of Davis; Lindy Point trail near lodge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blackwater_Falls_State_Park",
+    "quote": "Blackwater Falls, a 62-foot (19 m) cascade … In winter, the Falls often ice over completely",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Dolly Sods: heath barrens, flagged trees, meadows, old sphagnum bogs, much near 1,200 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dolly_Sods_Wilderness",
+    "quote": "Much of the high plateau section lies at nearly 4,000 ft (1,200 m) elevation",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6] / history.deep[0]",
+    "claim": "Four-acre park, no buildings or restrooms; stone placed 23 Oct 1746 by Peter Jefferson and Thomas Lewis; line 124 km southeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fairfax_Stone_Historical_Monument_State_Park",
+    "quote": "The original stone was placed on October 23, 1746 … a distance of 77 miles (124 km)",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "H. G. Davis born 1823 in Maryland; Senate 1871–1883; Davis Coal and Coke with Elkins; 1904 VP nominee at 80, oldest on a major ticket",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Henry_G._Davis",
+    "quote": "At 80 years old, he was the oldest person ever on a major American party's national ticket",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Corridor H four-lane Davis–Wardensville opened 2002–2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Corridor_H",
+    "quote": "the segment between Davis and Wardensville was constructed in segments which opened during 2002–2016",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "1985 flood exceeded all historic events on the Cheat and most tributaries",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/depositional-aspects-november-1985-flood-cheat-river-and-black-fork-west-virginia",
+    "quote": "produced floods that exceeded all historic events on Cheat River and most of its tributaries",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "18 stores in Parsons never reopened",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1985_Election_Day_floods",
+    "quote": "18 stores never reopened following the floods",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange / risks",
+    "claim": "WV warmed 0.5–1°F; heavy-storm precipitation up more than 25 % since 1958; shorter snow season; brook trout habitat shrinking; landslides with flood disasters",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/production/files/2016-09/documents/climate-change-wv.pdf",
+    "quote": "precipitation from extremely heavy storms in the eastern United States has increased by more than 25 percent since 1958",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Sandy left 64 cm (25 in) at Canaan Heights near Davis",
+    "verdict": "supported",
+    "sourceUrl": "https://wvencyclopedia.org/entries/2304",
+    "quote": "maximum snow depth of 25 inches at Canaan Heights near Davis",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Most of WV in red AQI range on 29 June 2023 under statewide advisory",
+    "verdict": "supported",
+    "sourceUrl": "https://dep.wv.gov/news/Pages/Air-Quality-Update---WVDEP,-DHHR-statewide-air-quality-advisory-remains-in-effect.aspx",
+    "quote": "Air Quality Index (AQI) scores for most of West Virginia are in the 151-200 range (Red)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts / thingsToDo / settlements (directions)",
+    "claim": "Morgantown 78 km NW, Oakland 40 km N, Dolly Sods 9 km SE, resort park 3 km SSW, Thomas 3 km NW of Davis, Fairfax Stone 5 km N of Thomas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Canaan_Valley_Resort_State_Park",
+    "quote": "Coordinates 39.02361; −79.46583 (bearings computed from Wikipedia coordinates; check-bearings 0 disagreements)",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "CanaanValley3.JPG shows the northern half of Canaan Valley from Harmon Knob, 24 May 2015, CC BY-SA 4.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CanaanValley3.JPG",
+    "quote": "View of the northern half of Canaan Valley, Tucker County, West Virginia, USA. Photo taken from atop Harmon Knob.",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort",
+    "was": "where frequent inversions trap cold night air and northern bog plants grow",
+    "now": "where researchers report frequent inversions on clear nights and northern bog plants grow",
+    "why": "The inversion claim rests on researchers’ reports relayed by Wikipedia, not on a published local measurement; stated as a report."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "large cranberry, Canadian blueberry, sedges and sphagnum",
+    "now": "large cranberry, Canadian blueberry, sedges and mosses",
+    "why": "The valley’s flora account names mosses, sedges, large cranberry and Canadian blueberry; sphagnum is not named for Canaan Valley in an opened source."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "a Nordic centre near Davis",
+    "now": "a Nordic centre in Davis",
+    "why": "Wikipedia: “Davis is also home to the White Grass Ski Touring Center.”"
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "while a station on Canaan Mountain, in a shorter record since 2002, has not fallen below about 0°C in summer",
+    "now": "while the Davis 3SE station, about 140 m higher and with a shorter record since 2002, has not fallen below about 0°C in summer",
+    "why": "NOAA lists Davis 3SE at 39.098° N, 79.432° W and an elevation of 1,132 m, inside the valley’s outline rather than on Canaan Mountain to the west; Wikipedia’s table label “Canaan Mountain” does not match the coordinates."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "today the wet floor rarely burns",
+    "now": "in the editor’s reading the wet floor rarely burns today",
+    "why": "Inference with no opened source; marked as the editor’s reading."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "most of its tributaries, including the Blackwater;",
+    "now": "most of its tributaries;",
+    "why": "The USGS abstract names the Cheat River and Black Fork but not the Blackwater."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "No local smoke source recurs, but smoke from Canadian wildfires pushed most of West Virginia into the unhealthy (red) air-quality range on 29–30 June 2023, under a statewide advisory.",
+    "now": "In the editor’s reading no local smoke source recurs, but smoke from Canadian wildfires put most of West Virginia in the unhealthy (red) air-quality range on 29 June 2023, under a statewide advisory issued on 28 June.",
+    "why": "WVDEP updates: most of the state was red on 29 June; on 30 June readings were orange to red."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Davis sits on US 48 (Corridor H), whose four-lane section east to Wardensville opened in stages in 2002–2016",
+    "now": "Corridor H (US 48) passes Davis; its four-lane section from just east of Davis to Wardensville opened in stages in 2002–2016",
+    "why": "Wikipedia: the four-lane segment begins east of Davis; the Parsons–Davis section is not yet upgraded."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "On the ridge west of the valley floor. Its 2002–2020 record lows",
+    "now": "At an elevation of about 1,130 m, about 140 m above the valley-floor station. Its 2002–2020 record lows",
+    "why": "NOAA station metadata place Davis 3SE at 1,132 m at 39.098° N, 79.432° W, not on the ridge west of the valley."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "about 3 km south-southwest; a lodge, cabins, campsites and an 18-hole golf course built in 1972.",
+    "now": "about 3 km south-southwest; it has a lodge (opened 1977), cabins, campsites and an 18-hole golf course built in 1972.",
+    "why": "Wikipedia: the golf course dates from 1972 and the lodge opened in 1977; the draft read as if all were built in 1972."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "A boardwalk in the southern part of Canaan Valley National Wildlife Refuge",
+    "now": "A boardwalk trail in Canaan Valley National Wildlife Refuge",
+    "why": "No opened source places the boardwalk in the southern part of the refuge."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "A trail from the Blackwater Falls State Park lodge leads to this overlook",
+    "now": "A nature trail near the Blackwater Falls State Park lodge leads to this overlook",
+    "why": "Wikipedia: “A nature trail near the park lodge leads to the more distant Lindy Point overlook.”"
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "as late as mid to late June in one year in ten",
+    "now": "as late as mid June (11–20 June) in one year in ten",
+    "why": "The NWS 10 % spring map’s latest class, over the Canaan Valley area, is 6/11–6/20."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 2023 USDA map shows the valley floor at about 5b, in pockets within zone 6a.",
+    "now": "The 2023 USDA state map shows two small 5b pockets on the valley floor within zone 6a; the ZIP code of Davis is listed as 6a, and the atlas record’s coldest night of an average year, about −23°C, sits on the 5b/6a line.",
+    "why": "The zone rests on reading small pockets on the state map; a ZIP lookup for Davis gives 6a and the sheet’s mean annual extreme minimum (−22.6°C) falls just inside 6a, so the uncertainty is stated."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "comes as late as mid to late June",
+    "now": "comes as late as mid June",
+    "why": "NWS 10 % spring freeze map: latest class 6/11–6/20."
+   },
+   {
+    "field": "experience.texture",
+    "was": "and ground too wet to build on across much of the valley",
+    "now": "and wetlands across much of the valley floor",
+    "why": "“Too wet to build on” is unsourced; the opened sources describe extensive wetlands."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "The refuge reports more than 300,000 spruce planted",
+    "now": "The refuge reports more than 300,000 trees planted in its red spruce restoration",
+    "why": "FWS says “more than 300,000 trees planted on the refuge”, not specifically spruce."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "on the valley floor and on the ridge-top Davis 3SE station are both",
+    "now": "on the valley floor and at the Davis 3SE station, about 140 m higher, are both",
+    "why": "NOAA metadata put Davis 3SE at 1,132 m inside the valley outline, not on a ridge top."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "while the Canaan Mountain station, recording since 2002,",
+    "now": "while the Davis 3SE station, recording since 2002,",
+    "why": "Same station; Wikipedia’s “Canaan Mountain” label does not match NOAA’s coordinates."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "When the company sought permits in 1970 for a pumped-storage plant, the reservoir",
+    "now": "When Allegheny Power sought permits in 1970 for a hydroelectric project, licensed in 1977 as a pumped-storage plant, the reservoir",
+    "why": "Wikipedia: Allegheny requested permits in 1970 for a hydroelectric facility; the pumped-storage licence came in 1977."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "The refuge followed in July 1994",
+    "now": "The refuge followed in 1994",
+    "why": "Opened sources give the year 1994 only."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "and staff and volunteers have planted more than 300,000 red spruce.",
+    "now": "and volunteers have helped plant more than 300,000 trees to bring back red spruce forest.",
+    "why": "FWS: “contributing to more than 300,000 trees planted on the refuge”."
+   },
+   {
+    "field": "history.immersive",
+    "was": "with large cranberry, sedges and sphagnum",
+    "now": "with large cranberry, sedges and mosses",
+    "why": "Sphagnum is not named for the valley in an opened source; Wikipedia names mosses."
+   },
+   {
+    "field": "history.immersive",
+    "was": "often holds snow into April, which is why skiers came here in the 1950s.",
+    "now": "often holds snow into April, and skiers began cutting slopes there in 1950.",
+    "why": "The resort park article says the club chose the site on pilots’ reports; the snow-holding is a separate statement, so the causal link was removed."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "settled a long dispute over the western limit of Lord Fairfax’s Northern Neck grant",
+    "now": "settled a boundary dispute over Lord Fairfax’s Northern Neck grant",
+    "why": "Wikipedia says it settled “a boundary dispute … concerning the Northern Neck”; “long” and “western limit” are not stated."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "The spot is now a four-acre state park a few kilometres north of Thomas, a clearing with picnic tables where the North Branch of the Potomac emerges.",
+    "now": "The spot is now a four-acre state park a few kilometres north of Thomas, with no buildings, at the source of the North Branch of the Potomac.",
+    "why": "No opened source mentions picnic tables; Wikipedia says the site lacks buildings or restrooms."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "the last spring freeze as late as mid to late June",
+    "now": "the last spring freeze as late as mid June",
+    "why": "NWS 10 % spring freeze map: latest class 6/11–6/20."
+   }
+  ],
+  "removed": [
+   {
+    "field": "history.deep[0]",
+    "claim": "The Fairfax Stone site is a clearing with picnic tables",
+    "why": "No opened source mentions picnic tables."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "The Freeland Boardwalk is in the southern part of the refuge",
+    "why": "No opened source gives its location within the refuge."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "The 1985 flood exceeded earlier floods on the Blackwater",
+    "why": "The USGS abstract names the Cheat River and most of its tributaries, not the Blackwater."
+   },
+   {
+    "field": "history.immersive",
+    "claim": "Snow lingering on Cabin Mountain is why skiers came in the 1950s",
+    "why": "The opened source says the site was chosen on pilots’ reports; no causal link is stated."
+   }
+  ]
  }
 }

@@ -11,9 +11,9 @@
   "lat": 41.737,
   "lon": -111.8338,
   "elevationM": 1380,
-  "reliefContext": "Enclosed Cache Valley in northern Utah; legendary for winter air-quality inversions.",
-  "biome": "Sagebrush-steppe edge with agricultural valley floor",
-  "koppen": "Dfa / BSk",
+  "reliefContext": "Logan lies at an elevation of about 1,380 m on the eastern edge of Cache Valley, an enclosed basin shared by northern Utah and southeastern Idaho. The eastern part of town stands on benches the Logan River built as a delta into Lake Bonneville; Mount Logan rises to an elevation of 2,960 m immediately to the east in the Bear River Mountains, and farmland and marshes spread across the valley floor to the west.",
+  "biome": "Irrigated farmland and marshes on the valley floor, below the forested limestone canyons of the Bear River Mountains in the Uinta-Wasatch-Cache National Forest",
+  "koppen": "Dsa",
   "archetypes": [
    "basin-inversion",
    "cold-air-pool"
@@ -22,9 +22,9 @@
    "inversion",
    "cold-air-drainage"
   ],
-  "summaryShort": "Utah's most notorious inversion basin — winter 'red-air' events trap pollution and cold for weeks at a time.",
-  "summaryImmersive": "Cache Valley is a closed basin ringed by the Wasatch and Bear River ranges. In winter, the valley becomes a textbook case study in cold-air pooling: dense fog, freezing temperatures, and particulate pollution concentrate under an inversion cap sometimes lasting weeks. Surface air quality during these events ranks among the worst in the US. Summers, by contrast, are warm, sunny, and well-ventilated — the same closed geometry that traps winter air allows summer heat to build in a different way.",
-  "whyDistinct": "Closed basin geometry produces extreme winter inversions; agricultural and industrial emissions within the valley have no escape; summer patterns reverse entirely.",
+  "summaryShort": "Utah State University’s home town, on old Lake Bonneville benches in Cache Valley, an enclosed mountain basin where winter high pressure can trap cold air and smog for days.",
+  "summaryImmersive": "When high pressure parks over northern Utah in midwinter, Cache Valley fills with still, cold air. The valley is an enclosed basin, and its cold pools can hold pollutants and fine particles near the ground until a storm stirs them out; at its worst, Logan’s winter air has ranked among the dirtiest in the country. Since 2015, though, the valley has met the federal 24-hour fine-particle standard. Winter afternoons average near 2 °C and nights near −8 °C, with snow on the ground on about 88 days. Summer turns the basin into a dry, bright farm valley: afternoons near 30 °C, about 33 °C in July, only about 13 mm of rain that month, and nights that fall to about 12 °C. The town climbs onto benches the Logan River built as a delta into Lake Bonneville, with the university at the mouth of Logan Canyon and farms and marshes spreading west.",
+  "whyDistinct": "Cache Valley is an enclosed basin ringed by mountains. When high pressure settles over it in winter, warmer air aloft caps colder air on the valley floor, and the low sun on reflective snow cover is too weak to stir the layer. USU Extension describes its bowl-like setting as even more restrictive than the Wasatch Front’s, which favours long-lasting cold pools. Fine particles, mostly ammonium nitrate, build up until a storm mixes the basin out. In summer the same dry basin heats strongly by day and cools at night, with a day–night swing of about 18 °C.",
   "climate": {
    "tempHighC": [
     0.4,
@@ -112,67 +112,80 @@
    ],
    "annualPrecipMm": 438,
    "frostFreeDays": 140,
-   "hardinessZone": "5b"
+   "hardinessZone": "6a"
   },
   "soil": {
-   "texture": "Deep silt loam (Lake Bonneville sediments)",
-   "drainage": "moderate",
+   "texture": "Very deep, calcareous silt loams on alluvial fans and on the Lake Bonneville delta benches, with lake-laid sediments on the valley floor",
+   "drainage": "good",
    "phRange": [
-    7,
-    8
+    7.4,
+    8.4
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "The Millville series, whose type location is in Cache County, is a very deep, well or moderately well drained silt loam formed in alluvium from limestone on alluvial fans, with 40–60% calcium carbonate equivalent. The lake-laid Cache series of the valley floor is poorly drained, strongly calcareous and slightly alkaline, at pH 7.6 in its typical profile. No published pH range for Logan itself was found: the 7.4–8.4 range here is an editor’s estimate."
   },
   "growability": {
    "score": 70,
-   "hardinessZone": "5b",
+   "hardinessZone": "6a",
    "growsWell": [
-    "Apples",
-    "Cherries",
-    "Onions",
-    "Alfalfa"
+    "Alfalfa and other hay, grown with grain and field corn as the county’s main crops",
+    "Field corn and silage for the valley’s dairy and beef cattle",
+    "Small grains such as barley and wheat",
+    "Apples and pears, which bloom later than stone fruit, on sites above the coldest low ground"
    ],
    "tricky": [
-    "Heat-humid crops"
-   ]
+    "Early-blooming fruit on low ground, where late spring frosts are most likely",
+    "Plants rated only for zone 6b or warmer",
+    "Long-season warm crops in frost pockets, where the frost-free season is much shorter than on the USU campus"
+   ],
+   "orchard": "USU Extension warns that spring temperatures below about −2 °C can badly damage blossoms and young fruit, and that later-blooming apples and pears crop more reliably than early stone fruit; extension guidance also advises keeping orchards out of low-lying frost pockets. Its figures put the frost-free season at about 158 days on the USU campus but about 113 days in Lewiston and Trenton, elsewhere in Cache Valley.",
+   "homeGarden": "The 2023 USDA map puts Logan in zone 6a, with patches of 5b elsewhere on the valley floor and in the mountains, so plants hardy to 5b give a margin. The grid record counts frost on about 153 nights a year, July rain averages only about 13 mm, and the calcareous silt loams are alkaline, by the editor’s estimate pH 7.4–8.4."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On the night of 31 July 2026 the Canyon Road Fire forced evacuations in Logan near Utah State University, closed US 89 through town and destroyed several vehicles; EPA expects higher temperatures and drought to make Utah wildfires more frequent and severe."
    },
    "flood": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "mixed",
+    "note": "In the heavy-snow spring of 2023 Logan’s mayor barred recreation on the Logan River by executive order, and the state expected flood damage to campgrounds throughout Logan Canyon."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "July averages about 13 mm of rain and the longest dry spell about 38 days; EPA reports Utah snowpack declining since the 1950s, while irrigated farms and ranches use 80% of the state’s water."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid record averages about 9 days a year above 35 °C; the USU station’s record high is 39 °C, and EPA notes that heat makes dairy cows eat less and give less milk."
    },
    "extremeCold": {
-    "level": "moderate",
-    "trend": "improving"
+    "level": "elevated",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −21 °C in the grid record, and the USU station’s record low, in records since 1893, is −32 °C."
    },
    "smoke": {
     "level": "high",
-    "trend": "worsening",
-    "note": "Winter PM 2.5 among worst in US."
+    "trend": "mixed",
+    "note": "Winter inversions trap fine particles, mostly ammonium nitrate; the valley was in nonattainment from 2009 until 2021, and wildfire smoke pushed Cache Valley air to “unhealthy” in September 2022."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The USU station averages about 156 cm of snowfall a year (1991–2020), and US 89 through Logan Canyon is known for serious crashes in winter driving conditions."
    },
    "landslide": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "On 11 July 2009 a landslide below the Logan Northern Canal on the bluff south of Utah State University destroyed a house on Canyon Road and killed three people."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland mountain valley far from any coast; no coastal exposure."
    }
   },
   "scores": {
@@ -186,129 +199,1219 @@
   "liveSignals": {
    "costPressure": 42,
    "accessFriction": 36,
-   "note": "USU and the fruit belt keep services local, but winter PM2.5 inversions can persist for weeks — the relocation screen is air quality as much as orchard charm.",
+   "note": "A young university town (median age 24.2 in 2020) whose metropolitan area is one of the fastest-growing in the country per capita. The zero-fare Connect Transit buses link Logan with nearby cities and connect five times a day with Lewiston and Preston, Idaho; Logan–Cache Airport is a general-aviation field offering flight training and charters.",
    "sources": [
     {
-     "label": "Utah DEQ — Cache Valley air quality",
-     "url": "https://deq.utah.gov/air-quality/"
+     "label": "Wikipedia — Logan, Utah (2020 census, transit, airport, employers)",
+     "url": "https://en.wikipedia.org/wiki/Logan,_Utah"
     },
     {
-     "label": "City of Logan — municipal services",
-     "url": "https://www.loganutah.org/"
+     "label": "Wikipedia — Cache Valley (metropolitan growth, communities)",
+     "url": "https://en.wikipedia.org/wiki/Cache_Valley"
     },
     {
-     "label": "Logan Regional Hospital — Intermountain Health",
-     "url": "https://intermountainhealthcare.org/locations/logan-regional"
+     "label": "US EPA — Logan (Cache County) redesignated to attainment for fine particulates, 11 May 2021",
+     "url": "https://www.epa.gov/newsreleases/epa-redesignates-logan-cache-county-utah-attainment-clean-air-standards-fine"
     }
    ]
   },
   "relocationFit": [
-   "agricultural families",
-   "university affiliated"
+   "university and research staff",
+   "four-season families",
+   "outdoor-minded young adults",
+   "dairy and small-farm households"
   ],
   "travelFit": [
-   "ski access",
-   "cheese trail"
+   "canyon scenic byway",
+   "Bear Lake day trips",
+   "small-hill skiing",
+   "university creamery",
+   "Shoshone history"
   ],
-  "whoWouldLove": "Those drawn to a real four-season valley who can tolerate winter inversions.",
-  "whoMightNot": "Air-quality-sensitive.",
-  "confidence": "high"
+  "whoWouldLove": "People who want four distinct seasons, a university town’s culture and research jobs, and a limestone canyon of trails, ski runs and fishing water beginning at the edge of town.",
+  "whoMightNot": "Anyone with asthma, heart or lung conditions who cannot get away during winter inversions or summer smoke, and anyone who dislikes cold, grey January weeks and snow on the ground for about 88 days.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "label": "Logan Canyon summit (Garden City Summit station)",
+    "note": "Near the Bear Lake Overlook at the top of the canyon road, the station at an elevation of 2,348 m averages July afternoons near 25 °C and January nights near −11 °C (2010–2020 normals), against about 33 °C and −9 °C in Logan’s grid record, with about 770 mm of precipitation a year against about 470 mm."
+   },
+   {
+    "label": "Bear Lake, Utah–Idaho",
+    "note": "About 50 km northeast over the Bear River Mountains, Bear Lake State Park’s station at an elevation of 1,807 m averages July afternoons near 29 °C and January nights near −9 °C (1991–2020 normals), with about 112 cm of snowfall a year (1991–2006 records) against about 156 cm at Logan’s USU station. Suspended calcium carbonate gives the lake its turquoise colour."
+   },
+   {
+    "placeId": "alta-ut",
+    "label": "Alta, UT",
+    "note": "About 130 km south, in Little Cottonwood Canyon at an elevation of about 2,600 m: the atlas record gives winter afternoons near −1 °C, about 1,280 mm of precipitation a year and snow on the ground on about 289 days, against about 88 in Logan."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Logan",
+    "role": "hub",
+    "population": "52,778 (2020)",
+    "note": "Cache County seat and home of Utah State University’s main campus; the metropolitan area, which includes Franklin County, Idaho, counted 147,908 people in 2020."
+   },
+   {
+    "name": "North Logan",
+    "role": "town",
+    "population": "10,986 (2020)",
+    "note": "Mainly residential subdivisions about 5 km north-northeast of central Logan; settled in 1890 and named for the Logan River."
+   },
+   {
+    "name": "Smithfield",
+    "role": "town",
+    "population": "13,571 (2020)",
+    "note": "About 11 km north; the second-largest city in the metropolitan area after Logan."
+   },
+   {
+    "name": "Hyrum",
+    "role": "town",
+    "population": "9,362 (2020)",
+    "note": "About 12 km south; named for Hyrum Smith, with Hyrum State Park on its reservoir."
+   },
+   {
+    "name": "Preston, Idaho",
+    "role": "town",
+    "population": "5,591 (2020)",
+    "note": "About 42 km north at the Idaho end of the valley; founded in 1866 as Worm Creek and renamed in 1881, it is the Franklin County seat near the Bear River Massacre site."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Drive the Logan Canyon National Scenic Byway (US 89)",
+    "kind": "vista",
+    "season": "summer and autumn",
+    "note": "The road climbs about 880 m through the Bear River Mountains to an elevation of about 2,400 m, then drops to the Bear Lake Overlook and Garden City; winter driving can be hazardous."
+   },
+   {
+    "label": "Hike to the Jardine Juniper",
+    "kind": "trail",
+    "season": "summer",
+    "note": "A Rocky Mountain juniper about 12 m tall in Logan Canyon, about 19 km east-northeast of town; core samples in the 1950s put its age near 1,500 years."
+   },
+   {
+    "label": "Wind Caves trail",
+    "kind": "trail",
+    "season": "summer and autumn",
+    "note": "Leads to three arches weathered in limestone, with views of the China Wall formation."
+   },
+   {
+    "label": "Tony Grove Lake and the Mount Naomi Wilderness",
+    "kind": "nature",
+    "season": "summer",
+    "note": "A paved side road off the byway climbs to the lake at an elevation of about 2,450 m, with a Forest Service picnic area and campground."
+   },
+   {
+    "label": "Ski Beaver Mountain",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "A ski area just off US 89, past the midway point between Logan and Bear Lake."
+   },
+   {
+    "label": "Aggie Ice Cream at Utah State University",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "Ice cream and cheese from the university creamery, which dates to the college’s founding in 1888."
+   },
+   {
+    "label": "Stokes Nature Center",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "A free nonprofit nature center on the River Trail at the mouth of Logan Canyon, offering hikes, workshops and classes."
+   },
+   {
+    "label": "Bear River Massacre Site (Boa Ogoi)",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "About 46 km north near Preston, Idaho; a National Historic Landmark since 1990, acquired in 2018 by the Northwestern Band of the Shoshone Nation, which is restoring the land."
+   }
+  ]
  },
  "experience": {
-  "feel": "Logan feels like a valley split in two — a closed Cache Valley basin that traps cold air and pollution for weeks in winter under a foggy inversion cap, then opens into warm, sunny, well-ventilated summers above some of Utah's deepest orchard soils.",
+  "feel": "Two valleys in one year: in winter a basin of still, cold air where afternoons stay near 2 °C and smog can build under the inversion; in summer a dry, sunlit farm valley with afternoons near 30 °C and nights that cool to about 12 °C.",
   "seasons": {
-   "winter": "The notorious season — fog, freezing temperatures, and PM2.5 among the worst in the US as the basin geometry traps emissions with no escape. Red-air days can persist for weeks.",
-   "spring": "A sharp break — inversions lifting, bloom timing on the fruit belt, and afternoons climbing from frozen to mild as the valley finally mixes.",
-   "summer": "Open and productive — highs near 32°C, sunny irrigation country, cool evenings, and the agricultural floor showing why Lake Bonneville sediments built a fruit belt here.",
-   "autumn": "Harvest and inversion return — apples and cherries coming off the trees, the first fog banks forming in October, and the valley preparing for another winter stagnation cycle."
+   "winter": "Afternoons near 2 °C and nights near −8 °C, below freezing on most nights, with snow on the ground on about 88 days; the USU station averages about 156 cm of snowfall a year (1991–2020). Under high pressure, cold air settles on the valley floor and fine-particle pollution can build for days until a storm mixes it out.",
+   "spring": "Afternoons climb from about 10 °C in March to about 20 °C in May, and March to May bring about 160 mm of rain and snow, the wettest stretch of the year. Late frost is the fruit grower’s risk: USU Extension notes that temperatures below about −2 °C can badly damage blossoms, and low ground, where cold air settles, is the riskiest.",
+   "summer": "Afternoons near 30 °C, rising to about 33 °C in July, with about 9 days a year above 35 °C; nights fall to about 12 °C. July brings only about 13 mm of rain, irrigation keeps the farms green, and smoke from wildfires in Utah and Idaho can collect in the valley.",
+   "autumn": "Afternoons fall from about 25 °C in September to about 9 °C in November, and November nights average below freezing. Snow starts to fall in October and November at the USU station, and the valley heads back into the season of winter inversions."
   },
-  "travelerFit": "Visitors come for the Utah State University campus, nearby ski access, the Cache Valley cheese trail, and a textbook inversion basin seen from the surrounding ridges.",
-  "residentFit": "It rewards agricultural families and university-affiliated residents who can tolerate winter air-quality episodes and value exceptional orchard soils.",
-  "texture": "A four-season fruit belt inside an inversion bowl — the main things to weigh are winter PM2.5 that can persist for weeks, summer wildfire smoke, and Wasatch snowpack water supply."
+  "travelerFit": "Visitors come for the Logan Canyon National Scenic Byway to Bear Lake, trails to the Wind Caves and the Jardine Juniper, skiing at Beaver Mountain, Aggie Ice Cream on the Utah State campus, and the Bear River Massacre site at the Idaho end of the valley.",
+  "residentFit": "It suits people tied to Utah State University, its Space Dynamics Laboratory and the valley’s food and manufacturing employers, families who value zero-fare buses and a young town, and anyone able to leave or filter the air during bad winter weeks.",
+  "texture": "The enclosed basin that makes winter air quality the main thing to weigh also brings frost on about 153 nights a year and a dry July. In 2021 EPA redesignated the valley as meeting the federal fine-particle standard, but summer smoke, river flooding in big snow years and the steep bluffs above the Logan River still need checking lot by lot."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Logan USU 1991–2020",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Utah DEQ air quality",
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Logan Utah State University (USC00425186), annual normals",
+    "kind": "noaa",
+    "note": "Annual snowfall normal 61.5 in (about 156 cm); annual precipitation 18.97 in (about 482 mm).",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00425186&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL"
+   },
+   {
+    "label": "Wikipedia — Logan, Utah (geography, climate table with USU station extremes 1893–present, history, 2020 census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Logan,_Utah"
+   },
+   {
+    "label": "US EPA — EPA redesignates Logan (Cache County), Utah to attainment for fine particulates (11 May 2021)",
     "kind": "epa",
-    "url": "https://www.epa.gov/"
+    "url": "https://www.epa.gov/newsreleases/epa-redesignates-logan-cache-county-utah-attainment-clean-air-standards-fine"
+   },
+   {
+    "label": "US EPA — Cache Valley Fine Particulate Matter Maintenance Plan (Idaho portion of the Logan UT-ID area)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sips-id/cache-valley-fine-particulate-matter-maintenance-plan"
+   },
+   {
+    "label": "US EPA — What Climate Change Means for Utah (EPA 430-F-16-046, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ut.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Utah",
+    "kind": "usda",
+    "note": "Logan shaded zone 6a, with patches of 5b elsewhere on the valley floor and in the Bear River Mountains.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/UT300_HS.png"
+   },
+   {
+    "label": "Wikipedia — Cache Valley (Shoshone and trapper history, settlement, communities)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cache_Valley"
+   },
+   {
+    "label": "Wikipedia — Bear River Massacre",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bear_River_Massacre"
+   },
+   {
+    "label": "Wikipedia — Logan Canyon (byway, trails, Garden City Summit station normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Logan_Canyon"
+   },
+   {
+    "label": "Wikipedia — Bear Lake (Idaho–Utah) (Bear Lake State Park station normals, water colour)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bear_Lake_(Idaho%E2%80%93Utah)"
+   },
+   {
+    "label": "Wikipedia — Utah State University (founding, creamery, Space Dynamics Laboratory)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Utah_State_University"
+   },
+   {
+    "label": "Wikipedia — Logan Utah Temple",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Logan_Utah_Temple"
+   },
+   {
+    "label": "Wikipedia — Jardine Juniper",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jardine_Juniper"
+   },
+   {
+    "label": "USU Extension — Spring has sprung but frost still likely (frost-free days in Cache Valley)",
+    "kind": "academic",
+    "note": "Read through a search summary; not opened. Frost-free days 113 in Lewiston and Trenton, 158 on the USU campus.",
+    "url": "https://extension.usu.edu/news_sections/gardening/spring_and_frost_dates"
+   },
+   {
+    "label": "Utah Geological Survey — Deadly landslide along Canyon Road in Logan, July 11, 2009",
+    "kind": "usgs",
+    "note": "State survey page, read through a search summary; not opened.",
+    "url": "https://geology.utah.gov/map-pub/survey-notes/logan-landslide"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description: Millville",
+    "kind": "usda",
+    "note": "Read through search summaries (host not reachable): Cache County type location, 40–60% calcium carbonate equivalent, pH 7.9 in the typical profile.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MILLVILLE.html"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description: Cache",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CACHE.html",
+    "note": "Read through a search summary: lake sediments, poorly drained, strongly calcareous, pH 7.6."
+   },
+   {
+    "label": "USU Extension — Utah Air Quality: PM2.5 (Cache Valley bowl-like geography; ammonium nitrate near 90% on the most polluted days)",
+    "kind": "academic",
+    "url": "https://extension.usu.edu/sustainability/research/utah-air-quality",
+    "note": "Read through search summaries; not opened."
+   },
+   {
+    "label": "USU — Professor and students investigate air pollution in Cache Valley (ammonium nitrate 70% or more during inversions, citing Utah DEQ)",
+    "kind": "academic",
+    "url": "https://www.usu.edu/today/story/usu-professor-and-students-investigate-air-pollution-in-cache-valley",
+    "note": "Read through a search summary; not opened."
+   },
+   {
+    "label": "USU Institute for Land, Water and Air — Why Utah’s valleys trap winter pollution (2026)",
+    "kind": "academic",
+    "url": "https://www.usu.edu/ilwa/reports/2026/air/3b-winter-pollution.php",
+    "note": "Read through a search summary; not opened."
+   },
+   {
+    "label": "Twenty-Year Review of Outdoor Air Quality in Utah, USA (2024)",
+    "kind": "academic",
+    "url": "https://arxiv.org/pdf/2412.08652",
+    "note": "Read through a search summary; not opened."
+   },
+   {
+    "label": "USU Extension — Ask an Expert: Late spring frosts expected to cause fruit famine across Utah",
+    "kind": "academic",
+    "url": "https://extension.usu.edu/news/ask-an-expert-late-spring-frosts-expected-to-cause-fruit-famine-across-utah",
+    "note": "Read through a search summary: spring temperatures below 28 °F (about −2 °C) a damage concern."
+   },
+   {
+    "label": "USU Extension — Backyard fruit production in Utah’s high mountain valleys",
+    "kind": "academic",
+    "url": "https://extension.usu.edu/yardandgarden/research/backyard-fruit-production-in-utah",
+    "note": "Read through a search summary; not opened."
+   },
+   {
+    "label": "Penn State Extension — Frost critical temperatures and frost protection (avoid low-lying sites)",
+    "kind": "academic",
+    "url": "https://extension.psu.edu/frost-critical-temperatures-and-frost-protection",
+    "note": "Read through a search summary; not opened."
+   },
+   {
+    "label": "USU Extension — Alternative crops for Cache Valley (current major crops)",
+    "kind": "academic",
+    "url": "https://extension.usu.edu/crops/tools/alternative-crops-for-cache-valley.php",
+    "note": "Read through a search summary; not opened."
+   },
+   {
+    "label": "KSL — Fire in Logan forces evacuations near USU, closes US 89 (August 2026)",
+    "kind": "other",
+    "url": "https://www.ksl.com/article/51604826/fire-in-logan-forces-evacuations-near-usu-closes-us-89",
+    "note": "Read through a search summary; not opened."
+   },
+   {
+    "label": "KSL — Logan prohibits recreational use of Logan River due to flooding (2023)",
+    "kind": "other",
+    "url": "https://www.ksl.com/article/50653448/logan-prohibits-recreational-use-of-logan-river-due-to-flooding",
+    "note": "Read through a search summary; not opened."
+   },
+   {
+    "label": "Utah Department of Public Safety — Flood season situation report, 24 May 2023",
+    "kind": "other",
+    "url": "https://publicsafety.utah.gov/wp-content/uploads/sites/27/2023/05/May-24-2023-Flood-Season-SLB-SitRep.pdf",
+    "note": "Read through a search summary; not opened."
+   },
+   {
+    "label": "Utah Public Radio — Smoke from wildfires puts Cache Valley air in the red zone (9 September 2022)",
+    "kind": "other",
+    "url": "https://www.upr.org/utah-news/2022-09-09/smoke-from-wildfires-puts-cache-valley-air-in-the-red-zone",
+    "note": "Read through a search summary; not opened."
+   },
+   {
+    "label": "KSL — State engineers plan canal cover-up (Logan Northern Canal after the 2009 slide)",
+    "kind": "other",
+    "url": "https://www.ksl.com/article/21609239/state-engineers-plan-canal-cover-up-logan-residents-not-happy",
+    "note": "Read through a search summary; not opened."
+   },
+   {
+    "label": "Wikipedia — Sagwitch",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sagwitch"
+   },
+   {
+    "label": "Wikipedia — Jim Bridger",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jim_Bridger"
+   },
+   {
+    "label": "Wikipedia — North Logan, Utah",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_Logan,_Utah"
+   },
+   {
+    "label": "Wikipedia — Smithfield, Utah",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Smithfield,_Utah"
+   },
+   {
+    "label": "Wikipedia — Hyrum, Utah",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hyrum,_Utah"
+   },
+   {
+    "label": "Wikipedia — Preston, Idaho",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Preston,_Idaho"
+   },
+   {
+    "label": "Wikipedia — Alta, Utah",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alta,_Utah"
+   },
+   {
+    "label": "PlantMaps — Logan, Utah climate data (hardiness zone 6a, second source)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/utah/logan/climate-data",
+    "note": "Read through a search summary; not opened."
+   },
+   {
+    "label": "Wikimedia Commons — File:Logan Canyon - Bear River Mountains (Utah) 7-9-2014 9-13-23.JPG",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Logan_Canyon_-_Bear_River_Mountains_(Utah)_7-9-2014_9-13-23.JPG",
+    "note": "Description “Logan Canyon, Utah, USA”; CC BY-SA 3.0 / GFDL; Paul Hermans; EXIF 7 September 2014."
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the datasheet marks the record a reviewed exception awaiting station mapping, with moderate confidence, and no station correction was applied. Snowfall and record extremes come from NOAA’s Logan USU station. The hardiness zone is read from the 2023 USDA map and agrees with the grid’s coldest night of an average year (−20.8 °C). The soil pH range is an editor’s estimate, and risk levels and scores are editorial. The cold-pool, frost, landslide, flood, fire, smoke and soil facts rest partly on search results, because usu.edu, news and state pages could not be opened; a claim that Cache Valley’s cold pools form faster and last longer than the Wasatch Front’s could not be confirmed and was removed.",
   "climateChange": {
-   "outlook2050": "Warmer; possibly longer/worse inversion episodes if more fog under warmer winters.",
-   "outlook2100": "Water-supply pressure from Wasatch snowpack.",
+   "outlook2050": "EPA reports that Utah has warmed about 1.1 °C in the last century and that snowpack has declined at most Utah monitoring sites since the 1950s; it expects less river flow, more frequent and intense wildfires and lower farm and ranch productivity. Logan’s own grid record shows only small changes so far against 1991–2020: summer afternoons and January nights both about 0.2 °C warmer.",
+   "outlook2100": "No downscaled projection is held for Logan in this atlas. In the editor’s reading, the risks to watch are the water that snowmelt from the Bear River Mountains supplies to the valley’s irrigated farms, and summer heat and smoke; no source found projects how often winter inversions will form.",
    "keyShifts": [
     {
-     "variable": "Extreme inversions",
-     "direction": "mixed"
+     "variable": "Mountain snowpack and irrigation water",
+     "direction": "down",
+     "note": "EPA: Utah snowpack has declined since the 1950s and melts earlier; irrigated farms and ranches use 80% of the state’s water."
+    },
+    {
+     "variable": "Wildfire and summer smoke",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to raise the severity, frequency and extent of Utah wildfires."
     },
     {
      "variable": "Summer heat",
-     "direction": "up"
+     "direction": "up",
+     "note": "EPA notes that heat waves are becoming more common across the West and that hot weather cuts dairy cows’ milk output; Logan’s grid summer afternoons are about 0.2 °C warmer than in 1991–2020."
     },
     {
-     "variable": "Water supply",
-     "direction": "down"
+     "variable": "Winter inversion episodes",
+     "direction": "mixed",
+     "note": "No projection found; the valley has met the 24-hour fine-particle standard since 2015 through emission controls, not a change in weather."
     }
    ],
-   "resilienceNote": "Agricultural soils are exceptional; air-quality mitigation is the civic challenge."
+   "resilienceNote": "Deep, water-holding silt loams and a university that runs water and agricultural research give the valley practical tools; in the editor’s reading, its weak points are a water supply tied to mountain snow and air that still stagnates on calm winter days."
   },
   "deepSections": [
    {
-    "id": "logan-inversion-bowl",
-    "title": "Cache Valley as an inversion bowl",
+    "id": "logan-cold-pool",
+    "title": "A basin that holds its winter air",
     "paragraphs": [
-     "Cache Valley has limited winter ventilation: cold air drains from surrounding ranges, fog forms over snow and moist valley soils, and a stable lid can keep emissions close to the surface. That is why winter comfort here cannot be separated from air quality.",
-     "The same basin walls that create a scenic four-season setting also make pollution management a local climate issue. Wood smoke, traffic, and agricultural emissions all matter more when the atmosphere stops mixing."
+     "Cache Valley is closed in by mountains, with the Bear River Mountains on the east and the Wellsville range across the valley. In midwinter, high-pressure systems often settle over northern Utah and set up strong temperature inversions that trap cold air and pollutants in the valley. Cold air is heavier than warm air, so it pools in the lowest ground, and USU’s air-quality reports note that snow cover reflects sunlight, so the ground never warms enough to lift the air above it.",
+     "USU Extension calls the valley’s bowl-like setting even more restrictive than the Wasatch Front’s, and a 2024 review of Utah air quality describes it as ideal for extended cold-pool events. Under the lid, fine particles accumulate. USU researchers, citing Utah’s environmental agency, put ammonium nitrate at 70% or more of Cache Valley’s fine particles during an inversion, and USU Extension notes it can approach 90% on the most polluted days in northern Utah."
     ]
    },
    {
-    "id": "logan-agricultural-floor",
-    "title": "Lake Bonneville soils and the summer reversal",
+    "id": "logan-clean-air-record",
+    "title": "From nonattainment to attainment",
     "paragraphs": [
-     "The valley floor is built from old Lake Bonneville sediments: deep, productive, and water-holding compared with the surrounding sagebrush benches. Once spring mixing returns, the basin becomes an agricultural asset rather than an air-quality trap.",
-     "Summer days are sunny and warm, irrigation is legible everywhere, and evening drainage restores cool nights. The lived climate is therefore split sharply by season: winter stagnation, summer openness."
+     "In 2009 EPA designated the Logan, Utah–Idaho area, known as the Cache Valley, as failing the 2006 federal 24-hour standard for fine particles; the area covers parts of Cache County and of Franklin County, Idaho. Idaho’s plan for its share relied on controlling wood-burning stoves and road dust, with contingency measures if readings rose again, and Franklin City and Franklin County passed solid-fuel heating ordinances in 2012.",
+     "Monitoring showed the valley meeting the standard from 2015 onward. EPA redesignated the Utah portion as attaining it on 11 May 2021, and the Idaho portion followed with effect from 21 June 2021, with a maintenance plan running to 2031. Attainment means the valley’s measured particle levels now meet the 24-hour standard; it does not mean the basin has stopped forming inversions, and anyone sensitive to air pollution should still expect hazy winter weeks."
+    ]
+   },
+   {
+    "id": "logan-benches-and-bluffs",
+    "title": "Delta benches, bluffs and the Logan River",
+    "paragraphs": [
+     "The eastern part of Logan sits on shelf-like benches, late Pleistocene deposits the glacially fed Logan River laid down as a delta where it entered Lake Bonneville. After the lake drained, about 14,500 years ago, the river cut down through the sediments, leaving steep slopes between the benches and the river bottomlands. West of town, farmland and marshes spread across the old lakebed.",
+     "Those bluffs can fail. On 11 July 2009 a landslide on the lower part of the Logan bluff, directly south of Utah State University, broke loose below the Logan Northern Canal and destroyed a house on Canyon Road, killing a mother and her two children; a large slide had struck near the same spot in 2005, and the canal was later rebuilt largely in underground pipe. The river itself rises with snowmelt, and in the deep-snow spring of 2023 the mayor barred recreation on it by executive order."
+    ]
+   },
+   {
+    "id": "logan-canyon-climates",
+    "title": "Up the canyon to a different climate",
+    "paragraphs": [
+     "US 89 leaves Logan through Logan Canyon, a National Scenic Byway that climbs about 880 m through the Bear River Mountains to an elevation of about 2,400 m before dropping to Bear Lake. Near the overlook at the top, the Garden City Summit station, at an elevation of 2,348 m, averages July afternoons near 25 °C and about 770 mm of precipitation a year, against about 33 °C and about 470 mm in Logan’s grid record.",
+     "Bear Lake, about 50 km northeast and split between Utah and Idaho, is a large natural freshwater lake whose turquoise colour comes from suspended calcium carbonate. It holds fish found nowhere else, including the Bonneville cisco and Bear Lake sculpin. At an elevation of 1,807 m, Bear Lake State Park’s station averages about 112 cm of snowfall a year and July afternoons near 29 °C, cooler than the valley floor below the canyon’s mouth."
     ]
    }
   ]
  },
  "history": {
-  "why": "Cache Valley is a closed basin between the Bear River Range and Wellsville Mountains, a textbook cold-air bowl. Winter high pressure lids fog, frost, and particulate matter for days or weeks; ridgelines above the inversion can be bright and milder. Lake Bonneville sediments on the floor hold farms and, in stagnation, emissions. Summer mixes; the same walls that trap January air then make a warm, irrigated, well-ventilated agricultural valley. The split personality is geometry, not a forecasting quirk.",
-  "immersive": "A December afternoon in Logan can be a gray lid you could walk on, streetlights haloed, the temple hill barely a rumor. Drive the canyon toward Beaver Mountain and at a sharp altitude the car pops into blue, with the valley's fog now a lake below. July inverts the lesson: canal water glittering, dry heat, and evening drainage winds off the Wasatch that reset the night. That seasonal opposition is the enclosed basin. People who garden the Bonneville silt in summer are using the same bowl that fails its air-quality tests in January.",
-  "seasons": {
-   "summer": "Hot, dry and green — afternoons near 32°C in July, the irrigated fields and orchards a shock of green against the brown foothills, and nights that cool to about 13°C as air drains out of Logan Canyon. Rain is scarce once June ends, with only an occasional thunderstorm, and the canyon's cold river and Bear Lake's turquoise water an hour over the mountains are where people go to cool off."
-  },
-  "contrasts": [
-   {
-    "label": "Logan Canyon summit & Bear Lake (≈50 km NE, ≈500 m higher)",
-    "note": "Up the canyon, winter inversion days are often sunny above the valley fog, snow is much deeper, and summer afternoons run about 5°C cooler."
-   },
-   {
-    "label": "Salt Lake City (≈130 km S)",
-    "note": "At a similar elevation in a bigger basin beside the Great Salt Lake, Salt Lake City's winters are slightly milder, but it fights its own winter inversions."
-   }
-  ],
+  "why": "Cache Valley is an enclosed basin: the Bear River Mountains rise on the east, with Mount Logan at an elevation of 2,960 m, and farms and marshes fill the floor. When winter high pressure caps the basin, the low sun and snow cover cannot stir the air, and USU Extension calls the valley’s bowl even more restrictive than the Wasatch Front’s. Logan sits on the valley’s eastern edge, on benches the Logan River built into Lake Bonneville. In summer the same dry basin turns warm and sunny, with afternoons near 30 °C and nights near 12 °C.",
   "history": [
-   "In the winter of 1824–25, so the story goes, a group of fur trappers camped in this valley argued about where the Bear River went after it left the mountains. A twenty-year-old trapper named Jim Bridger was sent to find out. He floated a bullboat down the river until it emptied into a vast body of water, tasted it, and found it salty. He came back convinced he had reached an arm of the Pacific Ocean; he had in fact become one of the first white men to see the Great Salt Lake. The trappers held summer rendezvous here in the 1820s, and buried their furs in pits to keep them safe — caches that gave the valley its name.",
-   "For the Northwestern Shoshone, the valley was a home of willows, rivers full of fish, and good grass for the horse herds; they wintered in sheltered spots along the Bear River. Mormon settlers led by Peter Maughan began farming the valley in 1856, and within a few years the herds and fences were crowding the Shoshone off their food. On a bitterly cold morning in January 1863, Colonel Patrick Connor's California Volunteers attacked a Shoshone winter village on the Bear River just north of the valley, killing some 250 to 400 men, women and children — among the deadliest massacres of Native Americans in the history of the West, and for a century one of the least remembered.",
-   "Logan was laid out in 1859 and grew into the valley's capital. Its Mormon settlers built canals, a tabernacle and, on a bench above town, a white temple that took seven years of community labour to finish and was dedicated in 1884. In 1888 the territorial legislature founded an agricultural college on the hill opposite; Utah State University has since grown into a research university with a space laboratory that builds instruments for satellites and an ice cream shop famous across the state. The valley's dairy farms made its cheese famous, and the closed mountain basin that shelters the farms has also earned Logan an unwanted record: on still winter weeks its air has measured among the dirtiest in America."
+   "The Northwestern Shoshone knew the valley as Seuhubeogoi, Willow Valley, and used it as a hunting ground: they gathered grain and grass seeds, fished for trout, and hunted ground squirrels, woodchucks, bison, deer and elk. Fur trappers arrived around 1818 and held one of their annual mountain-man gatherings here, hiding goods in caches that gave the valley its English name. In the fall of 1824 a young trapper, Jim Bridger, followed the Bear River by bull boat to the Great Salt Lake. Logan itself is named for Ephraim Logan, an early trapper.",
+   "Mormon settlers led by Peter Maughan arrived in July 1856, and farms spread north from Wellsville. Settlers displaced the Shoshone from their ancestral lands, and by 1862 Utah’s superintendent of Indian Affairs reported Shoshone people starving in the valley. On 29 January 1863, in cold weather and deep snow, Colonel Patrick Edward Connor’s California Volunteers attacked a Shoshone winter village where Beaver Creek meets the Bear River, near present-day Preston, Idaho, killing an estimated 250 to 400 children, women and men, which some sources describe as the largest mass killing of Native Americans by the US military.",
+   "Logan was founded in 1859 near the banks of the Logan River and incorporated in 1866. Its temple, begun in 1877 by hired workers and volunteers, took seven years to build and was dedicated in 1884, the second in Utah. In 1888 the Agricultural College of Utah was founded as the territory’s land-grant school; renamed Utah State University of Agriculture and Applied Science in 1957, it is now Utah State University, a research university with more than 32,000 students. Logan counted 52,778 people in 2020."
   ],
-  "deepTitle": "Caches and willows",
+  "deepTitle": "Willow Valley",
   "deep": [
-   "The Bear River Massacre was ignored or celebrated as a battle for generations; Connor was promoted to brigadier general for it. Only in the late twentieth century, as historians and Shoshone descendants pressed for the truth, was it recognised as a massacre. The site, just across the Idaho line near Preston, is a national historic landmark, and the Northwestern Band of the Shoshone Nation has bought back land there to build an interpretive centre and restore the river bottoms where the village once stood.",
-   "Among the survivors was a leader named Sagwitch, wounded in the attack. He and many of his people later joined the Mormon church and founded a farming settlement at Washakie in northern Utah, where they worked their own land for decades. Their descendants form the core of today's Northwestern Band, which still keeps Sagwitch's story at the centre of its own history.",
-   "The Logan Temple was raised by volunteer workers from across Cache Valley, who quarried the stone from the canyon and cut timber in the mountains, and it was only the second temple the church completed in Utah. Utah State's Old Main, across the valley on its own hill, faces it, and the two buildings still define the skyline. The college's farm experiments helped create the valley's dairy and cheese industry, and Aggie Ice Cream, made from its creamery's milk since the 1920s, has been the town's favourite reward for generations.",
-   "Logan Canyon, which climbs from the edge of town toward Bear Lake, is a gallery of limestone cliffs and one of Utah's great drives. A side trail leads to the Jardine Juniper, a gnarled tree thought to be about 1,500 years old, and at the top the road drops to Bear Lake, whose milky turquoise water and raspberry shakes are a summer pilgrimage. In winter, when the inversion fills the valley with cold grey murk, drivers climbing the canyon pop out into sunshine above it — the best view in Utah of the trap they just escaped."
+   "Connor and his volunteers were treated as heroes on their return, the attack was also called the Battle of Bear River, and Connor was promoted to brigadier general. Sagwitch Timbimboo, a Northwestern Shoshone leader, survived it with painful injuries, though his wife Dadabaychee was killed. He and many of his band later joined the Latter-day Saint church and helped establish the town of Washakie, Utah. The site near Preston became a National Historic Landmark in 1990, and in 2018 the Northwestern Band of the Shoshone Nation acquired it to protect it as a burial ground, removing invasive plants and replanting natives.",
+   "Logan’s temple took longer than its planners hoped: they expected three years of volunteer work, and seven years of mixed hired and volunteer labour followed, with each ward supplying a quota of volunteers. Many volunteers learned masonry and woodwork on the job and later opened their own businesses, and about 450 tonnes of leftover rock from the Green Canyon quarry went into Brigham Young College and the Smithfield Tabernacle. A 1917 fire destroyed the temple’s oval staircase, and it was rededicated in 1979 after renovation.",
+   "The college has kept a creamery since its founding, first in Old Main. In 1921 Gustav Wilster joined the College of Agriculture, and by 1922 students were studying dairy technology, ice cream and cheese making. Its Aggie Ice Cream remains a campus tradition. The university also runs the Space Dynamics Laboratory, one of the Defense Department’s University Affiliated Research Centers, and the Utah Water Research Laboratory, one of the oldest and largest of its kind in the country.",
+   "In Logan Canyon grows the Jardine Juniper, a Rocky Mountain juniper about 12 m tall. Maurice Blood Linford, a student at the Agricultural College of Utah, found it in 1923, and it was named for William Marion Jardine, an alumnus who later became U.S. Secretary of Agriculture. Long credited with an age of more than 3,000 years, it was put at about 1,500 years by core samples taken in the 1950s."
   ]
  },
  "hero": {
   "file": "Logan Canyon - Bear River Mountains (Utah) 7-9-2014 9-13-23.JPG",
-  "alt": "Craggy limestone walls of Logan Canyon in the Bear River Range of northern Utah"
+  "alt": "Logan Canyon in the Bear River Mountains of northern Utah, photographed in September 2014"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.koppen",
+    "claim": "Dsa from the sheet: July mean 23.2 °C (≥22), January mean −3.9 °C, July 12.5 mm under 30 mm and under a third of January’s 46.3 mm; annual 469 mm above the arid threshold (about 320 mm)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul high 32.6, low 13.8; Jan high 0.9, low −8.7; Jul precip 12.5, Jan 46.3; annual 469",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Logan classified Dsa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan,_Utah",
+    "quote": "Logan has a humid continental climate (Köppen: Dsa) with very warm and usually dry summers and cold winters with moderate snowfall.",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Logan elevation 1,382 m (stored 1,380 m)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan,_Utah",
+    "quote": "Elevation 4,534 ft (1,382 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Eastern Logan on Lake Bonneville delta benches; Mount Logan 2,960 m immediately east; farmland and marshes to the west",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan,_Utah",
+    "quote": "Mount Logan rises to an elevation of 9,710 feet (2,960 m) immediately to the east… West of Logan lie flatlands that contain both farmland and marshes.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Cache Valley spans northern Utah and southeast Idaho",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cache_Valley",
+    "quote": "Cache Valley is a valley of northern Utah and southeast Idaho, United States, that includes the Logan metropolitan area.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Logan Canyon’s weathered limestone bedrock; Uinta-Wasatch-Cache National Forest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan_Canyon",
+    "quote": "a formation of 3 arches in the weathered limestone bedrock… official educational permittee of the Uinta-Wasatch-Cache National Forest",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Inversions can bring the worst air pollution levels in the US",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan,_Utah",
+    "quote": "This reduces the air quality to unhealthy levels and can result in the worst air pollution levels in the U.S.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Valley met the 24-hour PM2.5 standard since 2015; nonattainment since 2009; redesignated 11 May 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/newsreleases/epa-redesignates-logan-cache-county-utah-attainment-clean-air-standards-fine",
+    "quote": "based on monitoring data indicating attainment of the standard since 2015",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons 2 °C, nights −8 °C; snow on the ground on about 88 days; summer afternoons 30 °C, July 33 °C, July 13 mm, nights 12 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHigh 2.0, meanLow −7.8; snowpackDays 88.1; summer meanHigh 30.1, meanLow 12.0; Jul high 32.6, precip 12.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "USU main campus at the mouth of Logan Canyon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Utah_State_University",
+    "quote": "Its main residential campus covers more than 600 acres at the mouth of Logan Canyon",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Snow cover reflects sunlight so the ground cannot warm enough to lift the cold air",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usu.edu/ilwa/reports/2026/air/3b-winter-pollution.php",
+    "quote": "snow cover… reflects sunlight instead of absorbing it, so the ground never warms enough to lift the air above it",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Cache Valley’s bowl-like geography is even more restrictive than the Wasatch Front’s",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.usu.edu/sustainability/research/utah-air-quality",
+    "quote": "similar PM2.5 inversion episodes due to a growing population within an even more restrictive bowl-like geography",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Summer day–night swing about 18 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual summer day–night swing: 18.2 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Bowl shape makes Cache Valley ideal for extended cold-pool events",
+    "verdict": "supported",
+    "sourceUrl": "https://arxiv.org/pdf/2412.08652",
+    "quote": "the valley's bowl shape makes Cache Valley an ideal environment for extended cold-pool events which leads to elevated levels of PM2.5",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Ammonium nitrate 70% or more of PM2.5 during inversions (Utah DEQ via USU)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usu.edu/today/story/usu-professor-and-students-investigate-air-pollution-in-cache-valley",
+    "quote": "ammonium nitrate is responsible for 70 percent or more of the PM2.5 mass in Cache Valley during an inversion",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Ammonium nitrate approaches 90% on highly polluted days in northern Utah",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.usu.edu/sustainability/research/utah-air-quality",
+    "quote": "On highly polluted days in Northern Utah, NH4 NO3 makes up the bulk of the PM2.5 material, approaching 90% of the total mass.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Idaho portion: nonattainment effective 14 Dec 2009; wood-burning and road-dust controls with contingency plan; Franklin City and County ordinances 2012; attainment effective 21 June 2021; maintenance through 2031",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sips-id/cache-valley-fine-particulate-matter-maintenance-plan",
+    "quote": "The plan relies on measures to control emissions from residential wood combustion and road dust and a contingency plan",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Millville series: very deep, well and moderately well drained, alluvium from limestone on fans, Cache County type location, 40–60% CaCO3 equivalent",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MILLVILLE.html",
+    "quote": "very deep, moderately well and well drained, moderately permeable soils that formed in alluvium from limestone on alluvial fans",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Cache series: lake sediments, poorly drained, strongly calcareous, pH 7.6",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CACHE.html",
+    "quote": "formed in lake sediments and poorly drained… strongly calcareous with a pH of 7.6",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Logan in zone 6a on the 2023 USDA map, with 5b patches on the valley floor and mountains",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/UT300_HS.png",
+    "quote": "Map pixel at the Logan dot is the 6a green (−23.3 to −20.6 °C); light-blue 5b patches nearby",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Second source: Logan in zone 6a",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/utah/logan/climate-data",
+    "quote": "Logan is located in USDA Plant Hardiness Zone 6a.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Coldest night of an average year −20.8 °C, consistent with 6a",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldest night of an average year: −20.8 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Cache Valley’s main crops: alfalfa, silage and grain corn, wheat, barley, oats",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.usu.edu/crops/tools/alternative-crops-for-cache-valley.php",
+    "quote": "The table lists alfalfa, silage corn, grain corn, winter and spring wheat, barley, and oats as the region's staples.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Spring temperatures below 28 °F (about −2 °C) damage blossoms",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.usu.edu/news/ask-an-expert-late-spring-frosts-expected-to-cause-fruit-famine-across-utah",
+    "quote": "spring temperatures below 28 °F are a damage concern",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Frost-free days 113 in Lewiston and Trenton, 158 on the USU campus",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.usu.edu/news_sections/gardening/spring_and_frost_dates",
+    "quote": "frost-free days vary from an average of 113 days in Lewiston and Trenton to 158 days on the USU campus",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Frost on about 153 nights; July rain about 13 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 152.7; Jul precip 12.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "August 2026 Canyon Road Fire forced evacuations near USU, closed US 89 and destroyed vehicles",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ksl.com/article/51604826/fire-in-logan-forces-evacuations-near-usu-closes-us-89",
+    "quote": "Fire in Logan forces evacuations near USU, closes US 89… Eight vehicles destroyed in Canyon Road Fire near Utah State University",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "EPA: higher temperatures and drought likely to increase wildfire severity, frequency and extent",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ut.pdf",
+    "quote": "Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "2023 executive order barred Logan River recreation; Logan Canyon campgrounds expected flood damage",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ksl.com/article/50653448/logan-prohibits-recreational-use-of-logan-river-due-to-flooding",
+    "quote": "Logan prohibits recreational use of Logan River due to flooding",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "State expected flood damage to Logan Canyon campgrounds",
+    "verdict": "supported",
+    "sourceUrl": "https://publicsafety.utah.gov/wp-content/uploads/sites/27/2023/05/May-24-2023-Flood-Season-SLB-SitRep.pdf",
+    "quote": "various campgrounds throughout Logan Canyon will receive flood damage",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Snowpack decreasing since the 1950s; irrigated farms and ranches 80% of water used",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ut.pdf",
+    "quote": "Since the 1950s, the snowpack has been decreasing in Utah… ranches and irrigated farms, which account for 80 percent of the water used in the state",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Longest dry spell about 38 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longest dry spell: 38 days",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 9 days a year above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual days above 35 °C: 8.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "USU station record high 39 °C; record low −32 °C; extremes 1893–present",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan,_Utah",
+    "quote": "Record high °F (°C) 103 (39)… Record low −25 (−32); 1991–2020 normals, extremes 1893–present",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Hot temperatures make cows eat less and produce less milk",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ut.pdf",
+    "quote": "Hot temperatures threaten cows’ health and cause them to eat less, grow more slowly, and produce less milk.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −21 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldest night of an average year: −20.8 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Wildfire smoke pushed Cache Valley air to unhealthy, September 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://www.upr.org/utah-news/2022-09-09/smoke-from-wildfires-puts-cache-valley-air-in-the-red-zone",
+    "quote": "wildfire smoke pushed Cache Valley's air into the red zone… placed the valley in the “unhealthy” category",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "USU station snowfall normal 61.5 in (about 156 cm), 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan,_Utah",
+    "quote": "Average snowfall inches (cm) … 61.5 (156.36)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "US 89 in Logan Canyon: serious and fatal accidents in winter conditions",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan_Canyon",
+    "quote": "The highway is the site of many serious and even fatal traffic accidents… and the poor driving conditions encountered during winter weather.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "11 July 2009 slide on the Logan bluff south of USU below the Logan Northern Canal killed three",
+    "verdict": "supported",
+    "sourceUrl": "https://geology.utah.gov/map-pub/survey-notes/logan-landslide",
+    "quote": "the slide struck the lower Logan bluff, south of Utah State University… between the bluff's base and the Logan Northern Canal",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Canal rebuilt underground after the slide",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ksl.com/article/21609239/state-engineers-plan-canal-cover-up-logan-residents-not-happy",
+    "quote": "Engineers chose an option that will cover up the canal and put it underground.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Benches are Gilbert-type delta deposits; Lake Bonneville drained about 14,500 years ago",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan,_Utah",
+    "quote": "The Logan River later cut down through these sedimentary deposits after the draining of Lake Bonneville about 14,500 years ago.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Garden City Summit 2,348 m: July max 24.7 °C, Jan min −10.8 °C, 769 mm (2010–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan_Canyon",
+    "quote": "Climate data for Garden City Summit, Utah, 2010–2020 normals: 7705ft (2348m)… 76.4 (24.7)… 12.6 (−10.8)… 30.27 (769)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Bear Lake State Park 1,807 m: July max 28.6 °C, Jan min −9.0 °C; snowfall 112 cm (1991–2006); turquoise from calcium carbonate",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bear_Lake_(Idaho%E2%80%93Utah)",
+    "quote": "turquoise-blue color, which is due to the refraction of calcium carbonate (limestone) deposits suspended in the lake",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Alta at 2,600 m in Little Cottonwood Canyon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alta,_Utah",
+    "quote": "Elevation 8,530 ft (2,600 m)… silver mines in Little Cottonwood Canyon",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Alta record: winter afternoons near −1 °C, about 1,280 mm, snow on the ground about 289 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "alta-ut winter meanHigh −0.9; precipMm 1280.2; snowpackDays 288.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Logan 52,778 (2020); metro 147,908; county seat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan,_Utah",
+    "quote": "The 2020 census recorded the population at 52,778… The Logan metropolitan area contained 147,908 people",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "North Logan 10,986 (2020), residential subdivisions, settled 1890, named for the Logan River; about 5 km NNE",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_Logan,_Utah",
+    "quote": "The population was 10,986 at the 2020 census… mainly composed of residential sub-divisions",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Smithfield 13,571 (2020), second largest city in the metro; about 11 km N",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Smithfield,_Utah",
+    "quote": "The population was 13,571 at the 2020 United States census… the second largest city in the area after Logan",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Hyrum 9,362 (2020), named for Hyrum Smith, Hyrum State Park; about 12 km S",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hyrum,_Utah",
+    "quote": "The population was 9,362 at the time of the 2020 census… It is home to Hyrum State Park",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Preston 5,591 (2020), Franklin County seat, Worm Creek renamed 1881; about 42 km N",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Preston,_Idaho",
+    "quote": "named it Worm Creek, but in 1881 changed it to Preston",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Byway climbs about 880 m to about 2,400 m; Bear Lake Overlook; Garden City terminus",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan_Canyon",
+    "quote": "The canyon rises to an elevation of approximately 7,800 feet (2,400 m) above sea level, after a vertical climb of about 2,900 feet (880 m).",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Wind Caves: three limestone arches with views of the China Wall; Tony Grove at 2,454 m with USFS campground; Beaver Mountain past the midway point; Stokes Nature Center free nonprofit at canyon mouth",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan_Canyon",
+    "quote": "A seven-mile paved road climbs to a height of 8050 feet (2454 m) to reach Tony Grove Lake and the Mount Naomi Wilderness area.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Jardine Juniper about 12 m tall, ~1,500 years by 1950s cores; about 19 km ENE",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jardine_Juniper",
+    "quote": "core samples taken in the 1950s revealed that it was around 1,500 years old. It stands approximately 40 feet (12 m) tall",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Bear River Massacre Site NHL 1990; acquired 2018 by the Northwestern Band; restoration; about 46 km N",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bear_River_Massacre",
+    "quote": "The site was designated a National Historic Landmark in 1990. The Northwestern Band of the Shoshone Nation acquired the site in 2018",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Median age 24.2 (2020); zero-fare Connect Transit; five-times-daily link to Lewiston and Preston; general-aviation airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan,_Utah",
+    "quote": "There is also a five-time daily connection to Lewiston and Preston, Idaho.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Logan metro one of the fastest growing per capita",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cache_Valley",
+    "quote": "one of the fastest growing metro areas in the US per capita",
+    "via": "page"
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "USU and Space Dynamics Laboratory largest employers; food and manufacturing employers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan,_Utah",
+    "quote": "The city's largest employers are Utah State University and Space Dynamics Laboratory.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Spring afternoons 10 °C in March to 20 °C in May, about 160 mm; autumn 25 °C in September to 9 °C in November, November nights below freezing; snowfall begins October–November",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Mar high 9.9, May 20.4; spring precip 158.1; Sep high 25.3, Nov high 8.6, Nov low −3.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Utah warmed about 2 °F (1.1 °C) in the last century; snowpack declined at most sites since the 1950s; less river flow, more wildfires, lower farm productivity",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ut.pdf",
+    "quote": "The state has warmed about two degrees (F) in the last century.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Grid change since 1991–2020: summer highs and January lows +0.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2; janLowDeltaC 0.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.history",
+    "claim": "Seuhubeogoi, Willow Valley; Northwestern Shoshone hunting ground and foods",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bear_River_Massacre",
+    "quote": "Cache Valley, originally called Seuhubeogoi (Shoshone for “Willow Valley”), was the traditional hunting ground for the Northwestern Shoshone.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Trappers c.1818; annual rendezvous; caches gave the name; Maughan party July 1856",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cache_Valley",
+    "quote": "A Mormon settler group led by Peter Maughan arrived… in July 1856",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Bridger reached the Great Salt Lake by bull boat via the Bear River in fall 1824",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Bridger",
+    "quote": "In the fall of 1824, Bridger was the first person of European descent to explore the Great Salt Lake region, reaching it by bull boat via the Bear River.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "1862 Doty reported Shoshone starving; 29 Jan 1863 attack at Bear River and Beaver Creek near Preston; 250–400 killed; cold weather and deep snow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bear_River_Massacre",
+    "quote": "Around 250 to 400 Northern Shoshone children and adults were killed near their homes",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Logan founded 1859, named for trapper Ephraim Logan, incorporated 1866",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan,_Utah",
+    "quote": "The town of Logan was founded in 1859… named… for Ephraim Logan, an early fur trapper in the area. Logan was incorporated on January 17, 1866.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Temple begun 1877, seven years, hired hands and volunteers, dedicated 1884, second in Utah",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan_Utah_Temple",
+    "quote": "While it was initially believed that the temple could be built in three years using only volunteer labor, in actuality it took seven years to build.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Agricultural College of Utah 1888, land-grant; renamed 1957; 32,286 students",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Utah_State_University",
+    "quote": "In 1957… renaming the institution Utah State University of Agriculture and Applied Science",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Connor treated as hero, promoted brigadier general; Sagwitch band joined LDS church and helped establish Washakie",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bear_River_Massacre",
+    "quote": "Members of this band helped to establish the town of Washakie, Utah",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Sagwitch survived with painful injuries; his wife Dadabaychee was killed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sagwitch",
+    "quote": "During the Massacre, Dadabaychee, his third wife was killed by the army.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Volunteers opened businesses; 500 tons of Green Canyon rock to Brigham Young College and Smithfield Tabernacle; 1917 fire; 1979 rededication",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan_Utah_Temple",
+    "quote": "500 tons of rock from Green Canyon quarry and sandstone from Franklin quarry were sold to construct Brigham Young College and Smithfield Tabernacle",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Creamery since 1888 in Old Main; Wilster 1921; dairy technology by 1922; SDL a UARC; Utah Water Research Laboratory",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Utah_State_University",
+    "quote": "Since its founding in 1888, USU has had a creamery, with its first location in Old Main.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Jardine Juniper found 1923 by Maurice Blood Linford; named for William Marion Jardine",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jardine_Juniper",
+    "quote": "Discovered in 1923 by Maurice Blood Linford while he was a student at Utah State Agricultural College",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file of Logan Canyon, CC BY-SA 3.0 / GFDL, taken 7 September 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Logan_Canyon_-_Bear_River_Mountains_(Utah)_7-9-2014_9-13-23.JPG",
+    "quote": "Logan Canyon, Utah, USA… Date and time of data generation 09:13, 7 September 2014",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "Cache Valley is an enclosed basin with steep, narrow mountain walls.",
+    "now": "Cache Valley is an enclosed basin ringed by mountains.",
+    "why": "“Steep, narrow” walls came from a state plan that could not be opened or confirmed; USU Extension describes a bowl-like basin."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Utah’s air-quality plan for the area finds that Cache Valley’s cold pools form faster, grow stronger and last longer than those on the Wasatch Front.",
+    "now": "USU Extension describes its bowl-like setting as even more restrictive than the Wasatch Front’s, which favours long-lasting cold pools.",
+    "why": "The claim that cold pools form faster, grow stronger and last longer than on the Wasatch Front could not be found in any source opened or searched; replaced with USU Extension’s comparison."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "USU Extension warns that spring temperatures below about −2 °C at bloom can wipe out a fruit crop, and that low-lying gardens carry more frost risk, so it advises late-flowering kinds there.",
+    "now": "USU Extension warns that spring temperatures below about −2 °C can badly damage blossoms and young fruit, and that later-blooming apples and pears crop more reliably than early stone fruit; extension guidance also advises keeping orchards out of low-lying frost pockets.",
+    "why": "The USU page for low-lying gardens and late-flowering kinds could not be found; the late-bloom advice is from USU’s high-valley fruit guidance and the frost-pocket advice from Penn State Extension."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Apples and tart cherries on sites above the coldest low ground",
+    "now": "Apples and pears, which bloom later than stone fruit, on sites above the coldest low ground",
+    "why": "No source opened names tart cherries as a Cache Valley crop; USU guidance names apples and pears as the more reliable later-blooming fruit."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "A fire near the mouth of Logan Canyon forced evacuations near Utah State University and destroyed vehicles and an outbuilding;",
+    "now": "In August 2026 the Canyon Road Fire forced evacuations in Logan near Utah State University, closed US 89 through town and destroyed several vehicles;",
+    "why": "Location was in town near USU, not the canyon mouth; reports name vehicles and damaged structures, but no destroyed outbuilding; date added."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "In the heavy-snow spring of 2023 Logan limited recreation on the Logan River, forecasters expected flood damage to Logan Canyon campgrounds, and the Little Bear River below Hyrum Reservoir was watched for overflow.",
+    "now": "In the heavy-snow spring of 2023 Logan’s mayor barred recreation on the Logan River by executive order, and the state expected flood damage to campgrounds throughout Logan Canyon.",
+    "why": "Executive order prohibited, not merely limited, river use; the Little Bear River below Hyrum Reservoir claim could not be found in any state report searched and was removed."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "run daily to Preston, Idaho; Logan–Cache Airport has no airline service, only flight training and charters.",
+    "now": "connect five times a day with Lewiston and Preston, Idaho; Logan–Cache Airport is a general-aviation field offering flight training and charters.",
+    "why": "Source gives a five-times-daily link to Lewiston and Preston and describes the airport as general aviation; “no airline service” was an inference."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "January nights near −9 °C (1991–2020), with about 112 cm of snowfall a year",
+    "now": "January nights near −9 °C (1991–2020 normals), with about 112 cm of snowfall a year (1991–2006 records)",
+    "why": "The station’s snowfall average covers 1991–2006, not 1991–2020."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "at the head of Little Cottonwood Canyon",
+    "now": "in Little Cottonwood Canyon",
+    "why": "Source places Alta in Little Cottonwood Canyon; “at the head” not stated."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "with views of the China Wall formation across Logan Canyon.",
+    "now": "with views of the China Wall formation.",
+    "why": "Source gives views of the China Wall, not its position across the canyon."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "USU Extension notes that temperatures below about −2 °C at bloom can destroy blossoms, and low ground is the riskiest.",
+    "now": "USU Extension notes that temperatures below about −2 °C can badly damage blossoms, and low ground, where cold air settles, is the riskiest.",
+    "why": "“Destroy” overstated USU’s “severely damage”."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "Attributed the cold-pool mechanism to Utah’s air-quality plan for the area",
+    "now": "Mechanism attributed to Wikipedia’s Logan climate section and USU’s air-quality reports",
+    "why": "The state plan was read only through a search summary on an archive host that could not be opened; the same mechanism is stated in sources that could be checked."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "The same plan finds that the valley’s enclosed basin and steep, narrow terrain make its cold pools form faster, grow more intense and last longer than those on the Wasatch Front. Under the lid, fine particles accumulate.",
+    "now": "USU Extension calls the valley’s bowl-like setting even more restrictive than the Wasatch Front’s, and a 2024 review of Utah air quality describes it as ideal for extended cold-pool events. Under the lid, fine particles accumulate.",
+    "why": "Faster, stronger, longer cold-pool claim not found in any checkable source; replaced with sourced comparisons."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "The eastern half of Logan",
+    "now": "The eastern part of Logan",
+    "why": "Source says “eastern portions”, not half."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "the state survey notes it was the second destructive slide on the bluff in four years, and the canal was later rebuilt underground.",
+    "now": "a large slide had struck near the same spot in 2005, and the canal was later rebuilt largely in underground pipe.",
+    "why": "Search results confirm a 2005 slide near the same spot but not the survey’s exact wording; rebuild was largely, not wholly, underground."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "the city restricted recreation on it.",
+    "now": "the mayor barred recreation on it by executive order.",
+    "why": "Executive order prohibited entry and recreation."
+   },
+   {
+    "field": "history.why",
+    "was": "When winter high pressure caps the basin, the low sun and snow cover cannot stir the air, and Utah’s air-quality plan finds that cold pools here form faster, grow stronger and last longer than on the Wasatch Front.",
+    "now": "When winter high pressure caps the basin, the low sun and snow cover cannot stir the air, and USU Extension calls the valley’s bowl even more restrictive than the Wasatch Front’s.",
+    "why": "Unverifiable state-plan comparison replaced with USU Extension’s."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Their fields and herds took over the land the Shoshone lived from, and by 1862",
+    "now": "Settlers displaced the Shoshone from their ancestral lands, and by 1862",
+    "why": "Reworded to the source’s description of displacement."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "On 29 January 1863, a bitterly cold morning, Colonel",
+    "now": "On 29 January 1863, in cold weather and deep snow, Colonel",
+    "why": "Source (Connor’s report) mentions cold weather and deep snow; “bitterly cold morning” not stated."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "among the deadliest massacres of Native Americans in United States history.",
+    "now": "which some sources describe as the largest mass killing of Native Americans by the US military.",
+    "why": "Matched to the source’s wording."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "renamed Utah State University in 1957, it is now a research university",
+    "now": "renamed Utah State University of Agriculture and Applied Science in 1957, it is now Utah State University, a research university",
+    "why": "The 1957 name was Utah State University of Agriculture and Applied Science (used until 2000)."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "For years the attackers were treated as heroes and the attack was called a battle; Connor was promoted to brigadier general.",
+    "now": "Connor and his volunteers were treated as heroes on their return, the attack was also called the Battle of Bear River, and Connor was promoted to brigadier general.",
+    "why": "“For years” not in source."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "survived it wounded, though his wife was killed. He and many of his band later joined the Latter-day Saint church and helped found the farming settlement of Washakie in northern Utah.",
+    "now": "survived it with painful injuries, though his wife Dadabaychee was killed. He and many of his band later joined the Latter-day Saint church and helped establish the town of Washakie, Utah.",
+    "why": "Source names the wife killed (one of several wives over his life) and says “town”, not farming settlement."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "The temple on Logan’s east bench took longer",
+    "now": "Logan’s temple took longer",
+    "why": "Temple page does not place it on the east bench."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "about 500 tons of leftover rock",
+    "now": "about 450 tonnes of leftover rock",
+    "why": "Converted 500 (short) tons to metric per house rule."
+   },
+   {
+    "field": "hero.alt",
+    "was": "…photographed in July 2014",
+    "now": "…photographed in September 2014",
+    "why": "Commons EXIF gives 09:13, 7 September 2014; the filename date 7-9-2014 is day-month."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.flood.note",
+    "claim": "the Little Bear River below Hyrum Reservoir was watched for overflow",
+    "why": "Not found in the 2023 state flood reports searched; the only Little Bear mention found said flows were decreasing."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "claim": "About 11 km north; settled in 1859 and the second-largest city",
+    "why": "Source gives both 1857 (founding on Summit Creek) and 1859 (infobox settlement); the conflicting date was dropped."
+   }
+  ]
  }
 }

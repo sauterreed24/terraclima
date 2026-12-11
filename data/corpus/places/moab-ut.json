@@ -10,22 +10,23 @@
   "name": "Moab (Canyon Oasis)",
   "lat": 38.5733,
   "lon": -109.5498,
-  "elevationM": 1245,
-  "reliefContext": "Colorado River canyon with Arches and Canyonlands national parks adjacent.",
-  "biome": "Cold-desert shrubland / riparian",
-  "koppen": "BWk",
+  "elevationM": 1227,
+  "reliefContext": "Moab sits at an elevation of 1,227 m on a valley floor just south of the Colorado River, walled by red sandstone cliffs. The La Sal Mountains rise about 32 km east-southeast, reaching an elevation of 3,877 m at Mount Peale.",
+  "biome": "Cold-desert shrubland of blackbrush, saltbush, juniper and pinyon on the slickrock, with wetlands, cottonwoods and tamarisk along the Colorado River.",
+  "koppen": "BSk",
   "archetypes": [
    "desert-oasis",
    "canyon-sheltered",
-   "high-desert-escape"
+   "monsoon-edge"
   ],
   "drivers": [
-   "rain-shadow",
-   "river-moderation"
+   "elevation-lapse-rate",
+   "continentality",
+   "monsoon-lift"
   ],
-  "summaryShort": "Colorado River oasis in red-rock desert — hot summers, mild winters, and perfect spring/fall climate.",
-  "summaryImmersive": "Moab sits at 1245 m on the floor of a red-rock valley beside the Colorado River, next to Arches and Canyonlands national parks. The cliffs soak up the sun and give it back in the evening, so summer is hot: afternoons average about 36°C and July reaches about 38°C. The same walls shelter the town in winter, when afternoons reach about 8°C and nights fall to about −5°C. Spring and autumn are the comfortable seasons, with warm days and cool nights. Only about 220 mm of precipitation falls in a year, yet a single thunderstorm over the slickrock can send a flash flood through town. Drought and summer heat are the main risks.",
-  "whyDistinct": "Canyon-floor position plus river moderation produces unusually mild winters for the elevation; summer heat is amplified by radiating rock walls.",
+  "summaryShort": "An old Colorado River crossing on a red-rock valley floor, gateway to Arches and Canyonlands, where about 69 afternoons a year pass 35 °C and spring and autumn are mild.",
+  "summaryImmersive": "Main Street runs north under red cliffs toward the Colorado River, and the town keeps to the valley floor between them. Moab sits at an elevation of 1,227 m, well below the mesas and the snowy La Sal Mountains to the east-southeast, and that low floor is hot: July afternoons average about 38 °C and about 69 days a year pass 35 °C. Winter is mild by day, with afternoons near 8 °C, nights near −5 °C and snow on the ground on about 15 days. Only about 220 mm of rain and snow falls in a year, much of it in late-summer and autumn storms, and one of those storms sent Mill Creek through downtown in August 2022. Spring and autumn are the easy seasons, when the Park Service says highs at Arches average about 16–27 °C. The river, a wetland preserve and the town’s wells make the oasis; groundwater, not rain, sets how far it can grow.",
+  "whyDistinct": "Moab’s climate is set by how low it sits. The valley floor lies at an elevation of 1,227 m, while La Sal, south of the La Sal Mountains at an elevation of 2,075 m, has NOAA July afternoons near 30 °C against about 37 °C at the Moab station. Dry air lets the ground heat fast and cool fast: the grid gives summer days about 18 °C warmer than nights. Rain is scarce, about 220 mm a year, and the most falls in late summer and autumn, when monsoon storms and autumn rains arrive. That the surrounding cliffs store and return heat to town is an editor’s inference from the terrain; no local measurement of it was found.",
   "climate": {
    "tempHighC": [
     6.9,
@@ -74,63 +75,76 @@
    "hardinessZone": "7b"
   },
   "soil": {
-   "texture": "Sandy loam over sandstone",
+   "texture": "Sandy and gravelly alluvium on the valley floor over sandstone; the NRCS Moab series is a loamy-skeletal, lime-rich soil with a gravelly fine sandy loam surface",
    "drainage": "good",
    "phRange": [
-    7.4,
-    8.2
+    7.9,
+    9
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "The pH range is an editor’s estimate, not a published figure: the NRCS classes the Moab series, formed in alluvium on fans, terraces and valley floors, as carbonatic (lime-rich) and well drained, and whether a given lot sits on that series is not confirmed. USU Extension says Utah soils typically hold 15–40% calcium carbonate, that trying to lower their pH is often futile, and advises choosing plants that tolerate high pH."
   },
   "growability": {
    "score": 52,
    "hardinessZone": "7b",
    "growsWell": [
-    "Stone fruit",
-    "Grapes",
-    "Drought-adapted"
+    "Peaches, apples and grapes, which made Moab one of Utah’s noted fruit districts early in the 20th century",
+    "Wine grapes, grown by small wineries in Spanish Valley and Castle Valley",
+    "Tomatoes, melons and other warm-season crops under irrigation"
    ],
    "tricky": [
-    "Humidity lovers"
-   ]
+    "Peaches, which USU says commonly suffer iron chlorosis in Utah’s alkaline soils, made worse by frequent spring watering",
+    "Plants that need acid soil, given USU’s advice to choose plants suited to alkaline, lime-rich ground",
+    "Anything that needs regular rain: the grid gives about 220 mm a year and a longest dry spell of about 47 days"
+   ],
+   "orchard": "By the first decade of the 20th century Moab was one of Utah’s finest fruit-growing areas, producing peaches, apples and some grapes, according to the Utah History Encyclopedia’s entry on Moab. Today’s grower should plan on irrigation for every tree and a soil test first: USU notes that iron chlorosis commonly affects peaches in Utah’s alkaline soils and must be managed every year.",
+   "homeGarden": "The 2023 USDA map puts Moab in zone 7b, and the grid’s coldest night of an average year is about −15 °C, at the cold edge of that zone. About 198 frost-free days and roughly 2,535 growing degree days give a long, hot season for tomatoes, peppers and melons, but every bed needs water, and alkaline soil favours plants chosen for it."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Pack Creek Fire, started by an abandoned campfire on 9 June 2021 in the La Sal Mountains southeast of Moab, burned about 3,600 ha and burned structures in the Pack Creek community before a BLM fuels project helped crews hold it."
    },
    "flood": {
-    "level": "moderate",
+    "level": "elevated",
     "trend": "worsening",
-    "note": "Flash flooding in slot canyons."
+    "note": "On 20 August 2022 storms dropped about 36–43 mm in an hour on Spanish Valley gauges; Mill Creek rose about 3.5 m higher within about an hour, and mud covered downtown from 200 North to 300 South."
    },
    "drought": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "USGS says surface water around Moab is fully appropriated and the valley’s groundwater is about 30–40% less than a 1971 estimate, while upper Colorado River flow fell about 20% over the last century."
    },
    "extremeHeat": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid gives about 69 days a year above 35 °C and 28 nights above 20 °C; the Moab station reached 46 °C on 7 July 1989, and the Park Service warns summer heat makes strenuous exercise difficult."
    },
    "extremeCold": {
-    "level": "very-low",
-    "trend": "improving"
+    "level": "low",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −15 °C in the grid; the Moab station’s record low is −31 °C, set on 22 January 1930."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In July 2025 smoke from wildfires including Arizona’s Dragon Bravo Fire brought air-quality warnings to Canyonlands, and Utah air regulators report smoke arriving from California and Northwest fires."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The Park Service says the late-summer monsoon brings violent storm cells that often cause flash floods, and USGS has published a photograph of a dust storm in Moab."
    },
    "landslide": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The Utah Geological Survey has mapped rockfall hazard around Moab and says site-specific investigations are needed where it shows hazard; Wall Arch collapsed in August 2008 and the 2022 storm sent debris flows across Shafer Basin Road."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland, at an elevation of 1,227 m on the Colorado Plateau, with no coastal exposure."
    }
   },
   "scores": {
@@ -142,110 +156,1235 @@
    "tradeoff": 54
   },
   "relocationFit": [
-   "adventure sports"
+   "outdoor recreation base",
+   "dry, mild-afternoon winters",
+   "small county seat",
+   "long shoulder seasons"
   ],
   "travelFit": [
    "Arches",
    "Canyonlands",
-   "mountain biking"
+   "mountain biking",
+   "off-road driving",
+   "desert hiking"
   ],
-  "whoWouldLove": "Climbers and mountain bikers.",
-  "whoMightNot": "Heat-intolerant.",
-  "confidence": "high",
+  "whoWouldLove": "Hikers, mountain bikers and off-road drivers who want two national parks and the Slickrock Trail close by, and people who like dry air, mild winter afternoons and long, warm spring and autumn seasons.",
+  "whoMightNot": "Anyone who wilts in heat, since about 69 afternoons a year pass 35 °C, or who wants plentiful water and easy housing: USGS finds the valley’s groundwater smaller than once thought, and residents worry about second homes and rising costs.",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 48,
    "accessFriction": 42,
+   "note": "Moab had 5,366 residents at the 2020 census. US 191 reaches Interstate 70 at Crescent Junction about 50 km by road to the north, and the only passenger trains are tourist excursions between Denver and Salt Lake City that have stopped overnight in Moab since 2021. Wikipedia records residents’ concern that second homes are pushing up property values and living costs for low- and middle-income workers, and USGS notes that new growth must rely on groundwater.",
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Moab",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Moab, Utah (population, transport, second homes)",
+     "url": "https://en.wikipedia.org/wiki/Moab,_Utah"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "USGS — Groundwater in Moab area less than previously reported",
+     "url": "https://www.usgs.gov/news/groundwater-moab-area-less-previously-reported"
     }
    ]
-  }
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Moab",
+    "role": "hub",
+    "population": "5,366 (2020)",
+    "note": "Grand County seat and home to a Utah State University campus; US 191 runs through town as Main Street."
+   },
+   {
+    "name": "Spanish Valley",
+    "role": "town",
+    "population": "529 (2020)",
+    "note": "A census-designated place in San Juan County, about 18 km southeast of Moab, in the valley that runs south from the city."
+   },
+   {
+    "name": "Castle Valley",
+    "role": "town",
+    "population": "347 (2020)",
+    "note": "A small town about 15 km east-northeast of Moab near State Route 128, at an elevation of 1,455 m, with its own NOAA weather station."
+   },
+   {
+    "name": "Thompson Springs",
+    "role": "waypoint",
+    "population": "34 (2020)",
+    "note": "About 45 km north-northwest of Moab, just north of Interstate 70; its railroad station was where the Wolfe family collected mail-order groceries, a full day’s wagon trip away."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk to Delicate Arch from Wolfe Ranch",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "The trail in Arches National Park starts near the one-room cabin the Wolfe family built after Flora Wolfe arrived in 1906, and passes Ute petroglyphs on the way to the arch."
+   },
+   {
+    "label": "Island in the Sky, Canyonlands National Park",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "A mesa on sheer sandstone cliffs that rise more than 300 m above the surrounding terrain, with overlooks along a paved drive; the Park Service puts it about 40 minutes’ drive from Moab."
+   },
+   {
+    "label": "Ride the Slickrock Trail at Sand Flats",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "A loop of about 17 km across Navajo Sandstone on BLM land above town, laid out in 1969 for motorcycles and now best known to mountain bikers."
+   },
+   {
+    "label": "Dead Horse Point State Park",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "A Utah state park, opened in 1959, about 18 km west-southwest of Moab, with an overlook of the Colorado River and Canyonlands from an elevation of 1,800 m."
+   },
+   {
+    "label": "Matheson Wetlands Preserve",
+    "kind": "wildlife",
+    "season": "spring and autumn",
+    "note": "About 360 ha of wetland beside the Colorado River on Moab’s western edge, owned jointly by The Nature Conservancy and the Utah Division of Wildlife Resources; most waterfowl use it during spring and fall migration."
+   },
+   {
+    "label": "Easter Jeep Safari",
+    "kind": "seasonal",
+    "season": "spring",
+    "note": "Begun by the Moab Chamber of Commerce in 1967 and now run by the Red Rock 4-Wheelers, it has grown into a nine-day gathering on the backcountry trails around Easter."
+   },
+   {
+    "label": "Moab Music Festival",
+    "kind": "culture",
+    "season": "autumn",
+    "note": "Founded in 1992 by musicians from New York and held each September; the Moab Folk Festival follows in November."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Castle Valley, UT",
+    "note": "About 15 km east-northeast, at an elevation of 1,455 m: NOAA 1991–2020 normals give July afternoons near 36 °C and January nights near −7 °C, against about 37 °C and −6 °C at the Moab station, with about 250 mm of precipitation."
+   },
+   {
+    "label": "La Sal, UT",
+    "note": "About 39 km southeast, at an elevation of 2,075 m south of the La Sal Mountains: NOAA normals give July afternoons near 30 °C, January nights near −8 °C and about 128 cm of snowfall a year, against about 24 cm at Moab."
+   }
+  ]
  },
  "experience": {
-  "feel": "Moab feels like a cottonwood oasis at the bottom of a red-rock oven. The Colorado River keeps the canyon floor green, but the sandstone walls soak up sun all day and give it back all night, so July runs near 38°C by afternoon and only about 20°C by dawn; spring and autumn are the prize, with snow on the La Sals above warm slickrock.",
+  "feel": "Dry, bright and given to big swings: July afternoons average about 38 °C and January nights about −6 °C, with only about 220 mm of rain and snow a year. Spring and autumn are the easy seasons; summer is for dawn starts and shade.",
   "seasons": {
-   "winter": "Quiet, cold at night and often sunny. Afternoons average 8°C, nights −5°C, and a light snow on red sandstone rarely lasts past midday.",
-   "spring": "The high season. Afternoons near 22°C, cool nights near 6°C, wind in April, and snow still bright on the La Sal Mountains above the rim.",
-   "summer": "Too hot for midday exertion: afternoons average 36°C and the rock radiates heat into the evening. People hike at dawn and then go to the river, and late-summer storms send flash floods down the washes.",
-   "autumn": "A second prime season, with afternoons back near 22°C. Cottonwoods along the Colorado turn yellow in late October."
+   "winter": "Afternoons near 8 °C and nights near −5 °C from December to February. The Moab station’s normal snowfall is only about 24 cm a year and the grid shows snow on the ground on about 15 days, but the Park Service warns that even a little ice can close trails and roads.",
+   "spring": "Afternoons climb from about 17 °C in March to 28 °C in May, and nights from about 2 °C to 10 °C. The Park Service counts April and May among the most popular months, and the Easter Jeep Safari fills the backcountry roads.",
+   "summer": "Afternoons near 36 °C and nights near 18 °C from June to August; July averages about 38 °C by day, and about 69 days a year pass 35 °C. Late-summer monsoon storms can flood the washes, as Mill Creek did through town in August 2022.",
+   "autumn": "Afternoons ease from about 31 °C in September to 14 °C in November, and nights from about 13 °C to −1 °C. October is the wettest month in the grid, at about 29 mm, and the Moab Music Festival fills September."
   },
-  "travelerFit": "Arches and Canyonlands national parks are both minutes away, and the slickrock trails, river trips and jeep routes fill the town from March to May and again in autumn.",
-  "residentFit": "Guides, outfitters and service workers keep the town going, and many struggle to find housing. Outside the two busy seasons it is quiet and far from any city.",
-  "texture": "Summer heat is dangerous for the unprepared, and every year visitors need rescue. Water is limited in this desert valley, and flash floods run through town along Mill Creek."
+  "travelerFit": "Visitors come for Arches, whose entrance is about 6 km by road north of town, for Island in the Sky in Canyonlands about 40 minutes’ drive away, and for the Slickrock Trail, Dead Horse Point and the Easter Jeep Safari.",
+  "residentFit": "It suits people whose work or play is outdoors and who accept a small county seat of 5,366 people (2020), hot summers, limited water and housing pressure from second homes.",
+  "texture": "The same storms that break the summer heat can send flash floods down Mill Creek and the washes, and the 2021 Pack Creek Fire burned structures in the Pack Creek community in the La Sal Mountains. Surface water is fully claimed, so wells set the limit on new building."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Moab 1991–2020",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record for Moab)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Moab, UT (USC00425733), annual normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of 1,235 m, about 0.4 km east of the town point; annual snowfall normal about 24 cm, precipitation about 232 mm.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00425733&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Moab, UT, monthly highs and lows",
+    "kind": "noaa",
+    "note": "July mean high about 37.3 °C; January mean low about −5.9 °C.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00425733&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL&includeStationName=true"
+   },
+   {
+    "label": "NWS Grand Junction — 20 August 2022 Moab flash flooding",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/gjt/Aug20thMoabFlashFlooding"
+   },
+   {
+    "label": "USGS — Groundwater in Moab area less than previously reported",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/news/groundwater-moab-area-less-previously-reported"
+   },
+   {
+    "label": "USGS — Atmospheric warming, loss of snow cover, and declining Colorado River flow",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/mission-areas/water-resources/science/atmospheric-warming-loss-snow-cover-and-declining-colorado"
+   },
+   {
+    "label": "USGS — Dust storm in Moab, UT (photo)",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/media/images/dust-storm-moab-ut-ii"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Utah (state map image, colour sampled at Moab)",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/UT300_HS.png"
+   },
+   {
+    "label": "NPS — Arches National Park weather",
+    "kind": "other",
+    "url": "https://www.nps.gov/arch/planyourvisit/weather.htm"
+   },
+   {
+    "label": "NPS — Wolfe Ranch, Arches National Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/places/arch-wolfe-ranch.htm"
+   },
+   {
+    "label": "NPS — Island in the Sky, Canyonlands National Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/cany/planyourvisit/islandinthesky.htm"
+   },
+   {
+    "label": "BLM — Slickrock National Recreation Trail",
+    "kind": "other",
+    "url": "https://www.blm.gov/visit/slickrock-national-recreation-trail"
+   },
+   {
+    "label": "BLM — Pack Creek Fire restoration on BLM lands",
+    "kind": "other",
+    "url": "https://www.blm.gov/press-release/blm-completes-pack-creek-fire-restoration-work-all-impacted-blm-lands"
+   },
+   {
+    "label": "NOAA NCICS — State Climate Summaries 2022: Utah (search excerpt)",
+    "kind": "noaa",
+    "url": "https://statesummaries.ncics.org/chapter/ut/"
+   },
+   {
+    "label": "NRCS — Official soil series description: Moab (search excerpt)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MOAB.html"
+   },
+   {
+    "label": "USU Extension — Why are my soils so alkaline?",
+    "kind": "academic",
+    "url": "https://extension.usu.edu/yardandgarden/research/why-are-my-soils-so-alkaline-can-i-lower-my-soils-ph.php"
+   },
+   {
+    "label": "Wikipedia — Moab, Utah",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Moab,_Utah"
+   },
+   {
+    "label": "Wikipedia — Arches National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Arches_National_Park"
+   },
+   {
+    "label": "Wikipedia — Charles Steen",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charles_Steen"
+   },
+   {
+    "label": "Wikipedia — Moab uranium mill tailings pile",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Moab_uranium_mill_tailings_pile"
+   },
+   {
+    "label": "Wikipedia — Castle Valley, Utah (NOAA 1991–2020 normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Castle_Valley,_Utah"
+   },
+   {
+    "label": "Wikipedia — La Sal, Utah (NOAA 1991–2020 normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Sal,_Utah"
+   },
+   {
+    "label": "Wikipedia — La Sal Mountains",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Sal_Mountains"
+   },
+   {
+    "label": "Wikipedia — Dead Horse Point State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dead_Horse_Point_State_Park"
+   },
+   {
+    "label": "Wikipedia — Spanish Valley, Utah",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Spanish_Valley,_Utah"
+   },
+   {
+    "label": "Wikipedia — Thompson Springs, Utah",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thompson_Springs,_Utah"
+   },
+   {
+    "label": "Wikipedia — Desert Solitaire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Desert_Solitaire"
+   },
+   {
+    "label": "Wikipedia — Canyonlands National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Canyonlands_National_Park"
+   },
+   {
+    "label": "Wikipedia — Moab Jeep Safari",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Moab_Jeep_Safari"
+   },
+   {
+    "label": "DOE — Overview of the Moab UMTRA Project (search excerpt)",
+    "kind": "other",
+    "url": "https://www.energy.gov/node/4821867"
+   },
+   {
+    "label": "Moab Happenings — Elk Mountain Mission history (search excerpt)",
+    "kind": "other",
+    "url": "https://moabhappenings.com/Archives/historic0808ElkMtnMission.htm"
+   },
+   {
+    "label": "USU Institute of Outdoor Recreation and Tourism — Slickrock Trail survey (search excerpt)",
+    "kind": "academic",
+    "url": "https://extension.usu.edu/iort/research/slickrock-trail-survey"
+   },
+   {
+    "label": "Utah Geological Survey — Matheson Wetlands Preserve hydrogeology and ecology (search excerpt)",
+    "kind": "other",
+    "url": "https://geology.utah.gov/map-pub/survey-notes/the-hydrogeology-and-ecology-of-the-matheson-wetlands-preserve-a-connected-story/"
+   },
+   {
+    "label": "Utah Watershed Restoration Initiative — Matheson Wetland Habitat Rehabilitation (search excerpt)",
+    "kind": "other",
+    "url": "https://wri.utah.gov/wri/reports/ProjectSummaryReport.html?id=4839"
+   },
+   {
+    "label": "Red Rock 4-Wheelers — About us (search excerpt)",
+    "kind": "other",
+    "url": "https://www.rr4w.com/about-us.cfm"
+   },
+   {
+    "label": "Fox 13 — Pack Creek Fire near Moab burns structures (search excerpt)",
+    "kind": "other",
+    "url": "https://www.fox13now.com/news/local-news/pack-creek-fire-near-moab-burns-structures-forces-evacuations"
+   },
+   {
+    "label": "National Parks Traveler — Dragon Bravo Fire smoke concerns in national parks (search excerpt)",
+    "kind": "other",
+    "url": "https://www.nationalparkstraveler.org/node/26725"
+   },
+   {
+    "label": "Utah DEQ — Air quality conditions during wildfires (search excerpt)",
+    "kind": "other",
+    "url": "https://deq.utah.gov/air-quality/air-quality-conditions-during-wildfires"
+   },
+   {
+    "label": "Utah Geological Survey — Rockfall hazard map, Moab quadrangle (search excerpt)",
+    "kind": "other",
+    "url": "https://www.moabcity.gov/DocumentCenter/View/3368/Rockfall-Hazard"
+   },
+   {
+    "label": "Plantmaps — Moab, Utah climate data and 2023 hardiness zone (search excerpt)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/utah/moab/climate-data"
+   },
+   {
+    "label": "USU Extension — Backyard peach and nectarine pests (search excerpt)",
+    "kind": "academic",
+    "url": "https://extension.usu.edu/planthealth/research/backyard-peach-nectarine-pests.php"
+   },
+   {
+    "label": "Vineyards.com — Spanish Valley Vineyard & Winery (search excerpt)",
+    "kind": "other",
+    "url": "https://vineyards.com/spanish-valley-vineyard-winery"
+   },
+   {
+    "label": "Moab Happenings — Moab is great for growing tomatoes (search excerpt)",
+    "kind": "other",
+    "url": "https://www.moabhappenings.com/Archives/historic1010MoabIsGreatForGrowingTomatoes.htm"
+   },
+   {
+    "label": "Wikimedia Commons — Moab, Utah downtown.jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Moab,_Utah_downtown.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the record is grid-only, with station validation pending, and the grid cell sits at an elevation of 1,239 m. Station normals quoted for Moab, Castle Valley and La Sal are NOAA 1991–2020 values and cover a different period, so small gaps with the grid are expected. The idea that the cliffs store and return heat is the editor’s inference from terrain, not a measurement; risk levels, trends and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Hotter summers; more fire pressure.",
-   "outlook2100": "Intensifying aridity.",
+   "outlook2050": "NOAA’s 2022 summary for Utah says the state has warmed by more than 1.4 °C since the early 20th century and that very warm nights have become far more common since 2000; it expects warming to continue, while models disagree on future precipitation. No downscaled projection for Moab is held here.",
+   "outlook2100": "USGS finds that upper Colorado River flow falls by about 9.3% for each 1 °C of warming as shrinking snow cover lets the basin absorb more sunlight and evaporate more water, which points to a smaller river past Moab if warming continues; how much depends on emissions.",
    "keyShifts": [
     {
      "variable": "Summer heat",
-     "direction": "up"
+     "direction": "up",
+     "note": "NOAA reports Utah more than 1.4 °C warmer than in the early 1900s; the grid’s June–August highs are already about 0.2 °C above the 1991–2020 mean."
+    },
+    {
+     "variable": "Very warm nights",
+     "direction": "up",
+     "note": "NOAA says multiyear averages of very warm nights in Utah are nearly double those of the 1900s."
     },
     {
      "variable": "Colorado River flow",
-     "direction": "down"
+     "direction": "down",
+     "note": "USGS reports that naturalized flow from the upper basin fell about 20% over the last century, about 9.3% per 1 °C of warming."
+    },
+    {
+     "variable": "Precipitation",
+     "direction": "mixed",
+     "note": "NOAA says models disagree on Utah’s future precipitation; the grid’s 1996–2025 annual total is about 2% below the 1991–2020 mean."
     }
    ],
-   "resilienceNote": "Water is the ultimate constraint."
-  }
- },
- "history": {
-  "why": "Spanish Valley is a canyon-floor oasis cut by the Colorado River through stacked Mesozoic sandstones. Afternoon sun heats Entrada and Navajo cliff faces; the rock then re-radiates, so the floor runs hotter than the plateau above. In winter those same walls, plus the river’s thermal mass, blunt Arctic air that scours the La Sals. Moisture is scarce because successive high plateaus wring Pacific storms before they arrive. The lived climate is therefore a rain-shadow desert with a riparian ribbon, milder January days than elevation alone would suggest, and summer heat that is a wall-amplified basin effect rather than a simple latitude story.",
-  "immersive": "Red-rock walls close around the Colorado’s crossing at Moab, and the stone keeps working after sunset. Heat stored in the cliffs returns to the valley floor on summer nights, while winter mornings stay milder than the open Colorado Plateau a few hundred meters higher. Cottonwoods mark the river and Mill Creek; beyond them, slickrock and saltbush take over. Spring and autumn are the usable outdoor seasons, when canyon shade and dry air make long days on stone possible. Drought, flash floods in side washes, and the press of park traffic are the practical limits. The place is a desert oasis only as long as the river and the canyon geometry hold.",
-  "feel": "Moab feels like a green ribbon stitched into a sea of red stone. The Colorado River and Mill Creek keep a strip of cottonwoods alive on the valley floor, while the sandstone walls soak up the sun all day and give it back all night — so summer evenings stay warm, winter mornings stay milder than the plateau above, and spring and autumn are about as close to perfect as desert weather gets.",
-  "seasons": {
-   "winter": "Cold nights and bright, mild days — afternoons near 7°C and nights a few degrees below freezing, with a dusting of snow that often melts off the red rock by noon and leaves the La Sal Mountains gleaming white above the valley. The trails empty out, the light is low and golden, and an icy morning on the slickrock can give way to shirtsleeve sun.",
-   "spring": "Moab's high season — afternoons climbing from about 17°C in March to near 28°C by late May, nights cool and clear, cottonwoods leafing out along the river and snow still on the La Sals. Wind is the catch: spring storms passing to the north can whip up red dust for a day at a time. Over Easter thousands of jeeps descend on the trails for the Jeep Safari.",
-   "summer": "A furnace between cool canyon walls — afternoons near 38°C in July, nights that only fall to about 20°C as the rock radiates the day's heat, and almost no humidity. Hikers start at dawn and the river becomes the place to be. From late July, monsoon storms can build over the canyons, sending flash floods roaring down dry washes, sometimes from a storm the people in the canyon never see.",
-   "autumn": "The second golden season and the wettest — afternoons near 30°C in September easing to about 14°C by November, nights cool and starry, and occasional storms that dump the year's most rain in a few downpours. Cottonwoods along the river and aspens on the La Sals turn gold together, and the red rock glows in the low light."
+   "resilienceNote": "In the editor’s reading, water is the binding limit: USGS says surface water is fully claimed and groundwater is smaller than once thought, so heat and a shrinking river weigh on growth more than on day-to-day comfort."
   },
-  "travelerFit": "Visitors come for Arches and Canyonlands, slickrock mountain biking, rafting the Colorado and jeep trails that climb into sandstone fins, and night skies as dark as any in the lower forty-eight.",
-  "residentFit": "It suits climbers, river guides, mountain bikers and desert lovers who can live with blistering summers, a tourist-season town that roars from March to October, and housing that seasonal workers struggle to afford.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "La Sal Mountains (≈25 km E, peaks ≈2,600 m higher)",
-    "note": "The snowy range on Moab's skyline holds snowfields into June, and summer afternoons up on the loop road run about 15°C cooler than in town."
+    "id": "a-low-floor-in-high-country",
+    "title": "A low floor in high country",
+    "paragraphs": [
+     "Moab’s heat comes mainly from height, or the lack of it. The town sits at an elevation of 1,227 m on a valley floor, while the mesas around it and the La Sal Mountains, which reach an elevation of 3,877 m at Mount Peale, stand far above. Air cools as it rises, and NOAA’s 1991–2020 normals show the effect plainly: La Sal, at an elevation of 2,075 m, averages July afternoons near 30 °C, against about 37 °C at the Moab station.",
+     "Dry air sharpens the swing between day and night. The grid gives summer afternoons about 18 °C warmer than the following dawn, and winter afternoons about 12 °C warmer, and the Park Service notes that a single day on the Colorado Plateau can swing by more than 22 °C. The red cliffs around town may hold and return some of the day’s heat, but no local study of that was found, so it stays an inference rather than a measured effect.",
+     "Castle Valley, about 15 km east-northeast and at an elevation of 1,455 m, sits close to Moab in its normals: July afternoons near 36 °C, January nights near −7 °C and about 250 mm of precipitation. The difference that matters to a resident is less between the two valleys than between the valley floor and the higher country: La Sal, south of the mountains, averages about five times Moab’s snowfall."
+    ]
    },
    {
-    "label": "Island in the Sky (≈30 km SW, ≈550 m higher)",
-    "note": "Up on the mesa top in Canyonlands, summers run a few degrees cooler but windier, and winter nights fall colder than on the sheltered valley floor."
+    "id": "when-mill-creek-rose",
+    "title": "When Mill Creek rose through downtown",
+    "paragraphs": [
+     "On the evening of 20 August 2022, storms fed by rich monsoon moisture developed rapidly across east-central Utah, and some of the heaviest rain fell on Spanish Valley, where two automated gauges measured about 36 mm and 43 mm of rain in the hour after 7 p.m., amounts the National Weather Service rated near a 50-year return interval in Moab and near a 100-year interval in the surrounding area. Pack Creek and Mill Creek overflowed their banks.",
+     "Mill Creek rose in a surge about 3.5 m high within about an hour, starting around 8:15 p.m. Mud covered downtown from 200 North to 300 South, homes and businesses took in water and debris more than about 18 cm deep, and outside town the White Rim Road washed out while debris flows crossed Shafer Basin Road. The weather service noted that most of the debris stayed within the 100-year floodplain, which is the practical lesson for anyone choosing a lot along the creek."
+    ]
+   },
+   {
+    "id": "water-the-valley-can-count-on",
+    "title": "Water the valley can count on",
+    "paragraphs": [
+     "Rain cannot carry a town that receives about 220 mm a year, so Moab lives on rivers and wells. USGS says the area’s surface water is fully appropriated, which leaves groundwater to meet any new demand. Its study of the Spanish Valley watershed, based on measurements from 2014 to 2016, found about 30–40% less groundwater moving through the system than a 1971 estimate had assumed, and found that the valley-fill aquifer is fed mainly from the Pack Creek watershed rather than from the Glen Canyon Group sandstone aquifer that a 1971 assessment assumed supplied it.",
+     "The Colorado River just north of town faces its own squeeze. USGS reports that naturalized flow from the upper basin fell about 20% over the last century while the basin warmed by about 1.4 °C, and that each further 1 °C of warming cuts flow by about 9.3% as snow cover shrinks and more sunlight goes into evaporation. For a household, that means water rights and well capacity deserve as much attention as the view."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Moab lies on a valley floor at an elevation of 1,227 m, far below the surrounding mesas and the La Sal Mountains, and that drop sets its climate. Air is warmer on lower ground, so the town runs much hotter than the mountain flank: NOAA normals give July afternoons near 37 °C at Moab and near 30 °C at La Sal. Dry air lets the valley heat quickly by day and cool quickly at night. Rain is scarce, about 220 mm a year, and much of it comes in late-summer monsoon storms and autumn rains that can turn dry washes into floods. The red cliffs may add warmth, but that is an inference, not a measurement.",
   "history": [
-   "In the summer of 1952, a broke geologist named Charlie Steen was living with his wife and four sons in a tarpaper shack at Cisco, northeast of Moab, chasing uranium in a stretch of desert that the government's experts had written off. He had borrowed money from his mother to buy a worn-out drilling rig. In July his drill bit snapped at about 60 m, and when he pulled up the core he found it streaked with black rock he did not recognise. A gas station Geiger counter told him what it was: pitchblende, high-grade uranium ore. His Mi Vida mine made him a millionaire almost overnight. He built a hilltop mansion above town, threw parties to which everyone in Moab was invited, and set off the biggest uranium rush in American history.",
-   "People had lived in this valley for thousands of years before that. Ancestral Puebloan and Fremont farmers grew corn along the creeks and left granaries and rock art on the canyon walls; the Utes and Southern Paiutes followed, and the Old Spanish Trail crossed the Colorado River here on its way from Santa Fe to Los Angeles. In 1855 Mormon missionaries built a stone fort by the ford, but after Ute raids killed three of their men that September, they abandoned it. Farmers and ranchers returned for good in the late 1870s, and the town took its name from the biblical land of Moab, a kingdom at the edge of the promised land.",
-   "Uranium crowded the valley with prospectors, mills and motels in the 1950s, but the boom faded by the 1960s, and Moab found a new fortune in its scenery. Arches had become a national monument in 1929 and turned into a national park in 1971; Canyonlands was created in 1964. Hollywood had been coming since John Ford shot westerns here in 1949, and later the opening of Indiana Jones and the Last Crusade and the final plunge of Thelma and Louise were filmed nearby. In the 1980s mountain bikers discovered the Slickrock Trail, laid out in 1969 for motorcycles, and Moab became the most famous trail town in the world."
+   "People hunted and camped here for about 10,000 years. Ancestral Puebloan farming in the region peaked between 500 and 1300 CE, Fremont-era peoples lived to the northwest, and the Park Service names Zuni, Hopi, Ute, Paiute and other tribes among those who travelled through the canyons, pecking images into the rock. From 1829 to the early 1850s the Old Spanish Trail crossed the Colorado here. In 1855 about 40 Latter-day Saint missionaries built the Elk Mountain Mission fort by the ford, but after a Ute attack on 23 September and fighting in which three missionaries died, they abandoned it.",
+   "William Grandstaff, a mixed-race cowboy, began ranching at the old fort site in 1877, and settlers from Rich County arrived in 1878; racial hostility from those settlers drove Grandstaff out in 1881. The town took the name Moab in 1880 and incorporated in 1902. Farms and orchards fed it, and by the first decade of the century Moab was among Utah’s finest fruit districts. The railroad bypassed the town in 1883, and a bridge replaced the river ferry in 1911.",
+   "In 1952 Charles Steen’s Mi Vida strike turned Moab into the so-called uranium capital of the world, and the population grew to near 6,000 before the boom ended. Scenery replaced ore: John Ford filmed Wagon Master here in 1949, Arches became a national monument in 1929 and a national park in 1971, and Canyonlands was created in 1964. The Easter Jeep Safari began in 1967, the Slickrock Trail was laid out for motorcycles in 1969, and by the mid-1980s mountain bikers had made it their own."
   ],
   "deepTitle": "Uranium to arches",
   "deep": [
-   "Steen's success turned the Colorado Plateau into a frenzy. The Atomic Energy Commission paid bonuses for new discoveries and bulldozed roads into the canyons to bring out the ore, and weekend prospectors with Geiger counters bought claims by the thousand. Steen built a uranium mill beside the river at Moab in 1956, served in the state senate, and later lost most of his fortune in bad investments. His mill, later run by the Atlas company, left a pile of some sixteen million tonnes of radioactive tailings on the riverbank, which the federal government has been hauling by train to a safe site north of town since 2009.",
-   "Edward Abbey worked two seasons as a ranger at Arches in the late 1950s, living in a trailer at the end of a dirt road. His book about those years, Desert Solitaire, published in 1968, attacked what he called industrial tourism and became a founding text of the environmental movement. Abbey's dirt road is now paved, and Arches receives so many visitors that it has used a timed-entry reservation system to manage the crowds.",
-   "Delicate Arch, now on Utah's licence plates, stands above the ranch that a Civil War veteran named John Wesley Wolfe homesteaded in 1898 with his son. Wolfe's log cabin, the petroglyphs of horsemen on a nearby rock panel and the trail to the arch make one of the classic walks of the Southwest. The arches themselves are made from Entrada Sandstone eroded along cracks into fins and windows; Wall Arch collapsed in 2008, and geologists say others will follow.",
-   "Moab's modern economy is built on jeeps, bikes, rafts and climbing, and the Easter Jeep Safari, held since 1967, draws thousands of vehicles to the backcountry trails. Growth has brought problems familiar to every popular western town — expensive housing, crowded trails, and a long debate about how much water the valley's aquifer can spare. Through it all, the cottonwoods along the river still mark the line between the oasis and the slickrock beyond."
+   "Steen arrived broke, borrowing $1,000 from his mother and moving his family into a tarpaper shack at Cisco, about 48 km north-northeast of Moab. Unable to afford a Geiger counter, he drilled on a theory others mocked as Steen’s Folly. On 6 July 1952 his bit broke about 60 m down in Lisbon Valley, about 50 km south-southeast of Moab; weeks later a friend’s Geiger counter in Cisco showed that the black core he had brought up was rich uranium ore. He built a hilltop house in Moab, threw parties for the whole town, entered the state senate in 1958, and lost his fortune after the market collapsed; the IRS seized his assets in 1968.",
+   "Steen’s Uranium Reduction Company built a mill beside the river about 5 km northwest of downtown in 1956; it was sold in 1962 and became the Atlas mill. When it closed in 1984 it left tailings in an unlined pond and a pile more than 27 m high, believed to be leaching ammonia into the river. The Department of Energy took over in 2001 and began moving the pile by train to a lined cell near Crescent Junction in April 2009; by mid-2026 more than 14 million tonnes had gone.",
+   "Long before the boom, the Wolfe family tried ranching on Salt Wash. John Wesley Wolfe, a 69-year-old Civil War veteran, came from Ohio in 1898 with his son Fred, ran cattle, and fetched groceries from the railroad at Thompson Springs, a full day’s wagon trip. His daughter Flora arrived in 1906 and insisted on a proper cabin with a wooden floor; with a camera her father gave her she took one of the earliest photographs of Delicate Arch. The cabin, near the present Delicate Arch trailhead, was listed on the National Register in 1975.",
+   "In 1956 and 1957 Edward Abbey spent April to September each year as a seasonal ranger at Arches National Monument, living in a Park Service trailer. His notes became Desert Solitaire, published in 1968, whose essay on what he called industrial tourism attacked paving the parks for cars. The book’s success, with a growing taste for adventure travel, helped draw the hikers, mountain bikers and off-road drivers who now fill the area, and Arches recorded about 1.5 million visits in 2025."
   ]
  },
  "hero": {
-  "file": "Delicate Arch, Arches National Park (15468451289).jpg",
-  "alt": "Delicate Arch sandstone with the La Sal Mountains beyond Moab"
+  "file": "Moab, Utah downtown.jpg",
+  "alt": "Main Street in Moab, Utah, looking north below red rock cliffs and mesas"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Moab elevation 1,227 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moab,_Utah",
+    "quote": "Elevation 4,026 ft (1,227 m) in the infobox",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Town point 38.5733, −109.5498",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moab,_Utah",
+    "quote": "Coordinates: 38°34′21″N 109°32′59″W / 38.57250°N 109.54972°W",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Just south of the Colorado River",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moab,_Utah",
+    "quote": "Moab is just south of the Colorado River, at an elevation of 4,025 feet (1,227 m) on the Colorado Plateau.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Peale 3,877 m; La Sal range southeast of Moab",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Sal_Mountains",
+    "quote": "Mount Peale 12,721 feet (3,877 m) ... The range rises above and southeast of Moab",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BSk",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 220.4 with highs/lows giving a mean near 14 °C; precipitation split about evenly by half-year, just above the BW threshold",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Wikipedia also classes Moab BSk",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moab,_Utah",
+    "quote": "Moab has a semi-arid climate bordering on arid (Köppen BSk)",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Blackbrush, saltbush, juniper, pinyon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arches_National_Park",
+    "quote": "Utah juniper, Mormon tea, blackbrush, cliffrose, four-winged saltbrush, pinyon pine",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons about 38 °C; about 69 days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Jul 37.8; daysAbove35C 68.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 8 °C, nights near −5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 7.6, meanLowC −4.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 36 °C, nights near 18 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 36.1, meanLowC 18.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring/autumn",
+    "claim": "March 17 °C to May 28 °C; Sept 31 °C to Nov 14 °C; October wettest about 29 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 17.1, May 27.9, Sep 30.9, Nov 13.7; precip Oct 28.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 220 mm a year; snow on the ground about 15 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 220.4; snowpackDays 15",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "198 frost-free days, 2,535 GDD, coldest night about −15 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 198; growingDegreeDaysBase10C 2535; coldestNightOfAnAverageYearC −14.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "28 nights above 20 °C; summer day–night swing about 18 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "nightsAbove20C 28.3; summerDayNightSwingC 17.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "JJA highs +0.2 °C; precipitation about 2% lower than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2; annualPrecipDeltaPct −1.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Spring and autumn highs at Arches average about 16–27 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/arch/planyourvisit/weather.htm",
+    "quote": "spring (April through May) and fall (mid-September through October), when daytime highs average 60º to 80º F",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Summer heat makes strenuous exercise difficult",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/arch/planyourvisit/weather.htm",
+    "quote": "Summer temperatures often exceed 100ºF, making strenuous exercise difficult.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Late-summer monsoon storms cause flash floods",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/arch/planyourvisit/weather.htm",
+    "quote": "Late summer monsoon season brings violent storm cells which often cause flash floods.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Small amounts of snow or ice can close trails and roads",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/arch/planyourvisit/weather.htm",
+    "quote": "even small amounts of snow or ice can make local trails and roads impassable",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Daily swing can exceed 22 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/arch/planyourvisit/weather.htm",
+    "quote": "wide temperature fluctuations, sometimes over 40 degrees in a single day",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Moab station July mean high about 37 °C; January low about −6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00425733&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL&includeStationName=true",
+    "quote": "\"07\",\"    99.2\",\"    66.3\" ... \"01\",\"    43.5\",\"    21.4\"",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Moab station snowfall about 24 cm, precipitation about 232 mm, elevation 1,235 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00425733&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "\"MOAB, UT US\",\" 38.5744\",\"-109.5458\",\"1235.4\",\"    9.13\",\"     9.3\"",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "La Sal 2,075 m: July high 30.2 °C, January low −8.4 °C, snowfall 128 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Sal,_Utah",
+    "quote": "6,808 ft (2,075 m) ... 86.3 (30.2) ... 16.9 (−8.4) ... 50.2 (128)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Castle Valley 1,455 m: July high 35.7 °C, January low −6.9 °C, 250 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Castle_Valley,_Utah",
+    "quote": "4,774 ft (1,455 m) ... 96.3 (35.7) ... 19.5 (−6.9) ... 9.83 (250)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Castle Valley 347 (2020), near SR 128",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Castle_Valley,_Utah",
+    "quote": "The population was 347 at the 2020 census. ... near State Route 128.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Moab 5,366 (2020), Grand County seat, USU campus",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moab,_Utah",
+    "quote": "the county seat of Grand County ... The population was 5,366 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Spanish Valley CDP, San Juan County, 529 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spanish_Valley,_Utah",
+    "quote": "census-designated place (CDP) in San Juan County ... 2020 529",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Thompson Springs 34 (2020), just north of I-70",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thompson_Springs,_Utah",
+    "quote": "As of the 2020 census, Thompson Springs had a population of 34.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "US 191 to I-70 at Crescent Junction 50 km by road; never passenger rail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moab,_Utah",
+    "quote": "Via U.S. Route 191, it is 31 miles (50 km) south of Interstate 70 at Crescent Junction",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Second-home concerns: property values, cost of living, low- and middle-income workers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moab,_Utah",
+    "quote": "skyrocketing property values, a rising cost of living, and corresponding effects on local low- and middle-income workers",
+    "via": "page"
+   },
+   {
+    "field": "experience.travelerFit",
+    "claim": "Arches entrance 6 km north of Moab",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moab,_Utah",
+    "quote": "The entrance to Arches National Park is 4 miles (6 km) north of Moab on US 191.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat/extremeCold",
+    "claim": "Records 46 °C on 7 July 1989 and −31 °C on 22 January 1930",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moab,_Utah",
+    "quote": "The highest temperature was 114 °F (46 °C) on July 7, 1989. The lowest temperature was −24 °F (−31 °C) on January 22, 1930.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Moab Music Festival founded 1992, September; Folk Festival November",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moab,_Utah",
+    "quote": "The annual music festival occurs in September, and was founded in 1992 by several musicians from New York.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Old Spanish Trail crossing 1829–early 1850s; Elk Mountain Mission 1855, forty men; attack 23 September",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moab,_Utah",
+    "quote": "Forty men were called on this mission. There were repeated Indian attacks, including one on September 23, 1855",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Three missionaries died at the Elk Mountain Mission",
+    "verdict": "supported",
+    "sourceUrl": "https://moabhappenings.com/Archives/historic0808ElkMtnMission.htm",
+    "quote": "three Ute People and three Mormons lost their lives",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Grandstaff 1877; Rich County settlers 1878; driven out 1881; named 1880; incorporated 1902",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moab,_Utah",
+    "quote": "Racial animosity from these same settlers drove Grandstaff from town in 1881. Moab was incorporated as a town on December 30, 1902.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Railroad bypassed Moab 1883; bridge replaced ferry 1911",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moab,_Utah",
+    "quote": "A toll ferry service across the river ended when a permanent bridge was built in 1911.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Moab among Utah’s finest fruit areas by the first decade of the 1900s",
+    "verdict": "supported",
+    "sourceUrl": "https://historytogo.utah.gov/moab/",
+    "quote": "Moab had become one of Utah's leading fruit-growing areas, with peaches, apples, and some grapes",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Uranium capital; population near 6,000; Wagon Master 1949",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moab,_Utah",
+    "quote": "bringing the population to near 6,000 people ... In 1949, Western film director John Ford was persuaded to use the area for the film Wagon Master.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Hunter-gatherers 10,000 years ago; Puebloan farming peaked 500–1300 CE; Fremont to the northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arches_National_Park",
+    "quote": "ancestral Puebloan farming in the region peaked between 500 and 1300 CE ... Fremont-era cultures were their contemporaries to the northwest",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Arches monument 1929, park 1971",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arches_National_Park",
+    "quote": "originally designated a national monument on April 12, 1929, before being redesignated a national park on November 12, 1971",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Arches about 1.5 million visits in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arches_National_Park",
+    "quote": "The park recorded 1,511,740 recreation visits in 2025",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Wall Arch collapsed August 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arches_National_Park",
+    "quote": "Wall Arch – located along the popular Devils Garden Trail; collapsed sometime on August 4/5, 2008",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Ute petroglyphs on the Delicate Arch trail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arches_National_Park",
+    "quote": "Ute petroglyphs on Delicate Arch trail",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Canyonlands established 1964",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Canyonlands_National_Park",
+    "quote": "Canyonlands National Park ... Established September 12, 1964",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Steen: $1,000 from mother, tarpaper shack at Cisco, Steen’s Folly, bit broke at 197 ft on 6 July 1952",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charles_Steen",
+    "quote": "On July 6, 1952, Steen reached uranium ... his drill bit broke off at a depth of 197 feet",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Lisbon Valley southeast of Moab; parties for the whole town; state senate 1958; IRS 1968",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charles_Steen",
+    "quote": "inviting the entire population of Moab to annual parties in a local airport hangar",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Mill 1956 by Uranium Reduction Company; sold 1962 to Atlas; operated until 1984",
+    "verdict": "supported",
+    "sourceUrl": "https://www.energy.gov/node/4821867",
+    "quote": "In 1956, the Uranium Reduction Company constructed the Moab mill and operated it until 1962 when the assets were sold to Atlas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Unlined pond, pile over 27 m, ammonia, DOE 2001, April 2009, over 16 million tons by June 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moab_uranium_mill_tailings_pile",
+    "quote": "a pile of mine tailings that was over 90 ft (27 m) tall ... hauled over 16 million tons ... as of June 2026",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Wolfe, 69, from Ohio 1898 with son Fred; Thompson Springs groceries; Flora 1906; photograph; NRHP 1975",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/arch-wolfe-ranch.htm",
+    "quote": "picked them up at the Thompson Springs railroad station, which was a full day’s wagon trip away",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Zuni, Hopi, Ute, Paiute travelled through; pecked images into rock",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/arch-wolfe-ranch.htm",
+    "quote": "people from Zuni, Hopi, Ute, Paiute, and many other tribes traveled through ... some of them pecked images into the rock walls",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Abbey ranger April–September 1956 and 1957; trailer; Desert Solitaire 1968; industrial tourism essay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Desert_Solitaire",
+    "quote": "Abbey held the position from April to September each year ... He lived in a house trailer provided to him by the Park Service",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Island in the Sky cliffs over 300 m; about 40 minutes from Moab",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cany/planyourvisit/islandinthesky.htm",
+    "quote": "sheer sandstone cliffs over 1,000 feet (304 m) above the surrounding terrain ... about 40 minutes",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Slickrock 17 km loop on Navajo Sandstone, 1969 for motorcycles",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/visit/slickrock-national-recreation-trail",
+    "quote": "This 10.5-mile loop crosses a scenic and rugged expanse of rolling Navajo Sandstone ... Originally established in 1969 for motorcycles",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Slickrock mainly a mountain-bike trail by the mid-1980s",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.usu.edu/iort/research/slickrock-trail-survey",
+    "quote": "the trail was primarily used by mountain bikers by the mid-1980s",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Dead Horse Point opened 1959, elevation 1,800 m, overlook of Colorado River and Canyonlands",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dead_Horse_Point_State_Park",
+    "quote": "The park opened to the public in 1959 ... at an elevation of 5,900 feet",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Matheson 894-acre wetland on Moab’s western edge; waterfowl in spring and fall migration",
+    "verdict": "supported",
+    "sourceUrl": "https://geology.utah.gov/map-pub/survey-notes/the-hydrogeology-and-ecology-of-the-matheson-wetlands-preserve-a-connected-story/",
+    "quote": "894-acre wetland adjacent to the Colorado River, bordering the western edge of Moab",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Matheson co-owned by TNC and Utah DWR",
+    "verdict": "supported",
+    "sourceUrl": "https://wri.utah.gov/wri/reports/ProjectSummaryReport.html?id=4839",
+    "quote": "The Nature Conservancy and the Division of Wildlife Resources co-own the wetland",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Easter Jeep Safari hosted by Red Rock 4-Wheelers, nine days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moab_Jeep_Safari",
+    "quote": "an annual event hosted by the Red Rock 4-Wheelers ... The Easter Weekend safari lasts for nine days",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Easter Jeep Safari began 1967 under the Moab Chamber of Commerce",
+    "verdict": "supported",
+    "sourceUrl": "https://www.rr4w.com/about-us.cfm",
+    "quote": "the event started in 1967 as a Moab Chamber of Commerce project",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "36 and 43 mm in an hour; Mill Creek rose 3.5 m in about an hour; mud 200N to 300S",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gjt/Aug20thMoabFlashFlooding",
+    "quote": "one of the gauges measured 1.42\" and the other 1.71\" ... Mill Creek in Moab rose roughly 11.6 ft in about one hour",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "50-year ARI in Moab, 100-year around; 7 inches of water and debris; within 100-year floodplain",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gjt/Aug20thMoabFlashFlooding",
+    "quote": "Bulk of flooding, debris appear to be confined within the 100 year flood plain.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Pack Creek Fire 9 June 2021, abandoned campfire, 8,952 acres",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/press-release/blm-completes-pack-creek-fire-restoration-work-all-impacted-blm-lands",
+    "quote": "On June 9, 2021, the Pack Creek Fire ignited from an abandoned campfire about 14 miles southeast of Moab. The fire grew to a total of 8,952 acres.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Fire burned structures in the Pack Creek community",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fox13now.com/news/local-news/pack-creek-fire-near-moab-burns-structures-forces-evacuations",
+    "quote": "Pack Creek fire near Moab burns structures, forces evacuations",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Surface water fully appropriated; groundwater 30–40% below 1971 estimate; data 2014–2016",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/news/groundwater-moab-area-less-previously-reported",
+    "quote": "With surface waters fully appropriated, water needs to support future development must be met with groundwater resources.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Upper-basin flow down about 20% over the last century; 9.3% per 1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/mission-areas/water-resources/science/atmospheric-warming-loss-snow-cover-and-declining-colorado",
+    "quote": "it estimated that the flow decreases by 9.3% for a one-degree Celsius warming",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "USGS photograph of a dust storm in Moab",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/media/images/dust-storm-moab-ut-ii",
+    "quote": "Dust storm in Moab, UT - II | U.S. Geological Survey",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Utah warmed more than 2.5 °F; very warm nights nearly double; models inconsistent on precipitation",
+    "verdict": "supported",
+    "sourceUrl": "https://statesummaries.ncics.org/chapter/ut/",
+    "quote": "Temperatures in Utah have risen more than 2.5°F since the beginning of the 20th century.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "July 2025 smoke including Dragon Bravo prompted warnings at Canyonlands",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nationalparkstraveler.org/node/26725",
+    "quote": "smoke from wildfires, including Dragon Bravo, prompted warnings over poor air quality at Utah's Canyonlands National Park",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Utah DAQ: smoke from California and the Northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://deq.utah.gov/air-quality/air-quality-conditions-during-wildfires",
+    "quote": "smoke is coming from wildfires in California, the Northwest, and other parts of Utah",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "UGS rockfall hazard map; site-specific investigations needed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.moabcity.gov/DocumentCenter/View/3368/Rockfall-Hazard",
+    "quote": "site-specific geotechnical/geologic-hazard investigations are required to produce more detailed rockfall-hazard information",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.hardinessZone",
+    "claim": "USDA 2023 zone 7b",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/utah/moab/climate-data",
+    "quote": "lists Moab as 7b — 5°F to 10°F for 2023, up from 7a in 2012",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Moab series: loamy-skeletal, carbonatic; fans, terraces, valley floors; well drained",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MOAB.html",
+    "quote": "Loamy-skeletal, carbonatic, mesic Ustic Haplocalcids ... dissected alluvial fans, alluvial terraces, and alluvial valley floors",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Utah soils 15–40% calcium carbonate; choose high-pH-tolerant plants",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.usu.edu/yardandgarden/research/why-are-my-soils-so-alkaline-can-i-lower-my-soils-ph.php",
+    "quote": "Utah soils contain typically between 15-40% calcium carbonate by weight",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "Peaches commonly suffer iron deficiency; spring irrigation worsens it",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.usu.edu/planthealth/research/backyard-peach-nectarine-pests.php",
+    "quote": "iron deficiency commonly affects peaches and nectarines ... frequent springtime irrigation or prolonged soil wetness worsens the problem",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Wine grapes in Spanish Valley and Castle Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://vineyards.com/spanish-valley-vineyard-winery",
+    "quote": "six-acre estate sits among the red rock canyon landscape of Spanish Valley",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Tomatoes and melons suit the valley",
+    "verdict": "supported",
+    "sourceUrl": "https://www.moabhappenings.com/Archives/historic1010MoabIsGreatForGrowingTomatoes.htm",
+    "quote": "the area suits tomatoes along with peaches, nectarines, apples, pears, melons",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file CC BY 4.0; view north along Main Street, Moab",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moab,_Utah_downtown.jpg",
+    "quote": "View north along Main Street (U.S. Highway 191) in Moab, Utah, with the downtown below the red rock cliffs and mesas",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Tourist trains (Rockies to the Red Rocks, now Canyon Spirit) stop overnight in Moab",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rocky_Mountaineer",
+    "quote": "Rockies to the Red Rocks: This route operates between Denver and Salt Lake City, with overnight stops in Glenwood Springs and Moab.",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "Winter is short and bright, with afternoons near 8 °C",
+    "now": "Winter is mild by day, with afternoons near 8 °C",
+    "why": "Sunshine is not measured in the record; “bright” had no source."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "while La Sal, on the mountain flank at an elevation of 2,075 m,",
+    "now": "while La Sal, south of the La Sal Mountains at an elevation of 2,075 m,",
+    "why": "Wikipedia places the range north of the town of La Sal; “on the mountain flank” was not supported."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "and arrives largely in late-summer monsoon storms and autumn rains.",
+    "now": "and the most falls in late summer and autumn, when monsoon storms and autumn rains arrive.",
+    "why": "The grid puts about 43% of the year’s precipitation in July–October, so “largely” overstated it."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Sandy and gravelly alluvium on the valley floor over sandstone; the Moab soil series ranges from fine sandy loam to very cobbly fine sandy loam",
+    "now": "Sandy and gravelly alluvium on the valley floor over sandstone; the NRCS Moab series is a loamy-skeletal, lime-rich soil with a gravelly fine sandy loam surface",
+    "why": "The NRCS series description gives a loamy-skeletal, carbonatic class and a gravelly fine sandy loam typical pedon; the textural range quoted could not be confirmed."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The NRCS describes the Moab soil series, formed in alluvium on fans, terraces and valley floors in southeastern Utah, as carbonate-rich and moderately to strongly alkaline, which in NRCS classes means a pH of about 7.9–9.0. Whether a given lot sits on that series is not confirmed, so the range is an editor’s reading; USU Extension notes that Utah soils above pH 7.5 are generally high in calcium carbonate and advises choosing plants suited to them rather than trying to lower the pH.",
+    "now": "The pH range is an editor’s estimate, not a published figure: the NRCS classes the Moab series, formed in alluvium on fans, terraces and valley floors, as carbonatic (lime-rich) and well drained, and whether a given lot sits on that series is not confirmed. USU Extension says Utah soils typically hold 15–40% calcium carbonate, that trying to lower their pH is often futile, and advises choosing plants that tolerate high pH.",
+    "why": "The “moderately to strongly alkaline” wording and the 7.9–9.0 range could not be confirmed from the NRCS description; USU’s advice is restated as its page gives it."
+   },
+   {
+    "field": "place.growability.growsWell[2]",
+    "was": "Tomatoes and other warm-season vegetables under irrigation, long a Moab garden staple",
+    "now": "Tomatoes, melons and other warm-season crops under irrigation",
+    "why": "No source called tomatoes a long-standing Moab staple; a local history piece says the valley suits tomatoes and melons."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "Peaches on alkaline ground, which USU says often suffer iron chlorosis, made worse by over-watering",
+    "now": "Peaches, which USU says commonly suffer iron chlorosis in Utah’s alkaline soils, made worse by frequent spring watering",
+    "why": "USU says iron deficiency commonly affects peaches and is worsened by frequent spring irrigation; no USU statement that peaches are more sensitive than most fruit was found."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "according to the Utah History Encyclopedia. Today’s grower should plan on irrigation for every tree and a soil test first: USU notes that peaches are more sensitive than most fruit to Utah’s alkaline soils and often show iron chlorosis.",
+    "now": "according to the Utah History Encyclopedia’s entry on Moab. Today’s grower should plan on irrigation for every tree and a soil test first: USU notes that iron chlorosis commonly affects peaches in Utah’s alkaline soils and must be managed every year.",
+    "why": "Source is the encyclopedia’s Moab entry; USU’s peach guidance restated as published."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "in the La Sal foothills southeast of Moab, burned about 3,600 ha and destroyed four homes in the Pack Creek area by a KUTV tally.",
+    "now": "in the La Sal Mountains southeast of Moab, burned about 3,600 ha and burned structures in the Pack Creek community before a BLM fuels project helped crews hold it.",
+    "why": "No verifiable count of four homes was found (a 2025 KSL report of four homes appears to concern a different fire); BLM gives the acreage and the fuels-project role."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Mill Creek rose in a surge about 3.5 m high within an hour",
+    "now": "Mill Creek rose about 3.5 m within about an hour",
+    "why": "NWS says the creek rose roughly 11.6 ft (about 3.5 m) in about one hour; it does not call it a surge of that height."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "smoke from Arizona’s Dragon Bravo Fire brought air-quality warnings to Canyonlands",
+    "now": "smoke from wildfires including Arizona’s Dragon Bravo Fire brought air-quality warnings to Canyonlands",
+    "why": "National Parks Traveler attributes the warnings to several fires, Dragon Bravo among them."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "and USGS has photographed wind-driven dust storms sweeping through Moab.",
+    "now": "and USGS has published a photograph of a dust storm in Moab.",
+    "why": "The USGS page is a single photo titled “Dust storm in Moab, UT”; it does not describe storms sweeping through."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "and recommends site-specific studies below cliffs;",
+    "now": "and says site-specific investigations are needed where it shows hazard;",
+    "why": "The UGS study calls for site-specific investigations; “below cliffs” was the writer’s gloss."
+   },
+   {
+    "field": "place.relocationFit[1]",
+    "was": "dry sunny winters",
+    "now": "dry, mild-afternoon winters",
+    "why": "Sunshine is not measured in the record."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "was": "people who like dry air, bright winters and long, warm spring and autumn seasons.",
+    "now": "people who like dry air, mild winter afternoons and long, warm spring and autumn seasons.",
+    "why": "Sunshine is not measured in the record."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "The trail in Arches National Park starts near the one-room cabin the Wolfe family built about 1907 and passes Ute petroglyphs on the way to the arch.",
+    "now": "The trail in Arches National Park starts near the one-room cabin the Wolfe family built after Flora Wolfe arrived in 1906, and passes Ute petroglyphs on the way to the arch.",
+    "why": "NPS dates the cabin only to after Flora’s arrival in 1906; “about 1907” is not stated."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "About 360 ha of wetland beside the Colorado River on Moab’s western edge, owned by The Nature Conservancy and used by migrating waterfowl in spring and fall.",
+    "now": "About 360 ha of wetland beside the Colorado River on Moab’s western edge, owned jointly by The Nature Conservancy and the Utah Division of Wildlife Resources; most waterfowl use it during spring and fall migration.",
+    "why": "Utah’s Watershed Restoration Initiative pages say TNC and the Division of Wildlife Resources co-own the preserve."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "on the flank of the La Sal Mountains",
+    "now": "south of the La Sal Mountains",
+    "why": "Wikipedia places the range north of the town of La Sal."
+   },
+   {
+    "field": "experience.texture",
+    "was": "and the 2021 Pack Creek Fire burned homes in the foothills.",
+    "now": "and the 2021 Pack Creek Fire burned structures in the Pack Creek community in the La Sal Mountains.",
+    "why": "No verified count of homes; BLM and press reports describe the fire reaching the Pack Creek community."
+   },
+   {
+    "field": "profile.citations[1].note",
+    "was": "about 0.3 km from the town point",
+    "now": "about 0.4 km east of the town point",
+    "why": "NCEI lists the station at 38.5744, −109.5458, about 0.36 km east of the town coordinates."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "between valley floor and mountain, which holds about five times Moab’s snowfall at La Sal",
+    "now": "between the valley floor and the higher country: La Sal, south of the mountains, averages about five times Moab’s snowfall",
+    "why": "La Sal is a foothill town south of the range, not the mountain itself."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "monsoon moisture fed storms that grew fast over Spanish Valley. Two automated gauges there measured",
+    "now": "storms fed by rich monsoon moisture developed rapidly across east-central Utah, and some of the heaviest rain fell on Spanish Valley, where two automated gauges measured",
+    "why": "NWS describes the storms developing across east-central Utah, with some of the highest totals at the Spanish Valley gauges."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "rather than from the sandstone aquifer once thought to supply it",
+    "now": "rather than from the Glen Canyon Group sandstone aquifer that a 1971 assessment assumed supplied it",
+    "why": "USGS names the Glen Canyon Group aquifer and the 1971 assumption."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "The Colorado River beside town",
+    "now": "The Colorado River just north of town",
+    "why": "Wikipedia places Moab just south of the river; “beside” is reserved for places that touch."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "after fighting with Utes that began on 23 September, in which three missionaries died",
+    "now": "after a Ute attack on 23 September and fighting in which three missionaries died",
+    "why": "Wikipedia records repeated attacks including one on 23 September 1855; the three deaths come from local-history search results."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "The book helped draw the hikers, bikers and drivers it worried about",
+    "now": "The book’s success, with a growing taste for adventure travel, helped draw the hikers, mountain bikers and off-road drivers who now fill the area",
+    "why": "Restated as Wikipedia gives it; “it worried about” was the writer’s gloss."
+   },
+   {
+    "field": "profile.citations[1–2].note",
+    "was": "Imperial figures (9.3 in, 9.13 in, 99.2 °F, 21.4 °F) beside metric",
+    "now": "Metric only",
+    "why": "House rule: source imperial figures are converted to metric everywhere, including citation notes."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.sources[2]",
+    "claim": "U.S. Census Bureau QuickFacts, Moab city, Utah",
+    "why": "The page returned HTTP 403 and could not be opened; population is sourced to the Wikipedia census figure."
+   }
+  ]
  }
 }
