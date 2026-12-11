@@ -23232,8 +23232,8 @@
     },
     {
       "placeId": "charleston-sc",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-11",
+      "status": "needs-review",
       "sources": [
         {
           "id": "charleston-sc-src-daymet-v4r1",
@@ -23241,7 +23241,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=32.7765 lon=-79.9311 placeId=charleston-sc",
@@ -23254,7 +23254,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for charleston-sc",
@@ -23266,7 +23266,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Charleston · South Carolina · 32.7765,-79.9311",
           "geography": "municipality"
         },
@@ -23276,7 +23276,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "SSURGO context near 32.7765,-79.9311",
           "geography": "point"
         },
@@ -23286,37 +23286,267 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "South Carolina National Risk Index context for charleston-sc",
           "geography": "county"
         },
         {
           "id": "charleston-sc-src-cite-0",
-          "title": "NOAA — Charleston Int'l AP",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USW00013782 (downtown Charleston, 0.7 km; generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "geography": "region"
         },
         {
           "id": "charleston-sc-src-cite-1",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly: Charleston City (USW00013782) and Charleston Intl AP (USW00013880)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00013782,USW00013880&format=csv&dataTypes=MLY-TMIN-NORMAL,MLY-TMAX-NORMAL,MLY-PRCP-NORMAL",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "locator": "Cross-checks the summer-peaked Lowcountry precipitation regime.",
+          "accessedOn": "2026-12-11",
+          "locator": "January mean minimum 6.4 °C downtown and 3.8 °C at the airport; July mean maximum 30.8 °C and 32.9 °C.",
           "geography": "region"
         },
         {
-          "id": "charleston-sc-src-lived-0",
-          "title": "U.S. Census Bureau — QuickFacts search for Charleston",
-          "publisher": "Lived indicator source",
-          "url": "https://www.census.gov/quickfacts/",
+          "id": "charleston-sc-src-cite-2",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual: freezing nights and precipitation, downtown and airport",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00013782,USW00013880&format=csv&includeStationLocation=1&includeStationName=1&dataTypes=ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMIN-AVGNDS-LSTH032",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "locator": "Nights at or below 0 °C: 6.1 downtown, 22.4 at the airport; annual precipitation about 1,124 mm downtown and 1,334 mm at the airport.",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-3",
+          "title": "NWS Charleston — Coastal Flood Event Database, Charleston Harbor gauge (1 October 1921 – 30 November 2026)",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/chs/coastalflood",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Minor flood threshold about 2.1 m above mean lower low water; 89 events in 2019, 52 in 2025.",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-4",
+          "title": "NWS Charleston — Charleston Harbor tide events at or above minor flood stage (CSV)",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/source/chs/charleston_tide_events.csv",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Highest tides about 3.8 m above mean lower low water on 22 September 1989, 3.1 m on 11 August 1940 and 3.0 m on 11 September 2017.",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-5",
+          "title": "NWS Charleston — SC Lowcountry / GA Coastal Empire tropical cyclone history",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/chs/TChistory",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-6",
+          "title": "NWS Charleston — local forecast challenges: the sea breeze",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/chs/science",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-7",
+          "title": "NOAA CO-OPS — U.S. linear relative sea-level trends (Charleston 8665530: 3.51 ± 0.19 mm/yr, 1901–2024)",
+          "publisher": "NOAA",
+          "url": "https://tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read from search results; the NOAA tides site could not be opened from this session.",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-8",
+          "title": "US EPA — What Climate Change Means for South Carolina (EPA 430-F-16-042, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-sc.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-9",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, South Carolina",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/SC300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Charleston coast shaded 9a, with 8b inland.",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-10",
+          "title": "Wikipedia — Charleston, South Carolina (history, topography, climate, 2020 census)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-11",
+          "title": "Wikipedia — 1886 Charleston earthquake",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/1886_Charleston_earthquake",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-12",
+          "title": "NPS — Fort Sumter and Fort Moultrie National Historical Park",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/fosu/index.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-13",
+          "title": "NPS — Gullah Geechee Cultural Heritage Corridor",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/guge/index.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-14",
+          "title": "Clemson HGIC — Changing the pH of your soil (via search results)",
+          "publisher": "ACADEMIC",
+          "url": "https://hgic.clemson.edu/factsheet/changing-the-ph-of-your-soil/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-15",
+          "title": "Clemson HGIC — In-ground citrus production (via search results)",
+          "publisher": "ACADEMIC",
+          "url": "https://hgic.clemson.edu/factsheet/in-ground-citrus-production/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-16",
+          "title": "Wikipedia — Robert Smalls",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Robert_Smalls",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-17",
+          "title": "Wikipedia — H. L. Hunley (submarine)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/H._L._Hunley_(submarine)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-18",
+          "title": "Wikipedia — North Charleston, South Carolina",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/North_Charleston,_South_Carolina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-19",
+          "title": "Wikipedia — Mount Pleasant, South Carolina",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Pleasant,_South_Carolina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-20",
+          "title": "Wikipedia — Sullivan’s Island, South Carolina",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sullivan%27s_Island,_South_Carolina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-21",
+          "title": "Wikipedia — Folly Beach, South Carolina",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Folly_Beach,_South_Carolina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-22",
+          "title": "Wikipedia — Charles Towne Landing",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Charles_Towne_Landing",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-23",
+          "title": "NPS — Fort Sumter and Fort Moultrie: directions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/fosu/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-24",
+          "title": "NPS — Charles Pinckney National Historic Site",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/chpi/index.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-25",
+          "title": "PlantMaps — Charleston, South Carolina climate data (zone 9a; via search results)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/south-carolina/charleston/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-26",
+          "title": "Clemson Agricultural Service Laboratory — soil test terms (via search results)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.clemson.edu/public/regulatory/ag-srvc-lab/soil-testing/terms.html",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "charleston-sc-src-cite-27",
+          "title": "Clemson HGIC — Figs: how to grow and care for figs in South Carolina (via search results)",
+          "publisher": "ACADEMIC",
+          "url": "https://hgic.clemson.edu/factsheet/figs-how-to-grow-and-care-for-figs-in-south-carolina/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -23335,7 +23565,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -23350,7 +23580,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -23369,7 +23599,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -23382,7 +23612,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -23398,7 +23628,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "charleston-sc-claim-risks",
@@ -23418,7 +23648,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "charleston-sc-claim-lived",
@@ -23428,12 +23658,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "charleston-sc-src-gnis-or-census",
-            "charleston-sc-src-lived-0"
+            "charleston-sc-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -23451,7 +23680,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -23461,12 +23690,11 @@
           ],
           "sourceIds": [
             "charleston-sc-src-gnis-or-census",
-            "charleston-sc-src-daymet-v4r1",
-            "charleston-sc-src-lived-0"
+            "charleston-sc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -23476,12 +23704,11 @@
           ],
           "sourceIds": [
             "charleston-sc-src-gnis-or-census",
-            "charleston-sc-src-daymet-v4r1",
-            "charleston-sc-src-lived-0"
+            "charleston-sc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -23491,12 +23718,11 @@
           ],
           "sourceIds": [
             "charleston-sc-src-gnis-or-census",
-            "charleston-sc-src-daymet-v4r1",
-            "charleston-sc-src-lived-0"
+            "charleston-sc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -23506,12 +23732,11 @@
           ],
           "sourceIds": [
             "charleston-sc-src-gnis-or-census",
-            "charleston-sc-src-daymet-v4r1",
-            "charleston-sc-src-lived-0"
+            "charleston-sc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -23521,12 +23746,11 @@
           ],
           "sourceIds": [
             "charleston-sc-src-gnis-or-census",
-            "charleston-sc-src-daymet-v4r1",
-            "charleston-sc-src-lived-0"
+            "charleston-sc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -23536,12 +23760,11 @@
           ],
           "sourceIds": [
             "charleston-sc-src-gnis-or-census",
-            "charleston-sc-src-daymet-v4r1",
-            "charleston-sc-src-lived-0"
+            "charleston-sc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -23551,12 +23774,11 @@
           ],
           "sourceIds": [
             "charleston-sc-src-gnis-or-census",
-            "charleston-sc-src-daymet-v4r1",
-            "charleston-sc-src-lived-0"
+            "charleston-sc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -23566,12 +23788,11 @@
           ],
           "sourceIds": [
             "charleston-sc-src-gnis-or-census",
-            "charleston-sc-src-daymet-v4r1",
-            "charleston-sc-src-lived-0"
+            "charleston-sc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -23581,12 +23802,11 @@
           ],
           "sourceIds": [
             "charleston-sc-src-gnis-or-census",
-            "charleston-sc-src-daymet-v4r1",
-            "charleston-sc-src-lived-0"
+            "charleston-sc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -23596,12 +23816,11 @@
           ],
           "sourceIds": [
             "charleston-sc-src-gnis-or-census",
-            "charleston-sc-src-daymet-v4r1",
-            "charleston-sc-src-lived-0"
+            "charleston-sc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -23611,12 +23830,11 @@
           ],
           "sourceIds": [
             "charleston-sc-src-gnis-or-census",
-            "charleston-sc-src-daymet-v4r1",
-            "charleston-sc-src-lived-0"
+            "charleston-sc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -23626,12 +23844,11 @@
           ],
           "sourceIds": [
             "charleston-sc-src-gnis-or-census",
-            "charleston-sc-src-daymet-v4r1",
-            "charleston-sc-src-lived-0"
+            "charleston-sc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -23641,13 +23858,51 @@
           ],
           "sourceIds": [
             "charleston-sc-src-gnis-or-census",
-            "charleston-sc-src-daymet-v4r1",
-            "charleston-sc-src-lived-0"
+            "charleston-sc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "charleston-sc-claim-deep-water-on-three-sides",
+          "fieldPaths": [
+            "deepSections.water-on-three-sides"
+          ],
+          "sourceIds": [
+            "charleston-sc-src-gnis-or-census",
+            "charleston-sc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "charleston-sc-claim-deep-counting-high-tides",
+          "fieldPaths": [
+            "deepSections.counting-high-tides"
+          ],
+          "sourceIds": [
+            "charleston-sc-src-gnis-or-census",
+            "charleston-sc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "charleston-sc-claim-deep-a-long-record-of-storms",
+          "fieldPaths": [
+            "deepSections.a-long-record-of-storms"
+          ],
+          "sourceIds": [
+            "charleston-sc-src-gnis-or-census",
+            "charleston-sc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
         }
       ],
       "unresolved": []
@@ -35619,8 +35874,8 @@
     },
     {
       "placeId": "death-valley-ca",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-11",
+      "status": "needs-review",
       "sources": [
         {
           "id": "death-valley-ca-src-daymet-v4r1",
@@ -35628,7 +35883,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=36.4600 lon=-116.8653 placeId=death-valley-ca",
@@ -35641,7 +35896,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for death-valley-ca",
@@ -35653,7 +35908,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Death Valley (Furnace Creek) · California · 36.4600,-116.8653",
           "geography": "municipality"
         },
@@ -35663,7 +35918,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "SSURGO context near 36.4600,-116.8653",
           "geography": "point"
         },
@@ -35673,54 +35928,303 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "California National Risk Index context for death-valley-ca",
           "geography": "county"
         },
         {
           "id": "death-valley-ca-src-cite-0",
-          "title": "NOAA — Death Valley 1913 world heat record",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "Validation status: reviewed exception, awaiting station mapping; moderate confidence.",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-1",
+          "title": "NOAA NCEI — 1991–2020 monthly normals, Death Valley (USC00042319)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00042319.csv",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "July mean maximum 117.4 °F (about 47.4 °C); annual precipitation 2.20 in (about 56 mm); monthly snowfall normal 0.0 in every month.",
           "geography": "region"
         },
         {
           "id": "death-valley-ca-src-cite-2",
-          "title": "PRISM precipitation normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NOAA NCEI — 1991–2020 annual and seasonal normals, Death Valley (USC00042319)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00042319.csv",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "June–August mean maximum 114.8 °F (about 46.0 °C); December–February 68.8 °F (about 20.4 °C).",
           "geography": "region"
         },
         {
-          "id": "death-valley-ca-src-lived-0",
-          "title": "NPS Death Valley — park conditions and closures",
-          "publisher": "Lived indicator source",
+          "id": "death-valley-ca-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Death Valley floor shaded zone 9b (−3.9 to −1.1 °C average annual extreme minimum).",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-4",
+          "title": "NPS Death Valley — Weather",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/deva/planyourvisit/weather.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Rain shadow of four ranges; trapped, recycled and compressed air; record temperatures and dry years.",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-5",
+          "title": "NPS Death Valley — Hurricane Hilary in Death Valley National Park",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/deva/learn/nature/hilary.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "2.2 in (about 56 mm) on 20 August 2023, the wettest day on record at Furnace Creek; the 2022 record was 1.7 in (about 43 mm).",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-6",
+          "title": "NPS Death Valley — Hottest Summer in Death Valley History (2024)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/deva/learn/news/2024-hottest-dv-summer.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-7",
+          "title": "NPS Death Valley — Record Heat at Death Valley (August 2020)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/deva/learn/news/record-heat-at-death-valley.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-8",
+          "title": "NPS Death Valley — Alerts and conditions (December 2026)",
+          "publisher": "OTHER",
           "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "geography": "region"
         },
         {
-          "id": "death-valley-ca-src-lived-1",
-          "title": "Inyo County — emergency services",
-          "publisher": "Lived indicator source",
-          "url": "https://www.inyocounty.us/services/emergency-services",
+          "id": "death-valley-ca-src-cite-9",
+          "title": "NPS Death Valley — Air quality",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/deva/learn/nature/airquality.htm",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "geography": "region"
         },
         {
-          "id": "death-valley-ca-src-lived-2",
-          "title": "NWS Las Vegas — Death Valley heat safety",
-          "publisher": "Lived indicator source",
-          "url": "https://www.weather.gov/vef/",
+          "id": "death-valley-ca-src-cite-10",
+          "title": "NPS Death Valley — Summer guide",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/deva/planyourvisit/summer.htm",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-11",
+          "title": "NPS Death Valley — Hiking",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/deva/planyourvisit/hiking.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-12",
+          "title": "NPS — Badwater Basin",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/places/badwater-basin.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-13",
+          "title": "EPA — What Climate Change Means for California (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-14",
+          "title": "Wikipedia — Highest temperature recorded on Earth",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-15",
+          "title": "Wikipedia — Death Valley",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Death_Valley",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-16",
+          "title": "Wikipedia — Death Valley National Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Death_Valley_National_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-17",
+          "title": "Wikipedia — Furnace Creek, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Furnace_Creek,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-18",
+          "title": "Wikipedia — Timbisha",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Timbisha",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-19",
+          "title": "NPS Death Valley — Flash floods",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/deva/learn/nature/flash-floods.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-20",
+          "title": "NPS Death Valley — Heat caused man’s death at Natural Bridge (August 2024)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/deva/learn/news/fatality-2024-08-01.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-21",
+          "title": "NPS Death Valley — Climate change",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/deva/learn/nature/climate-change.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-22",
+          "title": "Wikipedia — Twenty-mule team",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Twenty-mule_team",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-23",
+          "title": "Wikipedia — Death Valley Days",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Death_Valley_Days",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-24",
+          "title": "Wikipedia — Walter E. Scott",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Walter_E._Scott",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-25",
+          "title": "Wikipedia — Zabriskie Point",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Zabriskie_Point",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-26",
+          "title": "Wikipedia — Stovepipe Wells, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Stovepipe_Wells,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-27",
+          "title": "Wikipedia — Shoshone, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Shoshone,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-28",
+          "title": "Wikipedia — Beatty, Nevada",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Beatty,_Nevada",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-29",
+          "title": "Wikipedia — Panamint Springs",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Panamint_Springs",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-30",
+          "title": "Calisphere — Furnace Creek Ranch date palms (historic photo record)",
+          "publisher": "OTHER",
+          "url": "https://calisphere.org/item/2ce4c2b0136235b77edb727bb72e27ac/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "death-valley-ca-src-cite-31",
+          "title": "Wikimedia Commons — Morning at Zabriskie Point, Death Valley2.jpg (CC BY-SA 2.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Morning_at_Zabriskie_Point,_Death_Valley2.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -35739,7 +36243,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -35754,7 +36258,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -35773,7 +36277,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -35786,7 +36290,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -35802,7 +36306,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "death-valley-ca-claim-risks",
@@ -35822,7 +36326,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "death-valley-ca-claim-lived",
@@ -35832,14 +36336,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "death-valley-ca-src-gnis-or-census",
-            "death-valley-ca-src-lived-0",
-            "death-valley-ca-src-lived-1",
-            "death-valley-ca-src-lived-2"
+            "death-valley-ca-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -35857,7 +36358,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -35867,13 +36368,11 @@
           ],
           "sourceIds": [
             "death-valley-ca-src-gnis-or-census",
-            "death-valley-ca-src-daymet-v4r1",
-            "death-valley-ca-src-lived-0",
-            "death-valley-ca-src-lived-1"
+            "death-valley-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -35883,13 +36382,11 @@
           ],
           "sourceIds": [
             "death-valley-ca-src-gnis-or-census",
-            "death-valley-ca-src-daymet-v4r1",
-            "death-valley-ca-src-lived-0",
-            "death-valley-ca-src-lived-1"
+            "death-valley-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -35899,13 +36396,11 @@
           ],
           "sourceIds": [
             "death-valley-ca-src-gnis-or-census",
-            "death-valley-ca-src-daymet-v4r1",
-            "death-valley-ca-src-lived-0",
-            "death-valley-ca-src-lived-1"
+            "death-valley-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -35915,13 +36410,11 @@
           ],
           "sourceIds": [
             "death-valley-ca-src-gnis-or-census",
-            "death-valley-ca-src-daymet-v4r1",
-            "death-valley-ca-src-lived-0",
-            "death-valley-ca-src-lived-1"
+            "death-valley-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -35931,13 +36424,11 @@
           ],
           "sourceIds": [
             "death-valley-ca-src-gnis-or-census",
-            "death-valley-ca-src-daymet-v4r1",
-            "death-valley-ca-src-lived-0",
-            "death-valley-ca-src-lived-1"
+            "death-valley-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -35947,13 +36438,11 @@
           ],
           "sourceIds": [
             "death-valley-ca-src-gnis-or-census",
-            "death-valley-ca-src-daymet-v4r1",
-            "death-valley-ca-src-lived-0",
-            "death-valley-ca-src-lived-1"
+            "death-valley-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -35963,13 +36452,11 @@
           ],
           "sourceIds": [
             "death-valley-ca-src-gnis-or-census",
-            "death-valley-ca-src-daymet-v4r1",
-            "death-valley-ca-src-lived-0",
-            "death-valley-ca-src-lived-1"
+            "death-valley-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -35979,13 +36466,11 @@
           ],
           "sourceIds": [
             "death-valley-ca-src-gnis-or-census",
-            "death-valley-ca-src-daymet-v4r1",
-            "death-valley-ca-src-lived-0",
-            "death-valley-ca-src-lived-1"
+            "death-valley-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -35995,13 +36480,11 @@
           ],
           "sourceIds": [
             "death-valley-ca-src-gnis-or-census",
-            "death-valley-ca-src-daymet-v4r1",
-            "death-valley-ca-src-lived-0",
-            "death-valley-ca-src-lived-1"
+            "death-valley-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -36011,13 +36494,11 @@
           ],
           "sourceIds": [
             "death-valley-ca-src-gnis-or-census",
-            "death-valley-ca-src-daymet-v4r1",
-            "death-valley-ca-src-lived-0",
-            "death-valley-ca-src-lived-1"
+            "death-valley-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -36027,13 +36508,11 @@
           ],
           "sourceIds": [
             "death-valley-ca-src-gnis-or-census",
-            "death-valley-ca-src-daymet-v4r1",
-            "death-valley-ca-src-lived-0",
-            "death-valley-ca-src-lived-1"
+            "death-valley-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -36043,13 +36522,11 @@
           ],
           "sourceIds": [
             "death-valley-ca-src-gnis-or-census",
-            "death-valley-ca-src-daymet-v4r1",
-            "death-valley-ca-src-lived-0",
-            "death-valley-ca-src-lived-1"
+            "death-valley-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -36059,44 +36536,51 @@
           ],
           "sourceIds": [
             "death-valley-ca-src-gnis-or-census",
-            "death-valley-ca-src-daymet-v4r1",
-            "death-valley-ca-src-lived-0",
-            "death-valley-ca-src-lived-1"
+            "death-valley-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
-          "id": "death-valley-ca-claim-deep-death-valley-heat-bowl",
+          "id": "death-valley-ca-claim-deep-death-valley-heat-engine",
           "fieldPaths": [
-            "deepSections.death-valley-heat-bowl"
+            "deepSections.death-valley-heat-engine"
           ],
           "sourceIds": [
             "death-valley-ca-src-gnis-or-census",
-            "death-valley-ca-src-daymet-v4r1",
-            "death-valley-ca-src-lived-0",
-            "death-valley-ca-src-lived-1"
+            "death-valley-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
-          "id": "death-valley-ca-claim-deep-death-valley-water-pulse",
+          "id": "death-valley-ca-claim-deep-death-valley-floods",
           "fieldPaths": [
-            "deepSections.death-valley-water-pulse"
+            "deepSections.death-valley-floods"
           ],
           "sourceIds": [
             "death-valley-ca-src-gnis-or-census",
-            "death-valley-ca-src-daymet-v4r1",
-            "death-valley-ca-src-lived-0",
-            "death-valley-ca-src-lived-1"
+            "death-valley-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "death-valley-ca-claim-deep-death-valley-summer-safety",
+          "fieldPaths": [
+            "deepSections.death-valley-summer-safety"
+          ],
+          "sourceIds": [
+            "death-valley-ca-src-gnis-or-census",
+            "death-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
         }
       ],
       "unresolved": []
@@ -43749,8 +44233,8 @@
     },
     {
       "placeId": "fairbanks-ak",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-11",
+      "status": "needs-review",
       "sources": [
         {
           "id": "fairbanks-ak-src-daymet-v4r1",
@@ -43758,7 +44242,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=64.8378 lon=-147.7164 placeId=fairbanks-ak",
@@ -43771,7 +44255,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for fairbanks-ak",
@@ -43783,7 +44267,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Fairbanks · Alaska · 64.8378,-147.7164",
           "geography": "municipality"
         },
@@ -43793,7 +44277,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "SSURGO context near 64.8378,-147.7164",
           "geography": "point"
         },
@@ -43803,54 +44287,431 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Alaska National Risk Index context for fairbanks-ak",
           "geography": "county"
         },
         {
           "id": "fairbanks-ak-src-cite-0",
-          "title": "NOAA — Fairbanks Int'l Airport NORMAL 1991–2020",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Fairbanks Intl AP (USW00026411), monthly",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00026411.csv",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Station at an elevation of 132 m; monthly snowfall normals (inches × 2.54) give about 164 cm a year; annual precipitation about 296 mm.",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-2",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Fairbanks Intl AP (USW00026411), annual and seasonal",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026411.csv",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "About 13 days a year at or above 80 °F (about 27 °C); about 114 nights at or below 0 °F (about −18 °C).",
           "geography": "region"
         },
         {
           "id": "fairbanks-ak-src-cite-3",
-          "title": "NOAA NCEI 1991-2020 U.S. Climate Normals",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+          "title": "Wikipedia — Fairbanks, Alaska (geography, climate, history, 2020 census)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "geography": "region"
         },
         {
-          "id": "fairbanks-ak-src-lived-0",
-          "title": "Fairbanks North Star Borough — community resources",
-          "publisher": "Lived indicator source",
-          "url": "https://www.fnsb.gov/",
+          "id": "fairbanks-ak-src-cite-4",
+          "title": "EPA Region 10 — Fairbanks air quality plan",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/ak/fairbanks-air-quality-plan",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "geography": "region"
         },
         {
-          "id": "fairbanks-ak-src-lived-1",
-          "title": "Foundation Health Partners — Fairbanks Memorial Hospital",
-          "publisher": "Lived indicator source",
-          "url": "https://www.foundationhealth.org/",
+          "id": "fairbanks-ak-src-cite-5",
+          "title": "EPA — EPA and Alaska to work together on improving Fairbanks air quality (2017)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/archive/epa/newsreleases/epa-alaska-work-together-improving-fairbanks-air-quality.html",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "geography": "region"
         },
         {
-          "id": "fairbanks-ak-src-lived-2",
-          "title": "Alaska DEC — interior air quality programs",
-          "publisher": "Lived indicator source",
-          "url": "https://dec.alaska.gov/air/",
+          "id": "fairbanks-ak-src-cite-6",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Alaska",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "locator": "Read from the map image: the Fairbanks valley floor is shaded 2a, with warmer zones on the hills to the north.",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-7",
+          "title": "Wikipedia — 1967 Fairbanks flood",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/1967_Fairbanks_flood",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-8",
+          "title": "Wikipedia — 2004 Alaska wildfires",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/2004_Alaska_wildfires",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-9",
+          "title": "Wikipedia — Climate change in Alaska (EPA 2016 summary)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Climate_change_in_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-10",
+          "title": "Wikipedia — E. T. Barnette",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/E._T._Barnette",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-11",
+          "title": "Wikipedia — Felix Pedro",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Felix_Pedro",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-12",
+          "title": "Wikipedia — Ladd Army Airfield",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ladd_Army_Airfield",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-13",
+          "title": "Wikipedia — University of Alaska Fairbanks",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/University_of_Alaska_Fairbanks",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-14",
+          "title": "Wikipedia — Chena River",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chena_River",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-15",
+          "title": "Wikipedia — Troth Yeddha’",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Troth_Yeddha%27",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-16",
+          "title": "Wikipedia — College, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/College,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-17",
+          "title": "Wikipedia — Badger, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Badger,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-18",
+          "title": "Wikipedia — North Pole, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/North_Pole,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-19",
+          "title": "Wikipedia — Ester, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ester,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-20",
+          "title": "Wikipedia — Fox, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fox,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-21",
+          "title": "Wikipedia — University of Alaska Museum of the North",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/University_of_Alaska_Museum_of_the_North",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-22",
+          "title": "Wikipedia — Creamer’s Field Migratory Waterfowl Refuge",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Creamer%27s_Field_Migratory_Waterfowl_Refuge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-23",
+          "title": "Wikipedia — World Ice Art Championships",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/World_Ice_Art_Championships",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-24",
+          "title": "Wikipedia — Midnight Sun Game",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Midnight_Sun_Game",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-25",
+          "title": "Wikipedia — Chena Hot Springs, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chena_Hot_Springs,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-26",
+          "title": "Wikipedia — Chena River State Recreation Area",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chena_River_State_Recreation_Area",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-27",
+          "title": "Wikipedia — Pioneer Park (Fairbanks, Alaska)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pioneer_Park_(Fairbanks,_Alaska)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-28",
+          "title": "Wikipedia — Georgeson Botanical Garden",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Georgeson_Botanical_Garden",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-29",
+          "title": "Wikipedia — Yukon Quest",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Yukon_Quest",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-30",
+          "title": "UAF Geophysical Institute, Alaska Science Forum — Live higher, stay warmer (at least in Fairbanks)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.gi.alaska.edu/alaska-science-forum/live-higher-stay-warmer-least-fairbanks",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-31",
+          "title": "UAF news — Ice fog not often a part of northern life (2024)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uaf.edu/news/archives/2024/ice-fog-not-often-a-part-of-northern-life.php",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-32",
+          "title": "USGS — Effect of permafrost on cultivated fields, Fairbanks area, Alaska (Bulletin 989-F, 1954)",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/effect-permafrost-cultivated-fields-fairbanks-area-alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Publication page read; thermokarst findings read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-33",
+          "title": "UAF Cooperative Extension — Permafrost: a building problem in Alaska",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uaf.edu/ces/publications/database/housing/permafrost-building-problem.php",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-34",
+          "title": "UAF news — Thawing permafrost causes ground to sink in cold regions (2025)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uaf.edu/news/thawing-permafrost-causes-ground-to-sink-in-cold-regions.php",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-35",
+          "title": "EGU General Assembly 2024 — abstract EGU24-20267 (ground-ice hazard, Fairbanks North Star Borough)",
+          "publisher": "ACADEMIC",
+          "url": "https://meetingorganizer.copernicus.org/EGU24/EGU24-20267.html",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-36",
+          "title": "USDA NRCS — Official Series Description, Fairbanks series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FAIRBANKS.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read as a search result; the page itself could not be opened.",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-37",
+          "title": "UAF Cooperative Extension — Recommended variety list for Interior Alaska",
+          "publisher": "ACADEMIC",
+          "url": "https://uaf.edu/ces/publications/database/gardening/recommended-variety.php",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-38",
+          "title": "UAF Cooperative Extension — Root maggots in Alaska home gardens",
+          "publisher": "ACADEMIC",
+          "url": "https://uaf.edu/ces/publications/database/gardening/root-maggots.php",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-39",
+          "title": "UAF Cooperative Extension — Raised-bed gardening in Alaska",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uaf.edu/ces/publications/database/gardening/raised-gardening.php",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-40",
+          "title": "UAF Extension blog — Bolting: the challenge with growing spinach in the land of the midnight sun",
+          "publisher": "ACADEMIC",
+          "url": "https://itgrowsinalaska.community.uaf.edu/page/3",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-41",
+          "title": "Tanana Chiefs Conference — Growing fruit in Interior Alaska",
+          "publisher": "OTHER",
+          "url": "https://www.tananachiefs.org/growing-fruit-in-interior-alaska-apples-cherries-plums-and-pears/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-42",
+          "title": "Tanana Chiefs Conference — Growing honeyberries or haskaps in Alaska",
+          "publisher": "OTHER",
+          "url": "https://www.tananachiefs.org/growing-honeyberries-or-haskaps-in-alaska/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-43",
+          "title": "Anchorage Daily News — Alaska wildfire season, marked by significant smoke events, closes with below-average totals (2024)",
+          "publisher": "OTHER",
+          "url": "https://www.adn.com/alaska-news/2024/10/06/alaska-wildfire-season-marked-by-significant-smoke-events-closes-with-below-average-totals/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "fairbanks-ak-src-cite-44",
+          "title": "Wikimedia Commons — Aerial view of Fairbanks Alaska skyline (Quintin Soloviev), CC BY-SA 4.0",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Fairbanks_Alaska_skyline_(Quintin_Soloviev).jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -43869,7 +44730,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -43884,7 +44745,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -43903,7 +44764,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -43916,7 +44777,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -43932,7 +44793,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "fairbanks-ak-claim-risks",
@@ -43952,7 +44813,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "fairbanks-ak-claim-lived",
@@ -43962,14 +44823,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "fairbanks-ak-src-gnis-or-census",
-            "fairbanks-ak-src-lived-0",
-            "fairbanks-ak-src-lived-1",
-            "fairbanks-ak-src-lived-2"
+            "fairbanks-ak-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -43987,7 +44845,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -43997,13 +44855,11 @@
           ],
           "sourceIds": [
             "fairbanks-ak-src-gnis-or-census",
-            "fairbanks-ak-src-daymet-v4r1",
-            "fairbanks-ak-src-lived-0",
-            "fairbanks-ak-src-lived-1"
+            "fairbanks-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44013,13 +44869,11 @@
           ],
           "sourceIds": [
             "fairbanks-ak-src-gnis-or-census",
-            "fairbanks-ak-src-daymet-v4r1",
-            "fairbanks-ak-src-lived-0",
-            "fairbanks-ak-src-lived-1"
+            "fairbanks-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44029,13 +44883,11 @@
           ],
           "sourceIds": [
             "fairbanks-ak-src-gnis-or-census",
-            "fairbanks-ak-src-daymet-v4r1",
-            "fairbanks-ak-src-lived-0",
-            "fairbanks-ak-src-lived-1"
+            "fairbanks-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44045,13 +44897,11 @@
           ],
           "sourceIds": [
             "fairbanks-ak-src-gnis-or-census",
-            "fairbanks-ak-src-daymet-v4r1",
-            "fairbanks-ak-src-lived-0",
-            "fairbanks-ak-src-lived-1"
+            "fairbanks-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44061,13 +44911,11 @@
           ],
           "sourceIds": [
             "fairbanks-ak-src-gnis-or-census",
-            "fairbanks-ak-src-daymet-v4r1",
-            "fairbanks-ak-src-lived-0",
-            "fairbanks-ak-src-lived-1"
+            "fairbanks-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44077,13 +44925,11 @@
           ],
           "sourceIds": [
             "fairbanks-ak-src-gnis-or-census",
-            "fairbanks-ak-src-daymet-v4r1",
-            "fairbanks-ak-src-lived-0",
-            "fairbanks-ak-src-lived-1"
+            "fairbanks-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44093,13 +44939,11 @@
           ],
           "sourceIds": [
             "fairbanks-ak-src-gnis-or-census",
-            "fairbanks-ak-src-daymet-v4r1",
-            "fairbanks-ak-src-lived-0",
-            "fairbanks-ak-src-lived-1"
+            "fairbanks-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44109,13 +44953,11 @@
           ],
           "sourceIds": [
             "fairbanks-ak-src-gnis-or-census",
-            "fairbanks-ak-src-daymet-v4r1",
-            "fairbanks-ak-src-lived-0",
-            "fairbanks-ak-src-lived-1"
+            "fairbanks-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44125,13 +44967,11 @@
           ],
           "sourceIds": [
             "fairbanks-ak-src-gnis-or-census",
-            "fairbanks-ak-src-daymet-v4r1",
-            "fairbanks-ak-src-lived-0",
-            "fairbanks-ak-src-lived-1"
+            "fairbanks-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44141,13 +44981,11 @@
           ],
           "sourceIds": [
             "fairbanks-ak-src-gnis-or-census",
-            "fairbanks-ak-src-daymet-v4r1",
-            "fairbanks-ak-src-lived-0",
-            "fairbanks-ak-src-lived-1"
+            "fairbanks-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44157,13 +44995,11 @@
           ],
           "sourceIds": [
             "fairbanks-ak-src-gnis-or-census",
-            "fairbanks-ak-src-daymet-v4r1",
-            "fairbanks-ak-src-lived-0",
-            "fairbanks-ak-src-lived-1"
+            "fairbanks-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44173,13 +45009,11 @@
           ],
           "sourceIds": [
             "fairbanks-ak-src-gnis-or-census",
-            "fairbanks-ak-src-daymet-v4r1",
-            "fairbanks-ak-src-lived-0",
-            "fairbanks-ak-src-lived-1"
+            "fairbanks-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44189,29 +45023,25 @@
           ],
           "sourceIds": [
             "fairbanks-ak-src-gnis-or-census",
-            "fairbanks-ak-src-daymet-v4r1",
-            "fairbanks-ak-src-lived-0",
-            "fairbanks-ak-src-lived-1"
+            "fairbanks-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
-          "id": "fairbanks-ak-claim-deep-fairbanks-basin",
+          "id": "fairbanks-ak-claim-deep-fairbanks-cold-pool",
           "fieldPaths": [
-            "deepSections.fairbanks-basin"
+            "deepSections.fairbanks-cold-pool"
           ],
           "sourceIds": [
             "fairbanks-ak-src-gnis-or-census",
-            "fairbanks-ak-src-daymet-v4r1",
-            "fairbanks-ak-src-lived-0",
-            "fairbanks-ak-src-lived-1"
+            "fairbanks-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "fairbanks-ak-claim-deep-fairbanks-ice-fog",
@@ -44220,43 +45050,37 @@
           ],
           "sourceIds": [
             "fairbanks-ak-src-gnis-or-census",
-            "fairbanks-ak-src-daymet-v4r1",
-            "fairbanks-ak-src-lived-0",
-            "fairbanks-ak-src-lived-1"
+            "fairbanks-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
-          "id": "fairbanks-ak-claim-deep-fairbanks-midnight-sun",
+          "id": "fairbanks-ak-claim-deep-fairbanks-light-and-gardens",
           "fieldPaths": [
-            "deepSections.fairbanks-midnight-sun"
+            "deepSections.fairbanks-light-and-gardens"
           ],
           "sourceIds": [
             "fairbanks-ak-src-gnis-or-census",
-            "fairbanks-ak-src-daymet-v4r1",
-            "fairbanks-ak-src-lived-0",
-            "fairbanks-ak-src-lived-1"
+            "fairbanks-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
-          "id": "fairbanks-ak-claim-deep-fairbanks-permafrost",
+          "id": "fairbanks-ak-claim-deep-fairbanks-ground-and-fire",
           "fieldPaths": [
-            "deepSections.fairbanks-permafrost"
+            "deepSections.fairbanks-ground-and-fire"
           ],
           "sourceIds": [
             "fairbanks-ak-src-gnis-or-census",
-            "fairbanks-ak-src-daymet-v4r1",
-            "fairbanks-ak-src-lived-0",
-            "fairbanks-ak-src-lived-1"
+            "fairbanks-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         }
       ],
       "unresolved": []
@@ -64505,8 +65329,8 @@
     },
     {
       "placeId": "joseph-or",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-11",
+      "status": "needs-review",
       "sources": [
         {
           "id": "joseph-or-src-daymet-v4r1",
@@ -64514,7 +65338,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=45.3546 lon=-117.2301 placeId=joseph-or",
@@ -64527,7 +65351,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for joseph-or",
@@ -64539,7 +65363,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Joseph (Wallowa Mountains) · Oregon · 45.3546,-117.2301",
           "geography": "municipality"
         },
@@ -64549,7 +65373,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "SSURGO context near 45.3546,-117.2301",
           "geography": "point"
         },
@@ -64559,45 +65383,364 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Oregon National Risk Index context for joseph-or",
           "geography": "county"
         },
         {
           "id": "joseph-or-src-cite-0",
-          "title": "NOAA — Enterprise 2S coop",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Joseph station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "Validated against GHCN-Daily USC00354329 (Joseph, 0.7 km away, 15 overlapping years); the grid overstates precipitation at the foot of the Wallowas.",
           "geography": "region"
         },
         {
           "id": "joseph-or-src-cite-1",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Joseph, OR (USC00354329), annual normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00354329.csv",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "Station at an elevation of 1,275 m: precipitation about 430 mm, snowfall about 138 cm, median last frost 24 May, first frost 1 October, about 6.5 days at or above 32 °C and 3.1 nights below −18 °C.",
           "geography": "region"
         },
         {
-          "id": "joseph-or-src-lived-0",
-          "title": "Grande Ronde Hospital — La Grande",
-          "publisher": "Lived indicator source",
-          "url": "https://www.grh.org/",
+          "id": "joseph-or-src-cite-2",
+          "title": "Wikipedia — Joseph, Oregon (history, 2020 census, station records 1893–2012)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Joseph,_Oregon",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "geography": "region"
         },
         {
-          "id": "joseph-or-src-lived-1",
-          "title": "Wallowa County — community profile",
-          "publisher": "Lived indicator source",
-          "url": "https://www.co.wallowa.or.us/",
+          "id": "joseph-or-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "locator": "The Wallowa Valley floor around Joseph is shaded zone 6a; the high Wallowas are 5a–5b.",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-4",
+          "title": "EPA — What Climate Change Means for Oregon (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-5",
+          "title": "NPS — Old Chief Joseph Gravesite History",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/nepe/learn/historyculture/old-chief-joseph-gravesite-history.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-6",
+          "title": "NPS — Old Chief Joseph Gravesite (place page)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/places/old-chief-joseph-gravesite.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-7",
+          "title": "NPS — The Flight of 1877",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/nepe/learn/historyculture/1877.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-8",
+          "title": "NPS — Nez Perce NHP Oregon and Washington sites",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/nepe/planyourvisit/nez-perce-nhp-oregon-and-washington-sites.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-9",
+          "title": "Wikipedia — Wallowa Lake",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wallowa_Lake",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-10",
+          "title": "Wikipedia — Wallowa Mountains",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wallowa_Mountains",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-11",
+          "title": "Wikipedia — Climate of Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Climate_of_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-12",
+          "title": "Wikipedia — Enterprise, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Enterprise,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-13",
+          "title": "Wikipedia — Wallowa Lake Tramway",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wallowa_Lake_Tramway",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-14",
+          "title": "Wikipedia — Eagle Cap Wilderness",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Eagle_Cap_Wilderness",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-15",
+          "title": "Wikipedia — Hells Canyon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hells_Canyon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-16",
+          "title": "Wikipedia — Wallowa, Oregon (Tamkaliks Celebration; name)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wallowa,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-17",
+          "title": "USDA Forest Service — Hat Point Overlook and Day Use Area",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/hat-point-overlook-and-day-use-area",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-18",
+          "title": "InciWeb — Double Creek Fire (2022)",
+          "publisher": "OTHER",
+          "url": "https://inciweb.wildfire.gov/orwwf-double-creek-fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-19",
+          "title": "Office of the Governor — drought emergency in Wallowa County (2024)",
+          "publisher": "OTHER",
+          "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-declares-drought-emergency-in-wallowa-county",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-20",
+          "title": "USDA NRCS — Official Series Description, Reavis series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/REAVIS.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-21",
+          "title": "SARE — season-extension project in the Wallowa Valley",
+          "publisher": "ACADEMIC",
+          "url": "https://projects.sare.org/?p=478795",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-22",
+          "title": "Nez Perce Tribe — purchase of about 60 ha in Joseph, Oregon (2020)",
+          "publisher": "OTHER",
+          "url": "https://nezperce.org/?p=8947",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-23",
+          "title": "Wikimedia Commons — Joseph OR - aerial.jpg (CC BY 2.0, Sam Beebe)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Joseph_OR_-_aerial.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-24",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Joseph, OR (USC00354329), monthly normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00354329.csv",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Monthly snowfall used for the snow chart; precipitation peaks in May (about 66 mm) and July averages about 22 mm, unlike the grid.",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-25",
+          "title": "OSU Extension — EC 1622, Selecting fruit tree varieties for Central Oregon",
+          "publisher": "ACADEMIC",
+          "url": "https://extension.oregonstate.edu/catalog/ec-1622-selecting-fruit-tree-varieties-central-oregon-landscaping-home-orchards",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-26",
+          "title": "InciWeb — Double Creek fire update, 9 September 2022 (closures, evacuations, smoke advisory)",
+          "publisher": "OTHER",
+          "url": "https://inciweb.wildfire.gov/incident-publication/orwwf-double-creek-fire/double-creek-sturgill-nebo-goat-mountain-2-fire-update-9092022",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-27",
+          "title": "East Oregonian — Imnaha fire explodes in size (September 2022)",
+          "publisher": "OTHER",
+          "url": "https://eastoregonian.com/?p=522194",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-28",
+          "title": "Oregon Smoke Information — DEQ advisory for Crook, Jefferson, Wallowa and southern Wasco counties (August 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.oregonsmoke.org/2026/08/air-quality-advisory-for-multiple_01351732407.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-29",
+          "title": "Oregon Smoke Information — DEQ advisory including Wallowa County (July 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.oregonsmoke.org/2026/07/air-quality-advisory-for-jackson.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-30",
+          "title": "Office of the Governor — drought emergency in Crook, Grant, Jackson, Jefferson, Morrow and Wallowa counties (2026)",
+          "publisher": "OTHER",
+          "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-declares-drought-emergency-in-crook-grant-jackson-jefferson-morrow-and-wallowa-counties",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-31",
+          "title": "East Oregonian — Nez Perce Tribe acquires historic Hayes Farm",
+          "publisher": "OTHER",
+          "url": "https://eastoregonian.com/?p=457782",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-32",
+          "title": "That Oregon Life — Nez Perce Tribe reclaim 148 acres of homeland in Joseph (2021)",
+          "publisher": "OTHER",
+          "url": "https://thatoregonlife.com/2021/08/nez-perce-tribe-reclaim-148-acres-of-homeland-in-joseph-oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-33",
+          "title": "Oregon Encyclopedia — Tamkaliks Celebration and Friendship Feast",
+          "publisher": "OTHER",
+          "url": "https://oregonencyclopedia.org/articles/tamkaliks_celebration__friendship_feast",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-34",
+          "title": "Wikipedia — Imnaha, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Imnaha,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-35",
+          "title": "Wikipedia — Lostine, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lostine,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-36",
+          "title": "Wikipedia — Wallowa Lake State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wallowa_Lake_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-37",
+          "title": "Wikipedia — La Grande, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/La_Grande,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "joseph-or-src-cite-38",
+          "title": "Wikipedia — Chief Joseph",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chief_Joseph",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -64616,7 +65759,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -64631,7 +65774,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -64650,7 +65793,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -64663,7 +65806,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -64679,7 +65822,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "joseph-or-claim-risks",
@@ -64699,7 +65842,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "joseph-or-claim-lived",
@@ -64709,13 +65852,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "joseph-or-src-gnis-or-census",
-            "joseph-or-src-lived-0",
-            "joseph-or-src-lived-1"
+            "joseph-or-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -64733,7 +65874,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -64743,13 +65884,11 @@
           ],
           "sourceIds": [
             "joseph-or-src-gnis-or-census",
-            "joseph-or-src-daymet-v4r1",
-            "joseph-or-src-lived-0",
-            "joseph-or-src-lived-1"
+            "joseph-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -64759,13 +65898,11 @@
           ],
           "sourceIds": [
             "joseph-or-src-gnis-or-census",
-            "joseph-or-src-daymet-v4r1",
-            "joseph-or-src-lived-0",
-            "joseph-or-src-lived-1"
+            "joseph-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -64775,13 +65912,11 @@
           ],
           "sourceIds": [
             "joseph-or-src-gnis-or-census",
-            "joseph-or-src-daymet-v4r1",
-            "joseph-or-src-lived-0",
-            "joseph-or-src-lived-1"
+            "joseph-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -64791,13 +65926,11 @@
           ],
           "sourceIds": [
             "joseph-or-src-gnis-or-census",
-            "joseph-or-src-daymet-v4r1",
-            "joseph-or-src-lived-0",
-            "joseph-or-src-lived-1"
+            "joseph-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -64807,13 +65940,11 @@
           ],
           "sourceIds": [
             "joseph-or-src-gnis-or-census",
-            "joseph-or-src-daymet-v4r1",
-            "joseph-or-src-lived-0",
-            "joseph-or-src-lived-1"
+            "joseph-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -64823,13 +65954,11 @@
           ],
           "sourceIds": [
             "joseph-or-src-gnis-or-census",
-            "joseph-or-src-daymet-v4r1",
-            "joseph-or-src-lived-0",
-            "joseph-or-src-lived-1"
+            "joseph-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -64839,13 +65968,11 @@
           ],
           "sourceIds": [
             "joseph-or-src-gnis-or-census",
-            "joseph-or-src-daymet-v4r1",
-            "joseph-or-src-lived-0",
-            "joseph-or-src-lived-1"
+            "joseph-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -64855,13 +65982,11 @@
           ],
           "sourceIds": [
             "joseph-or-src-gnis-or-census",
-            "joseph-or-src-daymet-v4r1",
-            "joseph-or-src-lived-0",
-            "joseph-or-src-lived-1"
+            "joseph-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -64871,13 +65996,11 @@
           ],
           "sourceIds": [
             "joseph-or-src-gnis-or-census",
-            "joseph-or-src-daymet-v4r1",
-            "joseph-or-src-lived-0",
-            "joseph-or-src-lived-1"
+            "joseph-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -64887,13 +66010,11 @@
           ],
           "sourceIds": [
             "joseph-or-src-gnis-or-census",
-            "joseph-or-src-daymet-v4r1",
-            "joseph-or-src-lived-0",
-            "joseph-or-src-lived-1"
+            "joseph-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -64903,13 +66024,11 @@
           ],
           "sourceIds": [
             "joseph-or-src-gnis-or-census",
-            "joseph-or-src-daymet-v4r1",
-            "joseph-or-src-lived-0",
-            "joseph-or-src-lived-1"
+            "joseph-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -64919,13 +66038,11 @@
           ],
           "sourceIds": [
             "joseph-or-src-gnis-or-census",
-            "joseph-or-src-daymet-v4r1",
-            "joseph-or-src-lived-0",
-            "joseph-or-src-lived-1"
+            "joseph-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -64935,14 +66052,64 @@
           ],
           "sourceIds": [
             "joseph-or-src-gnis-or-census",
-            "joseph-or-src-daymet-v4r1",
-            "joseph-or-src-lived-0",
-            "joseph-or-src-lived-1"
+            "joseph-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "joseph-or-claim-deep-lake-behind-the-moraines",
+          "fieldPaths": [
+            "deepSections.lake-behind-the-moraines"
+          ],
+          "sourceIds": [
+            "joseph-or-src-gnis-or-census",
+            "joseph-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "joseph-or-claim-deep-wet-peaks-dry-valley",
+          "fieldPaths": [
+            "deepSections.wet-peaks-dry-valley"
+          ],
+          "sourceIds": [
+            "joseph-or-src-gnis-or-census",
+            "joseph-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "joseph-or-claim-deep-short-season-valley",
+          "fieldPaths": [
+            "deepSections.short-season-valley"
+          ],
+          "sourceIds": [
+            "joseph-or-src-gnis-or-census",
+            "joseph-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "joseph-or-claim-deep-fire-and-smoke",
+          "fieldPaths": [
+            "deepSections.fire-and-smoke"
+          ],
+          "sourceIds": [
+            "joseph-or-src-gnis-or-census",
+            "joseph-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
         }
       ],
       "unresolved": []
@@ -125210,8 +126377,8 @@
     },
     {
       "placeId": "sitka-ak",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-11",
+      "status": "needs-review",
       "sources": [
         {
           "id": "sitka-ak-src-daymet-v4r1",
@@ -125219,7 +126386,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=57.0531 lon=-135.3300 placeId=sitka-ak",
@@ -125232,7 +126399,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for sitka-ak",
@@ -125244,7 +126411,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Sitka · Alaska · 57.0531,-135.3300",
           "geography": "municipality"
         },
@@ -125254,7 +126421,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "SSURGO context near 57.0531,-135.3300",
           "geography": "point"
         },
@@ -125264,35 +126431,433 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Alaska National Risk Index context for sitka-ak",
           "geography": "county"
         },
         {
           "id": "sitka-ak-src-cite-0",
-          "title": "NOAA — Sitka Magnetic Obs / SIT Airport",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "Grid-only; not yet checked against a station.",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Sitka Airport (USW00025333), annual normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00025333&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-PRCP-AVGNDS-GE001HI,ANN-PRCP-AVGNDS-GE010HI,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL&includeStationName=true&includeStationLocation=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Annual precipitation 84.47 in (about 2,146 mm); 235.1 days with at least 0.01 in (0.25 mm) and 163.0 days with at least 0.10 in (2.5 mm); station at an elevation of 4.3 m.",
           "geography": "region"
         },
         {
           "id": "sitka-ak-src-cite-2",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Sitka Airport (USW00025333), monthly normals file",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00025333.csv",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "June 2.92 in (about 74 mm); September 11.69 in (about 297 mm); October 11.78 in (about 299 mm); November 9.91 in (about 252 mm).",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-3",
+          "title": "Wikipedia — Sitka, Alaska (history, climate box, geology, census, transportation, attractions)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Climate box: Japonski Island 1991–2020 normals, extremes 1944–present; mean annual minimum 13.3 °F (about −10.4 °C), mean annual maximum 75.6 °F (about 24.2 °C).",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-4",
+          "title": "USGS Landslide Hazards Program — Sitka, AK",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/programs/landslide-hazards/science/sitka-ak",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-5",
+          "title": "NOAA NCEI — USCRN and heavy precipitation (Sitka, 18 August 2015)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/pub/data/uscrn/publications/events/USCRN%20Heavy%20Precipitation%20Story%20-%20Sept%202015.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-6",
+          "title": "NPS — Sitka National Historical Park",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/sitk/index.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-7",
+          "title": "NPS — The Battle of 1804",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/sitk/learn/historyculture/battle1804.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-8",
+          "title": "NPS — Russian Bishop’s House",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/sitk/learn/historyculture/russian-bishops-house.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-9",
+          "title": "NPS — Climate change at Sitka National Historical Park",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/sitk/learn/nature/climatechange.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-10",
+          "title": "USGS — Climate projections for Southeast Alaska (Alaska CASC)",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/news/climate-projections-southeast-alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-11",
+          "title": "USDA Forest Service — 2023 Alaska Region wildfire summary",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/sites/nfs/files/legacy-media/r10/2023%20Alaska%20Region%20Wildfire%20Summary.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-12",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Alaska",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Legend: 8a is −12.2 to −9.4 °C; the coastline is drawn too heavily to read the town’s own zone.",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-13",
+          "title": "NOAA Tides & Currents — U.S. linear relative sea level trends (Sitka 9451600), read as a search result",
+          "publisher": "NOAA",
+          "url": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "−2.46 ± 0.24 mm a year, 1924–2024.",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-14",
+          "title": "KCAW — No tsunami warnings wake Sitkans (23 January 2018), read as a search result",
+          "publisher": "OTHER",
+          "url": "https://www.kcaw.org/2018/01/23/no-tsunami-warnings-wake-sitkans/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Sitka observed a 0.4 ft (about 12 cm) wave at 3:18 a.m.",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-15",
+          "title": "Alaska DGGS — Tsunami inundation maps of Sitka, Alaska (RI 2013-3), read as a search result",
+          "publisher": "OTHER",
+          "url": "https://dggs.alaska.gov/pubs/id/26671",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-16",
+          "title": "Claims Journal — New map predicts tsunami effects on Sitka (2013), read as a search result",
+          "publisher": "OTHER",
+          "url": "https://www.claimsjournal.com/news/west/2013/11/25/240452.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Maximum inundation 3–6 ft (about 0.9–1.8 m) over low-lying downtown, some areas up to 15 ft (about 4.6 m).",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-17",
+          "title": "AGU abstract — Tsunami source specification for Southeast Alaska with focus on Sitka, read as a search result",
+          "publisher": "ACADEMIC",
+          "url": "https://ui.adsabs.harvard.edu/abs/2012AGUFMNH33A1646S/abstract",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-18",
+          "title": "KCAW — Autumn gale batters Southeast Alaska (October 2021), read as a search result",
+          "publisher": "OTHER",
+          "url": "https://kcaw.org/2021/10/02/hello-october-autumn-gale-batters-southeast-alaska-with-high-winds-heavy-rains",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Highest gust 75 mph (about 121 km/h) at the Sitka airport.",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-19",
+          "title": "KCAW — High winds topple trees, block traffic (January 2024), read as a search result",
+          "publisher": "OTHER",
+          "url": "https://www.kcaw.org/2024/01/29/high-winds-topple-trees-block-traffic/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Gusts peaked at 67 mph (about 108 km/h) in Sitka.",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-20",
+          "title": "KCAW — Smoky haze colors Sitka’s days (July 2013), read as a search result",
+          "publisher": "OTHER",
+          "url": "https://kcaw.org/2013/07/15/smokey-haze-colors-sitkas-days",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-21",
+          "title": "KFSK — Alaska’s first air quality alert of 2023 covers the panhandle, read as a search result",
+          "publisher": "OTHER",
+          "url": "https://kfsk.org/2023/07/13/alaska-first-air-quality-alert",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-22",
+          "title": "KCAW — Lake levels renew call for conservation (2011), read as a search result",
+          "publisher": "OTHER",
+          "url": "https://www.kcaw.org/2011/11/14/lake-levels-renew-call-for-conservation",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-23",
+          "title": "RAND — An early warning system for landslides protects Sitka (2023), read as a search result",
+          "publisher": "OTHER",
+          "url": "https://www.rand.org/pubs/articles/2023/an-early-warning-system-for-landslides-protects-sitka.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Risk starts to build near 0.84 in (about 21 mm) of rain in three hours and is about 70% certain near 1.3 in (about 33 mm).",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-24",
+          "title": "Wikipedia — Mount Edgecumbe (Alaska)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Edgecumbe_(Alaska)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-25",
+          "title": "Wikipedia — St. Michael’s Cathedral (Sitka, Alaska)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/St._Michael%27s_Cathedral_(Sitka,_Alaska)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-26",
+          "title": "Wikipedia — Alaska Purchase (transfer ceremony, Ahllund’s account)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Alaska_Purchase",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-27",
+          "title": "Wikipedia — Saint Lazaria Island",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Saint_Lazaria_Island",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-28",
+          "title": "Wikipedia — Alaska Current",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Alaska_Current",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-29",
+          "title": "Wikipedia — Baranof Island",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Baranof_Island",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-30",
+          "title": "UAF Cooperative Extension — Gardening in Southeast Alaska (HGA-00237), read as a search result",
+          "publisher": "ACADEMIC",
+          "url": "https://uaf.edu/ces/publications/database/gardening/gardening-in-southeast-alaska.php",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-31",
+          "title": "Alaska Pioneer Fruit Growers Association — Early Alaskan orchard bears fruit tree knowledge (Sitka Experimental Station), read as a search result",
+          "publisher": "OTHER",
+          "url": "https://www.apfga.org/early-alaskan-orchard-bears-fruit-tree-knowledge/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-32",
+          "title": "Wikimedia Commons — Gavan Hill, Sitka, Alaska May 2013 (CC0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Gavan_Hill,_Sitka,_Alaska_May_2013.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-33",
+          "title": "Alaska Public Media — New dashboard warns Sitkans of landslide risk (August 2022), read as a search result",
+          "publisher": "OTHER",
+          "url": "https://alaskapublic.org/news/2022-08-23/new-dashboard-warns-sitkans-of-landslide-risk",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-34",
+          "title": "Drought.gov — Southeast Alaska drought (October 2016–December 2019), read as a search result",
+          "publisher": "OTHER",
+          "url": "https://www.drought.gov/documents/southeast-alaska-drought",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-35",
+          "title": "UAF Cooperative Extension — Potato scab, read as a search result",
+          "publisher": "ACADEMIC",
+          "url": "https://uaf.edu/ces/garden/potato-scab",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-36",
+          "title": "USDA NRCS Alaska — Planting in a high tunnel, read as a search result",
+          "publisher": "USDA",
+          "url": "https://www.nrcs.usda.gov/sites/default/files/2025-02/AK%20NRCS%20Planting%20in%20a%20High%20Tunnel%202_25%20WEB.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-37",
+          "title": "UAF Cooperative Extension — Recommended variety list for Alaska (HGA-00030), read as a search result",
+          "publisher": "ACADEMIC",
+          "url": "https://uaf.edu/ces/publications/database/gardening/files/pdfs/HGA-00030_varieties.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-38",
+          "title": "Sitka Local Foods Network — Sitka Fruit Tree Initiative posts (2010 Health Summit goal), read as a search result",
+          "publisher": "OTHER",
+          "url": "https://sitkalocalfoodsnetwork.org/tag/cherries/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-39",
+          "title": "Sitka Local Foods Network — St. Peter’s Fellowship Farm posts, read as a search result",
+          "publisher": "OTHER",
+          "url": "https://sitkalocalfoodsnetwork.org/tag/st-peters-fellowship-farm-communal-garden/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-40",
+          "title": "Wikipedia — Port Alexander, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Port_Alexander,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-41",
+          "title": "Wikipedia — Pelican, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pelican,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-42",
+          "title": "Wikipedia — Baranof Warm Springs, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Baranof_Warm_Springs,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "sitka-ak-src-cite-43",
+          "title": "Wikipedia — Sitka Rocky Gutierrez Airport",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sitka_Rocky_Gutierrez_Airport",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
           "geography": "region"
         },
         {
           "id": "sitka-ak-src-lived-0",
-          "title": "Niche — Sitka AK",
+          "title": "Wikipedia — Sitka, Alaska: Transportation and Healthcare",
           "publisher": "Lived indicator source",
-          "url": "https://www.niche.com/places-to-live/sitka-and-borough-of-sitka-ak/",
+          "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska#Transportation",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "geography": "municipality"
+        },
+        {
+          "id": "sitka-ak-src-lived-1",
+          "title": "Wikipedia — Sitka, Alaska: 2020 census (housing units, vacancy, tenure)",
+          "publisher": "Lived indicator source",
+          "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska#2020_census",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
           "geography": "municipality"
         }
       ],
@@ -125312,7 +126877,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -125327,7 +126892,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -125346,7 +126911,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -125359,7 +126924,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -125375,7 +126940,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "sitka-ak-claim-risks",
@@ -125395,7 +126960,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "sitka-ak-claim-lived",
@@ -125406,11 +126971,12 @@
           ],
           "sourceIds": [
             "sitka-ak-src-gnis-or-census",
-            "sitka-ak-src-lived-0"
+            "sitka-ak-src-lived-0",
+            "sitka-ak-src-lived-1"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -125428,7 +126994,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -125439,11 +127005,12 @@
           "sourceIds": [
             "sitka-ak-src-gnis-or-census",
             "sitka-ak-src-daymet-v4r1",
-            "sitka-ak-src-lived-0"
+            "sitka-ak-src-lived-0",
+            "sitka-ak-src-lived-1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -125454,11 +127021,12 @@
           "sourceIds": [
             "sitka-ak-src-gnis-or-census",
             "sitka-ak-src-daymet-v4r1",
-            "sitka-ak-src-lived-0"
+            "sitka-ak-src-lived-0",
+            "sitka-ak-src-lived-1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -125469,11 +127037,12 @@
           "sourceIds": [
             "sitka-ak-src-gnis-or-census",
             "sitka-ak-src-daymet-v4r1",
-            "sitka-ak-src-lived-0"
+            "sitka-ak-src-lived-0",
+            "sitka-ak-src-lived-1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -125484,11 +127053,12 @@
           "sourceIds": [
             "sitka-ak-src-gnis-or-census",
             "sitka-ak-src-daymet-v4r1",
-            "sitka-ak-src-lived-0"
+            "sitka-ak-src-lived-0",
+            "sitka-ak-src-lived-1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -125499,11 +127069,12 @@
           "sourceIds": [
             "sitka-ak-src-gnis-or-census",
             "sitka-ak-src-daymet-v4r1",
-            "sitka-ak-src-lived-0"
+            "sitka-ak-src-lived-0",
+            "sitka-ak-src-lived-1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -125514,11 +127085,12 @@
           "sourceIds": [
             "sitka-ak-src-gnis-or-census",
             "sitka-ak-src-daymet-v4r1",
-            "sitka-ak-src-lived-0"
+            "sitka-ak-src-lived-0",
+            "sitka-ak-src-lived-1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -125529,11 +127101,12 @@
           "sourceIds": [
             "sitka-ak-src-gnis-or-census",
             "sitka-ak-src-daymet-v4r1",
-            "sitka-ak-src-lived-0"
+            "sitka-ak-src-lived-0",
+            "sitka-ak-src-lived-1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -125544,11 +127117,12 @@
           "sourceIds": [
             "sitka-ak-src-gnis-or-census",
             "sitka-ak-src-daymet-v4r1",
-            "sitka-ak-src-lived-0"
+            "sitka-ak-src-lived-0",
+            "sitka-ak-src-lived-1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -125559,11 +127133,12 @@
           "sourceIds": [
             "sitka-ak-src-gnis-or-census",
             "sitka-ak-src-daymet-v4r1",
-            "sitka-ak-src-lived-0"
+            "sitka-ak-src-lived-0",
+            "sitka-ak-src-lived-1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -125574,11 +127149,12 @@
           "sourceIds": [
             "sitka-ak-src-gnis-or-census",
             "sitka-ak-src-daymet-v4r1",
-            "sitka-ak-src-lived-0"
+            "sitka-ak-src-lived-0",
+            "sitka-ak-src-lived-1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -125589,11 +127165,12 @@
           "sourceIds": [
             "sitka-ak-src-gnis-or-census",
             "sitka-ak-src-daymet-v4r1",
-            "sitka-ak-src-lived-0"
+            "sitka-ak-src-lived-0",
+            "sitka-ak-src-lived-1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -125604,11 +127181,12 @@
           "sourceIds": [
             "sitka-ak-src-gnis-or-census",
             "sitka-ak-src-daymet-v4r1",
-            "sitka-ak-src-lived-0"
+            "sitka-ak-src-lived-0",
+            "sitka-ak-src-lived-1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -125619,12 +127197,58 @@
           "sourceIds": [
             "sitka-ak-src-gnis-or-census",
             "sitka-ak-src-daymet-v4r1",
-            "sitka-ak-src-lived-0"
+            "sitka-ak-src-lived-0",
+            "sitka-ak-src-lived-1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "sitka-ak-claim-deep-rain-on-the-outer-coast",
+          "fieldPaths": [
+            "deepSections.rain-on-the-outer-coast"
+          ],
+          "sourceIds": [
+            "sitka-ak-src-gnis-or-census",
+            "sitka-ak-src-daymet-v4r1",
+            "sitka-ak-src-lived-0",
+            "sitka-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "sitka-ak-claim-deep-when-the-slopes-let-go",
+          "fieldPaths": [
+            "deepSections.when-the-slopes-let-go"
+          ],
+          "sourceIds": [
+            "sitka-ak-src-gnis-or-census",
+            "sitka-ak-src-daymet-v4r1",
+            "sitka-ak-src-lived-0",
+            "sitka-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "sitka-ak-claim-deep-faults-waves-and-a-waking-volcano",
+          "fieldPaths": [
+            "deepSections.faults-waves-and-a-waking-volcano"
+          ],
+          "sourceIds": [
+            "sitka-ak-src-gnis-or-census",
+            "sitka-ak-src-daymet-v4r1",
+            "sitka-ak-src-lived-0",
+            "sitka-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
         }
       ],
       "unresolved": []
@@ -141063,8 +142687,8 @@
     },
     {
       "placeId": "valdez-ak",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-11",
+      "status": "needs-review",
       "sources": [
         {
           "id": "valdez-ak-src-daymet-v4r1",
@@ -141072,7 +142696,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=61.1308 lon=-146.3483 placeId=valdez-ak",
@@ -141085,7 +142709,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for valdez-ak",
@@ -141097,7 +142721,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Valdez (Prince William Sound) · Alaska · 61.1308,-146.3483",
           "geography": "municipality"
         },
@@ -141107,7 +142731,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "SSURGO context near 61.1308,-146.3483",
           "geography": "point"
         },
@@ -141117,36 +142741,296 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Alaska National Risk Index context for valdez-ak",
           "geography": "county"
         },
         {
           "id": "valdez-ak-src-cite-0",
-          "title": "NOAA — Valdez WSO",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Valdez WSO station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "geography": "region"
         },
         {
           "id": "valdez-ak-src-cite-1",
-          "title": "Thompson Pass snowfall records (NWS Anchorage)",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Valdez WSO (USW00026442), annual and seasonal normals",
           "publisher": "NOAA",
-          "url": "https://www.weather.gov/afc/",
+          "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026442.csv",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "Annual snowfall 325.3 in (about 826 cm); December–February 200.5 in (about 509 cm); precipitation 67.90 in (about 1,725 mm); snow depth of at least 1 in (about 2.5 cm) on 177.7 days. Station at an elevation of 29 m.",
           "geography": "region"
         },
         {
-          "id": "valdez-ak-src-lived-0",
-          "title": "Niche — Valdez AK",
-          "publisher": "Lived indicator source",
-          "url": "https://www.niche.com/places-to-live/valdez-valdez-cordova-ak/",
+          "id": "valdez-ak-src-cite-2",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Valdez WSO (USW00026442), day counts",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026442.csv#day-counts",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "locator": "Precipitation of at least 0.01 in on 198.0 days; snowfall of at least 0.1 in on 84.4 days and at least 1.0 in (about 2.5 cm) on 56.2 days.",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-3",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Valdez WSO (USW00026442), monthly snowfall",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00026442.csv",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Monthly snowfall (MLY-SNOW-NORMAL) in inches, January first: 66.6, 63.4, 45.8, 22.3, 3.4, 0, 0, 0, 0.7, 9.1, 43.5, 70.5 (about 169, 161, 116, 57, 9, 0, 0, 0, 2, 23, 110 and 179 cm); place.climate.snowCm uses these.",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-4",
+          "title": "NWS Alaska–Pacific River Forecast Center — Kiugmek newsletter, spring 2007",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/aprfc/newsletter/spring07.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Valdez Weather Service Office storm total of 8.17 in (about 208 mm) from 8 to 12 October 2006 and a record 24-hour total of 4.8 in (about 122 mm) on 9 October.",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-5",
+          "title": "USGS — Effects of the earthquake of March 27, 1964, at Valdez, Alaska (Professional Paper 542-C)",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/effects-earthquake-march-27-1964-valdez-alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-6",
+          "title": "USGS — Source and progression of a submarine landslide and tsunami: the 1964 Great Alaska earthquake at Valdez",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/source-and-progression-a-submarine-landslide-and-tsunami-1964-great-alaska-earthquake",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-7",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Alaska",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read from the map image: the head of Port Valdez is shaded mostly 6b with patches of 6a.",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-8",
+          "title": "US EPA — What Climate Change Means for Alaska (EPA 430-F-16-004, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-9",
+          "title": "Wikipedia — Valdez, Alaska (history, geography, census, NOAA climate table)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-10",
+          "title": "Wikipedia — 1964 Alaska earthquake",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/1964_Alaska_earthquake",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-11",
+          "title": "Wikipedia — Exxon Valdez oil spill",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Exxon_Valdez_oil_spill",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-12",
+          "title": "Wikipedia — Thompson Pass",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Thompson_Pass",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-13",
+          "title": "Wikipedia — Keystone Canyon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Keystone_Canyon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-14",
+          "title": "Wikipedia — Worthington Glacier",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Worthington_Glacier",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-15",
+          "title": "Wikipedia — Columbia Glacier (Alaska)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Columbia_Glacier_(Alaska)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-16",
+          "title": "Wikipedia — Chugach people",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chugach_people",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-17",
+          "title": "Wikipedia — Tatitlek, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tatitlek,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-18",
+          "title": "Wikipedia — Cordova, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cordova,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-19",
+          "title": "Wikipedia — Glennallen, Alaska (NOAA 1991–2020 climate table)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Glennallen,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-20",
+          "title": "Wikipedia — Whittier, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Whittier,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-21",
+          "title": "UAF Cooperative Extension — Managing Alaska Soils (read as a search result)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uaf.edu/ces/publications/database/gardening/managing-alaska-soils.php",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "locator": "Most Alaska soils run about pH 5–6.5.",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-22",
+          "title": "UAF Cooperative Extension — Recommended Variety List for Southcentral Alaska (read as a search result)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uaf.edu/ces/publications/database/gardening/recommended-variety-southcentral.php",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-23",
+          "title": "UAF Cooperative Extension — Growing Potatoes in the Alaska Garden (read as a search result)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uaf.edu/ces/publications/database/food/growing-potatoes.php",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-24",
+          "title": "Alaska Grown directory — Corbin Creek Farm, Valdez (read as a search result)",
+          "publisher": "OTHER",
+          "url": "https://dnr.alaska.gov/ag/alaskagrown/profile/1137/corbin-creek-farm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-25",
+          "title": "Liu, Olsson and Volz (2008), SAR Observation and Modeling of Gap Winds in the Prince William Sound of Alaska, Sensors (read as a search result)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3705478/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "locator": "A northeasterly gap wind of about 25 m/s (about 90 km/h) in Valdez Arm.",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-26",
+          "title": "NOAA Mariners Weather Log, April 2004 (read as a search result)",
+          "publisher": "NOAA",
+          "url": "https://vos.noaa.gov/MWL/april_04/weather.shtml",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Gale and heavy freezing spray warnings as daily headlines in the Port of Valdez marine forecast.",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-27",
+          "title": "Wikimedia Commons — View of the Worthington Glacier from the Richardson Highway outside of Valdez, Alaska.jpg (CC BY 4.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:View_of_the_Worthington_Glacier_from_the_Richardson_Highway_outside_of_Valdez,_Alaska.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-28",
+          "title": "Tanana Chiefs Conference — Growing Raspberries in Alaska (read as a search result)",
+          "publisher": "OTHER",
+          "url": "https://www.tananachiefs.org/growing-raspberries-in-alaska/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-29",
+          "title": "UAF Geophysical Institute — Alaska Science Forum: When Valdez moved: the Good Friday earthquake (read as a search result)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.gi.alaska.edu/alaska-science-forum/when-valdez-moved-good-friday-earthquake",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valdez-ak-src-cite-30",
+          "title": "Alyeska Pipeline Service Co. — 2006: An oral history of the great flood (read as a search result)",
+          "publisher": "OTHER",
+          "url": "https://www.alyeska-pipe.com/?p=3385",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -141165,7 +143049,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -141180,7 +143064,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -141199,7 +143083,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -141212,7 +143096,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -141228,7 +143112,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "valdez-ak-claim-risks",
@@ -141248,7 +143132,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "valdez-ak-claim-lived",
@@ -141258,12 +143142,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "valdez-ak-src-gnis-or-census",
-            "valdez-ak-src-lived-0"
+            "valdez-ak-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -141281,7 +143164,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -141291,12 +143174,11 @@
           ],
           "sourceIds": [
             "valdez-ak-src-gnis-or-census",
-            "valdez-ak-src-daymet-v4r1",
-            "valdez-ak-src-lived-0"
+            "valdez-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -141306,12 +143188,11 @@
           ],
           "sourceIds": [
             "valdez-ak-src-gnis-or-census",
-            "valdez-ak-src-daymet-v4r1",
-            "valdez-ak-src-lived-0"
+            "valdez-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -141321,12 +143202,11 @@
           ],
           "sourceIds": [
             "valdez-ak-src-gnis-or-census",
-            "valdez-ak-src-daymet-v4r1",
-            "valdez-ak-src-lived-0"
+            "valdez-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -141336,12 +143216,11 @@
           ],
           "sourceIds": [
             "valdez-ak-src-gnis-or-census",
-            "valdez-ak-src-daymet-v4r1",
-            "valdez-ak-src-lived-0"
+            "valdez-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -141351,12 +143230,11 @@
           ],
           "sourceIds": [
             "valdez-ak-src-gnis-or-census",
-            "valdez-ak-src-daymet-v4r1",
-            "valdez-ak-src-lived-0"
+            "valdez-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -141366,12 +143244,11 @@
           ],
           "sourceIds": [
             "valdez-ak-src-gnis-or-census",
-            "valdez-ak-src-daymet-v4r1",
-            "valdez-ak-src-lived-0"
+            "valdez-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -141381,12 +143258,11 @@
           ],
           "sourceIds": [
             "valdez-ak-src-gnis-or-census",
-            "valdez-ak-src-daymet-v4r1",
-            "valdez-ak-src-lived-0"
+            "valdez-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -141396,12 +143272,11 @@
           ],
           "sourceIds": [
             "valdez-ak-src-gnis-or-census",
-            "valdez-ak-src-daymet-v4r1",
-            "valdez-ak-src-lived-0"
+            "valdez-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -141411,12 +143286,11 @@
           ],
           "sourceIds": [
             "valdez-ak-src-gnis-or-census",
-            "valdez-ak-src-daymet-v4r1",
-            "valdez-ak-src-lived-0"
+            "valdez-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -141426,12 +143300,11 @@
           ],
           "sourceIds": [
             "valdez-ak-src-gnis-or-census",
-            "valdez-ak-src-daymet-v4r1",
-            "valdez-ak-src-lived-0"
+            "valdez-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -141441,12 +143314,11 @@
           ],
           "sourceIds": [
             "valdez-ak-src-gnis-or-census",
-            "valdez-ak-src-daymet-v4r1",
-            "valdez-ak-src-lived-0"
+            "valdez-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -141456,12 +143328,11 @@
           ],
           "sourceIds": [
             "valdez-ak-src-gnis-or-census",
-            "valdez-ak-src-daymet-v4r1",
-            "valdez-ak-src-lived-0"
+            "valdez-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -141471,13 +143342,51 @@
           ],
           "sourceIds": [
             "valdez-ak-src-gnis-or-census",
-            "valdez-ak-src-daymet-v4r1",
-            "valdez-ak-src-lived-0"
+            "valdez-ak-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "valdez-ak-claim-deep-snow-at-sea-level",
+          "fieldPaths": [
+            "deepSections.snow-at-sea-level"
+          ],
+          "sourceIds": [
+            "valdez-ak-src-gnis-or-census",
+            "valdez-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "valdez-ak-claim-deep-from-delta-to-fan",
+          "fieldPaths": [
+            "deepSections.from-delta-to-fan"
+          ],
+          "sourceIds": [
+            "valdez-ak-src-gnis-or-census",
+            "valdez-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "valdez-ak-claim-deep-one-road-out",
+          "fieldPaths": [
+            "deepSections.one-road-out"
+          ],
+          "sourceIds": [
+            "valdez-ak-src-gnis-or-census",
+            "valdez-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
         }
       ],
       "unresolved": []

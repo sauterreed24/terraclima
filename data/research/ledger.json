@@ -1380,18 +1380,12 @@
       "placeId": "charleston-sc",
       "country": "USA",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -1404,16 +1398,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=82"
+      "sourceCount": 33,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=49"
     },
     {
       "placeId": "charlottetown-pei",
@@ -2213,18 +2205,12 @@
       "placeId": "death-valley-ca",
       "country": "USA",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -2237,15 +2223,13 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
-      "claimCount": 23,
+      "sourceCount": 37,
+      "claimCount": 24,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
+      "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=23"
     },
     {
@@ -2758,18 +2742,12 @@
       "placeId": "fairbanks-ak",
       "country": "USA",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -2782,16 +2760,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
+      "sourceCount": 50,
       "claimCount": 25,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=45"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=25"
     },
     {
       "placeId": "fernie-elk-valley-bc",
@@ -4026,18 +4002,12 @@
       "placeId": "joseph-or",
       "country": "USA",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -4050,16 +4020,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=18"
+      "sourceCount": 44,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=62"
     },
     {
       "placeId": "juneau-ak",
@@ -8035,18 +8003,12 @@
       "placeId": "sitka-ak",
       "country": "USA",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8059,16 +8021,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 21,
+      "sourceCount": 51,
+      "claimCount": 24,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=69"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=37"
     },
     {
       "placeId": "south-bend-in",
@@ -9133,18 +9093,12 @@
       "placeId": "valdez-ak",
       "country": "USA",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -9157,16 +9111,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=60"
+      "sourceCount": 36,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=14"
     },
     {
       "placeId": "valentine-ne",

@@ -70,13 +70,13 @@
    ],
    "snowCm": [
     169.2,
-    161.0,
+    161,
     116.3,
     56.6,
     8.6,
-    0.0,
-    0.0,
-    0.0,
+    0,
+    0,
+    0,
     1.8,
     23.1,
     110.5,
@@ -349,13 +349,13 @@
    {
     "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Valdez WSO (USW00026442), annual and seasonal normals",
     "kind": "noaa",
-    "note": "Annual snowfall 325.3 in (about 826 cm); December–February 200.5 in (about 509 cm); precipitation 67.90 in (about 1,725 mm); snow depth of at least 1 in (about 2.5 cm) on 177.7 days. Station at an elevation of 29 m.",
+    "note": "Annual snowfall about 826 cm; December–February about 509 cm; precipitation about 1,725 mm; snow depth of at least 2.5 cm on 177.7 days. Station at an elevation of 29 m.",
     "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026442.csv"
    },
    {
     "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Valdez WSO (USW00026442), day counts",
     "kind": "noaa",
-    "note": "Precipitation of at least 0.01 in on 198.0 days; snowfall of at least 0.1 in on 84.4 days and at least 1.0 in (about 2.5 cm) on 56.2 days.",
+    "note": "Precipitation of at least 0.25 mm on 198.0 days; snowfall of at least 0.25 cm on 84.4 days and at least 2.5 cm on 56.2 days.",
     "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026442.csv#day-counts"
    },
    {
@@ -367,7 +367,7 @@
    {
     "label": "NWS Alaska–Pacific River Forecast Center — Kiugmek newsletter, spring 2007",
     "kind": "noaa",
-    "note": "Valdez Weather Service Office storm total of 8.17 in (about 208 mm) from 8 to 12 October 2006 and a record 24-hour total of 4.8 in (about 122 mm) on 9 October.",
+    "note": "Valdez Weather Service Office storm total of about 208 mm from 8 to 12 October 2006 and a record 24-hour total of about 122 mm on 9 October.",
     "url": "https://www.weather.gov/media/aprfc/newsletter/spring07.pdf"
    },
    {
