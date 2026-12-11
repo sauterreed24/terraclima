@@ -4,6 +4,14 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### The older places, upgraded: ninth six (Marquette, Houghton, Viroqua, Asheville, Boone, Key West)
+
+- **Six more places brought up to the flagship standard:** **Marquette**, **Houghton**, **Viroqua**, **Asheville**, **Boone** and **Key West**. Each was rewritten from opened sources and checked claim by claim by a second, independent pass (524 statements; 145 corrected, 14 removed), with all 34 stated distances and directions recomputed from coordinates. 109 of the 275 places are now at this depth.
+- **Corrections that matter for a move:**
+  - **Marquette’s snow:** the old text claimed “close to 4 m a year in the city”. The city station’s 1991–2020 normal is about 2.6 m. About twice that falls at the Weather Service office in the hills about 12 km west, and the profile now gives both.
+  - **Marquette’s elevation and zone:** elevation is now the published 203 m, and the garden zone is 5b, with warmer 6a patches right on the shore.
+- **Checked a third time:** a separate pass re-verified 36 randomly chosen statements and found 2 wrong, both the same mistake in Marquette. Its freeze dates and cold-day counts came from the older 1981–2010 station normals but were presented as current. They now use 1991–2020: last spring freeze around 8 May, first autumn freeze around 21 October, and about 10 nights a year at or below −18 °C. Two looser phrasings were also fixed. The writing rules now require every station figure to name its period.
+
 ### The older places, upgraded: eighth six (Bozeman, Logan, Moab, Canaan Valley, Redfield, Syracuse)
 
 - **Six more places brought up to the flagship standard:** **Bozeman**, **Logan**, **Moab**, **Canaan Valley**, **Redfield** on the Tug Hill and **Syracuse**. Each was rewritten from opened sources and checked claim by claim by a second, independent pass (447 statements; 144 corrected, 10 removed), with all 30 stated distances and directions recomputed from coordinates. 103 of the 275 places are now at this depth.
