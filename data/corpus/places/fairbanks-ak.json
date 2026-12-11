@@ -151,7 +151,7 @@
    "wildfire": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "The 2004 Alaska fire season burned more than 27,000 km² statewide, the most on record, and record lightning started many of the first fires near Fairbanks; EPA reports wildfires becoming more common as Alaska warms."
+    "note": "The 2004 Alaska fire season burned about 27,000 km² statewide, the most on record, and record lightning started many of the first fires near Fairbanks; EPA reports wildfires becoming more common as Alaska warms."
    },
    "flood": {
     "level": "moderate",
@@ -176,7 +176,7 @@
    "smoke": {
     "level": "high",
     "trend": "worsening",
-    "note": "In 2004 fine-particle levels in Fairbanks stood far above the hazardous threshold for more than 15 days, and in 2024, for the third summer running, the airport logged more than 100 hours of smoke that cut visibility to about 10 km or less; in winter, woodsmoke trapped under inversions has kept the area in EPA’s fine-particle nonattainment area since 2009."
+    "note": "In 2004 fine-particle levels in Fairbanks stood far above the hazardous threshold for more than 15 days; in winter, woodsmoke trapped under inversions has kept the area in EPA’s fine-particle nonattainment area since 2009."
    },
    "storm": {
     "level": "low",
@@ -617,7 +617,7 @@
     {
      "variable": "Wildfire and summer smoke",
      "direction": "up",
-     "note": "EPA notes wildfires becoming more common in Alaska; 2024 was the third summer in a row with more than 100 hours of visibility-cutting smoke at the Fairbanks airport."
+     "note": "EPA notes wildfires becoming more common in Alaska."
     }
    ],
    "resilienceNote": "In the editor’s reading, the valley’s winter cold depends on long nights and calm air more than on a particular average temperature, so the defining inversions will outlast much of the warming; what changes faster is the ground underfoot and the length of the smoke season."
@@ -652,7 +652,7 @@
     "title": "Permafrost, fire and a warming valley",
     "paragraphs": [
      "Permafrost lies under most north-facing slopes and valley bottoms around Fairbanks, though not under hilltops and south-facing slopes. In 1954 a USGS geologist described thermokarst pits forming where fields had been cleared and cultivated near town. UAF researchers now report subsidence threatening homes, schools, roads and runways, and a 2024 study estimated that about 21% of the area’s roads sit on ground rich in ice.",
-     "Summer brings the other hazard. The 2004 fire season, Alaska’s largest on record, burned more than 27,000 km² statewide; for more than 15 days fine-particle levels in Fairbanks stood far above the hazardous threshold. The airport’s mean annual temperature rose about 2.2 °C from 1949 to 2018, with winter warming most, and EPA expects permafrost thaw and wildfires to keep increasing across Alaska."
+     "Summer brings the other hazard. The 2004 fire season, Alaska’s largest on record, burned about 27,000 km² statewide; for more than 15 days fine-particle levels in Fairbanks stood far above the hazardous threshold. The airport’s mean annual temperature rose about 2.2 °C from 1949 to 2018, with winter warming most, and EPA expects permafrost thaw and wildfires to keep increasing across Alaska."
     ]
    }
   ]
@@ -929,7 +929,7 @@
    },
    {
     "field": "place.risks.wildfire",
-    "claim": "2004 burned more than 27,000 km², record area; record lightning started fires near Fairbanks",
+    "claim": "2004 burned about 27,000 km², record area; record lightning started fires near Fairbanks",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/2004_Alaska_wildfires",
     "quote": "the 2004 season burned more than 6,600,000 acres (10,300 sq mi; 27,000 km2) … record amounts of lightning",
@@ -1427,6 +1427,11 @@
     "field": "place.deepSections[2]",
     "claim": "long days let leafy crops and flowers grow fast",
     "why": "no source; recast as editor’s reading"
+   },
+   {
+    "field": "profile.risks.smoke / profile.climateChange.keyShifts[2]",
+    "claim": "2024 the third summer running with more than 100 hours of visibility-cutting smoke at the airport",
+    "why": "third pass (round 28): the only source was a search result and no reachable page confirms it; removed"
    }
   ]
  }

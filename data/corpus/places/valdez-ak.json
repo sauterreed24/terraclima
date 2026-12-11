@@ -152,7 +152,7 @@
    "flood": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "From 8 to 12 October 2006 the Valdez Weather Service Office measured about 208 mm of rain, including a record 122 mm in 24 hours, and the Richardson Highway was badly damaged; in January 2014 an avalanche dammed the Lowe River into a lake about 800 m long."
+    "note": "From 8 to 12 October 2006 the Valdez Weather Service Office measured about 208 mm of rain, including the station’s record 24-hour total on 9 October, and the Richardson Highway was badly damaged; in January 2014 an avalanche dammed the Lowe River into a lake about 800 m long."
    },
    "drought": {
     "level": "very-low",
@@ -367,7 +367,7 @@
    {
     "label": "NWS Alaska–Pacific River Forecast Center — Kiugmek newsletter, spring 2007",
     "kind": "noaa",
-    "note": "Valdez Weather Service Office storm total of about 208 mm from 8 to 12 October 2006 and a record 24-hour total of about 122 mm on 9 October.",
+    "note": "Valdez Weather Service Office storm total of about 208 mm from 8 to 12 October 2006 and a record 24-hour total on 9 October.",
     "url": "https://www.weather.gov/media/aprfc/newsletter/spring07.pdf"
    },
    {
@@ -557,7 +557,7 @@
     "title": "One road through the canyon",
     "paragraphs": [
      "The Richardson Highway began in 1899 as a U.S. Army pack trail from Valdez to Eagle, was built through to Fairbanks by 1910, and ran only in summer until 1950. It climbs the Lowe River through Keystone Canyon, a slate gorge about 4.8 km long, then crosses Thompson Pass, where the state keeps a road station to hold the highway open all year.",
-     "Weather tests that link often. From 8 to 12 October 2006 the Valdez Weather Service Office measured about 208 mm of rain, including a record 122 mm in 24 hours, and the highway was badly damaged. On 24 January 2014 an avalanche near Keystone Canyon closed it; the next day state crews triggered another slide, and the avalanche debris dammed the Lowe River into a lake about 800 m long.",
+     "Weather tests that link often. From 8 to 12 October 2006 the Valdez Weather Service Office measured about 208 mm of rain, including the station’s record 24-hour total on 9 October, and the highway was badly damaged. On 24 January 2014 an avalanche near Keystone Canyon closed it; the next day state crews triggered another slide, and the avalanche debris dammed the Lowe River into a lake about 800 m long.",
      "The sea is the other way out. Valdez is a port of call on the Alaska Marine Highway ferry system, and Wikipedia calls it the northernmost port in North America that is free of ice all year. That is why the pipeline ends here and why loaded tankers leave Port Valdez with escort vessels through Prince William Sound."
     ]
    }
@@ -1282,6 +1282,11 @@
     "field": "place.summaryImmersive",
     "claim": "the ice-free port drew gold-rush stampeders in 1898",
     "why": "Wikipedia attributes the 1898 rush to a promoted glacier trail, not to the ice-free port (rewritten)."
+   },
+   {
+    "field": "profile.deepSections[2] / profile.risks",
+    "claim": "record 122 mm in 24 hours on 9 October 2006",
+    "why": "third pass (round 28): news reports of the NWS figure give about 117 mm and no reachable page gives 122 mm; the record is kept without a number"
    }
   ]
  }

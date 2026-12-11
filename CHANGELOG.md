@@ -4,6 +4,10 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### The older places, upgraded: tenth six (Charleston, Joseph, Fairbanks, Sitka, Valdez, Death Valley)
+
+- **Six more places brought to full depth:** Charleston, Joseph (Oregon), Fairbanks, Sitka, Valdez and Death Valley now have the same depth as the best places in the atlas: what makes each one’s climate different, risks with their sources, history, things to do and nearby contrasts. Every statement was checked against a source by a separate checker (125 corrected, 11 removed), and a third check of 36 random statements found none wrong. Death Valley’s famous 56.7 °C reading is now described as the record the World Meteorological Organization recognises, with the doubts about it noted; Valdez and Fairbanks show their stations’ official snowfall by month; Sitka shows both the station’s and the grid’s rainfall, which differ by about a third.
+
 ### The older places, upgraded: ninth six (Marquette, Houghton, Viroqua, Asheville, Boone, Key West)
 
 - **Six more places brought up to the flagship standard:** **Marquette**, **Houghton**, **Viroqua**, **Asheville**, **Boone** and **Key West**. Each was rewritten from opened sources and checked claim by claim by a second, independent pass (524 statements; 145 corrected, 14 removed), with all 34 stated distances and directions recomputed from coordinates. 109 of the 275 places are now at this depth.

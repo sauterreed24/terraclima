@@ -1,0 +1,336 @@
+{
+ "results": [
+  {
+   "place": "charleston-sc",
+   "field": "place.whyDistinct",
+   "claim": "Sea breeze: cooler ocean air moves inland; boundary can lift warm moist air into thunderstorms; cooler, clearing, breezy after it",
+   "verdict": "correct",
+   "evidence": "NWS Charleston 'Local Forecast Challenges' page: the sea breeze is driven by land–sea temperature (pressure) differences; its boundary can trigger showers and thunderstorms; cooler temperatures, clearing skies and breezy conditions typically follow. NOAA 1991–2020 normals also confirm the rest of the paragraph: Charleston City (USW00013782) Jan TMIN 43.6 °F = 6.4 °C and 6.2 nights ≤32 °F; Charleston Intl AP (USW00013880) Jan TMIN 38.9 °F = 3.8 °C, 22.4 such nights; July TMAX 91.3 °F (32.9 °C) vs 87.5 °F (30.8 °C), a 2.1 °C gap. Airport station is 17.0 km NW (323°) of the place coordinates.",
+   "sourceUrl": "https://www.weather.gov/chs/science",
+   "fix": ""
+  },
+  {
+   "place": "charleston-sc",
+   "field": "place.climate.hardinessZone",
+   "claim": "Charleston in zone 9a (second source)",
+   "verdict": "correct",
+   "evidence": "The text gives 9a. 6amcity's write-up of the 2023 USDA Plant Hardiness Zone Map lists 'Charleston, SC Plant Hardiness Zone: 9a (20º to 25º F)', and a ZIP-based plant guide puts 29401 (downtown) in 9a. The only sources giving 8b were low-quality auto-generated pages.",
+   "sourceUrl": "https://6amcity.com/plant-hardiness-zone-map",
+   "fix": ""
+  },
+  {
+   "place": "charleston-sc",
+   "field": "profile.deepSections",
+   "claim": "Sea breeze listed first among local forecast challenges",
+   "verdict": "correct",
+   "evidence": "The NWS Charleston science page lists its Local Forecast Challenges in this order: Sea Breeze, Thunderstorms, Fog, Rip Currents, Tropical Cyclones, Waterspouts. The description of the sea breeze matches the page (boundary lifts warm moist air into showers and storms; cooler temperatures, clearing skies and breezy conditions follow). The station figures in the second paragraph match the NOAA 1991–2020 normals: 1,124 mm a year downtown and 1,334 mm at the airport.",
+   "sourceUrl": "https://www.weather.gov/chs/science",
+   "fix": ""
+  },
+  {
+   "place": "charleston-sc",
+   "field": "history.deep",
+   "claim": "1886: 9:50 p.m., Mw 6.9–7.3, 60 deaths, 2,000 buildings, brick 81%, sand boils, earthquake bolts, 500–600 years; epicentre 32.9 N 80.0 W",
+   "verdict": "correct",
+   "evidence": "Wikipedia, 1886 Charleston earthquake: about 9:50 p.m. on 31 August 1886; Mw 6.9–7.3; epicentre 32.9°N 80.0°W; 60 deaths; about 2,000 buildings damaged; 81% of building damage was to brick buildings; 14% of wood-frame buildings on made ground were damaged against 0.5% on solid ground; sand boils were common; earthquake bolts were added to masonry buildings; large quakes recur every 500–600 years. The published epicentre is 15.2 km NNW (335°) of the place coordinates.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/1886_Charleston_earthquake",
+   "fix": ""
+  },
+  {
+   "place": "charleston-sc",
+   "field": "place.settlementsWithinZone",
+   "claim": "Sullivan’s Island 1,891 (2020); 1776 battle",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Sullivan's Island: 1,891 residents at the 2020 census. On 28 June 1776 Moultrie's palmetto-log fort held off the British fleet, and the fort was later named Fort Moultrie. Hugo came ashore near Sullivan's Island in 1989. Its published coordinates (32.768 N, 79.836 W) are 9.0 km E (100°) of the place coordinates.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sullivan%27s_Island,_South_Carolina",
+   "fix": ""
+  },
+  {
+   "place": "charleston-sc",
+   "field": "place.thingsToDo",
+   "claim": "Spoleto Festival USA founded 1977 by Menotti; 17 days; over 100 performances; Piccolo Spoleto",
+   "verdict": "correct",
+   "evidence": "Wikipedia: founded in 1977 by Gian Carlo Menotti; runs 17 days; Piccolo Spoleto is the city-run companion festival over the same 17 days. Performance counts vary by season, from more than 150 in earlier years to more than 100 in 2024 (festival's 2024 season review) and more than 110 in 2026 (22 May–7 June, 17 days), so 'more than 100' holds.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Spoleto_Festival_USA",
+   "fix": ""
+  },
+  {
+   "place": "joseph-or",
+   "field": "place.settlementsWithinZone[0]",
+   "claim": "Population 1,154 (2020); median age 55.9; 34.6% 65 or older",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Joseph, Oregon (2020 census): population 1,154; median age 55.9; 34.6% aged 65 or older ('about a third' is fair). Named for Chief Joseph in 1880 and platted in 1883.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Joseph,_Oregon",
+   "fix": ""
+  },
+  {
+   "place": "joseph-or",
+   "field": "place.risks.flood",
+   "claim": "Dam 1918, raised 1929 to 11 m; Associated Ditch Companies; 1996 deficiencies; 2006 money; coho and sockeye",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Wallowa Lake: the dam was built in 1918 for irrigation and raised in 1929 to a 35 ft (11 m) concrete gravity dam. In 1996 the Bureau of Reclamation and Oregon Water Resources Department found safety deficiencies in the ageing 'high hazard' structure, and in 2006 state and federal money was appropriated for rehabilitation. (The 37 mm figure is a grid value and was not judged.)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Wallowa_Lake",
+   "fix": ""
+  },
+  {
+   "place": "joseph-or",
+   "field": "place.growability.orchard",
+   "claim": "OSU: apple most reliable; peach, apricot, sweet cherry may not bear consistently; high spot with good air flow",
+   "verdict": "correct",
+   "evidence": "OSU Extension EC 1622 (Central Oregon fruit trees), as reported in search extracts: 'The apple tree is the most reliable fruiting tree in Central Oregon'; peach, apricot, sweet cherry, hardy kiwi and some nuts 'may not bear consistently'; growers should select cold-hardy, short-season varieties and choose 'a slightly higher spot in the landscape that allows good air flow to reduce frost damage'. The OSU host itself was not reachable from this session.",
+   "sourceUrl": "https://extension.oregonstate.edu/catalog/ec-1622-selecting-fruit-tree-varieties-central-oregon-landscaping-home-orchards",
+   "fix": ""
+  },
+  {
+   "place": "joseph-or",
+   "field": "place.risks.wildfire",
+   "claim": "Level 3 for Imnaha; OR 350 closed milepost 6 to 29, local traffic allowed",
+   "verdict": "correct",
+   "evidence": "InciWeb updates (via search extracts): on 8 Sept 2022 a Level 3 'Go Now' evacuation covered the town of Imnaha, and OR Highway 350 was closed from milepost 6 to 29 with local traffic allowed. The 30 Sept 2022 update gave 161,591 acres (= 65,394 ha). EPA's 2016 Oregon fact sheet says climate change is likely to more than double the area burned in the Northwest in a typical year by the end of the century.",
+   "sourceUrl": "https://inciweb.wildfire.gov/orwwf-double-creek-fire",
+   "fix": ""
+  },
+  {
+   "place": "joseph-or",
+   "field": "history.deep[0]",
+   "claim": "5.1-acre NHL cemetery; marker “Died 1870”; BIA trust; managed under the tribes’ direction; 1926 reburial with 2,500 people",
+   "verdict": "correct",
+   "evidence": "NPS Old Chief Joseph Gravesite pages: first buried further down the valley and the grave was desecrated; after the nimíipuu left in 1877, community leaders lobbied for reburial; in 1926, 2,500 people lined up to see the remains interred. The marker reads 'To the Memory of Old Chief Joseph, Died 1870' while NPS gives 1871 as the year of death. The site is held in trust by the BIA for the Umatilla and Nez Perce Tribes.",
+   "sourceUrl": "https://www.nps.gov/places/old-chief-joseph-gravesite.htm",
+   "fix": ""
+  },
+  {
+   "place": "joseph-or",
+   "field": "profile.deepSections[0]",
+   "claim": "Textbook moraine-dammed lake; eight or nine glaciers; Wallowa Glacier 17,000 years ago",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Wallowa Lake: 'used in geology textbooks as an example of a lake dammed by moraines'; moraines rise more than 900 ft (270 m) above the lake; surface at 4,372 ft (1,333 m); 'eight or nine glaciers'; the last advanced about 17,000 years ago; 3.5 mi (5.6 km) long and 299 ft (91 m) deep. The dam (1918, raised in 1929 to an 11 m concrete gravity dam) generates no power and is owned by the non-profit Associated Ditch Companies. The 1996 deficiencies, 2006 funding and possible coho/sockeye passage also match.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Wallowa_Lake",
+   "fix": ""
+  },
+  {
+   "place": "fairbanks-ak",
+   "field": "place.risks.landslide",
+   "claim": "Subsidence threatens homes, schools, roads and runways; few annual measurements near Fairbanks",
+   "verdict": "correct",
+   "evidence": "UAF news ('Thawing permafrost causes ground to sink in cold regions'): thaw subsidence threatens infrastructure such as homes, schools, roads and runways. EGU24-20267 abstract (Farquharson et al., 2024): high ground ice underlies about 21% of roads in the Fairbanks North Star Borough.",
+   "sourceUrl": "https://www.uaf.edu/news/thawing-permafrost-causes-ground-to-sink-in-cold-regions.php",
+   "fix": ""
+  },
+  {
+   "place": "fairbanks-ak",
+   "field": "place.climateChange",
+   "claim": "Airport mean annual temperature up 2.2 °C 1949–2018, winter 4.5 °C; step around 1976 tied to PDO",
+   "verdict": "correct",
+   "evidence": "Path note: there is no place.climateChange; the matching text is at profile.climateChange. Wikipedia (Fairbanks, citing the Alaska Climate Research Center, a first-order station series): from 1949 to 2018 mean annual temperature rose 3.9 °F (2.2 °C), winter rose 8.1 °F (4.5 °C), and the rise from 1976 to 2018 was only 0.7 °F, a step change tied to the 1976 PDO phase shift. EPA's 2016 Alaska fact sheet gives about 3 °F (1.7 °C) over 60 years and 6 °F (3.3 °C) in winter. Not checked: the '2024 third summer in a row with >100 smoke hours' clause.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska",
+   "fix": ""
+  },
+  {
+   "place": "fairbanks-ak",
+   "field": "place.thingsToDo",
+   "claim": "Aurora seen more than 200 days a year, not in summer",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Fairbanks: the northern lights are 'visible on average more than 200 days per year in the vicinity of Fairbanks'. That the bright summer sky prevents viewing is standard. The entry contains no fees, hours or dates.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska",
+   "fix": ""
+  },
+  {
+   "place": "fairbanks-ak",
+   "field": "place.risks.wildfire",
+   "claim": "2004 burned more than 27,000 km², record area; record lightning started fires near Fairbanks",
+   "verdict": "framing",
+   "evidence": "Wikipedia, 2004 Alaska fire season: 6,600,000 acres (27,000 km²), the worst season on record by area, and record amounts of lightning ignited many of the first fires near Fairbanks. NOAA gives 'over 6.6 million acres' (about 26,700 km²); UAF figures range from 6.2 to 6.72 million acres (25,100–27,200 km²). The commonly cited total is just under 27,000 km², so 'more than 27,000 km²' slightly overstates it.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/2004_Alaska_fire_season",
+   "fix": "The 2004 Alaska fire season burned about 27,000 km² statewide, the most on record, and record lightning started many of the first fires near Fairbanks; EPA reports wildfires becoming more common as Alaska warms."
+  },
+  {
+   "place": "fairbanks-ak",
+   "field": "history.history",
+   "claim": "About 11 km above the mouth",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Fairbanks: Barnette's party was put ashore on the Chena River '7 miles (11 km) upstream from its confluence with the Tanana River' after the Lavelle Young ran aground.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska",
+   "fix": ""
+  },
+  {
+   "place": "fairbanks-ak",
+   "field": "history.history",
+   "claim": "Chena River is Ch’eno in Lower Tanana",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Chena River: Lower Tanana (taa) name Ch'eno', 'river of something (game)'. UAF's Wikipedia article confirms Troth Yeddha' as the Athabascan name of the ridge where the university stands. Fairbanks 2020 census: 32,515, second most populous city in Alaska, median age 28.3.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Chena_River",
+   "fix": ""
+  },
+  {
+   "place": "sitka-ak",
+   "field": "history.history[1]",
+   "claim": "Informal capital 1808; seat of government until 1906; seaplane base 1937; pulp mill 1959–1993, ~450, first Japanese investment",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Sitka: informal capital of Russian America in 1808; seat of government moved to Juneau in 1906; in 1937 the Navy built the first seaplane base in Alaska on Japonski Island; the Alaska Pulp Corporation, 'the first Japanese investment in the United States after WWII', began in 1959 on Tongass timber and employed around 450 at its peak before closing in 1993.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sitka,_Alaska",
+   "fix": ""
+  },
+  {
+   "place": "sitka-ak",
+   "field": "history.deep[3]",
+   "claim": "Shore boat ~1,000 passengers a day until O’Connell Bridge 1972, first vehicular cable-stayed bridge in US; walking distance",
+   "verdict": "correct",
+   "evidence": "Wikipedia, John O'Connell Bridge (citing Daily Sitka Sentinel and HAER): about 1,000 shore-boat passengers a day before the bridge; completed in 1971 and opened in 1972; 'the United States' first vehicular cable-stayed' bridge. Wikipedia, Sitka: 'Almost everything is within walking distance of the downtown area'; Japonski Island holds the airport, UAS campus, Mt. Edgecumbe High School and the SEARHC hospital.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/John_O%27Connell_Bridge",
+   "fix": ""
+  },
+  {
+   "place": "sitka-ak",
+   "field": "place.summaryImmersive",
+   "claim": "Largest harbour system in Alaska; 23 km of road end to end",
+   "verdict": "correct",
+   "evidence": "The City and Borough of Sitka's 'About Sitka' page says the town 'boasts the largest harbor system in the State of Alaska' (a local business page cites 2,059 registered vessels in 2016). Wikipedia: 'only 14 miles [22.5 km] of road from one end of the island to another'. Station figures match NOAA 1991–2020 normals: Sitka Airport USW00025333, 84.47 in = 2,146 mm and 235.1 days ≥0.01 in. Edgecumbe is 25.8 km W of the place coordinates, and the 2015 landslide killed three. The superlative is the city's own claim.",
+   "sourceUrl": "https://www.cityofsitka.com/about-sitka",
+   "fix": ""
+  },
+  {
+   "place": "sitka-ak",
+   "field": "profile.deepSections[0]",
+   "claim": "Airport 1991–2020: 84.47 in (2,146 mm), 235.1 days ≥0.01 in, 163.0 days ≥0.10 in, station at 4.3 m",
+   "verdict": "correct",
+   "evidence": "NOAA 1991–2020 normals for SITKA AIRPORT (USW00025333, elev 4.3 m): annual precipitation 84.47 in = 2,146 mm; 235.1 days ≥0.01 in; 163.0 days ≥0.10 in; June 2.92 in (74 mm), Sept 11.69 in (297 mm), Oct 11.78 in (299 mm), Nov 9.91 in (252 mm); Dec–Mar TMIN 32.1–33.4 °F (just above 0 °C). The station is 2.2 km WSW (255°) of the place coordinates. Wikipedia climate box (1991–2020): mean annual minimum 13.3 °F (−10.4 °C); record low −1 °F (−18.3 °C) on 16–17 Feb 1948.",
+   "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00025333.csv",
+   "fix": ""
+  },
+  {
+   "place": "sitka-ak",
+   "field": "profile.deepSections[2]",
+   "claim": "Edgecumbe 16 km from Queen Charlotte Fault; ~800 years dormant; April 2022 swarm; 17 km area uplift 27 cm since Aug 2018; magma 5 km; eruption likely preceded by signals",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Mount Edgecumbe: dormant 'for over 800 years'; about 16 km east of the Queen Charlotte Fault. AVO statement of 22 April 2022 (quoted in Wikipedia): hundreds of small quakes from 11 April 2022; uplift over an area about 17 km across, east of the volcano, began in August 2018, total about 27 cm, consistent with magma at about 5 km; 'very likely' an eruption would be preceded by further signals. Other figures check out: the 2018 M7.9 was at 00:31 AKST on 23 Jan, with a 0.4 ft (12 cm) wave at Sitka (NTWC via KCAW); evacuation centres opened at Sitka High and Keet Gooshi Heen. DGGS RI 2013-3 maps show 3–6 ft (0.9–1.8 m) downtown and up to 15 ft (4.6 m) at the park estuary and Eliason Harbor lot (news report). NOAA's 1924–2024 Sitka trend is −2.46 mm/yr. Edgecumbe is 25.8 km W of the place coordinates.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Edgecumbe_(Alaska)",
+   "fix": ""
+  },
+  {
+   "place": "sitka-ak",
+   "field": "history.history[0]",
+   "claim": "Tlingit heritage more than 10,000 years",
+   "verdict": "correct",
+   "evidence": "The Sitka National Historical Park homepage says the modern Tlingit culture can trace its heritage in Sitka back over 10,000 years. The text attributes this to the Park Service. Wikipedia, Sitka: Sheet'ká is a contraction of Shee At'iká, 'People on the Edge of Shee'; Old Sitka 1799; destroyed June 1802.",
+   "sourceUrl": "https://www.nps.gov/sitk/index.htm",
+   "fix": ""
+  },
+  {
+   "place": "valdez-ak",
+   "field": "place.elevationM",
+   "claim": "Town elevation 30 m",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Valdez, Alaska infobox: elevation 30 m (98 ft). The NOAA normals station VALDEZ WSO (USW00026442) is at 29 m, 0.2 km from the place coordinates.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+   "fix": ""
+  },
+  {
+   "place": "valdez-ak",
+   "field": "place.risks.wildfire.note",
+   "claim": "Precipitation on about 198 days a year",
+   "verdict": "correct",
+   "evidence": "NOAA 1991–2020 normals, VALDEZ WSO (USW00026442): 198.0 days a year with ≥0.01 in of precipitation. EPA 2016 Alaska fact sheet: acreage burned each year is likely to double by 2050 and triple by 2100.",
+   "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00026442.csv",
+   "fix": ""
+  },
+  {
+   "place": "valdez-ak",
+   "field": "place.liveSignals.note",
+   "claim": "2014 avalanches blocked the highway for 12 days",
+   "verdict": "correct",
+   "evidence": "ADN (5 Feb 2014): the DOT reopened the Richardson Highway 'after a series of monster avalanches blocked the city's only artery to the state road system for 12 days'; avalanches began 24 Jan near Keystone Canyon and the highway reopened 5 Feb. Wikipedia: 1,758 housing units at the 2020 census, 11.8% vacant, homeowner vacancy rate 1.3%; Valdez is an Alaska Marine Highway port of call. The October 2006 floods closed the highway, with a 65-mile stretch shut.",
+   "sourceUrl": "https://adn.com/alaska-news/article/highway-reopened-valdez-residents-say-damalanche-was-little-bother/2014/02/05",
+   "fix": ""
+  },
+  {
+   "place": "valdez-ak",
+   "field": "place.growability.growsWell",
+   "claim": "Late potatoes do not perform as well as short and mid-season varieties",
+   "verdict": "correct",
+   "evidence": "UAF Cooperative Extension, 'Growing Potatoes in the Alaska Garden' (HGA-00027): 'because of Alaska's short, cool growing season, the late maturing varieties (long season) do not perform as well as the short and mid-season varieties'. The UAF Southcentral variety list says short-season varieties generally perform better.",
+   "sourceUrl": "https://uaf.edu/ces/publications/database/food/growing-potatoes.php",
+   "fix": ""
+  },
+  {
+   "place": "valdez-ak",
+   "field": "history.history",
+   "claim": "Residents stayed three more years; new site four miles (6 km) away; Corps moved 54 houses and buildings; old site burned",
+   "verdict": "correct",
+   "evidence": "The field text says Valdez 'was rebuilt on firmer ground about 6 km away'. Wikipedia: residents stayed three more years while a new site was prepared 'four miles' (6.4 km) away; the Corps of Engineers moved 54 houses and buildings, and the old site was burned. Also confirmed: 32 people died on the dock in 1964; Fidalgo named Puerto Valdés on 15 June 1790; incorporated 1901; Richardson Highway 1910; Bligh Reef about 40 km away (43 km SW of the place coordinates); pipeline finished 1977.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+   "fix": ""
+  },
+  {
+   "place": "valdez-ak",
+   "field": "profile.deepSections",
+   "claim": "1899 Army pack trail Valdez–Eagle widened into the Richardson Highway",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Richardson Highway: in 1899 the Army ordered Captain Abercrombie to build a military road from Valdez via Copper Center to Eagle, and a pack-horse trail through Keystone Canyon was completed that year (the Valdez–Eagle Trail). The road was finished to Fairbanks in 1910 and the southern end was summer-only until 1950. Keystone Canyon is a slate gorge (Wikipedia). Snow normals check out: 325.3 in = 826 cm; Dec 70.5 in (179 cm); Jan 66.6 in (169 cm); 56.2 days ≥1 in of snowfall; 177.7 days with ≥1 in depth. Thompson Pass (816 m) is 33.2 km E of the place coordinates.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Richardson_Highway",
+   "fix": ""
+  },
+  {
+   "place": "death-valley-ca",
+   "field": "place.climate.hardinessZone",
+   "claim": "Death Valley floor zone 9b on the 2023 USDA Southern California map",
+   "verdict": "correct",
+   "evidence": "The text gives 9b. Wikipedia, Death Valley National Park (citing USDA): the zone at Badwater Basin is 9b, with an average annual extreme minimum of 28.0 °F (−2.2 °C). The Death Valley 1991–2020 climate table gives the same 28.0 °F mean annual minimum, inside the 9b band (25–30 °F); PlantMaps also puts Furnace Creek in 9b.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Death_Valley_National_Park",
+   "fix": ""
+  },
+  {
+   "place": "death-valley-ca",
+   "field": "place.whyDistinct",
+   "claim": "Advection from deserts to the south; foehn winds; low elevation compresses air",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Death Valley (Climate): rain shadow of four ranges including the Sierra Nevada and Panamint; heated air trapped by the steep walls and recycled to the floor; advection from warm deserts 'especially to the south and east'; foehn winds; 'The extremely low elevation below sea level compresses the air which heats it further'; the valley is a graben. The Lone Pine comparison is grid/station data and was not judged.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Death_Valley",
+   "fix": ""
+  },
+  {
+   "place": "death-valley-ca",
+   "field": "profile.deepSections",
+   "claim": "1913 reading disputed; 54.4 °C on 16 August 2020 and 9 July 2021 not yet WMO-verified",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Death Valley: 134 °F (56.7 °C) on 10 July 1913 at Greenland Ranch remains the official world record but some meteorologists dispute it (the Libyan 58 °C was invalidated, by WMO in 2012). 130 °F (54.4 °C) on 16 Aug 2020 'has not yet been officially verified by the WMO', and neither has 9 July 2021. NPS 2024 release: summer 24-hour mean 104.5 °F (40.3 °C), a record; July had nine consecutive days ≥125 °F (51.7 °C); peak 129.2 °F (54 °C) on 7 July; two heat-related deaths.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Death_Valley",
+   "fix": ""
+  },
+  {
+   "place": "death-valley-ca",
+   "field": "place.risks.smoke.note",
+   "claim": "Haze worst in late spring and summer; ozone monitored near Furnace Creek",
+   "verdict": "correct",
+   "evidence": "NPS Death Valley Air Quality page: 'the view across the valley is often hazy, especially in the late spring and summer'; pollutants are carried from 'metropolitan areas, industrial areas, and transportation corridors from the west'; 'The park has an air quality monitoring station near Furnace Creek' that measures ozone. NPS Weather and Climate page: 'Dust storms can suddenly blow up with approaching cold fronts.'",
+   "sourceUrl": "https://www.nps.gov/deva/learn/nature/airquality.htm",
+   "fix": ""
+  },
+  {
+   "place": "death-valley-ca",
+   "field": "profile.climateChange.outlook2050",
+   "claim": "No one quite knows the future; precipitation patterns may change",
+   "verdict": "correct",
+   "evidence": "NPS Death Valley Climate Change page: 'No one quite knows what the future will hold for Death Valley's climate. As temperatures rise ... precipitation patterns may change.' EPA 2016 California fact sheet: 'Southern California has warmed about 3°F [1.7 °C] in the last century'.",
+   "sourceUrl": "https://home.nps.gov/deva/learn/nature/climate-change.htm",
+   "fix": ""
+  },
+  {
+   "place": "death-valley-ca",
+   "field": "history.deep",
+   "claim": "18 mules and 2 horses; 10 short tons; 7 ft rear wheels; none broke down; 17 mi a day; ten days one way",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Twenty-mule team: eighteen mules and two horses (the wheelers); wagons designed for 10 short tons (9 t) of ore; rear wheels 7 ft (2.1 m) high; a water tank wagon; 'none ever broke down in transit'. NPS calls it a '165 mile, ten day trip', and the team covered at most or on average about 17 mi (27 km) a day. Wikipedia, Death Valley Days: radio 1930–1945, TV 1952–1970; Reagan hosted 1964–1966, his final acting work, before running for governor.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Twenty-mule_team",
+   "fix": ""
+  }
+ ],
+ "counts": {
+  "correct": 35,
+  "wrong": 0,
+  "framing": 1,
+  "unverifiable": 0,
+  "total": 36
+ },
+ "notes": "Upgrade batch 10 (Charleston, Joseph, Fairbanks, Sitka, Valdez, Death Valley): 36 claims drawn at random (6 per place, seed 28, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block. 35 correct, 0 wrong, 1 framing: Fairbanks' 2004 fire season burned about 27,000 km², not 'more than' (sources give 26,700–27,200 km²); fixed in three places. Outside the sample the agent flagged three items, all acted on: Scotty's Castle reworded from 'still closed' to 'still under flood repair' in December 2026 (an NPS release of 8 October 2026 describes exterior tours); Valdez's 24-hour rain record kept without the 122 mm figure (news reports of the NWS figure give about 117 mm and neither could be confirmed); Fairbanks' '2024 the third summer running with more than 100 smoke hours' removed (search-result only, not confirmed). Every station figure sampled was recomputed from the NCEI 1991–2020 files and matched; every distance and direction matched."
+}
