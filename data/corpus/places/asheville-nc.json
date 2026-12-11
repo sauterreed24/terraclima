@@ -11,22 +11,20 @@
   "lat": 35.5951,
   "lon": -82.5515,
   "elevationM": 650,
-  "reliefContext": "French Broad River basin between the Black Mountains and the Pisgahs.",
-  "biome": "Southern Appalachian mixed forest",
-  "koppen": "Cfa / Cfb margin",
+  "reliefContext": "Asheville lies in the Blue Ridge at the confluence of the French Broad and Swannanoa rivers, at an elevation of 650 m. Mount Mitchell, at an elevation of 2,037 m in the Black Mountains, rises about 32 km northeast of downtown.",
+  "biome": "Appalachian oak forest on the slopes around the basin, with red spruce and Fraser fir forest on the highest surrounding summits such as Mount Mitchell.",
+  "koppen": "Cfa",
   "archetypes": [
-   "mild-winter-foothills",
-   "river-valley-moderation",
-   "thermal-belt"
+   "basin-inversion"
   ],
   "drivers": [
-   "river-moderation",
    "elevation-lapse-rate",
-   "aspect-slope"
+   "cold-air-drainage",
+   "rain-shadow"
   ],
-  "summaryShort": "A mountain-basin city with one of the mildest four-season climates in the East — summers rarely above 30°C.",
-  "summaryImmersive": "Asheville sits at about 650 m in the French Broad River basin, ringed by the Black Mountains and the Pisgah ridges. That height keeps summer afternoons near 28°C while the Piedmont to the east is several degrees hotter, and nights cool to about 16°C. Winters are short and changeable, with afternoons near 10°C and a few light snowfalls that melt quickly in town and linger on the ridges. Rain comes in every month and totals about 1170 mm. Flooding is the main hazard: the French Broad and the Swannanoa run through the low parts of the city, and Hurricane Helene's rain in September 2024 flooded whole riverside districts.",
-  "whyDistinct": "Southern Appalachian basin elevation moderates summer heat while ridge shelter moderates winter cold.",
+  "summaryShort": "A Blue Ridge city where the French Broad and Swannanoa meet, at an elevation of 650 m: summer afternoons average about 28 °C, and Helene’s 2024 floods broke 1916 records.",
+  "summaryImmersive": "Fog often fills the river valleys around sunrise, and warm afternoons follow under wooded ridges. Asheville sits at an elevation of 650 m where the Swannanoa joins the French Broad, high enough that summer afternoons average about 28 °C and nights about 16 °C, cooler than the Piedmont to the east. Winter afternoons hover near 10 °C, and snow lies on the ground on only about 14 days a year, while Mount Mitchell, about 32 km northeast, collects far more. Rain arrives in every month, about 1,170 mm a year, less than on the higher ranges around the basin. The same rivers that shaped the city are its main hazard: in September 2024 Helene’s rain sent the French Broad and Swannanoa above their 1916 records, wrecking much of the River Arts District and leaving the city without drinkable tap water for about seven weeks.",
+  "whyDistinct": "Air cools with height, so a city at an elevation of 650 m runs noticeably cooler in summer than the Piedmont lowlands to the east, and in the grid record days above 35 °C come about once a decade. Southerly winds rise and shed rain on the southeastern side of the mountains and sink on the northwestern side, where the French Broad valley lies, a pattern a National Weather Service study links to drier conditions around Asheville and an archived NOAA booklet calls a rain shadow; the atlas records give about 1,170 mm a year here against about 1,440 mm at Black Mountain and about 2,300 mm at Highlands. On calm, clear nights cold air drains off the slopes and pools in the valleys under an inversion, which is why river fog is common at dawn; no measured contrast between Asheville’s valley floors and its slopes was found for this entry, so how much milder the hillsides stay is inference.",
   "climate": {
    "tempHighC": [
     7.6,
@@ -71,18 +69,18 @@
     88
    ],
    "snowCm": [
-    10,
-    10,
-    8,
+    9.1,
+    4.8,
+    4.8,
+    0.5,
     0,
     0,
     0,
     0,
     0,
     0,
-    0,
-    1,
-    6
+    0.5,
+    6.3
    ],
    "humidity": [
     76,
@@ -114,66 +112,80 @@
    ],
    "annualPrecipMm": 1140,
    "frostFreeDays": 180,
-   "hardinessZone": "7a"
+   "hardinessZone": "7b"
   },
   "soil": {
-   "texture": "Sandy loam over gneiss/schist",
+   "texture": "Acid, loamy upland soils formed in weathered gneiss and other metamorphic rock, with deeper loams on benches and in coves and alluvium along the rivers",
    "drainage": "good",
    "phRange": [
-    5.2,
-    6.4
+    4.5,
+    6.0
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Buncombe County’s soil survey was published in 2009, updating one from 1954. Official series descriptions for mountain soils such as Evard (residuum of high-grade metamorphic rock such as gneiss) and Tate (very deep, well-drained soils on benches, fans and toe slopes in coves) describe soils common in the Blue Ridge, but no published pH range for Asheville was opened, so the 4.5–6.0 range is an editor’s estimate; test before planting."
   },
   "growability": {
    "score": 78,
-   "hardinessZone": "7a",
+   "hardinessZone": "7b",
    "growsWell": [
-    "Apples",
-    "Blueberries",
-    "Heirloom vegetables"
+    "Apples: Henderson County, Buncombe’s neighbour to the south, grows most of North Carolina’s crop",
+    "Highbush blueberries, the type NC State Extension recommends for the mountains, in acid soil",
+    "Plants hardy to zone 7b or colder"
    ],
    "tricky": [
-    "Long hot summers"
-   ]
+    "Rabbiteye blueberries, which Extension does not recommend above an elevation of about 760 m; Asheville sits a little below that line",
+    "Plants rated only for zone 8 or warmer: the coldest night of an average year is near −15 °C",
+    "Tender crops set out before the airport’s average last freeze, around 18 April",
+    "Gardens on river flats, where Helene’s 2024 flood waters spread"
+   ],
+   "orchard": "NC State Extension says Henderson County, Buncombe’s neighbour to the south, grows about 85% of North Carolina’s apples, and credits its elevations for warm days that build sugar in the fruit and cooler nights that help store it. Helene cost the state’s growers some 20–30% of the year’s crop in 2024, and Extension has since worked with them on recovery.",
+   "homeGarden": "The 2023 USDA map puts Asheville in zone 7b; the 2012 map had it in 7a. The grid record gives about 188 frost-free days, and the airport’s average freeze-free season runs from about 18 April to 17 October. Extension advises a soil test before planting, especially for acid-loving blueberries, which need a pH near 4.0–5.5."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "In autumn 2016, during a severe drought, 1,600 firefighters fought 19 wildfires in North Carolina, and poor air quality reached Asheville; in the editor’s reading, the forested ridges around the city carry the same fuels, and Helene’s fallen timber adds to them."
    },
    "flood": {
     "level": "high",
     "trend": "worsening",
-    "note": "2024 Helene catastrophic."
+    "note": "On 27 September 2024 the French Broad at Asheville crested about 0.5 m higher than its July 1916 record and the Swannanoa at Biltmore Village about 2 m higher, destroying part of the River Arts District (NWS)."
    },
    "drought": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Rain falls in every month, about 70–130 mm on average, but the airport record runs from about 580 mm in 1925 to 2,020 mm in 2018, and EPA notes that a warmer climate brings heavier rainstorms in many places but contributes to drought in others."
    },
    "extremeHeat": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The grid record averages a day above 35 °C only about once a decade and two nights a year above 20 °C; the airport averages about nine afternoons a year at 32 °C or more."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −15 °C in the grid record; the airport’s record low is −26.7 °C, on 21 January 1985, and freezing rain often brings significant disruption."
    },
    "smoke": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "During the autumn 2016 wildfires in the southern Appalachians, poor air quality was an issue in Asheville and other parts of western North Carolina."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Helene brought frequent gusts of about 90–110 km/h across the western Carolinas, felling hundreds of trees onto houses and power lines; EPA expects hurricane wind speeds and rainfall rates to rise."
    },
    "landslide": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Helene set off hundreds of debris flows across the North Carolina mountains; one near Fairview in Buncombe County killed 11 people by the NWS count, 13 by a later USGS account. Risk is highest on and below steep slopes."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland, high in the Blue Ridge; tropical storms arrive here as rain and wind rather than surge, which are covered under flood and storm."
    }
   },
   "scores": {
@@ -185,129 +197,1294 @@
    "tradeoff": 44
   },
   "relocationFit": [
-   "creative remotes",
-   "retirees"
+   "four-season climate",
+   "arts and craft community",
+   "regional medical hub",
+   "retirees",
+   "remote workers"
   ],
   "travelFit": [
-   "Biltmore",
-   "Blue Ridge Parkway"
+   "Blue Ridge Parkway",
+   "Biltmore Estate",
+   "craft and art studios",
+   "Art Deco downtown",
+   "mountain hiking"
   ],
-  "whoWouldLove": "Those wanting Southern mild with real summer relief.",
-  "whoMightNot": "Flood-averse post-Helene.",
-  "confidence": "high",
+  "whoWouldLove": "People who want four real seasons without long hot summers, a regional hospital and airport close at hand, and craft studios, music and mountain trails within a short drive.",
+  "whoMightNot": "Anyone who needs cheap housing, a choice of hospital systems, or a home safe from flood and slope hazards: Helene showed in 2024 how hard both rivers and steep ground can hit.",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 70,
    "accessFriction": 38,
-   "note": "Tourism and in-migration have pushed housing costs well above what local wages support. Mission Hospital gives the city stronger medical care than most mountain towns. Heavy rain, landslides on steep slopes and flooding along the French Broad are the practical climate risks.",
+   "note": "Mission Hospital, an 815-bed Level I trauma centre run by HCA Healthcare, is the only hospital in Asheville by Wikipedia’s account, apart from a veterans’ medical centre, and state lawmakers have raised concerns about HCA’s monopoly on hospital services in the area; smaller AdventHealth and Novant Health hospitals were under construction nearby in 2026. Interstates 40 and 26 cross the city and the regional airport lies at its southern edge; passenger trains no longer serve the city, and the state and Amtrak have proposed restoring service to Salisbury. The city’s summary of a Bowen National Research housing report names affordability as a continuing challenge for the region.",
    "sources": [
     {
-     "label": "U.S. Census QuickFacts — Asheville city",
+     "label": "Wikipedia — Asheville, North Carolina (healthcare, transportation)",
+     "url": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina"
+    },
+    {
+     "label": "City of Asheville — Asheville housing market report outlines challenges and gains",
+     "url": "https://www.ashevillenc.gov/news/asheville-housing-market-report-outlines-challenges-and-gains/"
+    },
+    {
+     "label": "U.S. Census QuickFacts — Asheville city, North Carolina",
      "url": "https://www.census.gov/quickfacts/fact/table/ashevillecitynorthcarolina/PST045224"
-    },
-    {
-     "label": "Mission Hospital — Asheville",
-     "url": "https://www.missionhealth.org/location-hub/mission-hospital/"
-    },
-    {
-     "label": "City of Asheville — hazard mitigation context",
-     "url": "https://www.ashevillenc.gov/department/community_resilience/hazard_mitigation/"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Mount Mitchell, NC",
+    "note": "About 32 km northeast and about 1,390 m higher, the highest peak east of the Mississippi carries red spruce and Fraser fir. Its station’s 1991–2020 normals give a July mean daily maximum of about 19 °C and about 49 cm of snowfall in January alone, against about 26 cm for a whole winter at Asheville’s airport."
+   },
+   {
+    "placeId": "black-mountain-nc",
+    "label": "Black Mountain & the Swannanoa Valley, NC",
+    "note": "About 21 km east, up the Swannanoa toward the Blue Ridge crest, at an elevation of 711 m: temperatures in the atlas record are close to Asheville’s, but the grid gives about 1,440 mm of rain a year against about 1,170 mm here."
+   },
+   {
+    "placeId": "highlands-nc",
+    "label": "Highlands, NC",
+    "note": "About 84 km southwest, at an elevation of 1,175 m on the southern Blue Ridge, where the atlas record gives summer afternoons near 25 °C and about 2,300 mm of rain a year, nearly twice Asheville’s total."
+   },
+   {
+    "placeId": "tryon-nc",
+    "label": "Tryon, NC",
+    "note": "About 51 km south-southeast, at the foot of the Blue Ridge escarpment at an elevation of 324 m: the atlas record gives about 244 frost-free days and January nights near 0 °C, against about 188 days and about −3 °C at Asheville."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Asheville",
+    "role": "hub",
+    "population": "94,589 (2020)",
+    "note": "Buncombe County seat and the largest city in western North Carolina, at the confluence of the French Broad and Swannanoa rivers."
+   },
+   {
+    "name": "Woodfin",
+    "role": "town",
+    "population": "7,936 (2020)",
+    "note": "Borders the north side of Asheville; the French Broad flows through its western part. Incorporated in 1971."
+   },
+   {
+    "name": "Weaverville",
+    "role": "town",
+    "population": "4,567 (2020)",
+    "note": "About 11 km north in the Reems Creek valley, at an elevation of 654 m; incorporated in 1875 as a commercial centre for surrounding farms."
+   },
+   {
+    "name": "Black Mountain",
+    "role": "town",
+    "population": "8,426 (2020)",
+    "note": "About 20 km east on the Swannanoa River, at the southern end of the Black Mountains; the river rises just upstream at Swannanoa Gap, on the crest of the Appalachians."
+   },
+   {
+    "name": "Biltmore Forest",
+    "role": "town",
+    "population": "1,409 (2020)",
+    "note": "About 7 km south, developed on land the Biltmore Estate’s company sold after the 1916 flood."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Tour the Biltmore Estate",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "George Vanderbilt’s mansion, built 1889–1895 and about 6 km south of downtown, is the largest privately owned house in the United States; the estate of about 3,200 ha straddles the French Broad. It closed after Helene and reopened in November 2024."
+   },
+   {
+    "label": "Walk to Craggy Pinnacle at Craggy Gardens (Blue Ridge Parkway milepost 364)",
+    "kind": "trail",
+    "season": "summer",
+    "note": "About 19 km northeast; a walk of about 20 minutes reaches 360-degree views among gnarled trees and rhododendron. The Park Service posts trail and facility status for each year."
+   },
+   {
+    "label": "Folk Art Center (Blue Ridge Parkway milepost 382)",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "About 5 km east-northeast; headquarters of the Southern Highland Craft Guild, with craft exhibits, sales and, in season, demonstrations, and access to the Mountains-to-Sea Trail."
+   },
+   {
+    "label": "Mount Mitchell State Park",
+    "kind": "vista",
+    "season": "summer",
+    "note": "About 32 km northeast; a road from the Parkway ends near the summit, and a steep paved trail about 300 m long climbs through conifer forest to the highest point east of the Mississippi, at an elevation of 2,037 m."
+   },
+   {
+    "label": "River Arts District studios",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Former mills and warehouses along the French Broad, taken over by artists from the 1970s. About 80% of its studios and buildings were damaged or destroyed by Helene; most businesses had reopened by autumn 2025."
+   },
+   {
+    "label": "Thomas Wolfe Memorial",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The Spruce Street boarding house run by Wolfe’s mother, the “Dixieland” of Look Homeward, Angel; a National Historic Landmark owned by the state since 1976."
+   },
+   {
+    "label": "Black Mountain College Museum + Arts Center",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Founded in Asheville in 1993 to carry on the history of the experimental college that ran near Black Mountain from 1933 to 1957, through exhibitions, talks and performances."
+   }
+  ]
  },
  "experience": {
-  "feel": "Asheville feels like a Southern city with the heat turned down. It lies in the French Broad River basin at about 650 m, ringed by the Black Mountains and the Pisgah ridges, and that height keeps July afternoons near 29°C while the Piedmont runs hotter. The same ridges blunt winter wind, so cold snaps come and go quickly.",
+  "feel": "Warm afternoons, cool nights and fog on the rivers at dawn. July afternoons average about 29 °C and January nights about −3 °C, and about 1,170 mm of rain is spread across every month, because a city at an elevation of 650 m loses some of the South’s summer heat without taking on the cold of the peaks around it.",
   "seasons": {
-   "winter": "Cool, changeable and seldom severe: afternoons average about 10°C and nights dip to −2°C. Snow comes a few times a season and usually melts off the valley floor within days while the high ridges stay white.",
-   "spring": "Spring climbs the mountains slowly. The valley greens in April with afternoons near 20°C, and the hardwoods along the Blue Ridge Parkway leaf out weeks later.",
-   "summer": "Warm rather than hot, around 28°C by day and 16°C at night, comfortable enough to sleep with the windows open. Thunderstorms build over the ridges most afternoons.",
-   "autumn": "October is the season people travel for. Color starts on the high ridges and moves down to the French Broad over several weeks, with afternoons near 20°C and nights near 7°C."
+   "winter": "Afternoons near 10 °C and nights near −2 °C, with frost on about 93 nights and snow on the ground on only about 14 days. The airport’s 1991–2020 snowfall normal is about 26 cm a winter, though seasons have ranged from a trace to about 1.2 m, and freezing rain is a recurring nuisance.",
+   "spring": "Afternoons climb from about 15 °C in March to 24 °C in May, and nights from about 2 °C to 11 °C. The airport’s average last freeze falls around 18 April, and about 305 mm of rain falls over the season.",
+   "summer": "Afternoons near 28 °C and nights near 16 °C; in the grid record a day above 35 °C comes only about once a decade. July is the wettest month, about 130 mm, the month that usually brings the most thunderstorms, and August mornings often start in fog: the airport averages about 17 foggy days that month.",
+   "autumn": "Afternoons ease from about 25 °C in September to 15 °C in November, nights from about 13 °C to 1 °C. September is the second-wettest month, about 120 mm, and it was in late September 2024 that Helene’s rain broke the rivers’ 1916 records; the airport’s average first freeze comes around 17 October."
   },
-  "travelerFit": "Visitors come for the Biltmore estate, the Blue Ridge Parkway and a walkable downtown. October and midsummer are the busy seasons.",
-  "residentFit": "It suits retirees and remote workers who want four distinct seasons without a harsh one, and who can absorb housing costs that run high for the region.",
-  "texture": "Flooding is the serious risk. The French Broad and the Swannanoa run through the city's low ground, and Hurricane Helene's rain in September 2024 put whole riverside districts under water. Smoke from regional wildfires is an occasional autumn nuisance."
+  "travelerFit": "Visitors come for the Biltmore Estate, the Blue Ridge Parkway’s overlooks and trails at Craggy Gardens and Mount Mitchell, the Folk Art Center, the Art Deco downtown and the River Arts District, which reopened most of its studios and galleries by autumn 2025.",
+  "residentFit": "It suits retirees, remote workers, artists and craftspeople who want four distinct seasons, a regional hospital and an airport, provided they can carry housing costs the city itself calls a challenge and choose a home clear of the flood plains and steep slopes Helene exposed.",
+  "texture": "The terrain that tempers the summers also concentrates water. Helene’s rain in 2024 raised the French Broad and Swannanoa above their 1916 records, set off debris flows on the slopes and left the city on boiled or bottled water for about seven weeks, so flood maps, the slope above a lot and the road out matter as much as the view."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Asheville Regional AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Grid-only climatology for the Asheville coordinates; station validation pending."
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/",
-    "note": "Cross-checks the orographic precipitation gradient across the French Broad valley."
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Asheville Regional Airport (USW00003812), annual and seasonal normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00003812&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,DJF-TMAX-NORMAL,JJA-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMIN-NORMAL",
+    "note": "Annual precipitation normal 49.59 in (about 1,260 mm); annual snowfall normal 10.3 in (about 26 cm); December–February mean maximum about 10.6 °C and minimum about −0.9 °C; June–August mean maximum about 28.8 °C and minimum about 17.4 °C."
+   },
+   {
+    "label": "NWS Greenville-Spartanburg — 26–27 September 2024 flood event summary (Helene)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+    "note": "French Broad at Asheville crest 24.82 ft against 23.1 ft in July 1916 (about 0.5 m higher); Swannanoa at Biltmore Village 27.33 ft against 20.7 ft (about 2 m higher)."
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, North Carolina",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NC300_HS.png",
+    "note": "Asheville area shaded zone 7b (average annual extreme minimum −15 to −12.2 °C)."
+   },
+   {
+    "label": "US EPA — What Climate Change Means for North Carolina (EPA 430-F-16-035, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf"
+   },
+   {
+    "label": "Wikipedia — Asheville, North Carolina (history, climate, transport, healthcare)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "note": "Climate section draws on NOAA NowData and the 1991–2020 normals for Asheville Regional Airport."
+   },
+   {
+    "label": "Wikipedia — Mount Mitchell (elevation and 1991–2020 summit normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Mitchell"
+   },
+   {
+    "label": "Wikipedia — Biltmore Estate",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Biltmore_Estate"
+   },
+   {
+    "label": "Wikipedia — Black Mountain College",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Black_Mountain_College"
+   },
+   {
+    "label": "Wikipedia — Omni Grove Park Inn",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Omni_Grove_Park_Inn"
+   },
+   {
+    "label": "Wikipedia — Thomas Wolfe",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thomas_Wolfe"
+   },
+   {
+    "label": "Wikipedia — River Arts District",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/River_Arts_District"
+   },
+   {
+    "label": "National Park Service — Craggy Gardens, Blue Ridge Parkway milepost 364",
+    "kind": "other",
+    "url": "https://www.nps.gov/blri/planyourvisit/craggy-gardens.htm"
+   },
+   {
+    "label": "National Park Service — Folk Art Center, Blue Ridge Parkway milepost 382",
+    "kind": "other",
+    "url": "https://www.nps.gov/blri/planyourvisit/folk-art-center.htm"
+   },
+   {
+    "label": "NWS Morristown — Heavy rainfall climatology of the southern Appalachians",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mrx/heavyrainclimo"
+   },
+   {
+    "label": "NWS — Mountain/valley fog",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/safety/fog-mountain-valley"
+   },
+   {
+    "label": "Archived NOAA/NCDC booklet — Climates of Western North Carolina (seen in search summary)",
+    "kind": "noaa",
+    "url": "https://webarchive.library.unt.edu/web/20090116024752/http://www.ncdc.noaa.gov/img/edu/Climates_of_Western_NC_Booklet.pdf"
+   },
+   {
+    "label": "WLOS — August is historically the foggiest month in western North Carolina (seen in search summary)",
+    "kind": "other",
+    "url": "https://wlos.com/news/local/story/august-foggiest-month-western-north-carolina-wnc-blue-ridge-parkway-foggy-weather-radiation-fog-geography-meteorology-winds-temperature-mountains"
+   },
+   {
+    "label": "US EPA — City of Asheville lifts systemwide boil water notice (18 November 2024)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/newsreleases/city-asheville-lifts-systemwide-boil-water-notice-issued-after-hurricane-helene"
+   },
+   {
+    "label": "USGS — Hurricane Helene’s deadly landslide legacy",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/news/featured-story/hurricane-helenes-deadly-landslide-legacy"
+   },
+   {
+    "label": "USDA Forest Service — Ecological Subregions, Section M221D Blue Ridge Mountains",
+    "kind": "usda",
+    "url": "https://www.fs.usda.gov/land/pubs/ecoregions/ch18.html"
+   },
+   {
+    "label": "PlantMaps — Asheville climate data (hardiness zone, seen in search summary)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/f/us/north-carolina/asheville/climate-data"
+   },
+   {
+    "label": "USDA ARS — USDA unveils updated plant hardiness zone map (2023, seen in search summary)",
+    "kind": "usda",
+    "url": "https://www.ars.usda.gov/news-events/news/research-news/2023/usda-unveils-updated-plant-hardiness-zone-map/"
+   },
+   {
+    "label": "NC State Extension, Henderson County — It’s apple harvest time in Henderson County (seen in search summary)",
+    "kind": "academic",
+    "url": "https://henderson.ces.ncsu.edu/2023/08/its-apple-harvest-time-in-henderson-county"
+   },
+   {
+    "label": "NC State Extension — Hope After Helene: resilience and renewal for N.C. apple growers (seen in search summary)",
+    "kind": "academic",
+    "url": "https://www.ces.ncsu.edu/2024/11/hope-after-helene-extension-promotes-resilience-renewal-for-n-c-apple-growers/"
+   },
+   {
+    "label": "NC State Extension — Growing blueberries in the home garden (seen in search summary)",
+    "kind": "academic",
+    "url": "https://content.ces.ncsu.edu/growing-blueberries-in-the-home-garden"
+   },
+   {
+    "label": "Buncombe County — Soil Survey of Buncombe County (seen in search summary)",
+    "kind": "usda",
+    "url": "https://www.buncombecounty.org/common/soil/Buncombe_SoilSurvey.pdf"
+   },
+   {
+    "label": "USDA NRCS — Official series description, Evard (seen in search summary)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/E/EVARD.html"
+   },
+   {
+    "label": "USDA NRCS — Official series description, Tate (seen in search summary)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TATE.html"
+   },
+   {
+    "label": "Wikipedia — 2016 Southeastern United States wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires"
+   },
+   {
+    "label": "Wikipedia — Woodfin, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Woodfin,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Weaverville, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Weaverville,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Black Mountain, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Black_Mountain,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Biltmore Forest, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Biltmore_Forest,_North_Carolina"
+   },
+   {
+    "label": "City of Asheville — Asheville housing market report outlines challenges and gains (seen in search summary)",
+    "kind": "other",
+    "url": "https://www.ashevillenc.gov/news/asheville-housing-market-report-outlines-challenges-and-gains/"
+   },
+   {
+    "label": "U.S. Census QuickFacts — Asheville city, North Carolina",
+    "kind": "other",
+    "url": "https://www.census.gov/quickfacts/fact/table/ashevillecitynorthcarolina/PST045224"
+   },
+   {
+    "label": "Wikimedia Commons — File:Blue Ridge Mountains - Asheville.jpg (CC BY-SA 4.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Blue_Ridge_Mountains_-_Asheville.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the datasheet marks them grid-only with station validation pending, so confidence in them is low to moderate, though they sit close to the airport’s 1991–2020 normals, which are cited with their station and period. The rain shadow over the French Broad valley rests on an NWS precipitation study and a NOAA booklet seen only in a search summary, and cold-air pooling in Asheville’s valleys is inferred from terrain and regional fog reports, not from a local slope-and-valley record. Helene figures come from the National Weather Service. Hazard levels, scores, soil texture, the pH range and water holding are editorial estimates.",
   "climateChange": {
-   "outlook2050": "Warmer; more extreme rain.",
-   "outlook2100": "Mountain ecosystem reorganization.",
+   "outlook2050": "EPA expects North Carolina to see more hot days and heavier rainstorms as the climate warms. It notes that most of the state warmed by about 0.3–0.6 °C over the last century and that the amount of rain falling in heavy Southeastern storms has risen 27% since 1958, a trend it expects to continue. The atlas grid shows little change yet between 1991–2020 and 1996–2025 at Asheville.",
+   "outlook2100": "EPA’s 2016 fact sheet expects most of North Carolina to see about 20–40 days a year above 35 °C seventy years on, against about 10 at the time; Asheville’s grid record averages about one such day a decade, so the mountains should stay cooler than the state as a whole. Hurricane wind speeds and rainfall rates are expected to rise, which matters most for a basin that collects tropical rain.",
    "keyShifts": [
     {
-     "variable": "Extreme rainfall",
-     "direction": "up"
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "Southeastern heavy-rainstorm totals rose 27% from 1958, and EPA expects the trend to continue."
+    },
+    {
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "EPA (2016): about 20–40 a year across most of North Carolina seventy years on, up from about 10; far fewer are likely at Asheville’s elevation, in the editor’s reading."
+    },
+    {
+     "variable": "Hurricane wind and rain",
+     "direction": "up",
+     "note": "EPA expects hurricane wind speeds and rainfall rates to increase as the climate warms."
+    },
+    {
+     "variable": "Hardiness zone",
+     "direction": "up",
+     "note": "The 2023 USDA map puts Asheville in 7b, against 7a on the 2012 map; USDA says zone changes are not necessarily a reflection of climate change."
     }
    ],
-   "resilienceNote": "Elevation resilient; hurricane remnant flooding is rising risk."
+   "resilienceNote": "In the editor’s reading, elevation will keep Asheville cooler than the Piedmont as the climate warms, but heavier tropical rain falls on the same steep tributaries and flood plains that failed in 2024, so water, not heat, is the risk most likely to grow."
   },
   "deepSections": [
    {
-    "id": "asheville-french-broad-basin-and-blue-ridge-mildness",
-    "title": "Why the French Broad basin is milder than the ridges",
+    "id": "basin-below-higher-ridges",
+    "title": "A basin below higher ridges",
     "paragraphs": [
-     "Asheville sits in a wide part of the French Broad valley where the Swannanoa River joins it. The Black Mountains and the Great Craggies stand to the northeast and the Pisgah ridges to the southwest. Winter storms that leave deep snow on Mount Mitchell, 30 km away and 1400 m higher, often bring only cold rain to the city.",
-     "Within the basin, the valley floor and the slopes differ. On clear, calm nights cold air settles along the rivers, and the hillsides a little above them stay a few degrees warmer. That is the thermal belt, and it is part of the reason orchards and older neighbourhoods are on the slopes. The airport, on low ground south of town, tends to record colder mornings than the hillside neighbourhoods."
+     "Asheville stands where the Swannanoa River joins the French Broad, at an elevation of 650 m, in a broad basin of the Blue Ridge. Air cools as it rises, and the airport’s 1991–2020 normals give summer afternoons near 29 °C and only about nine afternoons a year at 32 °C or more, noticeably cooler than the Piedmont cities to the east. The grid record for the city gives summer afternoons near 28 °C and nights near 16 °C.",
+     "The ranges also intercept rain. A National Weather Service study of the southern Appalachians found that southerly winds rise and drop rain on the southeastern side of the mountains, then sink on the northwestern side, leaving a sharp gradient from southwest North Carolina into the Asheville area; an archived NOAA booklet on western North Carolina’s climates calls the French Broad valley near Asheville a rain shadow. The atlas records point the same way: about 1,170 mm a year here, about 1,440 mm at Black Mountain up the Swannanoa, and about 2,300 mm at Highlands on the southern escarpment. The airport normal, about 1,260 mm over 1991–2020, is a little higher than the grid.",
+     "On clear, calm nights the pattern turns over. The National Weather Service explains that dense, cool air drains off mountain slopes and collects in valleys, where it can cool to saturation and form fog, densest around sunrise. Asheville’s airport averages about 17 foggy days in August alone. No record comparing Asheville’s valley floors with its hillsides was found, so how much warmer the slopes stay at night is inference."
     ]
    },
    {
-    "id": "asheville-tourism-water-and-storm-friction",
-    "title": "Housing costs and flood risk",
+    "id": "when-the-rivers-rose",
+    "title": "When the rivers rose: 1916 and 2024",
     "paragraphs": [
-     "Tourism, retirees and second homes have pushed house prices well above what local wages support, and that is the main difficulty of living here. In return the city has more services than most mountain towns of its size, including Mission Hospital, the regional medical centre for western North Carolina.",
-     "Heavy rain is the climate risk. In September 2024 the remains of Hurricane Helene dropped extreme rain on ground that was already soaked, and the French Broad and the Swannanoa flooded Biltmore Village, the River Arts District and towns up the valley. Landslides cut roads across the region. Check the flood zone, the slope above the lot and the road access for any property."
+     "On 15–16 July 1916 the remnants of a tropical storm flooded the Asheville area, causing more than $3 million in damage and covering part of the Biltmore Estate; the estate’s company afterwards sold land that became the town of Biltmore Forest. For more than a century that flood set the records on the French Broad and the Swannanoa.",
+     "Helene broke them. A plume of moisture ahead of the storm met a slow-moving cold front on 25–26 September, soaking the mountains, and early on 27 September Helene’s rainbands swept over the saturated ground. Much of the region roughly west of US Highway 321 received about 180–330 mm, and 360–510 mm fell along the Blue Ridge escarpment. The French Broad at Asheville crested about 0.5 m higher than its 1916 record and the Swannanoa at Biltmore Village about 2 m higher. Dozens of people were killed along the Swannanoa from Black Mountain down to Asheville.",
+     "The damage reached beyond the river banks. Roughly 80% of the River Arts District’s studios and buildings were damaged or destroyed, the municipal water system was wrecked, and the city’s boil-water notice was not lifted until 18 November 2024, about seven weeks after the storm. Landslides cut Interstates 40 and 26. Most River Arts District businesses had reopened by autumn 2025."
+    ]
+   },
+   {
+    "id": "slopes-trees-and-debris-flows",
+    "title": "Slopes, trees and debris flows",
+    "paragraphs": [
+     "Water did not only rise in the valleys. The National Weather Service counted hundreds of debris flows across the North Carolina mountains during Helene, including one near Fairview in Buncombe County that killed 11 people; USGS later put the toll of that debris flow, in the Craigtown community, at 13. A later USGS inventory raised the count of mapped landslides from the storm to more than 2,200, and USGS reports 43 deaths in Buncombe County from flood waters and mudflows.",
+     "Wind added to the toll. Helene was still a strong tropical storm when it reached the western Carolinas, with frequent gusts of about 90–110 km/h and higher on the ridges; on saturated soil, hundreds of trees fell on houses, vehicles and power lines, and thousands of people were without power for a week or more. In the editor’s reading, anyone buying here should check the flood map, the slope above and below the lot, the trees within falling distance of the house and whether more than one road leads out."
+    ]
+   },
+   {
+    "id": "growing-in-a-7b-basin",
+    "title": "Growing in a zone 7b basin",
+    "paragraphs": [
+     "The 2023 USDA hardiness map puts Asheville in zone 7b, where the average coldest night of the year falls between −15 and −12.2 °C; the 2012 map had it in 7a, though USDA cautions that a zone change is not necessarily a sign of climate change. The grid record agrees, with the coldest night of an average year near −15 °C and about 188 frost-free days.",
+     "Fruit does well at these elevations. NC State Extension says neighbouring Henderson County grows about 85% of North Carolina’s apples and credits warm days and cool nights for building and storing sugar in the fruit. For blueberries Extension recommends highbush types in the mountains, where winter lows below about −12 °C are regular, and advises against rabbiteye blueberries above an elevation of about 760 m. Acid soil suits them, but a soil test should come first."
     ]
    }
   ]
  },
  "history": {
-  "why": "Asheville occupies a basin at 650 m on the French Broad River between the Black Mountains and the Pisgahs. Elevation knocks several degrees off Piedmont heat; surrounding ridges blunt the worst winter intrusions without turning the city into a snowbelt. Valley fog and cold-air drainage still collect on the river flats, while thermal belts on the slopes stay milder at night. Cove forests and orchard benches follow those aspects. The mechanism is basin elevation plus Blue Ridge shelter, not a coastal or Piedmont climate relocated to the mountains.",
-  "immersive": "The French Broad slides through a mountain basin where summer afternoons feel closer to a highland than to Charlotte’s Piedmont glare. Ridges take the snow that downtown only samples; river neighborhoods collect fog and, in extreme storms, floodwater. Cove hardwoods, public porches, and a dense craft economy grew on that milder four-season pitch. The Blue Ridge Parkway and Biltmore’s forested estate make the same topography legible as scenery. After Hurricane Helene in 2024, the basin’s other face—steep tributaries, saturated soils, a river with too little room—became equally legible. Mildness here was never the same as safety on the water.",
-  "feel": "Asheville feels like a mountain city that found the gentlest corner of the Appalachians. At 650 m in the French Broad basin, the heat that flattens the Piedmont in summer softens into warm afternoons and cool, misty mornings; winter mostly spares the city while the surrounding peaks take the snow. Ridges of hardwood forest rise on every side, and the result is a long, easy four-season climate with spring and autumn as the stars — though the same steep mountains can channel catastrophic floods into the valleys when a tropical storm stalls overhead.",
-  "seasons": {
-   "winter": "Mild by mountain standards — afternoons near 10°C, nights just below freezing, and only light, occasional snow in town while the peaks of the Blue Ridge turn white and the Parkway closes at high elevations. Cold snaps come and go quickly. Clear days give long views through the bare trees, and the city's breweries and music halls take up the slack.",
-   "spring": "A slow green explosion that climbs the mountains — afternoons warming from about 15°C in March to 24°C by late May, dogwoods and redbuds blooming in April, and the new leaves creeping up the slopes week by week. Rain showers come often, and the occasional late frost can still nip the gardens in the valleys.",
-   "summer": "Warm but rarely sweltering — afternoons near 29°C, nights around 17°C, and afternoon thunderstorms building over the ridges several days a week. Humidity is high but the elevation keeps the worst of the Southern heat away. Mornings often start in fog along the river, and people escape to waterfalls and the cool tunnel of the Parkway.",
-   "autumn": "Asheville's showpiece — dry, sunny days near 24°C in September easing to about 15°C by November, with a wave of red, orange and gold leaf colour that starts on the high peaks in early October and rolls down into the valleys by month's end. Leaf-peepers fill the Parkway, and the cool, clear nights make the colour sharper."
-  },
-  "residentFit": "It suits creative remote workers, craft brewers, artists and retirees who want mountain air and a lively food and music scene, and who can manage steep housing costs and the lingering scars of Hurricane Helene.",
-  "contrasts": [
-   {
-    "label": "Mount Mitchell (≈30 km NE, ≈1,400 m higher)",
-    "note": "The highest peak east of the Mississippi runs about 10°C cooler, wears rime ice and snow through winter, and is cloaked in spruce-fir forest like Canada's."
-   },
-   {
-    "label": "Charlotte (≈160 km E, ≈450 m lower)",
-    "note": "Down in the Piedmont, summer afternoons run several degrees hotter and muggier, and nights stay much warmer."
-   }
-  ],
+  "why": "Asheville’s climate comes from height and shelter. At an elevation of 650 m the city loses part of the summer heat that settles over the Piedmont, so summer afternoons average about 28 °C, cooler than cities farther east. Southerly winds shed much of their rain on the far side of the mountains and sink toward the French Broad valley, which a NOAA booklet describes as a rain shadow. On calm nights cold air slides off the slopes and pools along the rivers, filling them with fog by dawn. The same shape gathers water: when tropical rain falls on the Blue Ridge, the Swannanoa and French Broad carry it straight through town.",
   "history": [
-   "In 1929 a young writer from Asheville named Thomas Wolfe published his first novel, Look Homeward, Angel, about a boy growing up in a mountain town called Altamont. Everyone in Asheville recognised it as their town — and recognised themselves, from Wolfe's own family, who ran a boarding house, to the town's lawyers, doctors and drunks, often under barely disguised names. The city was furious. The public library refused to stock the book, and Wolfe received threats and did not come home for eight years. When he finally did, in 1937, he was greeted as a hero. He died the next year at thirty-seven and is buried in Asheville, and his mother's boarding house is now a state historic site.",
-   "The French Broad valley was Cherokee hunting ground, and Spanish explorers under Hernando de Soto passed through the region in 1540. After the Revolution, settlers pushed in on land taken from the Cherokee, and in 1797 the village was named for the governor, Samuel Ashe. The Buncombe Turnpike, opened in 1827, made it a stop for drovers herding hogs, cattle and turkeys by the hundreds of thousands to markets in South Carolina. The railroad arrived in 1880, and Asheville became a health resort. Doctors sent tuberculosis patients to breathe its mountain air, and grand hotels filled with the wealthy.",
-   "In 1888 George Vanderbilt, grandson of the railroad magnate, came to Asheville with his mother and fell in love with the mountains. He bought some 500 square kilometres of land and built Biltmore House, the largest private house in America, which opened on Christmas Eve 1895. The patent-medicine millionaire Edwin Wiley Grove built the Grove Park Inn of giant granite boulders in 1913, and the city boomed until the stock market crash. When its banks failed in 1930, Asheville was left with the highest per-capita debt of any city in the country. It refused to default and spent until 1976 paying it off — which left no money to tear down the old buildings, so the Art Deco downtown survived intact. In September 2024 Hurricane Helene's floods devastated the city's river districts, and Asheville began rebuilding once again."
+   "The land where Asheville stands lay within the Cherokee Nation. The Cherokee used the ground by the river confluence for hunting and meeting, and called it Untokiasdiyi or Tokiyasdi, “where they race”. Hernando de Soto’s expedition recorded a town at the confluence in 1540 and carried diseases that killed much of the Native population. Colonel Samuel Davidson settled in the Swannanoa Valley in 1784 and was killed by Cherokee hunters resisting the encroachment, but settlers kept coming; Buncombe County was formed in 1792, and its seat, Morristown, was renamed Asheville in 1797 for Governor Samuel Ashe.",
+   "The Western North Carolina Railroad reached Asheville from Salisbury on 3 October 1880, and textile mills and plants making wood and mica products grew along the French Broad. The 1910s and 1920s were boom years, and by 1929 the city and county had run up more than $56 million in bonded debt; when eight local banks failed on 20 November 1930, the city’s per-capita debt was the highest in the nation. Rather than default, Asheville paid it off over about fifty years, and because little was rebuilt in the slow decades that followed, its downtown kept one of the country’s most complete collections of Art Deco buildings.",
+   "In 1800 some 300 people were held in slavery in Buncombe County, and in 1922 about a third of Asheville’s people were Black. From the 1950s to the 1970s urban renewal cleared the East Riverside area and forced 1,250 families, more than half the city’s Black population, to move; a century after 1922 the Black share had fallen to about a tenth. From the 1970s artists moved into the empty riverside mills that became the River Arts District, and in 2020 the city counted 94,589 people."
   ],
-  "deepTitle": "Biltmore, Altamont",
+  "deepTitle": "Estate, inn, college",
   "deep": [
-   "Biltmore was a project on a scale America had never seen. Vanderbilt hired the architect Richard Morris Hunt to design a French Renaissance château of 250 rooms and the landscape architect Frederick Law Olmsted to plan the gardens and forest. Olmsted persuaded Vanderbilt to restore the worn-out farmland as forest, and a young Gifford Pinchot, later the first chief of the U.S. Forest Service, was hired to manage it; his successor, Carl Schenck, founded the first school of forestry in America on the estate in 1898. After Vanderbilt's death, his widow sold much of the land to the government, and it became the heart of Pisgah National Forest.",
-   "The Grove Park Inn attracted presidents, inventors and writers. F. Scott Fitzgerald stayed there in 1935 and 1936 while his wife, Zelda, was being treated at Highland Hospital, a psychiatric hospital in Asheville. Zelda died in a fire at the hospital in 1948. The hotel's giant fireplaces, big enough for a person to walk into, are still a sight on a cold night.",
-   "Black Mountain College, founded in 1933 in the hills east of the city, was one of the most influential experiments in American education, drawing artists and thinkers such as Josef and Anni Albers, John Cage, Merce Cunningham, Robert Rauschenberg and Buckminster Fuller, who experimented with his first geodesic domes there. It closed in 1957, but its spirit helped shape Asheville's arts scene, which revived in the 1980s and 1990s as artists and musicians moved into the empty downtown.",
-   "Floods are part of Asheville's history. In July 1916 two tropical storms in a row sent the French Broad surging to record heights, destroying bridges, factories and railroads. Hurricane Helene in 2024 broke that record, destroying the River Arts District, cutting off the city's water supply for weeks and killing dozens of people in the region. The mountains that give Asheville its mild climate also funnel heavy rain into narrow valleys, and the city's rebuilding has forced hard questions about where to build."
+   "George Washington Vanderbilt II built Biltmore House between 1889 and 1895 to designs by Richard Morris Hunt, and eventually bought about 51,000 ha of land around it. Frederick Law Olmsted, unimpressed by the condition of that land, advised a park around the house, farms along the river and a commercial timber forest on the rest. Gifford Pinchot and then Carl A. Schenck managed the woods, and in 1898 Schenck opened the Biltmore Forest School on the estate, the first forestry education program in the United States.",
+   "After Vanderbilt’s death in 1914 his widow, Edith, completed the sale of about 35,000 ha to the federal government, which became the nucleus of Pisgah National Forest. In March 1930, at the city’s request during the Depression, the family opened the house to visitors. The estate today covers about 3,200 ha, of which only about half a hectare lies inside Asheville’s city limits.",
+   "In 1909 Edwin Wiley Grove and his son-in-law Fred Seely bought land near Sunset Mountain for a hotel. Seely sketched it himself, and the Grove Park Inn, built of rough granite stones in less than a year by workers living in tents, opened on 12 July 1913. In the mid-1930s F. Scott Fitzgerald lived there for about a year while Zelda Fitzgerald received care for her mental health in Asheville.",
+   "Black Mountain College was founded in 1933 by John Andrew Rice, Theodore Dreier and other teachers dismissed from Rollins College, and ran first at the YMCA Blue Ridge Assembly and from 1941 at Lake Eden, a former Grove summer resort. Josef and Anni Albers came from the Bauhaus; John Cage, Merce Cunningham, Robert Rauschenberg and Buckminster Fuller, who built a geodesic dome there with students, taught or studied there. Thomas Wolfe’s Look Homeward, Angel (1929), with more than 200 thinly disguised local characters, kept its author away from Asheville for eight years; he returned in 1937, died in 1938 and is buried in Riverside Cemetery."
   ]
  },
  "hero": {
   "file": "Blue Ridge Mountains - Asheville.jpg",
-  "alt": "Blue Ridge front above Asheville"
+  "alt": "Aerial view of the Blue Ridge Mountains in fog at Asheville, North Carolina, July 2020"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Elevation 650 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "Elevation 2,130 ft (650 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Coordinates 35.5951, −82.5515",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "Coordinates: 35°35′44″N 82°33′07″W / 35.59556°N 82.55194°W",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Confluence of the French Broad and Swannanoa rivers in the Blue Ridge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "Asheville is located in the Blue Ridge Mountains at the confluence of the Swannanoa River and the French Broad River",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Mitchell 2,037 m, about 32 km northeast (Wikipedia: 31 km)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mitchell",
+    "quote": "about 19 miles (31 km) northeast of Asheville. Mount Mitchell's elevation is 6,684 feet (2,037 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Oak-dominated Appalachian forest in the Blue Ridge Mountains section",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/land/pubs/ecoregions/ch18.html",
+    "quote": "Küchler types are mapped as Appalachian oak forest, oak-hickory-pine forest, and some northern hardwoods forest... Oaks now dominate.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Red spruce and Fraser fir on Mount Mitchell",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mitchell",
+    "quote": "summit is coated in a dense stand of Southern Appalachian spruce-fir forest... red spruce and the Fraser fir",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa: coldest month mean about 2.6 °C, warmest about 23 °C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high 8.5, low −3.4; Jul high 29.0, low 17.1; every month 70–130 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Wikipedia: borders humid subtropical (Cfa)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "borders between a humid subtropical climate ( Köppen : Cfa ) and an oceanic climate",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Cooler than the Piedmont owing to elevation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "noticeably cooler temperatures than the rest of the Piedmont region of the Southeast due to the higher elevation",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons about 28 °C, nights about 16 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 28.3, meanLowC 16.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons near 10 °C; snow on the ground about 14 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 10; snowpackDays 14.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,170 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipitation, mean of 1996–2025: 1169.7 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Days above 35 °C about once a decade",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "days above 35 °C per year: 0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "July afternoons about 29 °C, January nights about −3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul highC 29; Jan lowC −3.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Nights near −2 °C, frost on about 93 nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanLowC −2.1; frostDays 93.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Afternoons 15 °C (Mar) to 24 °C (May), nights 2 to 11 °C, about 305 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Mar 15.3/1.6, May 24.1/10.7; spring precipMm 305.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "July wettest month, about 130 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul precipMm 129.6, highest month",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Afternoons 25 °C (Sep) to 15 °C (Nov), nights 13 to 1 °C; September second-wettest, about 120 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep 25.4/13.2, Nov 14.9/1.2; Sep precipMm 119.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 188 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frost-free days per year: 188",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Coldest night of an average year near −15 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldest night of an average year: −14.7 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Monthly rain about 70–130 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly precipitation ranges from 69.9 to 129.6 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About two nights a year above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "nights above 20 °C per year: 1.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Little change between 1991–2020 and 1996–2025",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.1, janLowDeltaC −0.2, annualPrecipDeltaPct −1.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[black-mountain-nc]",
+    "claim": "Black Mountain about 1,440 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "black-mountain-nc annual precipMm 1438.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[highlands-nc]",
+    "claim": "Highlands summer afternoons near 25 °C, about 2,300 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highlands-nc summer meanHighC 24.6; annual precipMm 2295.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[tryon-nc]",
+    "claim": "Tryon about 244 frost-free days, January nights near 0 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "tryon-nc frostFreeDays 244; Jan lowC 0.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Downslope flow on the northwestern side of the mountains gives a precipitation gradient into the Asheville area",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mrx/heavyrainclimo",
+    "quote": "Upslope southerly wind flow across the southeastern side... combined with the resultant downslope flow across the northwestern side, produces a large precipitation gradient",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "NOAA booklet: French Broad valley near Asheville is a rain shadow",
+    "verdict": "supported",
+    "sourceUrl": "https://webarchive.library.unt.edu/web/20090116024752/http://www.ncdc.noaa.gov/img/edu/Climates_of_Western_NC_Booklet.pdf",
+    "quote": "rain-shadow figure for the French Broad River Valley near Asheville as under 40 inches a year",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Cold air drains into valleys and forms fog, densest around sunrise",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/safety/fog-mountain-valley",
+    "quote": "The denser, cooler air on mountain-tops sinks into valleys... known as “cold air drainage.”... densest around sunrise",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Airport averages about 17 foggy days in August",
+    "verdict": "supported",
+    "sourceUrl": "https://wlos.com/news/local/story/august-foggiest-month-western-north-carolina-wnc-blue-ridge-parkway-foggy-weather-radiation-fog-geography-meteorology-winds-temperature-mountains",
+    "quote": "an average of 16.6 days with fog in August",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "July usually has the most thunderstorms",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "The month that usually experiences the most thunderstorms in Asheville is in July",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Airport snowfall normal about 26 cm (10.3 in)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00003812&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,DJF-TMAX-NORMAL,JJA-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMIN-NORMAL",
+    "quote": "ANN-SNOW-NORMAL for USW00003812 is 10.3 (inches)",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Seasonal snowfall from a trace (2011–12) to about 1.2 m (1968–69); freezing rain disruptive",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "ranged from trace amounts in 2011–12 to 48.2 inches or 1.2 metres in 1968–69. Freezing rain often occurs, accompanied by significant disruption",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Airport 1991–2020: DJF max 10.6 °C, min −0.9 °C; JJA max 28.8 °C, min 17.4 °C; 1,260 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00003812&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,DJF-TMAX-NORMAL,JJA-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMIN-NORMAL",
+    "quote": "DJF-TMAX 51.1, DJF-TMIN 30.4, JJA-TMAX 83.9, JJA-TMIN 63.3, ANN-PRCP 49.59 (°F, in)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About nine afternoons a year at 32 °C or more at the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "an average of only 9.4 afternoons with 90 °F (32.2 °C) + highs annually",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Average freeze window 18 April to 17 October",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "The average window for freezing temperatures is October 17 to April 18, allowing a growing season of 181 days",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record low −26.7 °C on 21 January 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "Official record temperatures range from −16 °F (−26.7 °C) on January 21, 1985",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Annual rain from about 580 mm (1925) to 2,020 mm (2018)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "ranged from 22.79 in (579 mm) in 1925 to 79.48 in (2,019 mm) in 2018",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "French Broad at Asheville crest 24.82 ft vs 23.1 ft (16 Jul 1916): about 0.5 m higher, 27 Sep 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+    "quote": "French Broad Asheville, NC 24.82 27 Sep 2024 1730 23.1 (16 Jul 1916)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Swannanoa at Biltmore Village 27.33 ft vs 20.7 ft: about 2 m higher",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+    "quote": "Swannanoa Biltmore Village, NC 27.33 27 Sep 2024 1515 20.7 (16 Jul 1916)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Part of the River Arts District destroyed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+    "quote": "exceeded records that were set during the Great Flood of 1916, resulting in destruction of a portion of the River Arts District in Asheville",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Gusts about 90–110 km/h (55–70 mph); hundreds of trees on houses and power lines",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+    "quote": "Frequent wind gusts of 55 to 70 mph... Hundreds of trees fell on houses, vehicles, and power lines",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Hundreds of debris flows; Fairview event killed 11 (NWS)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+    "quote": "Hundreds of debris flows occurred... a single event near Fairview in Buncombe County that killed 11 people",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "USGS: Craigtown (Fairview) mudflows claimed 13 lives; inventory over 2,200 landslides; 43 deaths in Buncombe County",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/news/featured-story/hurricane-helenes-deadly-landslide-legacy",
+    "quote": "Craigtown in Fairview... destroying homes and claiming 13 lives",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Predecessor rain 25–26 Sep; 180–330 mm west of US 321, 360–510 mm along the escarpment; dozens killed along the Swannanoa",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+    "quote": "Much of the area roughly west of U.S. Highway 321 received storm total rainfall of 7 to 13 inches... 14 to 20 inches",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Thousands without power for a week or more",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+    "quote": "thousands were without power for a week or more",
+    "via": "page"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Boil-water notice lifted 18 November 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/newsreleases/city-asheville-lifts-systemwide-boil-water-notice-issued-after-hurricane-helene",
+    "quote": "On November 18, 2024, the City of Asheville Water Resources Department officially lifted the Boil Water Notice first issued after Hurricane Helene",
+    "via": "page"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Water system wrecked; landslides cut I-40 and I-26",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "The municipal water system was catastrophically damaged... landslides cut off access to several major interstates including I-40 and I-26",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "1916 flood: 15–16 July, more than $3 million, part of the Biltmore Estate flooded; land later became Biltmore Forest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "On July 15–16, 1916, the Asheville area was subject to severe flooding... more than $3 million in damage. Areas flooded included part of the Biltmore Estate",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA zone 7b (−15 to −12.2 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NC300_HS.png",
+    "quote": "Map shading at the Asheville dot matches the 7b legend colour; 7b: 5 to 10 °F, −15 to −12.2 °C",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Second source: Asheville zone 7b (2023), 7a (2012)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/f/us/north-carolina/asheville/climate-data",
+    "quote": "Asheville is located in USDA Plant Hardiness Zone 7b... 2012 Zone 7a",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "USDA: zone changes not necessarily reflective of climate change",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ars.usda.gov/news-events/news/research-news/2023/usda-unveils-updated-plant-hardiness-zone-map/",
+    "quote": "temperature updates to plant hardiness zones are not necessarily reflective of global climate change",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Henderson County grows about 85% of NC apples; warm days build sugar, cool nights store it",
+    "verdict": "supported",
+    "sourceUrl": "https://henderson.ces.ncsu.edu/2023/08/its-apple-harvest-time-in-henderson-county",
+    "quote": "the county produces 85% of North Carolina's apples... warm days to build sugars and cooler nights to store that sugar",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Helene cost 20–30% of the apple crop; Extension worked with growers",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ces.ncsu.edu/2024/11/hope-after-helene-extension-promotes-resilience-renewal-for-n-c-apple-growers/",
+    "quote": "some 20-30% of the annual apple crops was lost to Hurricane Helene",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Highbush for mountains with lows below 10 °F (−12 °C); rabbiteye not above 2,500 ft (about 760 m); pH 4.0–5.5; soil test",
+    "verdict": "supported",
+    "sourceUrl": "https://content.ces.ncsu.edu/growing-blueberries-in-the-home-garden",
+    "quote": "only highbush will consistently survive the minimum winter temperatures below 10°F that regularly occur in the mountains",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Buncombe County soil survey 2009 updates the 1954 survey",
+    "verdict": "supported",
+    "sourceUrl": "https://www.buncombecounty.org/common/soil/Buncombe_SoilSurvey.pdf",
+    "quote": "The 2009 Buncombe County soil survey updates the county survey first published in July 1954",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Tate: very deep, well drained, on benches, fans and toe slopes in coves",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TATE.html",
+    "quote": "very deep, well-drained, moderately permeable soil on benches, fans, and toe slopes in coves in the Blue Ridge",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Evard: residuum of high-grade metamorphic rock such as gneiss",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/E/EVARD.html",
+    "quote": "felsic to mafic, igneous and high-grade metamorphic rocks, such as mica gneiss, hornblende gneiss",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Autumn 2016: 1,600 firefighters, 19 fires in NC; poor air quality in Asheville",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires",
+    "quote": "1,600 firefighters fought 19 fires in his state... Poor air quality was an issue in Asheville and other parts of western North Carolina",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.climate",
+    "claim": "EPA: hurricane wind speeds and rainfall rates likely to increase; heavy rain up 27% since 1958; warmed 0.5–1 °F",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf",
+    "quote": "hurricane wind speeds and rainfall rates are likely to increase... increased by 27 percent in the Southeast",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "EPA: 20–40 days above 95 °F (35 °C) seventy years on, vs about 10",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf",
+    "quote": "Seventy years from now, temperatures are likely to rise above 95°F approximately 20 to 40 days per year in most of the state, compared with about 10 days",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "EPA: warming contributes to drought in some places",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf",
+    "quote": "increases humidity, average rainfall, and the frequency of heavy rainstorms in many places—but contributes to drought in others",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Mount Mitchell]",
+    "claim": "Mitchell July mean max 19.3 °C, January snowfall 49 cm (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mitchell",
+    "quote": "Mean daily maximum... Jul 66.8 (19.3)... Average snowfall Jan 19.2 (49)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Mount Mitchell]",
+    "claim": "Highest peak east of the Mississippi",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mitchell",
+    "quote": "The peak is the highest mountain in the United States east of the Mississippi River",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Asheville 94,589 (2020); county seat; most populous city in Western NC",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "county seat of Buncombe County. It is the most populous city in Western North Carolina... population of 94,589 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Woodfin 7,936 (2020); borders north side of Asheville; French Broad in west; incorporated 1971",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Woodfin,_North_Carolina",
+    "quote": "bordering the north side of the city of Asheville... The French Broad River flows through the western part of the town",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Weaverville 4,567 (2020); 654 m; Reems Creek Valley; incorporated 1875; commercial centre for farms",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Weaverville,_North_Carolina",
+    "quote": "established in the Reems Creek Valley... incorporated in 1875. The town developed as a regional commercial center serving surrounding agricultural communities",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Black Mountain 8,426 (2020); 711 m; southern end of Black Mountain range; Swannanoa rises at Swannanoa Gap",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Mountain,_North_Carolina",
+    "quote": "rising just 3 miles (5 km) to the east at Swannanoa Gap on the crest of the Appalachians",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Biltmore Forest 1,409 (2020); developed on land sold after the 1916 flood",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Biltmore_Forest,_North_Carolina",
+    "quote": "The Biltmore Company sold the affected land... The town of Biltmore Forest was chartered in 1923 and was developed on this land",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Biltmore House 1889–1895; largest privately owned house in US; 3,200 ha estate bisected by the French Broad; reopened November 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Biltmore_Estate",
+    "quote": "It is the largest privately owned house in the United States... approximately 8,000 acres... bisected by the French Broad River",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Craggy Gardens MP 364: 20-minute walk to 360-degree views; gnarled trees; rhododendron",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/blri/planyourvisit/craggy-gardens.htm",
+    "quote": "In just a 20 minute walk, enjoy spectacular 360-degree views from the summit of Craggy Pinnacle",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Folk Art Center MP 382: Southern Highland Craft Guild HQ; demonstrations in season; Mountains-to-Sea Trail",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/blri/planyourvisit/folk-art-center.htm",
+    "quote": "Headquarters of the Southern Highland Craft Guild, the Folk Art Center offers craft sales, demonstrations, and exhibits",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Mount Mitchell: NC 128 to a parking lot; steep paved 300 m trail through conifer forest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mitchell",
+    "quote": "a steep paved 980-foot (300 m) trail leads through a conifer forest to the summit",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "RAD: artists from the 1970s; about 80% damaged or destroyed; most businesses reopened by autumn 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/River_Arts_District",
+    "quote": "approximately 80% of the district's studios and buildings were damaged or destroyed... reopened by the Autumn of 2025",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Thomas Wolfe Memorial: ‘Dixieland’; state-owned since 1976; National Historic Landmark",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Wolfe",
+    "quote": "owned by the state of North Carolina since 1976 and designated as a National Historic Landmark... Wolfe called it \"Dixieland\"",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "BMC Museum + Arts Center founded in Asheville 1993; college 1933–1957",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Mountain_College",
+    "quote": "The Black Mountain College Museum + Arts Center , founded in 1993 in Asheville",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Mission Hospital 815 beds, Level I, HCA; only hospital; HCA monopoly concerns; new hospitals under construction",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "Mission Hospital , an 815-bed hospital and Level I trauma center operated by HCA Healthcare , is the only hospital in Asheville",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "I-40 and I-26; airport in southernmost portion; no passenger rail; NCDOT and Amtrak proposals to Salisbury",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "Passenger rail service is not available for the city... has proposed the restoration of train service between Asheville and Salisbury",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "City summary of Bowen report names affordability challenges",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ashevillenc.gov/news/asheville-housing-market-report-outlines-challenges-and-gains/",
+    "quote": "a study by Bowen National Research... affordability problems and areas that remain hard for the region",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history",
+    "claim": "Cherokee Nation; ‘where they race’; de Soto 1540; Davidson 1784 killed by Cherokee hunters",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "They called it Untokiasdiyi or Tokiyasdi... meaning \"Where they race\"",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Buncombe County 1792; Morristown renamed Asheville 1797 for Samuel Ashe; 300 enslaved in 1800",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "In 1797, Morristown was incorporated and renamed \"Asheville\" after North Carolina Governor Samuel Ashe",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Railroad from Salisbury 3 Oct 1880; textile, wood, mica",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "On October 3, 1880, the Western North Carolina Railroad completed its line from Salisbury to Asheville",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Eight banks failed 20 Nov 1930; highest per-capita debt; $56 million; paid over fifty years; Art Deco",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "On November 20, 1930, eight local banks failed... the city paid those debts over a period of fifty years",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "1922 a third Black; East Riverside; 1,250 families; a tenth a century later",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+    "quote": "1,250 families, more than half the city's black population, were forced to move",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Artists moved into abandoned buildings in the 1970s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/River_Arts_District",
+    "quote": "Artists had moved into abandoned buildings in the 1970s",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Biltmore: Hunt, Olmsted, 51,000 ha, Pinchot and Schenck, Biltmore Forest School 1898 first in US",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Biltmore_Estate",
+    "quote": "Schenck establishing the first forestry education program in the U.S. in 1898, the Biltmore Forest School",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Edith completed sale of 35,000 ha, nucleus of Pisgah NF; opened March 1930 at city request; 0.55 ha in city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Biltmore_Estate",
+    "quote": "opened Biltmore to the public at the request of the City of Asheville in March 1930",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Grove Park Inn: 1909 land near Sunset Mountain; Seely sketch; tents; opened 12 July 1913; granite; Fitzgerald about a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Omni_Grove_Park_Inn",
+    "quote": "The hotel was built in less than a year by workers housed in tents on the job site. It opened on July 12, 1913.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "BMC founders from Rollins; Blue Ridge Assembly then Lake Eden 1941 (Grove resort); Albers; Cage, Cunningham, Rauschenberg, Fuller dome",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Mountain_College",
+    "quote": "In May 1941, following the end of their lease at Blue Ridge Assembly, the College moved its operations to Lake Eden",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Wolfe: over 200 thinly disguised characters; stayed away eight years; returned 1937; died 1938; Riverside Cemetery",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Wolfe",
+    "quote": "its over 200 thinly disguised local characters. Wolfe chose to stay away from Asheville for eight years",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "CC BY-SA 4.0; aerial view of Blue Ridge Mountains in Asheville with fog, 25 July 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Ridge_Mountains_-_Asheville.jpg",
+    "quote": "Mountains - aerial view... View of Blue Ridge Mountains in Asheville, Buncombe County North Carolina with fog",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "The Black Mountains, crowned by Mount Mitchell at an elevation of 2,037 m, rise about 32 km northeast of downtown.",
+    "now": "Mount Mitchell, at an elevation of 2,037 m in the Black Mountains, rises about 32 km northeast of downtown.",
+    "why": "The 32 km figure is the distance to Mount Mitchell's summit; the Black Mountains range begins at Black Mountain town, about 20 km east."
+   },
+   {
+    "field": "place.biome",
+    "was": "Southern Appalachian hardwood forest on the basin slopes, with red spruce and Fraser fir forest on the highest surrounding summits such as Mount Mitchell.",
+    "now": "Appalachian oak forest on the slopes around the basin, with red spruce and Fraser fir forest on the highest surrounding summits such as Mount Mitchell.",
+    "why": "No source named ‘Southern Appalachian hardwood forest’; the Forest Service’s Blue Ridge Mountains section description says Küchler types are Appalachian oak forest and that oaks now dominate."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Fog often fills the river bottoms at dawn and burns off by mid-morning, leaving warm afternoons under wooded ridges.",
+    "now": "Fog often fills the river valleys around sunrise, and warm afternoons follow under wooded ridges.",
+    "why": "No source for fog burning off ‘by mid-morning’; NWS says valley fog is densest around sunrise."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "The ranges that ring the basin also take moisture from passing storms before it reaches the French Broad valley, which a NOAA booklet on western North Carolina describes as a rain shadow;",
+    "now": "Southerly winds rise and shed rain on the southeastern side of the mountains and sink on the northwestern side, where the French Broad valley lies, a pattern a National Weather Service study links to drier conditions around Asheville and an archived NOAA booklet calls a rain shadow;",
+    "why": "The mechanism is now tied to the NWS Morristown precipitation study (upslope southerly flow, downslope on the northwestern side); ‘ranges that ring the basin’ was not what the sources say."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Official series descriptions for common mountain soils such as Evard (formed in residuum from gneiss) and Tate (deep loams on benches and in coves) fit the basin,",
+    "now": "Official series descriptions for mountain soils such as Evard (residuum of high-grade metamorphic rock such as gneiss) and Tate (very deep, well-drained soils on benches, fans and toe slopes in coves) describe soils common in the Blue Ridge,",
+    "why": "Matched to the wording of the series descriptions; no source says these series ‘fit the basin’ specifically."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "NC State Extension calls Henderson County, Buncombe’s neighbour to the south, the heart of the state’s apple industry, growing roughly 80–85% of North Carolina’s crop, and credits the mountain elevations for warm days that build sugar and cool nights that help fruit keep it. Helene damaged orchards in 2024, and Extension has since worked with growers on recovery.",
+    "now": "NC State Extension says Henderson County, Buncombe’s neighbour to the south, grows about 85% of North Carolina’s apples, and credits its elevations for warm days that build sugar in the fruit and cooler nights that help store it. Helene cost the state’s growers some 20–30% of the year’s crop in 2024, and Extension has since worked with them on recovery.",
+    "why": "Extension gives 85%, not 80–85%; ‘heart of the apple industry’ wording not found; Helene loss figure added from the Extension article."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 2023 USDA map puts Asheville in zone 7b, up from 7a on the 2012 map.",
+    "now": "The 2023 USDA map puts Asheville in zone 7b; the 2012 map had it in 7a.",
+    "why": "‘Up from’ implies a warming trend that USDA says zone changes do not necessarily show."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "In November 2016 about 15 wildfires burned roughly 17,800 ha across western North Carolina; in the editor’s reading, the forested ridges around the city carry the same fuels, and Helene’s fallen timber adds to them.",
+    "now": "In autumn 2016, during a severe drought, 1,600 firefighters fought 19 wildfires in North Carolina, and poor air quality reached Asheville; in the editor’s reading, the forested ridges around the city carry the same fuels, and Helene’s fallen timber adds to them.",
+    "why": "The ‘about 15 fires, 17,800 ha’ figure was an interim snapshot from a page that could not be opened (later totals were far higher); replaced with Wikipedia’s summary of the 2016 fires."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Smoke from the November 2016 western North Carolina wildfires brought Code Red air quality forecasts to Asheville and Buncombe County on 14 and 18 November 2016.",
+    "now": "During the autumn 2016 wildfires in the southern Appalachians, poor air quality was an issue in Asheville and other parts of western North Carolina.",
+    "why": "The Code Red dates of 14 and 18 November 2016 came from pages that could not be opened, and search results gave different alert levels for Asheville; replaced with a sourced general statement."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "and EPA warns droughts may grow more severe.",
+    "now": "and EPA notes that a warmer climate brings heavier rainstorms in many places but contributes to drought in others.",
+    "why": "EPA’s wording is that warming ‘contributes to drought in others’ and that more severe droughts could cause crop failures; it makes no specific drought forecast for this area."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "one near Fairview in Buncombe County killed 11 people (NWS).",
+    "now": "one near Fairview in Buncombe County killed 11 people by the NWS count, 13 by a later USGS account.",
+    "why": "USGS reports the Craigtown (Fairview) debris flow claimed 13 lives."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Mission Hospital, an 815-bed Level I trauma centre run by HCA Healthcare, is the city’s only hospital, and state lawmakers have raised concerns about HCA’s hold on hospital care in the area. Interstates 40 and 26 cross the city and the regional airport lies at its southern edge; the last passenger train left in 1968, and the state and Amtrak have proposed restoring service to Salisbury. The city’s summary of a Bowen National Research housing report names affordability as a continuing challenge for the region.",
+    "now": "Mission Hospital, an 815-bed Level I trauma centre run by HCA Healthcare, is the only hospital in Asheville by Wikipedia’s account, apart from a veterans’ medical centre, and state lawmakers have raised concerns about HCA’s monopoly on hospital services in the area; smaller AdventHealth and Novant Health hospitals were under construction nearby in 2026. Interstates 40 and 26 cross the city and the regional airport lies at its southern edge; passenger trains no longer serve the city, and the state and Amtrak have proposed restoring service to Salisbury. The city’s summary of a Bowen National Research housing report names affordability as a continuing challenge for the region.",
+    "why": "‘The last passenger train left in 1968’ conflicts with Wikipedia’s transport section (Asheville–Salisbury service ended 1975; service moved to Biltmore station in 1968). ‘Only hospital’ softened: the city also has a VA medical center, and new hospitals are under construction."
+   },
+   {
+    "field": "profile.deepSections[basin-below-higher-ridges].paragraphs[1]",
+    "was": "The ranges around the basin also intercept rain. A NOAA booklet on western North Carolina’s climates describes a rain shadow over the French Broad valley near Asheville, and the atlas records point the same way: about 1,170 mm a year here, about 1,440 mm at Black Mountain up the Swannanoa, and about 2,300 mm at Highlands on the southern escarpment. The airport normal, about 1,260 mm over 1991–2020, is a little higher than the grid.",
+    "now": "The ranges also intercept rain. A National Weather Service study of the southern Appalachians found that southerly winds rise and drop rain on the southeastern side of the mountains, then sink on the northwestern side, leaving a sharp gradient from southwest North Carolina into the Asheville area; an archived NOAA booklet on western North Carolina’s climates calls the French Broad valley near Asheville a rain shadow. The atlas records point the same way: about 1,170 mm a year here, about 1,440 mm at Black Mountain up the Swannanoa, and about 2,300 mm at Highlands on the southern escarpment. The airport normal, about 1,260 mm over 1991–2020, is a little higher than the grid.",
+    "why": "Rain-shadow mechanism now rests on an NWS page that was opened; the booklet was seen only in a search summary."
+   },
+   {
+    "field": "profile.deepSections[slopes-trees-and-debris-flows].paragraphs[0]",
+    "was": "one near Fairview in Buncombe County that killed 11 people.",
+    "now": "…killed 11 people; USGS later put the toll of that debris flow, in the Craigtown community, at 13.",
+    "why": "USGS story gives 13 deaths at Craigtown in Fairview."
+   },
+   {
+    "field": "profile.deepSections[growing-in-a-7b-basin].paragraphs[1]",
+    "was": "NC State Extension calls neighbouring Henderson County the centre of the state’s apple industry and credits warm days and cool nights for building sugar in the fruit.",
+    "now": "…grows about 85% of North Carolina’s apples…",
+    "why": "Extension’s stated figure is 85%; ‘centre of the industry’ wording not found."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "Later in the century EPA expects most of North Carolina to see about 20–40 days a year above 35 °C, against about 10 now;",
+    "now": "EPA’s 2016 fact sheet expects most of North Carolina to see about 20–40 days a year above 35 °C seventy years on, against about 10 at the time;",
+    "why": "EPA gives a horizon of ‘seventy years from now’ in 2016 and ‘today’ meant 2016."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The rain shadow over the French Broad valley rests on a NOAA booklet seen only in a search summary,",
+    "now": "The rain shadow over the French Broad valley rests on an NWS precipitation study and a NOAA booklet seen only in a search summary,",
+    "why": "Source for the rain shadow updated."
+   },
+   {
+    "field": "history.why",
+    "was": "so summer afternoons average about 28 °C rather than climbing into the thirties. Higher ranges on every side catch much of the rain before storms reach the French Broad valley, which a NOAA booklet describes as a rain shadow.",
+    "now": "so summer afternoons average about 28 °C, cooler than cities farther east. Southerly winds shed much of their rain on the far side of the mountains and sink toward the French Broad valley, which a NOAA booklet describes as a rain shadow.",
+    "why": "‘Ranges on every side’ is not what the NWS study says (upslope on the southeastern side, downslope on the northwestern side)."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "Frederick Law Olmsted found much of that land worn out and advised",
+    "now": "Frederick Law Olmsted, unimpressed by the condition of that land, advised",
+    "why": "Wikipedia says Olmsted ‘was not impressed with the condition’ of the land; ‘worn out’ overstated it."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "bought land on the slope of Sunset Mountain for a hotel",
+    "now": "bought land near Sunset Mountain for a hotel",
+    "why": "Wikipedia: they bought ‘approximately 400 acres near Sunset Mountain’."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Fog among the Blue Ridge Mountains at Asheville, North Carolina, photographed in July 2020",
+    "now": "Aerial view of the Blue Ridge Mountains in fog at Asheville, North Carolina, July 2020",
+    "why": "Commons description calls it an aerial view."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[growing-in-a-7b-basin].paragraphs[0]",
+    "claim": "Buncombe County’s Extension office notes that 7a and 7b are now the most common zones across the region",
+    "why": "The Extension page could not be opened and no search result states this."
+   }
+  ]
  }
 }

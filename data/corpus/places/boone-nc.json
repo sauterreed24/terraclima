@@ -10,22 +10,20 @@
   "name": "Boone (High Country)",
   "lat": 36.2168,
   "lon": -81.6746,
-  "elevationM": 995,
-  "reliefContext": "High Blue Ridge Escarpment at 1000 m — a climate transect into near-New England character at Southern latitude.",
-  "biome": "Northern hardwoods in a Southern setting",
-  "koppen": "Cfb / Dfb transition",
+  "elevationM": 985,
+  "reliefContext": "Boone lies in the Blue Ridge Mountains at an elevation of 985 m, the county seat of a Watauga County that is mountainous from end to end. Howard Knob rises about 300 m above the town and the Appalachian State campus, the South Fork of the New River rises in Boone, and Grandfather Mountain, about 17 km southwest, reaches 1,818 m at Calloway Peak, the county’s highest point.",
+  "biome": "Northern hardwood forest of sugar maple, American beech, yellow buckeye and yellow birch on high knobs such as Elk Knob, with remnants of Southern Appalachian spruce–fir on the highest summits, including Grandfather Mountain",
+  "koppen": "Cfb",
   "archetypes": [
-   "mild-winter-foothills",
-   "thermal-belt",
-   "cloud-forest"
+   "humidity-refuge"
   ],
   "drivers": [
    "elevation-lapse-rate",
    "orographic-lift"
   ],
-  "summaryShort": "A 1000-meter ridge town where summer afternoons average 25–26°C and winter brings real snow — New England climate at 36° latitude.",
-  "summaryImmersive": "Boone sits at about 1000 m on the Blue Ridge of North Carolina, high enough that its weather resembles New England more than the Piedmont below. Summer afternoons average about 25°C and nights about 15°C. Winter brings real cold and about 140 cm of snow, with afternoons near 7°C and nights near −4°C. The ridge catches moisture from both the Gulf and the Atlantic, so about 1530 mm of precipitation falls in a year, and cloudy, windy days are common. Northern hardwoods and spruce grow on the higher slopes. Heavy-rain floods and landslides on steep ground are the main hazards, as Hurricane Helene showed in 2024.",
-  "whyDistinct": "Extreme elevation for the latitude produces a northern-feeling climate within the Southeast.",
+  "summaryShort": "A college town at an elevation of 985 m on the Blue Ridge, where July afternoons average about 26°C, winters bring snow and heavy rain is the main hazard.",
+  "summaryImmersive": "On a July afternoon in Boone the air is near 26°C, several degrees cooler than the lowlands to the south and east. Boone sits at an elevation of 985 m in the Blue Ridge, and height does most of the work: summer afternoons average about 25°C and nights about 15°C, while winter afternoons hold near 7°C and nights fall to about −4°C, with snow on the ground on about 54 days a year. About 1,530 mm of rain and snow falls in an average year, spread across every month, partly because moist air forced up the mountains cools and drops its water. Appalachian State University fills the town with students, and the Blue Ridge Parkway, Grandfather Mountain and Beech Mountain’s ski slopes draw visitors through the year. The same steep ground that keeps summers cool sheds water fast: Helene flooded downtown Boone in September 2024.",
+  "whyDistinct": "Air cools as it rises, so a town at an elevation of 985 m starts several degrees cooler than the Carolina lowlands. Against Asheville, about 105 km southwest and about 335 m lower, the atlas record gives Boone summer afternoons near 25°C rather than 28°C, and snow on the ground on about 54 days a year rather than 14. The same mountains force passing moist air upward; Watauga County’s climate is described as wetter partly because of this orographic lifting, and Boone’s record gives about 1,530 mm a year against Asheville’s 1,170 mm. Boone has the highest elevation of any town of more than 10,000 people east of the Mississippi.",
   "climate": {
    "tempHighC": [
     4.1,
@@ -70,18 +68,18 @@
     104
    ],
    "snowCm": [
-    40,
-    36,
-    25,
-    6,
+    16.8,
+    17,
+    12.2,
+    2.5,
     0,
     0,
     0,
     0,
     0,
-    0,
-    8,
-    26
+    0.8,
+    2.5,
+    13.2
    ],
    "humidity": [
     67,
@@ -113,66 +111,80 @@
    ],
    "annualPrecipMm": 1342,
    "frostFreeDays": 150,
-   "hardinessZone": "6a"
+   "hardinessZone": "7a"
   },
   "soil": {
-   "texture": "Acidic loam over schist",
+   "texture": "Very deep, well-drained loams of the Watauga series on ridges and side slopes; texture varies from lot to lot",
    "drainage": "good",
    "phRange": [
-    4.8,
-    5.8
+    4.5,
+    6.0
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The Watauga soil series was established in this county in 1941 and covers very deep, well-drained soils on gently sloping to very steep ridges and side slopes of the Southern Blue Ridge. Its typical profile is moderately acid at the surface and strongly acid below, and the series is described as very strongly to moderately acid unless limed; the pH range of 4.5–6.0 here is the editor’s conversion of those classes, not a published pH figure, and water holding is also an estimate. Test before liming or planting."
   },
   "growability": {
    "score": 62,
-   "hardinessZone": "6a",
+   "hardinessZone": "7a",
    "growsWell": [
-    "Apples",
-    "Cabbage",
-    "Short-season fruit"
+    "Heirloom apples such as Swiss Limbertwig, Roxbury Russet, Virginia Beauty and Yellow Transparent, offered in the county extension and 4-H fruit plant sales",
+    "Junaluska, a fall apple the extension chart lists as resistant to scab, cedar apple rust, powdery mildew and fire blight in research studies",
+    "Fraser fir, native to the region’s high peaks above about 1,200 m and grown in quantity for Christmas trees in Watauga County",
+    "Cabbage, once grown so widely that Boone had a sauerkraut plant"
    ],
    "tricky": [
-    "Heat-demanding crops"
-   ]
+    "Apple varieties prone to scab, which abundant rain and heavy humidity encourage",
+    "Long-season, heat-loving crops: the atlas record gives only about 1,460 growing degree days above 10°C",
+    "Plants rated only for zone 7b or warmer, especially on the colder ground the 2023 map shows as 6b"
+   ],
+   "orchard": "Watauga County’s extension office sells heirloom and disease-resistant apples each spring and warns that apple scab thrives on abundant rainfall and heavy humidity, which this wet climate supplies, so resistant varieties such as Junaluska are the safer choice. Plant varieties whose bloom periods overlap so they pollinate each other; in the editor’s reading, slopes that shed cold air are safer for blossoms than hollows.",
+   "homeGarden": "The 2023 USDA map puts Boone in zone 7a, with patches of 6b on higher ground nearby. The atlas record gives about 183 frost-free days but frost on about 110 nights a year and only about 1,460 growing degree days, so in the editor’s reading cool-season vegetables do better than long-season heat lovers; steep lots limit level, sunny beds."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "North Carolina averages more than 5,000 wildfires a year, with fire seasons in spring and autumn; Helene’s fallen trees fed fires in 2025, and in November 2025 the Banner Elk Highway Fire in the High Country burned about 65 ha after debris burning escaped."
    },
    "flood": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "Helene impacts."
+    "note": "Boone’s cooperative station recorded about 423 mm from 25 to 27 September 2024 as Helene arrived; downtown flooded, and 140 housing units in town had been condemned by 5 October. Check flood zones along Boone Creek and the South Fork."
    },
    "drought": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Rain falls in every month, about 100–155 mm on average, and the longest dry spell of an average year is about 15 days; NWS Blacksburg still recorded severe drought in part of its area in summer 2024."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The atlas record averages no days above 35°C and no nights above 20°C; EPA expects 20–40 such days a year across most of North Carolina within seventy years, and in the editor’s reading far fewer at this height."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −17°C in the atlas record, Boone fell to −31°C on 21 January 1985, and blizzard-like conditions are not unusual in winter."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "During the autumn 2016 southern Appalachian fires, poor air quality affected Asheville and other parts of western North Carolina."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Watauga County’s rugged, high terrain amplifies wind; before Helene’s rain, tornado warnings covered Boone, and NWS Blacksburg counted six Helene tornadoes in its forecast area."
    },
    "landslide": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "USGS mapping after Helene focused on parts of Watauga, Avery and Ashe counties, where debris flows tore tracks up to about 1.1 km long down steep slopes; check the slope above any property."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland in the Blue Ridge at an elevation of 985 m, far above the reach of sea-level rise and storm surge."
    }
   },
   "scores": {
@@ -186,147 +198,1219 @@
   "liveSignals": {
    "costPressure": 58,
    "accessFriction": 42,
-   "note": "Appalachian State, second-home demand, and outdoor-tourism traffic pressure housing and roads, but Watauga Medical Center gives Boone an unusually strong service anchor for a small mountain town. Winter weather, landslide/flood exposure, and curving High Country roads are the practical friction points.",
+   "note": "At the 2020 census Boone had 7,217 housing units, 13.4% of them vacant, and a median age of 21.6, so in the editor’s reading Appalachian State shapes the rental market; across Watauga County 34.4% of housing units stood vacant. The county has no interstate highway, airline passengers use Charlotte, Greensboro or the Tri-Cities, AppalCART runs free town buses, and Watauga Medical Center in Boone is licensed for 117 beds.",
    "sources": [
     {
-     "label": "U.S. Census QuickFacts - Boone town",
-     "url": "https://www.census.gov/quickfacts/fact/table/boonetownnorthcarolina/PST045225"
+     "label": "Wikipedia — Boone, North Carolina (2020 census housing units and median age)",
+     "url": "https://en.wikipedia.org/wiki/Boone,_North_Carolina"
     },
     {
-     "label": "UNC Health Appalachian - Watauga Medical Center",
-     "url": "https://www.unchealthappalachian.org/locations/profile/watauga-medical-center/"
+     "label": "Wikipedia — Watauga County, North Carolina (2020 census housing, highways, airports, AppalCART)",
+     "url": "https://en.wikipedia.org/wiki/Watauga_County,_North_Carolina"
     },
     {
-     "label": "High Country Regional Hazard Mitigation Plan",
-     "url": "https://www.ashecountygov.com/hifi/files/departments/emergency-management/High_Country_Regional_Hazard_Mitigation_Plan_Update_20170907_PUBLIC_reduced.pdf"
+     "label": "Appalachian Regional Healthcare System — The future of healthcare at Watauga Medical Center (117 licensed beds)",
+     "url": "https://apprhs.org/future-healthcare-watauga-medical-center/"
     }
    ]
   },
   "relocationFit": [
-   "summer-heat refugees"
+   "summer-heat refugees",
+   "college-town life",
+   "four-season living",
+   "outdoor recreation",
+   "remote workers who accept winter driving"
   ],
   "travelFit": [
-   "Appalachian Trail",
-   "ski"
+   "Blue Ridge Parkway",
+   "summer escape",
+   "autumn colour",
+   "skiing",
+   "old-time and bluegrass music"
   ],
-  "whoWouldLove": "People who want New-England feel in the South.",
-  "whoMightNot": "Flood-averse.",
-  "confidence": "high"
+  "whoWouldLove": "People who want cool summer afternoons near 25°C, real snow in winter, a lively university town with a hospital, and the Blue Ridge Parkway and Grandfather Mountain close by.",
+  "whoMightNot": "Anyone who dislikes winter driving on steep roads, wants a quiet town when students are in residence, or would worry about flash floods and landslides on mountain lots.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "placeId": "asheville-nc",
+    "label": "Asheville, NC",
+    "note": "About 105 km southwest of Boone and about 335 m lower, at an elevation of about 650 m: the atlas record gives summer afternoons near 28°C against Boone’s 25°C, about 1,170 mm of precipitation against 1,530 mm, and snow on the ground on about 14 days against 54."
+   },
+   {
+    "placeId": "burkes-garden-va",
+    "label": "Burke’s Garden, VA",
+    "note": "About 101 km north-northeast of Boone, a high, nearly enclosed basin at an elevation of about 920 m where cold air pools: summer afternoons are much the same, near 26°C, but winter nights near −5°C and snow on the ground on about 76 days a year run colder than Boone’s."
+   },
+   {
+    "label": "Grandfather Mountain",
+    "note": "About 17 km southwest of Boone, Grandfather Mountain rises to 1,818 m at Calloway Peak, about 830 m above the town; its summits carry a spruce–fir island, fir trees bent by prevailing westerly winds, and an attraction sometimes closed by bad weather in late autumn, winter and early spring."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Boone",
+    "role": "hub",
+    "population": "19,092 (2020)",
+    "note": "Watauga County seat and home of Appalachian State University; the largest community and economic hub of the High Country, with a median age of 21.6 at the 2020 census."
+   },
+   {
+    "name": "Blowing Rock",
+    "role": "town",
+    "population": "1,376 (2020)",
+    "note": "About 10 km south of Boone, a town on the crest of the Blue Ridge split between Watauga and Caldwell counties; Moses Cone’s Flat Top Manor is among its National Register sites."
+   },
+   {
+    "name": "Valle Crucis",
+    "role": "village",
+    "population": "436 (2020)",
+    "note": "About 10 km west of Boone along NC 194, beside Dutch Creek and the Watauga River; home of the original Mast General Store and a low, flood-prone village centre."
+   },
+   {
+    "name": "Beech Mountain",
+    "role": "resort",
+    "population": "675 (2020)",
+    "note": "About 19 km west of Boone, a ski and second-home town on Beech Mountain whose population swells to as many as 10,000 at the peak of ski season."
+   },
+   {
+    "name": "Deep Gap",
+    "role": "hamlet",
+    "note": "About 15 km east of Boone, where the Blue Ridge Parkway crosses US 421; Doc Watson was born here and lived here until his death in 2012."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the carriage trails at Moses H. Cone Memorial Park",
+    "kind": "trail",
+    "season": "autumn",
+    "note": "A National Park Service estate on the Blue Ridge Parkway at Blowing Rock with about 40 km of carriage trails, two lakes and Flat Top Manor, built in 1899–1900; the most visited recreation area on the Parkway."
+   },
+   {
+    "label": "See the Linn Cove Viaduct from the Tanawha Trail",
+    "kind": "vista",
+    "season": "autumn",
+    "note": "The Parkway’s most famous bridge curves around Grandfather Mountain; it opened in 1987 to complete the road. Visitors cannot walk on it, but boardwalks at Rough Ridge on the Tanawha Trail give views."
+   },
+   {
+    "label": "Grandfather Mountain and the Mile High Swinging Bridge",
+    "kind": "vista",
+    "season": "summer",
+    "note": "About 17 km southwest of Boone; Hugh Morton’s 1952 bridge is in the ticketed attraction, while the state park backcountry offers rugged trails. Parts close in bad weather."
+   },
+   {
+    "label": "Hike Elk Knob State Park",
+    "kind": "trail",
+    "season": "spring",
+    "note": "About 13 km north of Boone, a state park opened in 2003 around an amphibolite peak with northern hardwood forest, flame azalea, Gray’s lily and the headwaters of the North Fork New River."
+   },
+   {
+    "label": "Watch Horn in the West",
+    "kind": "culture",
+    "season": "summer",
+    "note": "Kermit Hunter’s outdoor drama of Revolutionary-era mountain settlers, staged at the Daniel Boone Amphitheater in Boone every summer since 1952 except 2020."
+   },
+   {
+    "label": "Ride Tweetsie Railroad",
+    "kind": "historic",
+    "season": "summer",
+    "note": "A Wild West theme park between Boone and Blowing Rock with a train ride of about 4.8 km behind one of two historic narrow-gauge steam engines. No. 12, the only surviving narrow-gauge engine of the line that once ran to Boone, was taken out of service for a rebuild in August 2024."
+   },
+   {
+    "label": "Visit the original Mast General Store in Valle Crucis",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "About 10 km west of Boone, in a village whose Mast Farm, Episcopal mission and historic district are on the National Register of Historic Places."
+   },
+   {
+    "label": "Ski at Beech Mountain",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "About 19 km west of Boone; the town’s ski resort and cool summers draw second-home owners from the Carolinas, Georgia and Florida."
+   }
+  ]
  },
  "experience": {
-  "feel": "Boone feels like a northern mountain town perched on a Southern ridge. At nearly 1,000 m on the Blue Ridge, July afternoons top out in the mid-20s while the Piedmont below swelters, cloud and fog pour over the escarpment, and winter brings real snow and ice, with rime frosting the trees on the high peaks nearby.",
+  "feel": "Cool, wet and changeable for the South. July afternoons reach about 26°C, far cooler than the lowlands to the south and east, rain falls in every month, winter nights drop below freezing and snow lies on the ground on about 54 days a year, so Boone feels more like a northern mountain town than its latitude suggests.",
   "seasons": {
-   "winter": "A true winter by Southern measure: afternoons near 7°C, nights near −4°C, and about 100 cm of snow over the season. Northwest winds bring snow showers that the valleys below never see.",
-   "spring": "Late and cool, with afternoons near 17°C. Frost can linger into May, and the ridges are often in cloud while the rhododendrons wait to bloom.",
-   "summer": "This is the reason people come. Afternoons hold near 25°C and nights near 15°C, with frequent showers and fog along the escarpment.",
-   "autumn": "Color peaks in early to mid October, ahead of the lower mountains. Afternoons run about 17°C, and the first flurries can show up before November ends."
+   "winter": "Afternoons near 7°C and nights near −4°C, with snow on the ground on about 54 days a year. The Boone 1 SE station’s 1991–2020 normal is about 65 cm of snowfall a season, most of it from December to March, and blizzard-like conditions are not unusual; the coldest night of an average year reaches about −17°C.",
+   "spring": "Afternoons climb from about 12°C in March to 21°C in May, and nights from near 0°C to about 9°C, with occasional snow still in April. On Elk Knob, about 13 km north, flame azalea and Gray’s lily grow among sugar maple, beech and yellow birch.",
+   "summer": "Afternoons near 25°C and nights near 15°C; July, the warmest month, averages about 26°C in the afternoon, and the atlas record averages no days above 35°C. July and August each bring about 140–150 mm of rain, so the woods stay green.",
+   "autumn": "Afternoons ease from about 22°C in September to 12°C in November, and nights from about 12°C to near freezing. September is the wettest month, at about 154 mm, the season when tropical remnants such as Helene in 2024 can unload on the mountains; snow usually starts in November."
   },
-  "travelerFit": "Visitors come for the Blue Ridge Parkway, Grandfather Mountain, cool summer hiking and small ski hills in winter. October weekends are the busiest of the year.",
-  "residentFit": "It suits people leaving lowland heat who want a college town with snow, and who accept steep roads, a wet climate and careful winter driving.",
-  "texture": "Heavy rain is the hazard: steep terrain turns the remnants of tropical storms into flash floods and landslides, as Helene did in 2024. Ice and fog make winter roads slow."
+  "travelerFit": "Visitors come for the Blue Ridge Parkway, Moses Cone’s carriage trails, Grandfather Mountain’s swinging bridge, Horn in the West, Tweetsie Railroad, bluegrass and old-time music, and skiing at Beech Mountain in winter.",
+  "residentFit": "It suits people leaving lowland heat who want a college town with real winters and a regional hospital, and who accept steep roads, no interstate, a large student population and the flood and landslide exposure of mountain terrain.",
+  "texture": "The height that keeps summer cool also wrings water out of storms. Helene’s rain in September 2024 flooded downtown Boone, closed Appalachian State for days and set off landslides across the county, and winter snow and wind make mountain driving slow."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA - Boone coop normals",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Grid-only climatology; station validation pending. Grid cell at an elevation of 994 m."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Boone 1 SE, NC (USC00310982), annual and seasonal normals",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00310982&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,DJF-TMAX-NORMAL,JJA-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMIN-NORMAL&includeStationName=true&includeStationLocation=1",
+    "note": "Station at an elevation of 945 m, about 3 km east of the atlas point; annual snowfall normal about 65 cm, precipitation about 1,502 mm, winter highs about 6.5°C and lows about −4.8°C, summer highs about 25.3°C and lows about 13.3°C."
    },
    {
-    "label": "Weather Spark - Boone average weather",
-    "kind": "other",
-    "url": "https://weatherspark.com/y/17975/Average-Weather-in-Boone-North-Carolina-United-States-Year-Round"
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, North Carolina",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NC300_HS.png"
    },
    {
-    "label": "Climate-Data.org - Boone humidity and sunshine",
-    "kind": "other",
-    "url": "https://en.climate-data.org/north-america/united-states-of-america/north-carolina/boone-18171/",
-    "note": "Humidity is reported directly; sunshinePct is approximated from reported average daily sun hours divided by possible daylight at Boone latitude."
+    "label": "US EPA — What Climate Change Means for North Carolina (EPA 430-F-16-035, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf"
    },
    {
-    "label": "UNC Health Appalachian - Watauga Medical Center",
-    "kind": "other",
-    "url": "https://www.unchealthappalachian.org/locations/profile/watauga-medical-center/"
+    "label": "NWS Blacksburg — Top weather events of 2024 (Helene)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/rnk/Top5WxEvents2024"
    },
    {
-    "label": "High Country Regional Hazard Mitigation Plan",
-    "kind": "other",
-    "url": "https://www.ashecountygov.com/hifi/files/departments/emergency-management/High_Country_Regional_Hazard_Mitigation_Plan_Update_20170907_PUBLIC_reduced.pdf"
+    "label": "USGS — Field observations of landslides from Hurricane Helene in the Blue Ridge of northwestern North Carolina and northeastern Tennessee (Merschat, 2025)",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/media/videos/field-observations-landslides-hurricane-helene-blue-ridge-northwestern-north-carolina"
    },
    {
-    "label": "U.S. Census QuickFacts - Boone town",
+    "label": "National Park Service — Linn Cove Viaduct, Blue Ridge Parkway",
     "kind": "other",
-    "url": "https://www.census.gov/quickfacts/fact/table/boonetownnorthcarolina/PST045225"
+    "url": "https://www.nps.gov/blri/planyourvisit/linn-cove-viaduct.htm"
+   },
+   {
+    "label": "Wikipedia — Boone, North Carolina (history, climate table, 2020 census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Boone,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Watauga County, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Watauga_County,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Appalachian State University",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Appalachian_State_University"
+   },
+   {
+    "label": "Wikipedia — Grandfather Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grandfather_Mountain"
+   },
+   {
+    "label": "Wikipedia — Effects of Hurricane Helene in North Carolina (Watauga County)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Helene_in_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Blowing Rock, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Blowing_Rock,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Beech Mountain, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Beech_Mountain,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Valle Crucis, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Valle_Crucis,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Deep Gap, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Deep_Gap,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Elk Knob State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Elk_Knob_State_Park"
+   },
+   {
+    "label": "Wikipedia — Howard Knob",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Howard_Knob"
+   },
+   {
+    "label": "Wikipedia — Tweetsie Railroad",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tweetsie_Railroad"
+   },
+   {
+    "label": "Wikipedia — East Tennessee and Western North Carolina Railroad",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/East_Tennessee_and_Western_North_Carolina_Railroad"
+   },
+   {
+    "label": "Wikipedia — Doc Watson",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Doc_Watson"
+   },
+   {
+    "label": "Wikipedia — Horn in the West",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Horn_in_the_West"
+   },
+   {
+    "label": "Wikipedia — Moses H. Cone Memorial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Moses_H._Cone_Memorial_Park"
+   },
+   {
+    "label": "Wikipedia — New River (Kanawha River tributary)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/New_River_(Kanawha_River_tributary)"
+   },
+   {
+    "label": "Wikipedia — Fraser fir",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fraser_fir"
+   },
+   {
+    "label": "Wikipedia — 2025 North Carolina wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2025_North_Carolina_wildfires"
+   },
+   {
+    "label": "Wikipedia — 2016 Southeastern United States wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires"
+   },
+   {
+    "label": "NC State Climate Office — Rapid reaction: historic flooding follows Helene in western NC (Boone three-day total)",
+    "kind": "academic",
+    "url": "https://climate.ncsu.edu/blog/2024/09/rapid-reaction-historic-flooding-follows-helene-in-western-nc/",
+    "note": "Read through a web-search summary; the page itself was not opened. Boone 1 SE cooperative station about 423 mm, 25–27 September 2024."
+   },
+   {
+    "label": "NC Cooperative Extension, Watauga County — 2024 apple chart and apple fact sheet",
+    "kind": "usda",
+    "url": "https://watauga.ces.ncsu.edu/wp-content/uploads/2024/01/2024-Apple-Chart-final.pdf",
+    "note": "Read through a web-search summary; the PDF itself was not opened."
+   },
+   {
+    "label": "USDA NRCS — Official soil series description: Watauga",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WATAUGA.html",
+    "note": "Read through a web-search summary; the page itself was not opened."
+   },
+   {
+    "label": "Appalachian Regional Healthcare System — Watauga Medical Center",
+    "kind": "other",
+    "url": "https://apprhs.org/future-healthcare-watauga-medical-center/",
+    "note": "Read through a web-search summary; the page itself was not opened."
+   },
+   {
+    "label": "Wikimedia Commons — Boone NC - aerial.jpg (CC BY 2.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Boone_NC_-_aerial.jpg"
+   },
+   {
+    "label": "AP via ABC News — After Helene’s destruction, a mountain town reliant on fall tourism wonders what’s next",
+    "kind": "other",
+    "url": "https://abcnews.go.com/US/wireStory/after-helenes-destruction-mountain-town-reliant-fall-tourism-114403613",
+    "note": "Read through a web-search summary; King Street flooding."
+   },
+   {
+    "label": "WataugaOnline — Banner Elk Fire Rescue statement on 160-acre wildfire",
+    "kind": "other",
+    "url": "https://wataugaonline.com/banner-elk-fire-rescue-statement-on-historic-160-acre-wildfire",
+    "note": "Read through a web-search summary; about 160 acres (about 65 ha), debris burning."
+   },
+   {
+    "label": "ARHS — ARHS now UNC Health Appalachian",
+    "kind": "other",
+    "url": "https://apprhs.org/arhs-now-unchappalachian/",
+    "note": "Read through a web-search summary; renamed July 2023."
+   },
+   {
+    "label": "NC Cooperative Extension, Watauga County — 2021 fruit plant sale",
+    "kind": "usda",
+    "url": "https://watauga.ces.ncsu.edu/2021/02/watauga-fruit-plant-sale-now-open",
+    "note": "Read through a web-search summary."
+   },
+   {
+    "label": "Watauga County 4-H — A Bite of Heritage: Heirloom Apples (2013)",
+    "kind": "other",
+    "url": "https://watauga4h.blogspot.com/2013/02/heirloom-apples.html",
+    "note": "Read through a web-search summary."
+   },
+   {
+    "label": "NC Cooperative Extension, Watauga County — Apple fact sheet (2018)",
+    "kind": "usda",
+    "url": "https://watauga.ces.ncsu.edu/wp-content/uploads/2018/01/Apple-Fact-Sheet-2018.pdf",
+    "note": "Read through a web-search summary."
+   },
+   {
+    "label": "PlantMaps — Boone, North Carolina climate data (hardiness zone)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/north-carolina/boone/climate-data",
+    "note": "Read through a web-search summary; second source for zone 7a."
+   },
+   {
+    "label": "NPR — Doc Watson, folk music icon, dies at 89 (2012)",
+    "kind": "other",
+    "url": "https://www.npr.org/sections/therecord/2012/05/29/153697428/doc-watson-folk-music-icon-dies-at-89",
+    "note": "Read through a web-search summary."
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the datasheet marks them grid-only with station validation pending and low confidence, and the grid cell sits at an elevation of 994 m against the town’s published 985 m. Snowfall and the station comparison come from the Boone 1 SE cooperative station’s 1991–2020 normals, a different period. The Helene rain total, the soil description, apple guidance and hospital size were read through search summaries rather than the pages themselves. Hazard levels, scores, the soil pH range, water holding and growing advice are editorial estimates.",
   "climateChange": {
-   "outlook2050": "Warmer; ecosystem upslope migration.",
-   "outlook2100": "Unique climate-latitude combination eroding.",
+   "outlook2050": "EPA expects North Carolina to see more hot days and heavier rainstorms as the climate warms; most of the state warmed by about 0.3–0.6°C over the last century, less than most of the country, and heavy-rainstorm totals in the Southeast rose 27% from 1958. Boone’s own record shows little change yet: summer afternoons in 1996–2025 average only about 0.1°C warmer than in 1991–2020.",
+   "outlook2100": "Later in the century EPA expects most of North Carolina to see about 20–40 days a year above 35°C, against about 10 now; Boone’s record averages none, so height should keep summers comparatively cool. EPA also expects hurricane wind speeds and rainfall rates to rise, which matters most on steep slopes that already turn tropical rain into floods and debris flows.",
    "keyShifts": [
     {
-     "variable": "Winter cold",
-     "direction": "down"
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "Southeastern heavy-rainstorm totals rose 27% from 1958, and EPA expects the trend to continue."
+    },
+    {
+     "variable": "Hurricane wind and rain",
+     "direction": "up",
+     "note": "EPA expects hurricane wind speeds and rainfall rates to increase as the climate warms."
+    },
+    {
+     "variable": "Days above 35°C",
+     "direction": "up",
+     "note": "EPA: about 20–40 a year across most of North Carolina within seventy years, up from about 10; Boone’s record averages none."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "mixed",
+     "note": "EPA warns that more severe droughts could cause crop failures even as heavy downpours increase."
     }
    ],
-   "resilienceNote": "Elevation keeps summer livable."
+   "resilienceNote": "In the editor’s reading, elevation will keep Boone among the coolest towns in the Southeast as the climate warms, which may add to demand from heat refugees; the risks most likely to grow are flooding and landslides on the steep ground that makes it cool."
   },
   "deepSections": [
    {
-    "id": "boone-escarpment-comfort",
-    "title": "Escarpment height makes the climate",
+    "id": "boone-height-does-the-cooling",
+    "title": "Height does the cooling",
     "paragraphs": [
-     "Boone is at about 1000 m on the Blue Ridge, just back from the escarpment that drops to the North Carolina foothills. July afternoons average 26°C and nights 16°C, while the Piedmont cities below are several degrees hotter on the same days.",
-     "The height also brings wind, cloud and winter weather. About 140 cm of snow falls in a year, and about 1500 mm of precipitation, spread fairly evenly. Asheville, about 350 m lower in its basin, is warmer and drier."
+     "Boone’s climate is mostly a matter of altitude. Air cools as it rises, and the town sits at an elevation of 985 m, higher than any other eastern town of its size. The atlas record gives summer afternoons near 25°C and nights near 15°C, with no days above 35°C in an average year, while Asheville, about 335 m lower, averages summer afternoons near 28°C. Wikipedia describes Boone’s summers as far cooler and less humid than the lowlands to the south and east.",
+     "Winter is where the height shows most. Afternoons average about 7°C and nights about −4°C, frost comes on about 110 nights a year, and snow lies on the ground on about 54 days. The Boone 1 SE cooperative station, about 3 km east of the atlas point and at an elevation of 945 m, has a 1991–2020 normal of about 65 cm of snowfall a year, far more than the lowlands of North Carolina receive. Depending on the boundary used, Boone falls in the humid continental or the oceanic class, a rarity in the Southeast.",
+     "The mountains also make their own rain. Moist air pushed up the Blue Ridge cools and drops its water, and Watauga County’s climate is described as wetter than the lowlands partly for that reason. The atlas record gives about 1,530 mm a year, with every month between about 100 and 155 mm, against about 1,170 mm at Asheville."
     ]
    },
    {
-    "id": "boone-living-friction",
+    "id": "boone-when-the-mountains-wring-out-a-storm",
+    "title": "When the mountains wring out a storm",
+    "paragraphs": [
+     "In an average year the wettest five days at Boone bring about 155 mm. From 25 to 27 September 2024, as a stalled front and then Hurricane Helene crossed the Blue Ridge, Boone’s official cooperative station recorded about 423 mm, nearly three times that, according to the NC State Climate Office. In downtown Boone, King Street turned into a rushing river.",
+     "The damage followed the steep ground. In Watauga County two deaths were reported, Appalachian State closed its Boone campus into October, and 140 housing units in the town had been condemned by 5 October. USGS geologists mapping the northern part of the damage, in parts of Watauga, Avery and Ashe counties, found earth flows on steep grassy slopes and debris flows of soil, rock and trees whose tracks ran up to about 1.1 km long. For anyone buying here, the slope above a house and the creek below it matter as much as the view.",
+     "It was not the first such storm. A flood in 1940 washed away much of the narrow-gauge railroad that served Boone, and the track was not replaced. EPA notes that heavy-rainstorm totals in the Southeast rose 27% from 1958 and expects hurricane rainfall rates to increase, so in the editor’s reading floods of this kind should be planned for rather than treated as freak events."
+    ]
+   },
+   {
+    "id": "boone-wind-snow-and-the-knob-above-town",
+    "title": "Wind, snow and the knob above town",
+    "paragraphs": [
+     "Watauga County’s rugged, high terrain amplifies wind, and the county’s weather is described as given to dramatic, unexpected changes. Snow usually starts in November and tapers off by March, with occasional snow in April. Boone’s record low is −31°C, set on 21 January 1985, and blizzard-like conditions are not unusual; the coldest night of an average year in the atlas record is about −17°C.",
+     "Howard Knob, which rises about 300 m above the town and the university, was chosen in 1977 as the site of an experimental federal wind turbine, the MOD-1, which General Electric built in 1978: a tower about 40 m tall with two steel blades about 30 m long. Its low-frequency whooshing set windows vibrating in the town below, and students mocked it in a class video.",
+     "Higher still, Grandfather Mountain, about 17 km southwest, is known for strong winds: its fir trees are permanently bent by westerlies, and parts of the attraction sometimes close in bad weather from late autumn to early spring. On Elk Knob, about 13 km north, trees near the summit are stunted by cold, height and wind, and some only about 1 m high are more than a century old."
+    ]
+   },
+   {
+    "id": "boone-a-university-town-on-mountain-roads",
     "title": "A university town on mountain roads",
     "paragraphs": [
-     "Appalachian State University, with about 20,000 students, keeps the town busy all year, and Watauga Medical Center gives it a hospital that most mountain towns of its size lack.",
-     "Housing is tight and expensive for the area, partly because of the university and second homes. Roads are steep and can be icy in winter. Streams rise quickly in heavy rain: Hurricane Helene in September 2024 flooded parts of Boone and caused landslides across Watauga County. Check the flood zone and the slope above any property."
+     "Appalachian State University, with about 21,800 students in 2025, sets the rhythm of the town. At the 2020 census Boone’s median age was 21.6, 65 and older made up only 6.7% of residents, and 13.4% of the 7,217 housing units stood vacant; across Watauga County the vacancy rate was 34.4%. In the editor’s reading, those figures point to a rental market shaped by students and a county full of second homes.",
+     "Getting in and out takes planning. Watauga County has no interstate highway, airline passengers usually fly from Charlotte, Greensboro or the Tri-Cities in Tennessee, and coaches run to Charlotte and Greensboro. Inside town AppalCART runs free buses. Watauga Medical Center in Boone, licensed for 117 beds, belongs to the system renamed UNC Health Appalachian in 2023 after it signed a management agreement with UNC Health in 2022."
     ]
    }
   ]
  },
  "history": {
-  "why": "Boone sits at 995 m on the Blue Ridge Escarpment, high enough that lapse rate alone produces summers more like New England than like the Carolina Piedmont below. Orographic lift on the escarpment wrings extra rain and snow from passing systems; cloudy, windy days are common. Northern hardwoods and a real winter follow the height. The town is not in a deep frost hollow, but ridgelines and coves still differ by aspect. Extreme elevation for 36° north is the whole mechanism: a climate transect you can drive in an hour from foothill heat to cabbage-and-apple country.",
-  "immersive": "Appalachian State’s brick and the New River’s headwater folds sit just under a thousand meters, where summer afternoons stay bearable and winter actually ices the streets. Cloud rakes the escarpment; spruce-fir hangs on higher Balds while the campus lawns grow northern hardwoods. Ski slopes at Beech and Sugar depend on that height and on a latitude that still surprises visitors from Charlotte. Helene’s 2024 floods showed how quickly steep Watauga catchments can fail. The High Country feels northern because it is high, wet, and exposed, not because the South ended at a cultural border.",
-  "feel": "Boone feels like New England dropped onto a Southern mountaintop. At nearly 1,000 m on the crest of the Blue Ridge, summer afternoons stay mild while the Piedmont below swelters, winters bring real snow and ice, and clouds often pour over the escarpment and wrap the town in fog. It is a college town where students ski in the morning and fiddlers play on the sidewalks at night, set among rolling Christmas-tree farms and ancient, rounded peaks.",
-  "seasons": {
-   "winter": "Cold, snowy and often icy — afternoons near 7°C, nights below freezing, and about a metre of snow over the season, often in quick storms followed by thaws. Wind rips across the ridges, and freezing fog coats the trees on the high peaks with rime. The ski slopes at Beech and Sugar make their own snow when nature fails to.",
-   "spring": "Late, cool and changeable — afternoons warming from about 11°C in March to 21°C by late May, with snow possible into April and plenty of rain. Wildflowers carpet the coves in April and May, trout streams run high, and the leaves don't fully arrive on the higher ridges until well into May.",
-   "summer": "The great escape from the Carolina heat — afternoons near 25°C, nights around 15°C, and frequent afternoon thunderstorms that boil up over the ridges. Fog often fills the valleys in the morning. The Blue Ridge Parkway, the outdoor drama Horn in the West and summer music festivals fill the High Country with visitors.",
-   "autumn": "Early and spectacular — leaf colour peaks around mid-October, often a week or two ahead of the lowlands, and afternoons ease from about 22°C in September to 12°C by November. The first frosts arrive early in the month, the Parkway fills with leaf-lookers, and Christmas-tree farms on the hillsides start their harvest season."
-  },
-  "travelerFit": "Visitors come for the Blue Ridge Parkway and Grandfather Mountain, the Appalachian State college-town energy, bluegrass and old-time music, fall colour, and the ski slopes at Sugar and Beech mountains in winter.",
-  "residentFit": "It suits families, students and summer-heat refugees from the Piedmont who want cool mountain summers and real winters, and who do not mind fog, ice storms and winding mountain roads.",
-  "contrasts": [
-   {
-    "label": "Grandfather Mountain (≈20 km S, ≈800 m higher)",
-    "note": "The jagged summit just south of town is among the windiest places in the East, wrapped in cloud much of the year and far colder than Boone."
-   },
-   {
-    "label": "Wilkesboro (≈50 km E, ≈700 m lower)",
-    "note": "Below the Blue Ridge escarpment, summer afternoons run about 6°C hotter, and snow is a rare event rather than a season."
-   }
-  ],
+  "why": "Boone sits at an elevation of 985 m in the Blue Ridge, and that height sets its climate. Air cools as it climbs, so summer afternoons average about 25°C while the Carolina lowlands are several degrees hotter, and winter nights fall to about −4°C with snow on the ground on about 54 days a year. The mountains also lift passing moist air, which cools and drops its water, so about 1,530 mm falls in an average year. The same steep terrain that makes the town cool gathers that water quickly, which is why Helene’s rain in 2024 turned creeks into floods and slopes into landslides.",
   "history": [
-   "In the first decades of the twentieth century, Boone and the counties around it were known as the Lost Provinces — so cut off from the rest of North Carolina by the escarpment that it was easier to reach Tennessee than Raleigh. In 1919 a narrow-gauge railway, the East Tennessee and Western North Carolina, finally climbed into town. Its little steam locomotives whistled so shrilly through the hollows that locals called it Tweetsie. A flood in 1940 washed the line out for good. One of its engines was later bought by the singing cowboy Gene Autry, then returned, and since 1957 it has been running in circles at a Wild West theme park called Tweetsie Railroad, near Blowing Rock.",
-   "Long before that, the Blue Ridge was Cherokee hunting ground. Daniel Boone, the frontiersman, hunted in these mountains in the 1760s, and the town that took his name was incorporated in 1872 — though it remained a tiny, isolated county seat for decades. Scottish, Irish and German settlers farmed the steep land, raised cattle and grew cabbage and potatoes; they preserved the ballads and fiddle tunes their ancestors had brought from the British Isles, a musical heritage that would make the region famous. In 1899 two brothers, B.B. and D.D. Dougherty, opened a small academy to train teachers for mountain schools, and it grew into Appalachian State University.",
-   "Arthel Doc Watson, born in 1923 in nearby Deep Gap and blind from infancy, learned guitar on a farm and became one of the greatest flatpicking guitarists in American music, a hero of the folk revival of the 1960s. His statue sits on a bench on King Street in Boone. Ski resorts opened in the 1960s, and Christmas trees became a major crop, with the High Country growing millions of Fraser firs for the national market. In September 2024 Hurricane Helene tore through the mountains, washing out roads and cutting Boone off for days — a reminder that the steep land that gives the High Country its cool, green charm also funnels water with terrible force."
+   "Before 1752, when the Moravian bishop August Spangenberg passed through, the windy cliffs near Blowing Rock were home to the Cherokee and the Catawba. Daniel Boone camped several times at a site generally agreed to lie within today’s town, and his nephews Jesse and Jonathan were members of its first church, Three Forks Baptist. Watauga County was formed in 1849, Boone was incorporated in 1872, and the mountains cut the county off so thoroughly that it was called one of the Lost Provinces of North Carolina. In the hills just north of downtown, the Junaluska community, a free Black community, has existed since before the Civil War.",
+   "Farming fitted the cool, steep land. Cabbage was once grown so widely that Boone had a sauerkraut plant, and Boone Creek is still nicknamed Kraut Creek for the smell that once drained into it. The narrow-gauge East Tennessee and Western North Carolina Railroad, nicknamed Tweetsie for its initials and its whistles, carried passengers and freight to Boone from Johnson City, Tennessee, until the flood of 1940 washed out much of the track; the track was not replaced. Fraser fir, a native of the high peaks, is now grown in quantity as a Christmas tree in Watauga County.",
+   "In 1899 the brothers Blanford and Dauphin Dougherty opened Watauga Academy to train teachers for the mountains; it became Appalachian State Teachers College in 1929 and Appalachian State University in 1967. Doc Watson, born in nearby Deep Gap in 1923 and blind before his second birthday, became a highly influential figure of the folk revival, and a sculpture of him stands in downtown Boone. Since 1952 the outdoor drama Horn in the West has retold the area’s Revolutionary-era settlement every summer but one."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Knobs, rails, music",
   "deep": [
-   "The name Watauga, the county and the river, comes from the Cherokee. In the 1770s the Watauga settlements, just over the line in what is now Tennessee, set up one of the first independent governments in America, and in 1780 the frontier militia known as the Overmountain Men gathered there and marched across these mountains to defeat a Loyalist army at the Battle of Kings Mountain. Their trail is now a national historic trail.",
-   "Appalachian State's early years were frugal. The school ran its own farm and built a small wooden dam on the New River in 1915 to generate electricity, and students worked to pay their tuition. It became part of the University of North Carolina system in 1971. In 2007 its football team shocked the sports world by beating the University of Michigan, then ranked fifth in the country, in one of the biggest upsets in college football history.",
-   "Grandfather Mountain, south of Boone, is one of the oldest and most biologically diverse mountains in the Appalachians. In 1952 its owner, Hugh Morton, built the Mile High Swinging Bridge across a chasm near the summit, and it became a classic tourist attraction. Morton was also a passionate conservationist, and the mountain is now protected as a state park and a United Nations biosphere reserve, home to rare plants and animals found nowhere else.",
-   "Doc Watson founded MerleFest in 1988 in memory of his son and musical partner, Merle, who was killed in a tractor accident; the festival, held each spring in nearby Wilkesboro, has become one of the largest roots-music gatherings in America. In Boone, the music tradition goes on in jam sessions at shops and cafés, and the outdoor drama Horn in the West has retold the story of the frontier every summer since 1952."
+   "The last Tweetsie engine had a second life. Locomotive No. 12, built in 1917, worked the line to Boone until 1940 and was sold to enthusiasts in Virginia after the narrow gauge closed in 1950. When a hurricane washed out that railway in 1954, the cowboy star Gene Autry took an option to buy it for films but let it lapse; Grover Robbins of Blowing Rock bought the option for a dollar, and on 4 July 1957 the engine made its first public run at a new park between Boone and Blowing Rock.",
+   "Grandfather Mountain stayed in private hands until 2008. Hugh Morton, who inherited it from his grandfather, built the Mile High Swinging Bridge in 1952 and ran the mountain as a nature preserve and tourist attraction. After his death the state bought the undeveloped backcountry, which became Grandfather Mountain State Park in 2009, while a foundation set up by the Morton family runs the attraction side.",
+   "Valle Crucis, west of Boone, grew around an Episcopal mission founded in the 1840s by Levi Silliman Ives; its name, Latin for Vale of the Cross, refers to three streams that meet in the shape of an archbishop’s cross. The original Mast General Store still trades there, and the mission, the Mast Farm and the village historic district are on the National Register of Historic Places.",
+   "Doc Watson performed for more than fifteen years with his son Merle until Merle died in a tractor accident on the family farm in October 1985. MerleFest, held every April at Wilkes Community College in Wilkesboro and named in his honour, became one of the most popular acoustic music festivals, and Watson hosted it; his last performance was there in April 2012, a month before his death."
   ]
  },
  "hero": {
-  "file": "Grandfather Mountain from Grandfather Overlook, Oct 2016.jpg",
-  "alt": "Grandfather Mountain from the High Country overlook near Boone"
+  "file": "Boone NC - aerial.jpg",
+  "alt": "Boone, North Carolina, seen from Howard Knob in October 2007"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 985 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boone,_North_Carolina",
+    "quote": "Elevation[3] | 3,232 ft (985 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfb: coldest month mean about 0.2 °C, warmest month mean about 20.8 °C, seven months at or above 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January high 5.4 °C, low −5.1 °C; July high 26.0 °C, low 15.5 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Boone borders humid continental (Dfb) and oceanic (Cfb) depending on isotherm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boone,_North_Carolina",
+    "quote": "depending on the isotherm used, a warm-summer humid continental climate (Köppen Dfb), a rarity for the Southeastern United States, bordering on an oceanic climate (Cfb)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "2023 USDA zone 7a at Boone with darker 6b patches nearby",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NC300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map North Carolina: Boone dot lies in the 7a colour (0 to 5 °F, −17.8 to −15 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "PlantMaps places Boone in zone 7a",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/north-carolina/boone/climate-data",
+    "quote": "Boone is located in USDA Plant Hardiness Zone 7a",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Howard Knob rises about 300 m above Boone and the campus",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Howard_Knob",
+    "quote": "rises nearly 1,000 feet (300 m) above the town of Boone and the campus of Appalachian State University",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "South Fork New River rises at Boone",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/New_River_(Kanawha_River_tributary)",
+    "quote": "Source | South Fork New River | location | Boone, NC",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Calloway Peak 1,818 m, county high point; county extremely mountainous",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Watauga_County,_North_Carolina",
+    "quote": "The highest point in the county is Calloway Peak ... which rises to 5,964 feet (1,818 meters)",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Northern hardwood forest at Elk Knob",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Elk_Knob_State_Park",
+    "quote": "This type of forest consists of sugar maple, American beech, yellow buckeye and yellow birch trees.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Spruce–fir island on Grandfather Mountain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grandfather_Mountain",
+    "quote": "grows an \"island\" of Southern Appalachian spruce-fir forest",
+    "via": "page"
+   },
+   {
+    "field": "place.drivers",
+    "claim": "Orographic lifting adds precipitation in Watauga County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Watauga_County,_North_Carolina",
+    "quote": "partly due to orographic lifting, which causes precipitation to fall more readily in Watauga County than in lowland areas",
+    "via": "page"
+   },
+   {
+    "field": "place.archetypes",
+    "claim": "Summers cooler and less humid than the lowlands",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boone,_North_Carolina",
+    "quote": "Summers are warm, but far cooler and less humid than lower regions to the south and east",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Highest town of over 10,000 people east of the Mississippi",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boone,_North_Carolina",
+    "quote": "Boone has the highest elevation of any town of its size (over 10,000 population) east of the Mississippi River.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer highs about 25 °C, lows about 15 °C; winter highs about 7 °C, lows about −4 °C; July high 26 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHigh 25.3, meanLow 14.6; winter meanHigh 7.0, meanLow −3.8; July high 26.0",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,530 mm a year; snow on the ground about 54 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1528.1; snowpackDays 53.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Spring and autumn month figures; September wettest at about 154 mm; every month 100–155 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "March 11.7/−0.3, May 21.0/9.1, September 22.4/11.5 and 153.7 mm, November 12.0/0.1; February 101 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "183 frost-free days, 110 frost days, 1,464 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 183, frostDays 110.3, growingDegreeDaysBase10C 1464",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "Coldest night of an average year −17.2 °C; wettest five days 154.5 mm; longest dry spell 14.5 days; no days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC −17.2, wettest5DayMm 154.5, longestDrySpellDays 14.5, daysAbove35C 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Asheville summer highs 28.3 °C, 1,170 mm, 14 snow-cover days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "asheville-nc summer meanHigh 28.3; annual precipMm 1169.7; snowpackDays 14.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Burke's Garden summer highs 25.6 °C, winter lows −4.7 °C, 76 snow-cover days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "burkes-garden-va summer meanHigh 25.6; winter meanLow −4.7; snowpackDays 75.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Boone 1 SE normals: 1,502 mm, 65 cm snowfall, DJF 6.5/−4.8 °C, JJA 25.3/13.3 °C, station 944.9 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00310982&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,DJF-TMAX-NORMAL,JJA-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMIN-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "BOONE 1 SE, NC US, 944.9, ANN-PRCP 59.13, ANN-SNOW 25.6, DJF-TMAX 43.7, DJF-TMIN 23.4, JJA-TMAX 77.5, JJA-TMIN 55.9",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Snowfall concentrated December–March; blizzard-like conditions not unusual",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boone,_North_Carolina",
+    "quote": "Blizzard-like conditions are not unusual during winters. Average snowfall Jan 6.6, Feb 6.7, Mar 4.8, Dec 5.2 inches",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record −31 °C on 21 January 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boone,_North_Carolina",
+    "quote": "On January 21, 1985, the temperature fell to −24 °F (−31 °C).",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Snow usually starts in November, tapering by March, occasional April snow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Watauga_County,_North_Carolina",
+    "quote": "Snow usually starts in November, tapering off by March, and occasional snowfall occurs in April.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Rugged terrain amplifies wind",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Watauga_County,_North_Carolina",
+    "quote": "Windy conditions tend to be amplified across the county due to the rugged terrain and high elevation.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Tornado warnings for Boone before Helene",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Helene_in_North_Carolina",
+    "quote": "two tornado warnings were issued to much of Watauga County, including Boone, Blowing Rock, Beech Mountain, and Foscoe",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "140 housing units condemned by 5 October 2024; two deaths; App State closed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Helene_in_North_Carolina",
+    "quote": "140 housing units were condemned in the Town as of October 5, 2024",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Boone 1 SE cooperative station 16.67 in (about 423 mm) on 25–27 September 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.ncsu.edu/blog/2024/09/rapid-reaction-historic-flooding-follows-helene-in-western-nc/",
+    "quote": "National Weather Service's Cooperative Observer stations in Celo (19.98 inches), Sparta (17.29 inches), and Boone (16.67 inches)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "King Street in downtown Boone became a rushing river",
+    "verdict": "supported",
+    "sourceUrl": "https://abcnews.go.com/US/wireStory/after-helenes-destruction-mountain-town-reliant-fall-tourism-114403613",
+    "quote": "King Street in Boone, a postcard-perfect college town, turned into a rushing river",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Six Helene tornadoes in NWS Blacksburg area",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/rnk/Top5WxEvents2024",
+    "quote": "There were also six tornadoes associated with Helene",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Severe drought in part of the NWS Blacksburg area, summer 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/rnk/Top5WxEvents2024",
+    "quote": "From June through August, Severe Drought (D2) conditions were observed in at least a portion of our forecast area.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "USGS mapping in Watauga, Avery, Ashe; debris-flow tracks up to 1,085 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/media/videos/field-observations-landslides-hurricane-helene-blue-ridge-northwestern-north-carolina",
+    "quote": "Debris flows had longer tracks, 96–1085 m, and consisted of a mixture of soil, rock, trees",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "NC averages over 5,000 wildfires a year; Helene debris fed 2025 fires",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_North_Carolina_wildfires",
+    "quote": "North Carolina has averaged over 5,000 wildfires annually",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Banner Elk Highway Fire about 160 acres (65 ha), from debris burning, November 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://wataugaonline.com/banner-elk-fire-rescue-statement-on-historic-160-acre-wildfire",
+    "quote": "declared 100% contained by the evening of November 18 ... about 160 acres burned ... initiated by outdoor debris burning",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Poor air quality in Asheville and western NC, 2016 fires",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires",
+    "quote": "Poor air quality was an issue in Asheville and other parts of",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "EPA: 20–40 days above 95 °F in seventy years vs about 10; heavy rain up 27% since 1958; hurricane rain rates likely to rise",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf",
+    "quote": "temperatures are likely to rise above 95°F approximately 20 to 40 days per year in most of the state, compared with about 10 days",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "NC warmed one-half to one degree F; more severe droughts could cause crop failures",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf",
+    "quote": "Most of the state has warmed one-half to one degree (F) in the last century",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Boone 19,092 (2020); median age 21.6; 6.7% 65+; 7,217 housing units, 13.4% vacant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boone,_North_Carolina",
+    "quote": "As of the 2020 census, Boone had a population of 19,092. The median age was 21.6 years.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Boone largest community and economic hub of the High Country",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boone,_North_Carolina",
+    "quote": "It is the largest community and the economic hub of the seven-county region of Western North Carolina known as the High Country.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Blowing Rock 1,376 (2020), in Watauga and Caldwell counties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blowing_Rock,_North_Carolina",
+    "quote": "Blowing Rock is a town in Watauga and Caldwell counties ... The population was 1,376 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Valle Crucis 436 (2020), along NC 194, on Dutch Creek and the Watauga River, quickly flooded",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_Crucis,_North_Carolina",
+    "quote": "The area is also known for being one of the lowest and most quickly flooded in the region.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Beech Mountain 675 (2020), up to 10,000 at peak ski season",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beech_Mountain,_North_Carolina",
+    "quote": "the population swelling as high as 5,000 in the summer, and to 10,000 during the peak of ski season",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Deep Gap where the Parkway crosses US 421; Doc Watson born and lived there until 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Deep_Gap,_North_Carolina",
+    "quote": "where the Blue Ridge Parkway crosses over US 421. Influential guitar player Doc Watson was born in Deep Gap and lived there until his death",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Moses Cone Park: NPS, 40 km carriage trails, two lakes, Flat Top Manor 1899–1900, most visited on Parkway",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moses_H._Cone_Memorial_Park",
+    "quote": "being the most visited recreational place on the Blue Ridge Parkway",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Linn Cove Viaduct opened 1987; cannot walk on it; Rough Ridge boardwalks",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/blri/planyourvisit/linn-cove-viaduct.htm",
+    "quote": "The viaduct was opened to the public in 1987 completing the 469-mile Blue Ridge Parkway.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Swinging bridge 1952 by Hugh Morton; attraction charges admission; closes in bad weather",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grandfather_Mountain",
+    "quote": "best known for its mile-high swinging bridge, the highest in America, built in 1952 by Hugh Morton",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Elk Knob State Park opened 2003, amphibolite peak, Gray’s lily, flame azalea, North Fork New River headwaters",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Elk_Knob_State_Park",
+    "quote": "Elk Knob is an amphibolite peak and is home to the headwaters of the North Fork New River",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Horn in the West by Kermit Hunter at Daniel Boone Amphitheater since 1952; 2020 cancelled",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Horn_in_the_West",
+    "quote": "written by playwright Kermit Hunter, is an outdoor drama produced every summer since 1952 in the Daniel Boone Amphitheater in Boone",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Tweetsie: Wild West park between Boone and Blowing Rock, 3-mile ride, two engines, No. 12 out for rebuild from August 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tweetsie_Railroad",
+    "quote": "On August 17, 2024, No. 12 was taken out of service to undergo a major rebuild",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Original Mast General Store; Mast Farm, mission and historic district on NRHP",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_Crucis,_North_Carolina",
+    "quote": "The most notable attraction in the area is the original Mast General Store.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Beech Mountain ski resort and vacation homes for Carolinas, Georgia, Florida",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beech_Mountain,_North_Carolina",
+    "quote": "popular location for people in the Carolinas, Georgia and Florida to own both summer and winter vacation homes",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals",
+    "claim": "Watauga County 34.4% vacant; no interstate; Charlotte, Greensboro, Tri-Cities airports; free AppalCART",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Watauga_County,_North_Carolina",
+    "quote": "Watauga County, like much of the High Country, has no interstate highway.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals",
+    "claim": "Watauga Medical Center licensed for 117 beds",
+    "verdict": "supported",
+    "sourceUrl": "https://apprhs.org/future-healthcare-watauga-medical-center/",
+    "quote": "It is a licensed 117-bed regional medical complex offering primary and secondary acute and specialty care.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "ARHS signed UNC Health management agreement May 2022; renamed UNC Health Appalachian July 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://apprhs.org/arhs-now-unchappalachian/",
+    "quote": "ARHS changed its brand to UNC Health Appalachian, effective July 27, 2023",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "App State 21,798 students (2025)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Appalachian_State_University",
+    "quote": "Students | 21,798 (2025)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Coach service to Charlotte and Greensboro",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Watauga_County,_North_Carolina",
+    "quote": "provide coach bus service from Boone to Charlotte and Greensboro",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "MOD-1 turbine: site chosen 1977, GE built it October 1978, 40 m tall, two 30 m blades, windows vibrated, student video",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Howard_Knob",
+    "quote": "It stood 131 feet (40 m) tall and had two 97-foot (30 m) long steel blades",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Grandfather fir trees bent by westerlies; attraction sometimes closed late fall to early spring",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grandfather_Mountain",
+    "quote": "Many of these fir trees have been permanently bent by the high winds that often prevail from the west.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Elk Knob summit trees stunted; trees a few feet high over 100 years old",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Elk_Knob_State_Park",
+    "quote": "Trees that are just a few feet high can be well over one hundred years old.",
+    "via": "page"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Watauga series established 1941; very deep, well drained; typical Ap moderately acid, BC and C strongly acid",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WATAUGA.html",
+    "quote": "SERIES ESTABLISHED: Watauga County, North Carolina; 1941. very deep, well drained soils on gently sloping to very steep ridges",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Junaluska resistant to scab, cedar apple rust, powdery mildew, fire blight in research studies",
+    "verdict": "supported",
+    "sourceUrl": "https://watauga.ces.ncsu.edu/wp-content/uploads/2024/01/2024-Apple-Chart-final.pdf",
+    "quote": "resistant to Apple scab, Cedar Apple Rust, Powdery Mildew, and Fire blight in research studies",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Heirloom apples incl. Swiss Limbertwig and Roxbury Russet in the extension sale",
+    "verdict": "supported",
+    "sourceUrl": "https://watauga.ces.ncsu.edu/2021/02/watauga-fruit-plant-sale-now-open",
+    "quote": "heirloom apples on semi-dwarf rootstock ... Roxbury Russet, Summer Rambo ... Swiss Limbertwig",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Virginia Beauty and Yellow Transparent in the 4-H fruit plant sale",
+    "verdict": "supported",
+    "sourceUrl": "https://watauga4h.blogspot.com/2013/02/heirloom-apples.html",
+    "quote": "available through the Watauga County 4-H Fruit Plant Sale: Virginia Beauty and Yellow Transparent",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Apple scab caused by abundant rainfall and heavy humidity",
+    "verdict": "supported",
+    "sourceUrl": "https://watauga.ces.ncsu.edu/wp-content/uploads/2018/01/Apple-Fact-Sheet-2018.pdf",
+    "quote": "APPLE SCAB is a common disease caused by abundant rainfall and heavy humidity",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Fraser fir Christmas trees in Watauga; cabbage and sauerkraut plant; Kraut Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Watauga_County,_North_Carolina",
+    "quote": "The county produces significant amounts of Fraser fir Christmas trees.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Fraser fir grows wild from 1,200 m up",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fraser_fir",
+    "quote": "where it occurs at high elevations, from 1,200 m (3,900 ft) to the top of the highest summit",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Cherokee and Catawba at Blowing Rock before Spangenberg in 1752",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blowing_Rock,_North_Carolina",
+    "quote": "Before 1752, when Bishop August Gottlieb Spangenberg of the Moravian Church visited the Blowing Rock, the windy cliffs of the area were home to the Cherokee and the Catawba",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Daniel Boone camped within present limits; nephews at Three Forks Baptist; Junaluska community",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boone,_North_Carolina",
+    "quote": "who on several occasions camped at a site generally agreed to be within the present city limits",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Tweetsie served Boone until the 1940 flood; tracks not replaced",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boone,_North_Carolina",
+    "quote": "until the flood of 1940. The flood washed away much of the tracks and it was decided not to replace them.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "County formed 1849; Lost Provinces",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Watauga_County,_North_Carolina",
+    "quote": "The county was formed in 1849 from parts of Ashe, Caldwell, Wilkes, and Yancey counties.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Watauga Academy 1899 by the Dougherty brothers; Teachers College 1929–1967",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Appalachian_State_University",
+    "quote": "Appalachian State Teachers College (1929–1967)",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Doc Watson born Deep Gap 1923; blind before second birthday; sculpture in Boone",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Doc_Watson",
+    "quote": "An eye infection caused Watson to lose his vision before his second birthday.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "No. 12 built 1917; Hazel 1954; Autry option lapsed; Robbins bought it for a dollar; first public run 4 July 1957",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tweetsie_Railroad",
+    "quote": "On July 4, 1957, the locomotive made its first public trip over the line.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Grandfather private until 2008; state park 2009; Morton family foundation runs attraction",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grandfather_Mountain",
+    "quote": "Grandfather Mountain State Park was officially established in 2009.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Valle Crucis mission founded by Levi Silliman Ives; Vale of the Cross",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_Crucis,_North_Carolina",
+    "quote": "The name of the town is Latin for \"Vale of the Cross,\" a reference to a valley in the area where three streams converge",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "MerleFest every April at Wilkes Community College; Watson hosted; 15+ years with Merle",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Doc_Watson",
+    "quote": "Watson hosted the annual MerleFest music festival held every April at Wilkes Community College in Wilkesboro",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Merle died in a tractor accident in October 1985; Doc’s last performance at MerleFest 29 April 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://www.npr.org/sections/therecord/2012/05/29/153697428/doc-watson-folk-music-icon-dies-at-89",
+    "quote": "On April 29, 2012, Watson performed with the Nashville Bluegrass Band on the Creekside Stage at MerleFest",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file: Boone, North Carolina, seen from Howard’s Knob, 21 October 2007, CC BY 2.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boone_NC_-_aerial.jpg",
+    "quote": "English: Boone, North Carolina, seen from Howard's Knob. Creative Commons Attribution 2.0 Generic",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "and Calloway Peak on Grandfather Mountain, about 17 km southwest, reaches 1,818 m, the county’s highest point.",
+    "now": "and Grandfather Mountain, about 17 km southwest, reaches 1,818 m at Calloway Peak, the county’s highest point.",
+    "why": "The 17 km southwest figure is the bearing to Grandfather Mountain’s Wikipedia coordinates; Calloway Peak, the north summit, is nearer (about 15 km), so the distance now attaches to the mountain."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "the air is near 26°C while the Piedmont below bakes.",
+    "now": "the air is near 26°C, several degrees cooler than the lowlands to the south and east.",
+    "why": "No source for the Piedmont “baking”; Wikipedia says Boone’s summers are far cooler than lower regions to the south and east."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "spread across every month, because moist air forced up the mountains cools and wrings out its water.",
+    "now": "spread across every month, partly because moist air forced up the mountains cools and drops its water.",
+    "why": "The Watauga County source gives orographic lifting as a partial cause (“partly due to elevation, partly due to orographic lifting”)."
+   },
+   {
+    "field": "place.settlementsWithinZone[Blowing Rock].note",
+    "was": "a town on the Blue Ridge Parkway split between Watauga and Caldwell counties; Moses Cone’s Flat Top Manor stands on its edge.",
+    "now": "a town on the crest of the Blue Ridge split between Watauga and Caldwell counties; Moses Cone’s Flat Top Manor is among its National Register sites.",
+    "why": "Wikipedia places the town on the crest of the Blue Ridge and lists Flat Top Manor among its National Register sites; “on its edge” was not stated."
+   },
+   {
+    "field": "place.thingsToDo[Tweetsie].note",
+    "was": "behind one of two historic narrow-gauge steam engines, including No. 12, the only surviving engine of the line that once ran to Boone.",
+    "now": "behind one of two historic narrow-gauge steam engines. No. 12, the only surviving narrow-gauge engine of the line that once ran to Boone, was taken out of service for a rebuild in August 2024.",
+    "why": "Source says “only surviving narrow-gauge engine” (the line also had standard gauge); No. 12 has been out of service for a rebuild since 17 August 2024."
+   },
+   {
+    "field": "place.growability.growsWell[0]",
+    "was": "Heirloom apples such as Virginia Beauty, Wolf River, Yellow Transparent and Swiss Limbertwig, sold through the county extension office",
+    "now": "Heirloom apples such as Swiss Limbertwig, Roxbury Russet, Virginia Beauty and Yellow Transparent, offered in the county extension and 4-H fruit plant sales",
+    "why": "Wolf River was not found in any Watauga extension list; Swiss Limbertwig and Roxbury Russet are in the 2021 extension sale list, Virginia Beauty and Yellow Transparent in the county 4-H sale."
+   },
+   {
+    "field": "place.growability.growsWell[2]",
+    "was": "Fraser fir, native to these mountains and grown for Christmas trees in Watauga, Ashe and Avery counties",
+    "now": "Fraser fir, native to the region’s high peaks above about 1,200 m and grown in quantity for Christmas trees in Watauga County",
+    "why": "Ashe and Avery were supported only by a non-allowed lead; Watauga County source says the county produces significant amounts of Fraser fir Christmas trees; the species grows wild from 1,200 m up."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Plant varieties that bloom at the same time so they pollinate each other;",
+    "now": "Plant varieties whose bloom periods overlap so they pollinate each other;",
+    "why": "The overlap rule is from extension.org, not the Watauga sheet; worded as that source states it."
+   },
+   {
+    "field": "place.soil.phRange",
+    "was": "5.0–6.0",
+    "now": "4.5–6.0",
+    "why": "The Watauga series description gives reaction as very strongly acid to moderately acid unless limed, which spans about pH 4.5–6.0 in the USDA reaction classes."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Its typical profile is moderately acid at the surface and strongly acid below, so the pH range of 5.0–6.0 here is an editor’s estimate from those classes, not a published range; water holding is also an estimate.",
+    "now": "Its typical profile is moderately acid at the surface and strongly acid below, and the series is described as very strongly to moderately acid unless limed; the pH range of 4.5–6.0 here is the editor’s conversion of those classes, not a published pH figure, and water holding is also an estimate.",
+    "why": "pH range widened to match the published reaction classes (very strongly to moderately acid)."
+   },
+   {
+    "field": "place.nearbyContrasts[Grandfather Mountain].note",
+    "was": "About 17 km southwest of Boone, Calloway Peak rises to 1,818 m, about 830 m above the town;",
+    "now": "About 17 km southwest of Boone, Grandfather Mountain rises to 1,818 m at Calloway Peak, about 830 m above the town;",
+    "why": "Distance and bearing are to Grandfather Mountain’s coordinates, not Calloway Peak’s."
+   },
+   {
+    "field": "place.nearbyContrasts[Burke’s Garden].note",
+    "was": "a high basin at an elevation of about 920 m that traps cold air:",
+    "now": "a high, nearly enclosed basin at an elevation of about 920 m where cold air pools:",
+    "why": "Kept the atlas’s own description of Burke’s Garden but worded as the basin’s cold-air pooling."
+   },
+   {
+    "field": "experience.feel",
+    "was": "July afternoons reach about 26°C while the Piedmont swelters,",
+    "now": "July afternoons reach about 26°C, far cooler than the lowlands to the south and east,",
+    "why": "No source for Piedmont heat; Wikipedia says summers are far cooler than lower regions to the south and east."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "Rivers including the Watauga rose near or above major flood stage, and downtown Boone flooded.",
+    "now": "In downtown Boone, King Street turned into a rushing river.",
+    "why": "The river-stage claim came from a page the writer did not open and could not be confirmed; AP reporting describes King Street as a rushing river."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "A flood in 1940 washed out the narrow-gauge railroad that served Boone, and it was never rebuilt.",
+    "now": "A flood in 1940 washed away much of the narrow-gauge railroad that served Boone, and the track was not replaced.",
+    "why": "Worded as the source states it (“washed away much of the tracks and it was decided not to replace them”)."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "Watauga Medical Center in Boone, part of the Appalachian Regional system that joined UNC Health in 2022, is licensed for 117 beds.",
+    "now": "Watauga Medical Center in Boone, licensed for 117 beds, belongs to the system renamed UNC Health Appalachian in 2023 after it signed a management agreement with UNC Health in 2022.",
+    "why": "Appalachian Regional Healthcare System did not join UNC Health in 2022; it signed a management services agreement in May 2022 and was renamed UNC Health Appalachian in July 2023."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "it was never replaced. Fraser fir, a native of the high peaks, is now grown as a Christmas tree in Watauga and neighbouring counties.",
+    "now": "the track was not replaced. Fraser fir, a native of the high peaks, is now grown in quantity as a Christmas tree in Watauga County.",
+    "why": "“Neighbouring counties” rested on an unopened lead; the Watauga County page supports Watauga only."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "became one of the most influential guitarists of the folk revival",
+    "now": "became a highly influential figure of the folk revival",
+    "why": "Superlative not in source; Wikipedia: “a highly influential figure during the folk music revival”."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Since 1952 the outdoor drama Horn in the West has retold the area’s Revolutionary-era settlement every summer.",
+    "now": "Since 1952 the outdoor drama Horn in the West has retold the area’s Revolutionary-era settlement every summer but one.",
+    "why": "The 2020 season was cancelled for COVID-19."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "and in 1957 the engine began running a loop at a new park between Boone and Blowing Rock.",
+    "now": "and on 4 July 1957 the engine made its first public run at a new park between Boone and Blowing Rock.",
+    "why": "In 1957 the train ran on one mile of track; the 3-mile loop was completed in 1958."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "until Merle died in a tractor accident on the family farm in 1985.",
+    "now": "until Merle died in a tractor accident on the family farm in October 1985.",
+    "why": "Date made precise to the source; tractor detail confirmed through search results."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "Boone lies in a basin of the Blue Ridge at an elevation of 985 m",
+    "now": "Boone lies in the Blue Ridge Mountains at an elevation of 985 m",
+    "why": "No source describes Boone as lying in a basin; Wikipedia says only that it is located in the Blue Ridge Mountains."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "western North Carolina; no Boone-specific smoke record was found.",
+    "why": "Absence claim based only on not finding a record."
+   }
+  ]
  }
 }

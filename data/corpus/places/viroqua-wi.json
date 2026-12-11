@@ -10,22 +10,22 @@
   "name": "Viroqua (Driftless Area)",
   "lat": 43.5559,
   "lon": -90.8876,
-  "elevationM": 395,
-  "reliefContext": "Driftless Area — unglaciated uplands with deep valleys, spring creeks, and sharp ridge-valley microclimates.",
-  "biome": "Oak savanna / maple-basswood coves",
+  "elevationM": 383,
+  "reliefContext": "Viroqua stands on the upland of the Driftless Area of southwestern Wisconsin, near the western end of the Ocooch Mountains. The land falls away into steep valleys: Coon Valley, about 19 km north-northwest, lies at an elevation of 225 m, and the Kickapoo River village of La Farge, about 20 km east, lies at an elevation of 243 m.",
+  "biome": "Upper Midwest forest–savanna transition: before settlement, tallgrass prairie and bur oak savanna on ridgetops and dry south-facing slopes, sugar maple–basswood forest on north slopes and in sheltered valleys",
   "koppen": "Dfb",
   "archetypes": [
    "driftless-relief",
-   "thermal-belt",
-   "frost-hollow"
+   "limestone-karst"
   ],
   "drivers": [
+   "cold-air-drainage",
    "aspect-slope",
-   "cold-air-drainage"
+   "continentality"
   ],
-  "summaryShort": "The Driftless Area's organic-farming heartland — a landscape of deep dissected coulees producing dense microclimate variety on small farms.",
-  "summaryImmersive": "Viroqua sits on a ridge at about 395 m in the Driftless Area of southwest Wisconsin, hill country that the glaciers never flattened. Ridges, steep valleys and cold spring-fed creeks give it more varied ground than most of the Midwest. Frost settles in the valleys while the ridge tops stay clear, and south-facing slopes green up well before north-facing ones. Summer afternoons average about 26°C. Winter is cold, with afternoons near −2°C, nights near −12°C and about 110 cm of snow. About 1030 mm of precipitation falls in a year, with the most in June and July. The county has one of the highest concentrations of organic farms in the country. Flash floods in the narrow valleys are the main hazard.",
-  "whyDistinct": "Unglaciated relief produces steep, complex terrain with sharp local climate gradients — unusual in the Midwest.",
+  "summaryShort": "An upland county seat in Wisconsin’s unglaciated Driftless Area, above steep spring-creek valleys; on the 2023 USDA map, colder zone 4b follows the Kickapoo valleys to the east.",
+  "summaryImmersive": "Viroqua sits on the upland at an elevation of about 383 m in Wisconsin’s Driftless Area, hill country the last ice sheets never covered. Around it the land drops into steep wooded valleys whose spring-fed creeks run cold enough for brown and brook trout. In the generated record summer afternoons average about 26°C and winter nights about −12°C, snow lies on the ground on about 118 days a year, and about 1,025 mm of precipitation falls, roughly half of it from May to August. The 2023 USDA map shades the town zone 5a, while threads of colder 4b follow the Kickapoo valleys to the east, a pattern that fits cold air draining off the ridges on calm nights. More than 200 organic farms surround the town, and the farmer-owned Organic Valley cooperative is headquartered in La Farge, about 20 km east. The valleys flood: in August 2018 the Kickapoo set record crests.",
+  "whyDistinct": "The last ice sheets never covered the Driftless Area, so instead of being buried under glacial drift its old plateau kept being cut by streams into loess-capped ridges and narrow valleys. On clear, calm nights air cooled on the ridges should drain into those valleys and pool there; the 2023 USDA hardiness map shows branching threads of colder zone 4b along the Kickapoo valleys east of Viroqua while the town itself is 5a. No station record of the upland-to-valley contrast at Viroqua was found, so its size here is inferred from terrain and that map rather than measured.",
   "climate": {
    "tempHighC": [
     -3.4,
@@ -116,64 +116,77 @@
    "hardinessZone": "5a"
   },
   "soil": {
-   "texture": "Deep loess / Fayette silt loam",
+   "texture": "Deep silt loams formed in loess on the ridgetops (Fayette and related series), over sandstone and limestone bedrock that is exposed on steep valley sides",
    "drainage": "good",
    "phRange": [
-    6,
-    7
+    4.5,
+    7.8
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "The Driftless is an eroded plateau with bedrock overlain by varying thicknesses of loess, and Fayette soils are very deep, well-drained soils formed in loess. The pH range is the Fayette series’ published reaction, very strongly acid to slightly alkaline; whether a given ridgetop field near Viroqua is mapped as Fayette was not confirmed, so treat it as a regional guide and test the soil."
   },
   "growability": {
    "score": 82,
    "hardinessZone": "5a",
    "growsWell": [
-    "Organic vegetables",
-    "Orchard fruit",
-    "Dairy pasture",
-    "Cider apples"
+    "Apples on sloping ground",
+    "Pasture and hay for grass-based dairy",
+    "Cool-season vegetables",
+    "Maple syrup"
    ],
    "tricky": [
-    "Long-season heat-lovers"
-   ]
+    "Fruit planted in valley-bottom frost pockets",
+    "Long-season heat lovers (about 1,340 growing degree days above 10°C)",
+    "Perennials not hardy to zone 4b if you garden in a valley"
+   ],
+   "orchard": "UW–Madison Extension’s apple guide calls the ideal site a gentle slope, so that cold air can settle into adjacent lower areas; in the editor’s reading, around Viroqua that points orchards to ridge shoulders and upper slopes rather than hollows. Crawford County’s commercial orchards around Gays Mills, about 27 km south, show apples do well in this hill country.",
+   "homeGarden": "The 2023 USDA map puts Viroqua in zone 5a, with colder 4b in the Kickapoo valleys to the east. The generated record gives about 162 frost-free days, about 1,340 growing degree days above 10°C and snow on the ground on about 118 days, so hardy perennials and cool-season crops are the safe core; in the editor’s reading, a garden in a hollow should expect later spring frosts than one on the upland."
   },
   "risks": {
    "wildfire": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "Humid farm and woodland country with about 1,025 mm of precipitation a year and the longest dry spell averaging about 23 days in the generated record; the low level is an editorial reading."
    },
    "flood": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "Flash flooding in coulees."
+    "note": "The town sits on high ground above the floodplains, but on 27–28 August 2018 the Kickapoo set record crests at Ontario, La Farge, Viola, Readstown and Gays Mills, and a volunteer observer near Westby measured about 305 mm of rain over 26–29 August."
    },
    "drought": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Precipitation peaks at about 160 mm in June in the generated record, but EPA warns that more severe droughts or floods would hurt Wisconsin crop yields as the climate warms."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The generated record averages fewer than one day a year above 35°C and about four nights above 20°C; EPA expects much of Wisconsin to have 5 to 10 more days a year above 35°C within about 70 years."
    },
    "extremeCold": {
-    "level": "moderate",
-    "trend": "improving"
+    "level": "elevated",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −28.5°C in the generated record, and the lowest reading at the Viroqua station, in records back to 1893, is about −41°C."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Smoke from Canadian wildfires pushed air quality in La Crosse, about 40 km northwest, to “unhealthy” levels during the statewide Wisconsin air-quality advisory of 27–29 June 2023."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "A tornado struck the village on 28 June 1865 and killed 22 people; on 28 August 2018 thunderstorm winds blew down trees in Viroqua while flash floods hit the valleys around it."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The low level is an editorial reading: the town sits on gentler upland ground, and the steep sandstone valley sides around it are the weak point. In the August 2018 storms five small flood-control dams in the Coon Creek and West Fork Kickapoo headwaters breached."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland in southwestern Wisconsin, far from any sea coast."
    }
   },
   "scores": {
@@ -187,100 +200,1097 @@
   "liveSignals": {
    "costPressure": 40,
    "accessFriction": 48,
-   "note": "Vernon County's organic-farming reputation keeps housing modest but services thin; Gundersen Health System in La Crosse is the practical specialty-care anchor. Flash flooding in coulees and Driftless road geometry define daily access friction.",
+   "note": "Viroqua lies where US 14 and US 61 meet Wisconsin Highways 27, 56 and 82, with commuter buses toward La Crosse run by Scenic Mississippi Regional Transit; the old Milwaukee Road branch line no longer serves it. Vernon Memorial Healthcare runs a 25-bed critical access hospital in town, and Gundersen (now Emplify Health) in La Crosse, about 40 km northwest, runs a Level II trauma centre. In 2020, 12.5% of Vernon County’s housing units stood vacant and about 78% of occupied homes were owner-occupied.",
    "sources": [
     {
-     "label": "Gundersen Health System — La Crosse",
-     "url": "https://www.gundersenhealth.org/"
+     "label": "Wikipedia — Viroqua, Wisconsin (transportation and 2020 census)",
+     "url": "https://en.wikipedia.org/wiki/Viroqua,_Wisconsin"
     },
     {
-     "label": "Vernon County — emergency management",
-     "url": "https://www.vernoncounty.org/"
+     "label": "Wikipedia — Vernon County, Wisconsin (2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Vernon_County,_Wisconsin"
+    },
+    {
+     "label": "Wikipedia — La Crosse, Wisconsin (Gundersen Health System trauma centre)",
+     "url": "https://en.wikipedia.org/wiki/La_Crosse,_Wisconsin"
+    },
+    {
+     "label": "Vernon Memorial Healthcare — about the hospital",
+     "url": "https://vmh.org/?p=36"
     }
    ]
   },
   "relocationFit": [
-   "organic farmers",
-   "homesteaders"
+   "small-scale and organic farmers",
+   "homesteaders",
+   "Waldorf and alternative-school families",
+   "anglers and paddlers"
   ],
   "travelFit": [
    "trout fishing",
-   "Amish country"
+   "Kickapoo River paddling",
+   "farm-to-table food",
+   "autumn colour on the bluffs",
+   "Amish country drives"
   ],
-  "whoWouldLove": "Small-farm idealists.",
-  "whoMightNot": "Mild-winter seekers.",
-  "confidence": "high"
+  "whoWouldLove": "Growers, homesteaders and anglers who want hill country, cold spring creeks, a strong organic-farm economy and a real small-town downtown with a 1922 theatre.",
+  "whoMightNot": "Anyone who wants mild winters, flat and easy land, a large airport or full hospital close by, or a house on a valley floor that can flood.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "label": "Kickapoo valley at La Farge (about 20 km east)",
+    "note": "At an elevation of 243 m, about 140 m below Viroqua, in the valley system the 2023 USDA map shades with branching threads of colder zone 4b; the Kickapoo at La Farge set a record crest in August 2018."
+   },
+   {
+    "label": "La Crosse, WI (about 40 km northwest)",
+    "note": "On the Mississippi at an elevation of 204 m. NOAA’s 1991–2020 normals give La Crosse Regional Airport a July mean maximum of about 29.7°C against about 26.2°C at the Viroqua station, a January mean minimum of about −11.9°C against −14.4°C, and about 895 mm of precipitation a year against about 965 mm."
+   },
+   {
+    "placeId": "galena-il",
+    "label": "Galena, IL (about 132 km south-southeast)",
+    "note": "At the Driftless Area’s southern end, in the Galena River valley at an elevation of 193 m; the atlas record gives about 176 frost-free days and snow on the ground on about 92 days, against Viroqua’s 162 and 118."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Viroqua",
+    "role": "hub",
+    "population": "4,504 (2020)",
+    "note": "Vernon County seat where US 14 and US 61 meet Wisconsin Highways 27, 56 and 82; its downtown is listed on the National Register of Historic Places."
+   },
+   {
+    "name": "Westby",
+    "role": "town",
+    "population": "2,332 (2020)",
+    "note": "Upland city about 11 km north-northeast at the headwaters of the Bad Axe River, at an elevation of 396 m; named for Ole T. Westby of Biri, Norway, home of many of its settlers."
+   },
+   {
+    "name": "La Farge",
+    "role": "village",
+    "population": "730 (2020)",
+    "note": "Kickapoo River village about 20 km east, at an elevation of 243 m; headquarters of the Organic Valley cooperative and at the southern end of the Kickapoo Valley Reserve."
+   },
+   {
+    "name": "Coon Valley",
+    "role": "village",
+    "population": "758 (2020)",
+    "note": "Valley village about 19 km north-northwest, at an elevation of 225 m, many of whose first white settlers were Norwegian immigrants; evacuations were under way there during the flash flood of August 2018."
+   },
+   {
+    "name": "Readstown",
+    "role": "village",
+    "population": "376 (2020)",
+    "note": "Kickapoo River village about 16 km southeast, where the August 2018 flood set a record crest, a stage about 7.1 m high against a flood stage of about 3.4 m."
+   },
+   {
+    "name": "Hillsboro",
+    "role": "town",
+    "population": "1,397 (2020)",
+    "note": "City about 45 km east-northeast; home of Cheyenne Settlers Heritage Park, which marks the nineteenth-century Black farming settlement of Cheyenne Valley."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Kickapoo Valley Reserve",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "About 3,470 ha of former dam-project land between La Farge and Ontario, managed by the Kickapoo Reserve Management Board on behalf of the Ho-Chunk Nation and the State of Wisconsin; the uncompleted La Farge dam, with its spillway and intake tower, stands near La Farge."
+   },
+   {
+    "label": "Look over the Kickapoo from Wildcat Mountain State Park",
+    "kind": "vista",
+    "season": "autumn",
+    "note": "A state park of about 1,474 ha, about 30 km east-northeast, where sandstone bluffs topped with limestone overlook the narrow Kickapoo valley; open year-round for hiking, canoeing, fishing and cross-country skiing."
+   },
+   {
+    "label": "Paddle the Kickapoo River",
+    "kind": "water",
+    "season": "summer",
+    "note": "A river about 203 km long whose source is only about 97 km from its mouth, so it doubles back constantly through its valley; a popular canoeing river. It rises quickly after heavy rain, so check levels first."
+   },
+   {
+    "label": "Fish the spring-fed trout streams",
+    "kind": "water",
+    "season": "spring to autumn",
+    "note": "The Kickapoo watershed holds about 800 km of coldwater streams with brown and brook trout, half of them with naturally reproducing populations; check Wisconsin DNR rules before fishing."
+   },
+   {
+    "label": "Walk downtown Viroqua and the Temple Theatre",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A National Register historic district and accredited Main Street America downtown; the 1922 classical revival Temple Theatre serves as an arts and cultural centre for surrounding counties."
+   },
+   {
+    "label": "Visit Cheyenne Settlers Heritage Park in Hillsboro",
+    "kind": "historic",
+    "season": "spring to autumn",
+    "note": "About 45 km east-northeast; a 1997 Wisconsin Historical Society marker tells of Cheyenne Valley, the largest nineteenth-century rural African American settlement in Wisconsin."
+   },
+   {
+    "label": "Stop at the Bad Axe massacre site near Victory",
+    "kind": "historic",
+    "season": "spring to autumn",
+    "note": "About 29 km west-southwest on the Mississippi, where a monument stands near the site of the killing of Sauk and Meskwaki people by US forces on 1–2 August 1832."
+   }
+  ]
  },
  "experience": {
-  "feel": "Viroqua feels like the Driftless made farmable — unglaciated coulees where ridge tops shed frost weeks before north-facing hollows, spring creeks hold trout water, and the organic-farming movement found a climate-soil-topography permutation rare in the Upper Midwest.",
+  "feel": "A cold-winter, green-summer upland town: January nights average about −13°C and July afternoons about 27°C, and the steep valleys around it hold colder air and cold spring water of their own.",
   "seasons": {
-   "winter": "Cold and variable — highs near −3°C, nights near −14°C, frost pooling in coulees while south-facing ridges stay a few degrees warmer on clear nights.",
-   "spring": "Green explosion — highs climbing through the teens, morel season in the hardwood coves, and wildflowers on sunnier slopes weeks ahead of the valley floor.",
-   "summer": "Humid but workable — highs near 27°C, thunderstorm afternoons, and the growing season long enough for organic vegetables and cider apples.",
-   "autumn": "Harvest and color — highs retreating into the mid-teens, maples and oaks flaring in the coulees, and the first frost hollows reminding everyone topography matters here."
+   "winter": "Afternoons near −2°C and nights near −12°C from December to February, with snow on the ground on about 118 days of the year and the coldest night of an average year about −28.5°C. The Viroqua station’s 1991–2020 snowfall normal is about 120 cm.",
+   "spring": "March afternoons average about 6°C and May afternoons about 20°C, while nights climb from about −5°C to 8°C. About 283 mm of precipitation falls, building toward the wet early summer.",
+   "summer": "Afternoons near 26°C and nights near 15°C, with fewer than one day a year above 35°C. June is the wettest month, at about 160 mm, and the August 2018 storms showed how fast thunderstorm rain runs off steep slopes into the valleys.",
+   "autumn": "Afternoons fall from about 22°C in September to 6°C in November and nights from about 10°C to −3°C, with about 218 mm of precipitation. The generated record gives about 162 frost-free days a year."
   },
-  "travelerFit": "Visitors come for trout streams, Amish country drives, and the Driftless food co-op culture.",
-  "residentFit": "It rewards small-farm idealists and homesteaders who accept flash-flood coulee risk and La Crosse as the specialty-care anchor.",
-  "texture": "It asks for a few compromises: flash flooding in coulees and moderate smoke from regional fires are the main filters behind the fertile baseline."
+  "travelerFit": "Visitors come to fish spring-fed trout streams, paddle the winding Kickapoo, walk the Kickapoo Valley Reserve and Wildcat Mountain State Park, and eat from the county’s organic farms.",
+  "residentFit": "It suits small farmers, homesteaders and families drawn to the town’s Waldorf and alternative schools, provided they accept cold winters, valley roads that can flood, and specialty care in La Crosse, about 40 km northwest.",
+  "texture": "The relief that shelters small farms also funnels water: the town sits high, but the valley roads and villages around it flooded to record levels in 2018, and the coldest night of an average year is about −28°C."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Viroqua coop",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid-only climatology; station validation pending. Grid cell at an elevation of 387 m.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "USDA NRCS Driftless soils",
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Viroqua (USC00478827)",
+    "kind": "noaa",
+    "note": "Station at an elevation of 382.5 m; annual snowfall normal about 120 cm; snow depth of about 2.5 cm or more on about 94 days; precipitation about 965 mm.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00478827&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,ANN-SNWD-AVGNDS-GE001WI,DJF-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
+   },
+   {
+    "label": "NWS La Crosse — severe weather and flooding, 27–28 August 2018",
+    "kind": "noaa",
+    "note": "Record Kickapoo crests; about 305 mm over 26–29 August at an observer near Westby.",
+    "url": "https://www.weather.gov/arx/aug2818"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Wisconsin",
     "kind": "usda",
-    "url": "https://planthardiness.ars.usda.gov/"
+    "note": "Viroqua and western Vernon County shaded 5a; branching threads of colder 4b follow the Kickapoo valley system in eastern Vernon County (checked on the map image).",
+    "url": "https://planthardiness.ars.usda.gov/system/files/WI300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Wisconsin (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wi.pdf"
+   },
+   {
+    "label": "Wikipedia — Driftless Area (geology, karst, vegetation, floods)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Driftless_Area"
+   },
+   {
+    "label": "Wikipedia — Kickapoo River (watershed, La Farge dam, 2018 flood)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kickapoo_River"
+   },
+   {
+    "label": "Wikipedia — Viroqua, Wisconsin (history, climate table, economy)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Viroqua,_Wisconsin"
+   },
+   {
+    "label": "Wikipedia — Battle of Bad Axe",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Bad_Axe"
+   },
+   {
+    "label": "Wikipedia — Cheyenne Valley, Wisconsin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cheyenne_Valley,_Wisconsin"
+   },
+   {
+    "label": "Wikipedia — Vernon County, Wisconsin (history, 2020 housing, ancestry, religion)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Vernon_County,_Wisconsin"
+   },
+   {
+    "label": "Wikipedia — La Crosse, Wisconsin (1991–2020 airport normals, Gundersen trauma centre)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Crosse,_Wisconsin"
+   },
+   {
+    "label": "Wikipedia — Westby, Wisconsin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Westby,_Wisconsin"
+   },
+   {
+    "label": "Wikipedia — Coon Valley, Wisconsin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coon_Valley,_Wisconsin"
+   },
+   {
+    "label": "Wikipedia — La Farge, Wisconsin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Farge,_Wisconsin"
+   },
+   {
+    "label": "Wikipedia — Readstown, Wisconsin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Readstown,_Wisconsin"
+   },
+   {
+    "label": "Wikipedia — Hillsboro, Wisconsin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hillsboro,_Wisconsin"
+   },
+   {
+    "label": "Wikipedia — Gays Mills, Wisconsin (orchards, 2007–2008 floods)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gays_Mills,_Wisconsin"
+   },
+   {
+    "label": "Wikipedia — Wildcat Mountain State Park (area, geology, lumber and ginseng history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wildcat_Mountain_State_Park"
+   },
+   {
+    "label": "Wikipedia — Organic Valley",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Organic_Valley"
+   },
+   {
+    "label": "Wikimedia Commons — Viroqua, Wisconsin skyline.jpg (CC0, 5 May 2023)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Viroqua,_Wisconsin_skyline.jpg"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Fayette series",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FAYETTE.html"
+   },
+   {
+    "label": "USDA NRCS — The first demonstration project: Coon Creek watershed",
+    "kind": "usda",
+    "url": "https://www.nrcs.usda.gov/our-agency/news/the-first-demonstration-project-coon-creek-watershed"
+   },
+   {
+    "label": "UW–Madison Extension — Coon Creek and West Fork Kickapoo watershed summary report (2018 dam breaches)",
+    "kind": "academic",
+    "url": "https://naturalresources.extension.wisc.edu/files/2026/03/CC-WFK-Summary-Report-Design-MW-Finalv2.pdf"
+   },
+   {
+    "label": "UW–Madison Extension (Barron County) — Growing Apples in Wisconsin",
+    "kind": "academic",
+    "url": "https://barron.extension.wisc.edu/files/2023/02/Growing-Apples-in-Wisconsin.pdf"
+   },
+   {
+    "label": "Wisconsin Legislative Audit Bureau — Report 99-9, Kickapoo Valley Reserve",
+    "kind": "other",
+    "url": "https://legis.wisconsin.gov/LAB/media/2405/99-9full.pdf"
+   },
+   {
+    "label": "Kickapoo Valley Reserve — history of the reserve",
+    "kind": "other",
+    "url": "https://kickapoovalley.wi.gov/About-Us/History/Kickapoo-Valley-Reserve/"
+   },
+   {
+    "label": "Wisconsin Public Radio — worst air quality in more than a decade (June 2023 wildfire smoke)",
+    "kind": "other",
+    "url": "https://www.wpr.org/health/worst-air-quality-more-decade-wisconsin-communities-continue-deal-wildfire-smoke"
+   },
+   {
+    "label": "Wisconsin Public Radio — new USDA plant hardiness zones for Wisconsin gardeners",
+    "kind": "other",
+    "url": "https://www.wpr.org/agriculture/new-usda-plant-hardiness-zones-wisconsin-gardeners"
+   },
+   {
+    "label": "Plantmaps — Viroqua, Wisconsin hardiness zone and climate data",
+    "kind": "other",
+    "url": "https://plantmaps.com/en/clim/f/us/wisconsin/viroqua/climate-data"
+   },
+   {
+    "label": "Vernon Memorial Healthcare — about the hospital",
+    "kind": "other",
+    "url": "https://vmh.org/?p=36"
+   },
+   {
+    "label": "Gundersen Health System — Bellin and Gundersen Health System to become Emplify Health",
+    "kind": "other",
+    "url": "https://gundersenhealth.org/news/bellin-and-gundersen-health-system-to-become-emplify-health"
+   },
+   {
+    "label": "TopoQuest — City of Viroqua, USGS 1:24K Viroqua quadrangle (elevation 1,256 ft, about 383 m)",
+    "kind": "other",
+    "url": "https://topoquest.com/place-detail.php?id=1584335"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the record is grid-only, with station validation pending, so treat its figures as estimates. The grid cell sits at an elevation of 387 m, close to the town’s 383 m. NOAA’s 1991–2020 normals for the Viroqua station are quoted separately for snowfall and records. The upland-to-valley cold contrast is inferred from terrain and the USDA hardiness map, not measured, and risk levels and fit tags are editorial.",
   "climateChange": {
-   "outlook2050": "More intense rainfall events; longer growing seasons.",
-   "outlook2100": "Agricultural advantage may shift.",
+   "outlook2050": "EPA expects Wisconsin to see more extremely hot days and heavier rainstorms; across most of the Midwest, rain on the four wettest days of the year rose about 35% over the last half century, and spring rain and annual precipitation are likely to increase. Viroqua’s 1996–2025 grid so far differs from the 1991–2020 one by only a few tenths of a degree.",
+   "outlook2100": "EPA expects much of Wisconsin to have 5 to 10 more days a year above 35°C about seventy years after its 2016 report, where Viroqua’s grid now averages fewer than one, and expects warming water to shrink habitat for coldwater fish such as trout.",
    "keyShifts": [
     {
-     "variable": "Extreme rain",
-     "direction": "up"
+     "variable": "Heavy rainstorms",
+     "direction": "up",
+     "note": "Rain on the four wettest days of the year rose about 35% across most of the Midwest over the last half century, and EPA expects severe rainstorms to intensify."
+    },
+    {
+     "variable": "Days above 35°C",
+     "direction": "up",
+     "note": "EPA expects 5 to 10 more a year in much of Wisconsin within about 70 years."
+    },
+    {
+     "variable": "Coldwater trout habitat",
+     "direction": "down",
+     "note": "EPA expects rising water temperatures to shrink habitat for coldwater fish such as trout."
+    },
+    {
+     "variable": "Winter cold",
+     "direction": "down",
+     "note": "UW–Madison horticulturists say Wisconsin’s hardiness zones moved about half a zone warmer between the 2012 and 2023 USDA maps, though UW–Madison Extension notes that part of the change reflects many more weather stations in the newer map, not only warming."
     }
    ],
-   "resilienceNote": "Deep soils and diverse topography provide real buffer."
-  }
- },
- "history": {
-  "why": "The Driftless Area escaped the Pleistocene ice sheets, so southwestern Wisconsin keeps a dissected maze of ridges and coulees instead of glacial till plains. Cold air drains into valley bottoms on still nights; south-facing slopes green up weeks before north faces. Spring creeks fed by limestone hold steady temperatures for trout. Viroqua sits in that relief, where a few hundred feet of local elevation and aspect create farm-scale climates unusual in the Midwest. Unglaciated topography, not a different air mass, is why orchards, organic vegetables, and dairy can occupy neighboring folds of the same county.",
-  "immersive": "From a Vernon County ridge the land falls away into wooded coulees, not the table-flat corn country to the east. Morning fog sits in the Kickapoo folds while ridgetop barns are already in sun; frost collects in the bottoms and spares the benches. Spring creeks stay cold and clear enough for trout because they are groundwater, not snowmelt ditches. Amish buggies, organic vegetable trucks, and conventional dairy tanks share the same narrow roads. Flooding in the Kickapoo remains the honest seasonal risk. The Driftless does not offer a mild winter; it offers terrain that lets small farms pick their aspect.",
-  "seasons": {
-   "winter": "Cold and quiet, with the valleys colder still — afternoons below freezing, nights near −12°C, and on clear, calm mornings the coulee bottoms can run 5 to 10°C colder than the ridgetop town as frigid air drains downhill and pools in the hollows. Snow is moderate, the spring creeks steam in the cold, and Amish buggies leave narrow tracks along the ridge roads.",
-   "summer": "Warm, humid and lush — afternoons near 27°C, nights around 15°C, and the wettest stretch of the year, with thunderstorms that can pour several centimetres into the steep coulees in an hour and send the Kickapoo over its banks. Morning fog fills the valleys while the ridges sit in sunshine, and farmers' markets overflow with organic vegetables."
+   "resilienceNote": "In the editor’s reading, the upland town is out of reach of the river floods that hit valley villages such as Readstown and Gays Mills, but its roads, farms and trout streams depend on those valleys, and karst bedrock lets runoff reach groundwater quickly."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Kickapoo valley bottoms (≈15 km E, ≈100 m lower)",
-    "note": "Down in the winding valleys, cold air pools on still nights, so frosts come weeks earlier in autumn and later in spring than on Viroqua's ridge."
+    "id": "ridges-and-cold-valleys",
+    "title": "Ridges, valleys and the cold air between them",
+    "paragraphs": [
+     "The Driftless Area escaped the scouring and burial of the last glaciation. Geologists point to several reasons: the northern and eastern ice lobes were partly diverted around it by the Watersmeet Dome, the southward advance was hindered by the deep Lake Superior basin, and its fractured, permeable bedrock may have drained the water that would have lubricated the ice. With no new drift to fill them, the old stream valleys kept deepening, leaving an eroded plateau of loess-capped ridges, narrow valleys, karst springs and cold trout streams.",
+     "That relief should shape nights more than days. On clear, calm nights the ground and the air touching it cool, the denser air slides downslope, and the coldest air collects in hollows. The 2023 USDA hardiness map, built from 1991–2020 extreme minimum temperatures, shades Viroqua zone 5a and draws branching threads of colder 4b along the Kickapoo valley system in eastern Vernon County. No station record of the upland-to-valley difference at Viroqua was found, so this is an inference from terrain and the map, not a measurement.",
+     "Before settlement, tallgrass prairie and bur oak savanna held the broad ridgetops and dry south- and southwest-facing slopes, where thin soils, fast drainage and drying winds favoured fire, while sugar maple and basswood grew on north-facing slopes and in protected valleys. Elsewhere in the Driftless, algific talus slopes create cool summer and autumn microclimates that host species usually found farther north, among them the endangered Iowa Pleistocene snail."
+    ]
    },
    {
-    "label": "La Crosse (≈45 km NW, on the Mississippi)",
-    "note": "Down on the broad river floodplain, summer afternoons run a little hotter and muggier, and river fog is a regular morning visitor."
+    "id": "when-the-kickapoo-rises",
+    "title": "When the Kickapoo rises",
+    "paragraphs": [
+     "Viroqua itself sits on high ground, but the Kickapoo River, about 20 km east at La Farge, has a low capacity and floods quickly after heavy rain. It runs about 203 km although its source lies only about 97 km from its mouth, doubling back through a deep valley. Major floods struck in 1978, 2007, 2008 and 2018; at Gays Mills, about 27 km south, almost 60 homes were substantially damaged in 2007 and 2008, and the village began planning to move its business district out of the floodplain.",
+     "On 27–28 August 2018 rounds of thunderstorms crossed the region, and one storm system stalled over the upper Coon Creek and West Fork Kickapoo watersheds. NWS La Crosse listed about 305 mm of rain over 26–29 August at a volunteer observer east-northeast of Westby and about 188 mm over two days at an observer just outside Viroqua. The Kickapoo set record crests at Ontario, La Farge, Viola, Readstown and Gays Mills, evacuations were under way in Coon Valley, and five small flood-control dams in the Coon Creek and West Fork Kickapoo headwaters breached.",
+     "The valley has argued about defences for half a century. In 1971 the Army Corps of Engineers began a dam near La Farge to hold a reservoir about 19 km long, after buying 149 farms; questions about its costs and ecology halted the work in 1975 with the dam nearly half built. In the 1970s Soldiers Grove, downstream, chose instead to move its business district to higher ground, a project that became a national model of nonstructural flood control."
+    ]
+   },
+   {
+    "id": "spring-creeks-and-soil",
+    "title": "Spring creeks, loess and the soil that stayed",
+    "paragraphs": [
+     "Under the ridges lies karst: caves, sinkholes, disappearing streams and springs in sandstone and carbonate rock. Water that sinks into fractured bedrock re-emerges as large cold springs, and streams fed by them make superb trout habitat. The Kickapoo watershed alone holds about 800 km of coldwater streams with brown and brook trout, half of them with naturally reproducing populations, much of it the result of watershed and stream projects over recent decades.",
+     "The same fast underground plumbing makes groundwater contamination a major concern, and erosion was once the region’s great problem. In 1933 the federal Soil Erosion Service chose the Coon Creek watershed around Coon Valley for its first demonstration project in soil and water conservation, with Aldo Leopold among those who helped choose it. Farmers there took up strip cropping, contour ploughing and gully control, practices still common on Driftless hills.",
+     "EPA expects warming water to shrink habitat for coldwater fish such as trout, and expects floods to become more frequent in Wisconsin. In the editor’s reading, the springs’ steady groundwater supply is a buffer for the streams below Viroqua’s upland, but only as long as the farms above keep their soil in place and their runoff clean."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Viroqua lies in the Driftless Area, where the last ice sheets never arrived to bury the land under drift. Streams kept cutting the old plateau, leaving loess-capped ridges between steep valleys fed by cold springs. On clear, calm nights air chilled on the ridges should drain into those valleys; the 2023 USDA map shows colder zone 4b following the Kickapoo valleys east of town while the town is 5a. No station record of that contrast at Viroqua was found, so it is inferred from terrain. The same relief made big-field farming hard and kept small farms going, and it sends storm runoff racing into the valley villages.",
   "history": [
-   "On the morning of 2 August 1832, a band of exhausted Sauk and Meskwaki families reached the Mississippi at the mouth of the Bad Axe River, about 30 km west of today's Viroqua, and tried to cross to safety in Iowa. They were what remained of the followers of the war leader Black Hawk, who had been chased across Illinois and Wisconsin all summer. A steamboat, the Warrior, blocked the river and fired on them with cannon, and soldiers attacking from the bluffs shot those who tried to swim. Hundreds of people, many of them women and children, were killed. Black Hawk escaped, only to be handed over to the army by Ho-Chunk men weeks later. The killing at the Bad Axe ended the Black Hawk War, the last Native war fought in the old Northwest.",
-   "The ridges and coulees around Viroqua had long been Ho-Chunk country, and after the war the Ho-Chunk were pressured into ceding it and removed again and again, though many families kept slipping back. The first settlers, from Ohio and New York, arrived in 1846, and the county seat went through several names before settling on Viroqua in 1854 — most likely borrowed from the heroine of a sentimental novel published a few years earlier. Norwegian immigrants filled the surrounding valleys, growing tobacco and raising dairy cattle, and a community of free Black and mixed-race farmers settled the Cheyenne Valley nearby in the 1850s, one of the most remarkable rural communities in nineteenth-century Wisconsin.",
-   "Viroqua's land is unusual: the glaciers of the last ice ages flowed around this corner of the Midwest but never covered it, leaving a maze of ridges, deep coulees and cold spring creeks instead of flat plains. That terrain was hard to farm on a big scale, so small family farms survived here longer than elsewhere. In 1988 seven farmers in the Kickapoo Valley founded a cooperative to sell their organic produce; it grew into Organic Valley, one of the largest farmer-owned organic cooperatives in North America. Amish families moving in since the 1960s have added produce auctions and horse-drawn ploughs, and Viroqua has become one of the most surprising rural food towns in America."
+   "This is Ho-Chunk country: the Ho-Chunk, once called the Winnebago, are a Siouan-speaking people who lived in the western Great Lakes region for thousands of years, and the Kickapoo River carries the name of another nation that lived in Wisconsin. In the summer of 1832 the Sauk and Meskwaki of Black Hawk’s band, pursued across Illinois and Wisconsin, reached the Mississippi a few miles below the mouth of the Bad Axe River, about 29 km west-southwest of today’s Viroqua. On 1–2 August soldiers and the steamboat Warrior caught them trying to cross, and at least 150 men, women and children were killed. Ho-Chunk men later counselled Black Hawk to surrender. In 1837 the United States compelled the Ho-Chunk to move west of the Mississippi.",
+   "Lumber mills went up on the Kickapoo in 1844 and farmers arrived from 1846; Moses Decker laid out the village in 1847. When Bad Ax County was organized in 1851 the village, first named Farwell after Governor Leonard J. Farwell, won the county seat over Springville in a vote in May 1852. It became Viroqua in 1854, most likely after the heroine of the 1848 novel Viroqua, or, the Flower of the Ottawas. The county took the name Vernon in 1862; on 28 June 1865 a tornado killed 22 people in the village, and the present courthouse went up in 1880.",
+   "Norwegian immigrants settled much of the county; Westby is named for a storekeeper from Biri, Norway, and in 2000 about 38% of county residents claimed Norwegian ancestry. Tobacco was once a key Driftless crop, and Viroqua’s Northern Wisconsin Co-op Tobacco Pool warehouse represents the nation’s first tobacco-growers’ cooperative. From 1855 Black farmers settled Cheyenne Valley to the east. Today Amish and Mennonite churches count about 12% of county residents, more than 200 organic farms surround the town, and in 1992 Smithsonian magazine called Viroqua “The Town That Beat Walmart” for fostering small businesses that could coexist with the retail giant."
   ],
-  "deepTitle": "Driftless coulees",
+  "deepTitle": "Coulee country",
   "deep": [
-   "The Driftless Area covers some 40,000 square kilometres of Wisconsin, Minnesota, Iowa and Illinois. Geologists still debate exactly why the ice sheets missed it — the deep valley of the Mississippi and the hard rocks of northern Wisconsin may have diverted the ice — but the result is a landscape that looks older and steeper than anything around it. Its limestone-fed spring creeks stay cold and clear all year, making it one of the best trout-fishing regions in the Midwest.",
-   "In the 1960s the Army Corps of Engineers began building a flood-control dam on the Kickapoo River at La Farge, buying up farms and moving families out of the valley. By 1975, with the dam half-built, rising costs and protests from environmentalists halted the project, leaving an unfinished concrete tower standing in the woods. In 1996 Congress handed the land to the state and the Ho-Chunk Nation, and today the Kickapoo Valley Reserve is managed jointly, a rare example of land returned to a tribe after being taken for a public project.",
-   "The Cheyenne Valley settlement, near Hillsboro, was founded by free Black families from the East who bought land and farmed alongside European immigrants and Native neighbours; marriages across those lines were common. The community built churches and schools, and its farmers became respected members of the county — a story of rural integration that was largely forgotten until historians revived it.",
-   "In August 2018 storms dropped record rain on the Kickapoo watershed, and several small flood-control dams built in the coulees decades earlier failed, sending torrents through farms and villages. The floods were a reminder that the steep, beautiful landscape that protects small farms can also turn violent in a warming climate. Many farmers responded by planting more grass and trees on slopes to hold the soil, a practice the area's conservationists had been urging for nearly a century."
+   "Cheyenne Valley, about 45 km east-northeast of Viroqua off Highway 33 between Ontario and Hillsboro, became the largest rural African American settlement in nineteenth-century Wisconsin. Walden Stewart, born free in North Carolina, arrived in 1855, followed by the Barton, Revels, Roberts, Waldron and Bass families; by 1870 eleven Black families, some 62 people, lived in the multi-racial community. Alga Shivers, son of a later settler from Tennessee, built or designed at least fifteen round barns in the area. Historians long treated it as a lost community; a 1997 Wisconsin Historical Society marker now stands in Cheyenne Settlers Heritage Park in Hillsboro.",
+   "The first timber boom left a mark on the water. Lumber companies bought land in the Kickapoo valley, clear-cut it and sold it on to settlers, and the loss of trees increased runoff, lowered streams and dried up many springs, pushing some early settlers to move on. For a time Vernon County was also the leading producer of ginseng in the United States, its roots harvested from the woods and sold at market in Woodstock, Illinois.",
+   "The land the Corps of Engineers bought for the abandoned La Farge dam, about 3,470 ha, stayed with the Corps until 1996, when it was split between the State of Wisconsin and the Ho-Chunk Nation, with up to about 490 ha held in trust for the Ho-Chunk. In October 1997 the state and the Ho-Chunk agreed to co-manage the reserve under a plan that favours protecting its natural and cultural resources and allows limited recreation, and the Kickapoo Reserve Management Board, created in 1994, gained two members recommended by the Ho-Chunk Nation.",
+   "Organic Valley began in 1988 as CROPP, the Coulee Region Organic Produce Pool, a group of Wisconsin family farms selling their produce, most of them in the Kickapoo River basin. It took the Organic Valley name, built its headquarters in La Farge in 2004, and grew into a cooperative of about 1,500 farmer-owners in the United States, Canada, Australia and the United Kingdom, described as the largest farmer-owned organic cooperative in North America."
   ]
  },
  "hero": {
-  "file": "Driftless Area - panoramio - Corey Coyle.jpg",
-  "alt": "Forested bluff and winding road in Wisconsin's Driftless hill country near Viroqua"
+  "file": "Viroqua, Wisconsin skyline.jpg",
+  "alt": "Skyline of Viroqua, Wisconsin, photographed in May 2023"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.koppen",
+    "claim": "Dfb: warmest month mean about 21.3 °C (<22), coldest about −8.8 °C, five months ≥10 °C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul high 26.9, low 15.7; Jan high −4.2, low −13.4; May–Sep means above 10 °C; driest month 31.3 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near −2 °C, nights near −12 °C; snow on the ground about 118 days; coldest night about −28.5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC −2.4, meanLowC −11.7; snowpackDays 118.2; coldestNightOfAnAverageYearC −28.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 26 °C, nights near 15 °C; June wettest at about 160 mm; fewer than one day above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 25.8, meanLowC 14.5; June precip 160 mm; daysAbove35C 0.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March highs about 6 °C, May about 20 °C; nights −5 to 8 °C; about 283 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Mar high 5.7, May high 19.8; Mar low −5.1, May low 7.7; spring precip 283",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Sept highs about 22 °C to Nov 6 °C; nights 10 to −3 °C; about 218 mm; 162 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep high 22.1, Nov 6.0; Sep low 10.2, Nov −3.1; autumn precip 217.7; frostFreeDays 162",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,025 mm a year, roughly half from May to August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1025.3; May–Aug 124.7 + 160 + 126 + 126 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "About 1,340 growing degree days above 10 °C; longest dry spell about 23 days; about 4 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 1343; longestDrySpellDays 22.6; nightsAbove20C 3.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "January nights about −13 °C, July afternoons about 27 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan lowC −13.4; Jul highC 26.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "1996–2025 grid differs from 1991–2020 by a few tenths of a degree",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.1, janLowDeltaC 0.3, annualPrecipDeltaPct −0.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Viroqua station 1991–2020 snowfall normal about 120 cm; snow depth ≥1 in on about 94 days; station at 382.5 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00478827&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,ANN-SNWD-AVGNDS-GE001WI,DJF-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "VIROQUA, WI US, 382.5, ANN-SNOW-NORMAL 47.2, ANN-SNWD-AVGNDS-GE001WI 93.7, ANN-PRCP-NORMAL 38.00",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Viroqua population 4,504 (2020); county seat of Vernon County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Viroqua,_Wisconsin",
+    "quote": "Viroqua is the county seat of Vernon County, Wisconsin, United States. The population was 4,504 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Viroqua is in the Driftless Region near the western end of the Ocooch Mountains",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Viroqua,_Wisconsin",
+    "quote": "The city is in the Driftless Region, near the western end of the Ocooch Mountains.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Renamed from Farwell to Viroqua in 1854, likely after the 1848 novel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Viroqua,_Wisconsin",
+    "quote": "originally named “Farwell” after Governor Leonard J. Farwell, but was renamed Viroqua in 1854 ... most likely took its name from ... the 1848 novel",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Mills on the Kickapoo 1844, farmers from 1846, Decker laid out village 1847, county seat vote May 1852, courthouse 1880",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Viroqua,_Wisconsin",
+    "quote": "Earlier settlers arrived in 1844 and built lumber mills on the Kickapoo River. Farmers began arriving in 1846",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Tornado on 28 June 1865 killed 22",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Viroqua,_Wisconsin",
+    "quote": "On June 28, 1865, Viroqua was hit by a deadly tornado that left 22 dead.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Viroqua station record low −42 °F (about −41 °C), extremes 1893–present",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Viroqua,_Wisconsin",
+    "quote": "1991–2020 normals, extremes 1893–present ... Record low °F (°C) −42 (−41)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Viroqua station July mean max 26.2 °C, January mean min −14.4 °C, precipitation 965 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Viroqua,_Wisconsin",
+    "quote": "Mean daily maximum ... Jul 79.1 (26.2) ... Mean daily minimum Jan 6.1 (−14.4) ... 38.00 (965)",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Highways US 14, US 61, WIS 27, 56, 82; Scenic Mississippi Regional Transit buses toward La Crosse; former Milwaukee Road branch",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Viroqua,_Wisconsin",
+    "quote": "Commuter bus service towards La Crosse is provided seven times daily per direction by Scenic Mississippi Regional Transit.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Downtown on National Register; Main Street America; 1922 classical revival Temple Theatre",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Viroqua,_Wisconsin",
+    "quote": "The Temple Theatre serves as an arts and cultural center for surrounding counties ... the 1922 classical revival style vaudeville and movie theater",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Smithsonian 1992 ‘The Town That Beat Walmart’; first tobacco-grower co-operative; over 200 organic farms",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Viroqua,_Wisconsin",
+    "quote": "Viroqua was dubbed “The Town That Beat Walmart” by Smithsonian Magazine in 1992",
+    "via": "page"
+   },
+   {
+    "field": "place.relocationFit",
+    "claim": "Waldorf and alternative schools in Viroqua",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Viroqua,_Wisconsin",
+    "quote": "Driftless Folk School, Pleasant Ridge Waldorf School ... Youth Initiative High School",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Vernon County 2020: 12.5% of housing vacant, 78.3% owner-occupied",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Vernon_County,_Wisconsin",
+    "quote": "There were 13,813 housing units, of which 12.5% were vacant. Among occupied housing units, 78.3% were owner-occupied",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "38% Norwegian ancestry (2000); Anabaptist churches 11.8% (2020); Bad Ax renamed Vernon 1862",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Vernon_County,_Wisconsin",
+    "quote": "38.3% were of Norwegian ... Anabaptist Churches (Amish and Mennonite) (11.8%)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "La Crosse airport July high 29.7 °C, Jan low −11.9 °C, 895 mm; city at 204 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Crosse,_Wisconsin",
+    "quote": "Mean daily maximum Jul 85.4 (29.7) ... Mean daily minimum Jan 10.5 (−11.9) ... 35.23 (895)",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Gundersen in La Crosse is a Level II trauma centre",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Crosse,_Wisconsin",
+    "quote": "Gundersen Health System is a nationally ranked health care system located in La Crosse that is also an ACS nationally certified Level II Trauma Center.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Westby 2,332 (2020); named for Ole T. Westby of Biri, Norway; Bad Axe headwaters; elevation 396 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Westby,_Wisconsin",
+    "quote": "Westby was named after general store owner and Civil War Union soldier Ole T. Westby of Biri, Norway",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Coon Valley 758 (2020); elevation 225 m; many first settlers Norwegian",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coon_Valley,_Wisconsin",
+    "quote": "The population was 758 at the 2020 census ... Many of the first White settlers in Coon Valley were Norwegian immigrants.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "La Farge 730 (2020); elevation 243 m; Organic Valley headquarters",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Farge,_Wisconsin",
+    "quote": "La Farge is home to the headquarters of Organic Valley, a farmer-owned organic-culture cooperative.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Readstown 376 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Readstown,_Wisconsin",
+    "quote": "The population was 376 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[5]",
+    "claim": "Hillsboro 1,397 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hillsboro,_Wisconsin",
+    "quote": "Hillsboro is a city ... The population was 1,397 at the 2020 Census.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Gays Mills: almost 60 homes substantially damaged 2007–2008; commercial district relocation planned",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gays_Mills,_Wisconsin",
+    "quote": "Almost 60 homes were substantially damaged by flooding on the Kickapoo River in 2007 and 2008.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Numerous commercial orchards around Gays Mills in Crawford County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gays_Mills,_Wisconsin",
+    "quote": "apples are grown heavily in Crawford County, with numerous commercial orchards surrounding",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Kickapoo about 203 km long, source 97 km from mouth; popular canoeing river; floods quickly",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kickapoo_River",
+    "quote": "Because of the extremely crooked path of the river, its source north of Wilton is just 60 miles (97 km) from its mouth",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Over 800 km of coldwater streams with brown and brook trout, half naturally reproducing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kickapoo_River",
+    "quote": "contains over 500 miles (800 km) of coldwater streams with populations of Brown trout ... Half of these streams have naturally reproducing trout populations.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "La Farge dam begun 1971, 149 farms, 19 km reservoir, halted 1975 nearly half built; Soldiers Grove relocation a national model",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kickapoo_River",
+    "quote": "the government elected to halt construction in 1975, after spending more than $19 million and building nearly half of the dam",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Readstown flood stage 11 ft (about 3.4 m); 2018 crest just over 23 ft",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kickapoo_River",
+    "quote": "In Readstown, the flood stage is 11 feet (3.4 m) with the 2018 flood cresting at just over 23 feet (7.0 m).",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "8,569 acres (about 3,470 ha) stayed with the Corps until 1996, then split between Wisconsin and the Ho-Chunk",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kickapoo_River",
+    "quote": "The 8,569 acres ... remained in the possession of the Corps of Engineers until 1996, when it was split",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "2018 record crests at Ontario, La Farge, Viola, Readstown, Gays Mills",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/arx/aug2818",
+    "quote": "Kickapoo River at Ontario (2018 Record Crest: 28.50') ... Kickapoo River at Readstown (2018 Record Crest: 23.17')",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "About 305 mm at Westby 3ENE over 26–29 August 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/arx/aug2818",
+    "quote": "Total Rainfall August 26-29, 2018 ... WESTBY 3ENE 12.03 IN",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "About 188 mm over two days at Viroqua 0.8 ESE",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/arx/aug2818",
+    "quote": "VIROQUA 0.8 ESE 4.29 IN 0700 AM 08/28 ... VIROQUA 0.8 ESE 3.10 IN 0700 AM 08/29",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Thunderstorm winds blew down trees in Viroqua on 28 August 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/arx/aug2818",
+    "quote": "0134 PM TSTM WND DMG VIROQUA ... 08/28/2018 VERNON WI PUBLIC A COUPLE OF TREES BLOWN DOWN.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Evacuations in progress in Coon Valley during the 2018 flash flood",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/arx/aug2818",
+    "quote": "SEVERE FLOODING OCCURRING IN COON VALLEY WITH EVACUATIONS IN PROGRESS.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Viroqua in 2023 zone 5a; 4b threads along Kickapoo valleys of eastern Vernon County",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/WI300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Wisconsin; legend 4b −31.7 to −28.9 °C, 5a −28.9 to −26.1 °C (map image checked)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Second source: Viroqua zone 5a (2023), 4b on the 2012 map",
+    "verdict": "supported",
+    "sourceUrl": "https://plantmaps.com/en/clim/f/us/wisconsin/viroqua/climate-data",
+    "quote": "Viroqua, Wisconsin is located in USDA Plant Hardiness Zone 5a ... 2012 Zone 4b",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "5 to 10 more days above 95 °F (35 °C) in about 70 years; shrinking coldwater trout habitat",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wi.pdf",
+    "quote": "Seventy years from now, much of Wisconsin is likely to have 5 to 10 more days per year with temperatures above 95°F than it has today.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0]",
+    "claim": "Rain on the four wettest days rose about 35% over the last half century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wi.pdf",
+    "quote": "But rainfall during the four wettest days of the year has increased about 35 percent.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "More severe droughts or floods would hurt crop yields",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wi.pdf",
+    "quote": "More severe droughts or floods would also hurt crop yields.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "Watersmeet Dome diverted lobes; Lake Superior basin hindered; permeable bedrock drained subglacial water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Driftless_Area",
+    "quote": "The northern and eastern lobes were in part diverted around the area by the Watersmeet Dome",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "claim": "Pre-settlement prairie and bur oak savanna on ridgetops; sugar maple–basswood on north slopes; algific talus slopes; Iowa Pleistocene snail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Driftless_Area",
+    "quote": "tallgrass prairie and bur oak savanna on ridgetops and dry upper slopes ... sugar maple-basswood forests in protected valleys and on north-facing slopes",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Karst; disappearing streams re-emerge as cold springs; groundwater contamination a major concern",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Driftless_Area",
+    "quote": "Disappearing streams can re-emerge as large, cold springs. Cold streams with cold springs as their sources are superb trout habitat.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Tobacco once a key Driftless crop",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Driftless_Area",
+    "quote": "Tobacco was once a key crop of the Driftless, which has suitable topography and sandy, nutrient-rich soil.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Wildcat Mountain State Park 1,474 ha; sandstone bluffs topped with limestone; year-round recreation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wildcat_Mountain_State_Park",
+    "quote": "Sandstone bluffs topped with limestone, two of which are Wildcat Mountain and Mount Pisgah, provide views over the narrow valley",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Ho-Chunk compelled to move west of the Mississippi in 1837",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wildcat_Mountain_State_Park",
+    "quote": "the government of the United States compelled the Ho-Chunk to move to points west of the Mississippi River",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Clear-cutting increased runoff and dried springs; Vernon County once the greatest ginseng producer, sold in Woodstock, Illinois",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wildcat_Mountain_State_Park",
+    "quote": "The water level of the streams dropped and many natural springs dried up. ... For a time Vernon County was the greatest producer of ginseng",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Bad Axe, 1–2 August 1832, steamboat Warrior, at least 150 killed, a few miles below the Bad Axe mouth; Ho-Chunk counselled surrender",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Bad_Axe",
+    "quote": "The militia caught up with them on the eastern bank of the Mississippi River, a few miles downstream from the mouth of the Bad Axe River",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Cheyenne Valley: Walden Stewart 1855; eleven families, 62 people by 1870; Alga Shivers round barns; 1997 marker",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cheyenne_Valley,_Wisconsin",
+    "quote": "By 1870 there were eleven Black families (and some 62 people) living in the area.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Organic Valley founded 1988 as CROPP; HQ built 2004; 1,500 farmer-owners; largest farmer-owned organic collective in North America",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Organic_Valley",
+    "quote": "Founded in 1988, it is the largest farmer owned organic collective in North America",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file shows Viroqua, Wisconsin skyline, taken 5 May 2023, CC0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Viroqua,_Wisconsin_skyline.jpg",
+    "quote": "English: Viroqua, Wisconsin skyline | Date 5 May 2023, 16:11:52 | Creative Commons CC0 1.0 Universal Public Domain Dedication",
+    "via": "page"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Fayette series: very deep, well-drained soils in loess; reaction very strongly acid to slightly alkaline in deeper horizons",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FAYETTE.html",
+    "quote": "The Fayette series consists of very deep, well drained soils formed in loess.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Coon Creek watershed chosen in 1933 as the first demonstration project; Leopold helped choose it",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nrcs.usda.gov/our-agency/news/the-first-demonstration-project-coon-creek-watershed",
+    "quote": "Coon Creek Watershed ... Aldo Leopold was among those who helped make the choice",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Storm stalled over upper Coon Creek and West Fork Kickapoo watersheds; five dams breached",
+    "verdict": "supported",
+    "sourceUrl": "https://naturalresources.extension.wisc.edu/files/2026/03/CC-WFK-Summary-Report-Design-MW-Finalv2.pdf",
+    "quote": "a highly localized convective storm system stalled over the upper portions of the Coon Creek and West Fork Kickapoo watersheds",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Ideal apple site is a gentle slope so cold air settles in lower areas",
+    "verdict": "supported",
+    "sourceUrl": "https://barron.extension.wisc.edu/files/2023/02/Growing-Apples-in-Wisconsin.pdf",
+    "quote": "The ideal site for apple trees is on land with a gentle slope so that cold air can settle into adjacent lower areas.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Up to 1,200 acres in trust for the Ho-Chunk; October 1997 co-management agreement; two Ho-Chunk representatives added to the board",
+    "verdict": "supported",
+    "sourceUrl": "https://legis.wisconsin.gov/LAB/media/2405/99-9full.pdf",
+    "quote": "the State and the Ho-Chunk formally agreed in October 1997 to co-manage the reserve ... add two Ho-Chunk representatives to the Board",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "8,569-acre reserve between La Farge and Ontario managed by the KRMB for the Ho-Chunk Nation and the State",
+    "verdict": "supported",
+    "sourceUrl": "https://kickapoovalley.wi.gov/About-Us/History/Kickapoo-Valley-Reserve/",
+    "quote": "an 8,569-acre tract of land located between the villages of La Farge and Ontario in southwestern Wisconsin",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "La Crosse reached unhealthy air during the statewide advisory of late June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.wpr.org/health/worst-air-quality-more-decade-wisconsin-communities-continue-deal-wildfire-smoke",
+    "quote": "Milwaukee, Waukesha, Appleton, La Crosse, Eau Claire, Wausau and Rhinelander, reached “unhealthy” levels",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3]",
+    "claim": "Wisconsin zones moved about half a zone warmer since the 2012 map",
+    "verdict": "supported",
+    "sourceUrl": "https://www.wpr.org/agriculture/new-usda-plant-hardiness-zones-wisconsin-gardeners",
+    "quote": "since the last map was released in 2012, all of Wisconsin's hardiness zones have shifted about half a zone warmer",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Vernon Memorial: 25-bed critical access hospital in Viroqua",
+    "verdict": "supported",
+    "sourceUrl": "https://vmh.org/?p=36",
+    "quote": "Vernon Memorial Hospital is a 25-bed critical access hospital in Viroqua, Wisconsin",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Bellin and Gundersen Health System became Emplify Health",
+    "verdict": "supported",
+    "sourceUrl": "https://gundersenhealth.org/news/bellin-and-gundersen-health-system-to-become-emplify-health",
+    "quote": "Bellin and Gundersen Health System to become Emplify Health",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "City of Viroqua at 1,256 ft (about 383 m) on the USGS 1:24K Viroqua map",
+    "verdict": "supported",
+    "sourceUrl": "https://topoquest.com/place-detail.php?id=1584335",
+    "quote": "City of Viroqua at an elevation of 1256 ft MSL ... USGS 1:24K Viroqua, WI map",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Galena atlas record: 176 frost-free days, snow on the ground about 92 days, 193 m",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "galena-il frostFreeDays 176, snowpackDays 92.2, authoredM 193",
+    "via": "datasheet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "lies at an elevation of 225 m and the Kickapoo River at La Farge, about 20 km east, at 243 m.",
+    "now": "lies at an elevation of 225 m, and the Kickapoo River village of La Farge, about 20 km east, lies at an elevation of 243 m.",
+    "why": "243 m is the published elevation of the village of La Farge (Wikipedia infobox), not of the river; added the height cue word."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "ringed by steep spring-creek valleys where, on the USDA map, colder zones follow the valley floors.",
+    "now": "above steep spring-creek valleys; on the 2023 USDA map, colder zone 4b follows the Kickapoo valleys to the east.",
+    "why": "The USDA Wisconsin map shows 4b threads only in the eastern (Kickapoo) valleys of Vernon County, not in valleys ringing the town; the summary now states only what the map shows."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "No station measures the upland-to-valley contrast at Viroqua, so its size here is inferred",
+    "now": "No station record of the upland-to-valley contrast at Viroqua was found, so its size here is inferred",
+    "why": "House rule: no absence claim without a source stating it; reworded as not found."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "UW–Madison Extension’s apple guide recommends a gentle slope so cold air can settle into lower ground and calls valley bottoms poor sites; around Viroqua that points orchards to ridge shoulders and upper slopes.",
+    "now": "UW–Madison Extension’s apple guide calls the ideal site a gentle slope, so that cold air can settle into adjacent lower areas; in the editor’s reading, around Viroqua that points orchards to ridge shoulders and upper slopes rather than hollows.",
+    "why": "The guide’s wording on valley bottoms could not be read; kept only the gentle-slope sentence confirmed in a search result and marked the local application as editorial."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "pushed air quality in La Crosse, about 40 km northwest, to “unhealthy” on 27 June 2023, during a statewide Wisconsin air-quality warning.",
+    "now": "pushed air quality in La Crosse, about 40 km northwest, to “unhealthy” levels during the statewide Wisconsin air-quality advisory of 27–29 June 2023.",
+    "why": "The Wisconsin DNR issued an advisory (not a warning) running from 27 June to noon on 29 June 2023; the reports place La Crosse’s unhealthy readings within that period rather than on a single stated day."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "reporting on the 2018 dam breaches ... described eroded sandstone hillsides at the dams",
+    "now": "five small flood-control dams in the Coon Creek and West Fork Kickapoo headwaters breached; level marked editorial",
+    "why": "The dam report could not be opened; a search result confirms five breaches (three Coon Creek, two West Fork) but not the description of eroded hillsides."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "Inland in southwestern Wisconsin; no coastal exposure.",
+    "now": "Inland in southwestern Wisconsin, far from any sea coast.",
+    "why": "Avoid absence phrasing."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "first settled largely by Norwegian immigrants; where evacuations were under way during the flash flood of August 2018.",
+    "now": "many of whose first white settlers were Norwegian immigrants; evacuations were under way there during the flash flood of August 2018.",
+    "why": "Wikipedia says many of the first white settlers were Norwegian, not that the valley was settled largely by them."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "the unfinished La Farge dam still stands there.",
+    "now": "the uncompleted La Farge dam, with its spillway and intake tower, stands near La Farge.",
+    "why": "Matched to the Wikipedia description of the uncompleted dam."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "ice lobes from the north were diverted around it by the Watersmeet Dome and slowed by the deep Lake Superior basin",
+    "now": "the northern and eastern ice lobes were partly diverted around it by the Watersmeet Dome, the southward advance was hindered by the deep Lake Superior basin",
+    "why": "Wikipedia: the northern and eastern lobes were in part diverted by the Watersmeet Dome; the Lake Superior basin hindered southward movement."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "No station records the upland-to-valley difference at Viroqua, so this is an inference",
+    "now": "No station record of the upland-to-valley difference at Viroqua was found, so this is an inference",
+    "why": "House rule: no absence claim without a source."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "On 27–28 August 2018 rounds of thunderstorms stalled over the headwaters.",
+    "now": "On 27–28 August 2018 rounds of thunderstorms crossed the region, and one storm system stalled over the upper Coon Creek and West Fork Kickapoo watersheds.",
+    "why": "NWS gives rounds of storms; the stall is described (for the Coon Creek and West Fork Kickapoo headwaters) in the UW Extension dam report summary."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "and several small flood-control dams in the Coon Creek and West Fork Kickapoo headwaters were breached.",
+    "now": "and five small flood-control dams in the Coon Creek and West Fork Kickapoo headwaters breached.",
+    "why": "The breach count is five (three Coon Creek, two West Fork)."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "In 1933 the federal Soil Erosion Service chose the Coon Creek watershed in western Vernon County, around Coon Valley, for its first large-scale demonstration of soil and water conservation",
+    "now": "In 1933 the federal Soil Erosion Service chose the Coon Creek watershed around Coon Valley for its first demonstration project in soil and water conservation",
+    "why": "Sources call it the first demonstration project; ‘large-scale’ and ‘western Vernon County’ (the watershed also reaches neighbouring counties) were not stated."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "and heavier rainstorms to bring more erosion and flooding.",
+    "now": "and expects floods to become more frequent in Wisconsin.",
+    "why": "EPA’s erosion sentence concerns Great Lakes fish habitat; its Wisconsin statement is that floods are likely to become more frequent."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "moved about half a zone warmer between the 2012 and 2023 USDA maps.",
+    "now": "moved about half a zone warmer between the 2012 and 2023 USDA maps, though UW–Madison Extension notes that part of the change reflects many more weather stations in the newer map, not only warming.",
+    "why": "UW–Madison Extension cautions that the map change partly reflects more station data."
+   },
+   {
+    "field": "history.why",
+    "was": "No station measures that contrast at Viroqua, so it is inferred from terrain.",
+    "now": "No station record of that contrast at Viroqua was found, so it is inferred from terrain.",
+    "why": "House rule: no absence claim without a source."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "more than 150 men, women and children were killed",
+    "now": "at least 150 men, women and children were killed",
+    "why": "Wikipedia gives at least 150 killed."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "The land the Corps of Engineers bought for the abandoned La Farge dam, about 3,470 ha, stayed federal until 1996, when it was divided between the State of Wisconsin and the Ho-Chunk Nation, about 490 ha of tribally significant land being held in trust for the Ho-Chunk. Under a 1997 agreement the Kickapoo Reserve Management Board runs the reserve on behalf of both governments for low-impact tourism and education, with two board members recommended by the Ho-Chunk Nation.",
+    "now": "The land the Corps of Engineers bought for the abandoned La Farge dam, about 3,470 ha, stayed with the Corps until 1996, when it was split between the State of Wisconsin and the Ho-Chunk Nation, with up to about 490 ha held in trust for the Ho-Chunk. In October 1997 the state and the Ho-Chunk agreed to co-manage the reserve under a plan that favours protecting its natural and cultural resources and allows limited recreation, and the Kickapoo Reserve Management Board, created in 1994, gained two members recommended by the Ho-Chunk Nation.",
+    "why": "Federal law in 1996 set up to 1,200 acres (about 490 ha) for the Ho-Chunk trust; the 1997 agreement (October) favours resource protection with limited recreation; ‘low-impact tourism and education’ was not found in any source."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.orchard",
+    "claim": "UW–Madison Extension’s apple guide calls valley bottoms poor sites",
+    "why": "The guide’s valley-bottom wording could not be read in the PDF or a search result."
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "The reserve is run for low-impact tourism and education",
+    "why": "No source found using that framing; replaced with the 1997 plan’s resource protection and limited recreation."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "EPA expects heavier rainstorms to bring more erosion",
+    "why": "EPA’s erosion sentence refers to Great Lakes fish habitat, not Driftless farmland."
+   }
+  ]
  }
 }

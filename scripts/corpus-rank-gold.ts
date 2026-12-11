@@ -255,7 +255,7 @@ const GEOSPATIAL_GOLD: { id: string; expected: GeospatialGold }[] = [
       terrainExposureIndex: 2.238679,
       analysisConfidence: "high",
       sourceFits: [{"sourceId":"sentinel-2","score":84,"label":"strong"},{"sourceId":"landsat","score":53,"label":"contextual"}],
-      spectralSignals: ["Aerosol-aware RGB / turbidity","NDVI / red-edge NDVI","LST anomaly","NDMI","NDSI"],
+      spectralSignals: ["Aerosol-aware RGB / turbidity","NDVI / red-edge NDVI","LST anomaly","NDMI"],
     },
   },
   {

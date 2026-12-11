@@ -10,21 +10,21 @@
   "name": "Keweenaw (Houghton)",
   "lat": 47.1214,
   "lon": -88.5694,
-  "elevationM": 185,
-  "reliefContext": "Keweenaw Peninsula jutting into Lake Superior — some of the snowiest land east of the Rockies.",
-  "biome": "Northern hardwood-boreal",
+  "elevationM": 196,
+  "reliefContext": "Houghton lies at an elevation of 196 m on the south shore of the Keweenaw Waterway, on rolling wooded hills above Portage Lake; Hancock faces it across the water. The Keweenaw Peninsula projects about 105 km northeast into Lake Superior, and the land rises toward its spine: the county airport, about 8 km northeast of town, sits at an elevation of 334 m, and Calumet, about 16 km north-northeast, at an elevation of 369 m.",
+  "biome": "Northern forest of the Upper Peninsula, with paper birch, quaking aspen, balsam fir and black spruce",
   "koppen": "Dfb",
   "archetypes": [
    "lake-effect-snowbelt",
-   "hyper-maritime",
-   "cool-summer-maritime"
+   "lake-moderated"
   ],
   "drivers": [
-   "lake-effect"
+   "lake-effect",
+   "orographic-lift"
   ],
-  "summaryShort": "The Keweenaw's winter averages over 5 m of snow — rivalling New York's Tug Hill as the snowiest land east of the Rockies.",
-  "summaryImmersive": "Houghton sits on the Keweenaw Peninsula, which reaches about 100 km out into Lake Superior. With water on three sides, winds from the west, north or east all cross the lake first, and almost any cold wind brings snow. About 550 cm falls in an average winter, and more on the high ground up the peninsula. Winter afternoons average about −3°C and nights about −11°C. Summer is mild, with afternoons near 24°C and cool nights. About 830 mm of precipitation falls in a year. Snow shapes the houses, the roads and the calendar of this old copper-mining district, which is now home to Michigan Technological University.",
-  "whyDistinct": "Peninsular geometry plus Lake Superior exposure produces multiple lake-effect wind-direction regimes on a small piece of land.",
+  "summaryShort": "A university and old copper town on the Keweenaw Waterway, where Lake Superior’s lake-effect snow gives the county airport nearby about 528 cm of snowfall a year (1981–2010 normals).",
+  "summaryImmersive": "Houghton’s sandstone downtown faces Hancock across Portage Lake, joined by a lift bridge whose lower deck carries snowmobiles once the lake freezes. The town sits midway up the Keweenaw Peninsula, which projects about 105 km into Lake Superior, and the lake governs its weather. Cold winds that have crossed open water bring lake-effect snow: the county airport about 8 km northeast of town averaged about 528 cm a winter in its 1981–2010 normals, and snow lies on the ground on about 160 days. Winter afternoons average about −3 °C and nights about −11 °C. Summer is mild, with afternoons near 24 °C and nights near 12 °C, and about 830 mm of precipitation falls in a year. Copper mining built the town; Michigan Technological University, founded in 1885 as a mining school, now anchors it.",
+  "whyDistinct": "Cold air crossing Lake Superior picks up heat and moisture from the warmer open water and drops it downwind as lake-effect snow, and the Keweenaw Peninsula receives copious amounts of it. The county airport, on the upland about 8 km northeast of town, averaged about 528 cm of snowfall a year in its 1981–2010 normals. Totals are reported to rise on the higher ground toward the tip, but that rise rests on unofficial gauges and is inferred from terrain rather than measured here. The same water keeps summer afternoons near 24 °C and hot days rare.",
   "climate": {
    "tempHighC": [
     -5.9,
@@ -112,65 +112,82 @@
    ],
    "annualPrecipMm": 944,
    "frostFreeDays": 120,
-   "hardinessZone": "4b"
+   "hardinessZone": "5b"
   },
   "soil": {
-   "texture": "Sandy loam on copper-country till",
+   "texture": "Loamy windblown silt over gravelly till, with poorly drained clay tracts in low farmland",
    "drainage": "moderate",
    "phRange": [
-    5.2,
-    6.4
+    4.8,
+    6.0
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Soil series described from the Keweenaw include Trimountain, a well-drained soil formed in a loamy windblown mantle over gravelly loamy or sandy till, with its type location in Houghton County. MSU Extension notes large tracts of poorly drained clay in Houghton and Ontonagon counties, with naturally low fertility and acidic pH. The pH range is an editor’s estimate, since no published range was found; garden soil that has been limed will differ."
   },
   "growability": {
    "score": 38,
-   "hardinessZone": "4b",
+   "hardinessZone": "5b",
    "growsWell": [
-    "Hardy perennials",
-    "Berries",
-    "Cool veg"
+    "Strawberries",
+    "Thimbleberries (wild)",
+    "Cool-season vegetables",
+    "Rhubarb and hardy small fruit",
+    "Hardy old apple varieties"
    ],
    "tricky": [
-    "Heat crops"
-   ]
+    "Warm-season crops planted before early to mid-June",
+    "Heat-loving crops such as melons and peppers",
+    "Poorly drained clay sites",
+    "Tender perennials beyond zone 5b"
+   ],
+   "orchard": "Old apple trees survive at the abandoned Central mine site up the peninsula, where the Keweenaw Land Trust and the Keweenaw County Historical Society have worked to prune and care for them. Treat orchards as small, hardy and sheltered plantings; no commercial orchard district was found in the sources used.",
+   "homeGarden": "Strawberries are the local signature: nearby Chassell calls itself the Strawberry Capital of the Upper Peninsula. MSU Extension’s Upper Peninsula calendar warns that warm-season crops often cannot go in until early to mid-June, so cool-season vegetables, row covers and hoop houses suit about 980 growing degree days (base 10 °C)."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "Humid forest with rain in every month. The August 1896 fire that burned much of the village of Ontonagon, down the Lake Superior shore, came after a summer so dry that the surrounding swamps burned."
    },
    "flood": {
-    "level": "low",
-    "trend": "stable"
+    "level": "high",
+    "trend": "worsening",
+    "note": "On Father’s Day weekend 2018 about 75 to almost 180 mm of rain fell over Houghton County, washing out roads from Lake Linden to Houghton; NWS Marquette issued a Flash Flood Emergency."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Precipitation comes in every month, about 830 mm a year in the grid estimate, and the longest dry spell of an average year is about 18 days."
    },
    "extremeHeat": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The grid shows no days above 35 °C; the airport record of 38.9 °C on 7 July 1988 is the only day on record above 37.8 °C."
    },
    "extremeCold": {
-    "level": "high",
-    "trend": "improving"
+    "level": "moderate",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −24 °C in the grid; the airport record is −34.4 °C, and its afternoons stay below freezing on about 96 days a year in its 1991–2020 normals."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "In summer 2023 Canadian wildfire smoke brought Michigan its first-ever statewide air-quality alert and the first for the Upper Peninsula, according to the state environment department."
    },
    "storm": {
     "level": "high",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Lake-effect bands can bring whiteouts within minutes, and in one December event NWS Marquette recorded wind chills of −26 to −32 °C across the snow belts; Douglass Houghton himself drowned when a storm capsized his boat on Lake Superior in 1845."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town is built on rolling hills above the waterway; the June 2018 flood washed out roads and badly damaged two runs at Mont Ripley, which reopened only in winter 2022–23."
    },
    "coastal": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "In 2019 Lake Superior set monthly record-high levels (its September mean tied the 1985 record), with official warnings of shoreline erosion; stamp sands from old copper mills at Gay have drifted about 8 km down the shoreline."
    }
   },
   "scores": {
@@ -184,99 +201,1356 @@
   "liveSignals": {
    "costPressure": 36,
    "accessFriction": 58,
-   "note": "Michigan Tech anchors a modest service base, but the Keweenaw's snowbelt isolation and UP access friction define daily life. UP Health System — Marquette is the practical specialty-care anchor; Houghton itself is a campus town, not a regional medical hub.",
+   "note": "A young college town: the 2020 median age was 22, and Michigan Tech enrols about 7,400 students; 10% of housing units were vacant in 2020. Houghton County Memorial Airport, about 8 km northeast, has limited commercial service, and Indian Trails runs a daily bus from Hancock to Milwaukee.",
    "sources": [
     {
-     "label": "Michigan Tech — community",
-     "url": "https://www.mtu.edu/"
+     "label": "Wikipedia — Houghton, Michigan (2020 census, transportation)",
+     "url": "https://en.wikipedia.org/wiki/Houghton,_Michigan"
     },
     {
-     "label": "UP Health System — Marquette",
-     "url": "https://www.mgh.org/"
+     "label": "Wikipedia — Michigan Technological University (enrolment)",
+     "url": "https://en.wikipedia.org/wiki/Michigan_Technological_University"
+    },
+    {
+     "label": "Wikipedia — Houghton County Memorial Airport",
+     "url": "https://en.wikipedia.org/wiki/Houghton_County_Memorial_Airport"
     }
    ]
   },
   "relocationFit": [
-   "winter-loving academics"
+   "winter-loving academics",
+   "remote and campus workers",
+   "cross-country skiers",
+   "cool-summer seekers"
   ],
   "travelFit": [
    "Isle Royale gateway",
-   "Keweenaw snow"
+   "copper-mining heritage",
+   "Winter Carnival",
+   "snowmobiling and skiing",
+   "paddling"
   ],
-  "whoWouldLove": "Snow-obsessed northerners.",
-  "whoMightNot": "Those needing warmth.",
-  "confidence": "high"
+  "whoWouldLove": "People who want deep, dependable snow, a lively university town, mining history at the door and summer afternoons that average about 24 °C.",
+  "whoMightNot": "Anyone who needs warmth, a big airport or city services nearby; snow lies on the ground for about five months, and flash floods have struck.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "label": "Calumet and the Keweenaw upland",
+    "note": "Calumet lies about 16 km north-northeast at an elevation of 369 m. Toward the tip, an unofficial gauge at Delaware averaged about 610 cm of snowfall a year (1957–2011) with a record season of about 990 cm in 1979."
+   },
+   {
+    "label": "Copper Harbor",
+    "note": "Michigan’s northernmost permanently populated community, about 64 km northeast at the tip of the peninsula; cold lake water delays spring there so much that April behaves as a winter month and March holds the record low."
+   },
+   {
+    "placeId": "duluth-mn",
+    "label": "Duluth, Minnesota",
+    "note": "About 271 km west at Lake Superior’s western end. In the grid estimates its December–February precipitation is about half Houghton’s, and its coldest night of an average year is about −29 °C against about −24 °C."
+   },
+   {
+    "placeId": "thunder-bay-on",
+    "label": "Thunder Bay, Ontario",
+    "note": "Across Lake Superior to the north-northwest, about 149 km away in a straight line. Its coldest night of an average year is near −34 °C in the grid estimate, with winter nights averaging about −17 °C, far colder than Houghton."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Houghton",
+    "role": "hub",
+    "population": "8,386 (2020)",
+    "note": "County seat and largest city of the Copper Country, home of Michigan Technological University; the 2020 median age was 22."
+   },
+   {
+    "name": "Hancock",
+    "role": "town",
+    "population": "4,501 (2020)",
+    "note": "Across Portage Lake, linked by the lift bridge; a centre of Finnish American culture with the Finnish American Heritage Center."
+   },
+   {
+    "name": "Chassell",
+    "role": "village",
+    "population": "876 (2020)",
+    "note": "About 11 km south-southeast on Portage Lake; an unincorporated community that calls itself the Strawberry Capital of the Upper Peninsula."
+   },
+   {
+    "name": "Calumet",
+    "role": "village",
+    "population": "621 (2020)",
+    "note": "About 16 km north-northeast; the old Calumet and Hecla mining town, and much of Keweenaw National Historical Park lies within the village."
+   },
+   {
+    "name": "Copper Harbor",
+    "role": "hamlet",
+    "population": "136 (2020)",
+    "note": "At the tip of the peninsula, about 64 km northeast; Fort Wilkins Historic State Park, and marketed as an all-season tourist destination."
+   },
+   {
+    "name": "L’Anse Indian Reservation",
+    "role": "tribal",
+    "population": "3,396 (2020)",
+    "note": "Land base of the Keweenaw Bay Indian Community on both sides of Keweenaw Bay, centred about 40 km south-southeast; established under the 1854 treaty."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Tour the Quincy Mine hoist house and ride down to its seventh level",
+    "kind": "historic",
+    "season": "summer",
+    "note": "About 2 km north of downtown on Quincy Hill; the Quincy Mine Hoist Association runs the tours, and a cog railway carries visitors to the mine adit."
+   },
+   {
+    "label": "Sail to Isle Royale on the Ranger III",
+    "kind": "water",
+    "season": "summer",
+    "note": "The National Park Service passenger ship leaves from Houghton for Rock Harbor or Windigo, a crossing of about six hours; check the Park Service site for this year’s dates."
+   },
+   {
+    "label": "See the snow statues at Michigan Tech’s Winter Carnival",
+    "kind": "seasonal",
+    "season": "February",
+    "note": "First held in 1922 and revived in 1934 after a lapse; student groups build large snow statues, and in 2006 the carnival set records for the largest snowball and the largest snowball fight."
+   },
+   {
+    "label": "Ski Mont Ripley",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Michigan Tech’s ski hill just across the waterway, with snowmaking since 2000; it has been part of the university since the early 1940s."
+   },
+   {
+    "label": "Walk or cycle the Houghton Waterfront Trail",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "A flat paved trail on the old railway line along Portage Lake, from the RV park to Nara Nature Park, with a view of the lift bridge."
+   },
+   {
+    "label": "Visit the A. E. Seaman Mineral Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Michigan’s official state mineral museum, on the Michigan Tech campus, rich in Keweenaw native copper."
+   },
+   {
+    "label": "Walk Calumet’s historic district and the Italian Hall memorial",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Part of Keweenaw National Historical Park; the hall, scene of the 1913 disaster, was demolished in 1984 and only its archway remains."
+   },
+   {
+    "label": "Paddle part of the Keweenaw Water Trail",
+    "kind": "water",
+    "season": "summer",
+    "note": "A route of about 200 km around Copper Island that takes five to ten days to complete, depending on weather and water."
+   }
+  ]
  },
  "experience": {
-  "feel": "Houghton feels like Lake Superior's snow laboratory — the Keweenaw Peninsula where annual snowfall averages 5 m and can approach 7 m on the spine, Michigan Tech anchors a winter culture, and summers flip to idyllic breezy sunshine that makes the snow feel worth it.",
+  "feel": "Long, snowy and lake-dominated. Winter afternoons hover near −3 °C and snow lies on the ground on about 160 days; summer afternoons near 24 °C feel mild beside the cold water.",
   "seasons": {
-   "winter": "Lake-effect dominance — highs near −3°C, nights near −11°C, and snow measured in meters when Superior stays open and northwesterlies align with the peninsula.",
-   "spring": "Slow thaw — ice retreats from the shore, campus paths muddy under still-cool highs in the single digits, and the first 15°C afternoon feels like a festival.",
-   "summer": "Idyllic and breezy — highs near 23°C, Superior-blue water, and a growing season just long enough for hardy berries before autumn returns.",
-   "autumn": "Color and lake-effect preview — maples flare, gales rake the shore, and early November storms can dump a meter before Thanksgiving when the lake is warm."
+   "winter": "Afternoons near −3 °C and nights near −11 °C, with January the snowiest month at the airport station (about 175 cm in its 1981–2010 normals). Lake-effect bands can turn roads white in minutes. The lift bridge is lowered so snowmobiles can cross on its lower deck, and February brings the snow statues of Winter Carnival.",
+   "spring": "Slow. April afternoons average about 9 °C and nights about −2 °C, and the airport still averages about 20 cm of snow that month. By May afternoons reach about 17 °C. MSU Extension advises Upper Peninsula gardeners to hold warm-season crops until early to mid-June.",
+   "summer": "Mild: afternoons near 24 °C, nights near 12 °C, and July the warmest month at about 25 °C. The grid shows no days above 35 °C. The Ranger III sails for Isle Royale, and June is among the wetter months.",
+   "autumn": "September afternoons still reach about 20 °C, but October falls to about 12 °C and is the wettest month, near 90 mm. Snow returns in November, when the airport averages about 56 cm, and nights drop to about −2 °C."
   },
-  "travelerFit": "Visitors come for Keweenaw snow records, Michigan Tech campus culture, and Isle Royale gateway trips.",
-  "residentFit": "It rewards winter-loving academics and snow-obsessed northerners who accept UP access friction and Marquette as the specialty-care anchor.",
-  "texture": "A real-tradeoff place: extreme cold and storm exposure dominate the comfort score — warmth seekers need a different atlas pin."
+  "travelerFit": "Visitors come for the copper-mining sites of Keweenaw National Historical Park, the Quincy Mine tour, the boat to Isle Royale, Winter Carnival, skiing and snowmobile trails, and paddling around Copper Island.",
+  "residentFit": "It suits people who like winter and a university town, and who accept about five months of snow cover, a small airport with limited service, and distance from big cities: Duluth is about 271 km west in a straight line.",
+  "texture": "The lake that keeps summers mild buries the town in snow, and the copper that built it left stamp sands in the waterways and a Superfund site on Torch Lake. A flash flood in 2018 showed how fast its roads can wash out."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Houghton coop",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid-only; station validation pending.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Hancock Houghton County Airport (USW00014858)",
+    "kind": "noaa",
+    "note": "Maximum at or below 0 °C on 95.7 days a year; minimum at or below −17.8 °C on 16.7 nights.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&startDate=0001-01-01&endDate=9996-12-31&stations=USW00014858&format=pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Michigan",
+    "kind": "usda",
+    "note": "Houghton area shaded 5b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MI300_HS.png"
+   },
+   {
+    "label": "NWS Marquette — 2018 Father’s Day weekend flooding",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mqt/fathersday2018weekendflooding"
+   },
+   {
+    "label": "NWS Marquette — Heavy end-of-year lake effect snow (whiteouts, wind chills, radar coverage)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mqt/HeavyLakeEffectSnow"
+   },
+   {
+    "label": "NPS Keweenaw National Historical Park — Environmental impacts of mining in the Keweenaw",
+    "kind": "other",
+    "url": "https://www.nps.gov/kewe/learn/nature/environmental-impacts-of-mining-in-the-keweenaw.htm"
+   },
+   {
+    "label": "NPS Isle Royale — RANGER III passenger ferry",
+    "kind": "other",
+    "url": "https://www.nps.gov/isro/planyourvisit/ranger-iii-info.htm"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Michigan (EPA 430-F-16-024, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf"
+   },
+   {
+    "label": "Wikipedia — Houghton, Michigan (history, climate table, 2020 census, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Houghton,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Keweenaw Peninsula (geology, snowfall, Native copper mining)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Keweenaw_Peninsula"
+   },
+   {
+    "label": "Wikipedia — Quincy Mine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Quincy_Mine"
+   },
+   {
+    "label": "Wikipedia — Portage Lake Lift Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Portage_Lake_Lift_Bridge"
+   },
+   {
+    "label": "Wikipedia — Italian Hall disaster",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Italian_Hall_disaster"
+   },
+   {
+    "label": "Wikipedia — Douglass Houghton",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Douglass_Houghton"
+   },
+   {
+    "label": "Wikipedia — Ontonagon Boulder",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ontonagon_Boulder"
+   },
+   {
+    "label": "Wikipedia — Michigan Technological University",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Michigan_Technological_University"
+   },
+   {
+    "label": "Wikipedia — Keweenaw National Historical Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Keweenaw_National_Historical_Park"
+   },
+   {
+    "label": "Wikipedia — L’Anse Indian Reservation (Keweenaw Bay Indian Community)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/L%27Anse_Indian_Reservation"
+   },
+   {
+    "label": "Wikipedia — Hancock, Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hancock,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Calumet, Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Calumet,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Chassell, Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chassell,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Copper Harbor, Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Copper_Harbor,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Houghton County Memorial Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Houghton_County_Memorial_Airport"
+   },
+   {
+    "label": "Wikipedia — Mont Ripley",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mont_Ripley"
+   },
+   {
+    "label": "Wikimedia Commons — Houghton 2019 Aerial.jpg (CC BY-SA 4.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Houghton_2019_Aerial.jpg"
+   },
+   {
+    "label": "Michigan Tech — Winter Carnival history",
+    "kind": "academic",
+    "note": "Read as a search result.",
+    "url": "https://www.mtu.edu/winter-carnival/about/history/index.html"
+   },
+   {
+    "label": "MSU Extension — Upper Peninsula Michigan gardening calendar",
+    "kind": "academic",
+    "note": "Read as a search result.",
+    "url": "https://www.canr.msu.edu/resources/upper-peninsula-michigan-gardening-calendar"
+   },
+   {
+    "label": "MSU Extension — Getting started with field crops and hay in Michigan’s Upper Peninsula",
+    "kind": "academic",
+    "note": "Read as a search result: Ontonagon and Houghton counties contain large tracts of clay soils with relatively poor drainage.",
+    "url": "https://www.canr.msu.edu/news/getting_started_with_field_crops_and_hay_in_michigans_upper_peninsula"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description: Trimountain",
+    "kind": "usda",
+    "note": "Read as a search result; the site could not be opened from here.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/Trimountain.html"
+   },
+   {
+    "label": "NWS Marquette — June 2018 hydrologic summary (E5)",
+    "kind": "noaa",
+    "note": "June 2018 at Houghton Airport: 9.48 in (about 241 mm), ranked first; one Flash Flood Emergency issued that month.",
+    "url": "https://www.weather.gov/media/mqt/hydro/201806E5.pdf"
+   },
+   {
+    "label": "International Joint Commission — Lake Superior outflows and expected conditions, September 2019",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.ijc.org/en/lsbc/update-lake-superior-outflows-and-expected-conditions-september-2019"
+   },
+   {
+    "label": "Michigan EGLE — Saving Buffalo Reef",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.michigan.gov/egle/about/organization/water-resources/great-lakes-coordination/lake-superior/saving-buffalo-reef"
+   },
+   {
+    "label": "Michigan Tech Archives — Fire on the banks of the Ontonagon (1896)",
+    "kind": "academic",
+    "note": "Read as a search result.",
+    "url": "https://blogs.mtu.edu/archives/2020/08/14/flashback-friday-fire-on-the-banks-of-the-ontonagon"
+   },
+   {
+    "label": "Keweenaw Now — Apple tree restoration project at Central (2009), Keweenaw Land Trust and Keweenaw County Historical Society",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://keweenawnow.blogspot.com/2009/09/apple-tree-restoration-project-in.html"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1981–2010, Hancock Houghton County Airport (USW00014858)",
+    "kind": "noaa",
+    "note": "Snowfall normal 207.7 in (about 528 cm); January 68.8 in (about 175 cm), December 52.9 in (about 134 cm), April 7.8 in (about 20 cm), November 22.2 in (about 56 cm).",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly&startDate=0001-01-01&endDate=9996-12-31&stations=USW00014858&format=pdf"
+   },
+   {
+    "label": "Wikipedia — Lake-effect snow (mechanism)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake-effect_snow"
+   },
+   {
+    "label": "NPS Isle Royale — Directions and transportation (Ranger III travel time)",
+    "kind": "other",
+    "url": "https://www.nps.gov/isro/planyourvisit/directions.htm"
+   },
+   {
+    "label": "Michigan EGLE — Wildfire smoke and pollution: a primer on Michigan’s attainment status (2023)",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.michigan.gov/egle/newsroom/mi-environment/2023/08/28/wildfire-smoke-and-pollution-a-primer-on-michigans-attainment-status"
+   },
+   {
+    "label": "Visit Keweenaw — A taste of the Keweenaw: thimbleberries",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.visitkeweenaw.com/blog/post/a-taste-of-the-keweenaw-thimbleberries/"
+   },
+   {
+    "label": "Keweenaw Now — Volunteers to prune Central’s heritage apple trees (2010)",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://keweenawnow.blogspot.com/2010/04/volunteers-to-prune-centrals-heritage.html"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025; the datasheet marks the record grid-only with station validation pending, so its confidence is low, and the grid cell sits about 23 m above the town’s published elevation of 196 m. Snowfall comes from the 1981–2010 NOAA normals for the county airport, and freezing-day counts from its 1991–2020 normals; the airport lies about 8 km northeast and about 140 m higher than town, so snowfall in town may differ. The rise in snowfall toward the tip rests on unofficial gauges and terrain inference. The hardiness zone is read from the 2023 USDA map and agrees with the grid’s coldest night of an average year (−24.1 °C); the soil pH range is an editor’s estimate; risk levels and scores are editorial. Several garden, smoke and lake-level facts rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Less ice, potentially more lake-effect mid-term.",
-   "outlook2100": "Warming moderate but snow likely declining.",
+   "outlook2050": "EPA reports that northern Michigan has warmed more than southern Michigan, that heavy rainstorms are becoming more frequent, and that Great Lakes ice forms later or melts sooner. Less ice on Lake Superior could keep the water open longer into winter; how that changes lake-effect snow at Houghton is not projected in the sources used.",
+   "outlook2100": "EPA expects the Great Lakes to warm a further 1.7–3.9 °C within 70 years and a shorter season of snow cover across the state, while paper birch, aspen, balsam fir and black spruce may decline in the Upper Peninsula. No downscaled projection for Houghton is used here.",
    "keyShifts": [
     {
-     "variable": "Lake ice",
-     "direction": "down"
+     "variable": "Great Lakes ice cover",
+     "direction": "down",
+     "note": "Winter ice coverage on the Great Lakes has fallen 63% since the early 1970s (EPA)."
+    },
+    {
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "Rain on the four wettest days of the year has risen about 35% across the Midwest in the last half century (EPA); the 2018 flood showed what such rain does here."
+    },
+    {
+     "variable": "Lake water temperature",
+     "direction": "up",
+     "note": "EPA expects the lakes to warm a further 1.7–3.9 °C in 70 years."
+    },
+    {
+     "variable": "Snow-cover season",
+     "direction": "down",
+     "note": "Warmer temperatures are likely to shorten the season of snow cover, although annual snowfall has risen in much of the Great Lakes region (EPA)."
+    },
+    {
+     "variable": "Northern forest trees",
+     "direction": "down",
+     "note": "EPA expects paper birch, quaking aspen, balsam fir and black spruce may decline in the Upper Peninsula."
     }
    ],
-   "resilienceNote": "Superior buffers temperature extremes."
-  }
- },
- "history": {
-  "why": "The Keweenaw is a peninsula thrust far into Lake Superior, so lake-effect snow can arrive from almost any wind that has crossed open water. Houghton sits on the Portage Lake ship canal that splits the peninsula, a dredged waterway that adds local moisture and fog but is secondary to the big lake. Orographic lift along the spine raises totals further inland toward the Copper Country’s snow belt. Multiple fetch directions on a small landmass are the mechanism; the result is among the heaviest seasonal snows east of the Rockies, with maritime-cool summers on the same exposure.",
-  "immersive": "Portage Lake’s lift bridge and the stacked streets of Houghton-Hancock sit in a notch cut through the Keweenaw, but the weather still belongs to Superior. Snow can arrive on north, east, or west winds because water surrounds the peninsula on three sides; lake bands do not need a single favored direction. Winter is long, dark, and operational: plow budgets, Michigan Tech’s calendar, and a culture that treats meters of snow as ordinary. Summers turn mild and bright on the same water that buried the towns in January. Stamp-sand beaches and mine rock remain underfoot, a copper district that learned to live with a lake that both isolates and feeds it.",
-  "seasons": {
-   "winter": "Snow, then more snow — afternoons below freezing, nights near −11°C, and lake-effect bands off Superior that can bury the peninsula from almost any wind direction. Houghton's streets climb steeply up from the water, so plough crews work around the clock and snowbanks tower over parked cars. Michigan Tech's Winter Carnival in February fills the campus with giant snow sculptures that students build through the night.",
-   "summer": "Short, bright and lake-cooled — afternoons near 24°C, nights around 12°C, and long evenings when the light lingers past ten. The lake is warm enough for brave swimmers by August, the ferry runs to Isle Royale, and wildflowers and thimbleberries crowd the roadsides along the peninsula."
+   "resilienceNote": "Lake Superior’s cool water moderates summer heat today, but heavier rain on the town’s hillside roads and changing lake levels and ice remain the main exposures. Whether snowfall here rises or falls as the lake warms is not settled in the sources consulted."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Calumet & the Keweenaw spine (≈15 km N, ≈150 m higher)",
-    "note": "Up on the ridge toward the tip of the peninsula, snowfall climbs higher still; a roadside gauge at Delaware marks the record winter of 1978–79 at about 10 m."
+    "id": "snow-from-open-water",
+    "title": "Snow from the open lake",
+    "paragraphs": [
+     "Houghton’s snow comes off Lake Superior. When cold air crosses the warmer open lake, the lowest layer of air is heated and moistened, rises through the colder air above, and drops its moisture as snow on the downwind shore. NWS Marquette notes that lake-effect bands can vary sharply over short distances and turn conditions to whiteout within minutes, and that radar coverage over the western Upper Peninsula is not adequate to watch them.",
+     "The county airport, at an elevation of 334 m about 8 km northeast of town, averaged about 528 cm of snowfall a year in its 1981–2010 normals, with January alone near 175 cm and December near 134 cm; in its 1991–2020 normals its afternoons stay below freezing on about 96 days. In the grid estimate snow lies on the ground on about 160 days. Higher ground toward the tip is reported to get more: an unofficial gauge at Delaware averaged about 610 cm a year from 1957 to 2011.",
+     "The lake also tempers the cold. The airport drops below −17.8 °C on about 17 nights a year in its 1991–2020 normals, far fewer than the more than fifty cited for International Falls, Minnesota, and its record low is −34.4 °C. In summer the cool water holds afternoons near 24 °C, and the record of 38.9 °C on 7 July 1988 is the only day on record above 37.8 °C."
+    ]
    },
    {
-    "label": "Duluth, MN (≈250 km W)",
-    "note": "At Superior's western end, out of the main lake-effect bands, Duluth gets less than half of the Keweenaw's snow, though its winters are colder."
+    "id": "fathers-day-flood-2018",
+    "title": "The Father’s Day flood of 2018",
+    "paragraphs": [
+     "Over Father’s Day weekend in June 2018, rounds of very heavy rain fell on the western Upper Peninsula. A moist air mass with precipitable water above 50 mm stalled along a nearly stationary front, and Houghton County caught the worst of it: about 75 to almost 180 mm of rain, with up to about 180 mm falling between 11 pm and 8 am on 17 June, most of it between 2 am and 5 am.",
+     "Roads washed out from Lake Linden through Dollar Bay, Hancock and Houghton, and NWS Marquette issued a Flash Flood Emergency for central and southern Houghton County. The June total at the Houghton airport, about 241 mm, was the wettest June in its record. At Mont Ripley the flood badly damaged the two easternmost runs, which were not repaired until 2022. EPA expects heavy rainstorms in Michigan to grow more frequent."
+    ]
+   },
+   {
+    "id": "stamp-sands-legacy",
+    "title": "Stamp sands and the mining legacy",
+    "paragraphs": [
+     "Keweenaw copper was mostly native copper, 99.99% pure, so its wastes were milder than at many mines, but the stamp mills poured sand and silt straight into the waterways. In 1986 a Superfund site was established covering Torch Lake, the northern part of Portage Lake, the Portage Lake canal, the Keweenaw Waterway and its north entry. About half of Torch Lake’s volume was filled with roughly 180 million tonnes of tailings and other waste.",
+     "After capping, soil removal and natural recovery the site came off the national priorities list, but Torch Lake’s bottom still holds high levels of toxic metals, and fish there should be eaten only in small amounts. On Lake Superior itself the stamp sands near Gay cover more than 8 km of shoreline and are drifting toward Buffalo Reef, a spawning ground for lake trout and whitefish.",
+     "Not every legacy is harmful. Countless abandoned shafts and stopes have turned out to be good bat habitat: bats hibernate in dozens of old mines on the peninsula, as many as 250,000 of them. Flooded shafts are also being looked at for geothermal heating and cooling, a cheaper and cleaner alternative to conventional heating."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Houghton sits midway up a peninsula that reaches about 105 km into Lake Superior, so cold winds from the west, northwest and north arrive after crossing open water. The lake warms and moistens that air and it drops the load as lake-effect snow; the peninsula receives copious amounts of it. The county airport, about 8 km northeast of town, averaged about 528 cm of snowfall a year in its 1981–2010 normals, and higher ground toward the tip is reported to get more, though that rise is inferred from terrain and unofficial gauges. The same water holds summer afternoons near 24 °C.",
   "history": [
-   "On Christmas Eve 1913, the striking copper miners of the Keweenaw held a party for their children on the second floor of Italian Hall in Calumet, a few kilometres up the peninsula from Houghton. The miners had been on strike since July for an eight-hour day and better pay. In the middle of the party someone shouted fire. There was no fire, but the crowd rushed down the narrow stairway and piled up against the doors at the bottom; seventy-three people died, fifty-nine of them children. Who shouted, and why, has never been proven, but the strikers blamed the mining companies' allies. Woody Guthrie later wrote a song about it, and the tragedy broke the strike's spirit within months.",
-   "Copper had made the Keweenaw famous long before that. Native peoples had dug pure copper out of the rock here and on Isle Royale for thousands of years, hammering it into tools and ornaments that were traded across the continent; a huge copper boulder near the Ontonagon River was so revered that it was carted off to Washington in 1843 as a curiosity. Douglass Houghton, the state geologist, reported the copper riches in 1841; four years later he drowned when his boat capsized in a Lake Superior storm, and the town on the Portage waterway was named in his honour. The Cliff Mine began paying dividends in 1849 and set off America's first great mining boom.",
-   "For decades in the nineteenth century the Copper Country produced most of America's copper, its giant mines worked by Cornish, Irish, German, Italian, Finnish and Croatian immigrants. The Quincy Mine above Hancock, nicknamed Old Reliable, ran from 1848 to 1945, and the Michigan Mining School, opened in Houghton in 1885 to train mining engineers, grew into Michigan Technological University. After the mines closed, the university became the area's lifeline, and the Keweenaw National Historical Park, established in 1992, now preserves the mines and the company towns. Visitors come for the history, the waterfalls, the snow and the Cornish pasties that miners carried underground."
+   "Native people dug copper along Lake Superior’s southern shore from as early as seven thousand years ago; the peninsula and Isle Royale are the only places in the United States with evidence of prehistoric copper mining, and the metal was traded as far as present-day Alabama. The land is Ojibwe homeland: Houghton’s Ojibwe name is Gakiiwe-onigamiing, and the Keweenaw Bay Indian Community says its people made offerings at Misko-biiwaabik, the great copper boulder on the Ontonagon River, before it was shipped to Washington in 1843. In the Treaty of 1842 the Lake Superior Ojibwe ceded the land but kept rights to hunt, fish and gather, and the 1854 treaty created the L’Anse Reservation, now home of the Keweenaw Bay Indian Community.",
+   "Douglass Houghton, Michigan’s first state geologist, published his survey of the Keweenaw’s copper in 1841 and helped set off the country’s first great mining boom; he drowned in a Lake Superior storm near Eagle River in 1845, and the town was named for him. Ransom Shelden opened a store by Portage Lake, Houghton was platted in 1854 and became a village in 1861. The Quincy Mine across the water paid a dividend every year from 1868 to 1920, the dredged Keweenaw Waterway opened in 1873, and the railroad arrived from Marquette in 1883. Calumet and Hecla, up the peninsula, produced more than half of the nation’s copper from 1871 to 1880.",
+   "The mines drew Cornish, Finnish, French Canadian, German, Irish, Croatian, Italian and other immigrants, and the Cornish pasty and the Finnish sauna remain. In 1885 the state founded the Michigan Mining School in Houghton; it became Michigan Technological University in 1964. During the strike of 1913–14, a false cry of fire at a Christmas Eve party in the Italian Hall at Red Jacket, now Calumet, caused a crush that killed 73 people, 59 of them children. Calumet and Hecla closed in 1968, Houghton became a city in 1970, and Keweenaw National Historical Park was established in 1992."
   ],
-  "deepTitle": "Copper Country",
+  "deepTitle": "Copper and snow",
   "deep": [
-   "The Keweenaw's copper is unusual: much of it is native copper, almost pure metal formed when ancient lava flows were filled with copper-rich fluids more than a billion years ago. Some masses were so large that miners had to cut them apart with chisels for weeks. The Ontonagon Boulder, a single piece of copper weighing more than a tonne, now sits in the Smithsonian, and the tribes of the region have long asked for its return.",
-   "The Quincy Mine's No. 2 shaft eventually reached nearly 3 km down along the slope of the lode, and to haul men and rock up from such depths the company installed a steam hoist in 1918 that was the largest ever built. The hoist house still stands on the hill above the Portage, and visitors can ride a tram down to a lower level of the old mine and see where miners worked by candlelight.",
-   "The Keweenaw received the largest concentration of Finnish immigrants in the United States, and Finnish saunas, churches and cooperatives shaped the region's culture; Hancock's Finnish American Heritage Center keeps that history. Cornish miners brought the pasty, a meat-and-vegetable pie that could be kept warm underground. The two cultures mingled so thoroughly that local Finns made pasties their own.",
-   "Michigan Tech's Winter Carnival, held since 1922, is famous for its enormous snow statues, carved by student groups who work through the night in subzero weather to finish them before judging. The Portage Lake Lift Bridge, which opened in 1959 to link Houghton and Hancock, is one of the heaviest lift bridges in the world; its central span rises to let ships through and drops to a lower deck in winter so snowmobiles can cross."
+   "The Quincy Mine’s No. 2 shaft, when work stopped in 1945, was the world’s longest mine shaft: 2.82 km along the slope of the lode, reaching a vertical depth of about 1.9 km. To serve it the company installed a Nordberg steam hoist in 1918, the world’s largest steam-driven mine hoist, though it ran for only eleven years. The workings have since filled with groundwater up to the seventh level, which tours now reach through an old drainage adit enlarged by Michigan Tech in the 1970s.",
+   "The first crossing of Portage Lake was a wooden toll swing bridge finished in 1876. A steel swing bridge replaced it in 1895 and was damaged when the ship Northern Wave struck it in 1905. The present lift bridge opened in 1959 and is the world’s heaviest and widest double-decked vertical lift bridge; it lifts to about 30 m above the water. Rail service ended in 1982, and since then the lower deck has carried snowmobiles in winter.",
+   "Houghton claims the birth of professional ice hockey in the United States: the Portage Lakers formed here in 1903. Their arena, the Amphidrome, was badly damaged by fire in 1927 and rebuilt as Dee Stadium. Winter Carnival began in 1922 as a one-night ice carnival with circus acts; students of the Blue Key honour society revived it in 1934, and snow statues became its signature soon after.",
+   "The copper boulder from the Ontonagon River, about 1,680 kg of native metal, was bought from local Ojibwe in 1841 and bought again from miners before Julius Eldred hauled it out in 1843; the federal government took it, and it went on display at the Smithsonian in 1860. In 1991 the Keweenaw Bay Indian Community asked for its return as a sacred object. The Smithsonian ruled in 2000 that it did not meet the legal definition, and the community’s requests have continued."
   ]
  },
  "hero": {
   "file": "Houghton 2019 Aerial.jpg",
-  "alt": "Aerial view of Houghton on the Keweenaw waterway"
+  "alt": "Summer 2019 aerial photo of the Portage Lake Lift Bridge at Houghton, Michigan"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Houghton elevation 196 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+    "quote": "Elevation[3] | 643 ft (196 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "South shore of the Keweenaw Waterway on rolling wooded hills; Hancock across Portage Lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+    "quote": "The city is located on the south shore of the Keweenaw Waterway, on rolling wooded hills, less than a mile across Portage Lake from Hancock.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Peninsula projects about 105 km northeast into Lake Superior",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Keweenaw_Peninsula",
+    "quote": "the Keweenaw Peninsula projects about 65 miles (105 km) northeasterly into Lake Superior",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "County airport at an elevation of 334 m, about 8 km northeast (coordinates 47.16833, −88.48917)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton_County_Memorial_Airport",
+    "quote": "at an elevation of 1,095.1 feet (334 m) above mean sea level",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Calumet at an elevation of 369 m, about 16 km north-northeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Calumet,_Michigan",
+    "quote": "Calumet is at an elevation of 1,209 feet (369 m) above sea level.",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Köppen Dfb; datasheet coldest month mean about −7.5 °C, warmest about 19 °C, five months above 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC/lowC: Feb −2.7/−12.3, Jul 25.1/12.9; May–Sep means above 10 °C; no dry season",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Houghton has a humid continental climate (Dfb)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+    "quote": "Houghton has a humid continental climate (Köppen Dfb)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Airport snowfall about 528 cm a year (1981–2010 normals)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly&startDate=0001-01-01&endDate=9996-12-31&stations=USW00014858&format=pdf",
+    "quote": "Summary 207.7 [snowfall, in.] ... Summary of Monthly Normals 1981-2010 ... HANCOCK HOUGHTON CO AIRPORT",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons about −3 °C, nights about −11 °C; summer 24/12 °C; about 830 mm a year; snow on ground about 160 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC −2.8, meanLowC −10.7; summer 23.8/11.8; annual precipMm 832.4; snowpackDays 160.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Lift bridge lower deck used by snowmobiles once the lake freezes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Portage_Lake_Lift_Bridge",
+    "quote": "In the winter after the lake freezes, the bridge is placed in the lowest position to allow the lower deck to be used by snowmobile traffic.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Sandstone downtown",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+    "quote": "characterized by sandstone (frequently mined from Jacobsville or Portage Entry) buildings",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Michigan Tech founded in 1885 as the Michigan Mining School",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Michigan_Technological_University",
+    "quote": "It was founded in 1885 as the Michigan Mining School",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Lake-effect mechanism: cold air over warmer lake water picks up heat and moisture",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake-effect_snow",
+    "quote": "a cold air mass moves across long expanses of warmer lake water. The lower layer of air, heated by the lake water, picks up water vapor",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Keweenaw receives copious lake-effect snow; higher ground toward tip gets more",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Keweenaw_Peninsula",
+    "quote": "The peninsula receives copious amounts of lake-effect snow from Lake Superior. ... Averages over 250 in (640 cm) certainly occur in the higher elevations closer to the",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Lake moderates summer heat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+    "quote": "hot temperatures are often moderated by the cool waters of nearby Lake Superior",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "USDA 2023 zone 5b at Houghton (map shading; legend 5b = −26.1 to −23.3 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/MI300_HS.png",
+    "quote": "5b ... -15 to -10 [°F] ... -26.1 to -23.3 [°C]; waterway area around Houghton shaded the 5b colour",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Second source: Houghton in zone 5b",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/michigan/houghton/climate-data",
+    "quote": "Houghton is located in USDA Plant Hardiness Zone 5b",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Trimountain series: well drained, loamy eolian mantle over gravelly loamy or sandy till; type location Houghton County",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/Trimountain.html",
+    "quote": "well drained soils formed in a loamy eolian mantle underlain by gravelly loamy or sandy glacial till",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Large tracts of poorly drained clay in Houghton and Ontonagon counties; acidic pH",
+    "verdict": "supported",
+    "sourceUrl": "https://www.canr.msu.edu/news/getting_started_with_field_crops_and_hay_in_michigans_upper_peninsula",
+    "quote": "western Upper Peninsula (Ontonagon and Houghton counties) contain large tracts of clay soils with relatively poor drainage",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Chassell nickname Strawberry Capital of the Upper Peninsula",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chassell,_Michigan",
+    "quote": "Nickname: “Strawberry Capital of the Upper Peninsula”",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "UP gardeners often cannot plant warm-season crops until early to mid-June",
+    "verdict": "supported",
+    "sourceUrl": "https://www.canr.msu.edu/resources/upper-peninsula-michigan-gardening-calendar",
+    "quote": "Gardeners in the Upper Peninsula often cannot plant warm-season crops until early to mid-June",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 980 growing degree days (base 10 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual growingDegreeDaysBase10C 984 (datasheet)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Heritage apple trees at Central cared for by Keweenaw County Historical Society and Keweenaw Land Trust",
+    "verdict": "supported",
+    "sourceUrl": "https://keweenawnow.blogspot.com/2009/09/apple-tree-restoration-project-in.html",
+    "quote": "Heritage Apples Program is a multi-year joint effort of the Keweenaw County Historical Society and the Keweenaw Land Trust aimed at caring for the apple trees of historic Central",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Thimbleberries grow wild on the Keweenaw",
+    "verdict": "supported",
+    "sourceUrl": "https://www.visitkeweenaw.com/blog/post/a-taste-of-the-keweenaw-thimbleberries/",
+    "quote": "often found along the Keweenaw's forested trails and hillsides and even on Isle Royale",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Ontonagon fire August 1896 after a dry summer",
+    "verdict": "supported",
+    "sourceUrl": "https://blogs.mtu.edu/archives/2020/08/14/flashback-friday-fire-on-the-banks-of-the-ontonagon",
+    "quote": "a fire that reached the village's edge on August 25 ... swamps around Ontonagon dried out and caught fire",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Father’s Day 2018: about 75 to almost 180 mm in Houghton County; roads washed out Lake Linden to Houghton",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mqt/fathersday2018weekendflooding",
+    "quote": "widespread rain amounts of 3 to almost 7 inches were measured ... roads have been washed out from Lake Linden through Dollar Bay, Hancock, and Houghton",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Flash Flood Emergency issued; Houghton Airport June 2018 9.48 in ranked first",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/mqt/hydro/201806E5.pdf",
+    "quote": "Houghton Airport 9.48” +6.90” 1 ... 7 – Flash Flood Warning (FFW) including one Flash Flood Emergency",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Up to about 180 mm 11 pm–8 am, mostly 2–5 am; precipitable water above 50 mm; quasi-stationary front",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mqt/fathersday2018weekendflooding",
+    "quote": "Up to 7 inches of rain fell in the area between 11pm and 8am, with the majority of the rainfall coming in the 2am to 5am time frame.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Longest dry spell about 18 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longestDrySpellDays 17.5 (datasheet)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Record 38.9 °C on 7 July 1988, only day above 37.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+    "quote": "record high temperature of 102 °F (38.9 °C) was recorded July 7, 1988; this is the only day in the city's history with a temperature over 100 °F",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record low −34.4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+    "quote": "The coldest temperature on record is −30 °F (−34.4 °C), set on February 9, 1951.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Max ≤ 0 °C on about 96 days; min ≤ −17.8 °C on about 17 nights (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&startDate=0001-01-01&endDate=9996-12-31&stations=USW00014858&format=pdf",
+    "quote": "Summary ... Max <= 32: 95.7 ... Min <= 0: 16.7 (Summary of Monthly Normals 1991-2020)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "2023 smoke: first-ever statewide alert and first for the Upper Peninsula",
+    "verdict": "supported",
+    "sourceUrl": "https://www.michigan.gov/egle/newsroom/mi-environment/2023/08/28/wildfire-smoke-and-pollution-a-primer-on-michigans-attainment-status",
+    "quote": "caused Michigan to issue the first-ever statewide alert, and the first one for the Upper Peninsula",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Whiteouts within minutes; wind chills 15 to 25 below °F (−26 to −32 °C) in one event",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mqt/HeavyLakeEffectSnow",
+    "quote": "white-out conditions were observed in the heavier bands ... wind chills of 15 to 25 below were observed",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Douglass Houghton drowned near Eagle River when his boat capsized in a storm, 1845",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Douglass_Houghton",
+    "quote": "drowned in Lake Superior near Eagle River, Michigan, when their small boat capsized in a storm",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Mont Ripley runs damaged 17 June 2018, repaired summer 2022, reopened following winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mont_Ripley",
+    "quote": "A flood on June 17, 2018, significantly damaged the two easternmost ski runs ... Both runs were repaired during the summer of 2022 and reopened the following winter.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Lake Superior September 2019 mean tied the 1985 record",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ijc.org/en/lsbc/update-lake-superior-outflows-and-expected-conditions-september-2019",
+    "quote": "The monthly mean level in September of 183.86 m ties the record set in 1985.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Stamp sands near Gay cover more than 8 km (5 miles) of shoreline",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/kewe/learn/nature/environmental-impacts-of-mining-in-the-keweenaw.htm",
+    "quote": "the sands near the town of Gay now covering over 5 miles of shoreline",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "2020 median age 22; 10% of housing units vacant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+    "quote": "The median age was 22.0 years. ... There were 2,509 housing units, of which 10.0% were vacant.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Michigan Tech about 7,400 students",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Michigan_Technological_University",
+    "quote": "infobox: Students | 7,429",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Airport limited commercial service; Indian Trails daily bus Hancock–Milwaukee",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+    "quote": "Indian Trails bus lines operates daily intercity bus service between Hancock, Michigan, and Milwaukee ... which has limited commercial service.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Delaware unofficial average about 610 cm (1957–2011) and 990 cm record season in 1979",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Keweenaw_Peninsula",
+    "quote": "an unofficial record gives an average of about 240 in (610 cm) (1957-2011) and the record snowfall for one season of 390 in (990 cm) in 1979",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Copper Harbor northernmost permanently populated community; April a winter month; March holds record low",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Copper_Harbor,_Michigan",
+    "quote": "northernmost permanently populated community in the state ... April is also a winter month ... March holds the town's record low",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Duluth DJF precipitation about half Houghton’s; coldest night −29 °C; Thunder Bay −34 °C, winter nights −17 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "duluth-mn winter precipMm 86.1, coldest −28.9; thunder-bay-on winter meanLowC −17.1, coldest −33.8; houghton-mi winter precipMm 172",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Houghton 8,386 (2020); county seat; largest city in the Copper Country",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+    "quote": "Houghton is the largest city in and the county seat of Houghton County ... population of 8,386 according to the 2020 United States census",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Hancock 4,501 (2020); Finnish American Heritage Center",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hancock,_Michigan",
+    "quote": "The population was 4,501 at the 2020 census. ... home to the Finnish American Heritage Center",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Chassell 876 (2020), unincorporated",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chassell,_Michigan",
+    "quote": "Chassell is an unincorporated community and census-designated place ... had a population of 876 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Calumet 621 (2020); much of the national historical park inside the village",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Calumet,_Michigan",
+    "quote": "had a population of 621 at the 2020 census ... Large portions of the Keweenaw National Historical Park are located inside the village limits",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Copper Harbor 136 (2020); Fort Wilkins; all-season tourist destination",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Copper_Harbor,_Michigan",
+    "quote": "The population of the CDP was 136 as of the 2020 census ... Fort Wilkins Historic State Park, Copper Harbor is marketed as an all-season tourist destination",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "L’Anse Reservation 3,396 (2020); both sides of Keweenaw Bay; 1854 treaty",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/L%27Anse_Indian_Reservation",
+    "quote": "located primarily in two non-contiguous sections on either side of the Keweenaw Bay ... population ... was 3,396 in the 2020 census ... established under the Chippewa Treaty of 1854",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Quincy Mine Hoist Association tours of hoist house and 7th level by cog railway",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Quincy_Mine",
+    "quote": "The Quincy Mine Hoist Association ... provides guided tours of the Number 2 Hoist House and the 7th level ... transported to the 7th level by the Quincy and Torch",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Ranger III departs Houghton for Rock Harbor or Windigo",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/isro/planyourvisit/ranger-iii-info.htm",
+    "quote": "All service departs from Houghton, Michigan and travels to either Rock Harbor or Windigo on Isle Royale.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Ranger III crossing about six hours",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/isro/planyourvisit/directions.htm",
+    "quote": "Ranger III travel time: 6 hours",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Winter Carnival 2006 records for largest snowball and snowball fight",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+    "quote": "They currently still hold two of these records: largest snowball and largest snowball fight.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Winter Carnival first held 1922, revived by Blue Key 1934",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mtu.edu/winter-carnival/about/history/index.html",
+    "quote": "Michigan Tech Winter Carnival began back in 1922, when the Student Organization presented ... Blue Key Honor Society revived it in 1934",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Mont Ripley owned by Michigan Tech, snowmaking since 2000, part of Tech since early 1940s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mont_Ripley",
+    "quote": "With the addition of snow making in 2000 ... Mont Ripley has been a part of Michigan Tech since the early 1940s",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Waterfront Trail flat, paved, on former railroad, RV park to Nara Nature Park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+    "quote": "in the area that used to be occupied by the railroad tracks, runs the flat, paved Waterfront Trail ... Houghton RV Park ... Nara Nature Park",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "A. E. Seaman Mineral Museum, state mineral museum, on campus",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+    "quote": "The AE Seaman Mineral Museum, state mineral museum of Michigan, is located on the campus of Michigan Technological University.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Italian Hall demolished 1984; archway remains; park-maintained",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Italian_Hall_disaster",
+    "quote": "The Italian Hall was demolished in October 1984 and only the archway remains ... The site is a park maintained by the Keweenaw National Historical Park.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Keweenaw Water Trail about 200 km, five to ten days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Keweenaw_Peninsula",
+    "quote": "The Water Trail stretches approximately 125 miles (200 km) and can be paddled in five to ten days, depending on weather and water conditions.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "April 9/−2 °C, May 17 °C, July 25 °C, Sept 20 °C, Oct 12 °C and 90 mm wettest, Nov nights −2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Apr 9, May 16.8, Jul 25.1, Sep 20.3, Oct 12.4; lowC Apr −1.5, Nov −2.2; precip Oct 90.2 (max)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Airport snowfall Jan 175 cm, Apr 20 cm, Nov 56 cm, Dec 134 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly&startDate=0001-01-01&endDate=9996-12-31&stations=USW00014858&format=pdf",
+    "quote": "01 68.8 ... 04 7.8 ... 11 22.2 ... 12 52.9 [snowfall, in.]",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Radar coverage over the west not adequate; conditions deteriorate within minutes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mqt/HeavyLakeEffectSnow",
+    "quote": "highly variable over short distances and lead to rapidly deteriorating conditions within a matter of minutes ... adequate radar coverage across the west ... not available",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Lake moderates cold: below 0 °F nights relatively infrequent vs over fifty at International Falls",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+    "quote": "Temperatures below 0 °F or −17.8 °C are also relatively infrequent due to the moderating effect of the lake ... as against over fifty at International Falls",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Superfund 1986; ~50% of Torch Lake filled with 200 million tons of tailings; delisted; fish limits; bats 250,000; geothermal",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/kewe/learn/nature/environmental-impacts-of-mining-in-the-keweenaw.htm",
+    "quote": "in 1986 a Superfund Site was established ... around fifty percent of the Torch Lake's volume was filled with 200 million tons of tailings",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Buffalo Reef whitefish and lake trout spawning area threatened by stamp sands",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/kewe/learn/nature/environmental-impacts-of-mining-in-the-keweenaw.htm",
+    "quote": "within 10 years they may cover 60% of Buffalo Reef, an important White Fish and Lake trout spawning area",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Northern Michigan warmed more; heavy-rain days up 35%; ice cover down 63%; lakes to warm 3–7 °F (1.7–3.9 °C) in 70 years; trees may decline",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf",
+    "quote": "Since the early 1970s, winter ice coverage in the Great Lakes has decreased by 63 percent. ... The lakes are likely to warm another 3° to 7°F",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Native copper mining from seven thousand years ago; only US sites; traded to Alabama",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Keweenaw_Peninsula",
+    "quote": "Beginning as early as seven thousand years ago ... Native Americans dug copper from the southern shore of Lake Superior ... traded as far south as present-day Alabama",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Ojibwe name Gakiiwe-onigamiing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+    "quote": "Houghton, Michigan ... Gakiiwe-onigamiing (Ojibwe)",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Ontonagon Boulder (Misko-biiwaabik), offerings, shipped to Washington 1843",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ontonagon_Boulder",
+    "quote": "Chippewa: Misko-biiwaabik ... In 1843 the boulder was purchased from a local entrepreneur and shipped to Washington D.C.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Treaty of 1842 with retained rights; L’Anse Reservation under 1854 treaty",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/L%27Anse_Indian_Reservation",
+    "quote": "The Treaty of 1842 ... provisions and stipulations that the Chippewa retain their rights to fish, hunt and ga[ther]",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Douglass Houghton first state geologist; 1841 report helped trigger first great mining boom",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Douglass_Houghton",
+    "quote": "His fourth annual report ... appeared February 1, 1841. It helped trigger the first great mining boom of American history",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Shelden store; platted 1854; village 1861; waterway 1873; railroad from Marquette 1883; city 1970",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+    "quote": "In 1854, Ernest F. Pletschke platted Houghton, and was incorporated as a village in 1861 ... opening of the Keweenaw Waterway in 1873",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Quincy dividend every year 1868–1920",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Quincy_Mine",
+    "quote": "paid a dividend to investors every year from 1868 through 1920",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "C&H more than half of US copper 1871–1880; Red Jacket the 1913 town name; shut 1968",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Calumet,_Michigan",
+    "quote": "produced more than half of the United States' copper from 1871 through 1880 ... in 1913, Red Jacket suffered from the Copper Country Strike",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Immigrant groups; Cornish pasty; Finnish saunas; park 1992",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Keweenaw_National_Historical_Park",
+    "quote": "By 1910 the Copper Country had been settled by French Canadian, German, Chinese, Irish, Cornish, Croatian, Finnish, Italian, Greek and Syrian people.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Michigan Tech became a university in 1964",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Michigan_Technological_University",
+    "quote": "In 1964 ... the school changed from a college to a university, changing its name a final time to Michigan Technological University.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Italian Hall: 73 killed including 59 children, Christmas Eve 1913",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Italian_Hall_disaster",
+    "quote": "In the ensuing stampede, 73 people (including 59 children) were killed.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Quincy No. 2 shaft 2.82 km along dip; 6,200 ft vertical; hoist 1918 used eleven years; flooded to 7th level; adit enlarged 1970s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Quincy_Mine",
+    "quote": "the Quincy Number 2 shaft was the world's longest mine shaft, at 9,260 feet (2.82 km ... along the dip ... the depth is 6,200 feet.)",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Wooden toll swing bridge finished 1876; steel swing 1895; Northern Wave 1905; heaviest and widest double-decked; 30 m clearance; rail ended 1982",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Portage_Lake_Lift_Bridge",
+    "quote": "Construction began in the spring of 1875 and was finished in the spring of 1876 ... the world's heaviest and widest double-decked vertical-lift bridge",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Portage Lakers 1903; Amphidrome damaged by 1927 fire, now Dee Stadium",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+    "quote": "Houghton was the birthplace of professional ice hockey in the United States when the Portage Lakers were formed in 1903.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Boulder 1,682 kg; bought 1841 and again; Eldred 1843; Smithsonian 1860; KBIC request 1991; 2000 ruling; demands continue",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ontonagon_Boulder",
+    "quote": "In 2000, the Repatriation Office decided that the Ontonagon Boulder does not fit the definition of a sacred object",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file CC BY-SA 4.0; description: Summer 2019 aerial photo of Portage Lake Lift Bridge; category Houghton, Michigan",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Houghton_2019_Aerial.jpg",
+    "quote": "English: Summer 2019 aerial photo of Portage Lake Lift Bridge ... Creative Commons Attribution-Share Alike 4.0 International license",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Distances/bearings: airport 8.0 km 49°, Calumet 16.5 km 32°, Copper Harbor 64.3 km 53°, Chassell 10.9 km 162°, reservation 39.9 km 161°, Duluth 271 km 263°, Thunder Bay 149 km 340°",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+    "quote": "Houghton 47.1211°N 88.5694°W; distances computed by great-circle from Wikipedia coordinates of each place",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "on rolling wooded hills that climb steeply from Portage Lake",
+    "now": "on rolling wooded hills above Portage Lake",
+    "why": "Wikipedia describes rolling wooded hills; no source found for steepness"
+   },
+   {
+    "field": "place.biome",
+    "was": "Northern mixed forest of hardwoods and conifers, with paper birch, quaking aspen, balsam fir and black spruce",
+    "now": "Northern forest of the Upper Peninsula, with paper birch, quaking aspen, balsam fir and black spruce",
+    "why": "Only the four species are sourced (EPA names them for the Upper Peninsula); the forest-type label had no source"
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "gives the nearby county airport about 528 cm of snowfall a year.",
+    "now": "gives the county airport nearby about 528 cm of snowfall a year (1981–2010 normals).",
+    "why": "NCEI: the 207.7 in snowfall normal is from the 1981–2010 normals; the 1991–2020 normals carry no snowfall for this station"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Houghton’s brick and sandstone downtown",
+    "now": "Houghton’s sandstone downtown",
+    "why": "Wikipedia names sandstone buildings; brick not sourced"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "the county airport on the upland north of town records about 528 cm in an average winter",
+    "now": "the county airport about 8 km northeast of town averaged about 528 cm a winter in its 1981–2010 normals",
+    "why": "Airport bears 49° (northeast) from town; snowfall normal is 1981–2010"
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Cold air crossing Lake Superior picks up heat and moisture from the open water and drops it as lake-effect snow, and the National Weather Service in Marquette counts the Keweenaw among the snow belts favoured by west to north winds.",
+    "now": "Cold air crossing Lake Superior picks up heat and moisture from the warmer open water and drops it downwind as lake-effect snow, and the Keweenaw Peninsula receives copious amounts of it.",
+    "why": "The NWS Marquette page cited does not name the Keweenaw as a snow belt; Wikipedia’s Keweenaw Peninsula and lake-effect snow pages support the restated claim"
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "averages about 528 cm of snowfall a year (1991–2020)",
+    "now": "averaged about 528 cm of snowfall a year in its 1981–2010 normals",
+    "why": "NCEI: snowfall normal is from 1981–2010"
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "trees planted at the old Central mine site have survived and gone wild, and the Keweenaw Land Trust has worked to restore them",
+    "now": "Old apple trees survive at the abandoned Central mine site ... the Keweenaw Land Trust and the Keweenaw County Historical Society have worked to prune and care for them",
+    "why": "Sources describe a joint heritage-apple care and pruning project; ‘gone wild’ not stated"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "the worst regional fire found was the August 1896 blaze",
+    "now": "The August 1896 fire that burned much of the village of Ontonagon ... came after a summer so dry that the surrounding swamps burned",
+    "why": "‘Worst’ is an unsourced superlative; Michigan Tech Archives and Ontonagon accounts describe the dry swamps and the fire"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "NWS Marquette issued its first Flash Flood Emergency.",
+    "now": "NWS Marquette issued a Flash Flood Emergency.",
+    "why": "No source states it was the office’s first; the NWS June 2018 summary lists one Flash Flood Emergency"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "its afternoons stay below freezing on about 101 days a year",
+    "now": "about 96 days a year in its 1991–2020 normals",
+    "why": "NCEI 1991–2020 normals: 95.7 days with maximum ≤ 32 °F; 100.9 was an older figure"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Streets climb steep hills from the waterway",
+    "now": "The town is built on rolling hills above the waterway",
+    "why": "Steepness not sourced; Wikipedia says rolling wooded hills"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "set monthly record highs in 2019 and erosion followed around the upper lakes",
+    "now": "set monthly record-high levels (its September mean tied the 1985 record), with official warnings of shoreline erosion",
+    "why": "Sources give the records and erosion warnings, not observed erosion around the upper lakes"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Michigan Tech enrols nearly 7,000 students",
+    "now": "Michigan Tech enrols about 7,400 students",
+    "why": "Wikipedia infobox gives 7,429 students"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "and caught about 990 cm in the winter of 1978–79.",
+    "now": "with a record season of about 990 cm in 1979.",
+    "why": "Wikipedia gives the record as ‘390 in (990 cm) in 1979’"
+   },
+   {
+    "field": "place.settlementsWithinZone[Calumet].note",
+    "was": "at the heart of Keweenaw National Historical Park.",
+    "now": "and much of Keweenaw National Historical Park lies within the village.",
+    "why": "Wikipedia: large portions of the park are inside the village limits"
+   },
+   {
+    "field": "place.settlementsWithinZone[Copper Harbor].note",
+    "was": "Fort Wilkins Historic State Park and an all-season tourist trade.",
+    "now": "Fort Wilkins Historic State Park, and marketed as an all-season tourist destination.",
+    "why": "Wording matched to Wikipedia"
+   },
+   {
+    "field": "place.settlementsWithinZone[L’Anse].note",
+    "was": "centred about 39 km south;",
+    "now": "centred about 40 km south-southeast;",
+    "why": "Reservation coordinates are 39.9 km from Houghton at a bearing of 161° (south-southeast)"
+   },
+   {
+    "field": "place.thingsToDo[Winter Carnival].note",
+    "was": "Held since 1922;",
+    "now": "First held in 1922 and revived in 1934 after a lapse;",
+    "why": "Carnival lapsed after 1929 and was revived by Blue Key in 1934"
+   },
+   {
+    "field": "place.thingsToDo[Italian Hall].note",
+    "was": "the 1913 hall was demolished in 1984 and only its archway remains.",
+    "now": "the hall, scene of the 1913 disaster, was demolished in 1984 and only its archway remains.",
+    "why": "The hall was not built in 1913; 1913 is the date of the disaster"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "with January the snowiest month at the airport station (about 175 cm).",
+    "now": "with January the snowiest month at the airport station (about 175 cm in its 1981–2010 normals).",
+    "why": "Snowfall normals are 1981–2010"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Mild and bright:",
+    "now": "Mild:",
+    "why": "Sunshine is not measured in the datasheet"
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "a long drive to larger cities",
+    "now": "distance from big cities: Duluth is about 271 km west in a straight line",
+    "why": "Replaced an unsourced generality with a measured straight-line distance"
+   },
+   {
+    "field": "experience.texture",
+    "was": "A flash flood in 2018 showed the steep streets can turn into channels.",
+    "now": "A flash flood in 2018 showed how fast its roads can wash out.",
+    "why": "Steep streets not sourced; NWS reports washed-out roads"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "NWS Marquette counts the Keweenaw among the belts favoured by west to north winds",
+    "now": "(removed; mechanism restated from Wikipedia’s lake-effect snow article)",
+    "why": "The NWS page describes ‘west to north wind snow belts’ in one event but does not name the Keweenaw"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "528 cm ... in its 1991–2020 normals ... below freezing on about 101 days",
+    "now": "528 cm ... in its 1981–2010 normals ... about 96 days (1991–2020)",
+    "why": "NCEI normals: snowfall is 1981–2010; 1991–2020 gives 95.7 days with maximum ≤ 32 °F"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "about 18 nights a year",
+    "now": "about 17 nights a year in its 1991–2020 normals",
+    "why": "NCEI 1991–2020: 16.7 nights with minimum ≤ 0 °F"
+   },
+   {
+    "field": "history.why",
+    "was": "NWS Marquette counts the Keweenaw among the snow belts favoured by those winds. The county airport just north of town averages about 528 cm of snowfall a year,",
+    "now": "the peninsula receives copious amounts of it. The county airport, about 8 km northeast of town, averaged about 528 cm ... 1981–2010 normals",
+    "why": "NWS page does not name the Keweenaw; airport bears northeast; snowfall normal period"
+   },
+   {
+    "field": "history.history[0]",
+    "was": "Native people dug copper from the Keweenaw from as early as seven thousand years ago;",
+    "now": "Native people dug copper along Lake Superior’s southern shore from as early as seven thousand years ago;",
+    "why": "Wikipedia places the early digging on ‘the southern shore of Lake Superior’"
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Calumet’s Italian Hall",
+    "now": "the Italian Hall at Red Jacket, now Calumet,",
+    "why": "The village was named Red Jacket in 1913 (Wikipedia, Calumet)"
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "the largest steam-driven mine hoist ever built",
+    "now": "the world’s largest steam-driven mine hoist",
+    "why": "Matched to the source wording"
+   },
+   {
+    "field": "hero.alt",
+    "was": "Aerial view of downtown Houghton and the Portage Lake Lift Bridge over the Keweenaw Waterway, Michigan",
+    "now": "Summer 2019 aerial photo of the Portage Lake Lift Bridge at Houghton, Michigan",
+    "why": "Commons description reads only ‘Summer 2019 aerial photo of Portage Lake Lift Bridge’ (category Houghton, Michigan)"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "NWS Marquette has recorded wind chills of −26 to −32 °C in them",
+    "now": "in one December event NWS Marquette recorded wind chills of −26 to −32 °C across the snow belts",
+    "why": "The NWS page reports these wind chills for a single event, not as a general record"
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.soil.notes",
+    "claim": "Keweenaw series: a very deep, well-drained sandy soil whose forest surface is described as extremely acid",
+    "why": "Could not open the official series description; the only search result describing it gave strongly to slightly acid, contradicting the draft"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "a July alert covered Houghton County",
+    "why": "Search results only say several Upper Peninsula counties were under a July alert; Houghton County not confirmed"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "its first Flash Flood Emergency",
+    "why": "No source found stating it was the office’s first"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "the town sits well above the lake",
+    "why": "Town elevation 196 m is only about 13 m above Lake Superior’s 2019 mean level near 183.9 m; claim unsupported"
+   }
+  ]
  }
 }
