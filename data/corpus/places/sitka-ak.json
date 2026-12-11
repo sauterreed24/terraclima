@@ -11,22 +11,19 @@
   "lat": 57.0531,
   "lon": -135.33,
   "elevationM": 8,
-  "reliefContext": "Outer-coast Pacific island archipelago on Baranof Island, with Mt Edgecumbe volcano just west.",
-  "biome": "Temperate rainforest (Sitka spruce–western hemlock)",
-  "koppen": "Cfb/Cfc",
+  "reliefContext": "Sitka lies at an elevation of 8 m on the west shore of Baranof Island, facing Sitka Sound and the open Gulf of Alaska; Mount Edgecumbe, a dormant stratovolcano on Kruzof Island whose summit stands at an elevation of 976 m, is about 26 km west.",
+  "biome": "Temperate rainforest of Sitka spruce and western hemlock, with yellow-cedar and muskeg openings",
+  "koppen": "Cfb",
   "archetypes": [
    "hyper-maritime",
-   "fjord-inlet",
    "cool-summer-maritime"
   ],
   "drivers": [
-   "marine-layer",
-   "orographic-lift",
-   "sea-breeze"
+   "orographic-lift"
   ],
-  "summaryShort": "One of the mildest subarctic climates in North America — winter lows near freezing, summer highs in the mid-teens, and nearly 3,000 mm of rain in perpetual maritime drizzle.",
-  "summaryImmersive": "Sitka is tucked into the outer coast of Southeast Alaska's panhandle, and the Pacific is its thermostat. Winters barely freeze; summers barely warm; everything drips. Snow at sea level is uncommon and rarely sticks. Instead there's rain — constant, reliable rain — and the Sitka spruce / western hemlock rainforest that thrives on it. The annual temperature range is astonishingly narrow for a subarctic latitude; the warmest and coldest months average only about 12°C apart. For a human, the moderation comes at a cost in sun: Sitka averages about 200 rainy days per year.",
-  "whyDistinct": "The Alaska Current delivers warm Pacific water to this coast even in winter, keeping air temperatures moderated. Steep coastal mountains force continuous orographic lift. Latitude and lat-long combine to place Sitka at one of the highest-precipitation-per-degree-latitude spots in North America.",
+  "summaryShort": "On Baranof Island’s outer coast, the open Pacific holds Sitka’s winter afternoons near 4 °C and summer afternoons near 16 °C, at the price of rain on most days.",
+  "summaryImmersive": "Towering spruce and hemlock crowd the shore around Sitka, and on a clear day the cone of Mount Edgecumbe, a dormant volcano about 26 km west on Kruzof Island, stands across Sitka Sound. The town faces the open Gulf of Alaska from the outer coast of Baranof Island rather than an inner channel, and the sea sets its terms. Winter afternoons hover near 4 °C and summer afternoons near 16 °C, a narrow swing for latitude 57° north. The price is water. The airport gauge on Japonski Island records about 2,150 mm a year in NOAA’s 1991–2020 normals, with measurable precipitation on about 235 days, and the atlas grid centred on downtown puts the total near 3,000 mm. Autumn is wettest. The same rain soaks the steep slopes above town, where landslides killed three people in 2015. Tlingit clan history, Russian colonial churches and Alaska’s largest harbour system share a road network only about 23 km long.",
+  "whyDistinct": "Sitka faces the open Gulf of Alaska, where the Alaska Current carries water warmer than 4 °C north along the coast. That ocean keeps the coldest month averaging about 2 °C and the warmest about 14 °C in the atlas grid. Storms crossing it run into Baranof Island, which holds the highest summit in the Alexander Archipelago; that these mountains wring extra rain from them is inferred from terrain, not measured here.",
   "climate": {
    "tempHighC": [
     4,
@@ -100,86 +97,96 @@
    ],
    "annualPrecipMm": 2520,
    "frostFreeDays": 180,
-   "hardinessZone": "7b",
+   "hardinessZone": "8a",
    "chillHours": 2600,
    "diurnalSummerC": 6
   },
   "soil": {
-   "texture": "Organic-rich podzols over glacial till and outcrops",
+   "texture": "Poorly developed mineral soils under forest, with organic muskeg soils in wet openings",
    "drainage": "imperfect",
    "phRange": [
     4.2,
     5.5
    ],
-   "organicMatterPct": [
-    10,
-    20
-   ],
    "waterHolding": "high",
-   "notes": "Acid, cool, poorly drained soils typical of hyper-maritime rainforests. Raised beds recommended for most vegetables."
+   "notes": "University of Alaska extension describes Southeast Alaska’s natural mineral soils as poorly developed, with organic soils in muskeg, and names drainage as the main challenge; it gives 5.5–6.0 as the best pH for organic garden soil and advises liming by soil test. No published pH for Sitka’s native soils was found, so the 4.2–5.5 range here is an editor’s estimate."
   },
   "growability": {
    "score": 54,
    "growsWell": [
-    "Cool-season greens",
-    "Rhubarb",
-    "Potatoes",
-    "Kale",
-    "Currants",
-    "Blueberries"
+    "Potatoes, which tolerate acid soil that most other vegetables need limed",
+    "Early ‘summer’ apples, the apples that succeeded at the old Sitka Experimental Station",
+    "Sour (pie) cherries, the most reliable fruit tree in the station’s trials",
+    "Short-season vegetable varieties suited to long summer days and cool temperatures",
+    "Vegetables in raised beds, which drain and warm wet soil"
    ],
    "tricky": [
-    "Heat-loving crops",
-    "Tomatoes (greenhouse only)",
-    "Most stone fruit"
+    "Warm-season vegetables outdoors; extension advice is to grow them under high or low plastic tunnels",
+    "Fall and winter apples, which proved poor choices at the Sitka Experimental Station",
+    "Sweet cherries, which winter-killed completely in some years of the station’s trials",
+    "Beds on cold, waterlogged ground; slugs are also a problem in coastal gardens"
    ],
-   "homeGarden": "A gardener's exercise in shade-tolerance and drainage engineering. Success with roots and brassicas; ambitious people build high tunnels."
+   "homeGarden": "Extension advice for Southeast Alaska is to fix drainage first, with raised beds, ridges or mounds that drain and warm the soil, to lime by soil test, to pick short-season varieties and to put warm-season crops under plastic tunnels. The grid gives about 198 frost-free days but only about 350 growing degree days (base 10 °C), so the season is long but cool. Since 2008 the Sitka Local Foods Network has grown produce at St. Peter’s Fellowship Farm, a communal garden, and it added a high tunnel in 2019.",
+   "hardinessZone": "8a",
+   "orchard": "Fruit growing has a long local record. At the Sitka Experimental Station only the earliest ‘summer’ apples succeeded, sour cherries bore most reliably and sweet cherries sometimes winter-killed outright; plums were trialled from 1914. A 2011 Sitka Fruit Tree Initiative planned mostly apples, citing their proven productivity in Sitka. Regional advice is to choose early-ripening apples and pears and to plant two compatible apple varieties, since most are not self-fertile."
   },
   "risks": {
    "wildfire": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "Light fire activity is typical in the rainforest: in 2023 the whole Tongass National Forest had six fires totalling about 4 ha, none near Sitka (USDA Forest Service)."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Downpours are routine: NOAA’s reference station logged 74.9 mm in under six hours on 18 August 2015, and on 10 September 2015 a further 127.9 mm fell over a day; USGS-backed work expects more winter flow and flooding in Southeast Alaska."
    },
    "drought": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "mixed",
+    "note": "Sitka’s hydropower comes from Blue and Green lakes; falling lake levels brought calls for power conservation in 2011, and a 2016–2019 regional drought left other Southeast Alaska reservoirs too low for full hydropower."
    },
    "extremeHeat": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The grid shows no days above 35 °C; the airport’s warmest reading of an average year is about 24 °C (1991–2020), and its record, 31.1 °C, was reached on 30 July 1976 and 31 July 2020."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −10.6 °C in the grid; the airport record is −18.3 °C, set in February 1948, and the Park Service notes that Alaska has warmed about 1.7 °C in six decades, most of it in winter."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke is occasional: Canadian forest fires hazed Sitka’s skies in July 2013, and in July 2023 Alaska’s first smoke alert of the year covered the whole panhandle from Skagway to Ketchikan."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening",
-    "note": "Pacific storms frequent."
+    "trend": "stable",
+    "note": "Autumn and winter gales are routine: a gust of about 121 km/h was recorded at the airport in an October 2021 storm, and gusts near 108 km/h toppled trees and blocked roads in January 2024 (KCAW)."
    },
    "landslide": {
-    "level": "elevated",
-    "trend": "worsening",
-    "note": "Steep saturated slopes."
+    "level": "high",
+    "trend": "stable",
+    "note": "On 18 August 2015 heavy rain set off around 60 landslides in and around Sitka; one, starting on Harbor Mountain, demolished a home on South Kramer Avenue and killed three people (USGS). A public dashboard has rated slide risk from rain forecasts since 2022."
    },
    "coastal": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "stable",
+    "note": "Residents evacuated to high ground after the 23 January 2018 Gulf of Alaska earthquake (the wave was about 12 cm); a 2013 state tsunami map puts water about 0.9–1.8 m high over low-lying downtown in its worst scenarios. Relative sea level is falling about 2.5 mm a year."
    }
   },
   "nearbyContrasts": [
    {
+    "placeId": "juneau-ak",
+    "label": "Juneau, AK",
+    "note": "About 149 km north-northeast, inside the archipelago at the foot of the mainland mountains: the atlas records give Juneau winter nights near −2 °C and snow on the ground on about 71 days, against near −1 °C and about 9 days at Sitka."
+   },
+   {
     "placeId": "fairbanks-ak",
     "label": "Fairbanks, AK",
-    "note": "Both subarctic, but Fairbanks' coldest and warmest months average about 37°C apart; Sitka's are only about 12°C apart."
+    "note": "About 1,090 km north-northwest in the Interior: its coldest and warmest months average about 37 °C apart in the atlas record, against about 12 °C at Sitka."
    }
   ],
   "scores": {
@@ -193,104 +200,793 @@
   "liveSignals": {
    "costPressure": 58,
    "accessFriction": 78,
-   "note": "Island-only access via Alaska Marine Highway or daily Alaska Airlines flights; specialty medical care typically requires Seattle or Anchorage trips.",
+   "note": "Sitka can be reached only by sea or air: Alaska Marine Highway ferries and barges bring vehicles, Alaska Airlines flies year-round to Juneau and Ketchikan, and weather delays are frequent in fall and winter. In the 2020 census 17.3% of the borough’s 4,139 housing units stood vacant and about 40% of occupied homes were rented. Edgecumbe Hospital, run by the tribal consortium SEARHC, is the regional referral centre.",
    "sources": [
     {
-     "label": "Niche — Sitka AK",
-     "url": "https://www.niche.com/places-to-live/sitka-and-borough-of-sitka-ak/"
+     "label": "Wikipedia — Sitka, Alaska: Transportation and Healthcare",
+     "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska#Transportation"
     },
     {
-     "label": "NOAA — Sitka climate normals",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Sitka, Alaska: 2020 census (housing units, vacancy, tenure)",
+     "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska#2020_census"
+    },
+    {
+     "label": "Wikipedia — Sitka Rocky Gutierrez Airport: airlines and destinations",
+     "url": "https://en.wikipedia.org/wiki/Sitka_Rocky_Gutierrez_Airport"
     }
    ]
   },
   "relocationFit": [
-   "rainforest dwellers",
    "commercial fishers",
-   "maritime-climate purists"
+   "rain lovers",
+   "walkable small-town life",
+   "people at ease with island access"
   ],
   "travelFit": [
-   "brown bears",
-   "whale watching",
-   "historic Russian America",
-   "rainforest hiking"
+   "Tlingit and Russian history",
+   "totem trail",
+   "volcano hike",
+   "rainforest trails",
+   "salmon and seabirds"
   ],
-  "whoWouldLove": "People who find rain soothing and extremes exhausting. Anglers, naturalists, introverts.",
-  "whoMightNot": "Sun-seekers; anyone prone to seasonal affective patterns.",
-  "confidence": "high"
+  "whoWouldLove": "People who prefer mild, wet weather to heat or deep cold, and who want salmon streams, rainforest trails, Tlingit and Russian history and a harbour within walking distance.",
+  "whoMightNot": "Anyone who needs sunshine, dry weather or a road to the rest of the continent, or who would be uneasy living below steep, landslide-prone slopes or near a tsunami zone.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Sitka",
+    "role": "hub",
+    "population": "8,458 (2020)",
+    "note": "Consolidated city-borough on Baranof and Japonski islands, the largest incorporated city by area in the United States; the airport, Edgecumbe Hospital and the University of Alaska Southeast campus are on Japonski Island."
+   },
+   {
+    "name": "Port Alexander",
+    "role": "village",
+    "population": "78 (2020)",
+    "note": "About 99 km south-southeast at the southeastern corner of Baranof Island; in the 1920s one of Alaska’s most important fishing ports, supporting hundreds of small trolling boats."
+   },
+   {
+    "name": "Pelican",
+    "role": "village",
+    "population": "98 (2020)",
+    "note": "About 114 km north-northwest on Lisianski Inlet, Chichagof Island; founded in 1938 around a fish-processing business and reached only by boat or seaplane."
+   },
+   {
+    "name": "Baranof Warm Springs",
+    "role": "hamlet",
+    "note": "About 30 km east on the sheltered Chatham Strait side of Baranof Island, inside the City and Borough of Sitka; around 15 seasonal homes, with only caretakers in winter."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Totem Trail at Sitka National Historical Park",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A coastal trail through spruce and hemlock past the park’s 18 totem poles from Tlingit and Haida areas, in the park that preserves the site of the 1804 battle; run by the National Park Service."
+   },
+   {
+    "label": "Tour the Russian Bishop’s House",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Completed in 1842 and restored by the Park Service to its 1853 appearance, one of the few surviving examples of Russian colonial architecture in North America; check the Park Service site for this year’s tour dates."
+   },
+   {
+    "label": "Watch pink salmon in the Indian River",
+    "kind": "wildlife",
+    "season": "late summer",
+    "note": "Thousands of pink salmon spawn in the river inside the national historical park; the Park Service gives mid-July to late September for the run."
+   },
+   {
+    "label": "Climb Mount Edgecumbe",
+    "kind": "trail",
+    "season": "summer",
+    "note": "A trail of about 11 km on Kruzof Island, first built by the Civilian Conservation Corps in the 1930s, climbs through muskeg to red volcanic ash near the crater rim; it is muddy in places, steep near the top, and bears may be present."
+   },
+   {
+    "label": "Visit St. Michael’s Cathedral",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The cathedral of 1844–1848 burned in January 1966; the replica, built on the same spot from 1961 survey drawings, holds most of the icons and treasures saved from the fire."
+   },
+   {
+    "label": "Stand on Castle Hill (Noow Tlein)",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The old Kiks.ádi fort site where the Russians built the governor’s residence, and where Alaska passed to the United States on 18 October 1867."
+   },
+   {
+    "label": "Alaska Day Festival",
+    "kind": "seasonal",
+    "season": "autumn",
+    "note": "A week-long festival around 18 October, Alaska Day, with a re-enactment of the transfer ceremony, museum programs and dancing; the first recorded festival was held in 1949."
+   },
+   {
+    "label": "Look for seabirds around St. Lazaria Island",
+    "kind": "wildlife",
+    "season": "summer",
+    "note": "About 24 km west-southwest, a volcanic islet set aside as a seabird refuge in 1909, now in the Alaska Maritime National Wildlife Refuge, where storm-petrels and tufted puffins nest; landing is limited and difficult."
+   }
+  ]
  },
  "experience": {
-  "feel": "Sitka feels like perpetual maritime drizzle at subarctic latitude — one of the mildest climates in Alaska where the warmest and coldest months average only about 12°C apart, winter barely freezes, summer barely warms, and about 200 rainy days a year feed a Sitka spruce cathedral.",
+  "feel": "Cool, damp and mild almost all year: winter afternoons near 4 °C and summer afternoons near 16 °C, with measurable rain or snow at the airport on about 235 days a year in NOAA’s 1991–2020 normals.",
   "seasons": {
-   "winter": "Mild and wet — highs near 4°C, nights near −1°C, snow at sea level uncommon, and rain that falls as steady drizzle rather than bursts.",
-   "spring": "Slow brightening — highs climbing from single digits toward the low teens, rhododendrons along the trails, and the first clear afternoons that reveal Mt Edgecumbe across the sound.",
-   "summer": "The gentle season — highs near 16°C, the driest months still carry marine layer mornings, and locals treat a sunny August week like a festival.",
-   "autumn": "Return of the storms — September and October can each exceed 300 mm, gales rake the outer coast, and the rainforest character reasserts itself."
+   "winter": "Afternoons near 4 °C and nights near −1 °C from December to February, so snow comes and goes: the grid puts snow on the ground on only about nine days in an average year. January is wet too, at about 300 mm in the grid estimate.",
+   "spring": "The driest stretch of the year begins. April afternoons average about 9 °C and May about 12 °C, while monthly rain falls from about 167 mm in April to about 104 mm in June, the driest month in both the grid and the airport normals.",
+   "summer": "Afternoons near 16 °C and nights near 10 °C; even August, the warmest month, peaks at about 17 °C. Rain never leaves for long: June is the driest month, and August already brings about 240 mm in the grid as the autumn wet season starts.",
+   "autumn": "The wettest season, when gales come in off the Gulf of Alaska. September and October bring about 375 and 400 mm in the grid estimate (close to 300 mm each at the airport, 1991–2020), while October afternoons still average about 10 °C."
   },
-  "travelerFit": "Visitors come for brown bears, whale watching, Russian America history, and rainforest hiking in perpetual mist.",
-  "residentFit": "It rewards rainforest dwellers and maritime-climate purists who accept island-only ferry or flight access and Seattle specialty-care trips.",
-  "texture": "A real-tradeoff place: access friction ranks very high and sun is the scarce resource — seasonal affective patterns are a real filter."
+  "travelerFit": "Visitors come for the totem poles and battle site at Sitka National Historical Park, the Russian Bishop’s House and St. Michael’s Cathedral, the climb up Mount Edgecumbe, salmon in the Indian River and day cruises on Sitka Sound.",
+  "residentFit": "It suits people who want a walkable island town with a hospital, a university campus and a working fishing harbour, and who accept that every trip out is by ferry, barge or plane.",
+  "texture": "The ocean that keeps Sitka mild also keeps it wet and exposed: landslides killed three people on Kramer Avenue in 2015, the town evacuated for a tsunami warning in 2018, and fall and winter flights are often delayed by weather."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Sitka Magnetic Obs / SIT Airport",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid-only; not yet checked against a station.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Sitka Airport (USW00025333), annual normals",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "note": "Annual precipitation 84.47 in (about 2,146 mm); 235.1 days with at least 0.01 in (0.25 mm) and 163.0 days with at least 0.10 in (2.5 mm); station at an elevation of 4.3 m.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00025333&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-PRCP-AVGNDS-GE001HI,ANN-PRCP-AVGNDS-GE010HI,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL&includeStationName=true&includeStationLocation=1"
    },
    {
-    "label": "Alaska Climate Research Center",
-    "kind": "academic"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Sitka Airport (USW00025333), monthly normals",
+    "kind": "noaa",
+    "note": "June 2.92 in (about 74 mm); September 11.69 in (about 297 mm); October 11.78 in (about 299 mm); November 9.91 in (about 252 mm).",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00025333&format=csv&dataTypes=MLY-PRCP-NORMAL,MLY-TMAX-NORMAL,MLY-TMIN-NORMAL&includeStationName=true"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "Wikipedia — Sitka, Alaska (history, climate box, geology, census, transportation, attractions)",
+    "kind": "other",
+    "note": "Climate box: Japonski Island 1991–2020 normals, extremes 1944–present; mean annual minimum 13.3 °F (about −10.4 °C), mean annual maximum 75.6 °F (about 24.2 °C).",
+    "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska"
+   },
+   {
+    "label": "USGS Landslide Hazards Program — Sitka, AK",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/programs/landslide-hazards/science/sitka-ak"
+   },
+   {
+    "label": "NOAA NCEI — USCRN and heavy precipitation (Sitka, 18 August 2015)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/publications/events/USCRN%20Heavy%20Precipitation%20Story%20-%20Sept%202015.pdf"
+   },
+   {
+    "label": "NPS — Sitka National Historical Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/sitk/index.htm"
+   },
+   {
+    "label": "NPS — The Battle of 1804",
+    "kind": "other",
+    "url": "https://www.nps.gov/sitk/learn/historyculture/battle1804.htm"
+   },
+   {
+    "label": "NPS — Russian Bishop’s House",
+    "kind": "other",
+    "url": "https://www.nps.gov/sitk/learn/historyculture/russian-bishops-house.htm"
+   },
+   {
+    "label": "NPS — Climate change at Sitka National Historical Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/sitk/learn/nature/climatechange.htm"
+   },
+   {
+    "label": "USGS — Climate projections for Southeast Alaska (Alaska CASC)",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/news/climate-projections-southeast-alaska"
+   },
+   {
+    "label": "USDA Forest Service — 2023 Alaska Region wildfire summary",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/sites/nfs/files/legacy-media/r10/2023%20Alaska%20Region%20Wildfire%20Summary.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Alaska",
+    "kind": "usda",
+    "note": "Legend: 8a is −12.2 to −9.4 °C; the coastline is drawn too heavily to read the town’s own zone.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png"
+   },
+   {
+    "label": "Urban Farmer — Sitka vegetable planting calendar (cites the 2023 USDA map), read as a search result",
+    "kind": "other",
+    "note": "Gives zones 7a–8a for most Sitka neighbourhoods.",
+    "url": "https://www.ufseeds.com/pages/sitka-vegetable-planting-calendar"
+   },
+   {
+    "label": "NOAA Tides & Currents — U.S. linear relative sea level trends (Sitka 9451600), read as a search result",
+    "kind": "noaa",
+    "note": "−2.46 ± 0.24 mm a year, 1924–2024.",
+    "url": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf"
+   },
+   {
+    "label": "KCAW — No tsunami warnings wake Sitkans (23 January 2018), read as a search result",
+    "kind": "other",
+    "note": "Sitka observed a 0.4 ft (about 12 cm) wave at 3:18 a.m.",
+    "url": "https://www.kcaw.org/2018/01/23/no-tsunami-warnings-wake-sitkans/"
+   },
+   {
+    "label": "Alaska DGGS — Tsunami inundation maps of Sitka, Alaska (RI 2013-3), read as a search result",
+    "kind": "other",
+    "url": "https://dggs.alaska.gov/pubs/id/26671"
+   },
+   {
+    "label": "Claims Journal — New map predicts tsunami effects on Sitka (2013), read as a search result",
+    "kind": "other",
+    "note": "Maximum inundation 3–6 ft (about 0.9–1.8 m) over low-lying downtown, some areas up to 15 ft (about 4.6 m).",
+    "url": "https://www.claimsjournal.com/news/west/2013/11/25/240452.htm"
+   },
+   {
+    "label": "AGU abstract — Tsunami source specification for Southeast Alaska with focus on Sitka, read as a search result",
+    "kind": "academic",
+    "url": "https://ui.adsabs.harvard.edu/abs/2012AGUFMNH33A1646S/abstract"
+   },
+   {
+    "label": "KCAW — Autumn gale batters Southeast Alaska (October 2021), read as a search result",
+    "kind": "other",
+    "note": "Highest gust 75 mph (about 121 km/h) at the Sitka airport.",
+    "url": "https://kcaw.org/2021/10/02/hello-october-autumn-gale-batters-southeast-alaska-with-high-winds-heavy-rains"
+   },
+   {
+    "label": "KCAW — High winds topple trees, block traffic (January 2024), read as a search result",
+    "kind": "other",
+    "note": "Gusts peaked at 67 mph (about 108 km/h) in Sitka.",
+    "url": "https://kcaw.org/2024/01/29/high-winds-topple-trees-block-traffic"
+   },
+   {
+    "label": "KCAW — Smoky haze colors Sitka’s days (July 2013), read as a search result",
+    "kind": "other",
+    "url": "https://www.kcaw.org/2013/07/15/smokey-haze-colors-sitkas-days/"
+   },
+   {
+    "label": "KFSK — Alaska’s first air quality alert of 2023 covers the panhandle, read as a search result",
+    "kind": "other",
+    "url": "https://kfsk.org/2023/07/13/alaska-first-air-quality-alert"
+   },
+   {
+    "label": "KCAW — Lake levels renew call for conservation (2011), read as a search result",
+    "kind": "other",
+    "url": "https://www.kcaw.org/2011/11/14/lake-levels-renew-call-for-conservation"
+   },
+   {
+    "label": "UAF ACCAP — Southeast Alaska drought fact sheet, read as a search result",
+    "kind": "academic",
+    "url": "https://uaf-accap.org/wp-content/uploads/2026/01/Southeast-Alaska-Drought-1-1.pdf"
+   },
+   {
+    "label": "NPR — Predicting landslides after disaster, an Alaska town turns to science (2022), read as a search result",
+    "kind": "other",
+    "url": "https://www.npr.org/2022/09/23/1124807416/predicting-landslides-after-disaster-alaska-town-turns-to-science"
+   },
+   {
+    "label": "RAND — An early warning system for landslides protects Sitka (2023), read as a search result",
+    "kind": "other",
+    "note": "Risk builds near 0.84 in (about 21 mm) of rain in three hours; high-risk warning near 1.3 in (about 33 mm).",
+    "url": "https://www.rand.org/pubs/articles/2023/an-early-warning-system-for-landslides-protects-sitka.html"
+   },
+   {
+    "label": "Wikipedia — Mount Edgecumbe (Alaska)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Edgecumbe_(Alaska)"
+   },
+   {
+    "label": "Wikipedia — St. Michael’s Cathedral (Sitka, Alaska)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/St._Michael%27s_Cathedral_(Sitka,_Alaska)"
+   },
+   {
+    "label": "Wikipedia — Alaska Purchase (transfer ceremony, Ahllund’s account)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alaska_Purchase"
+   },
+   {
+    "label": "Wikipedia — Saint Lazaria Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saint_Lazaria_Island"
+   },
+   {
+    "label": "Wikipedia — Alaska Current",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alaska_Current"
+   },
+   {
+    "label": "Wikipedia — Baranof Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Baranof_Island"
+   },
+   {
+    "label": "UAF Cooperative Extension — Gardening in Southeast Alaska (HGA-00237), read as a search result",
+    "kind": "academic",
+    "url": "https://uaf.edu/ces/publications/database/gardening/gardening-in-southeast-alaska.php"
+   },
+   {
+    "label": "Alaska Pioneer Fruit Growers Association — Early Alaskan orchard bears fruit tree knowledge (Sitka Experimental Station), read as a search result",
+    "kind": "other",
+    "url": "https://www.apfga.org/early-alaskan-orchard-bears-fruit-tree-knowledge/"
+   },
+   {
+    "label": "Sitka Local Foods Network — Sitka Fruit Tree Initiative brief (2011), read as a search result",
+    "kind": "other",
+    "url": "https://sitkalocalfoodsnetwork.org/wp-content/uploads/2011/01/sitkafruittreeinitiativebrief.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — Gavan Hill, Sitka, Alaska May 2013 (CC0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Gavan_Hill,_Sitka,_Alaska_May_2013.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Temperatures and precipitation are a Daymet 1 km grid estimate for 1996–2025 that has not been checked against a station (the datasheet marks it grid-only, low confidence). Monthly temperatures sit within about 1.2 °C of NOAA’s 1991–2020 normals at Sitka Airport, the grid running slightly cooler, but the grid’s 2,966 mm a year is about 38% wetter than the airport’s 2,146 mm, 2.2 km away on Japonski Island; whether downtown, at the foot of the mountains, is really that much wetter is not known. Station figures in the prose name their period. The hardiness zone is derived from the airport’s average coldest night because the 2023 USDA map is too coarse at the shore, soil pH is an editor’s estimate, mountain lift is inferred from terrain, and risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Continued mild warming; ocean acidification affecting fisheries; winter rain replacing what little snow falls.",
-   "outlook2100": "Hyper-maritime character persists; narrow temperature range may compress further.",
+   "outlook2050": "The Park Service expects Sitka to become warmer and drier over the next century, and USGS-backed work for Southeast Alaska expects less snowpack, earlier spring runoff, more winter flow and flooding and less summer flow. The atlas grid shows little change yet: summer afternoons match 1991–2020 and January nights are about 0.2 °C milder.",
+   "outlook2100": "Alaska has already warmed about 1.7 °C in six decades, most of it in winter. Where winter hovers around freezing, further warming should turn more snow to rain, which matters for salmon streams fed by snowmelt and for yellow-cedar roots that rely on snow cover. No downscaled projection for the town itself was read for this profile.",
    "keyShifts": [
     {
-     "variable": "Winter snow",
-     "direction": "down"
+     "variable": "Snowpack",
+     "direction": "down",
+     "note": "The Park Service and USGS-backed work expect less snow and earlier melt in Southeast Alaska."
     },
     {
-     "variable": "Ocean pH",
-     "direction": "down"
+     "variable": "Yellow-cedar die-off",
+     "direction": "up",
+     "note": "About 200,000 ha of dead yellow-cedar across Southeast Alaska, as thinner snow leaves shallow roots open to freezing (NPS)."
     },
     {
-     "variable": "Storm intensity",
-     "direction": "up"
+     "variable": "Winter streamflow and flooding",
+     "direction": "up",
+     "note": "Expected with more rain in place of snow (USGS, Alaska CASC)."
+    },
+    {
+     "variable": "Salmon run timing",
+     "direction": "mixed",
+     "note": "The Park Service reports a trend toward earlier salmon migration into rivers as Gulf of Alaska water warms."
+    },
+    {
+     "variable": "Relative sea level",
+     "direction": "down",
+     "note": "Falling about 2.5 mm a year at the Sitka tide gauge, 1924–2024 (NOAA)."
     }
    ],
-   "resilienceNote": "Marine buffering keeps extremes modest; the community's fishing-dependent economy is more climate-exposed than its air temperatures."
-  }
+   "resilienceNote": "The ocean should keep buffering heat and cold, and a falling relative sea level eases one coastal worry. The exposures that matter most here, saturated slopes, tsunamis and a fishing economy tied to salmon, are not softened by the mild air."
+  },
+  "deepSections": [
+   {
+    "id": "rain-on-the-outer-coast",
+    "title": "Rain on the outer coast",
+    "paragraphs": [
+     "Sitka’s official gauge is at the airport on Japonski Island, 2.2 km west-southwest of downtown. NOAA’s 1991–2020 normals there give 2,146 mm a year, with measurable precipitation on about 235 days and at least 2.5 mm on about 163. The year is lopsided: June averages about 74 mm, while September and October each bring close to 300 mm and November about 250 mm, the season of autumn gales.",
+     "The atlas grid, centred on downtown at the foot of the mountains, is far wetter: about 2,966 mm a year for 1996–2025, some 38% more than the airport normal. The two cover different periods and the grid here has not been checked against a station, so part of the gap may be the model’s. Rain increasing toward the slopes is what mountain lift would produce, but the USGS rain gauge at its landslide site on Harbor Mountain was not compared with the airport for this profile.",
+     "Temperature shows the ocean’s side of the story. The Alaska Current carries water warmer than 4 °C north along this coast, and at the airport the 1991–2020 nights average just above freezing even from December to March. The coldest night of an average year there is about −10.4 °C, and the record low, −18.3 °C, was set in February 1948."
+    ]
+   },
+   {
+    "id": "when-the-slopes-let-go",
+    "title": "When the slopes let go",
+    "paragraphs": [
+     "The worst day in modern Sitka came on 18 August 2015. Heavy rain set off around 60 landslides in and around town, and one that began on Harbor Mountain demolished a house on South Kramer Avenue and killed three people. NOAA’s Climate Reference Network station recorded 74.9 mm in under six hours, with 20.9 mm in the wettest hour, which NOAA put at about a 35-year return interval.",
+     "The ground mattered as much as the rain. NOAA noted that the storm fell on steep slopes already saturated in a wetter-than-normal month; on 10 September that year 127.9 mm fell, spread over a whole day, and released no further slides. The USGS later instrumented a steep hollow near the Kramer Avenue slide’s starting point to track rainfall, soil moisture and groundwater pressure, since rising water pressure in the soil is what sets such slopes moving.",
+     "Sitka now has a public landslide dashboard, built with contributions that include the Sitka Tribe of Alaska’s traditional knowledge, which turns National Weather Service rain forecasts for the next three days into colour-coded risk. Reports on the system say risk starts to build at about 21 mm of rain in three hours and reaches a high-risk warning near 33 mm. It runs automatically and does not send alerts, so residents have to check it."
+    ]
+   },
+   {
+    "id": "faults-waves-and-a-waking-volcano",
+    "title": "Faults, waves and a waking volcano",
+    "paragraphs": [
+     "Offshore runs the Queen Charlotte–Fairweather fault, the boundary between the Pacific and North American plates, which passes about 16 km from Mount Edgecumbe; its Sitka segment broke in large strike-slip earthquakes in 1927 and 1972. After a magnitude 7.9 earthquake in the Gulf of Alaska early on 23 January 2018, Sitka residents headed for high ground and crowded the high school, but the wave that reached Sitka was only about 12 cm.",
+     "A 2013 Alaska Division of Geological & Geophysical Surveys study modelled tsunamis for Sitka from the 1964 Great Alaska earthquake, from distant quakes such as Tohoku in 2011 and Haida Gwaii in 2012, and from hypothetical ruptures including a thrust on the Queen Charlotte–Fairweather fault. A news report on its map said the worst scenarios put water about 0.9–1.8 m high over low-lying downtown and up to about 4.6 m high in places. Meanwhile NOAA’s Sitka tide gauge shows relative sea level falling about 2.5 mm a year over 1924–2024.",
+     "Mount Edgecumbe, about 26 km west across Sitka Sound, has been dormant for some 800 years, but in April 2022 hundreds of small earthquakes struck beneath it. Satellite radar then showed that ground about 17 km across, centred about 2.5 km east of the volcano, had been rising since August 2018, by about 27 cm in all, which the Alaska Volcano Observatory linked to magma about 5 km down. It says an eruption, if one came, would very likely be preceded by further warning signs."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Sitka faces the open Pacific on Baranof Island, where the Alaska Current delivers relatively warm water even in winter. Steep coastal mountains force almost continuous orographic rain; the Sitka spruce–western hemlock forest is that rainfall made visible. Latitude is subarctic, but marine moderation keeps winter near freezing at sea level and summer only modestly warm. Snow that would bury an Interior town of the same latitude rarely sticks on the tide line. The mechanism is a warm current plus mountain lift plus an outer-coast exposure, producing a hyper-maritime climate rather than a continental Alaskan one.",
-  "seasons": {
-   "winter": "Mild, dark and very wet — afternoons near 4°C, nights hovering around freezing, and Pacific storms that roll in one after another with driving rain, gales and the occasional snowfall that rarely lasts more than a few days. Days are short, with barely seven hours of light at the solstice, and the cloud-capped cone of Mount Edgecumbe comes and goes across the water.",
-   "summer": "Cool, green and long-lit — afternoons near 17°C, nights around 10°C, and a soft, misty rain that falls even on summer days, though a run of clear days turns the islands and peaks brilliant. Daylight lasts nearly eighteen hours in June. Humpback whales feed in Sitka Sound, salmon fill the rivers, and cruise ships call at the harbour."
-  },
+  "why": "Sitka sits on the outer coast of Baranof Island, facing the Gulf of Alaska rather than a sheltered inner channel. Offshore, the Alaska Current carries water warmer than 4 °C north along the coast, and that ocean holds the coldest month to about 2 °C and the warmest to about 14 °C in the atlas grid, a narrow range for latitude 57° north. Storms crossing that water reach mountains rising from the shore; the extra rain they wring out is inferred from terrain rather than measured. The airport gauge records about 2,150 mm a year (1991–2020), the grid near 3,000 mm downtown, and autumn is the wettest season.",
   "history": [
-   "On the afternoon of 18 October 1867, Russian and American soldiers stood at attention on the hill above Sitka for the ceremony that transferred Alaska to the United States. As the cannons fired, a Russian sailor began lowering the double-headed eagle flag of the tsars — and it tangled around the flagpole and refused to come down. A sailor had to be hoisted up the pole to free it; he threw it down and it landed on the bayonets of the Russian soldiers below, and the wife of the Russian governor is said to have fainted. The Tlingit, who had lived here for thousands of years, watched from their canoes. Their leaders pointed out that the Russians had never owned the land they had just sold.",
-   "The Tlingit called the place Sheet'ká, and the Kiks.ádi clan had long fished its rich waters for herring and salmon. In 1799 Alexander Baranov of the Russian-American Company built a fort nearby to control the trade in sea-otter furs. In 1802 the Tlingit destroyed it; in 1804 the Russians returned with a warship and besieged the Tlingit fort at Indian River for days, until the Kiks.ádi, running out of gunpowder, slipped away by night on a long march across the island. The Russians built a new town, New Archangel, and made it the capital of Russian America — a settlement of onion-domed churches, a fur trading company and, by some accounts, more culture than any other port on the northern Pacific.",
-   "After 1867 the town remained the capital of American Alaska until 1906, when the seat of government moved to Juneau. It became a centre of Native activism: the Alaska Native Brotherhood, which fought for civil rights for Alaska Natives, was founded in Sitka in 1912. In the Second World War the navy built an air station across the harbour, and in 1959 a pulp mill opened south of town, employing hundreds until it closed in 1993. Today Sitka lives on fishing, tourism, health care and the Coast Guard, and its Tlingit, Russian and American layers sit together in a town that the rainforest still crowds against the sea."
+   "Sitka’s name comes from the Tlingit Sheet’ká, a contraction meaning “people on the edge of Shee”, Shee being the Tlingit name for Baranof Island; the Park Service says Tlingit heritage here reaches back more than 10,000 years. Russians of the Russian-American Company under Alexander Baranov built a fort at Old Sitka in 1799, and in June 1802 Tlingit warriors destroyed it. Baranov returned in autumn 1804. The Kiks.ádi, led by the war chief K’alyáan, threw back the first assault on 1 October from their new fort, Shís’gi Noow, at the mouth of the Indian River, but their reserve gunpowder had exploded in a canoe, and they withdrew on what is remembered as the Survival March. The Russians fortified the old Tlingit fort site, Noow Tlein, and named the town New Archangel.",
+   "New Archangel became the informal capital of Russian America in 1808 and the base for the trade in sea-otter skins. Alaska passed to the United States here on 18 October 1867; the Finnish blacksmith Thomas Ahllund later recalled the Russian flag tangling on its spar so that it took a third soldier to bring it down. Sitka stayed the seat of American government in Alaska until 1906, when it moved to Juneau. The Navy opened Alaska’s first seaplane base on Japonski Island in 1937, and from 1959 to 1993 a pulp mill, the first Japanese investment in the United States after the Second World War, processed timber from the Tongass National Forest, employing about 450 people at its peak.",
+   "The Kiks.ádi came home in 1822, after 18 years away, and rebuilt just outside the Russian walls. Tlingit people were still the majority in the 1880 census, 540 of 916 residents. The Alaska Native Brotherhood was founded in Sitka in 1912 to fight racism against Alaska Native people, and in 2020 about 15% of the borough’s 8,458 residents identified as American Indian or Alaska Native. Today the harbour is the sixth-largest US port by value of seafood harvest, and cruise visitors more than doubled over 2022 and 2023; in May 2025, 73% of voters rejected proposed limits on cruise ships."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Domes and a volcano",
   "deep": [
-   "The Battle of Sitka in 1804 is now commemorated in Sitka National Historical Park, where a trail through the rainforest leads past carved totem poles to the site of the Tlingit fort. The Kiks.ádi retreat across Baranof Island, known as the Survival March, is remembered by clan members as a strategic withdrawal rather than a defeat. The clan returned to Sitka about twenty years later, and Tlingit and Russians lived uneasily side by side for the rest of the Russian era.",
-   "St. Michael's Cathedral, built in the 1840s, was the seat of the Russian Orthodox church in the Americas. In January 1966 a fire swept through downtown Sitka and destroyed the cathedral, but townspeople ran into the burning building and rescued almost all of its icons and treasures. The cathedral was rebuilt to the same design and still stands in the middle of the main street. The Russian Bishop's House, completed in 1843, is one of the oldest buildings of the Russian colonial era in the Americas.",
-   "On 1 April 1974, residents of Sitka looked across the sound and saw black smoke pouring from the crater of Mount Edgecumbe, a dormant volcano. Some thought it was erupting. It was a prank: a local man known as Porky Bickar had spent years planning it, and finally flew dozens of old tyres into the crater by helicopter and set them on fire. He had warned the authorities in advance, and spray-painted the words APRIL FOOL in giant letters on the snow beside the crater. The prank became a legend of Alaskan humour.",
-   "Sitka's rainforest, part of the Tongass National Forest, is part of the largest temperate rainforest on earth. Its giant Sitka spruces and hemlocks grow in a climate that brings almost 3,000 mm of rain a year, much of it in autumn storms. Logging of the old-growth forest fed the pulp mill for decades, and debates over how much of the forest to protect still divide the town."
+   "St. Michael’s Cathedral was designed by Father Innocent Veniaminov; its foundation stone was laid in 1844 and it was completed on 20 November 1848. On the night of 2 January 1966 an accidental fire destroyed it. Most of its treasures were carried out, including the royal doors of the icon screen and the chandelier, but the hand-made bells, the bell-tower clock and a library of books in Russian, Tlingit and Aleut were lost. The replica, built from 1961 survey drawings in fireproof materials, was consecrated in 1978.",
+   "The Russian Bishop’s House, completed in 1842, was the centre of an Orthodox diocese that stretched from California to Kamchatka. The church closed it in 1969, its spruce walls rotted, its roof leaking and its floors tilting; the Park Service took it over in 1973 and spent 16 years restoring it to its 1853 appearance. The Sitka Lutheran Church dates its building to 1840, the first Protestant church on the Pacific coast, raised for Swedes, Finns and other Lutherans working for the company.",
+   "Mount Edgecumbe is L’úx to the Tlingit, a name meaning “to flash” or “blinking”, and the Russian naval captain Lisianski made the first recorded ascent in July 1805. On 1 April 1974 a local man, Oliver “Porky” Bickar, flew about 70 old tyres into its crater by helicopter, soaked them in kerosene and set them alight. Black smoke convinced townspeople the volcano was erupting until they saw “April Fool” spray-painted around the rim in letters about 15 m high. He had told the aviation authorities and the police beforehand, but forgot the Coast Guard.",
+   "After the wartime naval air station closed, a shore-boat service carried about 1,000 passengers a day across Sitka Channel to Japonski Island, until the John O’Connell Bridge opened in 1972, the first vehicular cable-stayed bridge in the United States. Japonski Island now holds the airport, the hospital, Mt. Edgecumbe High School and the university campus, while almost everything else in town is within walking distance of downtown."
   ]
  },
  "hero": {
   "file": "Gavan Hill, Sitka, Alaska May 2013.jpg",
-  "alt": "Temperate rainforest slopes of Gavan Hill above Sitka"
- }
+  "alt": "Gavan Hill in Sitka, Alaska, photographed in May 2013"
+ },
+ "draftSources": [
+  {
+   "field": "place.elevationM",
+   "claim": "Elevation 26 ft (8 m) in the infobox (GNIS feature 1414736)",
+   "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Sitka on the west side of Baranof Island; Mount Edgecumbe on southern Kruzof Island, elevation 3,201 ft (976 m), dormant",
+   "url": "https://en.wikipedia.org/wiki/Mount_Edgecumbe_(Alaska)"
+  },
+  {
+   "field": "place.biome",
+   "claim": "Park amid towering spruce and hemlock; yellow cedar in the rainforest; muskeg on Edgecumbe trail",
+   "url": "https://www.nps.gov/sitk/index.htm"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Alaska Current: warm-water current, water above 39 °F (4 °C), flows north along the coast, eddy west of Sitka",
+   "url": "https://en.wikipedia.org/wiki/Alaska_Current"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Baranof Island hosts Peak 5390, the highest mountain in the Alexander Archipelago",
+   "url": "https://en.wikipedia.org/wiki/Baranof_Island"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Sitka Airport 1991–2020 annual precipitation 84.47 in; 235.1 days with ≥0.01 in",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00025333&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-PRCP-AVGNDS-GE001HI,ANN-PRCP-AVGNDS-GE010HI,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL&includeStationName=true&includeStationLocation=1"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Mount Edgecumbe visible from the city on a clear day; about 14 miles (23 km) of road from one end of the island to the other; largest harbor system in Alaska with 1,347 slips",
+   "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Landslide on South Kramer Avenue killed three people on 18 August 2015",
+   "url": "https://www.usgs.gov/programs/landslide-hazards/science/sitka-ak"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Poorly developed natural mineral soil; organic soils in muskeg; drainage the main challenge; optimal pH for organic soil 5.5–6.0; lime by soil test",
+   "url": "https://uaf.edu/ces/publications/database/gardening/gardening-in-southeast-alaska.php"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Potatoes like the acid; lime yearly except where growing potatoes",
+   "url": "https://juneau.org/community-development/grow-and-harvest"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "At the Sitka Experimental Station only summer apples succeeded; sour cherries most reliable; sweet cherries winter-killed in some years; plum trials from 1914",
+   "url": "https://www.apfga.org/early-alaskan-orchard-bears-fruit-tree-knowledge/"
+  },
+  {
+   "field": "place.growability.tricky",
+   "claim": "Warm-season vegetables much more productive under high or low plastic tunnels; short-season varieties perform better",
+   "url": "https://uaf.edu/ces/publications/database/gardening/files/pdfs/HGA-00030_varieties.pdf"
+  },
+  {
+   "field": "place.growability.tricky",
+   "claim": "Slugs may be a problem in coastal areas",
+   "url": "https://uaf.edu/ces/publications/database/gardening/easy-steps-gardening-alaska.php"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Sitka Fruit Tree Initiative planned mostly apples, citing proven productivity in Sitka",
+   "url": "https://sitkalocalfoodsnetwork.org/wp-content/uploads/2011/01/sitkafruittreeinitiativebrief.pdf"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Choose early-maturing apples and pears; most apples not self-fertile",
+   "url": "https://www.skagway.org/sites/default/files/fileattachments/clerk039s_office/page/28681/2023_tree_information_packet.pdf"
+  },
+  {
+   "field": "place.growability.homeGarden",
+   "claim": "St. Peter’s Fellowship Farm communal garden since 2008; high tunnel added in 2019",
+   "url": "https://sitkalocalfoodsnetwork.org/about/"
+  },
+  {
+   "field": "place.growability.hardinessZone",
+   "claim": "Most Sitka neighbourhoods in USDA zones 7a–8a on the 2023 map",
+   "url": "https://www.ufseeds.com/pages/sitka-vegetable-planting-calendar"
+  },
+  {
+   "field": "place.growability.hardinessZone",
+   "claim": "Airport mean annual minimum 13.3 °F (−10.4 °C), 1991–2020 — within the 8a band (10 to 15 °F)",
+   "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska"
+  },
+  {
+   "field": "place.growability.hardinessZone",
+   "claim": "2023 USDA Alaska map legend: 8a = −12.2 to −9.4 °C",
+   "url": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png"
+  },
+  {
+   "field": "place.risks.wildfire.note",
+   "claim": "Tongass had six fires totaling ten acres in 2023; light wildfire activity typical",
+   "url": "https://www.fs.usda.gov/sites/nfs/files/legacy-media/r10/2023%20Alaska%20Region%20Wildfire%20Summary.pdf"
+  },
+  {
+   "field": "place.risks.flood.note",
+   "claim": "74.9 mm in under six hours on 18 Aug 2015; 127.9 mm on 10 Sep 2015",
+   "url": "https://www.ncei.noaa.gov/pub/data/uscrn/publications/events/USCRN%20Heavy%20Precipitation%20Story%20-%20Sept%202015.pdf"
+  },
+  {
+   "field": "place.risks.flood.note",
+   "claim": "Climate change may bring increased winter flow and flooding in Southeast Alaska",
+   "url": "https://www.usgs.gov/news/climate-projections-southeast-alaska"
+  },
+  {
+   "field": "place.risks.drought.note",
+   "claim": "2011 dropping levels at the two lakes used for Sitka’s hydropower; call for conservation",
+   "url": "https://www.kcaw.org/2011/11/14/lake-levels-renew-call-for-conservation"
+  },
+  {
+   "field": "place.risks.drought.note",
+   "claim": "2016–2019 Southeast Alaska drought; reservoirs too low for hydropower to meet capacity",
+   "url": "https://uaf-accap.org/wp-content/uploads/2026/01/Southeast-Alaska-Drought-1-1.pdf"
+  },
+  {
+   "field": "place.risks.extremeHeat.note",
+   "claim": "Record high 88 °F (31.1 °C) on 30 July 1976 and 31 July 2020; mean annual maximum 75.6 °F",
+   "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska"
+  },
+  {
+   "field": "place.risks.extremeCold.note",
+   "claim": "Record low −1 °F (−18.3 °C) on 16–17 February 1948",
+   "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska"
+  },
+  {
+   "field": "place.risks.extremeCold.note",
+   "claim": "Alaska annual temperatures up about 3 °F over six decades, most in winter",
+   "url": "https://www.nps.gov/sitk/learn/nature/climatechange.htm"
+  },
+  {
+   "field": "place.risks.smoke.note",
+   "claim": "July 2013 smoke from Canadian forest fires over Sitka",
+   "url": "https://www.kcaw.org/2013/07/15/smokey-haze-colors-sitkas-days/"
+  },
+  {
+   "field": "place.risks.smoke.note",
+   "claim": "2023 smoke alert covered the entire panhandle from Skagway to Ketchikan",
+   "url": "https://kfsk.org/2023/07/13/alaska-first-air-quality-alert"
+  },
+  {
+   "field": "place.risks.storm.note",
+   "claim": "Highest gust 75 mph at Sitka’s airport in the early October 2021 gale",
+   "url": "https://kcaw.org/2021/10/02/hello-october-autumn-gale-batters-southeast-alaska-with-high-winds-heavy-rains"
+  },
+  {
+   "field": "place.risks.storm.note",
+   "claim": "Gusts peaked at 67 mph in Sitka; trees toppled, January 2024",
+   "url": "https://kcaw.org/2024/01/29/high-winds-topple-trees-block-traffic"
+  },
+  {
+   "field": "place.risks.landslide.note",
+   "claim": "Around 60 landslides on 18 Aug 2015; South Kramer Avenue home demolished, three killed; started on Harbor Mountain",
+   "url": "https://www.usgs.gov/programs/landslide-hazards/science/sitka-ak"
+  },
+  {
+   "field": "place.risks.landslide.note",
+   "claim": "Landslide dashboard went live in summer 2022, uses NWS rain forecasts",
+   "url": "https://www.rand.org/pubs/articles/2023/an-early-warning-system-for-landslides-protects-sitka.html"
+  },
+  {
+   "field": "place.risks.coastal.note",
+   "claim": "Sitka evacuated after the 23 Jan 2018 M7.9 quake; 0.4 ft wave observed",
+   "url": "https://www.kcaw.org/2018/01/23/no-tsunami-warnings-wake-sitkans/"
+  },
+  {
+   "field": "place.risks.coastal.note",
+   "claim": "Map shows maximum inundation of 3–6 ft over low-lying downtown, some areas 15 ft",
+   "url": "https://www.claimsjournal.com/news/west/2013/11/25/240452.htm"
+  },
+  {
+   "field": "place.risks.coastal.note",
+   "claim": "Sitka 9451600 relative sea level trend −2.46 mm/yr, 1924–2024",
+   "url": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf"
+  },
+  {
+   "field": "place.nearbyContrasts",
+   "claim": "Juneau and Fairbanks figures from the atlas datasheets; distances and bearings computed from atlas coordinates",
+   "url": "https://daymet.ornl.gov/single-pixel/"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Sitka 2020 population 8,458; largest city by area in the US; Japonski Island holds airport, UAS campus, Mt. Edgecumbe High School; Edgecumbe Hospital on Japonski",
+   "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Port Alexander 2020 population 78; 1920s important fishing port with hundreds of trolling boats; coordinates 56.24 N 134.657 W",
+   "url": "https://en.wikipedia.org/wiki/Port_Alexander,_Alaska"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Pelican 2020 population 98; founded 1938 by fish buyer; boat or seaplane only; Lisianski Inlet, Chichagof Island",
+   "url": "https://en.wikipedia.org/wiki/Pelican,_Alaska"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Baranof Warm Springs on east side of Baranof Island in City and Borough of Sitka; about 15 seasonal homes; caretakers in winter",
+   "url": "https://en.wikipedia.org/wiki/Baranof_Warm_Springs,_Alaska"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "18 totem poles from Tlingit and Haida areas along the coastal trail; park preserves 1804 battle site",
+   "url": "https://www.nps.gov/sitk/index.htm"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Bishop’s House completed 1842; restored to 1853 appearance; few surviving examples of Russian colonial architecture",
+   "url": "https://www.nps.gov/sitk/learn/historyculture/russian-bishops-house.htm"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Salmon run in the Indian River from mid-July until late September; thousands of pink salmon spawn",
+   "url": "https://www.nps.gov/sitk/learn/nature/climatechange.htm"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Mt. Edgecumbe Trail about 6.8 mi (11 km), CCC in the 1930s, muskeg, red volcanic ash, bears may be present",
+   "url": "https://en.wikipedia.org/wiki/Mount_Edgecumbe_(Alaska)"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Cathedral built 1844–1848, burned January 1966, rebuilt from 1961 HABS drawings; most treasures retrieved",
+   "url": "https://en.wikipedia.org/wiki/St._Michael%27s_Cathedral_(Sitka,_Alaska)"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Palisade atop Castle Hill (Noow Tlein) surrounded the Governor’s Residence; transfer ceremony at the governor’s house on a high hill",
+   "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Alaska Day Festival week-long, re-enactment; first recorded 1949",
+   "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "St. Lazaria: seabird refuge 1909, Alaska Maritime NWR, storm-petrels and tufted puffins, limited and difficult access; coordinates 56.987 N 135.705 W",
+   "url": "https://en.wikipedia.org/wiki/Saint_Lazaria_Island"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "Only accessible by boat or plane; ferries and barges bring vehicles; delays in fall and winter frequent; Edgecumbe Hospital (SEARHC) regional referral center",
+   "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "2020: 4,139 housing units, 17.3% vacant; 39.7% renter-occupied",
+   "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "Alaska Airlines to Juneau and Ketchikan, year-round service",
+   "url": "https://en.wikipedia.org/wiki/Sitka_Rocky_Gutierrez_Airport"
+  },
+  {
+   "field": "experience.feel",
+   "claim": "235.1 days with ≥0.01 in precipitation, 1991–2020",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00025333&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-PRCP-AVGNDS-GE001HI,ANN-PRCP-AVGNDS-GE010HI,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL&includeStationName=true&includeStationLocation=1"
+  },
+  {
+   "field": "experience.seasons",
+   "claim": "Airport June normal 2.92 in, the driest month; Sep 11.69 in, Oct 11.78 in",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00025333&format=csv&dataTypes=MLY-PRCP-NORMAL,MLY-TMAX-NORMAL,MLY-TMIN-NORMAL&includeStationName=true"
+  },
+  {
+   "field": "experience.texture",
+   "claim": "Delays in fall and winter due to Sitka’s weather are frequent",
+   "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska"
+  },
+  {
+   "field": "profile.deepSections[0]",
+   "claim": "USGS instruments include a rain gage near the Kramer Ave. slide initiation zone on Harbor Mountain",
+   "url": "https://www.usgs.gov/programs/landslide-hazards/science/sitka-ak"
+  },
+  {
+   "field": "profile.deepSections[1]",
+   "claim": "Return interval about 35 years; most intense hour 20.9 mm; saturated slopes in a wetter-than-normal month",
+   "url": "https://www.ncei.noaa.gov/pub/data/uscrn/publications/events/USCRN%20Heavy%20Precipitation%20Story%20-%20Sept%202015.pdf"
+  },
+  {
+   "field": "profile.deepSections[1]",
+   "claim": "Dashboard: three days of forecast rain, colour-coded risk; thresholds 0.84 and 1.3 inches in three hours; no notifications; Sitka Tribe traditional knowledge",
+   "url": "https://www.npr.org/2022/09/23/1124807416/predicting-landslides-after-disaster-alaska-town-turns-to-science"
+  },
+  {
+   "field": "profile.deepSections[2]",
+   "claim": "Sitka segment of the Fairweather–Queen Charlotte fault ruptured in 1927 (Ms7.1) and 1972 (Ms7.6)",
+   "url": "https://ui.adsabs.harvard.edu/abs/2012AGUFMNH33A1646S/abstract"
+  },
+  {
+   "field": "profile.deepSections[2]",
+   "claim": "Edgecumbe 16 km east of Queen Charlotte Fault; dormant ~800 years; 2022 swarm; uplift since August 2018 totalling 27 cm, 17 km area, magma at 5 km",
+   "url": "https://en.wikipedia.org/wiki/Mount_Edgecumbe_(Alaska)"
+  },
+  {
+   "field": "profile.deepSections[2]",
+   "claim": "DGGS 2013 modelled 1964, Tohoku 2011, Haida Gwaii 2012 and Queen Charlotte–Fairweather thrust scenarios for Sitka",
+   "url": "https://dggs.alaska.gov/pubs/id/26671"
+  },
+  {
+   "field": "profile.deepSections[2]",
+   "claim": "Residents crowded the high school by 2 a.m.; went to high ground",
+   "url": "https://kcaw.org/2018/01/26/successes-snafus-sitkas-tsunami-warning"
+  },
+  {
+   "field": "profile.climateChange",
+   "claim": "Sitka expected to become warmer and drier; ~500,000 acres of dead yellow cedar; earlier salmon migration; less snow",
+   "url": "https://www.nps.gov/sitk/learn/nature/climatechange.htm"
+  },
+  {
+   "field": "profile.climateChange",
+   "claim": "Reduced snowpack, earlier spring runoff, increased winter flow and flooding, decreased summer flow",
+   "url": "https://www.usgs.gov/news/climate-projections-southeast-alaska"
+  },
+  {
+   "field": "history.history[0]",
+   "claim": "Sheet’ká contraction of Shee At’iká, ‘People on the Edge of Shee’; Old Sitka 1799; destroyed June 1802",
+   "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska"
+  },
+  {
+   "field": "history.history[0]",
+   "claim": "K’alyáan, Shís’gi Noow at the Indian River mouth; landfall 1 October 1804; gunpowder exploded in canoe; Survival March; Noow Tlein renamed New Archangel",
+   "url": "https://www.nps.gov/sitk/learn/historyculture/battle1804.htm"
+  },
+  {
+   "field": "history.history[0]",
+   "claim": "Tlingit culture can trace heritage in Sitka back over 10,000 years",
+   "url": "https://www.nps.gov/sitk/index.htm"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "Informal capital of Russian America in 1808; capital of Department/District of Alaska until 1906; first seaplane base 1937; pulp mill 1959–1993, ~450 at peak, first Japanese investment after WWII",
+   "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "Ahllund account: eagle flag entangled on spar; third soldier brought it down; New Archangel established to handle sea-otter skin trade",
+   "url": "https://en.wikipedia.org/wiki/Alaska_Purchase"
+  },
+  {
+   "field": "history.history[2]",
+   "claim": "Kiks.ádi returned in 1822 after 18 years and rebuilt just outside Russian fortifications",
+   "url": "https://www.nps.gov/sitk/learn/historyculture/battle1804.htm"
+  },
+  {
+   "field": "history.history[2]",
+   "claim": "1880: 916 residents, 540 Tlingit; ANB founded 1912; 2020: 14.8% American Indian and Alaska Native; 6th largest port by seafood value; cruise visitors doubled 2022–2023; May 2025 referendum 73% rejected limits",
+   "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska"
+  },
+  {
+   "field": "history.deep[0]",
+   "claim": "Designed by Fr. Innocent Veniaminov; foundation 1844, completed 20 Nov 1848; fire 2 Jan 1966; royal doors and chandelier retrieved; bells, clock, library lost; reconsecrated 1978",
+   "url": "https://en.wikipedia.org/wiki/St._Michael%27s_Cathedral_(Sitka,_Alaska)"
+  },
+  {
+   "field": "history.deep[1]",
+   "claim": "Bishop’s House completed 1842; diocese California to Kamchatka; closed 1969; NPS 1973; 16-year restoration to 1853 appearance",
+   "url": "https://www.nps.gov/sitk/learn/historyculture/russian-bishops-house.htm"
+  },
+  {
+   "field": "history.deep[1]",
+   "claim": "Sitka Lutheran Church building 1840, first Protestant church on the Pacific coast",
+   "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska"
+  },
+  {
+   "field": "history.deep[2]",
+   "claim": "L’úx, ‘to flash’ or ‘blinking’; first ascent July 1805 by Lisianski; 1 April 1974 prank, 70 tires, 50-foot letters, FAA and police notified, Coast Guard forgotten",
+   "url": "https://en.wikipedia.org/wiki/Mount_Edgecumbe_(Alaska)"
+  },
+  {
+   "field": "history.deep[3]",
+   "claim": "Shore boat ~1,000 passengers a day until O’Connell Bridge built 1972; first vehicular cable-stayed bridge in the US",
+   "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska"
+  },
+  {
+   "field": "hero",
+   "claim": "CC0; description ‘Gavan Hill, Sitka, Alaska’; taken 15 May 2013",
+   "url": "https://commons.wikimedia.org/wiki/File:Gavan_Hill,_Sitka,_Alaska_May_2013.jpg"
+  }
+ ]
 }

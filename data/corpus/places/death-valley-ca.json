@@ -10,23 +10,21 @@
   "name": "Death Valley (Furnace Creek)",
   "lat": 36.46,
   "lon": -116.8653,
-  "elevationM": -59,
-  "reliefContext": "Sub-sea-level pull-apart basin between the Panamint Range (3,300 m west) and Amargosa Range (2,000 m east); basin floor is the hottest point in the Western Hemisphere.",
-  "biome": "Hyperarid desert scrub / salt pan",
+  "elevationM": -69,
+  "reliefContext": "Furnace Creek lies at an elevation of 69 m below sea level on the east side of Death Valley, a graben between the Panamint Range to the west and the Amargosa Range to the east. Telescope Peak, the Panamint Range’s summit, rises to an elevation of 3,368 m about 38 km south-southwest, and Badwater Basin, the lowest point in North America at an elevation of 86 m below sea level, lies about 24 km south.",
+  "biome": "Mojave Desert scrub: creosote bush, desert holly and mesquite on the lower ground, bare salt pan on the valley floor, and spring-fed wetland where water surfaces.",
   "koppen": "BWh",
   "archetypes": [
-   "high-desert-escape",
-   "desert-oasis",
-   "canyon-sheltered"
+   "desert-oasis"
   ],
   "drivers": [
    "rain-shadow",
    "elevation-lapse-rate",
-   "continentality"
+   "chinook-foehn"
   ],
-  "summaryShort": "The hottest reliably-measured place on Earth — 56.7°C on record — where rain-shadow geometry meets a sub-sea-level heat sink.",
-  "summaryImmersive": "Death Valley concentrates heat the way a parabolic dish concentrates light. Pacific storms lose their moisture climbing four successive ranges before reaching here, so annual precipitation averages 50 mm — less than most city parks receive in a thunderstorm. The basin floor sits 86 m below sea level, with Telescope Peak rising past 3,300 m to the west and the Amargosa Range topping 2,000 m to the east. When the sun heats dense air in that bowl, it cannot escape by lifting; it just heats more. The official world high temperature record, 56.7°C, was set at Furnace Creek on July 10, 1913. Modern summers routinely exceed 50°C for multi-day stretches. Winters, by contrast, are superb — mild days, cool nights, brilliant dark skies, and the occasional wildflower superbloom after rare rain events.",
-  "whyDistinct": "Four-range rain shadow from the Pacific + sub-sea-level basin geometry + radiative heating of dry air + subsidence under a summer thermal low. These all reinforce each other.",
+  "summaryShort": "A spring-fed oasis at an elevation of 69 m below sea level in Death Valley, where winters are mild and bright and July afternoons average about 47 °C.",
+  "summaryImmersive": "At sunrise the light reaches the top of the Panamint Mountains first and slides down toward a valley floor that lies below sea level. Furnace Creek sits in the middle of this, a cluster of park offices, two hotels, a golf course and the Timbisha Shoshone village, watered by springs that rise in the Amargosa Range. Four mountain ranges lie between it and the Pacific, so the grid record gives only about 54 mm of rain a year, and the deep, walled basin holds and recirculates heated air. Winter is the reward: afternoons near 20 °C, nights near 5 °C and skies dark enough for a Gold Tier dark-sky rating. Summer is the price, with July afternoons averaging about 47 °C and nights that stay above 30 °C, and the rare storm can close every road in the park.",
+  "whyDistinct": "Moist Pacific air loses its water climbing four ranges, the Sierra Nevada and Panamint among them, before it reaches Death Valley, leaving a deep rain shadow. The valley is a long, narrow graben walled by steep mountains: clear, dry air and bare ground let the sun heat the surface, heated air is trapped and recycled down to the floor, and sinking air is compressed further at an elevation below sea level. Warm downslope winds and air already heated over the deserts to the south add to it. Those reinforcing factors, not latitude alone, set Furnace Creek apart from Lone Pine across the ranges.",
   "climate": {
    "tempHighC": [
     19,
@@ -100,89 +98,107 @@
    ],
    "annualPrecipMm": 63,
    "frostFreeDays": 340,
-   "hardinessZone": "10a",
+   "hardinessZone": "9b",
    "diurnalSummerC": 16,
    "diurnalWinterC": 15
   },
   "soil": {
-   "texture": "Gravelly alluvium, salt pan, blown sand",
+   "texture": "Salt pan of sodium chloride with calcite, gypsum and borax on the basin floor; sandy and gravelly alluvial fans along the mountain fronts",
    "drainage": "excessive",
    "phRange": [
     7.8,
     9.5
    ],
    "waterHolding": "low",
-   "notes": "Saline playa soils in the basin; alluvial fans provide limited agricultural potential only where spring water reaches."
+   "notes": "No published soil pH for Furnace Creek was found, so the 7.8–9.5 range is an editor’s estimate for saline desert soils. The Park Service describes the Badwater salt flats as mostly table salt with calcite, gypsum and borax, and the hot, dry climate makes it hard for soil to form at all, leaving the surrounding ranges nearly bare of soil."
   },
   "growability": {
    "score": 22,
+   "hardinessZone": "9b",
    "growsWell": [
-    "Date palms (at irrigation oases)",
-    "Pomegranate",
-    "Fig",
-    "Extreme-heat cacti"
+    "Date palms with irrigation",
+    "Alfalfa with irrigation",
+    "Honey mesquite",
+    "Creosote bush",
+    "Desert holly"
    ],
    "tricky": [
-    "Virtually any mesic crop"
+    "Fruit trees that need winter chill",
+    "Cool-season vegetables outside winter",
+    "Anything without irrigation",
+    "Shallow-rooted lawns and shrubs in summer"
    ],
-   "homeGarden": "Only sustainable with substantial irrigation and shade structure; historic Furnace Creek date grove is the notable exception."
+   "orchard": "The valley’s orchard tradition is the date grove at Furnace Creek Ranch, planted around 1921–1922 under the borax company, and every tree depends on water piped from the springs, since the grid record gives only about 54 mm of rain a year.",
+   "homeGarden": "A garden here is an irrigation project: about 162 days a year pass 35 °C in the grid record and the longest dry spell averages about 150 days. Winter, with only about six frost nights, is the growing season; the Furnace Creek oasis itself has shrunk since its springs were diverted to supply the village."
   },
   "risks": {
    "wildfire": {
-    "level": "very-low",
+    "level": "low",
     "trend": "stable",
-    "note": "Virtually nothing to burn."
+    "note": "The salt pan carries no vegetation and the valley floor and lower slopes only sparse creosote bush and desert holly; pinyon–juniper woodland grows only high in the surrounding ranges."
    },
    "flood": {
-    "level": "moderate",
+    "level": "high",
     "trend": "worsening",
-    "note": "Rare but violent flash floods (Aug 2022, Aug 2023, Aug 2024)."
+    "note": "Flash floods in October 2015 closed Scotty’s Castle, still shut in December 2026; 55.9 mm fell at Furnace Creek on 20 August 2023, its wettest day on record, and flooding on 1 December 2026 closed most secondary roads."
    },
    "drought": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid record averages about 54 mm a year with a longest dry spell near 150 days; no rain was recorded in 1929, 1953 or 1989, and only 16 mm fell over 40 months in 1931–1934."
    },
    "extremeHeat": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "July afternoons average 47 °C; summer 2024 was the park’s hottest on record, with a 24-hour mean of 40.3 °C, and two visitors died that summer with heat a contributing factor."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "improving",
+    "note": "Frost comes on about six nights a year in the grid record and the coldest night of an average year is about −2.7 °C; the station’s record low is about −9 °C, from January 1913."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The Park Service says ozone reaches levels unhealthy for sensitive groups a few times a year, haze from distant cities is worst in late spring and summer, and dust storms come with cold fronts."
    },
    "storm": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Late-summer thunderstorms and tropical remnants such as Hurricane Hilary in August 2023 bring the flash floods; spring winds raise sudden dust storms ahead of cold fronts, according to the Park Service."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "Floods move rock and mud off the steep ranges onto the alluvial fans; Hurricane Hilary’s flood left mud and debris up to about 3 m deep and undercut park roads."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The valley floor lies below sea level but is an enclosed basin, cut off from the Pacific by four mountain ranges, so sea-level rise and storm surge do not reach it."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 50,
-    "summerHighDeltaC": 8,
-    "note": "vs Panamint Mountains (Telescope Peak 3,366 m) which can be 15°C cooler."
+    "radiusKm": 110,
+    "summerHighDeltaC": 10,
+    "note": "Compared with Lone Pine, about 108 km west at an elevation of 1,130 m across the ranges to the west, summer afternoons in the atlas record are about 10 °C warmer here."
    }
   ],
   "nearbyContrasts": [
    {
-    "label": "Telescope Peak (3,366 m)",
-    "note": "The most extreme juxtaposition in the Lower 48: ocean-cold peaks visible from the hottest floor on Earth."
+    "label": "Telescope Peak",
+    "note": "The Panamint Range summit, about 38 km south-southwest, rises to an elevation of 3,368 m; the Park Service gives a cooling of 2–3 °C for every 300 m climbed, and the high peaks are usually snow-covered in winter and spring."
    },
    {
-    "placeId": "bishop-ca",
-    "label": "Bishop, CA",
-    "note": "Also rain-shadow, also hot — but 1,250 m higher, 10°C cooler in summer."
+    "placeId": "lone-pine-ca",
+    "label": "Lone Pine, CA",
+    "note": "About 108 km west in the Owens Valley at an elevation of 1,130 m: the atlas record gives July afternoons near 37 °C and about 186 mm of precipitation a year, against about 47 °C and 54 mm at Furnace Creek."
+   },
+   {
+    "placeId": "mount-charleston-nv",
+    "label": "Mount Charleston, NV",
+    "note": "About 115 km east at an elevation of 2,300 m: July afternoons near 26 °C, about 517 mm of precipitation and snow on the ground on about 76 days in the atlas record."
    }
   ],
   "scores": {
@@ -196,121 +212,745 @@
   "liveSignals": {
    "costPressure": 42,
    "accessFriction": 72,
-   "note": "Furnace Creek and park staff housing are scarce; summer heat closes roads, specialty care is hours away in Bishop or Las Vegas, and flash-flood closures are the lived-friction story behind the winter comfort peak.",
+   "note": "Furnace Creek counted 135 housing units in 2020, of which 100 were occupied and three quarters of those rented, so there is almost no open housing market. Shoshone, about 76 km away, has the last services to the south, and after flooding on 1 December 2026 the Park Service listed most secondary park roads as closed.",
    "sources": [
     {
-     "label": "NPS Death Valley — park conditions and closures",
+     "label": "Wikipedia — Furnace Creek, California (2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Furnace_Creek,_California"
+    },
+    {
+     "label": "NPS Death Valley — Alerts and conditions (road status, updated December 2026)",
      "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
     },
     {
-     "label": "Inyo County — emergency services",
-     "url": "https://www.inyocounty.us/services/emergency-services"
-    },
-    {
-     "label": "NWS Las Vegas — Death Valley heat safety",
-     "url": "https://www.weather.gov/vef/"
+     "label": "Wikipedia — Shoshone, California (last services before Furnace Creek)",
+     "url": "https://en.wikipedia.org/wiki/Shoshone,_California"
     }
    ]
   },
   "relocationFit": [
-   "extreme-climate researchers",
-   "park staff"
+   "park and resort staff",
+   "winter-only residents",
+   "desert researchers"
   ],
   "travelFit": [
-   "Oct–Mar superb weather",
-   "dark-sky observers",
-   "wildflower superblooms",
-   "landscape photographers"
+   "November–March hiking",
+   "dark-sky stargazing",
+   "salt flats and dunes",
+   "landscape photography",
+   "desert history"
   ],
-  "whoWouldLove": "Anyone drawn to superlatives — the hottest, driest, lowest, quietest, starriest reliably-accessible place in the Lower 48.",
-  "whoMightNot": "Summer travelers; heat-sensitive; anyone requiring any green.",
-  "confidence": "high"
+  "whoWouldLove": "People who want bright, mild winter days, bare geology, salt flats and dunes, very dark night skies, and the history of borax, mining camps and the Timbisha Shoshone.",
+  "whoMightNot": "Anyone who cannot avoid summer heat, needs a hospital, shops or housing close by, wants green landscapes, or would be stranded by roads that close after rare storms.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Furnace Creek",
+    "role": "hub",
+    "population": "136 (2020)",
+    "note": "Founded as Greenland Ranch by the Harmony Borax Works in 1883 and renamed in 1933; park headquarters, the visitor center and the Oasis at Death Valley hotels are here."
+   },
+   {
+    "name": "Death Valley Indian Community",
+    "role": "tribal",
+    "note": "The Timbisha Shoshone reservation at Furnace Creek, begun on the 1938 Indian Village, a tract of about 16 ha; about 50 of the tribe’s roughly 300 members usually live here."
+   },
+   {
+    "name": "Stovepipe Wells",
+    "role": "resort",
+    "note": "About 30 km west-northwest, at an elevation just above sea level on CA-190; a concession-run resort near the Mesquite Flat Sand Dunes, where the valley’s first documented tourist camp stood in the 1920s."
+   },
+   {
+    "name": "Beatty, Nevada",
+    "role": "town",
+    "population": "880 (2020)",
+    "note": "About 51 km north on the Amargosa River, founded in 1905 as a railroad town for the Bullfrog mining district; State Route 374 links it to the park."
+   },
+   {
+    "name": "Shoshone",
+    "role": "village",
+    "population": "22 (2020)",
+    "note": "About 76 km southeast, founded in 1910; a southern gateway with a post office, gas station and the last services before Furnace Creek."
+   },
+   {
+    "name": "Panamint Springs",
+    "role": "resort",
+    "note": "About 56 km west-southwest in Panamint Valley at an elevation of 587 m: a private resort with a motel, campsites, restaurant and gas station."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk onto the Badwater Basin salt flat",
+    "kind": "nature",
+    "season": "winter",
+    "note": "A boardwalk and a walk of 2.4–3.2 km round trip reach the salt polygons at the lowest point in North America, 27 km by road south of Furnace Creek; the Park Service warns not to attempt it in heat."
+   },
+   {
+    "label": "Sunrise at Zabriskie Point",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "Badlands of the Furnace Creek Formation, named for a Pacific Coast Borax manager, about 6.5 km southeast of Furnace Creek on CA-190; the Park Service suggests sunrise, when light moves down the Panamint Mountains."
+   },
+   {
+    "label": "Harmony Borax Works interpretive loop",
+    "kind": "historic",
+    "season": "winter",
+    "note": "A short paved loop at the 1880s refinery, with panels on borax processing and the twenty-mule teams; the Park Service also recommends it for night skies."
+   },
+   {
+    "label": "Climb the high dune at Mesquite Flat",
+    "kind": "nature",
+    "season": "winter",
+    "note": "At Stovepipe Wells, 39 km by road west of Furnace Creek; no formal trail, about 1.6 km each way to the summit of the high dune."
+   },
+   {
+    "label": "Hike Golden Canyon",
+    "kind": "trail",
+    "season": "winter",
+    "note": "Trailhead on Badwater Road about 3.2 km by road south of CA-190, in the badlands west of Zabriskie Point; the Park Service rates November to March as the hiking season."
+   },
+   {
+    "label": "Stargaze in a Gold Tier dark-sky park",
+    "kind": "stargazing",
+    "season": "year-round",
+    "note": "Death Valley is an International Dark Sky Park with a Gold Tier rating; rangers suggest Harmony Borax Works, Mesquite Flat Sand Dunes and Badwater Basin."
+   },
+   {
+    "label": "Watch pupfish spawn at Salt Creek",
+    "kind": "wildlife",
+    "season": "spring",
+    "note": "A boardwalk about 20 km by road west of Furnace Creek; Salt Creek pupfish, relics of wetter Pleistocene times, spawn from February to April."
+   }
+  ]
  },
  "experience": {
-  "feel": "Death Valley feels like a furnace with a view. Four mountain ranges wring out every Pacific storm, and the sub-sea-level basin traps and re-heats the dry air, making this the hottest reliably-measured place on Earth — yet its winters are some of the finest desert weather anywhere.",
+  "feel": "Dry and bright. Winter afternoons near 20 °C feel easy, but by July the air reaches about 47 °C in the afternoon, the ground is hotter still, and nights stay above 30 °C.",
   "seasons": {
-   "winter": "Superb — mild, calm afternoons near 19°C, cool nights, brilliant dark skies, and the rare chance of a wildflower superbloom after a wet storm. This is the season the valley is built for.",
-   "spring": "Warming fast — afternoons climbing through the 20s into the 30s, wildflowers fading as the heat builds, and the last comfortable window before summer slams shut.",
-   "summer": "Apocalyptic by design — afternoons near 47°C and pushing past 50°C in heat waves, nights that barely cool, and a basin floor that turns genuinely dangerous at midday. Travel becomes a dawn-and-dusk affair.",
-   "autumn": "The furnace relents — afternoons easing back through the 30s into the 20s, nights cooling, and the dark-sky season returning as the crowds thin."
+   "winter": "Afternoons near 20 °C and nights near 5 °C, with frost on only a few nights; this is the hiking season, and February brings the year’s best chance of rain.",
+   "spring": "Warming fast: April afternoons average about 32 °C and May about 38 °C. Wind is common, and dust storms can blow up suddenly ahead of cold fronts.",
+   "summer": "Afternoons near 45 °C, reaching 47 °C in July, and nights near 29 °C. The Park Service advises staying within a 10-minute walk of an air-conditioned vehicle.",
+   "autumn": "Relief comes slowly: October afternoons still average about 33 °C and November about 24 °C, as the valley moves back into its visiting season."
   },
-  "travelerFit": "Visitors come for the dunes, salt flats, and badlands, the dark-sky parks, and the sheer superlative of the lowest, hottest, driest ground in North America.",
-  "residentFit": "Full-time living is for a tiny, hardy service community; the valley rewards visitors far more than residents, and summer is a genuine hazard.",
-  "texture": "An extreme-environment place: the main things to weigh are life-threatening summer heat, near-total aridity, flash flooding in rare storms, and deep remoteness."
+  "travelerFit": "Visitors come between autumn and spring for Badwater Basin, the Mesquite Flat dunes, Zabriskie Point and the Gold Tier dark skies; summer visitors come for the heat itself, staying on paved roads close to their cars.",
+  "residentFit": "Full-time life here suits park, resort and tribal community members who accept summer heat, the last services to the south at Shoshone, about 76 km away, and a 2020 census count of only 135 homes.",
+  "texture": "The heat that defines the place is also its hazard: two visitors died with heat a contributing factor in summer 2024, a single storm can wash out roads for months, and help is far away."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Death Valley 1913 world heat record",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Validation status: reviewed exception, awaiting station mapping; moderate confidence.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — 1991–2020 monthly normals, Death Valley (USC00042319)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "note": "July mean maximum about 47.4 °C; annual precipitation about 56 mm.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00042319&format=json&dataTypes=MLY-TMAX-NORMAL,MLY-PRCP-NORMAL"
    },
    {
-    "label": "NPS Death Valley — climate overview",
-    "kind": "academic"
+    "label": "NOAA NCEI — 1991–2020 annual and seasonal normals, Death Valley (USC00042319)",
+    "kind": "noaa",
+    "note": "June–August mean maximum about 46.0 °C; December–February about 20.4 °C.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00042319&format=json&dataTypes=ANN-TMAX-NORMAL,ANN-PRCP-NORMAL,JJA-TMAX-NORMAL,DJF-TMAX-NORMAL,ANN-TMIN-NORMAL"
    },
    {
-    "label": "PRISM precipitation normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
+    "kind": "usda",
+    "note": "Death Valley floor shaded zone 9b (−3.9 to −1.1 °C average annual extreme minimum).",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+   },
+   {
+    "label": "NPS Death Valley — Weather",
+    "kind": "other",
+    "note": "Rain shadow of four ranges; trapped, recycled and compressed air; record and drought facts.",
+    "url": "https://www.nps.gov/deva/planyourvisit/weather.htm"
+   },
+   {
+    "label": "NPS Death Valley — Hurricane Hilary in Death Valley National Park",
+    "kind": "other",
+    "note": "About 55.9 mm on 20 August 2023, the wettest day on record at Furnace Creek; the 2022 record was 43 mm.",
+    "url": "https://www.nps.gov/deva/learn/nature/hilary.htm"
+   },
+   {
+    "label": "NPS Death Valley — Hottest Summer in Death Valley History (2024)",
+    "kind": "other",
+    "url": "https://www.nps.gov/deva/learn/news/2024-hottest-dv-summer.htm"
+   },
+   {
+    "label": "NPS Death Valley — Record Heat at Death Valley (August 2020)",
+    "kind": "other",
+    "url": "https://www.nps.gov/deva/learn/news/record-heat-at-death-valley.htm"
+   },
+   {
+    "label": "NPS Death Valley — Alerts and conditions (December 2026)",
+    "kind": "other",
+    "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
+   },
+   {
+    "label": "NPS Death Valley — Air quality",
+    "kind": "other",
+    "url": "https://www.nps.gov/deva/learn/nature/airquality.htm"
+   },
+   {
+    "label": "NPS Death Valley — Summer guide",
+    "kind": "other",
+    "url": "https://www.nps.gov/deva/planyourvisit/summer.htm"
+   },
+   {
+    "label": "NPS Death Valley — Hiking",
+    "kind": "other",
+    "url": "https://www.nps.gov/deva/planyourvisit/hiking.htm"
+   },
+   {
+    "label": "NPS — Badwater Basin",
+    "kind": "other",
+    "url": "https://www.nps.gov/places/badwater-basin.htm"
+   },
+   {
+    "label": "EPA — What Climate Change Means for California (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+   },
+   {
+    "label": "Wikipedia — Highest temperature recorded on Earth",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth"
+   },
+   {
+    "label": "Wikipedia — Death Valley",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Death_Valley"
+   },
+   {
+    "label": "Wikipedia — Death Valley National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Death_Valley_National_Park"
+   },
+   {
+    "label": "Wikipedia — Furnace Creek, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Furnace_Creek,_California"
+   },
+   {
+    "label": "Wikipedia — Timbisha",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Timbisha"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025; the grid cell sits at an elevation of about 33 m below sea level, about 36 m higher than the town’s published elevation, and the record is a reviewed exception still awaiting station mapping (moderate confidence). The Death Valley station’s 1991–2020 normals agree closely (July mean maximum 47.4 °C against 47.0 °C on the grid). Record temperatures are station observations; the hardiness zone is read from the USDA map; soil pH, risk levels and archetypes are editorial.",
   "climateChange": {
-   "outlook2050": "Summer extremes pushing toward 50°C as a norm; any biologically-active surface water increasingly scarce.",
-   "outlook2100": "Potential for 54°C+ heat events becoming multi-year; the world-record 56.7°C may be broken.",
+   "outlook2050": "EPA reports that southern California warmed about 1.7 °C in the last century and that heat waves are becoming more common; the Park Service says no one quite knows what the future holds for Death Valley, though precipitation patterns may change. Expect hotter summers, with uncertain rain.",
+   "outlook2100": "No downscaled projection is held for this place. EPA says a warmer, drier climate would generally expand the Mojave and neighbouring deserts; for Furnace Creek that most likely means longer and more frequent dangerous heat, while the timing and size of rare storms stay hard to predict.",
    "keyShifts": [
     {
-     "variable": "Days above 49°C",
-     "direction": "up"
+     "variable": "Summer heat",
+     "direction": "up",
+     "note": "Summer 2024 set the park’s record 24-hour mean of 40.3 °C, beating 2018 and 2021; summer highs in the grid record are about 0.3 °C above 1991–2020."
     },
     {
-     "variable": "Cool-season rainfall",
-     "direction": "mixed"
+     "variable": "Record daily rainfall",
+     "direction": "mixed",
+     "note": "Furnace Creek set wettest-day records in 2022 (43 mm) and 2023 (55.9 mm), but annual rain in the grid record is near its 1991–2020 mean."
     },
     {
-     "variable": "Flash-flood intensity",
-     "direction": "up"
+     "variable": "Warm nights",
+     "direction": "up",
+     "note": "Summer 2024 lows averaged about 33.3 °C, and nine days that summer never fell below about 37.8 °C (NPS)."
+    },
+    {
+     "variable": "Winter nights",
+     "direction": "up",
+     "note": "January lows in the grid record are about 0.4 °C above their 1991–2020 mean."
     }
    ],
-   "resilienceNote": "The desert itself is resilient; human habitation depends entirely on reliable cool-season tourism and imported everything."
+   "resilienceNote": "Nothing in the terrain shelters Furnace Creek from warming: the basin that builds the heat will keep doing so. Its people, roads and water all depend on a few springs and long supply lines, so floods and extreme heat test them more than the desert itself."
   },
   "deepSections": [
    {
-    "id": "death-valley-heat-bowl",
-    "title": "The heat bowl mechanism",
+    "id": "death-valley-heat-engine",
+    "title": "How a basin below sea level builds its heat",
     "paragraphs": [
-     "Death Valley is not merely low and sunny. It is a deep, dry basin behind multiple rain-shadow barriers, so air descending into the floor is already moisture-starved and efficient at heating. Once dense hot air collects, vertical mixing is limited by the surrounding walls and the summer thermal low.",
-     "That is why the place produces extreme heat with such consistency. The record is famous, but the more important climate fact is persistence: long sequences of dangerous afternoons and warm nights define the season."
+     "Death Valley’s dryness starts far to the west. Air moving inland from the Pacific has to rise over four major ranges, the Sierra Nevada and the Panamint Range among them, and at each one it cools and drops its moisture as rain or snow on the western slopes. By the time it reaches Furnace Creek little is left: the grid record gives about 54 mm a year, and the Death Valley station’s 1991–2020 normal is about 56 mm.",
+     "The heat comes from the valley’s shape. It is a long, narrow basin that reaches an elevation of 86 m below sea level, walled by steep ranges. Clear air and bare ground let sunlight heat the surface; heated air rises but is trapped by the valley walls, cooled a little, and recycled back to the floor, where it is compressed and warmed again. Air already heated over the deserts to the south and warm downslope winds add to it, so July afternoons average about 47 °C and nights stay near 31 °C.",
+     "Winter turns the same geometry into an asset. With the sun low and the air dry, December–February afternoons average about 20 °C and nights about 5 °C, and frost comes on only about six nights a year in the grid record. That gap between a benign winter and a lethal summer is the central fact of living or travelling here."
     ]
    },
    {
-    "id": "death-valley-water-pulse",
-    "title": "Rare water, superblooms, and destructive floods",
+    "id": "death-valley-floods",
+    "title": "Rare rain, record floods",
     "paragraphs": [
-     "The basin can appear static until rare rain arrives. A single atmospheric-river remnant or desert thunderstorm can erase roads, move gravel fans, and refill playas that were dust weeks earlier.",
-     "Those same pulses can produce wildflower superblooms when timing and antecedent moisture line up. In Death Valley, water is both spectacle and hazard because the landscape is built to receive it rarely and violently."
+     "Rain is scarce here but rarely gentle. In October 2015 a storm described as a thousand-year flood event closed Scotty’s Castle, which was still closed for flood recovery work in December 2026. In August 2022 a widespread storm damaged pavement and left debris on nearly every road, trapping about 1,000 residents and visitors overnight, and 43 mm fell at Furnace Creek in a day.",
+     "A year later the remnants of Hurricane Hilary broke that record: 55.9 mm fell on 20 August 2023, more than the park’s average annual rainfall. Flooding left mud and debris up to about 3 m deep, undercut roads and closed the whole park; many roads reopened only in mid-October. On 1 December 2026 another storm closed most secondary paved roads, including Artist’s Drive, Dantes View and the road to Ubehebe Crater.",
+     "Water also builds the landscape. Flash floods carry rock and mud out of the canyons onto the alluvial fans, and in wet years a shallow lake can return to Badwater Basin, as it did in 2005, when the park also had its greatest wildflower season. After Hilary, heat delayed the bloom until winter and spring, and the park saw patches of flowers rather than a superbloom."
+    ]
+   },
+   {
+    "id": "death-valley-summer-safety",
+    "title": "Summer: measured records and real danger",
+    "paragraphs": [
+     "The World Meteorological Organization still recognises 56.7 °C, read at Furnace Creek (then Greenland Ranch) on 10 July 1913, as the highest air temperature on record, but several meteorologists have questioned its reliability, especially since the Libyan record was decertified in 2012. The National Weather Service reported 54.4 °C at Furnace Creek on 16 August 2020 and again on 9 July 2021; neither reading had been validated by the WMO in the sources consulted.",
+     "Recent summers have been hotter on average. The Park Service reported that summer 2024 had a 24-hour mean of 40.3 °C, its highest on record, with nine straight July days of at least 51.7 °C and a peak of 54 °C on 7 July. Two visitors died that summer with heat as a contributing factor, one after a short walk at Natural Bridge on 1 August, when Furnace Creek recorded about 48 °C.",
+     "The Park Service’s advice is plain: stay on paved roads in summer, stay with a broken-down car, carry extra water, eat salty food, and stay within a 10-minute walk of an air-conditioned vehicle. Low-elevation hiking is not recommended in summer, and the coolest time of day is usually just before sunrise, when temperatures can still be far above 30 °C."
     ]
    }
   ]
  },
  "history": {
-  "why": "Furnace Creek sits below sea level in a pull-apart basin between the Panamint Range to the west and the Amargosa Range to the east. Pacific storms must cross several high ranges before arriving, so rain is a rarity. Dense air in the sub-sea-level trough heats and cannot easily lift away; rock and salt pan reradiate. Summer is a heat engine; winter is mild, bright, and the season humans actually use the valley floor. Four-range rain shadow plus basin geometry, not a single desert cliché, explains why this is among the hottest, driest inhabited points in North America.",
+  "why": "Furnace Creek is a spring-fed oasis on the floor of a graben that drops below sea level between the Panamint and Amargosa ranges. Four mountain ranges strip moisture from Pacific storms before they arrive, so rain is rare, and the deep, walled basin traps and recycles heated air until summer afternoons average about 47 °C. Winter is mild and bright, which is why the Timbisha wintered on the valley floor and why visitors come between autumn and spring. Water from the springs made the ranch, the date grove and the resort possible; the same rare storms that refill the playas also wash out the roads.",
   "history": [
-   "Around Christmas 1849, a hundred or so emigrants bound for the California gold fields came down into this valley by a shortcut that a map — and a lot of optimism — had promised would save them weeks. Instead they found a sink of salt and sand ringed by mountains they could not cross with wagons. They slaughtered their oxen, burned their wagons to dry the meat, and waited while two young men, William Lewis Manly and John Rogers, walked some 400 km to a ranch north of Los Angeles and back to lead them out. As the survivors climbed over the Panamint Range in early 1850, one of them, by tradition, looked back and said: Goodbye, Death Valley. The name stuck, though remarkably only one of their party is known to have died here.",
-   "The Timbisha Shoshone had been living in the valley for a thousand years before that, wintering at the springs on the valley floor, gathering mesquite beans, and moving up to the Panamint Range in summer to harvest pine nuts. They knew where the water was. The miners who came after the forty-niners did not. Silver and gold camps rose and fell, but the strike that lasted was borax, the white mineral crust on the salt flats. From 1883 to 1888 the Harmony Borax Works shipped it out in giant wagons pulled by twenty-mule teams, which hauled more than 30 tonnes per trip across 270 km of desert to the railroad at Mojave. The twenty-mule team became the trademark of the borax company and the symbol of the valley.",
-   "When the borax mines moved elsewhere, the company decided to sell the desert itself. It built the Furnace Creek Inn in 1927, and in 1933 President Hoover proclaimed Death Valley a national monument. On 10 July 1913, a thermometer at Furnace Creek had recorded 56.7°C, still listed as the hottest air temperature ever measured on earth, though some meteorologists doubt it; readings above 54°C in recent summers are not in dispute. In 1994 Death Valley became a national park, the largest in the lower forty-eight, and in 2000 the Timbisha Shoshone finally won back a homeland of their own inside it — the first time a reservation had been created within a national park."
+   "The Timbisha Shoshone have lived in the region for more than a thousand years. Their name for the valley, Tümpisa, means “rock paint”, after the red ochre found south of Furnace Creek. They wintered at springs on the valley floor, gathered mesquite beans and moved up the mountains as plants ripened, harvesting pine nuts on the ridges in November. In December 1849 more than 100 emigrants seeking a shortcut to the gold fields entered the valley near Furnace Creek; after weeks lost they killed oxen, burned wagons near present-day Stovepipe Wells, and walked out. By most accounts only one of them died there, but the name Death Valley stuck, and William Lewis Manly’s book spread it.",
+   "Gold and silver camps rose and fell, but borax lasted. Rosie and Aaron Winters found it near Greenland in 1881, and the Harmony Borax Works ran from about 1883 to 1888, planting alfalfa at Greenland Ranch and shipping borax 266 km to the railroad at Mojave by twenty-mule team. A weather station began at the ranch in 1891. In 1927 Pacific Coast Borax turned ranch crew quarters into the Furnace Creek Inn, and on 11 February 1933 President Herbert Hoover proclaimed Death Valley National Monument. In 1994 the California Desert Protection Act made it a national park, the largest in the contiguous United States.",
+   "Today Furnace Creek is a census-designated place of 136 people (2020), most of them renters, built around park headquarters, two hotels, a golf course and the Death Valley Indian Community. The monument’s creation absorbed the Timbisha homeland without providing one, and the Civilian Conservation Corps built an adobe Indian Village for them near Furnace Creek in 1938. The tribe won federal recognition in the early 1980s, and the Timbisha Shoshone Homeland Act of 2000 returned about 3,000 hectares of ancestral land. About 50 of some 300 members usually live at Furnace Creek."
   ],
   "deepTitle": "Borax and Scotty",
   "deep": [
-   "The twenty-mule teams were actually eighteen mules and two horses, hitched to two enormous wagons and a water tank. The trip took about ten days each way, with summer temperatures on the valley floor that made work impossible during the hottest months. Despite the danger, the company liked to boast that no wagon was ever lost. The image of the twenty-mule team was later used to sell borax soap for nearly a century, and a radio and television show, Death Valley Days, sponsored by the company, ran for decades; one of its hosts was Ronald Reagan.",
-   "The valley's most famous resident was a con man. Walter Scott, known as Death Valley Scotty, was a former trick rider in Buffalo Bill's Wild West show who claimed to have a secret gold mine in the valley. In 1905 he hired a special train and set a speed record from Los Angeles to Chicago, spending money that came from investors in his imaginary mine. One of them, a Chicago insurance millionaire named Albert Johnson, came to see the mine, discovered the desert was good for his health, and spent the 1920s and 1930s building a Spanish-style mansion in the northern part of the valley. Scotty told everyone it was his castle. Johnson, apparently amused, let him.",
-   "The Timbisha Shoshone's road to a homeland was long. When the monument was created, the government restricted them to a small village at Furnace Creek, with no title to the land and at times under pressure to leave. They were federally recognised as a tribe only in 1983. The Timbisha Shoshone Homeland Act of 2000 placed about 3,100 hectares in trust for the tribe, including land at Furnace Creek, and recognised their right to use traditional areas within the park.",
-   "Death Valley holds the record for the lowest point in North America, Badwater Basin, 86 m below sea level, and lies only about 140 km from the highest point in the lower forty-eight, Mount Whitney. Rain is so rare that the valley averages about 50 mm a year, but when it falls, it can be catastrophic: in October 2015 a single storm sent floods through Scotty's Castle, closing it for years, and in August 2023 the remnants of Hurricane Hilary dropped more rain in a day than the valley often receives in a year. After the rarest wet winters, the valley floor bursts into superblooms of wildflowers."
+   "The twenty-mule teams were really eighteen mules and two horses, the wheelers nearest the wagons. Each wagon was built for about 9 tonnes of ore, with rear wheels about 2.1 m high, and a water tank wagon followed. A day’s travel averaged about 27 km, so a one-way trip took about ten days, and the company’s heavy oak wagons were said never to have broken down in transit.",
+   "The brand outlived the mules. Pacific Coast Borax sponsored Death Valley Days on radio from 1930 to 1945 and on television from 1952 to 1970, and Ronald Reagan hosted it from 1964 to 1966, his last work as an actor before he ran for governor of California.",
+   "Walter Scott, known as Death Valley Scotty, had been a stunt rider in Buffalo Bill’s Wild West show before he began selling shares in a gold mine that did not exist. In July 1905 he hired the “Scott Special” and ran from Los Angeles to Chicago in 44 hours 54 minutes, a record. One investor, the Chicago insurance man Albert Johnson, visited, found no gold, and became his lifelong friend; from 1922 Johnson built Death Valley Ranch in Grapevine Canyon, and Scotty told everyone it was his castle. Asked by reporters, Johnson said he was Mr. Scott’s banker.",
+   "In 1957 the Park Service began collecting rents at the Timbisha village and evicting those who did not pay, and by the late 1960s it was washing down empty adobe houses with high-pressure hoses. Pauline Esteves organised the residents and brought in Indigenous rights lawyers, beginning the long campaign that ended in the tribe’s recognition and its 2000 homeland."
   ]
  },
  "hero": {
   "file": "Morning at Zabriskie Point, Death Valley2.jpg",
-  "alt": "Morning light on the badlands of Zabriskie Point in Death Valley"
- }
+  "alt": "Morning light on the badlands of Zabriskie Point in Death Valley, photographed in October 2018"
+ },
+ "draftSources": [
+  {
+   "field": "place.elevationM",
+   "claim": "Furnace Creek CDP elevation −69 m (GNIS feature 2408270)",
+   "url": "https://en.wikipedia.org/wiki/Furnace_Creek,_California"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Death Valley is a graben between the Amargosa Range (east) and Panamint Range (west)",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Telescope Peak at an elevation of 3,368 m; Badwater Basin at an elevation of 86 m below sea level, lowest point in North America",
+   "url": "https://www.nps.gov/places/badwater-basin.htm"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Telescope Peak coordinates 36.1698, −117.0892 (38 km SSW of the place coordinates)",
+   "url": "https://en.wikipedia.org/wiki/Telescope_Peak"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Badwater coordinates 36-15-01 N, 116-49-33 W (about 24 km S)",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley"
+  },
+  {
+   "field": "place.biome",
+   "claim": "Creosote bush, desert holly and mesquite at lower elevations; salt pan devoid of vegetation",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley_National_Park"
+  },
+  {
+   "field": "place.archetypes",
+   "claim": "Springs in the Amargosa Range created a natural oasis at Furnace Creek",
+   "url": "https://en.wikipedia.org/wiki/Furnace_Creek,_California"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Four major ranges between Death Valley and the ocean create the rain shadow",
+   "url": "https://www.nps.gov/deva/planyourvisit/weather.htm"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Clear dry air, sparse plants; heated air trapped by valley walls, recycled down and compressed",
+   "url": "https://www.nps.gov/deva/planyourvisit/weather.htm"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Advection of warm air from deserts to south and east; foehn winds",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley"
+  },
+  {
+   "field": "place.climate.hardinessZone",
+   "claim": "Death Valley floor shaded zone 9b on 2023 USDA southern California map",
+   "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Badwater salt flats mostly sodium chloride with calcite, gypsum and borax",
+   "url": "https://www.nps.gov/places/badwater-basin.htm"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Hot, dry climate makes it difficult for soil to form; skeletonized ranges",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley_National_Park"
+  },
+  {
+   "field": "place.soil.texture",
+   "claim": "Alluvial fans trace the western margin of Death Valley",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Date palms introduced at Furnace Creek Ranch around 1921–1922 (Calisphere photo record, via search)",
+   "url": "https://calisphere.org/item/2ce4c2b0136235b77edb727bb72e27ac/"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Greenland Ranch named for the green alfalfa fields planted in 1883",
+   "url": "https://en.wikipedia.org/wiki/Furnace_Creek,_California"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Creosote bush, desert holly and mesquite at lower elevations; mesquite tap roots reach groundwater",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley_National_Park"
+  },
+  {
+   "field": "place.growability.homeGarden",
+   "claim": "Furnace Creek oasis dwindled due to diversion of spring water to support the village",
+   "url": "https://en.wikipedia.org/wiki/Furnace_Creek,_California"
+  },
+  {
+   "field": "place.risks.wildfire.note",
+   "claim": "Salt pan devoid of vegetation; sparse cover on floor and lower slopes; pinyon–juniper higher",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley_National_Park"
+  },
+  {
+   "field": "place.risks.flood.note",
+   "claim": "October 2015 thousand-year flood; Scotty’s Castle closed",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley_National_Park"
+  },
+  {
+   "field": "place.risks.flood.note",
+   "claim": "Scotty’s Castle closed for flood recovery, reopening unknown; flooding 1 December 2026 closed most secondary roads",
+   "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
+  },
+  {
+   "field": "place.risks.flood.note",
+   "claim": "About 55.9 mm on 20 August 2023, wettest day; 2022 record 43 mm",
+   "url": "https://www.nps.gov/deva/learn/nature/hilary.htm"
+  },
+  {
+   "field": "place.risks.drought.note",
+   "claim": "No rain in 1929, 1953 and 1989; 16 mm over 40 months in 1931–1934",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley"
+  },
+  {
+   "field": "place.risks.extremeHeat.note",
+   "claim": "Summer 2024 hottest on record, 24-hour mean 40.3 °C; two fatalities with heat a contributing factor",
+   "url": "https://www.nps.gov/deva/learn/news/2024-hottest-dv-summer.htm"
+  },
+  {
+   "field": "place.risks.extremeCold.note",
+   "claim": "Record low about −9 °C, January 1913",
+   "url": "https://www.nps.gov/deva/planyourvisit/weather.htm"
+  },
+  {
+   "field": "place.risks.smoke.note",
+   "claim": "Ozone unhealthy for sensitive groups a few times a year; haze worst late spring and summer",
+   "url": "https://www.nps.gov/deva/learn/nature/airquality.htm"
+  },
+  {
+   "field": "place.risks.smoke.note",
+   "claim": "Dust storms can blow up with approaching cold fronts; wind common in spring",
+   "url": "https://www.nps.gov/deva/planyourvisit/weather.htm"
+  },
+  {
+   "field": "place.risks.storm.note",
+   "claim": "Late-summer thunderstorms cause flash floods",
+   "url": "https://www.nps.gov/deva/planyourvisit/weather.htm"
+  },
+  {
+   "field": "place.risks.storm.note",
+   "claim": "Remnants of Hurricane Hilary, 19–21 August 2023",
+   "url": "https://www.nps.gov/deva/learn/nature/hilary.htm"
+  },
+  {
+   "field": "place.risks.landslide.note",
+   "claim": "Flood left mud and debris up to about 3 m deep",
+   "url": "https://www.nps.gov/deva/learn/nature/flash-floods.htm"
+  },
+  {
+   "field": "place.risks.landslide.note",
+   "claim": "Flash floods carry everything from clay to large rocks onto alluvial fans",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley"
+  },
+  {
+   "field": "place.risks.coastal.note",
+   "claim": "Four major mountain ranges lie between Death Valley and the ocean",
+   "url": "https://www.nps.gov/deva/planyourvisit/weather.htm"
+  },
+  {
+   "field": "place.localContrast",
+   "claim": "Lone Pine coordinates and elevation 1,130 m from the atlas record (lone-pine-ca); 108 km W by coordinates",
+   "url": "https://en.wikipedia.org/wiki/Lone_Pine,_California"
+  },
+  {
+   "field": "place.nearbyContrasts",
+   "claim": "Temperatures drop 2 to 3 °C with every 300 m of height gained",
+   "url": "https://www.nps.gov/deva/planyourvisit/weather.htm"
+  },
+  {
+   "field": "place.nearbyContrasts",
+   "claim": "High peaks usually covered with snow in winter and spring",
+   "url": "https://www.nps.gov/deva/planyourvisit/hiking.htm"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Furnace Creek population 136 (2020); Greenland Ranch established 1883 by Harmony Borax Works, renamed 1933; NPS headquarters",
+   "url": "https://en.wikipedia.org/wiki/Furnace_Creek,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Death Valley Indian Community at Furnace Creek; original Indian Village tract of about 16 ha; about 300 members, usually 50 live there",
+   "url": "https://en.wikipedia.org/wiki/Timbisha"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Stovepipe Wells inside the park on SR 190 at an elevation of less than 3 m above sea level; coordinates",
+   "url": "https://en.wikipedia.org/wiki/Stovepipe_Wells,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "First tourist facilities were 1920s tent houses at Stovepipe Wells; Stovepipe Wells Resort operated under concession permit",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley_National_Park"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Beatty population 880 (2020), founded 1905, Amargosa River, SR 374 to the park",
+   "url": "https://en.wikipedia.org/wiki/Beatty,_Nevada"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Shoshone population 22 (2020), founded 1910, last services before Furnace Creek",
+   "url": "https://en.wikipedia.org/wiki/Shoshone,_California"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Panamint Springs private resort, motel, campsites, restaurant, gas station; elevation 587 m",
+   "url": "https://en.wikipedia.org/wiki/Panamint_Springs,_California"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Badwater: Badwater Road 27 km by road south of Furnace Creek; 2.4–3.2 km round trip to salt polygons",
+   "url": "https://www.nps.gov/places/badwater-basin.htm"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Badwater: Do not attempt when it’s hot",
+   "url": "https://www.nps.gov/deva/planyourvisit/hiking.htm"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Zabriskie Point named after Christian Brevoort Zabriskie of Pacific Coast Borax; Furnace Creek Formation; coordinates 36.42, −116.811",
+   "url": "https://en.wikipedia.org/wiki/Zabriskie_Point"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Sunrise at Dantes View or Zabriskie Point: light hits the top of the Panamint Mountains and moves down",
+   "url": "https://www.nps.gov/deva/planyourvisit/summer.htm"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Harmony Borax Works paved loop with interpretive panels; great place to see the night sky",
+   "url": "https://www.nps.gov/deva/planyourvisit/hiking.htm"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Mesquite dunes at Stovepipe Wells, 39 km by road west of Furnace Creek; summit of high dune about 1.6 km each way, no formal trail",
+   "url": "https://www.nps.gov/deva/planyourvisit/hiking.htm"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Golden Canyon trailhead about 3.2 km by road south of CA-190 on Badwater Road; best hiking November through March",
+   "url": "https://www.nps.gov/deva/planyourvisit/hiking.htm"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "International Dark Sky Park with Gold Tier rating; recommended sites",
+   "url": "https://www.nps.gov/deva/planyourvisit/summer.htm"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Salt Creek Road 20 km by road west of Furnace Creek; pupfish spawn February–April",
+   "url": "https://www.nps.gov/deva/planyourvisit/hiking.htm"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Salt Creek pupfish remnants of the wetter Pleistocene climate",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "135 housing units, 100 occupied, 75% renters (2020)",
+   "url": "https://en.wikipedia.org/wiki/Furnace_Creek,_California"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "Most secondary roads closed after flash flooding on 1 December 2026",
+   "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "Shoshone has the last services before the Furnace Creek area",
+   "url": "https://en.wikipedia.org/wiki/Shoshone,_California"
+  },
+  {
+   "field": "place.whoMightNot",
+   "claim": "Roads closed after storms",
+   "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
+  },
+  {
+   "field": "experience.seasons.summer",
+   "claim": "Stay within a 10-minute walk of an air-conditioned vehicle",
+   "url": "https://www.nps.gov/deva/learn/news/2024-hottest-dv-summer.htm"
+  },
+  {
+   "field": "experience.seasons.spring",
+   "claim": "Wind common in spring; dust storms with approaching cold fronts",
+   "url": "https://www.nps.gov/deva/planyourvisit/weather.htm"
+  },
+  {
+   "field": "experience.travelerFit",
+   "claim": "Stay on paved roads in summer; many come for the heat",
+   "url": "https://www.nps.gov/deva/planyourvisit/summer.htm"
+  },
+  {
+   "field": "experience.residentFit",
+   "claim": "Motels near entrances at Shoshone, Death Valley Junction, Beatty and Pahrump",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley_National_Park"
+  },
+  {
+   "field": "experience.texture",
+   "claim": "Two heat-related fatalities in summer 2024",
+   "url": "https://www.nps.gov/deva/learn/news/2024-hottest-dv-summer.htm"
+  },
+  {
+   "field": "profile.climateChange.outlook2050",
+   "claim": "Southern California warmed about 1.7 °C in the last century; heat waves more common",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+  },
+  {
+   "field": "profile.climateChange.outlook2050",
+   "claim": "No one quite knows what the future will hold; precipitation patterns may change",
+   "url": "https://www.nps.gov/deva/learn/nature/climate-change.htm"
+  },
+  {
+   "field": "profile.climateChange.outlook2100",
+   "claim": "Warmer, drier climate would expand the Sonoran, Mojave and Great Basin deserts",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+  },
+  {
+   "field": "profile.climateChange.keyShifts",
+   "claim": "Summer 2024 24-hour mean 40.3 °C beats 40.1 °C of 2021 and 2018; average low 33.3 °C; nine days never below 37.8 °C",
+   "url": "https://www.nps.gov/deva/learn/news/2024-hottest-dv-summer.htm"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "1913 reading WMO-recognised; reliability disputed after 2012 decertification of Libyan record",
+   "url": "https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "54.4 °C on 16 August 2020 and 9 July 2021, not yet verified by WMO",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "About 54.4 °C recorded at Furnace Creek 16 August 2020; NWS to test sensor and a climate extremes committee to verify",
+   "url": "https://www.nps.gov/deva/learn/news/record-heat-at-death-valley.htm"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "August 2022 storm trapped 1,000 residents and visitors overnight; 2005 ephemeral lake and greatest wildflower season",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley_National_Park"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "Many roads reopened 15 October 2023; heat delayed blooms; no park-wide superbloom",
+   "url": "https://www.nps.gov/deva/learn/nature/hilary.htm"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "Natural Bridge fatality 1 August 2024; Furnace Creek recorded about 48 °C",
+   "url": "https://www.nps.gov/deva/learn/news/fatality-2024-08-01.htm"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "Summer advice: stay on paved roads, stay with car, coolest time just before sunrise",
+   "url": "https://www.nps.gov/deva/planyourvisit/summer.htm"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "July 2024: nine consecutive days of at least 51.7 °C; high 54 °C on 7 July",
+   "url": "https://www.nps.gov/deva/learn/news/2024-hottest-dv-summer.htm"
+  },
+  {
+   "field": "history.history",
+   "claim": "Timbisha in region over a thousand years; Tümpisa “rock paint”, red ochre south of Furnace Creek",
+   "url": "https://en.wikipedia.org/wiki/Timbisha"
+  },
+  {
+   "field": "history.history",
+   "claim": "Timbisha winter camps near valley water; pine nuts on ridges in November; mesquite beans",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley_National_Park"
+  },
+  {
+   "field": "history.history",
+   "claim": "More than 100 emigrants entered Death Valley near Furnace Creek in December 1849 (CHL 442)",
+   "url": "https://en.wikipedia.org/wiki/Furnace_Creek,_California"
+  },
+  {
+   "field": "history.history",
+   "claim": "Burnt Wagons Camp near Stovepipe Wells; only one of the group died; Manly’s book Death Valley in ’49",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley_National_Park"
+  },
+  {
+   "field": "history.history",
+   "claim": "Borax found by Rosie and Aaron Winters 1881; Harmony Borax Works 1883/84–1888; 266 km to Mojave",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley_National_Park"
+  },
+  {
+   "field": "history.history",
+   "claim": "Greenland Ranch alfalfa 1883; weather station 1891",
+   "url": "https://en.wikipedia.org/wiki/Furnace_Creek,_California"
+  },
+  {
+   "field": "history.history",
+   "claim": "1927 Furnace Creek Inn; monument proclaimed 11 February 1933; national park 1994, largest in contiguous US",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley_National_Park"
+  },
+  {
+   "field": "history.history",
+   "claim": "CCC built Indian village near Furnace Creek in 1938; Homeland Act 2000 returned about 3,000 ha; recognized 1982",
+   "url": "https://en.wikipedia.org/wiki/Timbisha"
+  },
+  {
+   "field": "history.deep",
+   "claim": "18 mules and 2 horses; about 9.1 t per wagon; rear wheels about 2.1 m high; about 27 km a day; ten days one way; none ever broke down",
+   "url": "https://en.wikipedia.org/wiki/Twenty-mule_team"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Death Valley Days radio 1930–1945, TV 1952–1970, sponsored by Pacific Coast Borax; Reagan host 1964–1966, final acting work",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley_Days"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Scott in Buffalo Bill’s Wild West; Scott Special 9 July 1905, 44 h 54 min; Johnson; construction 1922 at Staininger Ranch, Grapevine Canyon",
+   "url": "https://en.wikipedia.org/wiki/Walter_E._Scott"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Johnson said he was Mr. Scott’s banker; Johnson Chicago millionaire",
+   "url": "https://en.wikipedia.org/wiki/Death_Valley_National_Park"
+  },
+  {
+   "field": "history.deep",
+   "claim": "1957 de facto removal policy; late 1960s houses washed down; Pauline Esteves organised residents",
+   "url": "https://en.wikipedia.org/wiki/Timbisha"
+  },
+  {
+   "field": "hero",
+   "claim": "Commons file: CC BY-SA 2.0, David Zhang, description “Morning at Zabriskie Point, Death Valley”, taken 8 October 2018",
+   "url": "https://commons.wikimedia.org/wiki/File:Morning_at_Zabriskie_Point,_Death_Valley2.jpg"
+  }
+ ]
 }
