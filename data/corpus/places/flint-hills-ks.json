@@ -68,18 +68,18 @@
     32
    ],
    "snowCm": [
-    10,
-    8,
-    5,
+    10.2,
+    3.3,
+    3.3,
+    0.5,
     0,
     0,
     0,
     0,
     0,
-    0,
-    0,
-    2,
-    8
+    0.8,
+    1,
+    7.9
    ],
    "humidity": [
     70,
@@ -575,7 +575,7 @@
     "note": "Second source for zone 6b; read through search results."
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, for a grid cell at an elevation of 377 m; the datasheet’s validation is a reviewed exception awaiting a station mapping, with moderate confidence. Station figures are NOAA’s 1991–2020 normals for Cottonwood Falls (USC00141858), whose snowfall normals are provisional. Cold air pooling in the Cottonwood valley is an inference from terrain, not a measurement; soil pH is derived from USDA reaction classes; risk levels are editorial.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, for a grid cell at an elevation of 377 m; the datasheet’s validation is a reviewed exception awaiting a station mapping, with moderate confidence. Station figures are NOAA’s 1991–2020 normals for Cottonwood Falls (USC00141858), whose snowfall normals are provisional. Cold air pooling in the Cottonwood valley is an inference from terrain, not a measurement; soil pH is derived from USDA reaction classes; risk levels are editorial. The monthly snowfall chart uses the Cottonwood Falls station’s NCEI 1991–2020 normals (about 27 cm a year), which NOAA marks provisional for November to March.",
   "climateChange": {
    "outlook2050": "EPA (2016) expects Kansas summers to grow hotter and drier, with about four times as many days above 37.8 °C by 2050, drier soils and heavier downpours. No downscaled projection for Chase County is used here.",
    "outlook2100": "EPA expects the longest rainless stretch of the year to lengthen by three or four days seventy years from now (counted from 2016) while rain on the wettest days keeps increasing; whether tornadoes will become more or less frequent is not known.",
