@@ -1,0 +1,336 @@
+{
+ "results": [
+  {
+   "place": "marquette-mi",
+   "field": "place.nearbyContrasts[Ishpeming]",
+   "claim": "Marquette station July mean max 23.7°C, January mean min −10.9°C",
+   "verdict": "correct",
+   "evidence": "Wikipedia Marquette climate table (1991–2020 normals, NOAA): July mean daily max 74.6°F (23.7°C), January mean daily min 12.4°F (−10.9°C). Wikipedia Ishpeming (1991–2020 normals): July 77.6°F (25.3°C), January 6.1°F (−14.4°C); infobox elevation 429 m. Computed from file coords (46.5436,−87.3954) to Ishpeming (46.4925,−87.6675): 21.6 km, bearing 255° = WSW.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ishpeming,_Michigan",
+   "fix": ""
+  },
+  {
+   "place": "marquette-mi",
+   "field": "place.growability.homeGarden",
+   "claim": "Morning-freeze window 15 October to 7 May",
+   "verdict": "wrong",
+   "evidence": "Text says the city station's average freeze window runs 15 October to 7 May. NOAA NCEI 1991–2020 annual normals for MARQUETTE, MI (USW00014838): median first autumn 32°F freeze 21 October, median last spring 32°F freeze 8 May (ANN-TMIN-PRBFST/PRBLST-T32FP50). My own count from NCEI GHCN-Daily for 1991–2020 gives a mean of 23 Oct and 6 May. The 15 Oct–7 May window (copied from uncited Wikipedia text) matches the older 1981–2010 period (means 16 Oct and 7 May), not the current normals.",
+   "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014838.csv",
+   "fix": "The city station’s median dates for the last spring freeze and the first autumn freeze are 8 May and 21 October (NOAA 1991–2020 normals)."
+  },
+  {
+   "place": "marquette-mi",
+   "field": "place.risks.wildfire.note",
+   "claim": "Ridge Fire about 10 miles northwest of Marquette, about 500 acres, 2026",
+   "verdict": "correct",
+   "evidence": "Michigan DNR releases (via search excerpts of michigan.gov releases of 11–28 Oct and 13 Nov 2026): the Ridge Fire was spotted on 9 Oct 2026, was about 500 acres (≈202 ha) and about 10 miles (≈16 km) northwest of Marquette, and was fully contained on 13 Nov 2026. DNR release of 11 Oct 2024: 16 fires across the UP, nine of them in Marquette County.",
+   "sourceUrl": "https://www.michigan.gov/dnr/about/newsroom/releases/2026/11/13/third-fire-in-rugged-terrain-complex-is-now-fully-contained",
+   "fix": ""
+  },
+  {
+   "place": "marquette-mi",
+   "field": "place.risks.extremeCold.note",
+   "claim": "11.6 nights at or below −18°C, 73 days at or below freezing, record −36°C in 1861",
+   "verdict": "wrong",
+   "evidence": "Record low: NCEI GHCN-Daily for USW00014838 has −36.1°C (−33°F) on 8 Feb 1861, and Wikipedia agrees, so that part is correct. The counts are not. NOAA NCEI 1991–2020 normals for the station give 9.8 nights a year with a minimum at or below 0°F (−18°C) and 76.9 days with a maximum at or below 32°F. My own 1991–2020 count from GHCN-Daily gives 10.1 and 76.3. The text's 11.6 and 73 come from uncited Wikipedia (NOWData) text and match the older 1981–2010 period (11.4 and 73.8), not the current normals.",
+   "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014838.csv",
+   "fix": "The coldest night of an average year falls to about −23°C; the city station averages about 10 nights at or below −18°C and 77 days that stay at or below freezing (1991–2020 normals), and its record low is −36°C, from 1861."
+  },
+  {
+   "place": "marquette-mi",
+   "field": "place.summaryImmersive",
+   "claim": "NWS office in the hills of Negaunee Township, about 13 km west of downtown",
+   "verdict": "framing",
+   "evidence": "NWS Marquette station history: office at 112 Airpark Drive South, Negaunee Township, moved there in 1979, about eight miles (≈13 km) west of downtown on high ground. Computed straight-line distance from the file coords (46.5436,−87.3954) to the NWS office station (NCEI: 46.5313,−87.5491) is 11.8 km, bearing 263° = W. So it is about 12 km, not 13. The other parts are correct: NCEI 1981–2010 snowfall normal at the office is 203.3 in (516 cm), about twice the city's 259 cm; Presque Isle and the Olmsted 1891 detail match Wikipedia; Ishpeming lies WSW.",
+   "sourceUrl": "https://www.weather.gov/mqt/stationhistory",
+   "fix": "In winter, cold air crossing open water feeds lake-effect snow: NOAA’s 1991–2020 normals give about 2.6 m a season in the city, while the Weather Service office in the hills of Negaunee Township, about 12 km west of downtown, averaged about twice that in 1981–2010."
+  },
+  {
+   "place": "marquette-mi",
+   "field": "place.thingsToDo[Presque Isle]",
+   "claim": "131 ha; sandstone cliffs; marshes, pebble beaches; Peter White Drive; Kawbawgams buried",
+   "verdict": "correct",
+   "evidence": "Wikipedia Presque Isle Park: a 323-acre (130.7 ha) park on a peninsula surrounded by sandstone cliffs, with marshes, rocky outcrops, coves and pebble beaches, footpaths, and Peter White Drive around the edge. Charlie Kawbawgam is buried in the park alongside his wife Charlotte.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Presque_Isle_Park",
+   "fix": ""
+  },
+  {
+   "place": "houghton-mi",
+   "field": "place.soil.notes",
+   "claim": "Large tracts of poorly drained clay in Houghton and Ontonagon counties; acidic pH",
+   "verdict": "correct",
+   "evidence": "MSU Extension (James Isleib, clay soil moisture monitoring article, via search excerpts): there are two large areas of clay-soil farmland in the UP, one in Chippewa–Mackinac and one in Baraga–Ontonagon–Houghton. Poor drainage, naturally low fertility, acidic pH and a short season limit them. MSU bulletin E1550 describes deep, somewhat poorly to poorly drained clayey soils. The pH range is labelled as an editor's estimate.",
+   "sourceUrl": "https://www.canr.msu.edu/news/clay-soil-moisture-monitoring-project-explores-farmer-s-efforts-to-improve-drainage",
+   "fix": ""
+  },
+  {
+   "place": "houghton-mi",
+   "field": "place.summaryShort",
+   "claim": "Airport snowfall about 528 cm a year (1981–2010 normals)",
+   "verdict": "correct",
+   "evidence": "NCEI 1981–2010 annual normals for HANCOCK HOUGHTON CO AIRPORT (USW00014858): ANN-SNOW-NORMAL 207.7 in = 527.6 cm. The Wikipedia Houghton climate table also gives 207.7 in (528 cm). The 1991–2020 normals file has no snowfall normal, so citing 1981–2010 is right.",
+   "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1981-2010/access/USW00014858.csv",
+   "fix": ""
+  },
+  {
+   "place": "houghton-mi",
+   "field": "place.risks.flood",
+   "claim": "Up to about 180 mm 11 pm–8 am, mostly 2–5 am; precipitable water above 50 mm; quasi-stationary front",
+   "verdict": "correct",
+   "evidence": "NWS Marquette Father's Day 2018 page: widespread rain of 3 to almost 7 inches (76–178 mm) over Houghton County, up to 7 in between 11 pm and 8 am, mostly 2–5 am on 17 June. Roads were washed out from Lake Linden through Dollar Bay, Hancock and Houghton. News reports (Michigan Public) and the NWS June 2018 product summary record a Flash Flood Emergency for parts of Houghton County.",
+   "sourceUrl": "https://www.weather.gov/mqt/fathersday2018weekendflooding",
+   "fix": ""
+  },
+  {
+   "place": "houghton-mi",
+   "field": "place.risks.coastal",
+   "claim": "Stamp sands near Gay cover more than 8 km (5 miles) of shoreline",
+   "verdict": "framing",
+   "evidence": "2019 part is correct: the IJC and ECCC LEVELnews of Oct 2019 say Lake Superior's September 2019 monthly mean (183.86 m) tied the 1985 record. The stamp-sand length is overstated. Michigan EGLE says the sands have drifted about five miles south from Gay to Buffalo Reef and Grand Traverse Harbor; an older state document says as far as the Traverse River, nearly 5 miles. USGS says the harbor entrance is 8 km downdrift of the pile, and Michigan Tech describes roughly 4 miles of coast. No source says more than 8 km.",
+   "sourceUrl": "https://www.usgs.gov/center-news/mapping-stamp-sands-lake-superior",
+   "fix": "In 2019 Lake Superior set monthly record-high levels (its September mean tied the 1985 record), with official warnings of shoreline erosion; stamp sands from old copper mills at Gay have drifted about 8 km down the shoreline."
+  },
+  {
+   "place": "houghton-mi",
+   "field": "history.history",
+   "claim": "Treaty of 1842 with retained rights; L’Anse Reservation under 1854 treaty",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Keweenaw Bay Indian Community: in the Treaty of 1842 the Chippewa ceded lands but kept their rights to fish, hunt and gather on them. The L'Anse Reservation was established under the Chippewa Treaty of 1854. Wikipedia Houghton gives the Ojibwe name Gakiiwe-onigamiing.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Keweenaw_Bay_Indian_Community",
+   "fix": ""
+  },
+  {
+   "place": "houghton-mi",
+   "field": "history.history",
+   "claim": "Shelden store; platted 1854; village 1861; waterway 1873; railroad from Marquette 1883; city 1970",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Houghton: Ransom Shelden was the first known European settler and set up a store near Portage Lake. Houghton was platted in 1854 and incorporated as a village in 1861. The Keweenaw Waterway opened in 1873, the railroad was extended from Marquette in 1883, and Houghton became a city in 1970. The Michigan Mining School was founded in 1885.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Houghton,_Michigan",
+   "fix": ""
+  },
+  {
+   "place": "viroqua-wi",
+   "field": "place.soil",
+   "claim": "Fayette series: very deep, well-drained soils in loess; reaction very strongly acid to slightly alkaline in deeper horizons",
+   "verdict": "correct",
+   "evidence": "USDA NRCS official series description for Fayette (via search excerpt): deep or very deep, well-drained soils formed in loess. Reaction runs from very strongly acid (A, E and Bt horizons) to slightly alkaline (BC and C horizons), which fits pH 4.5–7.8. Wikipedia, Driftless Area: 'an eroded plateau, with bedrock overlain by varying thicknesses of loess'. The text says plainly that the Fayette mapping at Viroqua was not confirmed.",
+   "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FAYETTE.html",
+   "fix": ""
+  },
+  {
+   "place": "viroqua-wi",
+   "field": "history.history[2]",
+   "claim": "38% Norwegian ancestry (2000); Anabaptist churches 11.8% (2020); Bad Ax renamed Vernon 1862",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Vernon County: 38.3% Norwegian ancestry (2000). ARDA 2020 lists Anabaptist (Amish and Mennonite) at 11.8% in a list that sums to 100% with 'None 44.6%', so it is a share of all residents and 'about 12% of county residents' is right. Wikipedia, Westby: named for general-store owner Ole T. Westby of Biri, Norway. Wikipedia, Viroqua: the tobacco pool warehouse is the first tobacco-grower co-op in the nation; Smithsonian called it 'The Town That Beat Walmart' in 1992; over 200 organic farms. Cheyenne Valley was first settled by Walden Stewart in 1855 (Vernon County Historical Society / Wikipedia).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Vernon_County,_Wisconsin",
+   "fix": ""
+  },
+  {
+   "place": "viroqua-wi",
+   "field": "profile.deepSections[0].paragraphs[2]",
+   "claim": "Pre-settlement prairie and bur oak savanna on ridgetops; sugar maple–basswood on north slopes; algific talus slopes; Iowa Pleistocene snail",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Driftless Area: 'tallgrass prairie and bur oak savanna on ridgetops and dry upper slopes'; 'Prairies also occurred on steep slopes with south or southwest aspect'; thin soils and shallow bedrock; natural fire essential; 'sugar maple-basswood forests in protected valleys and on north-facing slopes'. Algific talus slopes 'create cool summer and fall microclimates that host species usually found further north', including the endangered Iowa Pleistocene Snail.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Driftless_Area",
+   "fix": ""
+  },
+  {
+   "place": "viroqua-wi",
+   "field": "place.risks.extremeCold",
+   "claim": "Viroqua station record low −42 °F (about −41 °C), extremes 1893–present",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Viroqua climate table (1991–2020 normals, extremes 1893–present, station USC00478827): record low −42°F (−41°C). NCEI GHCN-Daily for USC00478827 starts on 1893-01-01, and its lowest TMIN is −41.1°C on 15 Jan 1963.",
+   "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00478827.csv",
+   "fix": ""
+  },
+  {
+   "place": "viroqua-wi",
+   "field": "place.thingsToDo[4]",
+   "claim": "Downtown on National Register; Main Street America; 1922 classical revival Temple Theatre",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Viroqua: the downtown historic district is on the Wisconsin and National Registers of Historic Places; Viroqua is an accredited Main Street America city; the Temple Theatre is a 1922 classical revival vaudeville and movie theatre that serves as an arts and cultural centre for the surrounding counties.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Viroqua,_Wisconsin",
+   "fix": ""
+  },
+  {
+   "place": "viroqua-wi",
+   "field": "place.growability.orchard",
+   "claim": "Ideal apple site is a gentle slope so cold air settles in lower areas",
+   "verdict": "correct",
+   "evidence": "UW–Madison Extension A3565, Growing Apples in Wisconsin (search excerpt): 'The ideal site for apple trees is on land with a gentle slope so that cold air can settle into adjacent lower areas.' Gays Mills is about 26.6 km S of the file coords, which matches 'about 27 km south'.",
+   "sourceUrl": "https://hort.extension.wisc.edu/files/2022/04/A3565.pdf",
+   "fix": ""
+  },
+  {
+   "place": "asheville-nc",
+   "field": "history.history",
+   "claim": "1922 a third Black; East Riverside; 1,250 families; a tenth a century later",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Asheville: 300 people were held in slavery in Buncombe County in 1800. In 1922 about a third of the city's 28,500 people were Black. In the 425-acre East Riverside project, 1,250 families, more than half the city's Black population, were forced to move, during urban renewal from the 1950s to the 1970s. The Black share fell 'from a third to a tenth a hundred years later'. The 2020 population was 94,589. Wikipedia, River Arts District: artists moved into abandoned buildings in the 1970s; a Buncombe County Special Collections excerpt notes an artists' co-op in a mica warehouse in the mid-1970s.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+   "fix": ""
+  },
+  {
+   "place": "asheville-nc",
+   "field": "place.thingsToDo",
+   "claim": "RAD: artists from the 1970s; about 80% damaged or destroyed; most businesses reopened by autumn 2025",
+   "verdict": "correct",
+   "evidence": "Wikipedia, River Arts District: 'Artists had moved into abandoned buildings in the 1970s'; about 80% of the district's studios and buildings were damaged or destroyed by Helene in late September 2024; most businesses had reopened by autumn 2025. The other entries in the field have no fees or opening hours. Biltmore House is 6.1 km S of the file coords and Mount Mitchell is 32.0 km NE (54°).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/River_Arts_District",
+   "fix": ""
+  },
+  {
+   "place": "asheville-nc",
+   "field": "place.reliefContext",
+   "claim": "Confluence of the French Broad and Swannanoa rivers in the Blue Ridge",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Asheville: 'located in the Blue Ridge Mountains at the confluence of the Swannanoa River and the French Broad River'; elevation 2,134 ft (650 m). Mount Mitchell (2,037 m) is 32.0 km from the file coords at a bearing of 54° (NE).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
+   "fix": ""
+  },
+  {
+   "place": "asheville-nc",
+   "field": "place.settlementsWithinZone",
+   "claim": "Biltmore Forest 1,409 (2020); developed on land sold after the 1916 flood",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Biltmore Forest: population 1,409 in 2020. The 1916 flood damaged the Biltmore Estate and the Biltmore Company sold the affected land, on which the town (chartered 1923) was built. From the file coords to the published town coords (35.53472,−82.54028) is 6.8 km at 171° = S, which matches 'about 7 km south'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Biltmore_Forest,_North_Carolina",
+   "fix": ""
+  },
+  {
+   "place": "asheville-nc",
+   "field": "hero",
+   "claim": "CC BY-SA 4.0; aerial view of Blue Ridge Mountains in Asheville with fog, 25 July 2020",
+   "verdict": "correct",
+   "evidence": "Commons file 'Blue Ridge Mountains - Asheville.jpg': summary 'Mountains - aerial view'; description 'View of Blue Ridge Mountains in Asheville, Buncombe County North Carolina with fog'; taken 25 July 2020; CC BY-SA 4.0, by PBarn424. The alt text matches. The metadata shows a Canon EOS Rebel T6i, so this is probably a high viewpoint rather than a drone shot, but the 'aerial view' label comes from Commons.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Ridge_Mountains_-_Asheville.jpg",
+   "fix": ""
+  },
+  {
+   "place": "asheville-nc",
+   "field": "place.growability.orchard",
+   "claim": "Helene cost 20–30% of the apple crop; Extension worked with growers",
+   "verdict": "correct",
+   "evidence": "NC State Extension, 'Hope After Helene' (Nov 2024, search excerpt): some 20–30% of the annual apple crop was lost to Helene; Henderson County grows about 85% of the state's apples; Extension is working with growers on recovery.",
+   "sourceUrl": "https://www.ces.ncsu.edu/news/hope-after-helene-extension-promotes-resilience-renewal-for-n-c-apple-growers/",
+   "fix": ""
+  },
+  {
+   "place": "boone-nc",
+   "field": "place.risks.landslide",
+   "claim": "USGS mapping in Watauga, Avery, Ashe; debris-flow tracks up to 1,085 m",
+   "verdict": "correct",
+   "evidence": "USGS landslide-hazards material on Helene (OFR 2025-1028 and a related seminar page, via search excerpts): mapping concentrated on parts of Watauga, Avery and Ashe counties, NC (plus Johnson County, TN). Debris-flow runouts were about 96–1,085 m, so 'up to about 1.1 km' is right.",
+   "sourceUrl": "https://pubs.usgs.gov/publication/ofr20251028",
+   "fix": ""
+  },
+  {
+   "place": "boone-nc",
+   "field": "place.drivers",
+   "claim": "Orographic lifting adds precipitation in Watauga County",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Watauga County: its wetter climate is 'partly due to the elevation of the county, and partly due to orographic lifting, which makes the area wetter than the lowlands to its south'. This supports the orographic-lift driver tag.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Watauga_County,_North_Carolina",
+   "fix": ""
+  },
+  {
+   "place": "boone-nc",
+   "field": "place.risks.drought",
+   "claim": "Severe drought in part of the NWS Blacksburg area, summer 2024",
+   "verdict": "correct",
+   "evidence": "NWS Blacksburg (RNK) drought information statements of July 2024 (search excerpts): D2 severe drought covered large portions of central and southwest Virginia, northwest North Carolina and southeast West Virginia on 16 July 2024, with D3 introduced in Yadkin County, NC. Severe drought in part of the area is therefore supported, and if anything understated.",
+   "sourceUrl": "https://www.weather.gov/media/rnk/DGT/DGT_RNK_07182024.pdf",
+   "fix": ""
+  },
+  {
+   "place": "boone-nc",
+   "field": "place.growability.orchard",
+   "claim": "Apple scab caused by abundant rainfall and heavy humidity",
+   "verdict": "correct",
+   "evidence": "Watauga County Extension 'Planting and Establishing Apple Trees' fact sheets (2018 and 2020, search excerpts): 'APPLE SCAB is a common disease caused by abundant rainfall and heavy humidity'. The county runs a yearly spring fruit plant sale with heirloom varieties, and the apple chart lists Junaluska.",
+   "sourceUrl": "https://watauga.ces.ncsu.edu/wp-content/uploads/2020/02/2020-Planting-and-Establishing-Apple-Trees-compressed.pdf",
+   "fix": ""
+  },
+  {
+   "place": "boone-nc",
+   "field": "hero",
+   "claim": "Commons file: Boone, North Carolina, seen from Howard’s Knob, 21 October 2007, CC BY 2.0",
+   "verdict": "correct",
+   "evidence": "Commons file 'Boone NC - aerial.jpg': 'Boone, North Carolina, seen from Howard's Knob', taken 21 October 2007, by Flickr user allison, CC BY 2.0. The alt text matches.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boone_NC_-_aerial.jpg",
+   "fix": ""
+  },
+  {
+   "place": "boone-nc",
+   "field": "place.growability.growsWell",
+   "claim": "Junaluska resistant to scab, cedar apple rust, powdery mildew, fire blight in research studies",
+   "verdict": "correct",
+   "evidence": "Watauga County Cooperative Extension Apple Tree Sale chart 2024 (search excerpt): Junaluska is resistant to apple scab, cedar apple rust, powdery mildew and fire blight in research studies; it is a fall apple tied to Chief Junaluska. The chart also notes that few scientific studies exist on heirloom varieties.",
+   "sourceUrl": "https://watauga.ces.ncsu.edu/wp-content/uploads/2024/01/2024-Apple-Chart-final.pdf",
+   "fix": ""
+  },
+  {
+   "place": "key-west-fl",
+   "field": "place.risks.storm.note",
+   "claim": "Irma eye made landfall on Cudjoe Key as a Category 4 on 10 September 2017",
+   "verdict": "correct",
+   "evidence": "NHC Tropical Cyclone Report AL112017 (Irma) and NWS Miami: Irma made landfall near Cudjoe Key around 1300 UTC on 10 September 2017 as a Category 4 (115 kt). Cudjoe Key (24.67,−81.50) is 31.2 km from the file coords at 65° = ENE.",
+   "sourceUrl": "https://www.nhc.noaa.gov/data/tcr/AL112017_Irma.pdf",
+   "fix": ""
+  },
+  {
+   "place": "key-west-fl",
+   "field": "place.liveSignals.note",
+   "claim": "Monroe County 2020: 32.5% of housing units vacant; median age 49.7",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Monroe County, Florida (2020 census): 53,961 housing units, of which 32.5% were vacant; median age 49.7 years.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Monroe_County,_Florida",
+   "fix": ""
+  },
+  {
+   "place": "key-west-fl",
+   "field": "place.risks.extremeHeat.note",
+   "claim": "56 days with highs of 32 °C or more; record 36 °C; lows often above 27 °C",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Key West climate (Key West Int'l, 1991–2020 normals, extremes 1872–present): 56 days a year at or above 90°F (32°C), and NCEI 1991–2020 normals for USW00012836 give 56.5. Record high 97°F (36°C) on 19 July 1880 and 29 Aug 1956; GHCN-Daily at the airport peaks at 35.6°C in 2023–24. Lows often stay above 80°F (27°C).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Key_West,_Florida",
+   "fix": ""
+  },
+  {
+   "place": "key-west-fl",
+   "field": "place.nearbyContrasts / history.contrasts",
+   "claim": "Distances and bearings (Big Pine 44 km ENE, Big Coppitt 13 km ENE, Homestead 168 km NE, Naples 177 km N, Dry Tortugas 110 km W)",
+   "verdict": "correct",
+   "evidence": "Computed from the file coords (24.5551,−81.78) to published Wikipedia coords: Big Pine Key CDP 43.5 km, 68° ENE; Big Coppitt Key 13.3–13.5 km, 69–75° ENE; Homestead 168.3 km, 53° NE; Naples 175.8 km, 0° N; Dry Tortugas NP 110.8 km, 274° W. Wikipedia, Dry Tortugas NP: nominally 7 islands, 261.84 km², reached only by boat or seaplane.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Dry_Tortugas_National_Park",
+   "fix": ""
+  },
+  {
+   "place": "key-west-fl",
+   "field": "history.deep[0]",
+   "claim": "Wreck master; appraisal or auction at Key West; 1829 court; awards about 25%; no clear evidence of false lights",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Wrecking (shipwreck): Keys wreckers patrolled the reef under sail, anchored at night and went out at dawn; the first captain to reach a wreck became wreck master; goods were taken to Key West to be appraised or auctioned. From 1829 a US District Court with admiralty jurisdiction sat in Key West, after which most cases went to court and awards averaged about 25% of salvage value. No captain in hundreds of cases claimed to have been misled by false lights.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Wrecking_(shipwreck)",
+   "fix": ""
+  },
+  {
+   "place": "key-west-fl",
+   "field": "place.risks.drought.note / profile.deepSections",
+   "claim": "Westernmost key with a reliable water supply; Navy built the first pipeline down the Keys in World War II",
+   "verdict": "correct",
+   "evidence": "Wikipedia, Key West: the island was the westernmost Key with 'a reliable supply of water'. Keys history sources (Keys Weekly, keyshistory.org FKAA history, NAS Key West history, via search): the Navy, with the Florida Keys Aqueduct Commission and paying about two-thirds, built an 18-inch, roughly 130-mile pipeline from Florida City. First water reached Key West on 22 Sept 1942, described as the first time mainland fresh water reached the island.",
+   "sourceUrl": "https://www.keyshistory.org/fkaa.html",
+   "fix": ""
+  }
+ ],
+ "counts": {
+  "correct": 32,
+  "wrong": 2,
+  "framing": 2,
+  "unverifiable": 0,
+  "total": 36
+ },
+ "notes": "Upgrade batch 9 (Marquette, Houghton, Viroqua, Asheville, Boone, Key West): 36 claims drawn at random (6 per place, seed 20261221, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block. 32 correct, 2 wrong (5.6%), 2 framing. Both wrong items are one kind in one place: Marquette station figures from the 1981–2010 normals stated as current (freeze dates 15 Oct–7 May → 21 Oct–8 May; 11.6 → about 10 nights at or below −18 °C; 73 → 77 days at or below freezing, all 1991–2020). Framing: the NWS office is about 12 km, not 13 km, west of downtown; Gay's stamp sands drifted about 8 km down the shore rather than covering more than 8 km. All fixed everywhere the figures appeared; the workflow now requires station figures to name their period and use 1991–2020 where it exists."
+}

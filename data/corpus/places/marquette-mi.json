@@ -22,7 +22,7 @@
    "lake-effect"
   ],
   "summaryShort": "The Upper Peninsula’s largest city, on Lake Superior’s shore, where the cold lake cools summers, softens winter nights and feeds most of the city’s 2.6 m of snow a season.",
-  "summaryImmersive": "Presque Isle, the forested knob of sandstone cliffs and pebble coves on Marquette’s north side, was left largely untouched after Frederick Law Olmsted declined in 1891 to draw a plan for it. South of it the city climbs from the ore docks and downtown onto hills above Lake Superior. The lake is the climate. July afternoons average about 24°C, and the city station’s January nights run about 3.5°C milder than those at Ishpeming, about 22 km west-southwest on the iron range. In winter, cold air crossing open water feeds lake-effect snow: NOAA’s 1991–2020 normals give about 2.6 m a season in the city, while the Weather Service office in the hills of Negaunee Township, about 13 km west of downtown, averaged about twice that in 1981–2010. Snow lies on the ground on about 150 days a year, and the short summer belongs to beaches, trails and the harbour.",
+  "summaryImmersive": "Presque Isle, the forested knob of sandstone cliffs and pebble coves on Marquette’s north side, was left largely untouched after Frederick Law Olmsted declined in 1891 to draw a plan for it. South of it the city climbs from the ore docks and downtown onto hills above Lake Superior. The lake is the climate. July afternoons average about 24°C, and the city station’s January nights run about 3.5°C milder than those at Ishpeming, about 22 km west-southwest on the iron range. In winter, cold air crossing open water feeds lake-effect snow: NOAA’s 1991–2020 normals give about 2.6 m a season in the city, while the Weather Service office in the hills of Negaunee Township, about 12 km west of downtown, averaged about twice that in 1981–2010. Snow lies on the ground on about 150 days a year, and the short summer belongs to beaches, trails and the harbour.",
   "whyDistinct": "Lake Superior warms slowly and cools slowly, so it drags the seasons: spring here is cooler than autumn, and the lake’s stored heat keeps winter nights at the shore milder than inland at the same latitude. Because Superior rarely freezes over completely, cold air crossing it feeds lake-effect snow all winter. The city sits low on that shore; up on the iron range, Ishpeming’s station records warmer summer afternoons and much colder winter nights.",
   "climate": {
    "tempHighC": [
@@ -137,7 +137,7 @@
     "Fruit and tender perennials on the hills inland, where the 2023 map drops to zones 5a and 4b"
    ],
    "orchard": "Fruit is a margin game here. MSU Extension builds its Upper Peninsula garden calendar for zone 4b, and the University of Minnesota says its cold-hardy Zestar apple grows best in zones 3 and 4, so hardy northern cultivars are the safe choice. The narrow 5b strip along the shore gives more margin than the colder hills behind the city.",
-   "homeGarden": "The 2023 USDA map shades the lakeshore at Marquette zone 5b, with a few small patches of 6a right at the shore and 5a and 4b inland. MSU Extension’s Upper Peninsula calendar is built for zone 4b, notes that warm-season crops often cannot go in until early to mid-June, and puts most autumn vegetables in from July to early August. The city station’s average window for morning freezes runs from 15 October to 7 May."
+   "homeGarden": "The 2023 USDA map shades the lakeshore at Marquette zone 5b, with a few small patches of 6a right at the shore and 5a and 4b inland. MSU Extension’s Upper Peninsula calendar is built for zone 4b, notes that warm-season crops often cannot go in until early to mid-June, and puts most autumn vegetables in from July to early August. The city station’s median dates for the last spring freeze and the first autumn freeze are 8 May and 21 October (NOAA 1991–2020 normals)."
   },
   "risks": {
    "wildfire": {
@@ -163,7 +163,7 @@
    "extremeCold": {
     "level": "high",
     "trend": "improving",
-    "note": "The coldest night of an average year falls to about −23°C; the city station averages 11.6 nights at or below −18°C and 73 days that stay at or below freezing, and its record low is −36°C, from 1861."
+    "note": "The coldest night of an average year falls to about −23°C; the city station averages about 10 nights at or below −18°C and 77 days that stay at or below freezing (1991–2020 normals), and its record low is −36°C, from 1861."
    },
    "smoke": {
     "level": "moderate",
@@ -341,7 +341,7 @@
    {
     "label": "Wikipedia — Marquette, Michigan (history, climate table of NOAA 1991–2020 normals, 2020 census, parks, transport)",
     "kind": "other",
-    "note": "City station normals: annual snowfall 102.0 in (about 259 cm); 11.6 nights a year at or below 0 °F (about −18 °C); 3.4 days above 90 °F (about 32 °C).",
+    "note": "City station normals: annual snowfall 102.0 in (about 259 cm); about 10 nights a year at or below −18 °C; 3.4 days above 90 °F (about 32 °C).",
     "url": "https://en.wikipedia.org/wiki/Marquette,_Michigan"
    },
    {
@@ -589,7 +589,7 @@
     "id": "two-snow-climates",
     "title": "Two snow climates a short drive apart",
     "paragraphs": [
-     "Marquette is known for snow, but how much depends on where you stand. The city’s own station, close to the shore, averaged about 259 cm a season in NOAA’s 1991–2020 normals, with December and January each bringing a little over half a metre. The National Weather Service office in the hills of Negaunee Township, about 13 km west of downtown and on ground that rises more than 220 m above the shore, averaged about 516 cm a season in its 1981–2010 normals, with about 110 cm in each of those two months.",
+     "Marquette is known for snow, but how much depends on where you stand. The city’s own station, close to the shore, averaged about 259 cm a season in NOAA’s 1991–2020 normals, with December and January each bringing a little over half a metre. The National Weather Service office in the hills of Negaunee Township, about 12 km west of downtown and on ground that rises more than 220 m above the shore, averaged about 516 cm a season in its 1981–2010 normals, with about 110 cm in each of those two months.",
      "Both totals come from the same engine. Lake Superior rarely freezes over completely, so cold air crossing it can raise lake-effect snow all winter, and Wikipedia’s account of the city’s climate credits most of its snow to it. Why the hills get roughly twice as much is not measured here; the editor’s reading is that the rising ground west of the city wrings more snow from the same air, and that the shore runs a little warmer. The atlas record gives the city snow on the ground on about 150 days a year."
     ]
    },
@@ -597,7 +597,7 @@
     "id": "lake-holds-seasons",
     "title": "A lake that holds the seasons back",
     "paragraphs": [
-     "Spring is cooler than autumn in Marquette because Lake Superior warms more slowly than the land, then releases its heat in autumn. The atlas record shows it plainly: April afternoons average about 8°C while October’s average about 13°C, and May nights about 5°C against September’s 12°C. The city station puts the average window for morning freezes from 15 October to 7 May.",
+     "Spring is cooler than autumn in Marquette because Lake Superior warms more slowly than the land, then releases its heat in autumn. The atlas record shows it plainly: April afternoons average about 8°C while October’s average about 13°C, and May nights about 5°C against September’s 12°C. The city station’s median last spring freeze and first autumn freeze fall on 8 May and 21 October (NOAA 1991–2020 normals).",
      "The same heat store keeps winter nights milder at the shore. The atlas grid had to be corrected to the lakeshore station because Superior keeps nights there milder than the grid estimates. Up on the iron range, Ishpeming’s station averages −14.4°C on January nights against −10.9°C at Marquette’s, while its July afternoons are warmer, at 25.3°C against 23.7°C. A short drive inland trades the lake’s cool summers for a harder winter."
     ]
    },
@@ -803,18 +803,18 @@
    },
    {
     "field": "place.risks.extremeCold.note",
-    "claim": "11.6 nights at or below −18°C, 73 days at or below freezing, record −36°C in 1861",
+    "claim": "About 10 nights at or below −18°C and 77 days at or below freezing (1991–2020); record −36°C in 1861",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
-    "quote": "11.6 days annually where the minimum temperature reaches 0 °F (−18 °C) and 73 days with a maximum at or below freezing",
+    "quote": "Third-pass correction from NOAA 1991–2020 normals for the city station: 9.8 nights at or below 0 °F and 76.9 days with a maximum at or below freezing.",
     "via": "page"
    },
    {
     "field": "place.growability.homeGarden",
-    "claim": "Morning-freeze window 15 October to 7 May",
+    "claim": "Median last spring freeze 8 May, first autumn freeze 21 October (NOAA 1991–2020)",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Marquette,_Michigan",
-    "quote": "The average window for morning freezes is October 15 through May 7.",
+    "quote": "Third-pass correction from NOAA 1991–2020 normals for the city station: median last spring freeze 8 May, median first autumn freeze 21 October.",
     "via": "page"
    },
    {
@@ -971,7 +971,7 @@
    },
    {
     "field": "place.summaryImmersive",
-    "claim": "NWS office in the hills of Negaunee Township, about 13 km west of downtown",
+    "claim": "NWS office in the hills of Negaunee Township, about 12 km west of downtown",
     "verdict": "supported",
     "sourceUrl": "https://www.weather.gov/mqt/stationhistory",
     "quote": "situated eight miles west of downtown Marquette in Negaunee Township. The area is hilly, forested, and rises abruptly by over 750 feet",
