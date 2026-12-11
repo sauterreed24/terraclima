@@ -64,6 +64,7 @@ Round 26 final (two runs, non-timing rows identical, 39/39 and 38/38 at target):
 Round 27 final (two runs after the group split, non-timing rows identical, 39/39 and 38/38 at target): S5a 682–706 ms, S5b 5622–5833 ms, S5d 2087–2124 ms, S5e 178 KB (was 270 before the split, 223 in round 25). True first-load JS 619,116 / 670,000 B.
 Round 28 final: 39/39 (--full) and 38/38 (--no-build), non-timing rows identical; S5a 679–725 ms, S5b 5595–5947 ms, S5d 2131–2363 ms, S5e 199 KB, S5c 609. True first-load JS 623,764 / 670,000 B after the delta fix.
 Round 29 final: 39/39 (--full) and 38/38 (--no-build), non-timing rows identical; S5a 672–733 ms, S5b 5668–5866 ms, S5d 2107–2540 ms, S5e 188 KB (224 before the group split), S5c 614. True first-load JS 628,450 / 670,000 B.
+Round 30 final: 39/39 (--full) and 38/38 (--no-build after the Medford fix), non-timing rows identical; S5a 727–796 ms, S5b 5983–6177 ms, S5d 2244–2403 ms, S5e 187 KB, S5c 616. True first-load JS 631,147 / 670,000 B.
 
 Round 18 final (two runs, non-timing rows identical, 39/39 and 38/38 at target): S5a 883–982 ms, S5b 7185–7301 ms, S5c 633 KiB, S5d 2621–2746 ms, S5e 218 KB. Slower than round 17's runs, but a same-machine A/B shows the machine, not the branch: main (round 17) 954 ms / 6991 ms / 2651 ms, this branch 929 / 6372 / 2518. Initial JS 648,282 / 670,000 B gzip (all 275 places; about 7 more would fit before the next cut, see backlog 0a).
 
