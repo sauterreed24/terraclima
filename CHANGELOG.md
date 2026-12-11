@@ -4,6 +4,18 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### The older places, upgraded: eighth six (Bozeman, Logan, Moab, Canaan Valley, Redfield, Syracuse)
+
+- **Six more places brought up to the flagship standard:** **Bozeman**, **Logan**, **Moab**, **Canaan Valley**, **Redfield** on the Tug Hill and **Syracuse**. Each was rewritten from opened sources and checked claim by claim by a second, independent pass (447 statements; 144 corrected, 10 removed), with all 30 stated distances and directions recomputed from coordinates. 103 of the 275 places are now at this depth.
+- **Corrections that matter for a move:**
+  - **Bozeman:** snowfall is about 230 cm a year, not 140. Its elevation is now the published 1,468 m. Its chinook-wind labels are gone, because no source measures chinooks there. Its cold nights are now explained by a measured difference: the airport, lower in the valley, has about 24 nights a year below −18 °C against 14 on the university campus.
+  - **Redfield:** its profile now says plainly that its map point sits on the Salmon River Reservoir, 6 km from the hamlet, and that its climate figures are a grid estimate.
+- **Checked a third time:** a separate pass re-verified 36 randomly chosen statements and found 2 wrong:
+  - Moab is said to have “never had passenger rail service”, but tourist trains have stopped overnight there since 2021.
+  - Canaan Valley’s peat measurements are credited to the wrong study year.
+  - The pass also found 1 loosely worded statement: Logan’s 2026 fire date.
+  - All three are corrected, and the writing rules now forbid claims that something has “never” existed unless a source says so.
+
 ### The older places, upgraded: seventh six (Gunnison, Crested Butte, Leadville, Durango, Cody, Missoula)
 
 - **Six more places brought up to the flagship standard:** **Gunnison**, **Crested Butte**, **Leadville**, **Durango**, **Cody** and **Missoula**. Each was rewritten from opened sources and checked claim by claim by a second, independent pass (511 statements; 126 corrected, 16 removed), with all 23 stated distances and directions that the script reads, and the rest by hand, recomputed from coordinates. 97 of the 275 places are now at this depth.
