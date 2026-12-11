@@ -228,7 +228,7 @@ const hiddenInitial: Array<{ href: string; gz: number }> = [];
 // Each place group's profile file is what one profile open downloads (S5e). Upgraded places add about
 // 6 KB gzip each; a full group of 12 is about 78 KB. Past 90 KB, split the group (round 27: groups of
 // 23 upgraded places had reached 144 KB and a profile open 270 KB; the USA groups were halved).
-const PROFILE_GROUP_GZIP_MAX = 90_000;
+const PROFILE_GROUP_GZIP_MAX = 70_000;
 if (existsSync(ASSETS)) {
   for (const name of readdirSync(ASSETS).filter(n => /^profile-fields-[a-z]+-\d+-.*\.js$/.test(n))) {
     const gz = gzipSize(join(ASSETS, name));
