@@ -10,23 +10,22 @@
   "name": "Medford (Rogue Valley)",
   "lat": 42.3265,
   "lon": -122.8756,
-  "elevationM": 430,
-  "reliefContext": "Floor of the Rogue Valley, between the Klamath-Siskiyou ranges to the west and south and the Cascades to the east; rain-shadowed from Pacific onshore flow.",
-  "biome": "Oak savanna and irrigated orchard mosaic",
+  "elevationM": 437,
+  "reliefContext": "Medford lies on the floor of the Rogue Valley along Bear Creek, about 43 km north of the California border. The Klamath and Siskiyou mountains and a high section of the southern Oregon Coast Range stand between the valley and the Pacific, and the Cascades rise to the east. Roxy Ann Peak, about 8 km east-northeast of downtown, reaches an elevation of 1,090 m.",
+  "biome": "Oak savanna, chaparral and mixed woodland on the valley edges, around irrigated orchards, vineyards and suburbs on the valley floor",
   "koppen": "Csa",
   "archetypes": [
    "rain-shadow-sanctuary",
    "orchard-valley",
-   "thermal-belt"
+   "basin-inversion"
   ],
   "drivers": [
    "rain-shadow",
-   "river-moderation",
-   "aspect-slope"
+   "inversion"
   ],
-  "summaryShort": "Oregon's inland fruit bowl — hot, dry summers and chilly valley fog nights where pears and wine grapes finish with real sugar.",
-  "summaryImmersive": "Medford lies on the floor of the Rogue Valley, with the Siskiyou and Klamath mountains to the west and south and the Cascades to the east. The mountains take much of the rain, and summers here are hot, dry and sunny, more like California's Central Valley than Portland. July afternoons reach about 34°C, though nights cool to about 14°C. Winter is mild and damp, with afternoons near 10°C, and fog can sit in the valley for days under an inversion. About 550 mm of rain falls in a year, almost all from October to May. Pear orchards made the valley's name. Wildfire and smoke are the serious risks from July to September.",
-  "whyDistinct": "Pronounced summer dryness combined with reliable irrigation from the Rogue River system creates an orchard microclimate rare for Oregon latitude.",
+  "summaryShort": "Southern Oregon’s hub city on the Rogue Valley floor, where mountains to the west leave hot, nearly rainless summers, pear orchards, and winters of inversion fog.",
+  "summaryImmersive": "By July the grass on the hills around Medford has dried, and rain may not fall for weeks at a time. The city sits on the floor of the Rogue Valley, with the Klamath and Siskiyou mountains between it and the Pacific, and in the station-corrected record only about 4 mm of rain falls in July, against about 553 mm in a year. Summer afternoons average near 32 °C and nights near 14 °C; about 31 days a year pass 35 °C. Winter turns the valley into a bowl of still air: afternoons near 10 °C, nights near freezing, and inversions that hold freezing fog and stale air over the floor while the Weather Service issues stagnation advisories. Pear orchards along Bear Creek built the town’s fortune, and Harry & David still ships fruit from here. The hard edge is fire: the Almeda Drive Fire of September 2020 burned through Talent and Phoenix, and summer smoke now returns in many years.",
+  "whyDistinct": "Moist Pacific air has to cross the Klamath and Siskiyou mountains and the southern Coast Range before it reaches the Rogue Valley, and much of its rain falls on those ranges first, leaving Medford in a rain shadow that is drier and sunnier than the Willamette Valley. In summer the sheltered floor heats strongly, with afternoons near 32 °C and a day–night swing near 18 °C in the dry air. In winter the same enclosure works the other way: on calm nights cold, dense air collects on the valley floor under a warmer layer, and these inversions can hold fog and smoke for days. The airport record shows the result in numbers, but how much colder a given low spot is than the hillsides around it has not been measured here and is inferred from terrain.",
   "climate": {
    "tempHighC": [
     9,
@@ -73,66 +72,94 @@
    "annualPrecipMm": 428,
    "frostFreeDays": 195,
    "hardinessZone": "8b",
-   "gdd10": 2800
+   "gdd10": 2800,
+   "snowCm": [
+    2.5,
+    3.0,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.3,
+    2.3
+   ]
   },
   "soil": {
-   "texture": "Volcanic-alluvial loam over stream terraces",
-   "drainage": "good",
+   "texture": "Very deep alluvium on stream terraces and alluvial fans (Medford series), with granitic and metamorphic alluvium (Central Point series) nearby",
+   "drainage": "moderate",
    "phRange": [
-    6,
-    7.2
+    6.0,
+    7.3
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The Medford soil series, first described in Jackson County in 1911, is very deep and moderately well drained, formed in mixed alluvium on stream terraces and alluvial fans; the nearby Central Point series is very deep and well drained, from granitic and metamorphic alluvium, and its type location is at the Southern Oregon experiment station. The Medford series’ typical profile reads about pH 6.4–6.6 in its upper layers; the 6.0–7.3 range is an editor’s estimate, not a published range, and a soil test should settle any lot."
   },
   "growability": {
    "score": 84,
+   "hardinessZone": "8b",
    "growsWell": [
-    "Pears",
+    "Comice and other pears on irrigated valley-floor ground",
     "Wine grapes",
-    "Hemp (historically)",
-    "Tomatoes"
+    "Peaches",
+    "Tomatoes, peppers and other heat-loving vegetables with summer water"
    ],
    "tricky": [
-    "Cool-cloud crops without tunnels"
+    "Anything left unirrigated through a dry spell that averages about 66 days",
+    "Early-blooming fruit on low ground in April, when the median last freeze at the airport falls on 8 April",
+    "Cool-season greens through July and August heat"
    ],
-   "orchard": "Major Pacific Northwest pear and wine region."
+   "orchard": "Pears are the valley’s signature crop: the Bear Creek Orchards that became Harry & David date from 1885, and the Rogue Valley and Hood River are Oregon’s main pear regions. Subdivisions and vineyards have replaced many orchards, and the Rogue Valley wine region is described as Oregon’s warmest and driest. A 1978 study evaluated wind machines for frost protection under southern Oregon’s inversions.",
+   "homeGarden": "About 208 frost-free days and roughly 1,900 growing degree days (base 10 °C) suit tomatoes, peppers, squash and melons, provided they are watered through a summer that is almost rainless. The 2023 USDA map puts the valley floor in zone 8b; plan for spring frosts into April, and expect some summers to bring heavy smoke."
   },
   "risks": {
    "wildfire": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The human-caused Almeda Drive Fire of 8 September 2020 burned about 1,300 ha between Ashland and Medford, destroyed more than 2,800 structures, much of it in Talent and Phoenix, and killed three people. EPA expects the area burned in the Northwest in an average year to more than double by the end of the century."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The city names the New Year’s 1997 storm as its most recent major flood, when rain and early snowmelt pushed streams across the Bear Creek watershed to 100-year levels; flooding along Bear Creek is a recurring problem."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Jackson County declared a drought emergency on 31 March 2021, and the Talent Irrigation District shut off its whole system on 15 June 2021 to stretch its supply. EPA expects less summer streamflow for irrigation as Cascade snowpack declines."
    },
    "extremeHeat": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The station-corrected record averages about 31 days a year above 35 °C. The airport’s 1991–2020 normals give about 11 days a year at 37.8 °C or more, and it tied its all-time record of 46 °C on 28 June 2021."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −7.3 °C in the station-corrected record; the airport’s lowest reading, −23 °C, dates from 13 December 1919."
    },
    "smoke": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "An Oregon DEQ-based count gives Medford 142 days of smoke-degraded air from 2013 to 2024, 122 of them since 2017, against 22 days from 2000 to 2012; readings reached the hazardous level in Medford and Ashland on 8 August 2018."
    },
    "storm": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Valley-floor snow is uncommon, about 9 cm a year at the airport (1991–2020); in February 2019 storms brought valley-floor snow to Medford, while heavy wet snow in the Umpqua Basin to the north caused outages lasting days or weeks."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Most of the city is flat valley floor; Jackson County publishes a landslide susceptibility map built on DOGAMI statewide modelling, worth checking for hillside lots on the valley edges."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland behind the Coast Range and the Klamath Mountains; no coastal exposure."
    }
   },
   "scores": {
@@ -144,110 +171,673 @@
    "tradeoff": 48
   },
   "relocationFit": [
-   "orchardists",
-   "remote workers"
+   "regional medical hub",
+   "long growing season",
+   "dry sunny summers",
+   "retirees"
   ],
   "travelFit": [
-   "Crater Lake",
-   "Rogue River rafting",
-   "pear harvest"
+   "Crater Lake gateway",
+   "spring wildflower hikes",
+   "theatre in Ashland",
+   "wine tasting",
+   "pear country"
   ],
-  "whoWouldLove": "Sun-seekers who still want Oregon scenery.",
-  "whoMightNot": "Fog-haters in winter; smoke-sensitive lungs.",
+  "whoWouldLove": "People who want long, dry, sunny summers, about 208 frost-free days for a garden, a regional airport and two hospitals in town, and Crater Lake, the Table Rocks and Ashland’s theatres within a drive.",
+  "whoMightNot": "Anyone with heart or lung conditions who cannot leave in a bad smoke summer, anyone who wilts at a month of days above 35 °C, and anyone who dislikes grey, stagnant inversion weeks in winter.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 44,
    "accessFriction": 42,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Medford",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Medford, Oregon (economy, transportation)",
+     "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "National Park Service — Crater Lake directions (Medford airport and Highway 62)",
+     "url": "https://www.nps.gov/crla/planyourvisit/directions.htm"
+    },
+    {
+     "label": "Wikipedia — Central Point, Oregon (2020 population)",
+     "url": "https://en.wikipedia.org/wiki/Central_Point,_Oregon"
     }
-   ]
-  }
+   ],
+   "note": "Medford is southern Oregon’s service centre: Asante Rogue Regional Medical Center and Providence Medford Medical Center are in the city, and the Rogue Valley International–Medford Airport, Oregon’s third-busiest, handles more than a million passengers a year. Interstate 5 runs through town; Wikipedia states that no passenger trains serve Medford, and an Amtrak Thruway bus connects to the Coast Starlight at Klamath Falls."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "ashland-or",
+    "label": "Ashland, OR",
+    "note": "About 20 km southeast, up the valley at an elevation of about 595 m at the foot of the Siskiyous: the atlas record gives about 159 frost-free days against Medford’s 208, winter nights a little below freezing rather than just above, and summer afternoons near 30 °C rather than 32 °C."
+   },
+   {
+    "placeId": "klamath-falls-upper-klamath-basin-or",
+    "label": "Klamath Falls, OR",
+    "note": "About 91 km east, across the Cascades at an elevation of about 1,250 m: about half Medford’s rain, winter nights near −5 °C, about 106 frost-free days, and snow on the ground on about 50 days a year."
+   },
+   {
+    "label": "Crater Lake National Park",
+    "note": "About 94 km northeast in the Cascades, reached from Medford by Highway 62. Park headquarters averages about 12.5 m of snowfall a year, down from about 15.5 m in the 1930s."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Medford",
+    "role": "hub",
+    "population": "85,824 (2020)",
+    "note": "County seat of Jackson County since 1927 and the region’s medical and air-travel centre; Interstate 5 runs through the middle of the city."
+   },
+   {
+    "name": "Central Point",
+    "role": "town",
+    "population": "18,997 (2020)",
+    "note": "Shares Medford’s northwestern border and hosts the Jackson County Fair each July; named in 1852 for a crossroads in the middle of the valley."
+   },
+   {
+    "name": "Jacksonville",
+    "role": "town",
+    "population": "3,020 (2020)",
+    "note": "Gold-rush county seat about 8 km west, bypassed by the railroad in 1884; its historic district became a National Historic Landmark in 1966."
+   },
+   {
+    "name": "Phoenix",
+    "role": "town",
+    "population": "4,475 (2020)",
+    "note": "Settled about 1850 and laid out in 1854, about 8 km southeast on Interstate 5; much of it burned in the Almeda Drive Fire of 8 September 2020."
+   },
+   {
+    "name": "Talent",
+    "role": "town",
+    "population": "6,282 (2020)",
+    "note": "About 12 km southeast on Bear Creek; roughly a third of the town was destroyed in the Almeda Drive Fire."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Hike Upper or Lower Table Rock",
+    "kind": "trail",
+    "season": "spring",
+    "note": "Two andesite-capped mesas about 16 km north-northwest of downtown, rising about 240 m above the valley, managed by the Bureau of Land Management and The Nature Conservancy; more than 200 kinds of wildflowers grow there, and the endemic dwarf woolly meadowfoam blooms for about ten days in April around vernal pools."
+   },
+   {
+    "label": "Ride or walk the Bear Creek Greenway",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "A paved multi-use path of about 32 km that links Ashland, Talent, Phoenix, Medford and Central Point along Bear Creek, run by Jackson County Parks."
+   },
+   {
+    "label": "Climb Roxy Ann Peak in Prescott Park",
+    "kind": "vista",
+    "season": "spring",
+    "note": "Medford’s largest park, about 7 km² set aside in the 1930s, covers the summit of Roxy Ann Peak, about 8 km east-northeast of downtown at an elevation of 1,090 m."
+   },
+   {
+    "label": "Walk Jacksonville’s historic district",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "More than 100 buildings from the gold-rush county seat, a National Historic Landmark since 1966, about 8 km west; it is also home to the Britt Festival."
+   },
+   {
+    "label": "Drive to Crater Lake National Park",
+    "kind": "nature",
+    "season": "summer",
+    "note": "Highway 62 leads from Medford to the park’s West Entrance, which the Park Service keeps open year-round; check the Park Service site for this year’s road and facility dates."
+   },
+   {
+    "label": "See a play at the Oregon Shakespeare Festival",
+    "kind": "culture",
+    "season": "spring to autumn",
+    "note": "Founded in 1935 by Angus Bowmer in Ashland, about 20 km southeast; it now stages classic and new plays in three theatres for audiences of about 350,000 to 400,000 a year."
+   },
+   {
+    "label": "Visit the Harry & David flagship store",
+    "kind": "food-drink",
+    "season": "autumn",
+    "note": "The Country Village store in Medford was the one shop the company kept when it closed nearly all its retail stores in April 2020; the orchards and packing operation are here."
+   }
+  ]
  },
  "experience": {
-  "feel": "Medford feels like a hot, dry bowl set in the middle of green western Oregon. The Klamath and Siskiyou mountains wring out Pacific storms, so the Rogue Valley floor gets nearly rainless summers with July afternoons near 34°C — perfect for pears and wine grapes, grim when wildfire smoke settles in — and winters when cold fog pools on the valley floor for days.",
+  "feel": "Hot and dry in summer, still and grey in winter. July afternoons reach about 34 °C in the station-corrected record with humidity near 40%, nights drop about 18 °C below the afternoon high, and about 553 mm of rain falls in a year, almost all of it between October and May.",
   "seasons": {
-   "winter": "Fog and low cloud pool in the valley under inversions while the hills above sit in sun. Afternoons average 10°C and nights hover just above freezing.",
-   "spring": "Pear orchards bloom white in April. Afternoons average 19°C, rain tapers off, and frost on clear nights is the growers' concern.",
-   "summer": "Dry heat near 32°C by day with almost no rain, and nights that cool to about 14°C. The open question each year is how much smoke arrives.",
-   "autumn": "Pear and grape harvest in warm, dry September weather. Afternoons average 21°C for the season, and the rain returns in earnest in November."
+   "winter": "Afternoons near 10 °C and nights near 0.5 °C, with the most rain of the year, about 106 mm in December. Inversions can hold freezing fog and smoke over the valley floor, and the airport averages about 9 cm of snowfall a year (1991–2020); snow lies on the ground on about one day.",
+   "spring": "Afternoons climb from about 15 °C in March to 24 °C in May as the rain tapers. Orchards bloom while the median last freeze at the airport still falls on 8 April, and wildflowers fill the Table Rocks.",
+   "summer": "Afternoons near 32 °C and nights near 14 °C, with about 31 days a year above 35 °C and only about 4 mm of rain in July. In bad fire years smoke settles in the valley for weeks.",
+   "autumn": "September afternoons still reach about 29 °C before easing to about 13 °C in November. Pear and grape harvests come in, and the first rains of October and November end the fire season."
   },
-  "travelerFit": "Travelers use it as the hub for Crater Lake, the Rogue River, and the Shakespeare festival in Ashland just up the valley.",
-  "residentFit": "The regional center for southern Oregon, with hospitals and an airport. It suits people who want dry summers and a long growing season and can tolerate smoke and winter fog.",
-  "texture": "Wildfire is the dominant risk: the 2020 Almeda fire burned through Talent and Phoenix a short way up the valley. Smoke now marks many summers."
+  "travelerFit": "Visitors use Medford as the base for Crater Lake by Highway 62, spring hikes on the Table Rocks, the historic district and the Britt Festival in Jacksonville, and the Oregon Shakespeare Festival in Ashland, with the region’s main airport in town.",
+  "residentFit": "It suits people who want a full-service small city, with two hospitals, an airport and Interstate 5, a long growing season and sunny summers, and who can plan around smoke, heat and winter inversion air.",
+  "texture": "The enclosed valley that ripens the pears also holds what the air carries. In winter inversions trap fog and pollutants; in summer wildfire smoke can fill the same bowl, and the Almeda Drive Fire of 2020 showed that fire can reach the towns themselves."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Medford AP normals",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to Medford airport (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected to GHCN-Daily USW00024225 (Medford Intl AP, 5.4 km, 35 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Medford Intl AP (USW00024225)",
+    "kind": "noaa",
+    "note": "July normal high about 33.1 °C; snowfall normals by month (about 8.6 cm a year).",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024225.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Medford Intl AP (USW00024225)",
+    "kind": "noaa",
+    "note": "About 61 days a year at 32.2 °C or more, 11 at 37.8 °C or more, 64 nights at or below freezing; median last spring freeze 8 April, first autumn freeze 29 October.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024225.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon",
+    "kind": "usda",
+    "note": "Rogue Valley floor at Medford shaded 8b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Oregon (EPA 430-F-16-039, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
+   },
+   {
+    "label": "National Weather Service Medford — February 2019 climate summary",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/mfr/ClimateSummaries/Feb_2019_Climate_Summary.pdf"
+   },
+   {
+    "label": "National Park Service — Crater Lake weather and snowfall",
+    "kind": "other",
+    "url": "https://www.nps.gov/crla/planyourvisit/weather.htm"
+   },
+   {
+    "label": "National Park Service — Crater Lake directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/crla/planyourvisit/directions.htm"
+   },
+   {
+    "label": "Wikipedia — Medford, Oregon (history, climate, economy, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+   },
+   {
+    "label": "Wikipedia — 2020 Oregon wildfires (Almeda Drive Fire)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2020_Oregon_wildfires"
+   },
+   {
+    "label": "Wikipedia — Table Rocks",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Table_Rocks"
+   },
+   {
+    "label": "Wikipedia — Takelma",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Takelma"
+   },
+   {
+    "label": "Wikipedia — Rogue River Wars",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rogue_River_Wars"
+   },
+   {
+    "label": "Wikipedia — Harry & David",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Harry_%26_David"
+   },
+   {
+    "label": "Wikipedia — Camp White",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Camp_White"
+   },
+   {
+    "label": "USDA NRCS — Medford official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MEDFORD.html"
+   },
+   {
+    "label": "OPB — Southern Oregon keeps breaking records for unhealthy air (search result)",
+    "kind": "other",
+    "url": "https://opb.org/article/2021/10/14/southern-oregon-keeps-breaking-records-for-unhealthy-air"
+   },
+   {
+    "label": "City of Medford — Floodplain information (search result)",
+    "kind": "other",
+    "url": "https://www.medfordoregon.gov/Government/Departments/Planning/FloodInformation"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with temperature corrected to Medford airport (GHCN-Daily USW00024225, 5.4 km away, 35 overlapping years); the validation is rated high. Snowfall, freeze dates and heat-day counts are the airport’s 1991–2020 NOAA normals, and airport normals are drier than the grid (about 468 mm against 553 mm a year) because the periods and footprints differ. The rain shadow is documented; how strongly cold air pools in particular low spots is inferred from terrain, not measured. The hardiness zone is read from the 2023 USDA map and agrees with the grid’s coldest night of an average year (−7.3 °C). The soil pH range is an editor’s estimate; risk levels and scores are editorial, and smoke-day counts, drought and flood details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Longer fire season; earlier snowmelt on Crater Lake rim.",
-   "outlook2100": "Irrigation demand rises; smoke exposure worsens.",
+   "outlook2050": "EPA reports that most of Oregon has warmed by about 1.1 °C over the past century and that Cascade snowpack has fallen about 20% since 1950; by 2050 it expects snow to melt three to four weeks earlier, leaving less water in streams in summer, when Rogue Valley irrigation needs it most. No downscaled projection for Medford is used here.",
+   "outlook2100": "EPA expects the area burned by forest fires in the Northwest in an average year to more than double by the end of the century, and notes that more fires pollute the air. For a valley that already traps smoke, that points to more smoky summers, though how many is not projected here.",
    "keyShifts": [
     {
-     "variable": "Summer water demand",
-     "direction": "up"
+     "variable": "Cascade snowpack and summer streamflow",
+     "direction": "down",
+     "note": "Snowpack down about 20% since 1950; melt likely three to four weeks earlier by 2050 (EPA)."
     },
     {
-     "variable": "Wildfire smoke",
-     "direction": "up"
+     "variable": "Area burned by wildfire",
+     "direction": "up",
+     "note": "EPA expects the Northwest’s average burned area to more than double by 2100."
+    },
+    {
+     "variable": "Smoke-degraded air days",
+     "direction": "up",
+     "note": "A DEQ-based count rose from 22 days in 2000–2012 to 142 in 2013–2024."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "In the station-corrected record, June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020."
     }
    ],
-   "resilienceNote": "Water rights and smoke are the twin constraints."
-  }
- },
- "history": {
-  "why": "Medford’s distinctness is summer drought at 42°N plus a reliable irrigation network. The Coast Range and Klamaths intercept Pacific moisture, leaving the Rogue floor with sunny, arid summers that feel closer to the Sacramento Valley than to Portland. Bear Creek and Rogue diversions turn that dryness into orchard climate: high light, large diurnal swings, and enough winter chill for pears and grapes. Winter inversions then trap fog and smoke in the same bowl that ripens fruit in August. Nearby Jacksonville is cooler and hillier; the coast is another planet of fog and rain. The rain-shadow sanctuary is the mechanism. Irrigation is what made it a city.",
-  "immersive": "July in Medford smells like hot oak leaves and irrigation water. Afternoons routinely climb through the low thirties, the sky hard and clear because the Klamaths have already wrung the Pacific dry. Nights drop hard enough that valley fog can pool by morning, a gray lid over Bear Creek until the sun burns it off. Winter is the inversion season: cold, sometimes smoky, with pears dormant under a still ceiling. Spring arrives as a white corridor of blossom along the laterals. About 550 mm of rain falls in a typical year, almost none of it in summer. The climate that fills fruit with sugar is the same climate that makes unirrigated lawns a short experiment.",
-  "feel": "Medford feels like a slice of inland California tucked into southern Oregon. The Klamath and Siskiyou mountains block the Pacific's clouds, so summers in the Rogue Valley are long, hot and bone-dry — perfect for pears and wine grapes, less perfect when wildfire smoke settles in the bowl. Winters flip the script: the valley fills with cold, damp fog for days at a time while the surrounding hills sit in sunshine. Spring blossom and autumn harvest are the glorious in-between.",
-  "seasons": {
-   "winter": "Cool and foggy — afternoons near 10°C, nights near freezing, and stretches when a lid of cold air traps fog over the valley floor for days at a time, while the hilltops and Mount Ashland bask in the sun above. Rain comes with Pacific storms, snow is uncommon on the valley floor but frequent in the mountains, and the orchards stand bare and quiet.",
-   "spring": "Blossom time — afternoons warming from about 15°C in March to 24°C by late May, the pear orchards bursting into white bloom in April, and a pleasant mix of sun and showers. Frost on clear nights is the orchardists' great worry, and wind machines whir in the orchards to keep the cold air moving.",
-   "summer": "Hot, dry and bright — afternoons near 33°C and often climbing past 38°C, nights cooling to around 13°C in the dry air, and almost no rain from June to September. Wildfire smoke from the surrounding mountains can fill the valley for days or weeks in bad fire years. The Rogue River offers rafting and fishing, and the Oregon Shakespeare Festival in nearby Ashland draws crowds.",
-   "autumn": "Harvest season — afternoons near 28°C in September cooling to about 13°C by November, pears and wine grapes coming in from the orchards and vineyards, and the first rains of October washing the summer's smoke from the air. Oaks and vineyards turn gold, and the mountains get their first snow."
+   "resilienceNote": "Water and air are the constraints. Irrigation depends on mountain snow stored in reservoirs, and a dry year such as 2021 shut one district down for at least two weeks. In the editor’s reading, summer smoke and winter inversions both come from the same enclosed valley, and warming does not change that shape."
   },
-  "travelerFit": "Visitors come for Crater Lake and the Rogue River, rafting and steelhead fishing, the pear orchards and wineries of the Rogue Valley, and the Shakespeare festival a short drive away in Ashland.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Ashland (≈20 km SE, ≈150 m higher)",
-    "note": "Up the valley at the foot of the Siskiyous, Ashland runs a little cooler in summer and wetter in winter, with a touch more snow."
+    "id": "dry-floor-of-the-rogue",
+    "title": "The dry floor of the Rogue Valley",
+    "paragraphs": [
+     "Medford sits in a rain shadow between the Cascade Range and the Siskiyou Mountains, and much of the rain that soaks western Oregon falls on the mountains before it reaches the valley. The station-corrected record gives about 553 mm a year, with about 106 mm in December and only about 4 mm in July; the longest dry spell of an average year runs about 66 days. The airport’s 1991–2020 normals are drier still, about 468 mm.",
+     "The dry summer air lets afternoons heat strongly and nights cool fast. July afternoons average about 34 °C in the corrected record and the summer day–night swing is close to 18 °C, against about 9 °C in winter. The airport averages about 61 days a year at 32.2 °C or more (1991–2020), and it has twice reached 46 °C, on 20 July 1946 and 28 June 2021.",
+     "Snow is a small part of the picture. The airport averages about 9 cm of snowfall a year (1991–2020), and the grid shows snow on the ground on about one day in an average year. The Table Rocks, about 16 km north-northwest, report light winds and about 460 mm of rain a year, which fits the same sheltered pattern."
+    ]
    },
    {
-    "label": "Crater Lake rim (≈90 km NE, ≈1,700 m higher)",
-    "note": "Up in the Cascades, the rim of Crater Lake averages more than 10 m of snow a year and stays snowbound well into July."
+    "id": "inversions-frost-and-fog",
+    "title": "Inversions: frost, fog and trapped air",
+    "paragraphs": [
+     "On calm, clear nights the valley floor loses heat, and cold air settles beneath warmer air above it. Wind machines are meant to stir that warmer layer down onto blossoms, and a 1978 study by Earl Bates and Porter Lombard evaluated temperature inversions and wind machines for frost protection in southern Oregon. The airport’s median last spring freeze is 8 April and its first autumn freeze 29 October.",
+     "In winter the same layering can persist for days. The Weather Service office in Medford issues freezing fog advisories when visibility in the valley drops to about 400 m or less, and air stagnation advisories when an inversion near the ground traps pollutants. Medford’s Wikipedia article reports that such inversions can last for weeks.",
+     "How much colder a particular hollow is than a slope above it has not been measured here. The corrected grid gives about 53 frost nights a year and a coldest night near −7.3 °C, but those are 1 km means; a low orchard and a hillside lot a short drive apart may differ."
+    ]
+   },
+   {
+    "id": "fire-and-smoke-season",
+    "title": "Fire and smoke season",
+    "paragraphs": [
+     "On 8 September 2020, during unusually strong winds across Oregon, the Almeda Drive Fire started in Ashland. It burned about 1,300 ha and destroyed more than 2,800 structures, most of them in Talent and Phoenix, with parts of Medford and Ashland also hit; three people died. Officials called it human-caused, and a man was charged with arson for a fire that merged with it.",
+     "Smoke reaches the valley far more often than flame. A count based on Oregon DEQ monitoring gives Medford 22 days of smoke-degraded air from 2000 to 2012 and 142 from 2013 to 2024, 122 of them since 2017; on 8 August 2018 readings reached the hazardous level in Medford and Ashland. EPA expects the area burned across the Northwest to keep growing, so in the editor’s reading smoke planning belongs in any move here."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Medford lies on the floor of the Rogue Valley with the Klamath and Siskiyou mountains between it and the Pacific and the Cascades to the east. Pacific storms leave much of their rain on those ranges, so the station-corrected record gives about 553 mm a year and only about 4 mm in July. Summer afternoons average near 32 °C, with about 31 days above 35 °C. In winter the enclosed valley holds still air, and inversions trap fog and smoke over the floor. Irrigation districts fed by mountain reservoirs turned that dry heat into pear orchards, and the same bowl now collects wildfire smoke in bad summers.",
   "history": [
-   "On 11 October 1923, three brothers named DeAutremont jumped aboard a Southern Pacific train as it slowed at the Siskiyou Pass south of Medford, forced the engineer to stop at the mouth of Tunnel 13, and set off a dynamite charge to blow open the mail car, believing it held a fortune in gold. They used so much dynamite that the explosion killed the mail clerk and set the car on fire, destroying anything they might have stolen. In a panic, they shot the engineer, the fireman and a brakeman and fled into the forest with nothing. One of the largest manhunts in American history followed, with wanted posters printed in several languages and sent around the world. The brothers were finally caught in 1927, one of them serving in the army in the Philippines under a false name.",
-   "The Rogue Valley was home to the Takelma, Shasta and other peoples, who fished salmon in the river and gathered acorns in the oak savannas. In 1851 gold was found in a creek near what became Jacksonville, and miners flooded in. Clashes between miners and Native people grew into the Rogue River Wars of 1853 to 1856; after a massacre of a Takelma village by volunteers in 1855, the fighting turned savage, and by 1856 the survivors had been marched or shipped north to reservations. When the railroad arrived in 1883, it bypassed Jacksonville, and a new town called Medford was laid out on Bear Creek, named after Medford, Massachusetts.",
-   "Pears made Medford famous. Orchardists discovered that the valley's hot summers and cool nights produced fruit of extraordinary sweetness, and by the 1910s the Rogue Valley's pear orchards were selling around the world. During the Second World War, the army built Camp White just north of town to train some 40,000 soldiers. The orchards later gave way to suburbs and vineyards, and Medford became southern Oregon's commercial and medical centre. In September 2020 the Almeda Fire swept through the towns of Talent and Phoenix just south of Medford, destroying some 2,600 homes in a single afternoon."
+   "The Rogue Valley was home to the Takelma, whose name means “(Those) Along the River”, and to Latgawa and Shasta people. Takelma villages lay along the Rogue, where they netted and speared salmon, and they gathered acorns from Oregon white oak and California black oak and dug camas. Miners founded a camp on Jackson Creek in 1851, and conflict grew into the Rogue River War of 1855–1856. In 1856 most survivors were removed to the Coast (Siletz) and Grand Ronde reservations; Takelma descendants are citizens of the Confederated Tribes of Siletz Indians and the Confederated Tribes of the Grand Ronde Community.",
+   "Medford is a railroad town. In 1883 surveyors for the Oregon and California Railroad staked the line near Bear Creek instead of through Jacksonville, and David Loring named the new depot town after Medford, Massachusetts. A team platted 82 blocks by December 1883, a post office opened in February 1884, and the town was incorporated on 24 February 1885. In 1927 Medford took the county seat from Jacksonville, and Interstate 5 was completed beside downtown in 1967.",
+   "Fruit and timber built the economy, with pears, peaches and grapes on the valley floor; between the Second World War and the 1960s the city also had a reputation as a sundown town. Today health care leads, with two major medical centres, and the city counted 85,824 people in 2020. On 8 September 2020 the Almeda Drive Fire destroyed more than 2,800 structures between Ashland and Medford, most in Talent and Phoenix."
   ],
-  "deepTitle": "Pears and robbers",
+  "deepTitle": "Pears, rocks, rails",
   "deep": [
-   "The DeAutremont brothers — twins Ray and Roy, and their younger brother Hugh — had planned the robbery for months. They left behind a pair of overalls, which a pioneering crime scientist in Berkeley, Edward Heinrich, studied with a microscope; from fir pitch, a scrap of paper and the wear on the pockets, he deduced that the wearer was a left-handed lumberjack of a certain height and age. The description helped identify the brothers. All three were sentenced to life in prison. They were eventually released one by one, decades later; Hugh died of cancer within a year of his parole in 1958.",
-   "In 1934, in the depths of the Depression, two brothers who ran a pear orchard in Medford, Harry and David Rosenberg, could not sell their large, delicate Comice pears. They travelled to New York and San Francisco and personally presented boxes of their fruit to business executives, suggesting they send the pears to clients as Christmas gifts. It worked. The company they built, Harry & David, became one of the biggest mail-order fruit businesses in America, and its Fruit-of-the-Month Club began in 1938.",
-   "Jacksonville, the old gold-rush county seat a few kilometres west of Medford, lost its importance when the railroad passed it by. Because it was too poor to modernise, its brick and wooden buildings survived almost unchanged, and in 1966 the entire town became a National Historic Landmark. Each summer the Britt Festival holds concerts on a hillside in the old town.",
-   "In 1935 a teacher named Angus Bowmer staged two Shakespeare plays in a crumbling roofless theatre in Ashland, with boxing matches held in the afternoons to cover the costs. The Oregon Shakespeare Festival grew into one of the oldest and largest professional theatres in the United States, drawing hundreds of thousands of visitors to the valley each year."
+   "North of the city the Table Rocks show the valley’s deeper past. About seven million years ago a lava flow some 71 km long, likely from Olson Mountain near today’s Lost Creek Lake, ran down the ancestral Rogue River; the river has since eroded about 90 percent of it, leaving two andesite-capped mesas standing about 240 m above the valley, an example of inverted relief. The Takelma had several names for them, among them Di’tani, “rock above”.",
+   "Samuel Rosenberg bought Comice pear orchards on Bear Creek in 1910 after seeing their fruit at the 1909 Alaska–Yukon–Pacific Exposition, and his sons Harry and David took over in 1914 and sold the pears in Europe. When the Depression cut that trade, they turned to American buyers and began selling by mail in 1934, with a first magazine advertisement in Fortune in 1936. The firm became Harry and David in 1946.",
+   "Days after Pearl Harbor, Congress funded an Army training base on the Agate Desert north of town. Camp White was dedicated on 15 September 1942 and at its peak held nearly 40,000 people, then the second-largest city in Oregon. The camp closed in 1946, and the civilian community that replaced it took the name White City.",
+   "On 11 October 1923 the DeAutremont brothers stopped Southern Pacific Train No. 13 in Tunnel 13 near the Siskiyou Pass and blew open the mail car with a charge far stronger than they had planned. They killed the engineer, the fireman, a brakeman and the mail clerk, and fled with nothing. A University of California chemist, Edward Heinrich, read a left-handed lumberjack from a pair of abandoned overalls, and the brothers were caught after a four-year manhunt."
   ]
  },
  "hero": {
-  "file": "Upper Table Rock 1.jpg",
-  "alt": "Upper Table Rock mesa above the Rogue Valley near Medford, Oregon"
- }
+  "file": "Medford Oregon.jpg",
+  "alt": "Aerial view of Medford, Oregon, on the floor of the Rogue Valley, photographed on 3 July 2010"
+ },
+ "draftSources": [
+  {
+   "field": "place.elevationM",
+   "claim": "Medford elevation 437 m in the infobox",
+   "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Medford is approximately 43 km north of the California border",
+   "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Valley separated from the coast by a high section of the Southern Oregon Coast Range; west of the Cascades, north side of the Siskiyous",
+   "url": "https://en.wikipedia.org/wiki/Rogue_Valley"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Roxy Ann Peak summit at an elevation of 1,090 m, on the east side of the city",
+   "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+  },
+  {
+   "field": "place.biome",
+   "claim": "Oak savanna, chaparral and mixed woodland around the Table Rocks; Oregon white oak",
+   "url": "https://en.wikipedia.org/wiki/Table_Rocks"
+  },
+  {
+   "field": "place.koppen",
+   "claim": "Mediterranean climate (Köppen Csa)",
+   "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Rain shadow between the Cascade Range and Siskiyou Mountains; drier and sunnier than the Willamette Valley",
+   "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Rain shadow created by the Klamath Mountains (Table Rocks climate)",
+   "url": "https://en.wikipedia.org/wiki/Table_Rocks"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Winter temperature inversions in Medford can last for weeks",
+   "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "NWS Medford issues air stagnation advisories for the Rogue Valley during inversions",
+   "url": "https://mesonet3.agron.iastate.edu/api/1/nwstext/202501161949-KMFR-WWUS76-NPWMFR"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Harry & David headquartered in Medford with orchards there",
+   "url": "https://en.wikipedia.org/wiki/Harry_%26_David"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Almeda Drive Fire, 8 September 2020, destroyed much of Phoenix and Talent",
+   "url": "https://en.wikipedia.org/wiki/Phoenix,_Oregon"
+  },
+  {
+   "field": "place.climate.snowCm",
+   "claim": "MLY-SNOW-NORMAL by month in cm: 2.5, 3.0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0.3, 2.3 (USW00024225)",
+   "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024225.csv"
+  },
+  {
+   "field": "place.climate.hardinessZone",
+   "claim": "2023 USDA map shades the Medford valley floor 8b",
+   "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Medford series: very deep, moderately well drained, mixed alluvium on stream terraces and alluvial fans; established in Jackson County 1911; typical pedon pH 6.6 and 6.4 in upper horizons (search result)",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MEDFORD.html"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Central Point series: very deep, well drained, granitic and metamorphic alluvium; type location at the Southern Oregon branch experiment station (search result)",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CENTRAL_POINT.html"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Past agriculture of pears, peaches and wine grapes",
+   "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Bear Creek pear orchards dated from 1885; Comice pears",
+   "url": "https://en.wikipedia.org/wiki/Harry_%26_David"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Oregon’s primary pear regions are Hood River and the Rogue Valley (search result)",
+   "url": "https://www.oregonencyclopedia.org/articles/pears_the_pear_industry/"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Subdivisions, vineyards and urban encroachment have replaced many Rogue Valley pear orchards (search result)",
+   "url": "https://goodfruit.com/medfords-pear-industry-rebounds"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Rogue Valley is the warmest and driest of Oregon’s wine regions (search result)",
+   "url": "https://en.wikipedia.org/wiki/Rogue_Valley_AVA"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Evaluation of Temperature Inversions and Wind Machine on Frost Protection in Southern Oregon (Bates and Lombard, 1978), cited in the article",
+   "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+  },
+  {
+   "field": "place.growability.tricky",
+   "claim": "Median last spring freeze (0 °C, 50%) 8 April; first autumn 29 October; 204-day season",
+   "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024225.csv"
+  },
+  {
+   "field": "place.risks.wildfire",
+   "claim": "Almeda Drive: about 1,300 ha, 8–14 September, human-caused, 3,000+ structures, 3 fatalities; more than 2,800 structures destroyed between Ashland, Talent and Phoenix",
+   "url": "https://en.wikipedia.org/wiki/2020_Oregon_wildfires"
+  },
+  {
+   "field": "place.risks.wildfire",
+   "claim": "Area burned by forest fires in the Northwest likely to more than double by the end of the century",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
+  },
+  {
+   "field": "place.risks.flood",
+   "claim": "1997 New Year’s storm the most recent major flood in Medford (search result)",
+   "url": "https://www.medfordoregon.gov/Government/Departments/Planning/FloodInformation"
+  },
+  {
+   "field": "place.risks.flood",
+   "claim": "New Year’s Eve 1997 rain and early snowmelt pushed streams in the Bear Creek watershed to 100-year levels (search result)",
+   "url": "https://ashlandoregon.gov/191/Flood-Protection"
+  },
+  {
+   "field": "place.risks.flood",
+   "claim": "Flooding has become a regular problem along Bear Creek",
+   "url": "https://en.wikipedia.org/wiki/Bear_Creek_(Rogue_River_tributary)"
+  },
+  {
+   "field": "place.risks.drought",
+   "claim": "Jackson County declared a drought emergency on 31 March 2021 (search result)",
+   "url": "https://ashlandtidings.com/environment/2021/03/31/jackson-county-declares-drought-disaster-2"
+  },
+  {
+   "field": "place.risks.drought",
+   "claim": "Talent Irrigation District shut its entire system on 15 June 2021 (search result)",
+   "url": "https://www.ijpr.org/environment-energy-and-transportation/2021-06-15/talent-irrigation-district-shuts-off-flows-for-at-least-two-weeks"
+  },
+  {
+   "field": "place.risks.drought",
+   "claim": "Decline in summer streamflow may reduce water available for irrigation",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
+  },
+  {
+   "field": "place.risks.extremeHeat",
+   "claim": "ANN-TMAX-AVGNDS-10.6 days a year at 37.8 °C or more; 61.2 days at 32.2 °C or more (1991–2020)",
+   "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024225.csv"
+  },
+  {
+   "field": "place.risks.extremeHeat",
+   "claim": "Record high 46 °C on 20 July 1946 and 28 June 2021",
+   "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+  },
+  {
+   "field": "place.risks.extremeCold",
+   "claim": "Lowest recorded −23 °C on 13 December 1919",
+   "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+  },
+  {
+   "field": "place.risks.smoke",
+   "claim": "Medford smoke-degraded air: 22 days 2000–2012; 142 days 2013–2024, 122 of them 2017–2024 (search result)",
+   "url": "https://www.oregon.gov:443/deq/wildfires/Documents/wf2024wfTrendsRep.pdf"
+  },
+  {
+   "field": "place.risks.smoke",
+   "claim": "8 August 2018 air quality reached the hazardous level in Ashland and Medford (search result)",
+   "url": "https://www.ijpr.org/environment-energy-and-transportation/2018-08-08/rogue-valley-air-peaks-at-hazardous-level-wednesday-night"
+  },
+  {
+   "field": "place.risks.smoke",
+   "claim": "Southern Oregon keeps breaking records for unhealthy air (2021, search result)",
+   "url": "https://opb.org/article/2021/10/14/southern-oregon-keeps-breaking-records-for-unhealthy-air"
+  },
+  {
+   "field": "place.risks.storm",
+   "claim": "Annual snowfall normal about 8.6 cm, 1991–2020",
+   "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024225.csv"
+  },
+  {
+   "field": "place.risks.storm",
+   "claim": "February 2019: valley-floor snow on the 10th; about 20–30 cm of wet snow in the Umpqua Basin, outages lasting days, even weeks",
+   "url": "https://www.weather.gov/media/mfr/ClimateSummaries/Feb_2019_Climate_Summary.pdf"
+  },
+  {
+   "field": "place.risks.landslide",
+   "claim": "Jackson County landslide susceptibility raster based on DOGAMI statewide modelling (search result)",
+   "url": "https://jcportal.jacksoncountyor.gov/server/rest/services/Terrain/Landslide_Susceptibility/MapServer/2/iteminfo"
+  },
+  {
+   "field": "place.nearbyContrasts",
+   "claim": "Crater Lake park headquarters averages 12.5 m of snow a year, down from 15.5 m in the 1930s",
+   "url": "https://www.nps.gov/crla/planyourvisit/weather.htm"
+  },
+  {
+   "field": "place.nearbyContrasts",
+   "claim": "From the west (Medford) follow Highway 62 to the West Entrance, open year-round",
+   "url": "https://www.nps.gov/crla/planyourvisit/directions.htm"
+  },
+  {
+   "field": "place.nearbyContrasts",
+   "claim": "Crater Lake coordinates 42.95, −122.10 (distance computed)",
+   "url": "https://en.wikipedia.org/wiki/Crater_Lake"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Medford 85,824 (2020); county seat from 1927; I-5 through the city",
+   "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Central Point 18,997 (2020), shares southern border with Medford, Jackson County Fair in July, named 1852",
+   "url": "https://en.wikipedia.org/wiki/Central_Point,_Oregon"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Jacksonville 3,020 (2020); railway bypassed it in 1884; NHL 1966; Britt Festival",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville,_Oregon"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Phoenix 4,475 (2020); settled c. 1850, laid out 1854; burned 8 September 2020",
+   "url": "https://en.wikipedia.org/wiki/Phoenix,_Oregon"
+  },
+  {
+   "field": "place.settlementsWithinZone",
+   "claim": "Talent 6,282 (2020); roughly a third destroyed by the Almeda Drive Fire",
+   "url": "https://en.wikipedia.org/wiki/Talent,_Oregon"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Table Rocks: about 240 m above the valley; BLM and The Nature Conservancy; 200+ wildflower species; dwarf woolly meadowfoam blooms about ten days in April",
+   "url": "https://en.wikipedia.org/wiki/Table_Rocks"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Bear Creek Greenway: paved multi-use trail of about 32 km linking Ashland, Talent, Phoenix, Medford and Central Point (search result)",
+   "url": "https://www.jacksoncountyor.gov/departments/parks/greenway/bear_creek_greenway.php"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Prescott Park about 7.0 km² set aside in the 1930s, includes Roxy Ann summit",
+   "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Oregon Shakespeare Festival founded 1935 by Angus Bowmer; three theatres; 350,000 to nearly 400,000 visitors a year",
+   "url": "https://en.wikipedia.org/wiki/Oregon_Shakespeare_Festival"
+  },
+  {
+   "field": "place.thingsToDo",
+   "claim": "Harry & David kept only its flagship Country Village store in Medford after April 2020 closures",
+   "url": "https://en.wikipedia.org/wiki/Harry_%26_David"
+  },
+  {
+   "field": "place.liveSignals",
+   "claim": "Two major medical centres; airport Oregon’s third-busiest with over a million passengers; no passenger trains route through Medford; Thruway bus to Klamath Falls",
+   "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+  },
+  {
+   "field": "place.liveSignals",
+   "claim": "Closest airport with commercial flights is in Medford",
+   "url": "https://www.nps.gov/crla/planyourvisit/directions.htm"
+  },
+  {
+   "field": "place.relocationFit",
+   "claim": "Mild climate and isolation make the valley a popular retirement destination",
+   "url": "https://en.wikipedia.org/wiki/Rogue_Valley"
+  },
+  {
+   "field": "experience.seasons.winter",
+   "claim": "Annual snowfall normal about 8.6 cm, 1991–2020",
+   "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024225.csv"
+  },
+  {
+   "field": "experience.seasons.winter",
+   "claim": "Freezing fog advisories for the Rogue Valley when visibility drops to about 400 m or less (search result)",
+   "url": "https://mesonet3.agron.iastate.edu/api/1/nwstext/202501161949-KMFR-WWUS76-NPWMFR"
+  },
+  {
+   "field": "profile.climateChange",
+   "claim": "Most of Oregon warmed about 1.1 °C; Cascade snowpack down 20% since 1950; melt three to four weeks earlier by 2050",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "Inversions can last for weeks",
+   "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "Air stagnation advisories when a surface inversion traps pollutants (search result)",
+   "url": "https://mesonet3.agron.iastate.edu/api/1/nwstext/202501161949-KMFR-WWUS76-NPWMFR"
+  },
+  {
+   "field": "profile.deepSections",
+   "claim": "Almeda Drive Fire human-caused; man arrested for arson for a fire that merged with it; unusually high winds in early September",
+   "url": "https://en.wikipedia.org/wiki/2020_Oregon_wildfires"
+  },
+  {
+   "field": "history.history",
+   "claim": "Takelma means “(Those) Along the River”; salmon, acorns from Oregon white oak and California black oak, camas; removal in 1856 to Coast (Siletz) and Grand Ronde; descendants enrolled in Siletz and Grand Ronde tribes",
+   "url": "https://en.wikipedia.org/wiki/Takelma"
+  },
+  {
+   "field": "history.history",
+   "claim": "Takelma, Latgawa and Shasta in the Bear Creek Valley",
+   "url": "https://en.wikipedia.org/wiki/Bear_Creek_(Rogue_River_tributary)"
+  },
+  {
+   "field": "history.history",
+   "claim": "Mining camp on Jackson Creek in 1851; Rogue River War 1855–1856; removal of about 1,400 to the Coast Reservation and others to Grand Ronde",
+   "url": "https://en.wikipedia.org/wiki/Rogue_River_Wars"
+  },
+  {
+   "field": "history.history",
+   "claim": "Railroad surveyors 1883; named by David Loring after Medford, Massachusetts; 82 blocks platted by December 1883; post office 6 February 1884; incorporated 24 February 1885; county seat 1927; I-5 completed 1967; sundown-town reputation; health care economy",
+   "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Table Rocks: seven-million-year-old trachyandesitic flow about 71 km long, likely from Olson Mountain; river eroded 90 percent; inverted relief; Takelma name Di’tani “rock above”",
+   "url": "https://en.wikipedia.org/wiki/Table_Rocks"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Samuel Rosenberg bought Comice orchards in 1910 after the Alaska–Yukon–Pacific Exposition; sons took over 1914; mail order 1934; Fortune ad 1936; renamed 1946",
+   "url": "https://en.wikipedia.org/wiki/Harry_%26_David"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Camp White funded 12 December 1941, dedicated 15 September 1942, nearly 40,000 people at peak, second-largest city in Oregon, deactivated April 1946, became White City",
+   "url": "https://en.wikipedia.org/wiki/Camp_White"
+  },
+  {
+   "field": "history.deep",
+   "claim": "11 October 1923 robbery of Train No. 13 at Tunnel 13; four crew killed; Heinrich’s overalls analysis; four-year manhunt",
+   "url": "https://en.wikipedia.org/wiki/DeAutremont_Brothers"
+  },
+  {
+   "field": "hero",
+   "claim": "Aerial image of Medford, Oregon, 3 July 2010, by Little Mountain 5, CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Medford_Oregon.jpg"
+  }
+ ]
 }

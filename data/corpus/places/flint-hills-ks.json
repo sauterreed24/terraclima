@@ -10,22 +10,20 @@
   "name": "Flint Hills",
   "lat": 38.3706,
   "lon": -96.5428,
-  "elevationM": 400,
-  "reliefContext": "A ~320 km north–south band of chert-capped Permian limestone rising 60–100 m above adjacent lowlands — the rock was too hard and cherty to be plowed, which is the entire reason the prairie survived here.",
-  "biome": "Tallgrass prairie (big bluestem, Indiangrass, switchgrass) — the largest intact tract remaining in North America",
-  "koppen": "Cfa",
+  "elevationM": 368,
+  "reliefContext": "Cottonwood Falls sits at an elevation of 368 m on the south side of the Cottonwood River, inside the Flint Hills: a band of Permian limestone and shale hills, many capped with chert gravel, that the Park Service says averages about 97 km wide and runs from the southern Nebraska border into northern Oklahoma.",
+  "biome": "Tallgrass prairie of big bluestem, Indiangrass and switchgrass, kept open by fire and grazing; the Flint Hills are the largest region of tallgrass prairie still unplowed (National Park Service)",
+  "koppen": "Dfa / Cfa margin",
   "archetypes": [
-   "thermal-belt",
-   "badland-steppe"
+   "cold-air-pool"
   ],
   "drivers": [
-   "aspect-slope",
    "continentality",
-   "river-moderation"
+   "cold-air-drainage"
   ],
-  "summaryShort": "The last great tallgrass prairie — 1.6 million hectares of chert-uplifted limestone that plow-and-cornfield agriculture could not conquer.",
-  "summaryImmersive": "The Flint Hills exist because the rock beneath them won. When 19th-century settlers tried to break the sod, their plows broke instead — the Permian limestone here is shot through with chert nodules that shatter steel. So one of the continent's great ecosystems survived almost by accident: roughly 1.6 million hectares of unbroken tallgrass prairie, the single largest remnant of what once covered some 69 million hectares of mid-North America. Climate is continental humid subtropical, on the cusp of Dfa territory to the north — hot muggy summers, mild sunny winters broken by periodic arctic outbreaks, and a spring wildfire season that the ranching community has turned into a cultural event. Ride the Tallgrass Prairie Preserve at dawn in June and the grass is already chest-high; by September it's taller than a person on horseback.",
-  "whyDistinct": "The Flint Hills preserve the only remaining tallgrass prairie of landscape scale — the ecosystem, the deep-rooted soil, and the Permian-limestone topographic break that drives steep aspect-driven contrasts at fine scale. Fire is part of the climate: the April–May 'range burning' window produces some of the most intense managed-fire atmospheric signatures observed in North America.",
+  "summaryShort": "Cottonwood Falls lies in the Flint Hills, where chert-studded limestone kept the plow out, ranchers burn the grass each spring, and the largest unplowed tallgrass region survives.",
+  "summaryImmersive": "By autumn the bluestem in the bottomlands of the Tallgrass Prairie National Preserve can stand over 2.4 m high, turning amber. The reason it is still here lies underfoot. The Permian limestones of the Flint Hills carry bands of chert, and weathering leaves a clay soil full of chert gravel that settlers could not plow, so this became cattle country rather than cropland. Fire keeps it open: each spring ranchers burn on average about 850,000 ha across the hills, and the smoke becomes a regional air-quality question. Cottonwood Falls, the Chase County seat, sits beside the Cottonwood River at an elevation of 368 m. Its climate is plain continental grassland: winter nights near −6 °C, summer afternoons near 32 °C, about 946 mm of precipitation a year, and thunderstorms whose winds cross open grass with no trees to stop them.",
+  "whyDistinct": "Two things set the Flint Hills apart from the farmed plains around them. The Permian limestones here carry bands of chert that weather out as a gravelly clay soil too rocky to plow, so the grass stayed and ranching took over. And the grass is kept by fire: prescribed burns, on average about 850,000 ha each spring, hold back eastern red cedar and other woody plants. The climate itself is ordinary continental grassland, where Gulf moisture meets Canadian air. Cold air settling in the Cottonwood valley on calm nights is inferred from the terrain; no local measurement of it was found.",
   "climate": {
    "tempHighC": [
     5.6,
@@ -120,94 +118,91 @@
    "diurnalWinterC": 12
   },
   "soil": {
-   "texture": "Florence / Clime cherty silt loam over Permian limestone",
+   "texture": "Florence and Matfield series on the uplands, formed in residuum from cherty limestone and full of chert fragments; deeper alluvial soils in the creek and river bottoms",
    "drainage": "good",
    "phRange": [
-    6.6,
-    7.6
-   ],
-   "organicMatterPct": [
-    3,
-    5
+    5.6,
+    7.8
    ],
    "waterHolding": "moderate",
-   "notes": "The cherty soil profile is precisely why the prairie was never plowed — the same reason it still sequesters some of the deepest carbon of any soil in North America."
+   "notes": "The official Florence series description says the soil is deep and well drained on upland hillslopes, formed in residuum from cherty limestone, and gives its reaction as moderately acid to neutral in one section and slightly acid to slightly alkaline in another; Matfield is its neighbour on the flatter ridgetops. The pH range of 5.6–7.8 is the editor’s estimate spanning those USDA reaction classes, and the water-holding rating is an editor’s estimate; test before planting."
   },
   "growability": {
    "score": 60,
    "hardinessZone": "6b",
    "growsWell": [
-    "Native prairie forage",
-    "Sorghum",
-    "Hay and grass-fed beef",
-    "Hardy fruit (peach on valley slopes)",
-    "Market-garden vegetables on limestone-flat ground"
+    "Native warm-season grasses for grazing: big bluestem, Indiangrass and switchgrass",
+    "Prairie wildflowers; the Park Service counts over 300 species of forbs in tallgrass prairie",
+    "Apples from the K-State recommended list, such as Gala, Jonathan and Redfree",
+    "Peaches from K-State’s list such as Intrepid, whose patent describes flower buds that survive cold that injures standard peach buds"
    ],
    "tricky": [
-    "Anything needing deep tillage on the uplands",
-    "Acid-loving plants",
-    "Blueberries"
+    "Apricots and peaches, which K-State calls by far the most vulnerable Kansas fruit trees to late frost",
+    "Tilled beds or root crops on cherty upland soil that settlers could not plow",
+    "Plants rated only for zone 7a or warmer"
    ],
-   "homeGarden": "Valley farms on Cottonwood River alluvium are productive; uplands are for grazing. Peaches on south-facing limestone benches can outperform nominal hardiness zone by a solid half-step."
+   "homeGarden": "The 2023 USDA map puts Chase County in zone 6b. The Cottonwood Falls station’s median freeze-free season runs about 180 days, from 19 April to 18 October (1991–2020 normals), and July afternoons average about 33 °C in the grid record, so midsummer watering matters. Upland soils are gravelly with chert; the deeper bottomland soils near the river are easier to work.",
+   "orchard": "K-State horticulturists rank apricots and peaches as the Kansas tree fruits most exposed to late frost because they bloom early; the trees usually survive but may bear little or nothing that year. The Cottonwood Falls station’s median last spring freeze is 19 April (1991–2020 normals), so apples from K-State’s cultivar list are the safer choice, and a peach with cold-hardy flower buds such as Intrepid is a better gamble than most."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "worsening",
-    "note": "Prescribed fire is central to management; wildfire risk rises with cured fuel load under drought."
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "Ranchers burn on average about 850,000 ha of the Flint Hills each spring (EPA, 2026). In March 2021 a wind-driven grass fire that rekindled near Burns in Marion County burned an estimated 1,600–2,800 ha (reports differed), reached near Cedar Point in Chase County and destroyed two homes that the Associated Press described as abandoned."
    },
    "flood": {
-    "level": "moderate",
+    "level": "elevated",
     "trend": "worsening",
-    "note": "Flash flooding on Cottonwood and Kansas River tributaries."
+    "note": "Cottonwood Falls has flooded many times, including in June and July 1951, when heavy rain flooded cities across Kansas. The wettest five days of an average year bring about 123 mm in the 1996–2025 grid record, and EPA reports river flood levels rising in eastern Kansas."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The longest dry spell of an average year runs about 30 days in the grid record. EPA reports Kansas soils drying and expects hotter, drier summers, with the longest rainless stretch likely three or four days longer seventy years from now (2016)."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 19 days a year pass 35 °C in the 1996–2025 grid record; the Cottonwood Falls station averages about 7 days at or above 37.8 °C (1991–2020 normals), and its record is 47.8 °C on 18 July 1936. EPA expects four times as many such days in Kansas by 2050."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year reaches about −19 °C in the grid record and frost comes on about 112 nights a year; the station’s record low is −34.4 °C on 13 February 1905, and the Park Service warns of ice after night freezes."
    },
    "smoke": {
-    "level": "moderate",
-    "trend": "worsening",
-    "note": "Prescribed-burn smoke creates regionally notable air-quality events in April."
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "Spring prescribed burns lower air quality across the region; the Kansas Department of Health and Environment (KDHE) runs the voluntary Flint Hills Smoke Management Plan and a smoke-modeling tool, works with EPA Region 7 and the Kansas Department of Agriculture, and issues air-quality advisories when burn smoke spreads."
    },
    "storm": {
     "level": "elevated",
     "trend": "stable",
-    "note": "Supercell thunderstorms; tornado risk squarely on the western side of Tornado Alley."
+    "note": "Kansas ranks fourth in the nation for tornadoes, most of them between April and June (National Park Service), and averages about 100 a year (EPA); open prairie offers little shelter from wind, hail or lightning."
    },
    "landslide": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "The hills are low benches of limestone and shale capped with chert gravel rather than steep mountain slopes; the editor rates slide risk low, without a local landslide study."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Kansas is landlocked and Cottonwood Falls lies far inland on the Cottonwood River, so storm surge and sea-level rise do not reach it."
    }
   },
-  "localContrast": [
-   {
-    "radiusKm": 25,
-    "summerHighDeltaC": -1,
-    "winterLowDeltaC": 1.5,
-    "note": "Upland prairie runs a degree cooler in afternoon than bottomlands; valleys trap cold air at night but warm faster in sun."
-   }
-  ],
   "nearbyContrasts": [
    {
-    "label": "Manhattan, KS",
-    "note": "About 90 km north — Kansas State and the Konza Prairie Biological Station; same ecosystem, bigger amenities."
+    "label": "Manhattan, KS and Konza Prairie",
+    "note": "About 91 km north, where the Big Blue River meets the Kansas River. The Konza Prairie Biological Station lies about 10 km south of Manhattan; run by Kansas State University as a long-term ecological research site, its watersheds are burned at set intervals. In the 1951 flood downtown Manhattan lay under water about 2.4 m deep."
    },
    {
     "label": "Emporia, KS",
-    "note": "50 km east — edge of the Hills; flatter, more farmable, less distinctive."
+    "note": "About 31 km east, where US 50 meets Interstates 35 and 335; a city of 24,139 (2020) at the eastern edge of the hills and the centre of the Emporia Micropolitan Statistical Area, to which Cottonwood Falls belongs."
+   },
+   {
+    "label": "Osage Hills, Oklahoma",
+    "note": "Oklahomans generally call the same geologic formation the Osage Hills; The Nature Conservancy’s Tallgrass Prairie Preserve near Pawhuska, with a large bison herd, is the largest of the four tallgrass preserves in the Flint Hills."
    }
   ],
   "scores": {
@@ -221,224 +216,1308 @@
   "liveSignals": {
    "costPressure": 38,
    "accessFriction": 44,
-   "note": "Cottonwood Falls and the Tallgrass Preserve anchor a quiet ranch economy, but spring burn smoke, limited specialty care beyond Manhattan or Emporia, and a thin winter job market are the live-here filter.",
+   "note": "Chase County counted 2,572 people at the 2020 census, all of them in rural areas, with a median age of 45.4, and 24.4% of its housing units stood vacant. Cottonwood Falls belongs to the Emporia Micropolitan Statistical Area; Emporia lies about 31 km east.",
    "sources": [
     {
-     "label": "Tallgrass Prairie National Preserve — NPS",
-     "url": "https://www.nps.gov/tapr/"
+     "label": "Wikipedia — Chase County, Kansas (2020 census population, rural share, housing vacancy)",
+     "url": "https://en.wikipedia.org/wiki/Chase_County,_Kansas"
     },
     {
-     "label": "Chase County — community profile",
-     "url": "https://www.chasecountyks.com/"
+     "label": "Wikipedia — Cottonwood Falls, Kansas (2020 census, Emporia micropolitan area)",
+     "url": "https://en.wikipedia.org/wiki/Cottonwood_Falls,_Kansas"
     },
     {
-     "label": "Konza Prairie Biological Station LTER",
-     "url": "https://konza.k-state.edu/"
+     "label": "Wikipedia — Emporia, Kansas (Emporia Micropolitan Statistical Area includes Chase County)",
+     "url": "https://en.wikipedia.org/wiki/Emporia,_Kansas"
     }
    ]
   },
   "relocationFit": [
-   "ranchers",
-   "prairie-restoration researchers",
-   "quiet-country remote workers"
+   "ranching and grazing land",
+   "quiet rural living",
+   "prairie research and conservation work"
   ],
   "travelFit": [
+   "tallgrass prairie hiking",
+   "bison viewing",
+   "scenic drives",
    "spring burning season",
-   "wildflower pilgrimages",
-   "dark-sky stargazing",
-   "symphony-in-the-flint-hills attendees"
+   "small-town history"
   ],
-  "whoWouldLove": "Anyone who romances big-sky silence and tallgrass ecology; anyone who wants to see what the middle of the continent looked like in 1820.",
-  "whoMightNot": "Mountain-topography seekers; those needing Pacific-cool summers.",
-  "confidence": "high",
+  "whoWouldLove": "People who want wide grassland, big skies and a working ranch landscape; hikers and naturalists drawn to bison, prairie chickens and hundreds of prairie wildflowers; readers of PrairyErth who want to walk its county.",
+  "whoMightNot": "Anyone sensitive to smoke in the spring burning season, anyone who wants shade, mountains or cool summers, and anyone who needs city services close by: every Chase County resident lived in a rural area at the 2020 census.",
+  "confidence": "moderate",
   "settlementsWithinZone": [
    {
-    "name": "Manhattan",
+    "name": "Cottonwood Falls",
     "role": "hub",
-    "population": "~54,000",
-    "note": "Northern anchor; home of Kansas State and the Konza Prairie; the urban doorway to the Hills."
+    "population": "851 (2020)",
+    "note": "Chase County seat on the south side of the Cottonwood River; its 1873 courthouse, designed by John G. Haskell, is the oldest in continual use in Kansas."
+   },
+   {
+    "name": "Strong City",
+    "role": "town",
+    "population": "386 (2020)",
+    "note": "About 3 km north of Cottonwood Falls on US 50 and the BNSF line; renamed in 1881 for Santa Fe railway executive William Barstow Strong, the national preserve lies just north on K-177."
    },
    {
     "name": "Council Grove",
     "role": "town",
-    "population": "~2,100",
-    "note": "Santa Fe Trail waypoint with preserved 19th-century stone storefronts."
-   },
-   {
-    "name": "Cottonwood Falls",
-    "role": "town",
-    "population": "~880",
-    "note": "Chase County seat; French-Second-Empire courthouse anchors a storybook main street."
-   },
-   {
-    "name": "Strong City",
-    "role": "village",
-    "population": "~440",
-    "note": "Gateway to the Tallgrass Prairie National Preserve at Spring Hill Ranch."
+    "population": "2,140 (2020)",
+    "note": "Morris County seat about 33 km north, a Santa Fe Trail stop whose Main Street follows the old trail; the Kaw reservation of 1846 was centred here."
    },
    {
     "name": "Matfield Green",
     "role": "hamlet",
-    "population": "~50",
-    "note": "Tiny ranching hamlet on the Flint Hills Scenic Byway (K-177); the symbolic heart of quiet-Hills ranching culture."
+    "population": "49 (2020)",
+    "note": "Small Chase County city on K-177 about 24 km south, kept going in part by a colony of artists and writers and by the nearby Pioneer Bluffs ranch."
    },
    {
     "name": "Cassoday",
-    "role": "hamlet",
-    "population": "~130",
-    "note": "'Prairie Chicken Capital of the World'; famed Sunday motorcycle gathering."
+    "role": "village",
+    "population": "113 (2020)",
+    "note": "Butler County city about 38 km south-southwest, at the southern end of the Flint Hills Scenic Byway; it calls itself the “Prairie Chicken Capital of the World”."
    },
    {
-    "name": "Elmdale",
-    "role": "ranching",
-    "population": "~50",
-    "note": "Historic stone ranch headquarters dot the surrounding Cottonwood River valley."
+    "name": "Emporia",
+    "role": "hub",
+    "population": "24,139 (2020)",
+    "note": "Lyon County seat about 31 km east, at the junction of US 50 with Interstates 35 and 335, on the eastern edge of the Flint Hills."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Tour the Tallgrass Prairie National Preserve (Spring Hill Ranch)",
+    "label": "Walk the Tallgrass Prairie National Preserve",
     "kind": "nature",
-    "season": "year-round; June – September for tall grass",
-    "note": "4,400-hectare national preserve with a free-ranging bison herd and restored 1880s limestone ranch buildings."
-   },
-   {
-    "label": "Attend Symphony in the Flint Hills",
-    "kind": "culture",
-    "season": "one Saturday evening in June",
-    "note": "Kansas City Symphony performs on the open prairie; tickets lottery-allocated."
-   },
-   {
-    "label": "Hike Konza Prairie's Nature Trail",
-    "kind": "trail",
     "season": "year-round",
-    "note": "KSU biological station with three loop distances; one of the continent's most-studied grasslands."
+    "note": "Run by the National Park Service with The Nature Conservancy, which owns most of the land; more than 64 km of trails cross the former Spring Hill/Z-Bar Ranch, home to a bison herd since 2009. The preserve lies about 7 km north-northwest of Cottonwood Falls."
+   },
+   {
+    "label": "Take the Community Connection Trail from the courthouse",
+    "kind": "trail",
+    "season": "spring",
+    "note": "A trail of about 3 km from the Chase County courthouse in Cottonwood Falls into Strong City; from there the Bottomland Nature Trail joins the preserve’s Fox Creek Trail system. Cycling is not allowed inside the preserve."
    },
    {
     "label": "Drive the Flint Hills Scenic Byway (K-177)",
     "kind": "vista",
-    "season": "year-round; most vivid late April and September",
-    "note": "~75 km of ridgetop two-lane between Council Grove and Cassoday."
+    "season": "autumn",
+    "note": "A National Scenic Byway from Interstate 35 at Cassoday north to Council Grove, through Matfield Green and Strong City; the Park Service warns that K-177 by the preserve has no shoulder and blind hills."
    },
    {
-    "label": "Watch prescribed range burning",
-    "kind": "seasonal",
-    "season": "late March – mid April",
-    "note": "The night-time burn lines from I-35 overpasses are one of the great under-reported American natural spectacles."
+    "label": "Hike the Konza Prairie loops",
+    "kind": "trail",
+    "season": "spring",
+    "note": "Kansas State University’s research prairie, about 10 km south of Manhattan and about 80 km north of Cottonwood Falls, opens three loop trails to the public, about 4 km, 7 km and 10 km long."
    },
    {
-    "label": "Stargaze at Chase State Fishing Lake",
-    "kind": "stargazing",
-    "season": "year-round",
-    "note": "Short drive from Cottonwood Falls into genuinely Bortle-2 skies."
-   },
-   {
-    "label": "Attend the Flint Hills Rodeo at Strong City",
-    "kind": "culture",
-    "season": "first weekend of June",
-    "note": "Oldest consecutively-held rodeo in Kansas, since 1937."
-   },
-   {
-    "label": "Explore Pioneer Bluffs historic ranch at Matfield Green",
+    "label": "See the Chase County Courthouse",
     "kind": "historic",
-    "season": "April – October",
-    "note": "Restored early-20th-century ranch site preserving Flint Hills cattle culture."
+    "season": "year-round",
+    "note": "Built in 1873 and designed by John G. Haskell, architect of the Kansas State Capitol; listed on the National Register of Historic Places and still the county’s courthouse."
+   },
+   {
+    "label": "Visit Pioneer Bluffs ranch",
+    "kind": "historic",
+    "season": "summer",
+    "note": "An early-twentieth-century ranch headquarters of about a dozen farm buildings just north of Matfield Green on K-177, listed on the National Register of Historic Places."
+   },
+   {
+    "label": "Watch the spring burning season",
+    "kind": "seasonal",
+    "season": "spring",
+    "note": "Ranchers burn on average about 850,000 ha across the Flint Hills each spring; watch from public roads, and check the Kansas Department of Health and Environment’s smoke information if you are sensitive to smoke."
+   },
+   {
+    "label": "Flint Hills Discovery Center, Manhattan",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A science and history museum about the Flint Hills, opened in Manhattan in April 2012."
    }
   ]
  },
  "experience": {
-  "feel": "The Flint Hills feel like the last great tallgrass prairie that geology saved — 1.6 million hectares of chert-studded limestone that broke settlers' plows, leaving big bluestem and Indiangrass standing taller than a person on horseback by September.",
+  "feel": "Wind moving through tall grass, a long horizon of rounded limestone hills with few trees, cattle and bison on the slopes, and in spring the smell of smoke from burning pasture.",
   "seasons": {
-   "winter": "Mild by Plains standards — afternoons near 6°C, nights near −7°C, periodic arctic outbreaks, and the range waiting for the April burning window.",
-   "spring": "Fire season — the managed range-burning window in March and April producing some of the continent's most intense fire atmospheric signatures, then grass greening fast as afternoons climb through the 20s.",
-   "summer": "Hot and humid — highs near 33°C, muggy afternoons, and chest-high prairie grass on the largest intact tallgrass remnant in North America.",
-   "autumn": "Golden and wind-scoured — bluestem turning, the first hard frosts in October, and a landscape that reads as timeless because the rock beneath it refused to be plowed."
+   "winter": "Winter afternoons average near 7 °C and nights near −6 °C in the grid record; frost comes on about 112 nights a year and snow lies on the ground on about 38 days. The Park Service notes that snowstorms only occasionally leave accumulations, but ice after night freezes makes roads slick.",
+   "spring": "Burning season: ranchers set fire to the pastures, and a few days after a spring rain fresh green grass comes up. Afternoons climb from about 14 °C in March to 25 °C in May, May is the wettest month at about 140 mm, and most Kansas tornadoes come between April and June.",
+   "summer": "Afternoons average near 32 °C and nights near 19 °C, with about 19 days a year above 35 °C. Wildflowers bloom and fade in waves; the Park Service suggests hiking early, before the heat, and staying off open prairie when storms bring lightning.",
+   "autumn": "Afternoons fall from about 28 °C in September to 14 °C in November. The grass turns amber and in some bottomlands stands over 2.4 m high, migrating birds pass south in flocks, and the station’s median first freeze is 18 October (1991–2020 normals)."
   },
-  "travelerFit": "Visitors come for the Tallgrass Prairie Preserve, spring range-burning spectacle, and the largest intact tallgrass prairie on the continent.",
-  "residentFit": "It rewards ranching families, prairie ecologists, and people who want continental humid-subtropical seasons tied to a working grassland economy.",
-  "texture": "A landscape-scale prairie survivor — the main things to weigh are hot humid summers, declining chill hours for fruit, and fire-weather windows shifting earlier in spring."
+  "travelerFit": "Come for the national preserve’s trails and bison, the Flint Hills Scenic Byway and the courthouse town of Cottonwood Falls; spring burning season and tall autumn grass are the most striking times.",
+  "residentFit": "Suits people who want rural quiet in a county of 2,572 people (2020), ranching or conservation work, and Emporia’s services about 31 km east; spring smoke, summer heat and storms are part of the deal.",
+  "texture": "The tradeoffs are spring smoke, about 19 days a year above 35 °C, tornado season from April to June, and a thin rural economy: 24.4% of Chase County’s housing units stood vacant in 2020."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Cottonwood Falls & Manhattan normals",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Cottonwood Falls, KS (USC00141858), monthly",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "note": "Station at an elevation of 375.5 m.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00141858.csv"
    },
    {
-    "label": "Konza Prairie Biological Station LTER",
-    "kind": "academic"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Cottonwood Falls, KS (USC00141858), annual and seasonal",
+    "kind": "noaa",
+    "note": "Median last spring freeze 19 April, first autumn freeze 18 October; about 6.8 days a year at or above 37.8 °C; about 965 mm of precipitation a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00141858.csv"
    },
    {
-    "label": "Tallgrass Prairie National Preserve — NPS",
-    "kind": "other",
-    "url": "https://www.nps.gov/tapr/"
-   },
-   {
-    "label": "USDA NRCS — Florence Series",
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Kansas",
     "kind": "usda",
-    "url": "https://planthardiness.ars.usda.gov/"
+    "note": "Chase County shaded zone 6b (−20.6 to −17.8 °C); checked by sampling the map’s colours against the legend.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/KS300_HS.png"
+   },
+   {
+    "label": "US EPA — What Climate Change Means for Kansas (EPA 430-F-16-018, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ks.pdf"
+   },
+   {
+    "label": "US EPA Region 7 — Fire, Air Quality, and a Strong Economy in the Flint Hills (23 February 2026)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/ks/desk-regional-administrator-fire-air-quality-and-strong-economy-flint-hills"
+   },
+   {
+    "label": "NPS — Tallgrass Prairie National Preserve, Weather",
+    "kind": "other",
+    "url": "https://www.nps.gov/tapr/planyourvisit/weather.htm"
+   },
+   {
+    "label": "NPS — Tallgrass Prairie National Preserve, A Complex Prairie Ecosystem",
+    "kind": "other",
+    "url": "https://www.nps.gov/tapr/learn/nature/a-complex-prairie-ecosystem.htm"
+   },
+   {
+    "label": "NPS — Tallgrass Prairie National Preserve, Directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/tapr/planyourvisit/directions.htm"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Florence series",
+    "kind": "usda",
+    "note": "Read through search results; the page host was not reachable for this check.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FLORENCE.html"
+   },
+   {
+    "label": "K-State Research and Extension — Horticulture: fruit trees and frost (2023)",
+    "kind": "academic",
+    "note": "Read through search results.",
+    "url": "https://www.ksre.k-state.edu/news/stories/2023/01/horticulture-fruit-trees-and-frost.html"
+   },
+   {
+    "label": "Kansas Historical Society — Symphony in the Flint Hills, Inc. records, 2004–2025",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://www.kansashistory.gov/p/symphony-in-the-flint-hills-inc-records-2004-2025/21165"
+   },
+   {
+    "label": "Wikipedia — Flint Hills",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Flint_Hills"
+   },
+   {
+    "label": "Wikipedia — Cottonwood Falls, Kansas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cottonwood_Falls,_Kansas"
+   },
+   {
+    "label": "Wikipedia — Chase County, Kansas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chase_County,_Kansas"
+   },
+   {
+    "label": "Wikipedia — Tallgrass Prairie National Preserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tallgrass_Prairie_National_Preserve"
+   },
+   {
+    "label": "Wikipedia — Kaw people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kaw_people"
+   },
+   {
+    "label": "Wikipedia — Council Grove, Kansas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Council_Grove,_Kansas"
+   },
+   {
+    "label": "Wikipedia — Strong City, Kansas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Strong_City,_Kansas"
+   },
+   {
+    "label": "Wikipedia — Konza Prairie Biological Station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Konza_Prairie_Biological_Station"
+   },
+   {
+    "label": "Wikipedia — K-177 and the Flint Hills Scenic Byway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Flint_Hills_Scenic_Byway"
+   },
+   {
+    "label": "Wikipedia — Great Flood of 1951",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_Flood_of_1951"
+   },
+   {
+    "label": "Wikipedia — 1931 Transcontinental & Western Air Fokker F-10 crash",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1931_Transcontinental_%26_Western_Air_Fokker_F-10_crash"
+   },
+   {
+    "label": "Wikimedia Commons — Flint Hills - 51424666164.jpg (CC BY 2.0, Larry Mills)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Flint_Hills_-_51424666164.jpg"
+   },
+   {
+    "label": "Wikipedia — Matfield Green, Kansas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Matfield_Green,_Kansas"
+   },
+   {
+    "label": "Wikipedia — Cassoday, Kansas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cassoday,_Kansas"
+   },
+   {
+    "label": "Wikipedia — Emporia, Kansas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Emporia,_Kansas"
+   },
+   {
+    "label": "Wikipedia — Manhattan, Kansas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Manhattan,_Kansas"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Matfield series",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MATFIELD.html",
+    "note": "Read through search results."
+   },
+   {
+    "label": "Lawrence Journal-World — Garden Variety: K-State recommended fruit cultivars (2020)",
+    "kind": "other",
+    "url": "https://www2.ljworld.com/living/home-garden/2020/feb/22/garden-variety-what-to-keep-in-mind-when-planting-fruit-trees",
+    "note": "Read through search results."
+   },
+   {
+    "label": "US patent PP12357 — Peach tree named ‘Intrepid’",
+    "kind": "other",
+    "url": "https://patents.google.com/patent/USPP12357",
+    "note": "Read through search results."
+   },
+   {
+    "label": "Hutchinson Post — Marion and Chase County grass fire (11 March 2021)",
+    "kind": "other",
+    "url": "https://hutchpost.com/posts/a4494ea8-8353-4e1b-8fdc-a8100300ab48",
+    "note": "Read through search results."
+   },
+   {
+    "label": "Associated Press via Washington Times — Grass fire burns through 7,000 acres, 2 homes in Kansas (11 March 2021)",
+    "kind": "other",
+    "url": "https://m.washingtontimes.com/news/2021/mar/11/grass-fire-burns-through-7000-acres-2-homes-in-kan/",
+    "note": "Read through search results; about 2,800 ha."
+   },
+   {
+    "label": "KDHE — Flint Hills Smoke Management Plan",
+    "kind": "other",
+    "url": "https://www.kdhe.ks.gov/DocumentCenter/View/2792/Flint-Hills-Smoke-Management-Plan-PDF",
+    "note": "Read through search results; voluntary plan with a modeling tool."
+   },
+   {
+    "label": "KSHB — KDHE issues air quality advisory due to smoke from prescribed burns in Flint Hills region",
+    "kind": "other",
+    "url": "https://www.kshb.com/news/local-news/kdhe-issues-air-quality-advisory-due-to-smoke-from-prescribed-burns-in-flint-hills-region",
+    "note": "Read through search results."
+   },
+   {
+    "label": "Konza Prairie LTER — Burn history",
+    "kind": "academic",
+    "url": "https://lter.konza.ksu.edu/research/burn-history.html",
+    "note": "Read through search results; burn intervals of 1, 2, 4 and 20 years since 1972."
+   },
+   {
+    "label": "The Nature Conservancy — Tallgrass Prairie Preserve, Oklahoma",
+    "kind": "other",
+    "url": "https://www.nature.org/en-us/get-involved/how-to-help/places-we-protect/tallgrass-prairie-preserve/",
+    "note": "Read through search results."
+   },
+   {
+    "label": "The Nature Conservancy — Tallgrass serenade (Symphony in the Flint Hills)",
+    "kind": "other",
+    "url": "https://www.nature.org/en-us/magazine/magazine-articles/tallgrass-serenade-1/",
+    "note": "Read through search results."
+   },
+   {
+    "label": "1350 KMAN — Symphony in the Flint Hills to end after 2025 event",
+    "kind": "other",
+    "url": "https://1350kman.com/2025/02/symphony-in-the-flint-hills-to-end-after-2025-event/",
+    "note": "Read through search results."
+   },
+   {
+    "label": "K-State — damaged fruit after late freeze (April 2014)",
+    "kind": "academic",
+    "url": "https://www.k-state.edu/news/newsreleases/apr14/damagedfruit42314.html",
+    "note": "Read through search results."
+   },
+   {
+    "label": "Plantmaps — Cottonwood Falls, Kansas hardiness zone",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/kansas/cottonwood-falls/climate-data",
+    "note": "Second source for zone 6b; read through search results."
    }
   ],
-  "confidenceNotes": "Values reflect NOAA Cottonwood Falls 1S and Manhattan stations, 1991–2020; ecosystem descriptions follow Konza Prairie LTER and TNC Tallgrass Prairie Preserve literature.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, for a grid cell at an elevation of 377 m; the datasheet’s validation is a reviewed exception awaiting a station mapping, with moderate confidence. Station figures are NOAA’s 1991–2020 normals for Cottonwood Falls (USC00141858), whose snowfall normals are provisional. Cold air pooling in the Cottonwood valley is an inference from terrain, not a measurement; soil pH is derived from USDA reaction classes; risk levels are editorial.",
   "climateChange": {
-   "outlook2050": "Hotter and more humid summers with declining chill hours; fire-weather windows shifting earlier in spring.",
-   "outlook2100": "Growing season pushes toward Dfa-to-Cfa transition; aridity at the western edge of the Hills rises.",
+   "outlook2050": "EPA (2016) expects Kansas summers to grow hotter and drier, with about four times as many days above 37.8 °C by 2050, drier soils and heavier downpours. No downscaled projection for Chase County is used here.",
+   "outlook2100": "EPA expects the longest rainless stretch of the year to lengthen by three or four days seventy years from now (counted from 2016) while rain on the wettest days keeps increasing; whether tornadoes will become more or less frequent is not known.",
    "keyShifts": [
     {
-     "variable": "Fire-weather window",
-     "direction": "up"
+     "variable": "Days above 37.8 °C",
+     "direction": "up",
+     "note": "EPA: about four times as many in Kansas by 2050."
     },
     {
-     "variable": "Growing season",
-     "direction": "up"
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "Rain on the four wettest days of the year rose about 15% across the Great Plains over the last 50 years (EPA)."
     },
     {
-     "variable": "Chill hours",
-     "direction": "down"
+     "variable": "Soil moisture",
+     "direction": "down",
+     "note": "EPA reports Kansas soils drying over several decades and expects that to continue as warmth raises evaporation."
+    },
+    {
+     "variable": "Recent local temperature",
+     "direction": "mixed",
+     "note": "Against 1991–2020, the 1996–2025 grid record shows summer afternoons warmed by about 0.2 °C and January nights cooled by about 0.1 °C, both within normal variation."
     }
    ],
-   "resilienceNote": "The prairie itself is highly climate-resilient — it evolved under continental variability. The pressure is on the rural ranching economy that maintains it."
+   "resilienceNote": "Konza researchers describe drought, fire and grazing as the processes that maintain this grassland, so the grass itself is adapted to variability. The shift managers watch is woody encroachment by eastern red cedar, and fire, which also brings smoke, is the main tool against it."
   },
   "deepSections": [
    {
-    "id": "flint-hills-chert-prairie",
-    "title": "Why the tallgrass survived here",
+    "id": "chert-and-the-plow",
+    "title": "Chert, limestone and the plow that failed",
     "paragraphs": [
-     "The Flint Hills are not spared prairie by chance. Cherty limestone made the uplands difficult to plow, so grazing and fire remained the dominant land uses while flatter neighboring counties converted to row crops.",
-     "That accident of geology preserves one of the continent's largest intact tallgrass systems. Climate, soil, and ranch economics are inseparable: the same thin rocky ground that frustrates corn supports deep-rooted prairie and cattle range."
+     "The rocks of the Flint Hills were laid down about 250 million years ago, in the Permian, when shallow seas covered Kansas. Many of the limestones carry bands of chert; the most notable, the Florence Limestone Member, shows in road cuts along Interstate 70. Chert dissolves far more slowly than limestone, so weathering leaves a clay soil studded with chert gravel, and most hilltops are capped with it.",
+     "That gravel decided the land use. Corn and wheat farming were not practical where limestone and chert lay just under the soil, so cattle ranching took over, while richer prairie soils to the north were almost entirely turned into farmland. The Park Service calls the Flint Hills the largest region of tallgrass prairie still unplowed, and the EPA and World Wildlife Fund map them as a distinct ecoregion."
     ]
    },
    {
-    "id": "flint-hills-fire-season",
-    "title": "Fire, smoke, and continental storm energy",
+    "id": "fire-and-smoke",
+    "title": "Fire season, and who manages the smoke",
     "paragraphs": [
-     "Prescribed fire is the management heartbeat of the Hills. Spring burns remove woody encroachment, recycle nutrients, and keep grassland open, but they also create regional smoke events that make climate visible to people far beyond the pasture fence.",
-     "Summer then shifts to continental volatility: heat, humidity, supercells, and flash flood risk along creek bottoms. The prairie is resilient to that variability; roads, fences, and rural emergency systems are the parts under pressure."
+     "Fire and grazing renew tallgrass prairie and keep back trees and shrubs. Each spring ranchers and landowners burn on average about 850,000 ha across the Flint Hills, EPA Region 7 wrote in 2026, to feed more than a million head of cattle and to control eastern red cedar. At the national preserve, typically a third of the grassland is burned each year.",
+     "The smoke is a shared problem. The Kansas Department of Health and Environment runs the voluntary Flint Hills Smoke Management Plan and a smoke-modeling tool for rangeland burns, and works with EPA Region 7 and the Kansas Department of Agriculture; KDHE and EPA have encouraged growing-season burns in late summer and early fall, which affect air quality less. Rules and restrictions change, so check KDHE before planning a burn."
+    ]
+   },
+   {
+    "id": "open-ground-weather",
+    "title": "Heat, storms and floods on open grassland",
+    "paragraphs": [
+     "The Park Service describes prairie weather as opposing extremes, with warm Gulf air clashing with cold Canadian air. In the 1996–2025 grid record about 19 days a year pass 35 °C and about 43 nights stay above 20 °C, while the coldest night of an average year reaches about −19 °C. The Cottonwood Falls station has recorded 47.8 °C (July 1936) and −34.4 °C (February 1905).",
+     "Rain comes mostly from spring and summer storms: May is the wettest month at about 140 mm, and the wettest five days of an average year bring about 123 mm. In 1951, rains flooded the Kansas, Neosho and other basins, and Cottonwood Falls was among the towns flooded. Kansas sees about 100 tornadoes a year, and open prairie offers little shelter from lightning or hail."
     ]
    }
   ]
  },
  "history": {
-  "why": "The Flint Hills preserve the only remaining tallgrass prairie of landscape scale because the Permian limestone is shot through with chert that broke plows. That rock, fire, and grazing together kept the grass unplowed. Aspect-driven contrasts at fine scale sit on a 60–100 m topographic break. The March–April range-burning window produces some of the most intense managed-fire atmospheric signatures in North America. The climate is ordinary continental grassland. The reason the prairie survived here is the rock, and fire is still part of the year, not an interruption.",
-  "seasons": {
-   "summer": "Hot, windy and storm-charged — afternoons near 33°C, nights around 20°C, and humid air that builds into towering thunderstorms in late afternoon, with lightning, hail and the occasional tornado sweeping across the open grass. The tallgrass grows shoulder-high by August, wildflowers bloom in waves, and cattle grow fat on the bluestem. Evenings are glorious when the wind drops and the storms pass."
-  },
+  "why": "Cottonwood Falls stands in grass that should have been plowed long ago. The Permian limestone of the Flint Hills is banded with chert, and the gravelly soil it leaves defeated the settlers’ plows, so the hills became cattle range instead of wheat and corn. Fire did the rest. Ranchers still burn the pastures each spring, as fire and grazing have long renewed this prairie, and the smoke now draws state and federal air regulators. The weather is ordinary continental grassland, hot and stormy in summer and cold in winter; what is unusual is the land cover that survived on top of the rock.",
   "history": [
-   "On the morning of 31 March 1931, a Fokker airliner carrying the most famous football coach in America, Knute Rockne of Notre Dame, took off from Kansas City bound for Los Angeles. Over the Flint Hills near the village of Bazaar, the wooden wing broke apart in the air, and the plane plunged into a pasture. All eight people on board were killed. The death of Rockne stunned the nation and set off an investigation that led to stricter aircraft inspections and the end of wooden wings in commercial aviation. A stone memorial now stands in the middle of the tallgrass where the plane came down, on private ranch land that visitors can reach only by arrangement with the family that owns it.",
-   "The Flint Hills got their name from the explorer Zebulon Pike, who crossed them in 1806 and complained of their rough flinty soil. The chert in the limestone is what saved them. The Kaw, Osage, Pawnee and Wichita had hunted bison here for centuries and made tools from the flint, but when settlers arrived with steel ploughs, they found the rocky soil impossible to break. Most of the tallgrass prairie that once covered the Great Plains from Texas to Canada was ploughed under; in the Flint Hills, it survived, and today the region holds most of the tallgrass prairie left on earth.",
-   "Council Grove, where a treaty with the Osage in 1825 opened the Santa Fe Trail, became the last major outfitting stop for wagon trains heading west, and the Kaw were moved onto a reservation there in 1847, before being removed again to Oklahoma in 1873. Cattlemen took over the grasslands, and the Flint Hills became one of America's great grazing regions, with ranchers buying Texas cattle to fatten on the summer grass. In 1996 Congress created the Tallgrass Prairie National Preserve around the historic Spring Hill Ranch, and since 2006 a symphony orchestra has played each June in the middle of the open prairie."
+   "The Kaw, who call themselves Kaáⁿze and gave Kansas its name, are a Dhegihan Siouan people closely related to the Osage. In 1846 they ceded most of their remaining land for a reservation centred on Council Grove, a Santa Fe Trail stop named for a treaty with the Osage for the trail’s right of way. On 4 June 1873 the Kaw were forced south to Indian Territory; the Kaw Nation is now based in Kaw City, Oklahoma.",
+   "Zebulon Pike gave the hills their name in 1806, writing that he “passed very ruff flint hills”. In 1854 the trader Seth Hayes started a cattle ranch on the Cottonwood River, Chase County was organized in 1859 with Cottonwood Falls as its temporary seat, and a post office opened in 1858. The county courthouse went up in 1873, about when the Atchison, Topeka and Santa Fe Railway arrived; its station town was renamed Strong City in 1881.",
+   "Because the rocky ground could not be plowed, the land around the town was divided mainly into farms and cattle ranches, and cattle ranching became the region’s main agricultural activity. In 1996 Congress created the Tallgrass Prairie National Preserve north of Strong City as a public–private partnership, with the land privately owned. Chase County counted 2,572 people in 2020, all of them rural."
   ],
   "deepTitle": "Fire and bluestem",
   "deep": [
-   "The Flint Hills prairie depends on fire. For thousands of years, lightning and Native hunters set the grass alight, burning off the dead growth and keeping trees from invading. Ranchers continue the tradition each spring, setting controlled burns across hundreds of thousands of hectares; at night the lines of flame stretch across the hills, and the smoke can drift as far as Kansas City and Omaha. Within weeks, fresh green grass sprouts from the blackened ground.",
-   "Spring Hill Ranch was built in 1881 by Stephen Jones, a cattleman who had made his fortune in Texas and Colorado. Its three-storey limestone mansion, barn and stone fences, built by skilled stonemasons, showed off the wealth that could be made from grass. After decades of private ownership, the ranch was bought by a conservation trust and became the heart of the national preserve, which reintroduced bison in 2009.",
-   "Chase County, at the centre of the hills, has one of the oldest courthouses in Kansas, a French Second Empire building of 1873 still in use. In 1991 the writer William Least Heat-Moon published PrairyErth, a long, rambling portrait of Chase County built from walks across its grid of townships, and it made the county a literary landmark. Its population is still under three thousand.",
-   "The Konza Prairie Biological Station near Manhattan, managed by Kansas State University, has studied how fire, grazing and climate shape the tallgrass since 1971. Its researchers burn different patches on different schedules and track how grasses, flowers, bison and birds respond. Their findings have helped ranchers and conservationists manage the prairie, and as the climate warms, the region's long records are watched closely for changes in rain and grass."
+   "Spring Hill Ranch began in 1878, when Stephen F. Jones, a cattleman from Tennessee, started buying Flint Hills land; he finished the stone headquarters in 1881 and was an early adopter of enclosed ranching, with stone walls and fences. Later owners included Barney Lantry and George Davis. The National Park Trust bought the ranch in 1994, sold most of it to The Nature Conservancy in 2005, and in 2009 a bison herd began with 13 animals from Wind Cave National Park.",
+   "On 31 March 1931 a Transcontinental and Western Air Fokker F-10 on the first leg of a Kansas City–Los Angeles flight, bound for a stop at Wichita, lost a wing over Chase County and crashed near Bazaar, killing all eight aboard, among them the Notre Dame football coach Knute Rockne. Investigators blamed a wooden wing weakened by moisture, and the crash changed aircraft safety. A monument stands on private land.",
+   "William Least Heat-Moon’s PrairyErth: A Deep Map (1991) made Chase County a literary landmark; it was written while the county argued over whether to create the national preserve. From 2006 the nonprofit Symphony in the Flint Hills held an annual concert on the open prairie, the first at the national preserve; the last was in June 2025.",
+   "Konza Prairie, established in 1971 and now a 3,487 ha research station run by Kansas State University’s Division of Biology, studies how periodic fire, grazing and a variable continental climate sustain tallgrass prairie. It was named a UNESCO biosphere reserve in 1978 and withdrawn in 2017 at the request of the US government."
   ]
  },
  "hero": {
   "file": "Flint Hills - 51424666164.jpg",
-  "alt": "Rolling tallgrass prairie and grazing country in the Flint Hills of Kansas"
+  "alt": "The Flint Hills of Kansas, unusually green in August 2021"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 7 °C, nights near −6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal winter meanHighC 6.8, meanLowC −5.7 (Daymet 1996–2025)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 32 °C, nights near 19 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal summer meanHighC 31.5, meanLowC 19.1 (Daymet 1996–2025)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 946 mm of precipitation a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 946 in the 1996–2025 grid record",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Afternoons about 14 °C in March to 25 °C in May; May wettest at about 140 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC March 14.4, May 24.5; precipMm May 141.7, the highest month",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Afternoons about 28 °C in September to 14 °C in November",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC September 27.9, November 13.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Frost on about 112 nights; snow on the ground on about 38 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frostDays 111.9; snowpackDays 37.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 19 days a year pass 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual daysAbove35C 19.3 in the grid record",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −19 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC −19.2 in the Daymet 1996–2025 datasheet",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Wettest five days of an average year bring about 123 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual wettest5DayMm 122.8 in the Daymet 1996–2025 datasheet",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Longest dry spell of an average year about 30 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longestDrySpellDays 29.6 in the Daymet 1996–2025 datasheet",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[open-ground-weather]",
+    "claim": "About 43 nights a year stay above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual nightsAbove20C 43 in the grid record",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Summer afternoons warmed by about 0.2 °C, January nights cooled by about 0.1 °C against 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020 jjaHighDeltaC 0.2, janLowDeltaC −0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "July afternoons average about 33 °C in the grid record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC July 32.6 in the Daymet record",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfa / Cfa margin",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January mean about −0.9 °C (5.3 high, −7.0 low): Dfa with 0 °C isotherm, Cfa with −3 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfa with 0 °C isotherm, Cfa with −3 °C isotherm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cottonwood_Falls,_Kansas",
+    "quote": "humid continental climate (Dfa) using the 0 °C isotherm, or a humid subtropical climate (Cfa) using the -3 °C isotherm",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median freeze-free season about 180 days, 19 April to 18 October (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00141858.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 04/19; PRBFST-T32FP50 10/18; PRBGSL-T32FP50 180.0",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 7 days a year at or above 37.8 °C at the station (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00141858.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH100 6.8 for Cottonwood Falls, KS",
+    "via": "page"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "About 965 mm a year at the station; station elevation 375.5 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00141858.csv",
+    "quote": "ANN-PRCP-NORMAL 37.99 inches; ELEVATION 375.5; COTTONWOOD FALLS, KS US",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Cottonwood Falls elevation 368 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cottonwood_Falls,_Kansas",
+    "quote": "Elevation 1,207 ft (368 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Cottonwood Falls]",
+    "claim": "Population 851 (2020); south side of the Cottonwood River",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cottonwood_Falls,_Kansas",
+    "quote": "As of the 2020 census, the population of the city was 851. It is located south of Strong City along the south side of the Cottonwood River.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Cottonwood Falls]",
+    "claim": "1873 courthouse by John G. Haskell, oldest in continual use in Kansas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cottonwood_Falls,_Kansas",
+    "quote": "It is the oldest courthouse in continual use in the state of Kansas",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Seth Hayes ranch 1854, Chase County 1859, post office 1858, courthouse 1873, AT&SF arrival",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cottonwood_Falls,_Kansas",
+    "quote": "In 1873 the city's French Renaissance style Chase County courthouse was built; at roughly the same time, the Atchison, Topeka and Santa Fe Railway reached",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Numerous floods; June and July 1951",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cottonwood_Falls,_Kansas",
+    "quote": "There have been numerous floods during the history of Cottonwood Falls. In June and July 1951",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Station record 47.8 °C on 18 July 1936; record low −34.4 °C on 13 February 1905",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cottonwood_Falls,_Kansas",
+    "quote": "118 °F (47.8 °C) on July 18, 1936, while the coldest temperature recorded was −30 °F (−34.4 °C) on February 13, 1905",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Cottonwood Falls belongs to the Emporia Micropolitan Statistical Area",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cottonwood_Falls,_Kansas",
+    "quote": "Cottonwood Falls is part of the Emporia Micropolitan Statistical Area.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Rockne crash monument on private land",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cottonwood_Falls,_Kansas",
+    "quote": "A monument to the crash is located on private property.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Permian limestone and shale; chert gravel capping hilltops",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flint_Hills",
+    "quote": "Most of the hilltops in the region are capped with this chert gravel.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[chert-and-the-plow]",
+    "claim": "Laid down about 250 million years ago; Florence Limestone Member road cuts along I-70",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flint_Hills",
+    "quote": "Numerous roadcuts of the Florence Member are prominent along Interstate 70 in Riley County, Kansas.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Rocky soil could not be plowed, so cattle ranching took over; corn and wheat impractical",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flint_Hills",
+    "quote": "corn and wheat farming were not practical over much of the area since plowing the land wasn't feasible",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Big bluestem, Indian grass and switchgrass; renewed by fire and grazing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flint_Hills",
+    "quote": "Tallgrass prairie is renewed by fire and grazing, which also keeps back the growth of trees and shrubs.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[chert-and-the-plow]",
+    "claim": "EPA and WWF designate the Flint Hills an ecoregion",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flint_Hills",
+    "quote": "The United States Environmental Protection Agency and the World Wildlife Fund have designated the Flint Hills as an ecoregion",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Pike named the hills in 1806: “passed very ruff flint hills”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flint_Hills",
+    "quote": "Explorer Zebulon Pike coined the name the Flint Hills in 1806 when he entered into his journal",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Osage Hills]",
+    "claim": "Oklahomans call the formation the Osage Hills; Pawhuska preserve largest of four",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flint_Hills",
+    "quote": "Four tallgrass prairie preserves are located in the Flint Hills. The largest of these, the Tallgrass Prairie Preserve, in the Osage Hills near Pawhuska",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Flint Hills Discovery Center]",
+    "claim": "Opened in Manhattan in April 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flint_Hills",
+    "quote": "The Flint Hills Discovery Center, a science and history museum focusing on the Flint Hills, opened in Manhattan, Kansas, in April 2012.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Cassoday]",
+    "claim": "“Prairie Chicken Capital of the World”, Butler County, 113 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cassoday,_Kansas",
+    "quote": "Cassoday is a city in Butler County, Kansas, United States. It is known as the “Prairie Chicken Capital of the World”.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "2,572 (2020), median age 45.4, all rural, 24.4% of housing units vacant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chase_County,_Kansas",
+    "quote": "the county had a population of 2,572 and a median age of 45.4 years ... 1,397 housing units, of which 24.4% were vacant",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "PrairyErth (1991) written during the preserve debate",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chase_County,_Kansas",
+    "quote": "In 1991, the county was the subject of the book PrairyErth. The writing of the book coincided with local debate over the establishment of the Tallgrass Prairie National Preserve",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[preserve]",
+    "claim": "NPS and TNC; over 64 km of trails; bison herd since 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tallgrass_Prairie_National_Preserve",
+    "quote": "There are over 40 miles (64 km) of maintained hiking trails in the preserve",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Spring Hill Ranch begun 1878 by Stephen F. Jones of Tennessee; HQ 1881; enclosed ranching",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tallgrass_Prairie_National_Preserve",
+    "quote": "Development of Spring Hill Ranch began in 1878, with land purchases in the Flint Hills by Stephen F. Jones, a cattle rancher originally from Tennessee.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "National Park Trust 1994; TNC 2005; 13 bison from Wind Cave in 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tallgrass_Prairie_National_Preserve",
+    "quote": "established a bison herd with 13 animals in 2009 from Wind Cave National Park",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[fire-and-smoke]",
+    "claim": "Typically a third of the preserve’s grassland burned each year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tallgrass_Prairie_National_Preserve",
+    "quote": "Typically a third of the prairie grasslands is burned each year.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "1996 preserve as a public/private partnership, land privately owned",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tallgrass_Prairie_National_Preserve",
+    "quote": "it would be a public/private partnership, managed by the National Park Service, but the land privately owned",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Strong City]",
+    "claim": "386 (2020); renamed 1881 for William Barstow Strong; US 50 and BNSF",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Strong_City,_Kansas",
+    "quote": "in 1881 it was renamed Strong City after William Barstow Strong",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Council Grove]",
+    "claim": "2,140 (2020); Main Street the old Santa Fe Trail; named for Osage treaty",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Council_Grove,_Kansas",
+    "quote": "The Main street in Council Grove is the old Santa Fe Trail.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Matfield Green]",
+    "claim": "49 (2020); artists and writers; Pioneer Bluffs about a dozen buildings north on K-177",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Matfield_Green,_Kansas",
+    "quote": "It is helped by a small colony of artists and writers who work to preserve the community, along with the nearby historic Pioneer Bluffs ranch headquarters.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Emporia]",
+    "claim": "24,139 (2020); US 50, I-35, I-335; eastern edge of the Flint Hills",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Emporia,_Kansas",
+    "quote": "at the intersection of highways K-99, U.S. Route 50, Interstates 335 and 35",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Kaw (Kaáⁿze), Dhegihan Siouan; 1846 reservation centred on Council Grove; removed 4 June 1873; HQ Kaw City",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kaw_people",
+    "quote": "plus a 256,000 acres reservation centered on Council Grove, Kansas",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Konza established 1971, 3,487 ha, K-State Division of Biology; UNESCO 1978, withdrawn 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Konza_Prairie_Biological_Station",
+    "quote": "The Konza prairie was designated a UNESCO biosphere reserve in 1978.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Konza]",
+    "claim": "About 10 km south of Manhattan; three loop trails about 4, 7 and 10 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Konza_Prairie_Biological_Station",
+    "quote": "three loop hiking trails (approximately 2.6, 4.5, and 6 miles)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Scenic Byway]",
+    "claim": "National Scenic Byway from I-35 at Cassoday to Council Grove",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Flint_Hills_Scenic_Byway",
+    "quote": "stretching from Interstate 35 at Cassoday north to US-56 at Council Grove",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Manhattan]",
+    "claim": "1951 flood left downtown Manhattan under about 2.4 m of water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Flood_of_1951",
+    "quote": "in Manhattan the downtown business district was deluged under 8 feet (2.4 m) of water",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Manhattan]",
+    "claim": "Manhattan at the junction of the Kansas and Big Blue rivers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Manhattan,_Kansas",
+    "quote": "located in northeastern Kansas at the junction of the Kansas River and Big Blue River",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "31 March 1931 TWA Fokker F-10 near Bazaar, eight killed incl. Rockne; moisture-weakened wooden wing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1931_Transcontinental_%26_Western_Air_Fokker_F-10_crash",
+    "quote": "The investigation found that the wooden wing became moist over time, causing the glue connecting the wing to the fuselage to weaken",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Averages about 97 km wide, from the southern Nebraska border into northern Oklahoma; largest region still unplowed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/tapr/learn/nature/a-complex-prairie-ecosystem.htm",
+    "quote": "The rocky Flint Hills of Kansas remains the largest region still unplowed. This geologic region averages 60 miles wide",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Over 300 species of forbs",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/tapr/learn/nature/a-complex-prairie-ecosystem.htm",
+    "quote": "The other 20% of the primary vegetation is composed of over 300 species of forbs or flowers.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Grass over 2.4 m high in some bottomlands in fall, turning amber",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/tapr/planyourvisit/weather.htm",
+    "quote": "reaching over 8 feet in some bottomland areas. Grass colors change to amber",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Gulf air clashes with Canadian air",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/tapr/planyourvisit/weather.htm",
+    "quote": "Warm moist air from the Gulf of Mexico clashes with cold Canadian air over the Great Plains region.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Kansas fourth for tornadoes, most April–June; open prairie little protection",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/tapr/planyourvisit/weather.htm",
+    "quote": "Kansas ranks #4 (behind Texas, Oklahoma, and Florida) for total number of tornadoes. Most tornadoes occur between April and June.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Snowstorms only occasionally leave accumulations; ice after night freezes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/tapr/planyourvisit/weather.htm",
+    "quote": "Snowstorms come and go yet only occasionally leave accumulations. Ice accumulations are dangerous after nightly freezes.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Hike early; lightning dangerous on open prairie",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/tapr/planyourvisit/weather.htm",
+    "quote": "Early morning hikes during summer are practical before temperatures reach daily highs.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Migratory birds pass south in flocks",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/tapr/planyourvisit/weather.htm",
+    "quote": "Migratory birds move south in flocks by the thousands.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Community Connection Trail]",
+    "claim": "About 3 km from the courthouse to Strong City; Bottomland Nature Trail joins Fox Creek; no cycling",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/tapr/planyourvisit/directions.htm",
+    "quote": "The Chase County Community Connection Trail runs from Chase County courthouse in Cottonwood Falls 2 miles into Strong City.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Scenic Byway]",
+    "claim": "K-177 by the preserve has no shoulder and blind hills",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/tapr/planyourvisit/directions.htm",
+    "quote": "The 60 mph highway has no shoulder, sloped drainage, blind hills, and infrequent driveways.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "About 850,000 ha burned each spring on average",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/ks/desk-regional-administrator-fire-air-quality-and-strong-economy-flint-hills",
+    "quote": "Each spring, an average of 2.1 million acres are set ablaze across the Flint Hills in Kansas.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[fire-and-smoke]",
+    "claim": "Forage for over a million cattle; control of eastern red cedar; KDHE, KDA and EPA Region 7; growing-season burns",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/ks/desk-regional-administrator-fire-air-quality-and-strong-economy-flint-hills",
+    "quote": "have encouraged landowners to conduct prescribed burns from late summer to early fall, also known as growing season burns",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Four times as many days above 37.8 °C by 2050",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ks.pdf",
+    "quote": "By 2050, Kansas is likely to have four times as many days above 100°F.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Soils drying; longest rainless period three or four days longer in seventy years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ks.pdf",
+    "quote": "Seventy years from now, the longest period without rain each year is likely to be three or four days longer than today.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "River flood levels increased in eastern Kansas; wettest four days up about 15%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ks.pdf",
+    "quote": "River levels associated with flooding have increased in eastern Kansas.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "About 100 tornadoes a year; future frequency unknown",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ks.pdf",
+    "quote": "Because Kansas experiences about 100 tornadoes a year, such research is closely followed by meteorologists in the state.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Chase County zone 6b on the 2023 USDA map",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/KS300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Kansas; Chase County colour matches the 6b swatch (−20.6 to −17.8 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Cottonwood Falls zone 6b (second source)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/kansas/cottonwood-falls/climate-data",
+    "quote": "Cottonwood Falls is located in USDA Plant Hardiness Zone 6b",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Florence: deep, well drained, cherty limestone residuum; reaction moderately acid to neutral and slightly acid to slightly alkaline",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FLORENCE.html",
+    "quote": "deep, well-drained soils on hillslopes that developed from cherty limestone residuum",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Matfield on uplands in Chase County, cherty limestone residuum",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MATFIELD.html",
+    "quote": "formed in residuum from cherty limestone, with slopes of 0 to 5 percent, type location in Chase County, Kansas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Apricots and peaches most vulnerable to late frost",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ksre.k-state.edu/news/stories/2023/01/horticulture-fruit-trees-and-frost.html",
+    "quote": "apricot and peach trees are by far the most vulnerable",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Trees usually survive a late freeze; that season's crop is lost",
+    "verdict": "supported",
+    "sourceUrl": "https://www.k-state.edu/news/newsreleases/apr14/damagedfruit42314.html",
+    "quote": "While the fruit may be lost, the trees will survive so there should be plenty of fruit next year.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "K-State recommended apples include Gala, Jonathan, Redfree; peaches include Intrepid",
+    "verdict": "supported",
+    "sourceUrl": "https://www2.ljworld.com/living/home-garden/2020/feb/22/garden-variety-what-to-keep-in-mind-when-planting-fruit-trees",
+    "quote": "K-State Research and Extension recommends Gala, Lodi, Ozark Gold, Redfree, Empire ... Jonathon",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Intrepid flower buds survive cold injurious to standard peach buds",
+    "verdict": "supported",
+    "sourceUrl": "https://patents.google.com/patent/USPP12357",
+    "quote": "ability of its flower buds to survive cold temperatures that are typically injurious to flower buds of standard peach varieties",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "March 2021 fire rekindled near Burns, reached near Cedar Point; 4–5,000 acres",
+    "verdict": "supported",
+    "sourceUrl": "https://hutchpost.com/posts/a4494ea8-8353-4e1b-8fdc-a8100300ab48",
+    "quote": "Strong winds rekindled a week-old fire north of the small Marion County community of Burns",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "About 7,000 acres and two homes, described as abandoned",
+    "verdict": "supported",
+    "sourceUrl": "https://m.washingtontimes.com/news/2021/mar/11/grass-fire-burns-through-7000-acres-2-homes-in-kan/",
+    "quote": "burned some 7,000 acres of grassland and two homes in east-central Kansas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "KDHE Flint Hills Smoke Management Plan, voluntary, with a modeling tool",
+    "verdict": "supported",
+    "sourceUrl": "https://www.kdhe.ks.gov/DocumentCenter/View/2792/Flint-Hills-Smoke-Management-Plan-PDF",
+    "quote": "The plan is voluntary for prescribed burns of rangeland and provides guidance and a modeling tool",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "KDHE issues air-quality advisories for burn smoke",
+    "verdict": "supported",
+    "sourceUrl": "https://www.kshb.com/news/local-news/kdhe-issues-air-quality-advisory-due-to-smoke-from-prescribed-burns-in-flint-hills-region",
+    "quote": "KDHE issues air quality advisory due to smoke from prescribed burns in Flint Hills region",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts[Manhattan]",
+    "claim": "Konza watersheds burned at set intervals",
+    "verdict": "supported",
+    "sourceUrl": "https://lter.konza.ksu.edu/research/burn-history.html",
+    "quote": "Prescribed burning frequencies of variable intervals (every year, 2, 4, and 20 years) began in 1972",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts[Osage Hills]",
+    "claim": "TNC’s Tallgrass Prairie Preserve near Pawhuska has a large bison herd",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nature.org/en-us/get-involved/how-to-help/places-we-protect/tallgrass-prairie-preserve/",
+    "quote": "The Nature Conservancy reintroduced bison to the preserve in 1993; herd now over 2,000 strong",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Annual concert format began in 2006 at the national preserve",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nature.org/en-us/magazine/magazine-articles/tallgrass-serenade-1/",
+    "quote": "the present annual format began in 2006, here on the Tallgrass Prairie National Preserve",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "2025 concert the last",
+    "verdict": "supported",
+    "sourceUrl": "https://1350kman.com/2025/02/symphony-in-the-flint-hills-to-end-after-2025-event/",
+    "quote": "the organization announced in February 2025 that 2025 will be the last year for shows",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "CC BY 2.0, Larry Mills; Flint Hills in Kansas; August 2021, greener than usual",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flint_Hills_-_51424666164.jpg",
+    "quote": "There is an area in Kansas called the Flint Hills ... This picture was taken in August, normally, this area would not be so green",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "can stand over 2.4 m high, gold turning to rust.",
+    "now": "can stand over 2.4 m high, turning amber.",
+    "why": "NPS weather page says the grass colours change to amber; “gold turning to rust” was not in the source."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "and spring storms that cross open grass with nothing to stop the wind.",
+    "now": "and thunderstorms whose winds cross open grass with no trees to stop them.",
+    "why": "NPS says thunderstorms bring forceful winds uninhibited by trees; it does not single out spring."
+   },
+   {
+    "field": "place.drivers",
+    "was": "[\"continentality\", \"cold-air-drainage\", \"aspect-slope\"]",
+    "now": "[\"continentality\", \"cold-air-drainage\"]",
+    "why": "No text or source describes slope aspect shaping the local climate; aspect-slope dropped."
+   },
+   {
+    "field": "place.soil.phRange",
+    "was": "[5.6, 7.3]",
+    "now": "[5.6, 7.8]",
+    "why": "The Florence series description gives reaction as moderately acid to neutral in one section and slightly acid to slightly alkaline in another; the range now spans both classes."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Florence and Matfield series on the uplands: gravelly silt loam to silty clay loam formed in residuum from cherty limestone; deeper alluvial soils in the creek and river bottoms",
+    "now": "Florence and Matfield series on the uplands, formed in residuum from cherty limestone and full of chert fragments; deeper alluvial soils in the creek and river bottoms",
+    "why": "The silt-loam textures could not be confirmed; NRCS sources confirm cherty-limestone residuum and Florence and Matfield on the uplands."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The official Florence series description says the soil formed in residuum from cherty limestone, in silt loam or silty clay loam with 0–80% rock fragments, and gives its reaction as moderately acid to neutral. The pH range of 5.6–7.3 is the editor’s translation of those USDA reaction classes, and the drainage and water-holding ratings are editor’s estimates; test before planting.",
+    "now": "The official Florence series description says the soil is deep and well drained on upland hillslopes, formed in residuum from cherty limestone, and gives its reaction as moderately acid to neutral in one section and slightly acid to slightly alkaline in another; Matfield is its neighbour on the flatter ridgetops. The pH range of 5.6–7.8 is the editor’s estimate spanning those USDA reaction classes, and the water-holding rating is an editor’s estimate; test before planting.",
+    "why": "Rewritten to the two reaction statements the series description contains; drainage is now sourced (well drained)."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Later-blooming peaches such as Intrepid, whose blossoms are more frost resistant",
+    "now": "Peaches from K-State’s list such as Intrepid, whose patent describes flower buds that survive cold that injures standard peach buds",
+    "why": "No source found that Intrepid blooms later; its patent describes cold-hardy flower buds, and it is on K-State’s recommended list."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "Apricots and early-blooming peaches, which K-State says often lose their fruit buds to late spring frost",
+    "now": "Apricots and peaches, which K-State calls by far the most vulnerable Kansas fruit trees to late frost",
+    "why": "K-State says apricots and peaches are the most vulnerable; it did not say “often lose their fruit buds”."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "so later-blooming peaches such as Intrepid and apples from K-State’s cultivar list are the safer choices.",
+    "now": "so apples from K-State’s cultivar list are the safer choice, and a peach with cold-hardy flower buds such as Intrepid is a better gamble than most.",
+    "why": "No source found that Intrepid blooms later."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "burned an estimated 1,600–2,000 ha, reached near Cedar Point in Chase County and destroyed two homes.",
+    "now": "burned an estimated 1,600–2,800 ha (reports differed), reached near Cedar Point in Chase County and destroyed two homes that the Associated Press described as abandoned.",
+    "why": "Hutchinson Post estimated 4–5,000 acres and the AP more than 7,000 acres; both figures are now covered."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "the Kansas Department of Health and Environment runs the Flint Hills Smoke Management Plan with EPA Region 7, and KDHE issued an air-quality health advisory after Flint Hills burning in April 2026.",
+    "now": "the Kansas Department of Health and Environment (KDHE) runs the voluntary Flint Hills Smoke Management Plan and a smoke-modeling tool, works with EPA Region 7 and the Kansas Department of Agriculture, and issues air-quality advisories when burn smoke spreads.",
+    "why": "The April 2026 advisory could be confirmed only from a search snippet with an uncertain page; the owner asked for regulators, not dates."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "likely three or four days longer within seventy years.",
+    "now": "likely three or four days longer seventy years from now (2016).",
+    "why": "EPA says “seventy years from now”, counted from its 2016 fact sheet."
+   },
+   {
+    "field": "place.settlementsWithinZone[Strong City].note",
+    "was": "and the gateway to the national preserve.",
+    "now": "the national preserve lies just north on K-177.",
+    "why": "No source calls Strong City the preserve’s gateway; Wikipedia says the preserve is north on K-177."
+   },
+   {
+    "field": "place.settlementsWithinZone[Emporia].note",
+    "was": "; the nearest city.",
+    "now": ", on the eastern edge of the Flint Hills.",
+    "why": "“The nearest city” was unsupported (Strong City is a city closer by); Emporia’s article places it on the eastern edge of the Flint Hills."
+   },
+   {
+    "field": "place.nearbyContrasts[Manhattan].note",
+    "was": "About 91 km north, where the Big Blue River meets the Kansas River. Kansas State University’s Konza Prairie, about 10 km south of the city, is the Flint Hills’ long-term research prairie, burned on set schedules; the 1951 flood covered downtown Manhattan to a depth of about 2.4 m.",
+    "now": "About 91 km north, where the Big Blue River meets the Kansas River. The Konza Prairie Biological Station lies about 10 km south of Manhattan; run by Kansas State University as a long-term ecological research site, its watersheds are burned at set intervals. In the 1951 flood downtown Manhattan lay under water about 2.4 m deep.",
+    "why": "Check-bearings read “10 km south of the city” as from Cottonwood Falls; reworded so the reference is Manhattan, and the flood depth phrased with a height cue."
+   },
+   {
+    "field": "place.nearbyContrasts[Osage Hills].note",
+    "was": "Oklahomans call the southern end of the same formation the Osage Hills",
+    "now": "Oklahomans generally call the same geologic formation the Osage Hills",
+    "why": "Wikipedia says Oklahomans call the same formation the Osage Hills, not only its southern end."
+   },
+   {
+    "field": "profile.deepSections[fire-and-smoke].paragraphs[1]",
+    "was": "The smoke is a shared problem. The Kansas Department of Health and Environment adopted the Flint Hills Smoke Management Plan after ozone exceedances linked to burning, works with EPA Region 7 and the Kansas Department of Agriculture, and runs a smoke-modeling tool; KDHE and EPA have encouraged late-summer burns, which affect air quality less. Rules and restrictions change, so check KDHE before planning a burn.",
+    "now": "The smoke is a shared problem. The Kansas Department of Health and Environment runs the voluntary Flint Hills Smoke Management Plan and a smoke-modeling tool for rangeland burns, and works with EPA Region 7 and the Kansas Department of Agriculture; KDHE and EPA have encouraged growing-season burns in late summer and early fall, which affect air quality less. Rules and restrictions change, so check KDHE before planning a burn.",
+    "why": "No source found that the plan was adopted after ozone exceedances (the exceedance analysis found was from 2011, after adoption); “late-summer” widened to the EPA’s late summer to early fall."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Chase County was organized in 1859 with Cottonwood Falls as its seat",
+    "now": "Chase County was organized in 1859 with Cottonwood Falls as its temporary seat",
+    "why": "Wikipedia: Cottonwood Falls “was designated the temporary county seat”."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "the land around the town was divided into ranches and some farms, and cattle grazing on bluestem became the region’s economy.",
+    "now": "the land around the town was divided mainly into farms and cattle ranches, and cattle ranching became the region’s main agricultural activity.",
+    "why": "Matched to the sources’ wording (Cottonwood Falls and Flint Hills articles)."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "bound from Kansas City for Wichita broke up over Chase County",
+    "now": "on the first leg of a Kansas City–Los Angeles flight, bound for a stop at Wichita, lost a wing over Chase County",
+    "why": "The flight was Kansas City to Los Angeles with a stopover in Wichita; the wing separated."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "From 2006 the nonprofit Symphony in the Flint Hills held concerts on the open prairie, the first at the preserve, until the organization ceased operating in 2025.",
+    "now": "From 2006 the nonprofit Symphony in the Flint Hills held an annual concert on the open prairie, the first at the national preserve; the last was in June 2025.",
+    "why": "Reports disagree on whether the nonprofit itself stopped; they agree the 2025 concert was the last."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "and within days of rain fresh green grass comes up through the black.",
+    "now": "and a few days after a spring rain fresh green grass comes up.",
+    "why": "NPS: “Fresh grasses emerge a few days after a spring rain”; “through the black” was not in the source."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Flint Hills grassland in Kansas, green after summer rain, photographed in August 2021",
+    "now": "The Flint Hills of Kansas, unusually green in August 2021",
+    "why": "The Commons description says the area was greener than usual in August; it does not say why."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "by three or four days within seventy years",
+    "now": "by three or four days seventy years from now (counted from 2016)",
+    "why": "EPA’s 2016 fact sheet says “seventy years from now”."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "KDHE issued an air-quality health advisory after Flint Hills burning in April 2026",
+    "why": "Confirmed only by a search snippet whose page id differed from the writer’s; the owner asked for regulators without dates. Replaced by a general sourced statement."
+   },
+   {
+    "field": "profile.deepSections[fire-and-smoke].paragraphs[1]",
+    "claim": "KDHE adopted the Flint Hills Smoke Management Plan after ozone exceedances linked to burning",
+    "why": "No source found for the sequence; the ozone analysis found was from April 2011, after the plan’s adoption."
+   },
+   {
+    "field": "place.settlementsWithinZone[Strong City].note",
+    "claim": "Strong City is the gateway to the national preserve",
+    "why": "No source calls it that."
+   },
+   {
+    "field": "place.settlementsWithinZone[Emporia].note",
+    "claim": "Emporia is the nearest city",
+    "why": "Unsupported; Strong City, also a city, is closer."
+   },
+   {
+    "field": "place.drivers",
+    "claim": "aspect-slope driver",
+    "why": "Nothing in the text or sources describes slope aspect shaping the local climate."
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "the Symphony in the Flint Hills organization ceased operating in 2025",
+    "why": "Sources disagree: the Kansas Historical Society says it ceased; a 2025 news report says the parent organization would continue. Only the last concert (June 2025) is kept."
+   }
+  ]
  }
 }
