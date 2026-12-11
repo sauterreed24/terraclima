@@ -10,7 +10,7 @@
   "name": "Cannon Beach",
   "lat": 45.8917,
   "lon": -123.9615,
-  "elevationM": 10,
+  "elevationM": 14,
   "reliefContext": "Cannon Beach lies on the open Pacific shore of Clatsop County, between Tillamook Head, about 300 m high, to the north and the Arch Cape headland to the south, with forested hills of the Coast Range rising behind the town.",
   "biome": "Coastal coniferous forest on the outer Pacific shore, with sand beach, sea stacks and rocky intertidal pools",
   "koppen": "Csb",
@@ -331,7 +331,7 @@
    {
     "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Seaside, OR (USC00357641), monthly normals",
     "kind": "noaa",
-    "note": "Station about 11 km north-northeast; precipitation normals sum to 76.71 in (about 1,950 mm) a year, July 0.95 in (about 24 mm), with about 181 days of at least 0.25 mm and about 129 days of at least 2.5 mm.",
+    "note": "Station about 11 km north-northeast; precipitation normals sum to about 1,950 mm a year, July about 24 mm, with about 181 days of at least 0.25 mm and about 129 days of at least 2.5 mm.",
     "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00357641.csv"
    },
    {
@@ -449,7 +449,7 @@
     "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Seaside, OR (USC00357641), annual normals",
     "kind": "noaa",
     "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00357641.csv",
-    "note": "181.1 days with at least 0.01 in; 128.6 days with at least 0.10 in; 76.71 in a year."
+    "note": "181.1 days with at least 0.25 mm; 128.6 days with at least 2.5 mm; about 1,950 mm a year."
    },
    {
     "label": "National Park Service — Haystack Rock at the Oregon Islands National Wildlife Refuge",

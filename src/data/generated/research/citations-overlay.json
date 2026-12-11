@@ -4756,24 +4756,208 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Astoria / Seaside coop stations",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid-only; station validation pending.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Seaside, OR (USC00357641), monthly normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Station about 11 km north-northeast; precipitation normals sum to 76.71 in (about 1,950 mm) a year, July 0.95 in (about 24 mm), with about 181 days of at least 0.25 mm and about 129 days of at least 2.5 mm.",
+        "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00357641.csv"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
-      },
-      {
-        "label": "City of Cannon Beach - emergency and planning context",
+        "label": "Wikipedia — Seaside, Oregon (climate box: 1991–2020 normals, extremes since 1930; 2020 population)",
         "kind": "other",
-        "url": "https://www.ci.cannon-beach.or.us/"
+        "url": "https://en.wikipedia.org/wiki/Seaside,_Oregon"
       },
       {
-        "label": "Oregon Department of Geology - coastal hazards",
+        "label": "NOAA Fisheries — Oceanography of the Northern California Current study area (summer upwelling)",
+        "kind": "noaa",
+        "url": "https://www.fisheries.noaa.gov/west-coast/science-data/oceanography-northern-california-current-study-area"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon",
+        "kind": "usda",
+        "note": "North Clatsop coast shaded zone 9a; the grid’s coldest night of an average year, about −4.7 °C, also falls in 9a.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png"
+      },
+      {
+        "label": "Wikipedia — Cannon Beach, Oregon (history, 2020 census, economy, events)",
         "kind": "other",
-        "url": "https://www.oregongeology.org/"
+        "url": "https://en.wikipedia.org/wiki/Cannon_Beach,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Haystack Rock (height, geology, management)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Haystack_Rock"
+      },
+      {
+        "label": "USFWS — Tufted Puffin monitoring at Haystack Rock",
+        "kind": "other",
+        "url": "https://www.fws.gov/project/tufted-puffin-monitoring-haystack-rock"
+      },
+      {
+        "label": "USFWS — Keeping track of seabirds at Oregon Islands National Wildlife Refuge (search excerpt)",
+        "kind": "other",
+        "url": "https://www.fws.gov/story/keeping-track-seabirds-oregon-islands-national-wildlife-refuge"
+      },
+      {
+        "label": "National Park Service — NeCus’ Village / Ecola Creek Village",
+        "kind": "other",
+        "url": "https://www.nps.gov/places/necus-village-ecola-creek-village.htm"
+      },
+      {
+        "label": "DOGAMI Open-File Report O-24-12 — evacuation options in Seaside and Cannon Beach (search excerpt)",
+        "kind": "other",
+        "url": "https://www.oregon.gov/dogami/pubs/pages/ofr/p-o-24-12.aspx"
+      },
+      {
+        "label": "Wikipedia — 1700 Cascadia earthquake",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/1700_Cascadia_earthquake"
+      },
+      {
+        "label": "Wikipedia — Ecola State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ecola_State_Park"
+      },
+      {
+        "label": "KPTV — Landslides force closure of Ecola State Park (December 2025)",
+        "kind": "other",
+        "url": "https://www.kptv.com/2025/12/17/landslides-force-closure-ecola-state-park-oregon-coast/"
+      },
+      {
+        "label": "Wikipedia — Tillamook Rock Light",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tillamook_Rock_Light"
+      },
+      {
+        "label": "Wikipedia — USS Shark (1821)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/USS_Shark_(1821)"
+      },
+      {
+        "label": "Wikipedia — Oregon Beach Bill",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Oregon_Beach_Bill"
+      },
+      {
+        "label": "Wikipedia — Arch Cape, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Arch_Cape,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Great Coastal Gale of 2007",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Great_Coastal_Gale_of_2007"
+      },
+      {
+        "label": "Wikipedia — Tillamook Burn",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tillamook_Burn"
+      },
+      {
+        "label": "Wikipedia — Climate change in Oregon (quoting EPA, What Climate Change Means for Oregon, 2016)",
+        "kind": "epa",
+        "url": "https://en.wikipedia.org/wiki/Climate_change_in_Oregon"
+      },
+      {
+        "label": "OSU Extension — Coastal gardening brings challenges and rewards",
+        "kind": "academic",
+        "url": "https://extension.oregonstate.edu/news/coastal-gardening-brings-challenges-rewards"
+      },
+      {
+        "label": "OSU Extension — Growing berries on the Oregon coast (EM 9177)",
+        "kind": "academic",
+        "url": "https://extension.oregonstate.edu/catalog/em-9177-growing-berries-oregon-coast-overview"
+      },
+      {
+        "label": "Wikipedia — Providence Seaside Hospital",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Providence_Seaside_Hospital"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Seaside, OR (USC00357641), annual normals",
+        "kind": "noaa",
+        "note": "181.1 days with at least 0.01 in; 128.6 days with at least 0.10 in; 76.71 in a year.",
+        "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00357641.csv"
+      },
+      {
+        "label": "National Park Service — Haystack Rock at the Oregon Islands National Wildlife Refuge",
+        "kind": "other",
+        "url": "https://www.nps.gov/places/haystack-rock.htm"
+      },
+      {
+        "label": "National Park Service — NeCus’ Park",
+        "kind": "other",
+        "url": "https://www.nps.gov/places/necus-park.htm"
+      },
+      {
+        "label": "Wikipedia — Oregon Islands National Wildlife Refuge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Oregon_Islands_National_Wildlife_Refuge"
+      },
+      {
+        "label": "Wikipedia — U.S. Route 101 in Oregon (Oregon Coast Highway completed 1936)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/U.S._Route_101_in_Oregon"
+      },
+      {
+        "label": "DOGAMI — Tsunami FAQ (15–20 minute arrival; search excerpt)",
+        "kind": "other",
+        "url": "https://oregon.gov/dogami/tsuclearinghouse/pages/faq-tsunami.aspx"
+      },
+      {
+        "label": "KPTV — Landslide closes Ecola State Park hiking trail (April 2026; search excerpt)",
+        "kind": "other",
+        "url": "https://www.kptv.com/2026/04/20/landslide-closes-ecola-state-park-hiking-trail-cannon-beach/"
+      },
+      {
+        "label": "Tillamook County Pioneer — Clatsop County Public Health smoke warning, 9 September 2020 (search excerpt)",
+        "kind": "other",
+        "url": "https://www.tillamookcountypioneer.net/?p=41886"
+      },
+      {
+        "label": "Oregon DEQ — Air quality advisory lifted for Oregon Coast, 16 September 2020 (search excerpt)",
+        "kind": "other",
+        "url": "https://apps.oregon.gov/oregon-newsroom/OR/DEQ/Posts/Post/air-quality-update--advisory-lifted-for-oregon-coast--smoke-to-remain-elsewhere-next-couple-of-days-71145"
+      },
+      {
+        "label": "Oregon Health Authority — review of Cannon Beach Water System Master Plan, December 2017 (search excerpt)",
+        "kind": "other",
+        "url": "https://yourwater.oregon.gov/docs/prletters/00164-PR-2018-29-FA.pdf"
+      },
+      {
+        "label": "OSU Extension — Coastal gardening: how to succeed in wind and microclimates (search excerpt)",
+        "kind": "academic",
+        "url": "https://extension.oregonstate.edu/news/coastal-gardening-how-succeed-wind-microclimates"
+      },
+      {
+        "label": "OSU Extension — The best vegetables to grow in Oregon’s coastal climate (search excerpt)",
+        "kind": "academic",
+        "url": "https://extension.oregonstate.edu/gardening/vegetables/best-vegetables-grow-oregons-coastal-climate"
+      },
+      {
+        "label": "OSU Extension — How to manage apple scab during Oregon’s wet spring months (search excerpt)",
+        "kind": "academic",
+        "url": "https://extension.oregonstate.edu/news/how-manage-apple-scab-during-oregons-wet-spring-months"
+      },
+      {
+        "label": "Plantmaps — ZIP 97110 hardiness zone (2023: 9a; search excerpt)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/97110"
+      },
+      {
+        "label": "Cannon Beach Chamber — Sandcastle Contest history (1964; search excerpt)",
+        "kind": "other",
+        "url": "https://www.cannonbeach.org/events-and-festivals/sandcastle-contest/sc-history/"
+      },
+      {
+        "label": "Wikimedia Commons — File:Cannon Beach October 2019 001.jpg (hero photo, CC BY-SA 4.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Cannon_Beach_October_2019_001.jpg"
       }
     ],
     "cape-may-nj": [
@@ -8348,14 +8532,161 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Ely 25 S",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Ely, MN (USC00212543), monthly normals",
+        "kind": "noaa",
+        "note": "Monthly snowfall normals converted from inches to cm; annual about 164 cm (provisional).",
+        "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00212543.csv"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Ely, MN (USC00212543), annual and seasonal normals",
+        "kind": "noaa",
+        "note": "Station at an elevation of 421 m; about 57 nights a year at or below −18 °C; median freeze-free season 121 days; temperature normals from about 11 years of data.",
+        "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00212543.csv"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Embarrass, MN (USC00212576)",
+        "kind": "noaa",
+        "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00212576.csv"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Tower 2S, MN (USC00218311)",
+        "kind": "noaa",
+        "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00218311.csv"
+      },
+      {
+        "label": "NWS Duluth — Late January 2019 cold outbreak summary",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/dlh/January2019Cold"
+      },
+      {
+        "label": "NWS Duluth — February 1996 cold outbreak",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/dlh/1996Cold"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Minnesota (EPA 430-F-16-025, August 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mn.pdf"
+      },
+      {
+        "label": "USDA Forest Service — Superior National Forest, Ely and Voyageurs Highway Area",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r09/superior/recreation/ely-and-voyageurs-highway-area"
+      },
+      {
+        "label": "Wikipedia — Ely, Minnesota",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ely,_Minnesota"
+      },
+      {
+        "label": "Wikipedia — Boundary Waters Canoe Area Wilderness",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Boundary_Waters_Canoe_Area_Wilderness"
+      },
+      {
+        "label": "Wikipedia — Pagami Creek Fire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pagami_Creek_Fire"
+      },
+      {
+        "label": "Wikipedia — Greenwood Fire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Greenwood_Fire"
+      },
+      {
+        "label": "Wikipedia — 2026 Minnesota wildfires",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2026_Minnesota_wildfires"
+      },
+      {
+        "label": "Wikipedia — Boundary Waters–Canadian derecho",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Boundary_Waters%E2%80%93Canadian_derecho"
+      },
+      {
+        "label": "Wikipedia — Treaty of La Pointe",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_La_Pointe"
+      },
+      {
+        "label": "Wikipedia — Twin Metals mine (Ely, MN)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Twin_Metals_mine_(Ely,_MN)"
+      },
+      {
+        "label": "Wikipedia — Tower, Minnesota",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tower,_Minnesota"
+      },
+      {
+        "label": "Wikipedia — Embarrass, Minnesota",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Embarrass,_Minnesota"
+      },
+      {
+        "label": "Wikipedia — Winton, Minnesota",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Winton,_Minnesota"
+      },
+      {
+        "label": "Wikipedia — Babbitt, Minnesota",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Babbitt,_Minnesota"
+      },
+      {
+        "label": "Wikipedia — Bear Head Lake State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bear_Head_Lake_State_Park"
+      },
+      {
+        "label": "Wikipedia — Dorothy Molter",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Dorothy_Molter"
+      },
+      {
+        "label": "Wikipedia — Sigurd F. Olson",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sigurd_F._Olson"
+      },
+      {
+        "label": "Wikipedia — International Wolf Center",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/International_Wolf_Center"
+      },
+      {
+        "label": "MPR News — Lake ice out 2 to 3 weeks earlier than average up north (Shagawa median ice-out)",
+        "kind": "other",
+        "url": "https://www.mprnews.org/story/2021/04/14/lake-ice-out-2-to-3-weeks-earlier-than-average-up-north"
+      },
+      {
+        "label": "Minnesota DNR — Border Lakes Subsection (ecological classification)",
+        "kind": "other",
+        "url": "https://dnr.state.mn.us/ecs/212La/index.html"
+      },
+      {
+        "label": "Plantmaps — Ely, Minnesota climate data (hardiness zone)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/minnesota/ely/climate-data"
+      },
+      {
+        "label": "University of Minnesota — Minnesota Hardy: Honeycrisp",
+        "kind": "academic",
+        "url": "https://mnhardy.umn.edu/honeycrisp"
+      },
+      {
+        "label": "NDSU Extension — The Best Apples for North Dakota",
+        "kind": "academic",
+        "url": "https://www.ndsu.edu/agriculture/extension/extension-topics/gardening-and-horticulture/fruits/best-apples-north-dakota"
+      },
+      {
+        "label": "Wikimedia Commons — File:The Boundary Waters, Minnesota.jpg (hero photo)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Boundary_Waters,_Minnesota.jpg"
       }
     ],
     "eminence-mo": [
@@ -18839,7 +19170,7 @@
         "url": "https://daymet.ornl.gov/"
       },
       {
-        "label": "U.S. place identity — Mt. Washington Summit, New Hampshire",
+        "label": "U.S. place identity — Sargent’s Purchase (unincorporated township), Coös County, New Hampshire",
         "kind": "usgs",
         "note": "Mount Washington Summit · New Hampshire · 44.2706,−71.3033",
         "url": "https://www.census.gov/quickfacts/"
@@ -18857,14 +19188,127 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — historical wind records",
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Mount Washington, NH (USW00014755), monthly normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Station at an elevation of 1,910 m; annual snowfall normal 281.8 in (about 716 cm), precipitation 91.23 in (about 2,317 mm).",
+        "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014755.csv"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Mount Washington, NH (USW00014755), annual and seasonal normals",
+        "kind": "noaa",
+        "note": "Frost on about 233 nights; highs at or below freezing on about 159 days; precipitation on about 216 days.",
+        "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014755.csv"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record, grid-only)",
+        "kind": "daymet",
+        "note": "Grid cell at an elevation of about 1,763 m, 154 m below the summit.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "Wikipedia — Mount Washington (climate, history, geography, deaths)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Washington"
+      },
+      {
+        "label": "Wikipedia — Mount Washington Observatory",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Washington_Observatory"
+      },
+      {
+        "label": "Wikipedia — Cyclone Olivia (408 km/h gust on Barrow Island, 10 April 1996)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cyclone_Olivia"
+      },
+      {
+        "label": "National Weather Service Charleston — Today in local weather history (12 April 1934)",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/chs/todayinwxhistory"
+      },
+      {
+        "label": "EPA — What Climate Change Means for New Hampshire (August 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nh.pdf"
+      },
+      {
+        "label": "EPA New England — Canadian wildfires prompt poor air quality alert, 6 June 2023",
+        "kind": "epa",
+        "url": "https://www.epa.gov/newsreleases/canadian-wildfires-prompt-poor-air-quality-alert-connecticut-massachusetts-new"
+      },
+      {
+        "label": "USDA Forest Service — White Mountain National Forest, Tuckerman Ravine Trail",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r09/whitemountain/recreation/trails/tuckerman-ravine-trail"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New Hampshire",
+        "kind": "usda",
+        "url": "https://planthardiness.ars.usda.gov/system/files/NH150_HS.png"
+      },
+      {
+        "label": "Wikipedia — Tuckerman Ravine",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tuckerman_Ravine"
+      },
+      {
+        "label": "Wikipedia — List of people who died on the Presidential Range",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/List_of_people_who_died_on_the_Presidential_Range"
+      },
+      {
+        "label": "Wikipedia — Mount Washington Cog Railway",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Washington_Cog_Railway"
+      },
+      {
+        "label": "Wikipedia — Mount Washington State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Washington_State_Park"
+      },
+      {
+        "label": "Wikipedia — Potentilla robbinsiana (Robbins’ cinquefoil)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Potentilla_robbinsiana"
+      },
+      {
+        "label": "Wikipedia — Pinkham Notch",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pinkham_Notch"
+      },
+      {
+        "label": "Mount Washington Observatory — Fog: more likely than not (read via search result: in fog about 60% of the time)",
+        "kind": "other",
+        "url": "https://mountwashington.org/?p=3607"
+      },
+      {
+        "label": "Wikipedia — Mount Washington Hotel (opened 28 July 1902; 1944 conference)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Washington_Hotel"
+      },
+      {
+        "label": "Wikipedia — Gorham, New Hampshire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Gorham,_New_Hampshire"
+      },
+      {
+        "label": "Wikipedia — Jackson, New Hampshire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Jackson,_New_Hampshire"
+      },
+      {
+        "label": "Wikipedia — Carroll, New Hampshire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Carroll,_New_Hampshire"
+      },
+      {
+        "label": "Wikipedia — Mount Washington Auto Road",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Washington_Auto_Road"
+      },
+      {
+        "label": "Wikimedia Commons — File:White Mountains 12 30 09 81.jpg (hero photo)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:White_Mountains_12_30_09_81.jpg"
       }
     ],
     "mystic-ct": [
@@ -24736,14 +25180,176 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Brownsville airport normals (nearby)",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid-only; station validation pending.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "NHC hurricane climatology",
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Brownsville airport (USW00012919)",
         "kind": "noaa",
-        "url": "https://www.nhc.noaa.gov/climo/"
+        "note": "August mean high 35.7°C; January mean low 11.7°C; annual rain about 680 mm.",
+        "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012919.csv"
+      },
+      {
+        "label": "NWS Brownsville — Hurricane history of the Rio Grande Valley and Deep South Texas",
+        "kind": "noaa",
+        "note": "1933 surge about 4 m high; Beulah storm tide about 2.4–4.3 m high; Dolly gusts and about 300–460 mm of rain; Ike beach erosion.",
+        "url": "https://www.weather.gov/bro/hurrprep_history"
+      },
+      {
+        "label": "NWS Brownsville — Hurricane Hanna, July 2020",
+        "kind": "noaa",
+        "note": "Landfall in Kenedy County on 25 July 2020; lagoon water pushed about 0.3–0.6 m higher on the island’s bay side.",
+        "url": "https://www.weather.gov/bro/2020event_hanna"
+      },
+      {
+        "label": "NOAA CO-OPS — Linear sea level trends, U.S. stations (Port Isabel 8779770)",
+        "kind": "noaa",
+        "note": "4.37 ± 0.31 mm a year over 1944–2024; read through a search result because the host could not be opened.",
+        "url": "https://tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Texas (EPA 430-F-16-045, August 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, East Texas",
+        "kind": "usda",
+        "note": "South Padre Island and the Port Isabel tip shaded 10b; most of mainland Cameron County 10a (read from the state map).",
+        "url": "https://planthardiness.ars.usda.gov/system/files/TX_E300_HS.png"
+      },
+      {
+        "label": "NPS Padre Island National Seashore — The importance of the 1554 shipwrecks",
+        "kind": "other",
+        "url": "https://www.nps.gov/pais/learn/historyculture/1554-1.htm"
+      },
+      {
+        "label": "NPS Padre Island National Seashore — Kemp’s ridley sea turtle",
+        "kind": "other",
+        "url": "https://www.nps.gov/pais/learn/nature/kridley.htm"
+      },
+      {
+        "label": "NPS Padre Island National Seashore — Ranching (John Singer)",
+        "kind": "other",
+        "url": "https://www.nps.gov/pais/learn/historyculture/ranching.htm"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description, Mustang",
+        "kind": "usda",
+        "note": "Read through a search result: very deep, poorly drained sands in eolian and storm-washover sediments; neutral to strongly alkaline.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/Mustang.html"
+      },
+      {
+        "label": "Wikipedia — South Padre Island, Texas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/South_Padre_Island,_Texas"
+      },
+      {
+        "label": "Wikipedia — Padre Island (geology, Ballí grant, Karankawa)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Padre_Island"
+      },
+      {
+        "label": "Wikipedia — Queen Isabella Memorial Bridge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Queen_Isabella_Causeway"
+      },
+      {
+        "label": "NWS Brownsville — The February 2021 freeze",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/bro/2021event_februaryfreeze"
+      },
+      {
+        "label": "Wikipedia — Sea Turtle, Inc.",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sea_Turtle,_Inc."
+      },
+      {
+        "label": "Wikipedia — Ila Loetscher",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ila_Loetscher"
+      },
+      {
+        "label": "Wikipedia — San Esteban (1554 shipwreck)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/San_Esteban_(1554_shipwreck)"
+      },
+      {
+        "label": "Wikipedia — Port Isabel Lighthouse",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Port_Isabel_Lighthouse"
+      },
+      {
+        "label": "Wikipedia — Laguna Atascosa National Wildlife Refuge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Laguna_Atascosa_National_Wildlife_Refuge"
+      },
+      {
+        "label": "Wikipedia — Battle of Palmito Ranch",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Palmito_Ranch"
+      },
+      {
+        "label": "Wikipedia — Starbase, Texas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Starbase,_Texas"
+      },
+      {
+        "label": "Wikipedia — Laguna Madre (United States)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Laguna_Madre_(United_States)"
+      },
+      {
+        "label": "Wikipedia — Port Isabel, Texas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Port_Isabel,_Texas"
+      },
+      {
+        "label": "Wikipedia — Laguna Vista, Texas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Laguna_Vista,_Texas"
+      },
+      {
+        "label": "Wikipedia — Laguna Heights, Texas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Laguna_Heights,_Texas"
+      },
+      {
+        "label": "Texas A&M AgriLife — South Texas citrus (read through a search result)",
+        "kind": "academic",
+        "url": "https://southtexas.tamu.edu/programs-and-services/horticulture/citrus"
+      },
+      {
+        "label": "Texas Parks and Wildlife — Wildscapes plant guidance, Gulf Coast Prairies and Marshes (read through a search result)",
+        "kind": "other",
+        "url": "https://tpwd.texas.gov/wildlife/wildlife-diversity/wildscapes/wildscapes-plant-guidance-by-ecoregion/gulf-coast-prairies-and-marshes/"
+      },
+      {
+        "label": "Texas Agricultural Extension Service — coastal landscape bulletin (read through a search result)",
+        "kind": "academic",
+        "url": "https://core.ac.uk/download/84815355.pdf"
+      },
+      {
+        "label": "Texas Water Development Board — Texas Water Conditions, May 2026 (read through a search result)",
+        "kind": "other",
+        "url": "https://www.twdb.texas.gov/publications/reports/waterconditions/twc_pdf_archives/2026/TWCMay2026.pdf"
+      },
+      {
+        "label": "South Padre Island Birding and Nature Center — Guided tours (read through a search result)",
+        "kind": "other",
+        "url": "https://www.spibirding.com/guided-tours"
+      },
+      {
+        "label": "Campendium — Isla Blanca Park (read through a search result)",
+        "kind": "other",
+        "url": "https://campendium.com/isla-blanca-county-park"
+      },
+      {
+        "label": "PlantMaps — South Padre Island climate data, hardiness zone (read through a search result)",
+        "kind": "other",
+        "url": "https://plantmaps.com/en/clim/f/us/texas/south-padre-island/climate-data"
       }
     ],
     "spearfish-sd": [
@@ -25368,14 +25974,187 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Stanley Ranger Station records",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to GHCN-Daily USC00108676 Stanley (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Stanley, ID (USC00108676), monthly normals",
+        "kind": "noaa",
+        "note": "Station at an elevation of 1,905 m; nights at or below 0 °C by month, including 8.7 in July; no monthly snowfall normal is published for this station.",
+        "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00108676.csv"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Stanley, ID (USC00108676), annual and seasonal normals",
+        "kind": "noaa",
+        "note": "293.5 nights a year at or below 0 °C; 60 at or below −17.8 °C; median freeze-free (0 °C) season 13 days.",
+        "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00108676.csv"
+      },
+      {
+        "label": "Wikipedia — Stanley, Idaho (history, census, climate table with NWS extremes from 1916)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Stanley,_Idaho"
+      },
+      {
+        "label": "Wikipedia — Sawtooth Valley",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sawtooth_Valley"
+      },
+      {
+        "label": "Wikipedia — Sawtooth National Recreation Area",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sawtooth_National_Recreation_Area"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Idaho (EPA 430-F-16-014, August 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Idaho",
+        "kind": "usda",
+        "note": "The Sawtooth Valley floor near Stanley is shaded zone 3b (−37.2 to −34.4 °C).",
+        "url": "https://planthardiness.ars.usda.gov/system/files/ID300_HS.png"
+      },
+      {
+        "label": "USDA Forest Service — Celebrating Wildflowers: Sawtooth Valley",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/wildflowers/regions/intermountain/SawtoothValley/index.shtml"
+      },
+      {
+        "label": "Wikipedia — Redfish Lake",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Redfish_Lake"
+      },
+      {
+        "label": "Wikipedia — Sockeye salmon (Redfish Lake migration; Snake River listing)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sockeye_salmon"
+      },
+      {
+        "label": "Wikipedia — Salmon River (Idaho)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Salmon_River_(Idaho)"
+      },
+      {
+        "label": "Wikipedia — Tukudeka",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tukudeka"
+      },
+      {
+        "label": "Wikipedia — Sheepeater War",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sheepeater_War"
+      },
+      {
+        "label": "Wikipedia — 2020 Central Idaho earthquake",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2020_Central_Idaho_earthquake"
+      },
+      {
+        "label": "Wikipedia — Central Idaho Dark Sky Reserve",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Central_Idaho_Dark_Sky_Reserve"
+      },
+      {
+        "label": "Wikipedia — 2024 Idaho wildfires (Wapiti Fire)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2024_Idaho_wildfires"
+      },
+      {
+        "label": "Wikipedia — Sawtooth City, Idaho",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sawtooth_City,_Idaho"
+      },
+      {
+        "label": "Wikipedia — Galena Summit",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Galena_Summit"
+      },
+      {
+        "label": "Wikipedia — Sawtooth Range (Idaho)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sawtooth_Range_(Idaho)"
+      },
+      {
+        "label": "G. King (2007), The Hottest and Coldest Places in the Conterminous United States, Yearbook of the Association of Pacific Coast Geographers 69 (abstract read via search results)",
+        "kind": "academic",
+        "url": "https://muse.jhu.edu/article/218990"
+      },
+      {
+        "label": "University of Idaho Extension — Bulletin 857, Introduction to Short-Season Gardening in Idaho (Stanley: zone 3, 15 frost-free days; read via search results)",
+        "kind": "other",
+        "url": "https://www.uidaho.edu/extension/publications/bul-0857"
+      },
+      {
+        "label": "Wikimedia Commons — McGown Peak reflected on Stanley Lake, Idaho (CC BY 2.0, Frank Kovalchek)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:McGown_Peak_reflected_on_Stanley_Lake,_Idaho.jpg"
+      },
+      {
+        "label": "Wikipedia — Stanley Lake",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Stanley_Lake"
+      },
+      {
+        "label": "Wikipedia — Clayton, Idaho",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Clayton,_Idaho"
+      },
+      {
+        "label": "Wikipedia — Custer, Idaho",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Custer,_Idaho"
+      },
+      {
+        "label": "Wikipedia — Land of the Yankee Fork State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Land_of_the_Yankee_Fork_State_Park"
+      },
+      {
+        "label": "Wikipedia — Cecil D. Andrus–White Clouds Wilderness",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cecil_D._Andrus%E2%80%93White_Clouds_Wilderness"
+      },
+      {
+        "label": "USDA Forest Service — Geologic wonders: glacial activity (Sawtooth National Forest, Galena Overlook)",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r04/recreation/geologic-wonders/glacial-activity"
+      },
+      {
+        "label": "InciWeb — Wapiti Fire daily update, 28 August 2024 (spotting across SH-21; read via search results)",
+        "kind": "other",
+        "url": "https://inciweb.wildfire.gov/incident-publication/idbof-wapiti-fire/wapiti-fire-daily-update-wednesday-08-28-2024"
+      },
+      {
+        "label": "InciWeb — Wapiti Fire update, 20 September 2024 (SH-21 reopened; read via search results)",
+        "kind": "other",
+        "url": "https://inciweb.wildfire.gov/incident-publication/idbof-wapiti-fire/wapiti-fire-update-09-20-2024"
+      },
+      {
+        "label": "Idaho Transportation Department — Lower Stanley evacuating due to Wapiti Fire (read via search results)",
+        "kind": "other",
+        "url": "https://itd.idaho.gov/news/lower-stanley-evacuating-due-to-wapiti-fire/"
+      },
+      {
+        "label": "Idaho Fish and Game — Sockeye salmon conservation (Lonesome Larry, 1992; read via search results)",
+        "kind": "other",
+        "url": "https://idfg.idaho.gov/conservation/sockeye"
+      },
+      {
+        "label": "University of Idaho Extension — Bulletin 861, herbaceous ornamentals (“choices for hardy woody plants are severely restricted”; read via search results)",
+        "kind": "other",
+        "url": "https://www.uidaho.edu/extension/publications/bul-0861"
+      },
+      {
+        "label": "University of Idaho Extension — Bulletin 863, choosing and growing adapted vegetable varieties (read via search results)",
+        "kind": "other",
+        "url": "https://verso.uidaho.edu/esploro/outputs/report/Short-Season-High-Altitude-Gardening-Choosing-and-Growing/996749628301851"
+      },
+      {
+        "label": "USDA Forest Service — Stanley Ranger Station, Sawtooth National Recreation Area",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r04/sawtooth/offices/stanley-ranger-station-sawtooth-national-recreation-area"
       }
     ],
     "state-college-pa": [
@@ -28971,14 +29750,195 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA Yuma International Airport normals",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "USDA — Yuma winter vegetable statistics",
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Yuma MCAS, AZ (USW00003145), monthly",
+        "kind": "noaa",
+        "note": "Station at an elevation of 65 m, about 8 km south of the town point; snowfall normal zero.",
+        "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00003145.csv"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Yuma MCAS, AZ (USW00003145), annual and seasonal",
+        "kind": "noaa",
+        "note": "About 118 days a year at or above 100 °F (about 38 °C); 0.1 freezing nights a year.",
+        "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00003145.csv"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Yuma Quartermaster Depot, AZ (USC00029656), monthly",
+        "kind": "noaa",
+        "note": "Station at an elevation of 49 m by the river; normals rest on 14–21 years of data.",
+        "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00029656.csv"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Yuma Quartermaster Depot, AZ (USC00029656), annual and seasonal",
+        "kind": "noaa",
+        "note": "About 133 days at or above 100 °F and 3.5 freezing nights a year.",
+        "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00029656.csv"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Arizona",
         "kind": "usda",
-        "url": "https://planthardiness.ars.usda.gov/"
+        "note": "Yuma shaded zone 10a.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png"
+      },
+      {
+        "label": "US EPA — What Climate Change Means for Arizona (EPA 430-F-16-005, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf"
+      },
+      {
+        "label": "U.S. Fish and Wildlife Service — Refuge Fire update, Imperial NWR, 29 May 2024",
+        "kind": "other",
+        "url": "https://www.fws.gov/press-release/2024-05/refuge-fire-update-0"
+      },
+      {
+        "label": "Bureau of Land Management — Bermuda Fire near Yuma contained, 27 February 2019",
+        "kind": "other",
+        "url": "https://www.blm.gov/press-release/multi-agency-efforts-successfully-contain-wildfire-near-yuma"
+      },
+      {
+        "label": "Wikipedia — Yuma, Arizona",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Yuma,_Arizona"
+      },
+      {
+        "label": "Wikipedia — Yuma County, Arizona",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Yuma_County,_Arizona"
+      },
+      {
+        "label": "Wikipedia — Yuma Project",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Yuma_Project"
+      },
+      {
+        "label": "Wikipedia — Laguna Diversion Dam",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Laguna_Dam"
+      },
+      {
+        "label": "Wikipedia — Colorado Desert (Peninsular Ranges rain shadow)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Colorado_Desert"
+      },
+      {
+        "label": "Wikipedia — Southwestern North American megadrought",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Southwestern_North_American_megadrought"
+      },
+      {
+        "label": "Wikipedia — Colorado River Compact (shortages)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Colorado_River_Compact"
+      },
+      {
+        "label": "Wikipedia — Hurricane Nora (1997)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hurricane_Nora_(1997)"
+      },
+      {
+        "label": "Wikipedia — Quechan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Quechan"
+      },
+      {
+        "label": "Wikipedia — Cocopah",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cocopah"
+      },
+      {
+        "label": "Wikipedia — Yuma Crossing",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Yuma_Crossing"
+      },
+      {
+        "label": "Wikipedia — Yuma Territorial Prison",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Yuma_Territorial_Prison"
+      },
+      {
+        "label": "Wikipedia — Colorado River State Historic Park (Yuma Quartermaster Depot)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Yuma_Quartermaster_Depot"
+      },
+      {
+        "label": "Wikipedia — Francisco Garcés",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Francisco_Garc%C3%A9s"
+      },
+      {
+        "label": "Wikipedia — John Joel Glanton",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Glanton_gang"
+      },
+      {
+        "label": "Wikipedia — Pearl Hart",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pearl_Hart"
+      },
+      {
+        "label": "Wikipedia — Imperial National Wildlife Refuge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Imperial_National_Wildlife_Refuge"
+      },
+      {
+        "label": "Wikipedia — Kofa National Wildlife Refuge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Kofa_National_Wildlife_Refuge"
+      },
+      {
+        "label": "Wikipedia — Algodones Dunes",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Algodones_Dunes"
+      },
+      {
+        "label": "Wikimedia Commons — NRCSAZ02027, leaf lettuce harvest, Yuma (USDA NRCS, public domain)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:NRCSAZ02027_-_Arizona_(337)(NRCS_Photo_Gallery).jpg"
+      },
+      {
+        "label": "Guinness World Records — Most sunshine (read through search results only)",
+        "kind": "other",
+        "note": "Measure: 91% of possible sunshine hours a year at Yuma, a mean of about 4,055 of 4,456 hours; no averaging period stated.",
+        "url": "https://www.guinnessworldrecords.com/world-records/66545-most-sunshine"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Holtville series (read through search results)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HOLTVILLE.html"
+      },
+      {
+        "label": "University of Arizona Cooperative Extension — Planting and Harvesting Calendar for Gardeners in Yuma County (read through search results)",
+        "kind": "academic",
+        "url": "https://extension.arizona.edu/publication/planting-and-harvesting-calendar-gardeners-yuma-county"
+      },
+      {
+        "label": "Farm Progress — Growing the fruit of kings in the low desert, 2016 (read through search results)",
+        "kind": "other",
+        "url": "https://www.farmprogress.com/orchard-crops/growing-fruit-kings-low-desert"
+      },
+      {
+        "label": "Arizona DEQ — Yuma PM10 nonattainment area (read through search results)",
+        "kind": "other",
+        "url": "https://azdeq.gov/node/4374"
+      },
+      {
+        "label": "PlantMaps — Yuma, Arizona climate data and hardiness zone (read through search results)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/arizona/yuma/climate-data"
+      },
+      {
+        "label": "Wikipedia — Yuma International Airport (location, airlines)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Yuma_International_Airport"
+      },
+      {
+        "label": "Wikipedia — Yuma station (Amtrak service)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Yuma_station"
       }
     ],
     "zacatecas-mx": [
