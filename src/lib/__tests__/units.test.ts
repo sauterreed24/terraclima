@@ -460,3 +460,22 @@ describe("localizeProse — small round rain figures keep a decimal", () => {
     expect(localizeProse(text, "F", "imperial")).toBe(expected);
   });
 });
+
+describe("localizeProse: warming amounts are differences (round 25)", () => {
+  // A bare "warmed", "cool", "a further" or "another" before a °C figure is an amount of change.
+  // Before round 25 these read as absolute temperatures ("Arizona has warmed about 34°F").
+  it.each([
+    ["Arizona has warmed about 1.1 °C in the last century", "Arizona has warmed about 2°F in the last century"],
+    ["Connecticut has warmed 1–2°C in the last century", "Connecticut has warmed 2–4°F in the last century"],
+    ["EPA expects the Great Lakes to warm a further 1.7–3.9 °C within 70 years", "EPA expects the Great Lakes to warm a further 3–7°F within 70 years"],
+    ["the lakes to warm by another 1.7–3.9°C over about 70 years", "the lakes to warm by another 3–7°F over about 70 years"],
+    ["Dry air lets nights cool about 15°C below the afternoon high", "Dry air lets nights cool about 27°F below the afternoon high"],
+  ])("%s", (c, f) => {
+    expect(localizeProse(c, "F", "imperial")).toBe(f);
+  });
+
+  it("still reads a warming verb followed by 'to' as an absolute temperature", () => {
+    expect(localizeProse("afternoons warm to 25 °C by June", "F", "imperial")).toBe("afternoons warm to 77°F by June");
+    expect(localizeProse("nights cool to about 10 °C", "F", "imperial")).toBe("nights cool to about 50°F");
+  });
+});
