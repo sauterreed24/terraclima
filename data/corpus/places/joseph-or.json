@@ -24,7 +24,7 @@
    "continentality"
   ],
   "summaryShort": "A ranch and bronze-casting town at the north foot of Oregon’s Wallowa Mountains, where the valley floor gets about 430 mm of precipitation a year and the peaks far more.",
-  "summaryImmersive": "Joseph lies at an elevation of 1,278 m where the Wallowa River leaves its glacial trough. Wallowa Lake, held in by moraines that climb more than 270 m above the water, begins just south of town, and Sacajawea Peak, the range’s highest summit at 2,999 m, stands about 13 km south-southwest. The valley floor is dry for mountain country: the town station averages about 430 mm of precipitation a year (1991–2020), while the summits can get more than 2,500 mm. July afternoons reach about 29 °C and nights about 11 °C, and July is the driest month; winter afternoons sit near 3 °C, nights near −6 °C, and snow lies on the ground on about 71 days. Ranching, a bronze-casting trade begun in 1982 and summer visitors to the lake keep the town going. Enterprise, the county seat with the hospital, is about 9 km north-northwest.",
+  "summaryImmersive": "Joseph lies at an elevation of 1,278 m on the floor of the Wallowa Valley at the foot of the Wallowa Mountains. Wallowa Lake, held in by moraines that climb more than 270 m above the water, begins about 1.6 km south of town, and Sacajawea Peak, the range’s highest summit at 2,999 m, stands about 13 km south-southwest. The valley floor is dry for mountain country: the town station averages about 430 mm of precipitation a year (1991–2020), while the summits can get more than 2,500 mm. July afternoons reach about 29 °C and nights about 11 °C, and July is the driest month in the grid record; winter afternoons sit near 3 °C, nights near −6 °C, and snow lies on the ground on about 71 days. Ranching, a bronze-casting trade begun in 1982 and summer visitors to the lake keep the town going. Enterprise, the county seat with the hospital, is about 9 km north-northwest.",
   "whyDistinct": "Joseph sits on glacial outwash at the mouth of a glaciated valley, where the steep relief of the Wallowa Mountains meets the floor of the Wallowa Valley. Most precipitation here is orographic: air forced over the range can leave more than 2,500 mm a year near the summits, while the valleys can get as little as 250 mm and the town station averages about 430 mm. That fall-off over a few kilometres, an elevation of 1,278 m and a position more than 500 km inland give warm, dry summers, cold, snowy winters and a short frost-free season. How far the ranges to the west shelter the valley is an inference from terrain; no local study was found.",
   "climate": {
    "tempHighC": [
@@ -70,18 +70,18 @@
     42
    ],
    "snowCm": [
-    38,
-    26,
-    18,
-    8,
-    2,
-    0,
-    0,
-    0,
-    0,
-    4,
-    22,
-    40
+    27.2,
+    23.4,
+    25.7,
+    16.0,
+    2.8,
+    0.0,
+    0.0,
+    0.0,
+    0.3,
+    3.0,
+    18.5,
+    20.8
    ],
    "humidity": [
     72,
@@ -119,11 +119,11 @@
    "texture": "Deep, well-drained soils in glacial outwash with some loess and volcanic ash (Reavis series)",
    "drainage": "good",
    "phRange": [
-    6.2,
+    6.0,
     8.0
    ],
    "waterHolding": "moderate",
-   "notes": "The Reavis series, whose type location its official description puts about 5 km east of Joseph, is very deep and well drained, formed in glaciofluvial outwash with some loess and volcanic ash on gently undulating outwash plains. The description gives pH 6.2 near the surface and 8.0, with strong effervescence, in a deeper horizon. The moderate water-holding rating is an editor’s estimate."
+   "notes": "The Reavis series, whose type location its official description puts about 5 km east of Joseph, is very deep and well drained, formed in glaciofluvial outwash with mixed loess and volcanic ash in the surface layer, on gently undulating outwash plains at elevations of about 1,100–1,340 m. Its typical profile is slightly acid (about pH 6.4) in the subsoil; the pH range shown and the moderate water-holding rating are editor’s estimates, as the full description could not be opened."
   },
   "growability": {
    "score": 48,
@@ -139,14 +139,14 @@
     "Peaches, apricots and sweet cherries",
     "Tender plants set out before late May"
    ],
-   "orchard": "Early settlers planted apples across the region, and in 2021 the Lost Apple Project gave a talk at the Hurricane Creek Grange in Joseph on finding and identifying old homestead varieties. Oregon State University Extension advice for similar high country is to choose cold-hardy, short-season varieties and plant on a high spot with good air flow, because frost can strike at bloom; peach, apricot and sweet cherry may not bear consistently.",
-   "homeGarden": "The Joseph station’s median last spring frost is 24 May and its median first autumn frost 1 October (1991–2020), a season of about 126 days, and the grid gives only about 974 growing degree days (base 10 °C). A grower project in the valley describes a short season with sporadic frosts and tests small fruits and vegetables in hoop houses; row covers and cold frames are the usual extension advice."
+   "orchard": "No orchard study for the Wallowa Valley was found, so this leans on Oregon State University Extension advice for Central Oregon, another high, frosty region: apple is the most reliable tree fruit there, peach, apricot and sweet cherry may not bear consistently, and growers are told to choose cold-hardy, short-season varieties and plant on a high spot with good air flow, because frost can strike even at bloom.",
+   "homeGarden": "The Joseph station’s median last spring frost is 24 May and its median first autumn frost 1 October (1991–2020), a season of about 126 days, and the grid gives only about 974 growing degree days (base 10 °C). A 2007 SARE farmer grant in the valley describes a short season punctuated by sporadic frosts and tested small fruits and vegetables in season-extending hoop houses."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "The Double Creek Fire of 2022 burned about 65,000 ha in the Imnaha country east of town, brought a Level 3 “Go Now” evacuation to Imnaha and closed Oregon Route 350 east of Joseph; EPA expects the area burned in the Northwest in an average year to more than double by 2100."
+    "note": "The Double Creek Fire of 2022 had burned about 65,000 ha in the Imnaha country east of town by the end of September, brought a Level 3 evacuation order to Imnaha and closed Oregon Route 350 east of Joseph; EPA expects the area burned in the Northwest in an average year to more than double by 2100."
    },
    "flood": {
     "level": "moderate",
@@ -156,12 +156,12 @@
    "drought": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "Oregon’s governor declared drought emergencies for Wallowa County in 2024 and again in April 2026; July brings only about 10 mm of rain, and EPA expects earlier snowmelt to reduce the summer streamflow that irrigation depends on."
+    "note": "Oregon’s governor declared drought emergencies for Wallowa County in 2024 and again in April 2026; summer is the dry season, and EPA expects earlier snowmelt to reduce the summer streamflow that irrigation depends on."
    },
    "extremeHeat": {
     "level": "low",
     "trend": "worsening",
-    "note": "Hot days are few: about two a year above 35 °C in the grid and about six a year above 32 °C at the town station (1991–2020); the station record is 37.8 °C, in July 1919."
+    "note": "Hot days are few: about two a year above 35 °C in the grid and about 6.5 days a year at or above 32 °C at the town station (1991–2020); the station record is 37.8 °C, in July 1919."
    },
    "extremeCold": {
     "level": "moderate",
@@ -186,7 +186,7 @@
    "coastal": {
     "level": "very-low",
     "trend": "stable",
-    "note": "Joseph lies more than 500 km inland from the Pacific, so there is no sea-level or coastal-storm exposure."
+    "note": "Joseph lies more than 500 km inland from the Pacific, well beyond the reach of sea-level rise and coastal storms."
    }
   },
   "scores": {
@@ -200,7 +200,7 @@
   "liveSignals": {
    "costPressure": 38,
    "accessFriction": 62,
-   "note": "Joseph is an older town: the median age was 55.9 at the 2020 census and about a third of residents were 65 or older. The nearest hospital is Wallowa Memorial in Enterprise, about 9 km north-northwest, and the nearest interstate, I-84, passes La Grande, about 67 km west. Housing costs shown here come from the Census.",
+   "note": "Joseph is an older town: the median age was 55.9 at the 2020 census and about a third of residents were 65 or older. Wallowa Memorial Hospital, a primary local employer, is in Enterprise, about 9 km north-northwest, and La Grande, on Interstate 84, is about 67 km west. Housing costs shown here come from the Census.",
    "sources": [
     {
      "label": "Wikipedia — Joseph, Oregon (2020 census age profile)",
@@ -312,7 +312,7 @@
     "label": "Drive to the Hat Point Overlook above Hells Canyon",
     "kind": "vista",
     "season": "summer",
-    "note": "A fire lookout and day-use area on the canyon rim, reached from Imnaha by about 34 km of steep, narrow Forest Road 2640; the Forest Service advises caution for low-clearance vehicles and trailers."
+    "note": "A fire lookout and day-use area on the ridgeline above Hells Canyon, reached from Imnaha by about 34 km by road on steep, narrow Forest Road 2640; the Forest Service advises caution for low-clearance vehicles and trailers."
    },
    {
     "label": "Chief Joseph Days",
@@ -337,10 +337,10 @@
  "experience": {
   "feel": "Warm, dry summers and cold, snowy winters at an elevation of 1,278 m. July afternoons reach about 29 °C, yet nights fall to about 11 °C, and the valley floor gets only about 440 mm of precipitation a year in the grid record while the peaks just south catch several times that.",
   "seasons": {
-   "winter": "Afternoons near 3 °C and nights near −6 °C, with frost on about 163 nights a year and snow on the ground on about 71 days. The town station averages about 138 cm of snowfall a year (1991–2020), and December is the wettest month, at about 58 mm.",
+   "winter": "Afternoons near 3 °C and nights near −6 °C, with frost on about 163 nights a year and snow on the ground on about 71 days. The town station averages about 138 cm of snowfall a year (1991–2020), and in the grid record December is the wettest month, at about 58 mm, though the station’s own 1991–2020 normals peak in May.",
    "spring": "Slow and frosty. Afternoons climb from about 8 °C in March to 17 °C in May, while May nights average only about 3 °C; the station’s median last frost is 24 May, so tender plants are safest set out after it. May is one of the wetter months, at about 51 mm.",
-   "summer": "Afternoons near 26 °C on average and about 29 °C in July, with nights near 9–11 °C. July is the driest month, at about 10 mm, and the grid gives about two days a year above 35 °C. Smoke from regional wildfires is the season’s main hazard.",
-   "autumn": "September afternoons still average about 23 °C, but nights cool to about 7 °C and the station’s median first frost comes on 1 October. By November afternoons are near 6 °C and nights below freezing, and precipitation builds again toward the December peak."
+   "summer": "Afternoons near 26 °C on average and about 29 °C in July, with nights near 9–11 °C. July is the driest month in the grid, at about 10 mm (the station’s 1991–2020 July normal is about 22 mm), and the grid gives about two days a year above 35 °C. Smoke from regional wildfires is the season’s main hazard.",
+   "autumn": "September afternoons still average about 23 °C, but nights cool to about 7 °C and the station’s median first frost comes on 1 October. By November afternoons are near 6 °C and nights below freezing, and precipitation builds again toward winter."
   },
   "travelerFit": "Visitors come for Wallowa Lake and its tramway to Mount Howard, trailheads into the Eagle Cap Wilderness, the drive to Hat Point above Hells Canyon, the Old Chief Joseph Gravesite, and summer events such as Chief Joseph Days.",
   "residentFit": "It suits ranchers, artists and foundry workers, retirees and outdoor people who accept a short growing season, long winters, wildfire smoke, and a drive to Enterprise for the hospital and county services.",
@@ -358,7 +358,7 @@
     "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Joseph, OR (USC00354329), annual normals",
     "kind": "noaa",
     "note": "Station at an elevation of 1,275 m: precipitation about 430 mm, snowfall about 138 cm, median last frost 24 May, first frost 1 October, about 6.5 days at or above 32 °C and 3.1 nights below −18 °C.",
-    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00354329&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-PRBLST-T32FP50,ANN-TMIN-PRBFST-T32FP50,ANN-TMIN-PRBGSL-T32FP50,ANN-TMIN-AVGNDS-LSTH000,ANN-TMAX-AVGNDS-GRTH090&includeStationName=true&includeStationLocation=1"
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00354329.csv"
    },
    {
     "label": "Wikipedia — Joseph, Oregon (history, 2020 census, station records 1893–2012)",
@@ -447,11 +447,6 @@
     "url": "https://inciweb.wildfire.gov/orwwf-double-creek-fire"
    },
    {
-    "label": "Oregon Smoke Information — DEQ air-quality advisory for northeast Oregon, September 2022",
-    "kind": "other",
-    "url": "https://www.oregonsmoke.org/2022/09/air-quality-advisory-for-northeast-and_10.html"
-   },
-   {
     "label": "Office of the Governor — drought emergency in Wallowa County (2024)",
     "kind": "other",
     "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-declares-drought-emergency-in-wallowa-county"
@@ -467,11 +462,6 @@
     "url": "https://projects.sare.org/?p=478795"
    },
    {
-    "label": "OSU Extension — Growing berries, fruit trees, roses and native plants in Central Oregon",
-    "kind": "academic",
-    "url": "https://extension.oregonstate.edu/node/84326"
-   },
-   {
     "label": "Nez Perce Tribe — purchase of about 60 ha in Joseph, Oregon (2020)",
     "kind": "other",
     "url": "https://nezperce.org/?p=8947"
@@ -480,12 +470,88 @@
     "label": "Wikimedia Commons — Joseph OR - aerial.jpg (CC BY 2.0, Sam Beebe)",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:Joseph_OR_-_aerial.jpg"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Joseph, OR (USC00354329), monthly normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00354329.csv",
+    "note": "Monthly snowfall used for the snow chart; precipitation peaks in May (about 66 mm) and July averages about 22 mm, unlike the grid."
+   },
+   {
+    "label": "OSU Extension — EC 1622, Selecting fruit tree varieties for Central Oregon",
+    "kind": "academic",
+    "url": "https://extension.oregonstate.edu/catalog/ec-1622-selecting-fruit-tree-varieties-central-oregon-landscaping-home-orchards"
+   },
+   {
+    "label": "InciWeb — Double Creek fire update, 9 September 2022 (closures, evacuations, smoke advisory)",
+    "kind": "other",
+    "url": "https://inciweb.wildfire.gov/incident-publication/orwwf-double-creek-fire/double-creek-sturgill-nebo-goat-mountain-2-fire-update-9092022"
+   },
+   {
+    "label": "East Oregonian — Imnaha fire explodes in size (September 2022)",
+    "kind": "other",
+    "url": "https://eastoregonian.com/?p=522194"
+   },
+   {
+    "label": "Oregon Smoke Information — DEQ advisory for Crook, Jefferson, Wallowa and southern Wasco counties (August 2026)",
+    "kind": "other",
+    "url": "https://www.oregonsmoke.org/2026/08/air-quality-advisory-for-multiple_01351732407.html"
+   },
+   {
+    "label": "Oregon Smoke Information — DEQ advisory including Wallowa County (July 2026)",
+    "kind": "other",
+    "url": "https://www.oregonsmoke.org/2026/07/air-quality-advisory-for-jackson.html"
+   },
+   {
+    "label": "Office of the Governor — drought emergency in Crook, Grant, Jackson, Jefferson, Morrow and Wallowa counties (2026)",
+    "kind": "other",
+    "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-declares-drought-emergency-in-crook-grant-jackson-jefferson-morrow-and-wallowa-counties"
+   },
+   {
+    "label": "East Oregonian — Nez Perce Tribe acquires historic Hayes Farm",
+    "kind": "other",
+    "url": "https://eastoregonian.com/?p=457782"
+   },
+   {
+    "label": "That Oregon Life — Nez Perce Tribe reclaim 148 acres of homeland in Joseph (2021)",
+    "kind": "other",
+    "url": "https://thatoregonlife.com/2021/08/nez-perce-tribe-reclaim-148-acres-of-homeland-in-joseph-oregon"
+   },
+   {
+    "label": "Oregon Encyclopedia — Tamkaliks Celebration and Friendship Feast",
+    "kind": "other",
+    "url": "https://oregonencyclopedia.org/articles/tamkaliks_celebration__friendship_feast"
+   },
+   {
+    "label": "Wikipedia — Imnaha, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Imnaha,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Lostine, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lostine,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Wallowa Lake State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wallowa_Lake_State_Park"
+   },
+   {
+    "label": "Wikipedia — La Grande, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Grande,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Chief Joseph",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chief_Joseph"
    }
   ],
-  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, with precipitation corrected to the GHCN-Daily Joseph station (USC00354329, 0.7 km away, 15 overlapping years) because the grid overstates precipitation at the foot of the Wallowas. Station normals, frost dates and records are quoted with their periods. Grid snow figures are days with snow on the ground, not snowfall, and sunshine is not measured. The rain-shadow reading is an inference from terrain, and risk levels are editorial.",
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, with precipitation corrected to the GHCN-Daily Joseph station (USC00354329, 0.7 km away, 15 overlapping years) because the grid overstates precipitation at the foot of the Wallowas. Station normals, frost dates and records are quoted with their periods. Grid snow figures are days with snow on the ground, not snowfall; the monthly snowfall chart is the station’s 1991–2020 normal. The grid’s monthly precipitation pattern (December wettest, July driest) differs from the station’s normals (May wettest, about 22 mm in July), so month-by-month rain figures are labelled. Sunshine is not measured. The rain-shadow reading is an inference from terrain, and risk levels are editorial.",
   "climateChange": {
    "outlook2050": "EPA says most of Oregon has warmed about 1.1 °C over the past century and that snowpack now melts a few weeks earlier, likely three to four weeks earlier by 2050. For Joseph that points to less summer streamflow for the irrigation that keeps the valley green, in a county where drought emergencies were declared in 2024 and 2026.",
-   "outlook2100": "EPA expects climate change to more than double the area burned by forest fires in the Northwest in an average year by the end of the century, and warns that drier conditions may let desert and grassland spread in eastern Oregon. More hot days could cut crop yields and stress cattle, though a longer season may help some farms.",
+   "outlook2100": "EPA expects climate change to more than double the area burned by forest fires in the Northwest in an average year by the end of the century, and warns that drier conditions may let desert and grassland spread in eastern Oregon. More hot days could cut crop yields and stress livestock, though a longer season may help some farms.",
    "keyShifts": [
     {
      "variable": "Snowpack and melt timing",
@@ -515,7 +581,7 @@
     "id": "lake-behind-the-moraines",
     "title": "A lake held in by moraines",
     "paragraphs": [
-     "Wallowa Lake has been used in geology textbooks as an example of a lake dammed by moraines. The ridges begin well below the water and climb more than 270 m above the lake surface, which lies at an elevation of 1,333 m. The most accepted view is that eight or nine glacial advances built the walls; the last, the Wallowa Glacier, pushed into the valley about 17,000 years ago. The lake is about 5.6 km long and up to 91 m deep.",
+     "Wallowa Lake has been used in geology textbooks as an example of a lake dammed by moraines. The ridges begin well below the water and climb more than 270 m above the lake surface, which lies at an elevation of 1,333 m. The most accepted view is that eight or nine glaciers built the walls; the last, the Wallowa Glacier, pushed into the valley about 17,000 years ago. The lake is about 5.6 km long and up to 91 m deep.",
      "The water works for the valley below. A private irrigation dam went in at the north outlet, nearest town, in 1918, and in 1929 it was raised to a concrete gravity dam 11 m high. It generates no power and is owned and run by the Associated Ditch Companies of Joseph, a non-profit of local irrigators. In 1996 federal and state reviews found safety deficiencies in the ageing “high hazard” structure, and in 2006 money was appropriated for a rehabilitation that might also let reintroduced coho and sockeye salmon pass."
     ]
    },
@@ -524,7 +590,7 @@
     "title": "Wet peaks above a dry valley floor",
     "paragraphs": [
      "Most precipitation in the Wallowas is orographic, wrung from air forced up over the range. Near the summits annual totals can exceed 2,500 mm, much of it as snow, while the valleys can get as little as 250 mm. Statewide, the Wallowa and Blue mountains stand out as wet islands in a dry two-thirds of Oregon, where large areas receive no more than about 300 mm a year.",
-     "Joseph sits on the dry side of that gradient. The town station averages about 430 mm a year and about 138 cm of snowfall (1991–2020), and the climate grid had to be corrected down to it because the 1 km cells overstate precipitation at the foot of the mountains. July averages about 10 mm. Why the floor stays so dry, beyond the general shelter of ranges to the west, has not been measured locally; it is an inference from terrain.",
+     "Joseph sits on the dry side of that gradient. The town station averages about 430 mm a year and about 138 cm of snowfall (1991–2020), and the climate grid had to be corrected down to it because the 1 km cells overstate precipitation at the foot of the mountains. In the corrected grid July averages about 10 mm, though the station’s own July normal is about 22 mm. Why the floor stays so dry, beyond the general shelter of ranges to the west, has not been measured locally; it is an inference from terrain.",
      "The vegetation steps up with the precipitation. Douglas fir is the commonest tree on lower slopes and grand fir grows below about 1,600 m, while above about 2,100 m subalpine fir dominates and whitebark pine holds ridges and south-facing slopes. The Eagle Cap Wilderness above town has more than 60 named alpine lakes and tarns, and Legore Lake, at an elevation of 2,728 m, is described as Oregon’s highest true lake."
     ]
    },
@@ -532,32 +598,32 @@
     "id": "short-season-valley",
     "title": "Ranching in a short, frosty season",
     "paragraphs": [
-     "At the town station the median last spring frost is 24 May and the median first autumn frost 1 October (1991–2020), about 126 days apart; the grid counts frost on about 163 nights a year and only about 974 growing degree days (base 10 °C). A grower project in the valley describes a short season with sporadic frosts that limits fresh local produce, and tests small fruits and vegetables in hoop houses.",
-     "Livestock, mostly cattle, is the largest part of Wallowa County’s farm economy, with more than 24,000 mother cows in permanent herds. Crops are more varied: nearly 11,700 ha of hay, about 3,600 ha of wheat and about 1,700 ha of barley. Joseph itself was built on grain and stock, and the snowmelt stored behind the lake’s dam is what lets irrigated meadows stay green through dry Julys."
+     "At the town station the median last spring frost is 24 May and the median first autumn frost 1 October (1991–2020), about 126 days apart; the grid counts frost on about 163 nights a year and only about 974 growing degree days (base 10 °C). A 2007 SARE farmer grant in the valley describes a short season with sporadic frosts that limits fresh local produce, and tests small fruits and vegetables in hoop houses.",
+     "Livestock, mostly cattle, is the largest part of Wallowa County’s farm economy, with more than 24,000 mother cows in permanent herds. Crops are more varied; in figures from about 2007 there were nearly 11,700 ha of hay, about 3,600 ha of wheat and about 1,700 ha of barley. Joseph itself was built on grain and stock, and the dam at the lake’s outlet stores water for the local irrigation companies."
     ]
    },
    {
     "id": "fire-and-smoke",
     "title": "Fire and smoke from the canyon country",
     "paragraphs": [
-     "The Double Creek Fire showed how quickly the canyons east of town can burn. Reported at about 600 ha on 1 September 2022 after a night of active burning, it passed 55,000 ha within about a week and grew to about 65,000 ha. Imnaha was put under a Level 3 “Go Now” evacuation, and Oregon Route 350 was closed from about 10 km by road east of Joseph to its end, with local traffic allowed.",
+     "The Double Creek Fire showed how quickly the canyons east of town can burn. Detected on 30 August 2022 near Hat Point Road, it grew overnight to about 600 ha by 1 September and had burned about 65,000 ha by the end of the month. Imnaha was put under a Level 3 evacuation order, and Oregon Route 350 was closed from milepost 6 to its end, with local traffic allowed.",
      "Smoke travels farther than flames. Oregon DEQ issued an air-quality advisory for northeast Oregon in September 2022 that named the Double Creek fire, and advisories covering Wallowa County followed again in July and August 2026 for fires in Oregon and Washington. EPA notes that about 4 percent of Oregon’s land has burned per decade since 1984 and expects the Northwest’s burned area to keep growing."
     ]
    }
   ]
  },
  "history": {
-  "why": "Joseph lies where a glaciated mountain valley opens onto a high, dry ranching basin. Most precipitation in the Wallowas is orographic, so the summits can get more than 2,500 mm a year while the town station averages about 430 mm. At an elevation of 1,278 m and more than 500 km from the Pacific, the valley has warm, dry summers, cold winters and a frost-free season of about four months. Moraine-dammed Wallowa Lake stores the snowmelt that irrigates the hay meadows below, which is how the valley floor stays green in a month that brings about 10 mm of rain.",
+  "why": "Joseph lies where a glaciated mountain valley opens onto the floor of the Wallowa Valley. Most precipitation in the Wallowas is orographic, so the summits can get more than 2,500 mm a year while the town station averages about 430 mm (1991–2020). At an elevation of 1,278 m and more than 500 km from the Pacific, the town has warm, dry summers, cold, snowy winters and a frost-free season of about four months. Wallowa Lake, held in by moraines, is dammed at its outlet for the irrigators of the valley below, which is how hay meadows stay green through the dry season.",
   "history": [
    "The Wallowa Valley is part of the homeland of the nimíipuu, or Nez Perce. The National Park Service describes tıwi·teq̉ıs, Old Chief Joseph, as a leader of the nimíipuu groups living in the Wallowas who signed the Treaty of 1855 but refused to put his mark to the Treaty of 1863, which reduced the reservation by 90 percent. He died in 1871, telling his son: “My son, never forget my dying words, This country holds your father’s body. Never sell the bones of your father and mother.” His son, hinmatóowyalahtq̓it, known as Chief Joseph, led the band after him.",
-   "Under the threat of eviction by the U.S. Army, the band left the Wallowas in the spring of 1877 for the reservation in Idaho, crossing the Snake River on 31 May and losing several head of cattle. When the non-treaty bands met on 2 June, three Nez Perce warriors raided homesteads, and war followed. The Park Service describes a 126-day journey of more than 1,880 km through four states, ending at Bear Paw, 64 km south of the Canadian border, from 30 September to 5 October 1877. Joseph’s band was sent to Indian Territory and allowed back to the Northwest in 1885, but to the Colville Reservation in Washington, where he died in 1904.",
-   "Settlers took up the valley after 1877. The town, first called Silver Lake and then Lake City, named itself for Chief Joseph in 1880, was platted in 1883 and lived on grain and stock; Wallowa County was formed in 1887. In 1896 robbers held up the First Bank of Joseph: one was shot and killed, another captured, and a third escaped with the money. A railroad reached Joseph in 1908 and a lumber mill followed. When timber collapsed in the 1980s local unemployment approached 17%, and in 1982 three bronze foundries opened in the area, the start of a new industry."
+   "Under the threat of eviction by the U.S. Army, the Park Service writes, Young Joseph left the Wallowas in the spring of 1877 for the reservation in Idaho, crossing the Snake River on 31 May and losing several head of cattle. When the non-treaty bands met on 2 June, three Nez Perce warriors raided homesteads, and war followed. The Park Service describes a 126-day journey of more than 1,880 km through four states, ending at Bear Paw, 64 km south of the Canadian border, from 30 September to 5 October 1877. Joseph’s band was sent to Indian Territory and allowed back to the Northwest in 1885, but to the Colville Reservation in Washington, where he died in 1904.",
+   "After the nimíipuu left in 1877, the Park Service writes, the land was settled. The town, first called Silver Lake and then Lake City, named itself for Chief Joseph in 1880, was platted in 1883 and lived on grain and stock; Wallowa County was formed in 1887. In 1896 robbers held up the First Bank of Joseph: one was shot and killed, another captured, and a third escaped with the money. A railroad reached Joseph in 1908 and a lumber mill followed. When timber collapsed in the 1980s local unemployment approached 17%, and in 1982 three bronze foundries opened in the area, the start of a new industry."
   ],
   "deepTitle": "Return to Wallowa",
   "deep": [
    "Old Joseph was first buried farther down the valley, and his grave there was desecrated. After the nimíipuu left in 1877, local leaders lobbied for a reburial, and in 1926 some 2,500 people lined up to see his remains interred at the foot of Wallowa Lake. The tall stone marker reads “To the Memory of Old Chief Joseph, Died 1870,” a year earlier than the Park Service gives. The cemetery is held in trust by the Bureau of Indian Affairs for the Umatilla and Nez Perce tribes.",
-   "The valley’s name is itself Nez Perce. In the account favoured by Oregon Geographic Names, wallowa described a triangular frame of stakes that held a fish trap in the Wallowa River below the lake’s outlet. Joseph Canyon, in northern Wallowa County, was one of the band’s winter homes, and tradition holds that Chief Joseph was born in a cave along its creek; the town itself carries the Nez Perce name hinmatóowyalahtq̓it.",
-   "The return has been gradual. The Tamkaliks Celebration in Wallowa began in 1991 to welcome the Nez Perce home. In December 2020 the Nez Perce Tribe bought about 60 ha in Joseph, a property called Am’sáaxpa, “place of boulders”: farm and riverside land on a known village site, overlooked by a ridge remembered as a council site for Chief Joseph. In July 2021 riders on horseback crossed the town to bless the land.",
+   "The valley’s name is itself Nez Perce. In the account favoured by Oregon Geographic Names, wallowa described a triangular frame of stakes that held a fish trap in the Wallowa River below the lake’s outlet. Joseph Canyon, the Park Service says, was one of the winter homes of the Nez Perce, and tradition holds that Chief Joseph was born in a cave along its creek; the town itself carries the Nez Perce name hinmatóowyalahtq̓it.",
+   "The return has been gradual. The Tamkaliks Celebration in Wallowa began in 1991 to welcome the Nez Perce home. In December 2020 the Nez Perce Tribe completed the purchase of 148 acres (about 60 ha) just west of Joseph, a property called Am’sáaxpa, roughly “place of boulders”: a former village site, mostly on a terminal moraine, that includes a ridge where Chief Joseph is remembered to have held council. In July 2021 more than 150 tribal members rode on horseback to the land for its formal blessing.",
    "Visitors came early. The lake has drawn recreation since at least 1880, and in 1923 the Wonderland Inn opened at the south end with a dance hall, bowling alley, outdoor cinema and carousel, served by an 18-passenger boat from Joseph. Snow from an unusually harsh winter crushed most of the park in 1940, but the inn survives as the Wallowa Lake Lodge, and the south shore is still a summer resort."
   ]
  },
@@ -565,391 +631,820 @@
   "file": "Joseph OR - aerial.jpg",
   "alt": "Aerial view of Joseph, Oregon, photographed in July 2007"
  },
- "draftSources": [
-  {
-   "field": "place.elevationM",
-   "claim": "Joseph elevation 1,278 m, GNIS",
-   "url": "https://en.wikipedia.org/wiki/Joseph,_Oregon"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Sacajawea Peak 2,999 m, highest in the Wallowas; coordinates 45.245, −117.2925 (13.1 km at 202° from the place)",
-   "url": "https://en.wikipedia.org/wiki/Wallowa_Mountains"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Moraines climb over 270 m above the lake; lake surface 1,333 m; lake about 1.6 km south of Joseph",
-   "url": "https://en.wikipedia.org/wiki/Wallowa_Lake"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Near the tops of the mountains annual precipitation can exceed 2,500 mm, valleys as low as 250 mm; most precipitation is orographic",
-   "url": "https://en.wikipedia.org/wiki/Wallowa_Mountains"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Joseph station 1991–2020 annual precipitation about 430 mm, snowfall about 138 cm",
-   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00354329&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-PRBLST-T32FP50,ANN-TMIN-PRBFST-T32FP50,ANN-TMIN-PRBGSL-T32FP50,ANN-TMIN-AVGNDS-LSTH000,ANN-TMAX-AVGNDS-GRTH090&includeStationName=true&includeStationLocation=1"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Three bronze foundries opened in 1982; economy on grain and stock",
-   "url": "https://en.wikipedia.org/wiki/Joseph,_Oregon"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Enterprise is the county seat; Wallowa Memorial Hospital; coordinates 45.42556, −117.27889 (8.8 km at 334°)",
-   "url": "https://en.wikipedia.org/wiki/Enterprise,_Oregon"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "Coast point 45.35, −123.97 is 526 km west of the place coordinates (computed)",
-   "url": "https://en.wikipedia.org/wiki/Climate_of_Oregon"
-  },
-  {
-   "field": "place.biome",
-   "claim": "Douglas fir commonest on lower slopes; subalpine fir above 2,100 m; whitebark pine on ridges",
-   "url": "https://en.wikipedia.org/wiki/Wallowa_Mountains"
-  },
-  {
-   "field": "place.biome",
-   "claim": "Hay (alfalfa, grass and grain) nearly 11,700 ha in Wallowa County",
-   "url": "https://en.wikipedia.org/wiki/Enterprise,_Oregon"
-  },
-  {
-   "field": "place.koppen",
-   "claim": "Datasheet: coldest month mean about −1.8 °C (<0), July mean about 19.9 °C (<22), five months ≥10 °C, July 9.7 mm < 1/3 of December 58.3 mm → Dsb (0 °C convention)",
-   "url": "https://daymet.ornl.gov/single-pixel/"
-  },
-  {
-   "field": "place.climate.hardinessZone",
-   "claim": "2023 USDA map shades the Wallowa Valley floor around Joseph 6a (pixel colour sampled at the north end of Wallowa Lake)",
-   "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png"
-  },
-  {
-   "field": "place.soil",
-   "claim": "Reavis series: type location about 5 km east of Joseph; very deep, well drained, glaciofluvial outwash with some loess and volcanic ash; pH 6.2 surface, 8.0 deeper with strong effervescence",
-   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/REAVIS.html"
-  },
-  {
-   "field": "place.growability.orchard",
-   "claim": "Lost Apple Project talk at the Hurricane Creek Grange in Joseph (2021); thousands of lost apples planted by early settlers",
-   "url": "https://oregonnews.uoregon.edu/lccn/sn90057139/2021-09-15/ed-1/seq-15.pdf"
-  },
-  {
-   "field": "place.growability.orchard",
-   "claim": "OSU Extension: choose cold-hardy short-season varieties, plant on a high spot with good air flow; peach, apricot, sweet cherry may not bear consistently",
-   "url": "https://extension.oregonstate.edu/node/84326"
-  },
-  {
-   "field": "place.growability.homeGarden",
-   "claim": "Joseph station median last frost 05/24, first frost 10/01, growing season 126 days (1991–2020)",
-   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00354329&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-PRBLST-T32FP50,ANN-TMIN-PRBFST-T32FP50,ANN-TMIN-PRBGSL-T32FP50,ANN-TMIN-AVGNDS-LSTH000,ANN-TMAX-AVGNDS-GRTH090&includeStationName=true&includeStationLocation=1"
-  },
-  {
-   "field": "place.growability.homeGarden",
-   "claim": "Wallowa Valley short season with sporadic frosts; small fruits and vegetables tested in hoop houses",
-   "url": "https://projects.sare.org/?p=478795"
-  },
-  {
-   "field": "place.risks.wildfire",
-   "claim": "Double Creek Fire 2022: about 65,400 ha; Level 3 Go Now for Imnaha; OR 350 closed from milepost 6 (about 10 km by road east of Joseph)",
-   "url": "https://inciweb.wildfire.gov/orwwf-double-creek-fire"
-  },
-  {
-   "field": "place.risks.wildfire",
-   "claim": "OR 350 closure from milepost 6 east of Joseph",
-   "url": "https://inciweb.wildfire.gov/incident-publication/orwwf-double-creek-fire/double-creek-sturgill-nebo-goat-mountain-two-fires-update-09072022"
-  },
-  {
-   "field": "place.risks.wildfire",
-   "claim": "EPA: area burned by forest fires in the Northwest likely to more than double by end of century",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
-  },
-  {
-   "field": "place.risks.flood",
-   "claim": "Dam raised to an 11 m concrete gravity dam in 1929; 1996 deficiencies, high hazard; 2006 money appropriated",
-   "url": "https://en.wikipedia.org/wiki/Wallowa_Lake"
-  },
-  {
-   "field": "place.risks.drought",
-   "claim": "Executive Order 24-29 declared drought in Wallowa County (2024)",
-   "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-declares-drought-emergency-in-wallowa-county"
-  },
-  {
-   "field": "place.risks.drought",
-   "claim": "April 2026 drought emergency including Wallowa County",
-   "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-declares-drought-emergency-in-crook-grant-jackson-jefferson-morrow-and-wallowa-counties"
-  },
-  {
-   "field": "place.risks.extremeHeat",
-   "claim": "Station 6.5 days at or above 32.2 °C, 1991–2020",
-   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00354329&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-PRBLST-T32FP50,ANN-TMIN-PRBFST-T32FP50,ANN-TMIN-PRBGSL-T32FP50,ANN-TMIN-AVGNDS-LSTH000,ANN-TMAX-AVGNDS-GRTH090&includeStationName=true&includeStationLocation=1"
-  },
-  {
-   "field": "place.risks.extremeHeat",
-   "claim": "Record high 37.8 °C July 1919; record low −36.7 °C December 1924",
-   "url": "https://en.wikipedia.org/wiki/Joseph,_Oregon"
-  },
-  {
-   "field": "place.risks.extremeCold",
-   "claim": "Station 3.1 nights below −17.8 °C, 1991–2020",
-   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00354329&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-PRBLST-T32FP50,ANN-TMIN-PRBFST-T32FP50,ANN-TMIN-PRBGSL-T32FP50,ANN-TMIN-AVGNDS-LSTH000,ANN-TMAX-AVGNDS-GRTH090&includeStationName=true&includeStationLocation=1"
-  },
-  {
-   "field": "place.risks.smoke",
-   "claim": "DEQ advisory for northeast Oregon in September 2022 citing the Double Creek fire",
-   "url": "https://www.oregonsmoke.org/2022/09/air-quality-advisory-for-northeast-and_10.html"
-  },
-  {
-   "field": "place.risks.smoke",
-   "claim": "DEQ advisory covering Wallowa County, August 2026, fires in Oregon and Washington",
-   "url": "https://www.oregonsmoke.org/2026/08/air-quality-advisory-for-many-parts-of_01305440154.html"
-  },
-  {
-   "field": "place.risks.storm",
-   "claim": "F2 tornado north of Enterprise, 11 June 1968, path about 13–16 km",
-   "url": "https://en.wikipedia.org/wiki/Enterprise,_Oregon"
-  },
-  {
-   "field": "place.risks.storm",
-   "claim": "Wonderland amusement park crushed by snow in an unusually harsh winter, 1940",
-   "url": "https://en.wikipedia.org/wiki/Wallowa_Lake"
-  },
-  {
-   "field": "place.risks.landslide",
-   "claim": "Avalanches a consistent threat; avalanche centre director killed near Hurwal Divide and Chief Joseph Mountain, 8 March 2016",
-   "url": "https://en.wikipedia.org/wiki/Wallowa_Mountains"
-  },
-  {
-   "field": "place.nearbyContrasts[0]",
-   "claim": "Lewiston coordinates 46.41, −117.02 (118.5 km at 8°); atlas datasheet summer high 31.8 °C, 32.1 days >35 °C",
-   "url": "https://daymet.ornl.gov/single-pixel/"
-  },
-  {
-   "field": "place.nearbyContrasts[1]",
-   "claim": "Legore Lake highest true lake in Oregon at 2,728 m; more than 60 named alpine lakes",
-   "url": "https://en.wikipedia.org/wiki/Eagle_Cap_Wilderness"
-  },
-  {
-   "field": "place.nearbyContrasts[2]",
-   "claim": "Imnaha elevation 603 m; Joseph 48 km west by road by OR 350; coordinates 45.55944, −116.83333 (38.4 km at 54°); gateway to Hat Point",
-   "url": "https://en.wikipedia.org/wiki/Imnaha,_Oregon"
-  },
-  {
-   "field": "place.nearbyContrasts[2]",
-   "claim": "Hells Canyon North America’s deepest river gorge at about 2,436 m",
-   "url": "https://en.wikipedia.org/wiki/Hells_Canyon"
-  },
-  {
-   "field": "place.settlementsWithinZone[0]",
-   "claim": "Population 1,154 (2020); median age 55.9; 34.6% 65 or older",
-   "url": "https://en.wikipedia.org/wiki/Joseph,_Oregon"
-  },
-  {
-   "field": "place.settlementsWithinZone[1]",
-   "claim": "Enterprise population 2,052 (2020); county seat; Wallowa Memorial Hospital primary employer",
-   "url": "https://en.wikipedia.org/wiki/Enterprise,_Oregon"
-  },
-  {
-   "field": "place.settlementsWithinZone[2]",
-   "claim": "2,000–3,000 people at south end in summer; fewer than 40 year-round residences October–March",
-   "url": "https://en.wikipedia.org/wiki/Wallowa_Lake"
-  },
-  {
-   "field": "place.settlementsWithinZone[3]",
-   "claim": "Lostine population 241 (2020); coordinates 45.48667, −117.42944 (21.4 km at 313°)",
-   "url": "https://en.wikipedia.org/wiki/Lostine,_Oregon"
-  },
-  {
-   "field": "place.settlementsWithinZone[3]",
-   "claim": "Traditional summer campsite at the junction of the Lostine and Wallowa rivers where Old Chief Joseph died in 1871",
-   "url": "https://www.nps.gov/nepe/planyourvisit/nez-perce-nhp-oregon-and-washington-sites.htm"
-  },
-  {
-   "field": "place.settlementsWithinZone[4]",
-   "claim": "Wallowa population 796 (2020); elevation 895 m; Tamkaliks began 1991; coordinates 45.57028, −117.52861 (33.4 km at 316°)",
-   "url": "https://en.wikipedia.org/wiki/Wallowa,_Oregon"
-  },
-  {
-   "field": "place.settlementsWithinZone[5]",
-   "claim": "Imnaha at confluence of Big Sheep Creek and Imnaha River; easternmost settlement in Oregon",
-   "url": "https://en.wikipedia.org/wiki/Imnaha,_Oregon"
-  },
-  {
-   "field": "place.thingsToDo[0]",
-   "claim": "Steepest four-person gondola in North America; rises about 1,100 m; leased Forest Service land; about 3 km of trails",
-   "url": "https://en.wikipedia.org/wiki/Wallowa_Lake_Tramway"
-  },
-  {
-   "field": "place.thingsToDo[1]",
-   "claim": "about 2 ha cemetery, National Historic Landmark, sacred site, held in trust for Umatilla and Nez Perce tribes, managed under the tribes’ direction",
-   "url": "https://www.nps.gov/places/old-chief-joseph-gravesite.htm"
-  },
-  {
-   "field": "place.thingsToDo[1]",
-   "claim": "West side of Oregon Highway 82, just north of Wallowa Lake",
-   "url": "https://www.nps.gov/nepe/planyourvisit/nez-perce-nhp-oregon-and-washington-sites.htm"
-  },
-  {
-   "field": "place.thingsToDo[2]",
-   "claim": "Oregon’s largest wilderness; granite peaks, U-shaped valleys; >60 named lakes; bears, bighorn sheep, mountain goats",
-   "url": "https://en.wikipedia.org/wiki/Eagle_Cap_Wilderness"
-  },
-  {
-   "field": "place.thingsToDo[3]",
-   "claim": "State park at southern shore, run by OPRD; camping, yurts, cabins, boat ramp, swimming",
-   "url": "https://en.wikipedia.org/wiki/Wallowa_Lake_State_Park"
-  },
-  {
-   "field": "place.thingsToDo[3]",
-   "claim": "Maximum depth 91 m",
-   "url": "https://en.wikipedia.org/wiki/Wallowa_Lake"
-  },
-  {
-   "field": "place.thingsToDo[4]",
-   "claim": "Hat Point overlook: fire lookout, interpretive panels; about 34 km on FR 2640 from Imnaha; steep narrow road advisory",
-   "url": "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/hat-point-overlook-and-day-use-area"
-  },
-  {
-   "field": "place.thingsToDo[5]",
-   "claim": "City sponsors the annual Chief Joseph Days Rodeo",
-   "url": "https://en.wikipedia.org/wiki/Joseph,_Oregon"
-  },
-  {
-   "field": "place.thingsToDo[6]",
-   "claim": "Tamkaliks: powwow named for the Nez Perce word for where you can see the mountains; began 1991",
-   "url": "https://en.wikipedia.org/wiki/Wallowa,_Oregon"
-  },
-  {
-   "field": "place.thingsToDo[7]",
-   "claim": "Alpenfest, Swiss-Bavarian festival in Joseph and at Wallowa Lake; Oregon’s Little Switzerland",
-   "url": "https://en.wikipedia.org/wiki/Joseph,_Oregon"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "Interstate 84 is the main freeway past La Grande; coordinates 45.32417, −118.08667 (67.0 km at 267°)",
-   "url": "https://en.wikipedia.org/wiki/La_Grande,_Oregon"
-  },
-  {
-   "field": "experience.seasons.winter",
-   "claim": "Station snowfall about 138 cm, 1991–2020",
-   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00354329&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-PRBLST-T32FP50,ANN-TMIN-PRBFST-T32FP50,ANN-TMIN-PRBGSL-T32FP50,ANN-TMIN-AVGNDS-LSTH000,ANN-TMAX-AVGNDS-GRTH090&includeStationName=true&includeStationLocation=1"
-  },
-  {
-   "field": "profile.climateChange",
-   "claim": "EPA: Oregon warmed about 1.1 °C; snowpack melting a few weeks earlier, three to four weeks earlier by 2050; summer streamflow declining; desert expansion; crops and cattle",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
-  },
-  {
-   "field": "profile.deepSections[0]",
-   "claim": "Textbook moraine-dammed lake; eight or nine glaciers; Wallowa Glacier about 17,000 years ago; length 5.6 km; dam 1918/1929; Associated Ditch Companies; coho and sockeye passage",
-   "url": "https://en.wikipedia.org/wiki/Wallowa_Lake"
-  },
-  {
-   "field": "profile.deepSections[1]",
-   "claim": "Oregon: two-thirds semi-arid with large areas no more than about 300 mm; Blue and Wallowa mountains 1,300–2,000 mm",
-   "url": "https://en.wikipedia.org/wiki/Climate_of_Oregon"
-  },
-  {
-   "field": "profile.deepSections[1]",
-   "claim": "Grand fir common below 1,600 m",
-   "url": "https://en.wikipedia.org/wiki/Wallowa_Mountains"
-  },
-  {
-   "field": "profile.deepSections[2]",
-   "claim": "Livestock largest sector; over 24,000 mother cows; about 3,600 ha wheat, 1,700 ha barley, 11,700 ha hay",
-   "url": "https://en.wikipedia.org/wiki/Enterprise,_Oregon"
-  },
-  {
-   "field": "profile.deepSections[3]",
-   "claim": "Double Creek about 600 ha on 1 September 2022; about 55,500 ha by 9 September",
-   "url": "https://inciweb.wildfire.gov/orwwf-double-creek-fire"
-  },
-  {
-   "field": "profile.deepSections[3]",
-   "claim": "EPA: about 4 percent of Oregon land burned per decade since 1984",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "tıwi·teq̉ıs signed 1855 treaty, refused 1863; died 1871; dying words quote",
-   "url": "https://www.nps.gov/nepe/learn/historyculture/old-chief-joseph-gravesite-history.htm"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "Treaty of 1863 reduced the reservation by 90 percent",
-   "url": "https://www.nps.gov/nepe/learn/historyculture/1877.htm"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "hinmatóowyalahtq̓it, Chief Joseph, succeeded his father",
-   "url": "https://en.wikipedia.org/wiki/Chief_Joseph"
-  },
-  {
-   "field": "history.history[1]",
-   "claim": "Snake River crossing 31 May 1877, lost several heads of cattle; three warriors raided homesteads 2 June; 126-day journey over 1,880 km through four states; final battle 30 Sep–5 Oct 1877, 64 km south of Canadian border; Bear Paw; Indian Territory",
-   "url": "https://www.nps.gov/nepe/learn/historyculture/1877.htm"
-  },
-  {
-   "field": "history.history[1]",
-   "claim": "Under threat of eviction left the Wallowas in spring 1877 for the Idaho reservation",
-   "url": "https://www.nps.gov/nepe/learn/historyculture/old-chief-joseph-gravesite-history.htm"
-  },
-  {
-   "field": "history.history[1]",
-   "claim": "Allowed to return to the Northwest from Indian Territory in 1885; Colville Reservation; died 1904",
-   "url": "https://www.nps.gov/nepe/planyourvisit/nez-perce-nhp-oregon-and-washington-sites.htm"
-  },
-  {
-   "field": "history.history[2]",
-   "claim": "Silver Lake and Lake City; named 1880; platted 1883; 1896 bank robbery; railroad 1908 and lumber mill; 1980s unemployment near 17%; 1982 three bronze foundries",
-   "url": "https://en.wikipedia.org/wiki/Joseph,_Oregon"
-  },
-  {
-   "field": "history.history[2]",
-   "claim": "Wallowa County formed 1887",
-   "url": "https://en.wikipedia.org/wiki/Wallowa_Lake"
-  },
-  {
-   "field": "history.deep[0]",
-   "claim": "First buried further down valley, grave desecrated; 1926 reburial with 2,500 people; marker reads Died 1870; trust for Umatilla and Nez Perce",
-   "url": "https://www.nps.gov/places/old-chief-joseph-gravesite.htm"
-  },
-  {
-   "field": "history.deep[1]",
-   "claim": "Wallowa: Nez Perce word for triangular stakes of a fish trap in the Wallowa River below the lake outlet (McArthur)",
-   "url": "https://en.wikipedia.org/wiki/Wallowa,_Oregon"
-  },
-  {
-   "field": "history.deep[1]",
-   "claim": "Joseph Canyon overlook: winter home; tradition holds Chief Joseph born in a cave along the creek",
-   "url": "https://www.nps.gov/nepe/planyourvisit/nez-perce-nhp-oregon-and-washington-sites.htm"
-  },
-  {
-   "field": "history.deep[1]",
-   "claim": "Town’s Nez Perce name hinmatóowyalahtq̓it in infobox",
-   "url": "https://en.wikipedia.org/wiki/Joseph,_Oregon"
-  },
-  {
-   "field": "history.deep[2]",
-   "claim": "Tribe purchased about 60 ha, Am’sáaxpa (Place of Boulders), December 2020; village site; council ridge",
-   "url": "https://nezperce.org/?p=8947"
-  },
-  {
-   "field": "history.deep[2]",
-   "claim": "July 2021 land blessing with riders through Joseph",
-   "url": "https://columbian.com/news/2021/jul/30/nez-perce-reunites-at-tribal-homeland"
-  },
-  {
-   "field": "history.deep[3]",
-   "claim": "Recreation since at least 1880; Wonderland Inn 1923; 18-passenger boat; crushed 1940; Wallowa Lake Lodge",
-   "url": "https://en.wikipedia.org/wiki/Wallowa_Lake"
-  },
-  {
-   "field": "hero",
-   "claim": "Commons file page: Aerial view of Joseph, Oregon, USA; 8 July 2007; Sam Beebe; CC BY 2.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Joseph_OR_-_aerial.jpg"
-  }
- ]
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 1,278 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Joseph,_Oregon",
+    "quote": "Elevation 4,193 ft (1,278 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Coordinates match Joseph (0.3 km from the Wikipedia point)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Joseph,_Oregon",
+    "quote": "Coordinates: 45°21′09″N 117°13′49″W, 45.35250; -117.23028",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Sacajawea Peak 2,999 m, highest point of the range",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wallowa_Mountains",
+    "quote": "The highest point in the range is Sacajawea Peak, which is 9,838 feet (2,999 m) above sea level.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Sacajawea Peak about 13 km south-southwest (check-bearings: 0 disagreements)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wallowa_Mountains",
+    "quote": "Sacajawea Peak, Eagle Cap Wilderness, Wallowa County",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Wallowa Lake begins about 1.6 km south; moraines climb more than 270 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wallowa_Lake",
+    "quote": "Wallowa Lake is a ribbon lake 1 mile (1.6 km) south of Joseph … climb to over 900 ft (270 m) above the lake.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summit precipitation can exceed 2,500 mm; valleys as low as 250 mm; mostly orographic",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wallowa_Mountains",
+    "quote": "Near the tops of the mountains, total annual precipitation can exceed 100 inches (250 cm) per year, while in the valleys it can be as low as 10 inches",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Town station averages about 430 mm a year (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00354329.csv",
+    "quote": "ANN-PRCP-NORMAL 16.93 (inches; about 430 mm)",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Station snowfall about 138 cm a year (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00354329.csv",
+    "quote": "ANN-SNOW-NORMAL 54.2 (inches; about 138 cm)",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Monthly station snowfall normals, January first",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00354329.csv",
+    "quote": "MLY-SNOW-NORMAL 10.7, 9.2, 10.1, 6.3, 1.1, 0.0, 0.0, 0.0, 0.1, 1.2, 7.3, 8.2 (inches)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median last frost 24 May, first frost 1 October, 126 days (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00354329.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 05/24; PRBFST 10/01; PRBGSL 126.0",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "6.5 days at or above 32 °C; 3.1 nights below −18 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00354329.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 6.5; ANN-TMIN-AVGNDS-LSTH000 3.1",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "July grid 9.7 mm vs station July normal about 22 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00354329.csv",
+    "quote": "MLY-PRCP-NORMAL July 0.85 (inches)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Records 37.8 °C (July 1919) and −36.7 °C (December 1924)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Joseph,_Oregon",
+    "quote": "The hottest temperature recorded in Joseph was 100 °F (37.8 °C) in July 1919, while the coldest … −34 °F (−36.7 °C) in December 1924.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter highs near 3 °C, lows near −6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 2.7, meanLowC −5.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Summer highs near 26 °C (July 29 °C), lows 9–11 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 26.2, meanLowC 9.4; July 28.7/11.0",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Spring: March 8 °C, May 17 °C, May nights about 3 °C, May about 51 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 8.3, May 17.0; lowC May 3.5; precip May 51.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Autumn: Sept 23/7 °C, Nov 6 °C and below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep 22.6/6.6; Nov 6.3/−2.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "About 440 mm a year in the grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipitation 442 mm (corrected grid)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Frost on about 163 nights; snow on the ground about 71 days; December 58 mm in grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 163.2; snowpackDays 71.2; Dec precip 58.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "Two days above 35 °C; coldest night −19 °C; wettest 5 days 37 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 2; coldestNightOfAnAverageYearC −18.9; wettest5DayMm 37.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 974 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growing degree days base 10 °C: 974",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "JJA highs about 0.6 °C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "June–August high change since 1991–2020: +0.6 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dsb: coldest month −1.8 °C (<0), warmest 19.9 °C, July 9.7 mm < ⅓ of December 58.3 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan 2.2/−5.8; Jul 28.7/11.0; precip Jul 9.7, Dec 58.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Lewiston summer highs near 32 °C, 32 days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "lewiston-id summer meanHighC 31.8; daysAbove35C 32.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "USDA 2023 zone 6a on the valley floor around Joseph",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png",
+    "quote": "Map colour at the north end of Wallowa Lake matches the 6a swatch (−23.3 to −20.6 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Reavis series: very deep, well drained, glaciofluvial outwash with loess and ash; type location about 3 miles east of Joseph",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/REAVIS.html",
+    "quote": "very deep, well drained soils formed in glaciofluvial outwash with an influence of mixed loess and volcanic ash in the surface layer",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Typical profile about pH 6.4 in the Bw horizon",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/REAVIS.html",
+    "quote": "pH 6.4 in the Bw horizon, described as slightly acid",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "OSU: apple most reliable; peach, apricot, sweet cherry may not bear consistently; high spot with good air flow",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/catalog/ec-1622-selecting-fruit-tree-varieties-central-oregon-landscaping-home-orchards",
+    "quote": "select cold-hardy, short-season varieties … plant on a high spot with good air flow to limit frost damage",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Short season with sporadic frosts; small fruits and vegetables in hoop houses",
+    "verdict": "supported",
+    "sourceUrl": "https://projects.sare.org/?p=478795",
+    "quote": "a short growing season punctuated with sporadic frosts limits production of fresh local produce",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Douglas fir on lower slopes; subalpine fir and whitebark pine high",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wallowa_Mountains",
+    "quote": "Above 7,000 feet (2,100 m), subalpine fir is dominant, and whitebark pine is often found on ridges and south-facing slopes.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Over 24,000 mother cows; 9,000 acres wheat, 4,200 barley, 29,000 hay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Enterprise,_Oregon",
+    "quote": "nearly 9,000 acres of wheat, 4,200 acres of barley, with nearly 29,000 acres of hay",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Enterprise 2,052 (2020), county seat, Wallowa Memorial Hospital; 8.8 km at 334°",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Enterprise,_Oregon",
+    "quote": "As of the 2020 census, Enterprise had a population of 2,052.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "F2 tornado north of Enterprise, 11 June 1968, path 13–16 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Enterprise,_Oregon",
+    "quote": "On June 11, 1968, an F2 tornado hit Wallowa County, north of Enterprise. The tornado cut a path between 8 mi (13 km) and 10 miles (16 km) long",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 1,154 (2020); median age 55.9; 34.6% 65 or older",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Joseph,_Oregon",
+    "quote": "Joseph had a population of 1,154; the median age was 55.9 years … 34.6% were 65 years of age or older.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Silver Lake, Lake City, named 1880, platted 1883, 1896 robbery, railroad 1908, 17% unemployment, 1982 foundries",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Joseph,_Oregon",
+    "quote": "When the timber industry collapsed in the 1980s, local unemployment rate approached 17%. However, in 1982 … three bronze foundries opened",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "City sponsors Chief Joseph Days Rodeo; Alpenfest in Joseph and at Wallowa Lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Joseph,_Oregon",
+    "quote": "The city sponsors the annual Chief Joseph Days Rodeo in late July … and Alpenfest in September, a Swiss-Bavarian festival",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Town’s Nez Perce name hinmatóowyalahtq̓it",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Joseph,_Oregon",
+    "quote": "Infobox native name: hinmatóowyalahtq̓it (Nez Perce)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Textbook moraine-dammed lake; eight or nine glaciers; Wallowa Glacier 17,000 years ago",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wallowa_Lake",
+    "quote": "the most accepted hypothesis is that eight or nine glaciers formed the walls … about 17,000 years ago",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Lake 5.6 km long, 91 m deep, surface 1,333 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wallowa_Lake",
+    "quote": "Max. length 3.5 miles (5.6 km); Max. depth 299 feet (91 m); 4,372 ft (1,333 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Dam 1918, raised 1929 to 11 m; Associated Ditch Companies; 1996 deficiencies; 2006 money; coho and sockeye",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wallowa_Lake",
+    "quote": "In 1996 … identified deficiencies in the safety of the aging “high hazard” structure. In 2006, state and federal money was appropriated",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "2,000–3,000 people in summer; fewer than 40 year-round residences",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wallowa_Lake",
+    "quote": "from October through March there are less than 40 year-round residences at the south end of the lake",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Recreation since 1880; Wonderland Inn 1923; 18-passenger boat; crushed 1940; Wallowa Lake Lodge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wallowa_Lake",
+    "quote": "The amusement park operated until 1940, when snowfall from an unusually harsh winter crushed most of the buildings",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Wallowa County formed 1887",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wallowa_Lake",
+    "quote": "The area became so populated that Wallowa County was formed in 1887",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Avalanche centre director killed near Hurwal Divide, March 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wallowa_Mountains",
+    "quote": "On March 8, 2016, the local avalanche center director, Kip Rand, was killed backcountry skiing near the Hurwal Divide and Chief Joseph Mountain",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Two-thirds of Oregon semi-arid, ≤300 mm; Wallowas wetter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Oregon",
+    "quote": "with large areas receiving no more than 12 inches (300 mm) a year. Exceptions occur at higher elevations in the Blue Mountains and the Wallowa Mountains",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Steepest four-person gondola in North America; rises 1,100 m; leased Forest Service land; 3 km of trails",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wallowa_Lake_Tramway",
+    "quote": "The tram is the steepest four-person gondola in North America … Two miles (3 km) of hiking trails are available.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Oregon’s largest wilderness; >60 named lakes; Legore Lake highest true lake; bears, bighorn, goats",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eagle_Cap_Wilderness",
+    "quote": "home to Legore Lake, the highest true lake in Oregon at 8,950 feet (2,728 m), as well as more than 60 named alpine lakes and tarns",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "State park at the south shore run by OPRD; camping, yurts, cabins, swimming, boat ramp",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wallowa_Lake_State_Park",
+    "quote": "There is overnight camping for tents and RVs with full hookup. The campground has yurts, cabins … There is swimming and a boat ramp",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Hat Point: fire lookout, interpretive panels, about 21 miles on FR 2640, steep narrow road advisory",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/hat-point-overlook-and-day-use-area",
+    "quote": "ADVISORY: Forest Road 2640 is very steep, and narrow. Low clearance vehicles, RVs and vehicles pulling trailers are advised to use caution",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Imnaha at 603 m, 48 km by OR 350, gateway to Hat Point, easternmost settlement in Oregon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Imnaha,_Oregon",
+    "quote": "Its elevation is 1,978 feet (603 m). Oregon Route 350 connects Imnaha to … Joseph, 30 miles (48 km) to the west.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Hells Canyon, North America’s deepest river gorge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hells_Canyon",
+    "quote": "It is North America's deepest river gorge at 7,993 feet (2,436 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Wallowa 796 (2020), 895 m; Tamkaliks began 1991; name from fish-trap stakes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wallowa,_Oregon",
+    "quote": "The Tamkaliks Celebration is a powwow named after the Nez Perce word for where you can see the mountains. It began in 1991",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Tamkaliks held each July",
+    "verdict": "supported",
+    "sourceUrl": "https://oregonencyclopedia.org/articles/tamkaliks_celebration__friendship_feast",
+    "quote": "Tamkaliks Celebration takes place each July in Wallowa",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Lostine 241 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lostine,_Oregon",
+    "quote": "The population was 241 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "I-84 is the main freeway past La Grande; 67 km west",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Grande,_Oregon",
+    "quote": "Interstate 84 is the main freeway past La Grande.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "tıwi·teq̉ıs signed 1855, refused 1863, died 1871, dying words",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/nepe/learn/historyculture/old-chief-joseph-gravesite-history.htm",
+    "quote": "He signed the Treaty of 1855 but refused to put his mark to the Treaty of 1863. He died in 1871",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Young Joseph left the Wallowas in spring 1877; crossed Snake River 31 May",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/nepe/learn/historyculture/old-chief-joseph-gravesite-history.htm",
+    "quote": "under the threat of being evicted by the U.S. Army, Young Joseph left the Wallowas in the spring of 1877",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Treaty of 1863 reduced the reservation by 90 percent",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/nepe/learn/historyculture/1877.htm",
+    "quote": "the Treaty of 1863 reduced it in size by 90 percent",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "2 June raids; 126 days, 1,170 miles, four states; Bear Paw 40 miles south of Canada, 30 Sep–5 Oct",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/nepe/learn/historyculture/1877.htm",
+    "quote": "From September 30 to October 5, 1877, the final battle of the Flight of 1877 took place just 40 miles south of the Canadian border.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "hinmatóowyalahtq̓it succeeded his father",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chief_Joseph",
+    "quote": "Joseph the Younger succeeded his father as leader of the Wallowa band in 1871.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Returned from Indian Territory 1885; Colville Reservation; died 1904",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/nepe/planyourvisit/nez-perce-nhp-oregon-and-washington-sites.htm",
+    "quote": "In 1885 Chief Joseph and his band were allowed to return to the Northwest from Indian Territory in Oklahoma.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Lostine junction campsite where Old Chief Joseph died 1871",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/nepe/planyourvisit/nez-perce-nhp-oregon-and-washington-sites.htm",
+    "quote": "At the junction of the Lostine and Wallowa Rivers is a traditional Nez Perce summer campsite where Old Chief Joseph died in 1871.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Joseph Canyon one of the winter homes of the Nez Perce; birth cave tradition",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/nepe/planyourvisit/nez-perce-nhp-oregon-and-washington-sites.htm",
+    "quote": "The canyon seen from the overlook was one of the winter homes of the Nez Perce.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Gravesite on west side of OR 82 just north of the lake",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/nepe/planyourvisit/nez-perce-nhp-oregon-and-washington-sites.htm",
+    "quote": "located on the west side of Oregon Highway 82, just north of Wallowa Lake and one mile south of Joseph",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "5.1-acre NHL cemetery; marker “Died 1870”; BIA trust; managed under the tribes’ direction; 1926 reburial with 2,500 people",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/old-chief-joseph-gravesite.htm",
+    "quote": "held in trust by the Bureau of Indian Affairs for the Umatilla and Nez Perce Tribes, but managed by the Nez Perce National Historical park under the direction of the tribes",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Tribe bought 148 acres, Am’sáaxpa, place of boulders, December 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://nezperce.org/?p=8947",
+    "quote": "completed the purchase of 148 acres in Joseph, Oregon … Am'sáaxpa, which translates roughly to “place of boulders”",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Mostly terminal moraine; includes Indian Ridge",
+    "verdict": "supported",
+    "sourceUrl": "https://eastoregonian.com/?p=457782",
+    "quote": "It is mostly on a terminal moraine and includes Indian Ridge",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Over 150 tribal members rode horseback to the blessing, July 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://thatoregonlife.com/2021/08/nez-perce-tribe-reclaim-148-acres-of-homeland-in-joseph-oregon",
+    "quote": "Over 150 tribal members rode horseback to the site",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Double Creek Fire 161,591 acres on 30 September 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://inciweb.wildfire.gov/orwwf-double-creek-fire",
+    "quote": "161,591 acres, increased 81 acres, 89% contained",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Grew overnight from about 50 to 1,500 acres on 1 September 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://eastoregonian.com/?p=522194",
+    "quote": "the fire exploded overnight from about 50 acres to 1,500 acres on Thursday, Sept. 1",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Level 3 for Imnaha; OR 350 closed milepost 6 to 29, local traffic allowed",
+    "verdict": "supported",
+    "sourceUrl": "https://inciweb.wildfire.gov/incident-publication/orwwf-double-creek-fire/double-creek-sturgill-nebo-goat-mountain-2-fire-update-9092022",
+    "quote": "Highway 350 … is closed between milepost 6 and milepost 29, where the highway ends. Local traffic will be allowed.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "DEQ advisory 9 September 2022 covering Wallowa County",
+    "verdict": "supported",
+    "sourceUrl": "https://inciweb.wildfire.gov/incident-publication/orwwf-double-creek-fire/double-creek-sturgill-nebo-goat-mountain-2-fire-update-9092022",
+    "quote": "issued an advisory on September 9, 2022 covering Wallowa, Union, Deschutes, and Umatilla counties",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "August 2026 advisory for Wallowa County, fires in Oregon and Washington",
+    "verdict": "supported",
+    "sourceUrl": "https://www.oregonsmoke.org/2026/08/air-quality-advisory-for-multiple_01351732407.html",
+    "quote": "Air quality advisory for Crook, Jefferson, Wallowa, and southern Wasco counties",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "July 2026 advisory including Wallowa",
+    "verdict": "supported",
+    "sourceUrl": "https://www.oregonsmoke.org/2026/07/air-quality-advisory-for-jackson.html",
+    "quote": "Air quality advisory for Jackson, Klamath, Baker, Grant, Wallowa, Wheeler, Northern Lake and Northern Harney counties",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "2024 drought emergency, Executive Order 24-29",
+    "verdict": "supported",
+    "sourceUrl": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-declares-drought-emergency-in-wallowa-county",
+    "quote": "declared a drought in Wallowa County through Executive Order 24-29",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "April 2026 drought emergency including Wallowa (EO 26-07)",
+    "verdict": "supported",
+    "sourceUrl": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-declares-drought-emergency-in-crook-grant-jackson-jefferson-morrow-and-wallowa-counties",
+    "quote": "declared a drought emergency in Crook, Grant, Jackson, Jefferson, Morrow, and Wallowa counties through Executive Order 26-07",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Oregon warmed about 2 °F; snowpack melting few weeks earlier, 3–4 weeks by 2050",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf",
+    "quote": "The snowpack is now melting a few weeks earlier … by 2050, it is likely to melt three to four weeks earlier.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Burned area likely to more than double; 4 percent per decade since 1984",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf",
+    "quote": "likely to more than double the area in the Northwest burned by forest fires during an average year by the end of the 21st century",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Desert expansion; crop yields; longer growing season may help some farms",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf",
+    "quote": "Other farms may benefit from a longer growing season and the fertilizing effect of carbon dioxide.",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Aerial view of Joseph, Oregon, 8 July 2007, Sam Beebe, CC BY 2.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joseph_OR_-_aerial.jpg",
+    "quote": "English: Aerial view of Joseph, Oregon, USA … 8 July 2007",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "where the Wallowa River leaves its glacial trough",
+    "now": "on the floor of the Wallowa Valley at the foot of the Wallowa Mountains",
+    "why": "No source found describing the town site as where the river leaves a glacial trough; replaced with what Wikipedia and the soil description support."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "begins just south of town",
+    "now": "begins about 1.6 km south of town",
+    "why": "Wikipedia: the lake is 1 mile (1.6 km) south of Joseph."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "and July is the driest month;",
+    "now": "and July is the driest month in the grid record;",
+    "why": "The town station’s 1991–2020 normals put the driest month in August (about 18 mm) and July near 22 mm; the grid figure is labelled as such."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "burned about 65,000 ha in the Imnaha country east of town, brought a Level 3 “Go Now” evacuation to Imnaha",
+    "now": "had burned about 65,000 ha in the Imnaha country east of town by the end of September, brought a Level 3 evacuation order to Imnaha",
+    "why": "InciWeb gives 161,591 acres (about 65,400 ha) on 30 September 2022 with later revisions, so the size is dated; the snippet gives the order as Level 3 “Go”."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "July brings only about 10 mm of rain, and EPA",
+    "now": "summer is the dry season, and EPA",
+    "why": "The grid’s July figure (about 10 mm) disagrees with the station’s 1991–2020 July normal (about 22 mm); replaced with a statement both support."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "about six a year above 32 °C",
+    "now": "about 6.5 days a year at or above 32 °C",
+    "why": "NCEI 1991–2020: 6.5 days with highs at or above 90 °F (32.2 °C)."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "so there is no sea-level or coastal-storm exposure.",
+    "now": "well beyond the reach of sea-level rise and coastal storms.",
+    "why": "Absence wording softened to a distance-based statement."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The nearest hospital is Wallowa Memorial in Enterprise, about 9 km north-northwest, and the nearest interstate, I-84, passes La Grande, about 67 km west.",
+    "now": "Wallowa Memorial Hospital, a primary local employer, is in Enterprise, about 9 km north-northwest, and La Grande, on Interstate 84, is about 67 km west.",
+    "why": "“Nearest” superlatives were not stated by a source; Wikipedia supports the hospital in Enterprise and I-84 as the main freeway past La Grande."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "A fire lookout and day-use area on the canyon rim, reached from Imnaha by about 34 km of steep, narrow Forest Road 2640",
+    "now": "A fire lookout and day-use area on the ridgeline above Hells Canyon, reached from Imnaha by about 34 km by road on steep, narrow Forest Road 2640",
+    "why": "Forest Service page says “on the ridgeline above Hells Canyon” and about 21 miles on FR 2640 (a road distance)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "A grower project in the valley describes a short season with sporadic frosts and tests small fruits and vegetables in hoop houses; row covers and cold frames are the usual extension advice.",
+    "now": "A 2007 SARE farmer grant in the valley describes a short season punctuated by sporadic frosts and tested small fruits and vegetables in season-extending hoop houses.",
+    "why": "“Row covers and cold frames are the usual extension advice” had no source; project year and wording taken from the SARE page."
+   },
+   {
+    "field": "place.soil.phRange",
+    "was": "[6.2, 8.0] stated as published surface and deeper-horizon values",
+    "now": "[6.0, 8.0], labelled an editor’s estimate",
+    "why": "Search results for the Reavis description confirm only about pH 6.4 (slightly acid) in the Bw horizon; 6.2 and 8.0 with strong effervescence could not be confirmed."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "and December is the wettest month, at about 58 mm.",
+    "now": "and in the grid record December is the wettest month, at about 58 mm, though the station’s own 1991–2020 normals peak in May.",
+    "why": "Station monthly normals (USC00354329) put December near 33 mm and May wettest near 66 mm; the grid ranking is now labelled."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "July is the driest month, at about 10 mm,",
+    "now": "July is the driest month in the grid, at about 10 mm (the station’s 1991–2020 July normal is about 22 mm),",
+    "why": "Grid and station disagree on July precipitation; both now given with their basis."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "precipitation builds again toward the December peak.",
+    "now": "precipitation builds again toward winter.",
+    "why": "December peak holds only in the grid, not in the station normals."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "stress cattle",
+    "now": "stress livestock",
+    "why": "EPA speaks of heat reducing milk output and threatening animals’ health; kept general."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "The most accepted view is that eight or nine glacial advances built the walls;",
+    "now": "The most accepted view is that eight or nine glaciers built the walls;",
+    "why": "Wikipedia wording: eight or nine glaciers formed the walls."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "July averages about 10 mm.",
+    "now": "In the corrected grid July averages about 10 mm, though the station’s own July normal is about 22 mm.",
+    "why": "Grid and NCEI station July figures disagree; both given with their basis."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "A grower project in the valley describes",
+    "now": "A 2007 SARE farmer grant in the valley describes",
+    "why": "Named and dated the source project."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "Crops are more varied: nearly",
+    "now": "Crops are more varied; in figures from about 2007 there were nearly",
+    "why": "Wikipedia’s crop figures accompany 2007 farm-gate sales; dated."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "and the snowmelt stored behind the lake’s dam is what lets irrigated meadows stay green through dry Julys.",
+    "now": "and the dam at the lake’s outlet stores water for the local irrigation companies.",
+    "why": "“What lets meadows stay green through dry Julys” is an unsourced causal claim; Wikipedia supports the irrigation dam and its owners."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "passed 55,000 ha within about a week … Level 3 “Go Now” … closed from about 10 km by road east of Joseph",
+    "now": "about 65,000 ha by the end of the month; Level 3 evacuation order; closed from milepost 6",
+    "why": "The 9 September figure could not be confirmed; InciWeb gives 161,591 acres on 30 September; closure stated as InciWeb gives it (milepost 6 to milepost 29)."
+   },
+   {
+    "field": "history.why",
+    "was": "…a high, dry ranching basin… Moraine-dammed Wallowa Lake stores the snowmelt that irrigates the hay meadows below, which is how the valley floor stays green in a month that brings about 10 mm of rain.",
+    "now": "rewritten around the irrigation dam and the dry season",
+    "why": "“A month that brings about 10 mm” is a grid figure the station contradicts (about 22 mm in July)."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Under the threat of eviction by the U.S. Army, the band left the Wallowas",
+    "now": "Under the threat of eviction by the U.S. Army, the Park Service writes, Young Joseph left the Wallowas",
+    "why": "Follow the NPS wording, as the owner asked."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Settlers took up the valley after 1877.",
+    "now": "After the nimíipuu left in 1877, the Park Service writes, the land was settled.",
+    "why": "Use the NPS wording; Wikipedia’s Eagle Cap page dates the first settlers to 1860, so “after 1877” alone was misleading."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "Joseph Canyon, in northern Wallowa County, was one of the band’s winter homes,",
+    "now": "Joseph Canyon, the Park Service says, was one of the winter homes of the Nez Perce,",
+    "why": "NPS wording is “one of the winter homes of the Nez Perce”; the location phrase was unsourced."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "farm and riverside land on a known village site … riders on horseback crossed the town to bless the land",
+    "now": "former village site, mostly on a terminal moraine … more than 150 tribal members rode on horseback to the land for its formal blessing",
+    "why": "Reports describe the parcel as mostly terminal moraine with Indian Ridge, and riders going to the site; “riverside” and “crossed the town” were unsupported."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "[38, 26, 18, 8, 2, 0, 0, 0, 0, 4, 22, 40]",
+    "now": "[27.2, 23.4, 25.7, 16.0, 2.8, 0.0, 0.0, 0.0, 0.3, 3.0, 18.5, 20.8]",
+    "why": "Owner note: the text quotes the Joseph station snowfall (about 138 cm, 1991–2020), so the series is set to NCEI 1991–2020 MLY-SNOW-NORMAL for USC00354329, inches × 2.54."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.orchard",
+    "claim": "Early settlers planted apples across the region, and in 2021 the Lost Apple Project gave a talk at the Hurricane Creek Grange in Joseph",
+    "why": "Only a newspaper headline cited on Wikipedia announcing the talk was found; the talk itself and the settler-apple claim for this region were not confirmed."
+   }
+  ]
+ }
 }

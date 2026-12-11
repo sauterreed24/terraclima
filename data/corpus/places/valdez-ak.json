@@ -23,8 +23,8 @@
    "gap-winds"
   ],
   "summaryShort": "A fjord-head port at the foot of the Chugach Mountains, where the town’s station has averaged about 826 cm of snowfall a year (NOAA 1991–2020 normals).",
-  "summaryImmersive": "Valdez sits at the head of Port Valdez, a deep fjord on the eastern side of Prince William Sound, hemmed in by the heavily glaciated Chugach Mountains. About 1,800 mm of rain and melted snow falls in an average year, and the town’s station has averaged about 826 cm of snowfall a year over 1991–2020. The likeliest reason, inferred from the terrain rather than measured, is moist Gulf of Alaska air forced up the steep mountain wall around the fjord. Winter afternoons hover near −1 °C and nights near −7 °C, mild for Alaska, while summer afternoons reach only about 17 °C. The port stays free of ice all year, which drew gold-rush stampeders in 1898 and the Trans-Alaska Pipeline’s tankers from 1977. One road, the Richardson Highway, links the town to the rest of the state through Keystone Canyon and over Thompson Pass, and floods in 2006 and an avalanche in 2014 both cut it.",
-  "whyDistinct": "The fjord connects through Valdez Arm to Prince William Sound and the Gulf of Alaska, and the heavily glaciated Chugach Mountains surround it. Moist air pushed in from the gulf has to climb that wall, cool and drop its water; this orographic explanation is an inference from the terrain rather than a local measurement. What is measured is the result: about 1,800 mm of precipitation a year, and winter nights near −7 °C, cold enough that most of the winter share falls as snow. Strong gap winds can also blow through Valdez Arm when a low sits in the northern Gulf of Alaska.",
+  "summaryImmersive": "Valdez sits at the head of Port Valdez, a deep fjord on the eastern side of Prince William Sound, hemmed in by the heavily glaciated Chugach Mountains. About 1,800 mm of rain and melted snow falls in an average year, and the town’s station has averaged about 826 cm of snowfall a year over 1991–2020. The likeliest reason, inferred from the terrain rather than measured, is moist Gulf of Alaska air forced up the steep mountain wall around the fjord. Winter afternoons hover near −1 °C and nights near −7 °C, mild for Alaska, while summer afternoons reach only about 17 °C. The town began with an 1898 gold-rush route over the Valdez Glacier, and its ice-free port later made it the end of the Trans-Alaska Pipeline, whose first tanker sailed in 1977. One road, the Richardson Highway, links the town to the rest of the state through Keystone Canyon and over Thompson Pass, and floods in 2006 and an avalanche in 2014 both cut it.",
+  "whyDistinct": "The fjord connects through Valdez Arm to Prince William Sound and the Gulf of Alaska, and the heavily glaciated Chugach Mountains surround it. Moist air pushed in from the gulf has to climb that wall, cool and drop its water; this orographic explanation is an inference from the terrain rather than a local measurement. What is measured is the result: about 1,800 mm of precipitation a year, and winter nights near −7 °C, cold enough that much of the winter share falls as snow. Strong gap winds can also blow through Valdez Arm when a low sits in the northern Gulf of Alaska.",
   "climate": {
    "tempHighC": [
     -2,
@@ -69,18 +69,18 @@
     200
    ],
    "snowCm": [
-    180,
-    150,
-    120,
-    50,
-    5,
-    0,
-    0,
-    0,
-    10,
-    70,
-    160,
-    170
+    169.2,
+    161.0,
+    116.3,
+    56.6,
+    8.6,
+    0.0,
+    0.0,
+    0.0,
+    1.8,
+    23.1,
+    110.5,
+    179.1
    ],
    "humidity": [
     82,
@@ -123,7 +123,7 @@
     6.5
    ],
    "waterHolding": "low",
-   "notes": "USGS describes the relocation site on the Mineral Creek fan as underlain by coarse alluvial gravel, and the delta under the old town as saturated silty sand and gravel. The pH 5–6.5 range is UAF Extension’s general figure for most Alaska soils, read as a search result, not a local measurement; low water holding is an editor’s estimate for gravel. Test before planting."
+   "notes": "USGS describes the relocation site on the Mineral Creek fan as underlain by coarse alluvial gravel, and the delta under the old town as saturated silty sand and gravel. No published pH range for Valdez was found: the pH 5–6.5 range is an editor’s estimate taken from UAF Extension’s statewide figure for most Alaska soils (read as a search result); low water holding is an editor’s estimate for gravel. Test before planting."
   },
   "growability": {
    "score": 48,
@@ -162,7 +162,7 @@
    "extremeHeat": {
     "level": "very-low",
     "trend": "stable",
-    "note": "Summer afternoons average about 17 °C, no days above 35 °C appear in the record, and the station’s highest reading since 1917 is 32 °C."
+    "note": "Summer afternoons average about 17 °C, no days above 35 °C appear in the record, and the highest reading in Valdez records kept since 1917 is 32 °C."
    },
    "extremeCold": {
     "level": "low",
@@ -187,7 +187,7 @@
    "coastal": {
     "level": "elevated",
     "trend": "stable",
-    "note": "The 1964 slide raised waves that damaged the old downtown, and the earthquake produced a wave of about 67 m in Shoup Bay; USGS chose the new townsite because bedrock ridges and islands shelter it from sea waves."
+    "note": "The 1964 slide raised waves that damaged the old downtown, and the earthquake’s largest wave ran up to about 67 m high in Shoup Bay; USGS chose the new townsite because bedrock ridges and islands shelter it from sea waves."
    }
   },
   "scores": {
@@ -201,7 +201,7 @@
   "liveSignals": {
    "costPressure": 52,
    "accessFriction": 82,
-   "note": "The Richardson Highway is the only road to town, and both the October 2006 flood and the January 2014 Keystone Canyon avalanche closed it; Valdez is also a port of call on the Alaska Marine Highway ferry system. At the 2020 census 11.8% of the town’s 1,758 housing units stood vacant, with a homeowner vacancy rate of 1.3%.",
+   "note": "The Richardson Highway is the only road to town, and both the October 2006 flood and the January 2014 Keystone Canyon avalanches closed it, the second time for 12 days; Valdez is also a port of call on the Alaska Marine Highway ferry system. At the 2020 census 11.8% of the town’s 1,758 housing units stood vacant, with a homeowner vacancy rate of 1.3%.",
    "sources": [
     {
      "label": "Wikipedia — Valdez, Alaska (road and ferry access, 2014 avalanches, 2020 census housing)",
@@ -214,6 +214,10 @@
     {
      "label": "Wikipedia — Thompson Pass (year-round road maintenance)",
      "url": "https://en.wikipedia.org/wiki/Thompson_Pass"
+    },
+    {
+     "label": "Alyeska Pipeline Service Co. — 2006: An oral history of the great flood (read as a search result)",
+     "url": "https://www.alyeska-pipe.com/?p=3385"
     }
    ]
   },
@@ -231,7 +235,7 @@
    "1964 earthquake history"
   ],
   "whoWouldLove": "People who want deep, long-lasting snow without Interior cold: winter nights near −7 °C, against Glennallen’s January mean low of about −26 °C inland, big glaciated mountains for skiing close to town, and a working fishing port with summer boating on Prince William Sound.",
-  "whoMightNot": "Anyone who needs sunshine, warm summers or a city’s services close at hand, or who cannot live with one road out: the Richardson Highway is the only road link, and floods in 2006 and an avalanche in 2014 closed it for days.",
+  "whoMightNot": "Anyone who needs sunshine, warm summers or a city’s services close at hand, or who cannot live with one road out: the Richardson Highway is the only road link, and a flood in 2006 and avalanches in 2014 closed it, the second time for 12 days.",
   "confidence": "moderate",
   "nearbyContrasts": [
    {
@@ -289,7 +293,7 @@
     "label": "Valdez Goat Trail",
     "kind": "trail",
     "season": "summer",
-    "note": "Starts at the Bridal Veil Falls turnout and follows a section of the Trans Alaska Military Packtrain Trail, built during the Klondike gold rush."
+    "note": "Starts at the Bridal Veil Falls turnout and follows a section of the Trans Alaska Military Packtrain Trail, founded during the Klondike gold rush."
    },
    {
     "label": "Worthington Glacier State Recreation Site",
@@ -319,7 +323,7 @@
     "label": "Old Valdez townsite",
     "kind": "historic",
     "season": "summer",
-    "note": "The abandoned site of the original town, later a pipe yard for the pipeline; a plaque there remembers the 32 people killed by the 1964 underwater landslide and waves."
+    "note": "The abandoned site of the original town, later a pipe yard for the pipeline; 32 people died there in 1964 when the dock collapsed in the underwater landslide."
    }
   ]
  },
@@ -346,19 +350,19 @@
     "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Valdez WSO (USW00026442), annual and seasonal normals",
     "kind": "noaa",
     "note": "Annual snowfall 325.3 in (about 826 cm); December–February 200.5 in (about 509 cm); precipitation 67.90 in (about 1,725 mm); snow depth of at least 1 in (about 2.5 cm) on 177.7 days. Station at an elevation of 29 m.",
-    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00026442&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,DJF-SNOW-NORMAL,ANN-SNWD-AVGNDS-GE001WI,ANN-TMIN-AVGNDS-LSTH032&includeStationName=true&includeStationLocation=1"
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026442.csv"
    },
    {
     "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Valdez WSO (USW00026442), day counts",
     "kind": "noaa",
     "note": "Precipitation of at least 0.01 in on 198.0 days; snowfall of at least 0.1 in on 84.4 days and at least 1.0 in (about 2.5 cm) on 56.2 days.",
-    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00026442&format=csv&dataTypes=ANN-PRCP-AVGNDS-GE001HI,ANN-SNOW-AVGNDS-GE010TI,ANN-SNOW-AVGNDS-GE001TI&includeStationName=true"
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026442.csv#day-counts"
    },
    {
     "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Valdez WSO (USW00026442), monthly snowfall",
     "kind": "noaa",
-    "note": "March 45.8 in (about 116 cm), April 22.3 in (about 57 cm), October 9.1 in (about 23 cm), November 43.5 in (about 110 cm).",
-    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00026442&format=csv&dataTypes=MLY-SNOW-NORMAL,MLY-TMAX-NORMAL,MLY-TMIN-NORMAL&includeStationName=true"
+    "note": "Monthly snowfall (MLY-SNOW-NORMAL) in inches, January first: 66.6, 63.4, 45.8, 22.3, 3.4, 0, 0, 0, 0.7, 9.1, 43.5, 70.5 (about 169, 161, 116, 57, 9, 0, 0, 0, 2, 23, 110 and 179 cm); place.climate.snowCm uses these.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00026442.csv"
    },
    {
     "label": "NWS Alaska–Pacific River Forecast Center — Kiugmek newsletter, spring 2007",
@@ -469,10 +473,10 @@
     "url": "https://dnr.alaska.gov/ag/alaskagrown/profile/1137/corbin-creek-farm"
    },
    {
-    "label": "SAR observation and modeling of gap winds in Prince William Sound (read as a search result)",
+    "label": "Liu, Olsson and Volz (2008), SAR Observation and Modeling of Gap Winds in the Prince William Sound of Alaska, Sensors (read as a search result)",
     "kind": "academic",
     "note": "A northeasterly gap wind of about 25 m/s (about 90 km/h) in Valdez Arm.",
-    "url": "https://openpolar.no/Record/ftpubmed:oai:pubmedcentral.nih.gov:3705478"
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3705478/"
    },
    {
     "label": "NOAA Mariners Weather Log, April 2004 (read as a search result)",
@@ -491,9 +495,14 @@
     "url": "https://www.tananachiefs.org/growing-raspberries-in-alaska/"
    },
    {
-    "label": "UAF Geophysical Institute — Alaska Science Forum: When Valdez moved after the Good Friday earthquake (read as a search result)",
+    "label": "UAF Geophysical Institute — Alaska Science Forum: When Valdez moved: the Good Friday earthquake (read as a search result)",
     "kind": "academic",
     "url": "https://www.gi.alaska.edu/alaska-science-forum/when-valdez-moved-good-friday-earthquake"
+   },
+   {
+    "label": "Alyeska Pipeline Service Co. — 2006: An oral history of the great flood (read as a search result)",
+    "kind": "other",
+    "url": "https://www.alyeska-pipe.com/?p=3385"
    }
   ],
   "confidenceNotes": "Temperatures and precipitation are Daymet V4 R1 1 km grid means for 1996–2025, with temperature corrected to the Valdez WSO station (GHCN-Daily USW00026442, 0.2 km away, 23 overlapping years), which runs milder at night than the raw grid; the record is validated with high confidence. Snowfall, precipitation days and the station’s extremes are NOAA 1991–2020 normals for that station, not Daymet, which gives only snow on the ground. Sunshine is not measured. The orographic explanation for the town’s precipitation is inferred from terrain, the hardiness zone is read from the USDA map image, the pH range is a statewide figure, and risk levels are editorial.",
@@ -540,7 +549,7 @@
     "paragraphs": [
      "Old Valdez stood on the seaward edge of a large outwash delta of saturated silty sand and gravel. USGS geologists found that the 1964 earthquake set off a massive submarine slide there that destroyed the harbor and nearshore installations, while waves and seiches damaged downtown. Fissures opened through the loose ground, broke the water and sewer systems, and parts of the shore sank below high tide.",
      "For the new town USGS pointed to the Mineral Creek fan, underlain by coarse alluvial gravel. Bedrock ridges and islands shelter the site from sea waves and buttress the toe of the fan against sliding, and the fan showed no evidence of ground breakage in 1964. Wikipedia records that residents stayed at the old site for three more years while the new one was prepared about 6 km away.",
-     "Later research reconstructed the slide from eyewitness accounts, film and seafloor surveys. A 2014 study coauthored by USGS found a stretch of delta front about 1.5 km long that receded about 150 m to the east, with a chute about 400 m wide as its likely path. Its authors speculate that changed drainage and the fast retreat of Valdez Glacier may have helped set up the failure."
+     "Later research reconstructed the slide from eyewitness reports, preserved film, post-tsunami surveys and new seafloor data. A 2014 study coauthored by USGS found a stretch of delta front about 1.5 km long that receded about 150 m to the east, with a chute about 400 m wide as its likely path. Its authors speculate that changed drainage and the fast retreat of Valdez Glacier may have helped set up the failure."
     ]
    },
    {
@@ -555,7 +564,7 @@
   ]
  },
  "history": {
-  "why": "Valdez sits at the inner end of a fjord, with the heavily glaciated Chugach Mountains surrounding the water. Storms arriving from the Gulf of Alaska have nowhere to go but up, and the town receives about 1,800 mm of precipitation a year; that explanation is inferred from the terrain, not measured. Winter nights near −7 °C are mild for Alaska, but cold enough that the town’s station has averaged about 826 cm of snowfall a year. The open water also keeps the port free of ice, which is why gold seekers, the highway and the oil pipeline all came here.",
+  "why": "Valdez sits at the inner end of a fjord, with the heavily glaciated Chugach Mountains surrounding the water. Storms arriving from the Gulf of Alaska have nowhere to go but up, and the town receives about 1,800 mm of precipitation a year; that explanation is inferred from the terrain, not measured. Winter nights near −7 °C are mild for Alaska, but cold enough that the town’s station has averaged about 826 cm of snowfall a year. The port also stays free of ice all year, which is why the highway and the oil pipeline came here.",
   "history": [
    "Chugach people, who call themselves Sugpiaq and speak the Chugach dialect of Alutiiq, have lived around Prince William Sound for millennia, and the Alutiiq name for Valdez is Suacit. They traded and sometimes fought with neighbouring Eyak, Ahtna and Tlingit peoples. On 15 June 1790 the Spanish explorer Salvador Fidalgo named the port Puerto Valdés after Antonio Valdés y Fernández Bazán, Spain’s navy minister.",
    "In 1898 steamship companies promoted a route over the Valdez Glacier as an easier way to the Klondike and the Copper River country. The trail proved twice as long and steep as advertised, and many men died attempting it, some of scurvy. The town was incorporated in 1901 and grew once the Richardson Highway linked it to Fairbanks in 1910, making the ice-free port the first overland supply route into interior Alaska.",
@@ -563,351 +572,717 @@
   ],
   "deepTitle": "Quake, oil, snow",
   "deep": [
-   "The earthquake began at 5:36 p.m. and lasted four minutes and 38 seconds, with an epicentre near College Fjord in northern Prince William Sound. At Valdez, people had gathered on the main freight dock to help with and watch the unloading of the supply ship Chena. Across the region, landslides set off about 20 local tsunamis; the largest wave of all, about 67 m high, was recorded in Shoup Bay near Valdez.",
+   "The earthquake began at 5:36 p.m. and lasted four minutes and 38 seconds, as the fault ruptured near College Fjord in Prince William Sound. At Valdez, people had gathered on the main freight dock to help with and watch the unloading of the supply ship Chena. Across the region, landslides set off about 20 local tsunamis; the largest, which ran up to about 67 m high, was recorded in Shoup Bay near Valdez.",
    "Moving the town fulfilled an older plan. In the early 1900s city leaders George Cheever Hazelet and Andrew Jackson Meals had hoped to shift Valdez to higher ground, and after 1964 their descendants’ Port Valdez Company donated about 47 ha where their failed “Hazeletville” had stood. The Army Corps of Engineers supervised the work and trucked 54 houses and buildings to the new site; the old town was dismantled, abandoned and eventually burned.",
    "Pipeline construction ran from 1975 to 1977, the old townsite served as a pipe yard, and the first tanker of pipeline oil, the ARCO Juneau, sailed in early August 1977. The 1989 spill released more than 240,000 barrels of crude and eventually touched about 2,100 km of coastline, killing an estimated 100,000 to 250,000 seabirds and at least 2,800 sea otters. Afterward Alaska’s governor required two tugboats to escort every loaded tanker out through the sound to Hinchinbrook Entrance.",
-   "Valdez had lost an earlier contest for a railroad. In 1907 a shootout between rival railroad companies at the southern entrance of Keystone Canyon left one man dead, and a half-finished tunnel in the canyon still marks the end of those hopes; the line to the Kennecott copper mine was built from Cordova instead. Snow later brought a different kind of fame, when the town hosted the World Extreme Skiing Championship in the early 1990s."
+   "Valdez had lost an earlier contest for a railroad. In 1907 a shootout between rival railroad companies at the southern entrance of Keystone Canyon left one man dead, and a half-finished tunnel in the canyon still marks the end of those hopes; the line to the Kennicott copper mine was built from Cordova instead. Snow later brought a different kind of fame, when the town hosted the World Extreme Skiing Championship in the early 1990s."
   ]
  },
  "hero": {
   "file": "View of the Worthington Glacier from the Richardson Highway outside of Valdez, Alaska.jpg",
   "alt": "Worthington Glacier seen from the Richardson Highway outside Valdez, Alaska"
  },
- "draftSources": [
-  {
-   "field": "place.elevationM",
-   "claim": "Valdez elevation 98 ft (30 m), GNIS feature 1412465",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Head of a deep fjord in Prince William Sound, surrounded by heavily glaciated Chugach Mountains; only road access via Richardson Highway through Keystone Canyon and Thompson Pass",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Thompson Pass is a 2,678 ft (816 m) gap in the Chugach Mountains northeast of Valdez; coordinates 61.12861, −145.72972 (33 km east by straight line)",
-   "url": "https://en.wikipedia.org/wiki/Thompson_Pass"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Relocation site on the Mineral Creek fan",
-   "url": "https://www.usgs.gov/publications/effects-earthquake-march-27-1964-valdez-alaska"
-  },
-  {
-   "field": "place.biome",
-   "claim": "Northernmost point of the coastal Pacific temperate rain forest is in Valdez, on Blueberry Hill",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "place.koppen",
-   "claim": "Valdez has a subarctic climate (Dfc)",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "place.summaryShort",
-   "claim": "Annual snowfall normal 325.3 in at VALDEZ WSO, 1991–2020",
-   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00026442&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,DJF-SNOW-NORMAL,ANN-SNWD-AVGNDS-GE001WI,ANN-TMIN-AVGNDS-LSTH032&includeStationName=true&includeStationLocation=1"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Port ice-free year-round; 1898 gold rush route promotion; first pipeline tanker August 1977",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "October 2006 storm damaged the Richardson Highway",
-   "url": "https://www.weather.gov/media/aprfc/newsletter/spring07.pdf"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "January 2014 avalanche closed the only highway",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "place.drivers",
-   "claim": "Strong northeasterly gap wind of about 25 m/s in Valdez Arm; gap winds develop when a low sits in the northern Gulf of Alaska (search result)",
-   "url": "https://openpolar.no/Record/ftpubmed:oai:pubmedcentral.nih.gov:3705478"
-  },
-  {
-   "field": "place.drivers",
-   "claim": "Cordova: heavy rainfall caused by orographic lift of westerly North Pacific winds (regional analogue for the inferred mechanism)",
-   "url": "https://en.wikipedia.org/wiki/Cordova,_Alaska"
-  },
-  {
-   "field": "place.whoWouldLove",
-   "claim": "Glennallen January mean daily minimum −14.4 °F (−25.8 °C), 1991–2020 normals",
-   "url": "https://en.wikipedia.org/wiki/Glennallen,_Alaska"
-  },
-  {
-   "field": "place.soil",
-   "claim": "Mineral Creek fan underlain by coarse alluvial gravel; old town on outwash delta of saturated silty sand and gravel",
-   "url": "https://www.usgs.gov/publications/effects-earthquake-march-27-1964-valdez-alaska"
-  },
-  {
-   "field": "place.soil.phRange",
-   "claim": "Most Alaska soils pH 5 to 6.5 (search result)",
-   "url": "https://www.uaf.edu/ces/publications/database/gardening/managing-alaska-soils.php"
-  },
-  {
-   "field": "place.growability.hardinessZone",
-   "claim": "2023 USDA map: head of Port Valdez shaded mostly 6b (read from image)",
-   "url": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Rhubarb MacDonald and Victoria on the UAF Southcentral variety list (search result)",
-   "url": "https://www.uaf.edu/ces/publications/database/gardening/recommended-variety-southcentral.php"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Late-maturing potato varieties do not perform as well as short and mid-season ones (search result)",
-   "url": "https://www.uaf.edu/ces/publications/database/food/growing-potatoes.php"
-  },
-  {
-   "field": "place.growability.tricky",
-   "claim": "Corbin Creek Farm, Valdez, lists tomatoes, squash, herbs, cucumbers, peppers, peas (search result)",
-   "url": "https://dnr.alaska.gov/ag/alaskagrown/profile/1137/corbin-creek-farm"
-  },
-  {
-   "field": "place.risks.wildfire",
-   "claim": "Precipitation ≥0.01 in on 198.0 days a year, 1991–2020",
-   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00026442&format=csv&dataTypes=ANN-PRCP-AVGNDS-GE001HI,ANN-SNOW-AVGNDS-GE010TI,ANN-SNOW-AVGNDS-GE001TI&includeStationName=true"
-  },
-  {
-   "field": "place.risks.wildfire",
-   "claim": "Burned area likely to double by 2050 and triple by 2100",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf"
-  },
-  {
-   "field": "place.risks.flood",
-   "claim": "Valdez WSO storm total 8.17 in 8–12 Oct 2006; record 24-hour 4.8 in on 9 Oct; road damage on Richardson Highway",
-   "url": "https://www.weather.gov/media/aprfc/newsletter/spring07.pdf"
-  },
-  {
-   "field": "place.risks.flood",
-   "claim": "2014 avalanche dammed the Lowe River, creating a half-mile-long lake",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "place.risks.extremeHeat",
-   "claim": "Record high 90 °F (32 °C), extremes 1917–present",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "place.risks.extremeCold",
-   "claim": "Record low −28 °F (−33 °C)",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "place.risks.extremeCold",
-   "claim": "Alaska warmed 3 °F on average and 6 °F in winter over 60 years",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf"
-  },
-  {
-   "field": "place.risks.storm",
-   "claim": "Gale and heavy freezing spray warnings daily headlines in Port of Valdez marine forecast (search result)",
-   "url": "https://vos.noaa.gov/MWL/april_04/weather.shtml"
-  },
-  {
-   "field": "place.risks.landslide",
-   "claim": "1964 submarine slide destroyed harbor facilities",
-   "url": "https://www.usgs.gov/publications/effects-earthquake-march-27-1964-valdez-alaska"
-  },
-  {
-   "field": "place.risks.landslide",
-   "claim": "24 January 2014 avalanche at Mile 16 near Keystone Canyon closed the only highway",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "place.risks.coastal",
-   "claim": "Largest 1964 tsunami wave about 67 m in Shoup Bay near Valdez",
-   "url": "https://en.wikipedia.org/wiki/1964_Alaska_earthquake"
-  },
-  {
-   "field": "place.risks.coastal",
-   "claim": "Relocation site protected from sea waves by bedrock ridges and islands",
-   "url": "https://www.usgs.gov/publications/effects-earthquake-march-27-1964-valdez-alaska"
-  },
-  {
-   "field": "place.nearbyContrasts",
-   "claim": "Thompson Pass 974.1 in in 1952–53, most in one season at one location in Alaska",
-   "url": "https://en.wikipedia.org/wiki/Thompson_Pass"
-  },
-  {
-   "field": "place.nearbyContrasts",
-   "claim": "Glennallen 1991–2020: precipitation 12.12 in (307.6 mm), snowfall 56.6 in (143.4 cm)",
-   "url": "https://en.wikipedia.org/wiki/Glennallen,_Alaska"
-  },
-  {
-   "field": "place.nearbyContrasts",
-   "claim": "Cordova: no roads to other communities; maritime-influenced subarctic climate bordering subpolar oceanic; precipitation very heavy year round",
-   "url": "https://en.wikipedia.org/wiki/Cordova,_Alaska"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Valdez population 3,985 (2020); incorporated 1901",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Tatitlek population 90 (2020); Alutiiq name Taatiilaaq; Chugach Alutiiq; nearest village to the spill; at base of Ellamar Mountain",
-   "url": "https://en.wikipedia.org/wiki/Tatitlek,_Alaska"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Cordova population 2,609 (2020); historically Eyak, Chugach to the west",
-   "url": "https://en.wikipedia.org/wiki/Cordova,_Alaska"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Whittier population 272 (2020); almost all residents in Begich Towers Condominium",
-   "url": "https://en.wikipedia.org/wiki/Whittier,_Alaska"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Keystone Canyon 3 mi (4.8 km) long; Horsetail Falls 328 ft (100 m), turnout 13 miles from Valdez; Bridal Veil turnout is trailhead of Valdez Goat Trail",
-   "url": "https://en.wikipedia.org/wiki/Keystone_Canyon"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Worthington Glacier State Recreation Site at milepost 28.7; National Natural Landmark 1968",
-   "url": "https://en.wikipedia.org/wiki/Worthington_Glacier"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Thompson Pass hikes Little Odyssey and Kaden Lake Trail; heliskiing popular in winter",
-   "url": "https://en.wikipedia.org/wiki/Thompson_Pass"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Valdez hosted World Extreme Skiing Championship in early 1990s; sightseeing of marine life and glaciers and heli skiing support tourism",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Columbia Glacier terminus retreated about 16 km since 1982",
-   "url": "https://en.wikipedia.org/wiki/Columbia_Glacier_(Alaska)"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Old townsite used as pipe yard; paragraph edited by the Valdez Museum and Historical Archive, March 2009",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "place.liveSignals",
-   "claim": "Port of call on the Alaska Marine Highway ferry system; 1,758 housing units, 11.8% vacant, homeowner vacancy 1.3%",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "experience.seasons.winter",
-   "claim": "DJF snowfall 200.5 in; snowfall ≥1.0 in on 56.2 days",
-   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00026442&format=csv&dataTypes=ANN-PRCP-AVGNDS-GE001HI,ANN-SNOW-AVGNDS-GE010TI,ANN-SNOW-AVGNDS-GE001TI&includeStationName=true"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Station elevation 29.0 m; snow depth ≥1 in on 177.7 days",
-   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00026442&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,DJF-SNOW-NORMAL,ANN-SNWD-AVGNDS-GE001WI,ANN-TMIN-AVGNDS-LSTH032&includeStationName=true&includeStationLocation=1"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Records at Valdez Airport USW00026442 1917–March 2014 and Valdez Weather Station since 2014",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Delta landslide region ~1500 m long receded 150 m; ~400 m chute; speculation about drainage changes and glacier retreat",
-   "url": "https://www.usgs.gov/publications/source-and-progression-a-submarine-landslide-and-tsunami-1964-great-alaska-earthquake"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Residents stayed three more years; new site four miles (6 km) away",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Army pack trail Valdez–Eagle 1899 became the Richardson Highway",
-   "url": "https://en.wikipedia.org/wiki/Glennallen,_Alaska"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Highway summer-only until 1950; state road service station in the pass",
-   "url": "https://en.wikipedia.org/wiki/Thompson_Pass"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Valdez northernmost port in North America ice-free year-round",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Two tugs escort every loaded tanker to Hinchinbrook Entrance",
-   "url": "https://en.wikipedia.org/wiki/Exxon_Valdez_oil_spill"
-  },
-  {
-   "field": "profile.climateChange",
-   "claim": "Alaska warmed 3 °F (6 °F in winter) over 60 years; Toboggan Glacier near Prince William Sound thinned nearly 500 ft and retreated about 0.3 miles 1905–2008; ocean acidity harms shellfish and plankton",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf"
-  },
-  {
-   "field": "history.history",
-   "claim": "Chugach (Sugpiaq) around Prince William Sound for millennia; traded or fought with Eyak, Ahtna, Tlingit",
-   "url": "https://en.wikipedia.org/wiki/Chugach_people"
-  },
-  {
-   "field": "history.history",
-   "claim": "Alutiiq name Suacit; Fidalgo named Puerto Valdés on 15 June 1790; 1898 glacier-trail scam; incorporated 1901; Richardson Highway 1910",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "history.history",
-   "claim": "Most powerful earthquake recorded in North America; 32 deaths at Valdez dock; relocated four miles (6.4 km)",
-   "url": "https://en.wikipedia.org/wiki/1964_Alaska_earthquake"
-  },
-  {
-   "field": "history.history",
-   "claim": "Bligh Reef about 40 km from Valdez",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "history.deep",
-   "claim": "5:36 p.m.; four minutes and 38 seconds; ruptured near College Fjord; about 20 local tsunamis",
-   "url": "https://en.wikipedia.org/wiki/1964_Alaska_earthquake"
-  },
-  {
-   "field": "history.deep",
-   "claim": "32 on the dock watching unloading of SS Chena; Hazelet and Meals; Port Valdez Company donated 115 acres; Army Corps moved 54 houses and buildings; old site burned",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "history.deep",
-   "claim": "240,000 bbl; 2,100 km of coastline; 100,000–250,000 seabirds; at least 2,800 sea otters",
-   "url": "https://en.wikipedia.org/wiki/Exxon_Valdez_oil_spill"
-  },
-  {
-   "field": "history.deep",
-   "claim": "1907 railroad shootout at Keystone Canyon; half-completed tunnel; Kennicott line from Cordova",
-   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
-  },
-  {
-   "field": "hero",
-   "claim": "Commons file page: CC BY 4.0; description names Worthington Glacier and Valdez, Alaska",
-   "url": "https://commons.wikimedia.org/wiki/File:View_of_the_Worthington_Glacier_from_the_Richardson_Highway_outside_of_Valdez,_Alaska.jpg"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Boyne and Latham are tried-and-true raspberry standbys for Alaska (search result)",
-   "url": "https://www.tananachiefs.org/growing-raspberries-in-alaska/"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "A plaque at the old townsite attributes 32 deaths to the underwater landslide and resulting waves (search result)",
-   "url": "https://www.gi.alaska.edu/alaska-science-forum/when-valdez-moved-good-friday-earthquake"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Columbia Glacier coordinates 61.21972, −146.89528 (31 km west-northwest of Valdez by straight line)",
-   "url": "https://en.wikipedia.org/wiki/Columbia_Glacier_(Alaska)"
-  }
- ]
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near −1 °C, nights near −7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet winter mean high −1.1 °C, mean low −6.5 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 17 °C, nights near 9 °C; about 390 mm; August about 213 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Summer mean high 16.6 °C, low 8.6 °C, 390.7 mm; August 212.9 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March–May highs 3→13 °C, lows −5→4 °C; driest months Apr–Jun",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Highs 2.5, 7.5, 12.7; lows −4.9, −0.8, 3.8; precip Apr 88.3, May 84.2, Jun 74.4 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Autumn about 636 mm, September wettest at about 246 mm; highs 12→1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Autumn 635.8 mm; September 245.7 mm; highs Sep 12.3, Nov 0.9 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,800 mm of precipitation a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet annual precipitation: precipMm 1797.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Snow on the ground on about 184 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet annual snow on the ground: snowpackDays 183.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 156 frost-free days; about 266 growing degree days; coldest night of an average year about −19 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 156; growingDegreeDaysBase10C 266; coldestNightOfAnAverageYearC −19.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Longest dry spell about 20 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet annual longest dry spell: longestDrySpellDays 20.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfc: coldest month mean about −4.6 °C, three months with mean above 10 °C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high −2, low −7.2; Jun–Aug means 12.2, 13.4, 12.3 °C; Sep 8.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Valdez has a subarctic climate (Dfc)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "Valdez under the Köppen climate classification has a subarctic climate ( Dfc )",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Station snowfall about 826 cm a year, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026442.csv",
+    "quote": "VALDEZ WSO ANN-SNOW-NORMAL 325.3 (inches)",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "About 509 cm of snowfall in December–February; snowfall ≥2.5 cm on about 56 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026442.csv",
+    "quote": "DJF-SNOW-NORMAL 200.5; ANN-SNOW-AVGNDS-GE010TI 56.2",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Station at an elevation of 29 m; December about 179 cm, January about 169 cm of snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00026442.csv",
+    "quote": "VALDEZ WSO, AK US 61.1303 -146.3517 29.0; MLY-SNOW-NORMAL Jan 66.6, Dec 70.5",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Snowfall March about 116 cm, April about 57 cm; October 23 cm, November 110 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00026442.csv",
+    "quote": "MLY-SNOW-NORMAL Mar 45.8, Apr 22.3, Oct 9.1, Nov 43.5",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Snow at least 2.5 cm deep on about 178 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026442.csv",
+    "quote": "VALDEZ WSO normals, days with snow depth at least 1 in: ANN-SNWD-AVGNDS-GE001WI 177.7",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Precipitation on about 198 days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026442.csv",
+    "quote": "VALDEZ WSO normals, days with precipitation at least 0.01 in: ANN-PRCP-AVGNDS-GE001HI 198.0",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Monthly snowfall series equals station normals",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00026442.csv",
+    "quote": "MLY-SNOW-NORMAL 66.6 63.4 45.8 22.3 3.4 0.0 0.0 0.0 0.7 9.1 43.5 70.5",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 30 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "Elevation 98 ft (30 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Valdez population 3,985 (2020); incorporated 1901",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "As of the 2020 census, Valdez had a population of 3,985. … Incorporated June 11, 1901",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Northernmost coastal Pacific temperate rainforest on Blueberry Hill",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "The northernmost point of the coastal Pacific temperate rain forest is in Valdez, on Blueberry Hill.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Head of a deep fjord, surrounded by heavily glaciated Chugach Mountains; only road via Thompson Pass and Keystone Canyon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "located near the head of a deep fjord … surrounded by the Chugach Mountains, which are heavily glaciated. The only road access is via the Richardson Highway",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Northernmost ice-free port; Alaska Marine Highway port of call",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "Valdez is the northernmost port in North America that is ice-free year-round … a port of call in the Alaska Marine Highway ferry system",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Records at Valdez Airport 1917–March 2014, at Valdez Weather Station since",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "Records … kept at the Valdez Weather Station … since March 16, 2014, and at Valdez Airport … from May 1, 1917, to March 15, 2014",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Record high 32 °C; record low −33 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "Record high °F (°C) … 90 (32) … Record low … −28 (−33)",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Alutiiq name Suacit; Fidalgo named Puerto Valdés on 15 June 1790 after Antonio Valdés y Fernández Bazán",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "On June 15, they discovered a port, which they named Puerto Valdés, in honor of Antonio Valdés y Fernández Bazán",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "1898 glacier-trail promotion; trail twice as long and steep; deaths, some from scurvy",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "The glacier trail was twice as long and steep as reported, and many men died attempting the crossing, in part by contracting scurvy",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Richardson Highway to Fairbanks 1910; first overland supply route; summer-only until 1950",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "Valdez became permanently established as the first overland supply route … open in summer-only until 1950",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "1907 railroad shootout at southern entrance of Keystone Canyon, one dead; half-completed tunnel; line built from Cordova",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "one man was killed … southern entrance of Keystone Canyon … A half-completed tunnel in the canyon marks the end of railroad days",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "32 people on the dock watching unloading of the SS Chena; all died",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "32 men, women, and children were on Valdez's main freight dock to help with and watch the unloading of the SS Chena",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Residents stayed three more years; new site four miles (6 km) away; Corps moved 54 houses and buildings; old site burned",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "new site was being prepared on more stable ground four miles (6 km) away … transported 54 houses and buildings",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Hazelet and Meals; Port Valdez Company donated 115 acres (about 47 ha) at Hazeletville",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "They formed The Port Valdez Company to donate 115 acres of land, where the failed \"Hazeletville\" development once stood",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Pipeline built 1975–1977; ARCO Juneau first tanker, early August 1977; old site a pipe yard",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "The first tanker to be loaded with pipeline oil was the ARCO Juneau in early August 1977",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Bligh Reef about 40 km from Valdez",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "The spill occurred at Bligh Reef, about 40 km (25 mi) from Valdez.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "1,758 housing units, 11.8% vacant, homeowner vacancy 1.3%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "There were 1,758 housing units, of which 11.8% were vacant. The homeowner vacancy rate was 1.3%",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "24 Jan 2014 avalanche at Mile 16 near Keystone Canyon; DOT triggered slide on 25 Jan; Lowe River dammed into half-mile lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "On January 25, Alaska DOT triggered another massive slide … the avalanche dammed the Lowe River, creating a half-mile-long lake",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "2014 avalanches blocked the highway for 12 days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "\"Valdez's main highway reopens after blocked by avalanches for 12 days\". UPI.com",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "World Extreme Skiing Championship early 1990s; heli skiing supports tourism",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "Valdez hosted the World Extreme Skiing Championship (WESC) in the early 1990s.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Most powerful earthquake recorded in North America, 27 March 1964, 5:36 p.m., four minutes 38 seconds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1964_Alaska_earthquake",
+    "quote": "Lasting four minutes and thirty-eight seconds … remains the most powerful earthquake ever recorded in North America",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Fault ruptured near College Fjord; about 20 local tsunamis; largest at Shoup Bay, run-up 67 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1964_Alaska_earthquake",
+    "quote": "a fault … ruptured near College Fjord in Prince William Sound … Run-up of 67 m (220 ft) at Shoup Bay",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Town relocated about four miles (6.4 km) after three years",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1964_Alaska_earthquake",
+    "quote": "after three years, the town relocated to higher ground four miles (6.4 km) west of its original site",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Spill more than 240,000 barrels; 2,100 km of shoreline; 100,000–250,000 seabirds; at least 2,800 sea otters",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Exxon_Valdez_oil_spill",
+    "quote": "The tanker spilled more than 10 million US gallons (240,000 bbl) … deaths of between 100,000 and 250,000 seabirds, at least 2,800 sea otters",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Governor required two tugboats to escort loaded tankers to Hinchinbrook Entrance",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Exxon_Valdez_oil_spill",
+    "quote": "Alaska governor Steve Cowper issued an executive order requiring two tugboats to escort every loaded tanker … to Hinchinbrook Entrance",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Thompson Pass a gap 816 m high; 1952–53 974.1 in (about 2,474 cm), Alaska one-season record",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thompson_Pass",
+    "quote": "a 2,678 foot high (816 meter high) gap … In the winter of 1952–1953, 974.1 inches … the most ever recorded in one season at one location in Alaska",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "State maintains a road service station in the pass year-round",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thompson_Pass",
+    "quote": "the state of Alaska maintains a road service station in the pass to keep it plowed and ice-free year-round",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Alpine tundra climate; Little Odyssey and Kaden Lake Trail; heliskiing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thompson_Pass",
+    "quote": "Notable hikes in the summer include Little Odyssey and the Kaden Lake Trail.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Keystone Canyon 4.8 km long, slate; Horsetail Falls 100 m, turnout 13 mi (about 21 km) from Valdez; Bridal Veil turnout is Goat Trail trailhead",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Keystone_Canyon",
+    "quote": "Horsetail Falls is a picturesque 328 feet (100 m) waterfall … turnout along the Richardson Highway 13 miles from Valdez",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Worthington Glacier at milepost 28.7; National Natural Landmark 1968; state roadside park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Worthington_Glacier",
+    "quote": "Located on the Richardson Highway at milepost 28.7 … listed as a National Natural Landmark in 1968",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Columbia Glacier tidewater; retreated about 16 km since 1982",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_Glacier_(Alaska)",
+    "quote": "The terminus has retreated a total of 16 km (9.9 mi) at an average rate of approximately 0.6 km (0.37 mi) per year since 1982.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Chugach (Sugpiaq), Chugach dialect of Alutiiq, around PWS for millennia; traded or fought with Eyak, Ahtna, Tlingit",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chugach_people",
+    "quote": "The Chugach people have lived in the region around Prince William Sound for millennia … traded with or fought against … the Eyak, Ahtna, and the Tlingit.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Tatitlek 90 (2020), Taatiilaaq, at base of Ellamar Mountain, nearest village to the spill",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tatitlek,_Alaska",
+    "quote": "most famously known as the nearest village to the 1989 Exxon Valdez spill",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Cordova 2,609 (2020), Orca Inlet, no road; Eyak country, Chugach to the west",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cordova,_Alaska",
+    "quote": "No roads connect Cordova to any other Alaskan communities (besides Eyak), so a plane or ferry is required",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Cordova subarctic Dfc bordering on subpolar oceanic; very heavy precipitation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cordova,_Alaska",
+    "quote": "maritime-influenced subarctic climate ( Köppen Dfc ) bordering on … subpolar oceanic climate ( Cfc ) … Precipitation is very heavy year round.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Glennallen 1991–2020 January mean low −25.8 °C, 307.6 mm, 143.4 cm snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Glennallen,_Alaska",
+    "quote": "Climate data for Glennallen, Alaska (1991–2020 normals … Mean daily minimum −14.4 (−25.8) … 12.12 (307.6) … 56.6 (143.4)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "1899 Army pack trail Valdez–Eagle widened into the Richardson Highway",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Glennallen,_Alaska",
+    "quote": "In 1899, the U.S. Army built a pack trail for summer use between the port of Valdez and Eagle … became the Richardson Highway.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Whittier 272 (2020); almost all residents in Begich Towers; head of Passage Canal",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Whittier,_Alaska",
+    "quote": "The city's population was 272 at the 2020 census … Almost all of its residents live in the Begich Towers Condominium",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Old town on outwash delta of saturated silty sand and gravel; submarine slide destroyed harbor; fissures; shore subsided below high tide",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/effects-earthquake-march-27-1964-valdez-alaska",
+    "quote": "Valdez is situated on the seaward edge of a large outwash delta composed of a thick section of saturated silty sand and gravel.",
+    "via": "page"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Mineral Creek fan underlain by coarse alluvial gravel; sheltered by bedrock ridges and islands; no ground breakage",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/effects-earthquake-march-27-1964-valdez-alaska",
+    "quote": "situated on the Mineral Creek fan--an area underlain by coarse alluvial gravel … protected from sea waves by a series of bedrock ridges and islands",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "2014 study: region ~1500 m long receded 150 m; ~400 m chute; drainage changes and glacier retreat",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/source-and-progression-a-submarine-landslide-and-tsunami-1964-great-alaska-earthquake",
+    "quote": "reveals a ~1500 m long region that receded 150 m to the east … ~400 m wide chute",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "8–12 Oct 2006 Valdez WSO 8.17 in (about 208 mm); record 24-hour 4.8 in (about 122 mm); Richardson Highway damage",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/aprfc/newsletter/spring07.pdf",
+    "quote": "The Valdez Weather Service Office reported a storm total of 8.17 inches … 24 hour total of 4.8 inches on October 9th. This is a new 24 hour record",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The 2006 flood closed the Richardson Highway",
+    "verdict": "supported",
+    "sourceUrl": "https://www.alyeska-pipe.com/?p=3385",
+    "quote": "the fall 2006 flood … closed the Richardson Highway – the only road to town",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Alaska warmed 3 °F (about 1.7 °C), 6 °F (about 3.3 °C) in winter, over 60 years; effects likely to accelerate",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf",
+    "quote": "Over the past 60 years, most of the state has warmed three degrees (F) on average and six degrees during winter.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Toboggan Glacier thinned nearly 500 ft (about 150 m), retreated about 0.3 mi (about 0.5 km); burned area double by 2050, triple by 2100; acidity harms shellfish and plankton",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf",
+    "quote": "Toboggan Glacier near Prince William … has thinned by nearly 500 feet and retreated by about 0.3 miles",
+    "via": "page"
+   },
+   {
+    "field": "place.hardinessZone",
+    "claim": "USDA 2023 map shades the shore at the head of Port Valdez 6b with 5b/6a nearby",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png",
+    "quote": "Pixel colours at the projected Valdez point (Alaska Albers) classify as 6b along the shore, 5b/6a on slopes",
+    "via": "page"
+   },
+   {
+    "field": "place.hardinessZone",
+    "claim": "Coldest night of an average year about −19.1 °C, inside the 6b band (−20.6 to −17.8 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet annual coldest night of an average year: −19.1 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.soil.phRange",
+    "claim": "Most Alaska soils run pH 5–6.5 (statewide, used as editor’s estimate)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uaf.edu/ces/publications/database/gardening/managing-alaska-soils.php",
+    "quote": "In soil with a pH of 5 to 6.5, like most Alaska soil",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Rhubarb MacDonald and Victoria on UAF Southcentral list",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uaf.edu/ces/publications/database/gardening/recommended-variety-southcentral.php",
+    "quote": "MacDonald … early-maturing, heavy-yielding … Victoria, later-maturing, heavy-yielding",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Boyne and Latham long-time Alaska raspberry standbys",
+    "verdict": "supported",
+    "sourceUrl": "https://www.tananachiefs.org/growing-raspberries-in-alaska/",
+    "quote": "Boyne and Latham are tried-and-true varieties that have been the standbys for Alaska for a long time.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Late potatoes do not perform as well as short and mid-season varieties",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uaf.edu/ces/publications/database/food/growing-potatoes.php",
+    "quote": "the late maturing varieties (long season) do not perform as well as the short and mid-season varieties",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "A Valdez farm lists tomatoes, cucumbers, peppers and peas",
+    "verdict": "supported",
+    "sourceUrl": "https://dnr.alaska.gov/ag/alaskagrown/profile/1137/corbin-creek-farm",
+    "quote": "tomatoes, winter/summer squash, herbs, cuc, pepp, peas … Valdez, AK 99686",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "SAR observed a northeasterly gap wind about 25 m/s in Valdez Arm, developing with a low over the northern Gulf of Alaska",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3705478/",
+    "quote": "a northeasterly gap wind of roughly 25 m/s in Valdez Arm",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Gale and heavy freezing spray warnings were daily headlines in the Port of Valdez forecast",
+    "verdict": "supported",
+    "sourceUrl": "https://vos.noaa.gov/MWL/april_04/weather.shtml",
+    "quote": "Gale Warnings and Heavy Freezing Spray Warnings were daily headlines in the Port of Valdez Marine Forecast",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Valdez rebuilt about four miles away after the quake",
+    "verdict": "supported",
+    "sourceUrl": "https://www.gi.alaska.edu/alaska-science-forum/when-valdez-moved-good-friday-earthquake",
+    "quote": "Valdez was rebuilt about four miles away.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file is CC BY 4.0; description: Worthington Glacier from the Richardson Highway outside Valdez",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_the_Worthington_Glacier_from_the_Richardson_Highway_outside_of_Valdez,_Alaska.jpg",
+    "quote": "English: View of the Worthington Glacier from the Richardson Highway outside of Valdez, Alaska. … Creative Commons Attribution 4.0 International",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Anchorage atlas record: about 430 mm a year, coldest night about −26 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "anchorage-ak datasheet: precipMm 428.1; coldestNightOfAnAverageYearC −25.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Directions and distances: Thompson Pass 33 km E, Glennallen 117 km NNE, Anchorage 191 km W, Cordova 73 km SSE, Tatitlek 34 km SSW, Columbia Glacier 31 km WNW",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valdez,_Alaska",
+    "quote": "Computed from Wikipedia coordinates; check-bearings reports 0 disagreements",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.climate.snowCm",
+    "was": "[180, 150, 120, 50, 5, 0, 0, 0, 10, 70, 160, 170]",
+    "now": "[169.2, 161.0, 116.3, 56.6, 8.6, 0.0, 0.0, 0.0, 1.8, 23.1, 110.5, 179.1]",
+    "why": "Owner note: set to NCEI 1991–2020 MLY-SNOW-NORMAL for Valdez WSO (USW00026442), inches × 2.54, so the series matches the station snowfall the text cites."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The port stays free of ice all year, which drew gold-rush stampeders in 1898 and the Trans-Alaska Pipeline’s tankers from 1977.",
+    "now": "The town began with an 1898 gold-rush route over the Valdez Glacier, and its ice-free port later made it the end of the Trans-Alaska Pipeline, whose first tanker sailed in 1977.",
+    "why": "Wikipedia ties the 1898 rush to a promoted glacier trail, not to the ice-free port; the pipeline came for the ice-free port."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "cold enough that most of the winter share falls as snow.",
+    "now": "cold enough that much of the winter share falls as snow.",
+    "why": "No source gives the snow share of winter precipitation; softened."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "the earthquake produced a wave of about 67 m in Shoup Bay;",
+    "now": "the earthquake’s largest wave ran up to about 67 m high in Shoup Bay;",
+    "why": "Wikipedia gives 67 m as run-up at Shoup Bay, not wave height."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "the station’s highest reading since 1917 is 32 °C.",
+    "now": "the highest reading in Valdez records kept since 1917 is 32 °C.",
+    "why": "Wikipedia’s extremes join two stations (Valdez Airport to 2014, then a town station)."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "and both the October 2006 flood and the January 2014 Keystone Canyon avalanche closed it;",
+    "now": "and both the October 2006 flood and the January 2014 Keystone Canyon avalanches closed it, the second time for 12 days;",
+    "why": "2006 closure confirmed by an Alyeska oral history (search result); 12-day 2014 blockage from the UPI headline cited in Wikipedia."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "and floods in 2006 and an avalanche in 2014 closed it for days.",
+    "now": "and a flood in 2006 and avalanches in 2014 closed it, the second time for 12 days.",
+    "why": "Duration of the 2006 closure not found; 2014 duration sourced."
+   },
+   {
+    "field": "place.thingsToDo[Valdez Goat Trail].note",
+    "was": "built during the Klondike gold rush.",
+    "now": "founded during the Klondike gold rush.",
+    "why": "Wikipedia says the trail was founded during the rush."
+   },
+   {
+    "field": "place.thingsToDo[Old Valdez townsite].note",
+    "was": "later a pipe yard for the pipeline; a plaque there remembers the 32 people killed by the 1964 underwater landslide and waves.",
+    "now": "later a pipe yard for the pipeline; 32 people died there in 1964 when the dock collapsed in the underwater landslide.",
+    "why": "The plaque could not be confirmed from the cited Alaska Science Forum article; the 32 deaths are on Wikipedia."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The pH 5–6.5 range is UAF Extension’s general figure for most Alaska soils, read as a search result, not a local measurement;",
+    "now": "No published pH range for Valdez was found: the pH 5–6.5 range is an editor’s estimate taken from UAF Extension’s statewide figure for most Alaska soils (read as a search result);",
+    "why": "House rule: a non-local range must be marked as an editor’s estimate."
+   },
+   {
+    "field": "profile.deepSections[from-delta-to-fan]",
+    "was": "from eyewitness accounts, film and seafloor surveys.",
+    "now": "from eyewitness reports, preserved film, post-tsunami surveys and new seafloor data.",
+    "why": "Matches the USGS abstract’s list of evidence."
+   },
+   {
+    "field": "history.why",
+    "was": "The open water also keeps the port free of ice, which is why gold seekers, the highway and the oil pipeline all came here.",
+    "now": "The port also stays free of ice all year, which is why the highway and the oil pipeline came here.",
+    "why": "Gold seekers came for a promoted glacier trail, not the ice-free port."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "with an epicentre near College Fjord … the largest wave of all, about 67 m high",
+    "now": "as the fault ruptured near College Fjord … the largest, which ran up to about 67 m high",
+    "why": "Wikipedia places the rupture near College Fjord (epicentre about 64 km west of Valdez) and gives 67 m as run-up."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "Kennecott copper mine",
+    "now": "Kennicott copper mine",
+    "why": "Spelling as in the cited Wikipedia passage."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.thingsToDo[Old Valdez townsite].note",
+    "claim": "a plaque there remembers the 32 people killed by the 1964 underwater landslide and waves",
+    "why": "No source read confirms a plaque; the cited Alaska Science Forum article as returned by search does not mention one."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "the ice-free port drew gold-rush stampeders in 1898",
+    "why": "Wikipedia attributes the 1898 rush to a promoted glacier trail, not to the ice-free port (rewritten)."
+   }
+  ]
+ }
 }
