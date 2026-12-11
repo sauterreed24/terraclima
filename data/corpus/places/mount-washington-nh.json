@@ -6,26 +6,24 @@
   "tier": "C",
   "country": "USA",
   "region": "New Hampshire",
-  "municipality": "Mt. Washington Summit",
+  "municipality": "Sargent’s Purchase (unincorporated township), Coös County",
   "name": "Mount Washington Summit",
   "lat": 44.2706,
   "lon": -71.3033,
   "elevationM": 1917,
-  "reliefContext": "Highest peak in the northeastern US, rising above a ridge system that acts as a convergence zone for three storm tracks.",
-  "biome": "Alpine tundra (above treeline)",
+  "reliefContext": "The summit of the Presidential Range in New Hampshire’s White Mountains and the highest peak in the northeastern United States; it rises more than 1,200 m above the floor of Pinkham Notch, about 4 km east-southeast.",
+  "biome": "Alpine tundra above the treeline; in exposed places plants are held to a few centimetres tall as low as an elevation of about 1,300 m.",
   "koppen": "ET",
   "archetypes": [
-   "alpine-tundra",
-   "gap-wind-corridor"
+   "alpine-tundra"
   ],
   "drivers": [
-   "polar-jet-exposure",
-   "gap-winds",
-   "elevation-lapse-rate"
+   "elevation-lapse-rate",
+   "orographic-lift"
   ],
-  "summaryShort": "Officially the 'home of the world's worst weather' — wind gust of 372 km/h once held the world record, and July averages just 9°C.",
-  "summaryImmersive": "Mount Washington stands alone as one of the great weather superlatives of North America. Its latitude places it in the convergence path of three major storm tracks; its altitude places it in the free troposphere; and the regional terrain focuses wind over the summit like a nozzle. The result is a climate more characteristic of a Labrador cape than a New England mountain — January highs near −11°C, July highs near 13°C, fog on 60% of days, freezing fog riming the summit observatory year-round. In April 1934, before weather stations in Antarctica, the summit measured a 372 km/h gust that held the world surface-wind record for 62 years. Hikers die here from exposure in any month.",
-  "whyDistinct": "Convergence of three storm tracks + regional ridge geometry that channels wind over a single summit + altitude into the free troposphere. No other US peak combines all three.",
+  "summaryShort": "Not a town but a weather observatory on the Northeast’s highest summit, where gusts reach hurricane force on about 110 days a year and a 1934 gust hit 372 km/h.",
+  "summaryImmersive": "The summit of Mount Washington is a cluster of buildings on bare rock above the treeline, at an elevation of 1,917 m in New Hampshire’s Presidential Range. Nobody lives here year-round except the staff of the Mount Washington Observatory, and this profile describes the summit’s climate, not a town’s. By the observatory’s count the summit is in fog about 60% of the time. The 1991–2020 normals for its station give January afternoons near −10 °C, July afternoons near 13 °C, about 2,317 mm of precipitation and about 716 cm of snow a year, and gusts reach hurricane force on about 110 days a year. On 12 April 1934 the observatory’s staff measured a gust of 372 km/h, the world’s highest recorded surface wind until Cyclone Olivia drove a 408 km/h gust across Barrow Island, off Western Australia, on 10 April 1996. In summer a road and a cog railway carry visitors to the top.",
+  "whyDistinct": "Mount Washington crowns the Presidential Range, a north–south ridge that stands across the prevailing westerly winds, and it is the most topographically prominent mountain east of the Mississippi. Several storm tracks converge on it, from the Atlantic to the south, the Gulf region and the Pacific Northwest. In the editor’s reading, air forced up and over that barrier explains both the wind and the heavy precipitation, while height keeps the summit station’s July mean near 10 °C, cold enough for tundra.",
   "climate": {
    "tempHighC": [
     -11,
@@ -70,18 +68,18 @@
     170
    ],
    "snowCm": [
-    145,
-    135,
-    160,
-    95,
-    15,
-    1,
-    0,
-    0,
-    5,
-    50,
-    140,
-    160
+    105.2,
+    110.0,
+    117.3,
+    84.1,
+    32.8,
+    3.3,
+    0.0,
+    0.3,
+    3.0,
+    48.3,
+    90.4,
+    121.2
    ],
    "humidity": [
     82,
@@ -99,72 +97,89 @@
    ],
    "annualPrecipMm": 2130,
    "frostFreeDays": 45,
-   "hardinessZone": "4b",
+   "hardinessZone": "3b",
    "diurnalSummerC": 6
   },
   "soil": {
-   "texture": "Thin lithosol on granite; much bare rock",
+   "texture": "Thin, stony alpine soils and bare rock over schist and quartzite; detailed texture not confirmed from a soil survey",
    "drainage": "excessive",
    "phRange": [
     4.5,
     5.5
    ],
    "waterHolding": "low",
-   "notes": "Alpine tundra, minimal soil — plant community is Arctic-Alpine relict."
+   "notes": "No published soil pH for the summit was found, so the 4.5–5.5 range is an editor’s estimate for thin, acidic alpine soils. The bedrock is Devonian banded schist and quartzite, and Robbins’ cinquefoil, a White Mountains alpine plant, needs exposed fellfields where frost heaves the ground."
   },
   "growability": {
    "score": 8,
+   "hardinessZone": "3b",
    "growsWell": [
-    "Alpine / Arctic tundra plants"
+    "Low alpine tundra plants adapted to wind, cold and frost heaving",
+    "Robbins’ cinquefoil, found only above the treeline in the White Mountains, including near the Crawford Path on this mountain"
    ],
    "tricky": [
-    "Everything else"
+    "Trees: in exposed places plants stay a few centimetres tall as low as an elevation of about 1,300 m",
+    "Anything needing frost-free nights: the station’s 1991–2020 normals give frost on about 233 nights a year"
    ],
-   "homeGarden": "Not applicable — no human habitation except observatory."
+   "orchard": "No orchard is possible here: the station’s 1991–2020 normals put July afternoons near 13 °C and frost on about 233 nights a year, and the gridded record counts only about 147 growing degree-days above 10 °C.",
+   "homeGarden": "There are no homes or gardens on the summit, which is a state park. The 2023 USDA map puts the summit cone in zone 3b, the coldest zone shown for New Hampshire."
   },
   "risks": {
    "wildfire": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "Little fuel grows above the treeline; the fire hazard is to buildings: a generator-room fire on 9 February 2003 destroyed a summit transmitter building and cut power to the summit."
    },
    "flood": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The summit sheds water rather than floods, but downpours are extreme: a record 281 mm fell in 24 hours in October 1996, and EPA reports Northeast heavy-storm precipitation up 70% since 1958."
    },
    "drought": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Measurable precipitation falls on about 216 days a year in the station’s 1991–2020 normals, and the gridded record’s longest dry spell averages about 12 days."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The summit’s record high is only 22.2 °C, reached on 2 August 1975 and 26 June 2003, and the gridded record counts zero days above 35 °C."
    },
    "extremeCold": {
     "level": "very-high",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The record low is −45.6 °C, on 22 January 1885; on 3–4 February 2023 a reading of −43.9 °C with gusts over 160 km/h gave a United States record wind chill of −77.8 °C."
    },
    "smoke": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "mixed",
+    "note": "Smoke from fires in Quebec and northern Ontario led EPA to forecast unhealthy air for sensitive groups in central, southern and western New Hampshire on 6 June 2023."
    },
    "storm": {
     "level": "very-high",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Gusts reach hurricane force on about 110 days a year, and the 372 km/h gust of 12 April 1934 stood as the world record until 1996."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "stable"
+    "level": "elevated",
+    "trend": "stable",
+    "note": "Avalanches, icefall and steep snow threaten Tuckerman Ravine: the Forest Service closes part of its trail every spring, and avalanches have killed at least 10 people there since the 1960s."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "An inland mountain summit at an elevation of 1,917 m, far above any reach of the sea."
    }
   },
   "nearbyContrasts": [
    {
-    "placeId": "boone-nc",
-    "label": "Boone, NC",
-    "note": "Similar Appalachian high-country climate, but Mt Washington is ~900 m higher and in a much harsher wind regime."
+    "placeId": "stowe-vt",
+    "label": "Stowe, VT",
+    "note": "About 112 km west-northwest, in a Green Mountains valley at an elevation of about 220 m: in the atlas’s gridded records its summer afternoons run about 12 °C warmer than the summit’s, and snow lies on the ground on about 164 days a year against about 346 on the summit."
+   },
+   {
+    "label": "Pinkham Notch, NH",
+    "note": "About 4 km east-southeast and more than 1,200 m lower, at the foot of the mountain’s eastern slopes: its climate is classed humid continental (Dfb), and its record high is 34 °C against the summit’s 22.2 °C."
    }
   ],
   "scores": {
@@ -176,108 +191,1054 @@
    "tradeoff": 96
   },
   "relocationFit": [
-   "observatory staff"
+   "no year-round residents",
+   "observatory staff only"
   ],
   "travelFit": [
-   "weather enthusiasts",
+   "weather watching",
    "Cog Railway",
+   "Auto Road",
    "summer hiking",
-   "winter mountaineering training"
+   "spring ski touring",
+   "winter mountaineering"
   ],
-  "whoWouldLove": "Meteorology obsessives. Alpine climbers seeking training terrain.",
-  "whoMightNot": "Essentially everyone else, as a residence; as a visit, it's magnificent.",
+  "whoWouldLove": "Weather enthusiasts who want to stand in fog, rime and hurricane-force wind; hikers and mountaineers training for bigger ranges; and rail and road history buffs who want to ride the 1869 Cog Railway.",
+  "whoMightNot": "Anyone hoping to live here, since only observatory staff stay year-round; visitors who would hike without winter gear in summer; and travellers who want a guaranteed view, because fog covers the summit more often than not.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 76,
    "accessFriction": 18,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Mt. Washington Summit",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Mount Washington Cog Railway (winter terminus at Waumbek Station)",
+     "url": "https://en.wikipedia.org/wiki/Mount_Washington_Cog_Railway"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Mount Washington Observatory (summit building closed to the public in winter)",
+     "url": "https://en.wikipedia.org/wiki/Mount_Washington_Observatory"
+    },
+    {
+     "label": "Wikipedia — Mount Washington State Park (access routes and summit amenities)",
+     "url": "https://en.wikipedia.org/wiki/Mount_Washington_State_Park"
     }
-   ]
-  }
+   ],
+   "note": "Nobody lives on the summit, so Census housing figures do not describe it. Access is seasonal: the Cog Railway stops below the summit from November to early May, and the summit building is closed to the public in winter."
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Mount Washington summit",
+    "role": "waypoint",
+    "population": "No year-round residents",
+    "note": "The 24.4 ha state park holds the Sherman Adams summit building, which houses the observatory and is closed to the public in winter."
+   },
+   {
+    "name": "Gorham",
+    "role": "hub",
+    "population": "2,698 (2020)",
+    "note": "About 16 km north-northeast on the Androscoggin River; a railroad town from 1851, whose travellers went on to the Glen House and, from 1861, up the carriage road."
+   },
+   {
+    "name": "Jackson",
+    "role": "resort",
+    "population": "1,028 (2020)",
+    "note": "About 16 km southeast; a resort area where White Mountain School painters began arriving in 1847, known for the Jackson X-C network of about 100 km of cross-country trails."
+   },
+   {
+    "name": "Carroll",
+    "role": "town",
+    "population": "820 (2020)",
+    "note": "Its villages include Bretton Woods, where the Mount Washington Hotel, about 11 km west of the summit, opened in 1902 and hosted the 1944 Bretton Woods Conference."
+   },
+   {
+    "name": "Pinkham Notch",
+    "role": "waypoint",
+    "note": "A mountain pass about 4 km east-southeast, with the Appalachian Mountain Club’s visitor center at the foot of the Tuckerman Ravine Trail."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Ride the Mount Washington Cog Railway",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Running up the western slope since 1869 on about 5 km of track with a maximum grade of 37%; from November to early May trains stop at Waumbek Station, below the summit."
+   },
+   {
+    "label": "Drive the Mount Washington Auto Road",
+    "kind": "vista",
+    "season": "summer",
+    "note": "Opened in 1861 as a carriage road; a private road about 12.2 km long on the east side that rises 1,408 m to the summit area."
+   },
+   {
+    "label": "Hike the Tuckerman Ravine Trail from Pinkham Notch",
+    "kind": "trail",
+    "season": "summer",
+    "note": "About 6.6 km to the summit with about 1,300 m of climbing; from late fall to early summer the Forest Service says to treat it as a mountaineering ascent."
+   },
+   {
+    "label": "Spring skiing in Tuckerman Ravine",
+    "kind": "winter-sport",
+    "season": "spring",
+    "note": "Skiers climb in on foot and ski the bowl from early April into July; avalanche danger peaks from late December to early March."
+   },
+   {
+    "label": "Visit the Tip-Top House",
+    "kind": "historic",
+    "season": "summer",
+    "note": "A summit hotel erected in 1853 and the only building to survive the 1908 fire; now a state historic site with exhibits."
+   },
+   {
+    "label": "Walk to the Alpine Garden",
+    "kind": "nature",
+    "season": "summer",
+    "note": "A plateau east of the summit at an elevation of about 1,600 m, known for plants found only in White Mountain alpine meadows or far to the north in the Arctic."
+   },
+   {
+    "label": "See the observatory and its museum",
+    "kind": "culture",
+    "season": "summer",
+    "note": "The state park’s Sherman Adams building houses the Mount Washington Observatory and, in the summer season, its museum."
+   }
+  ]
  },
  "experience": {
-  "feel": "Mount Washington's summit feels like a scrap of the Arctic set on top of New England. At 1,917 m, above the treeline of the Presidential Range, it stands in the path of storms converging on the Northeast, and the ridges funnel wind across the top: fog hides it most days, rime feathers every surface, July afternoons reach only about 14°C, January nights sink near −18°C, and about 2,100 mm of precipitation falls a year.",
+  "feel": "Cold, wet and windy. At an elevation of 1,917 m the summit stands above the treeline and in cloud most of the time; winter afternoons average about −8 °C and nights about −17 °C, and summer afternoons reach only about 13 °C.",
   "seasons": {
-   "winter": "Arctic by any measure. Afternoons average −8°C and nights −17°C, hurricane-force winds blow on many days, and about 440 cm of snow falls from December to February, much of it scoured into the ravines.",
-   "spring": "Winter continues above treeline. Afternoons average barely above freezing, and skiers climb to Tuckerman Ravine for the snow the wind has packed into it.",
-   "summer": "Afternoons reach only about 13°C, and the summit is in cloud more often than not. Snow has fallen in every month of the year, and the alpine flowers bloom in June.",
-   "autumn": "Ice and rime return by October. Afternoons average 5°C, the auto road and cog railway wind down, and the summit goes back to its winter crew."
+   "winter": "Afternoons near −8 °C and nights near −17 °C in the gridded record, and hurricane-force gusts on many days. The station’s 1991–2020 normals give about 336 cm of snow from December to February, much of it blown off the summit into the ravines.",
+   "spring": "Winter lingers above the treeline. Afternoons climb from about −5 °C in March to about 7 °C in May, and from early April into July skiers climb into Tuckerman Ravine, about 1 km south-southeast of the summit, where wind-drifted snow piles up.",
+   "summer": "Afternoons near 13 °C and nights near 7 °C, usually in fog. About 3 cm of snow falls in an average June, and the record high is only 22.2 °C. This is the season when the road, the railway and the summit building are open to visitors.",
+   "autumn": "Winter returns fast. Afternoons fall from about 11 °C in September to about −1 °C in November, October is the wettest month in both the gridded and the station records, and from November the cog trains stop below the summit."
   },
-  "travelerFit": "Visitors reach the top by the auto road, the cog railway or on foot, mostly from late May to October, for the view and for the observatory's weather.",
-  "residentFit": "Nobody lives here except rotating observatory and state park crews. The nearest towns are in the valleys below, in a far gentler climate.",
-  "texture": "The weather kills. Hikers die of exposure on this mountain in summer as well as winter, because conditions on top bear no relation to those at the trailhead."
+  "travelerFit": "Visitors reach the top by the Auto Road on the east side, by the Cog Railway on the west side, or on foot by the Tuckerman Ravine Trail and the Appalachian Trail, which crosses the summit. Check the operators for this year’s dates.",
+  "residentFit": "Nobody lives on the summit year-round except the observatory’s staff, who keep the weather record. The nearest towns are Gorham, about 16 km north-northeast, and Jackson, about 16 km southeast, in the valleys below.",
+  "texture": "The danger is the weather, not the terrain. The Presidential Range list counts 178 known deaths and disappearances since 1849, most from exposure or falls, many in spring, autumn and winter, often when the valleys below are a little milder than usual."
  },
  "profile": {
   "citations": [
    {
-    "label": "Mount Washington Observatory records (continuous since 1932)",
-    "kind": "academic"
-   },
-   {
-    "label": "NOAA — historical wind records",
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Mount Washington, NH (USW00014755), monthly normals",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014755.csv",
+    "note": "Station at an elevation of 1,910 m; annual snowfall normal about 716 cm, precipitation about 2,317 mm."
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Mount Washington, NH (USW00014755), annual and seasonal normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014755.csv",
+    "note": "Frost on about 233 nights; highs at or below freezing on about 159 days; precipitation on about 216 days."
+   },
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record, grid-only)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Grid cell at an elevation of about 1,763 m, 154 m below the summit."
+   },
+   {
+    "label": "Wikipedia — Mount Washington (climate, history, geography, deaths)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Washington"
+   },
+   {
+    "label": "Wikipedia — Mount Washington Observatory",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Washington_Observatory"
+   },
+   {
+    "label": "Wikipedia — Cyclone Olivia (408 km/h gust on Barrow Island, 10 April 1996)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cyclone_Olivia"
+   },
+   {
+    "label": "National Weather Service Charleston — Today in local weather history (12 April 1934)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/chs/todayinwxhistory"
+   },
+   {
+    "label": "EPA — What Climate Change Means for New Hampshire (August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nh.pdf"
+   },
+   {
+    "label": "EPA New England — Canadian wildfires prompt poor air quality alert, 6 June 2023",
+    "kind": "epa",
+    "url": "https://www.epa.gov/newsreleases/canadian-wildfires-prompt-poor-air-quality-alert-connecticut-massachusetts-new"
+   },
+   {
+    "label": "USDA Forest Service — White Mountain National Forest, Tuckerman Ravine Trail",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r09/whitemountain/recreation/trails/tuckerman-ravine-trail"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New Hampshire",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NH150_HS.png"
+   },
+   {
+    "label": "Wikipedia — Tuckerman Ravine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tuckerman_Ravine"
+   },
+   {
+    "label": "Wikipedia — List of people who died on the Presidential Range",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_people_who_died_on_the_Presidential_Range"
+   },
+   {
+    "label": "Wikipedia — Mount Washington Cog Railway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Washington_Cog_Railway"
+   },
+   {
+    "label": "Wikipedia — Mount Washington State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Washington_State_Park"
+   },
+   {
+    "label": "Wikipedia — Potentilla robbinsiana (Robbins’ cinquefoil)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Potentilla_robbinsiana"
+   },
+   {
+    "label": "Wikipedia — Pinkham Notch",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pinkham_Notch"
+   },
+   {
+    "label": "Mount Washington Observatory — Fog: more likely than not (read via search result: in fog about 60% of the time)",
+    "kind": "other",
+    "url": "https://mountwashington.org/?p=3607"
+   },
+   {
+    "label": "Wikipedia — Mount Washington Hotel (opened 28 July 1902; 1944 conference)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Washington_Hotel"
+   },
+   {
+    "label": "Wikipedia — Gorham, New Hampshire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gorham,_New_Hampshire"
+   },
+   {
+    "label": "Wikipedia — Jackson, New Hampshire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jackson,_New_Hampshire"
+   },
+   {
+    "label": "Wikipedia — Carroll, New Hampshire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Carroll,_New_Hampshire"
+   },
+   {
+    "label": "Wikipedia — Mount Washington Auto Road",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Washington_Auto_Road"
+   },
+   {
+    "label": "Wikimedia Commons — File:White Mountains 12 30 09 81.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:White_Mountains_12_30_09_81.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "The datasheet is a grid-only Daymet V4 R1 record for 1996–2025 with no station validation; its 1 km cell lies 154 m below the summit and runs slightly warm, with monthly means within 1.5 °C of the summit station. Station figures come from the NOAA 1991–2020 normals for USW00014755 and are named as such. Wind, fog and record figures come from the observatory and Wikipedia, not the datasheet; hazard levels and the reading of the mechanism are editorial. Köppen ET rests on the station’s July mean of 9.9 °C; the grid cell’s warmest month averages about 11 °C, which on its own would class as subarctic (Dfc). Zone 3b is read from the 2023 USDA state map, not a point lookup.",
   "climateChange": {
-   "outlook2050": "Warming slightly less pronounced than surrounding lowlands; wind regime robust to climate change; rime frequency changing.",
-   "outlook2100": "Alpine tundra ecosystem at risk from warming; extreme wind events may increase in frequency.",
+   "outlook2050": "EPA reports that most of New Hampshire warmed by about 1.1–1.7 °C over the last century and says warmer winters may bring more rain and less snow. On the summit the gridded record shows little change so far: summer highs about 0.1 °C warmer and January lows about 0.5 °C warmer in 1996–2025 than in 1991–2020.",
+   "outlook2100": "EPA expects average precipitation and the frequency of heavy downpours to keep rising over the next century, with the increase falling mainly in winter and spring. In the editor’s reading the summit’s wind and fog depend on terrain and storm tracks and will persist, while the snow season is the likeliest to shorten.",
    "keyShifts": [
     {
-     "variable": "Treeline elevation",
-     "direction": "up"
+     "variable": "Heavy precipitation",
+     "direction": "up",
+     "note": "EPA: Northeast precipitation from extremely heavy storms rose 70% from 1958, and heavy downpours are likely to keep increasing."
     },
     {
-     "variable": "Fog frequency",
-     "direction": "mixed"
+     "variable": "Share of winter precipitation falling as snow",
+     "direction": "down",
+     "note": "EPA: warmer winters may bring more rain and less snow to New Hampshire, which would shorten the snow-covered season."
     },
     {
-     "variable": "Winter extremes",
-     "direction": "up"
+     "variable": "Winter temperatures",
+     "direction": "up",
+     "note": "New Hampshire warmed by about 1.1–1.7 °C in a century (EPA); summit January lows are about 0.5 °C warmer in the gridded record."
     }
    ],
-   "resilienceNote": "The summit is weather's own laboratory; ecological change is real and measurable."
-  }
+   "resilienceNote": "In the editor’s reading the hazard to the summit’s life is fragility more than heat: Robbins’ cinquefoil, which grows wild only above the treeline in the White Mountains, recovered from about 3,700 to more than 14,000 plants only after trails were rerouted around it."
+  },
+  "deepSections": [
+   {
+    "id": "wind-over-the-ridge",
+    "title": "Why the wind is so strong on the summit",
+    "paragraphs": [
+     "The explanation starts with geography. The Presidential Range runs north to south across the prevailing westerlies, and Mount Washington, its highest point, is the most topographically prominent mountain east of the Mississippi. Several storm tracks converge here, from the Atlantic to the south, the Gulf region and the Pacific Northwest, and in winter lows tend to form along the coast because of the temperature contrast between the land and the Atlantic. Together these bring hurricane-force gusts on about 110 days a year.",
+     "On 12 April 1934 the observatory’s staff recorded a gust of 372 km/h. It stood as the world’s highest measured surface wind until 10 April 1996, when an automatic anemometer on Barrow Island, off Western Australia, recorded a three-second gust of 408 km/h during Cyclone Olivia; the World Meteorological Organization confirmed that reading only on 26 January 2010. The National Weather Service still describes the 1934 gust as the fastest surface wind observed in the Western and Northern Hemispheres and at a staffed station.",
+     "Building on the summit means building for that. The main summit building was designed to withstand winds of 480 km/h, and other structures are chained to the mountain. Wind and ice make unmanned equipment hard to use here; the observatory has been staffed since 1932, and its temperature and humidity readings have been collected with a sling psychrometer, a simple device with two mercury thermometers."
+    ]
+   },
+   {
+    "id": "record-kept-by-hand",
+    "title": "A weather record kept on the summit since 1870",
+    "paragraphs": [
+     "Regular observations began with the U.S. Signal Service, a forerunner of the Weather Bureau, which kept records on the summit from 1870 to 1892; Wikipedia calls it the first station of its kind in the world. The present Mount Washington Observatory, a private non-profit, has kept the record since 1932, and the National Weather Service office in Gray, Maine, broadcasts NOAA Weather Radio from the summit.",
+     "NOAA’s 1991–2020 normals for the summit station, at an elevation of 1,910 m, give a January mean of −14.6 °C and a July mean of 9.9 °C, about 2,317 mm of precipitation a year, measurable precipitation on about 216 days, and about 716 cm of snow. Highs stay at or below freezing on about 159 days a year. Extremes run from −45.6 °C in January 1885 to 22.2 °C in August 1975 and June 2003.",
+     "This atlas’s generated record comes from a 1 km Daymet cell whose ground lies 154 m below the summit, so it runs a little warm: its July afternoons average about 14 °C against the station’s 12.9 °C, though the two agree within 1.5 °C month by month. The station is the better guide to the summit itself. The grid also shows snow on the ground on about 346 days a year, which is snow lying, not snowfall."
+    ]
+   },
+   {
+    "id": "exposure-and-avalanches",
+    "title": "Exposure, avalanches and the hiker’s mistake",
+    "paragraphs": [
+     "Records of deaths in the Presidential Range begin in 1849, and the list now counts 178 known fatalities and missing persons, most from exposure or falls. Many happen in spring, autumn and winter, often when the weather in the valleys is a little milder than usual. The foreword to the 2009 edition of Nicholas Howe’s Not Without Peril attributes many of them to poor planning and to not understanding the difference in weather between Boston and the mountains.",
+     "The terrain on most routes is not technical; the hazard is exposure above the treeline, where there is little shelter. On 3–4 February 2023 a temperature of −43.9 °C with gusts above 160 km/h produced a wind chill of −77.8 °C, a United States record. In January 2004 the summit wind chill stayed below −45.6 °C for 71 hours straight.",
+     "Snow brings its own danger. The wind scours snow off the summit highlands and drops it into Tuckerman and Huntington ravines. Avalanche danger in Tuckerman peaks from late December to early March, avalanches have killed at least 10 people there since the 1960s, and each spring the Forest Service closes the trail between Lunch Rocks and the Alpine Garden Trail because of icy waterfalls, falling ice and steep snow."
+    ]
+   },
+   {
+    "id": "arctic-plants",
+    "title": "Arctic plants on a New England summit",
+    "paragraphs": [
+     "Above the treeline the mountain carries about 26 ha of tundra on its peak, which Wikipedia describes as the most of any mountain east of Colorado. East of the summit the Alpine Garden, a plateau at an elevation of about 1,600 m, is known for plants found only in White Mountain alpine meadows or as outliers of populations far to the north in the Arctic.",
+     "Another White Mountains rarity is Robbins’ cinquefoil, a nearly stemless yellow-flowered plant two to four centimetres across that grows only above the treeline in these mountains, on exposed fellfields shaped by wind, cold and frost heaving. Collectors took more than 850 specimens in the 19th century, and in the 1970s hikers on the Crawford Path picked and trampled it; listed as endangered in 1980 with about 3,700 plants, it passed 14,000 after trails were rerouted, and it was delisted in August 2002."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "The summit stands in the Presidential Range where three storm tracks converge, at an altitude that reaches into the free troposphere, on a ridge that nozzles wind like a venturi. No other peak in the northeastern United States combines that traffic of lows, that height, and that terrain focusing. The result is alpine tundra, rime, and hurricane-force winds at a latitude that grows hardwoods only a few vertical kilometers below. Elevation lapse rate starts the cold; geometry and jet-stream exposure do the rest. It is a maritime-arctic mountain climate stranded in New England.",
-  "feel": "Mount Washington feels like a piece of the Arctic dropped onto New England. Its summit sits where three storm tracks converge and the jet stream often roars overhead, and with no higher ground anywhere nearby to block the wind, it gets the full force of every storm that passes. Fog hides the top most days, rime ice grows like feathers on every surface, and the weather can change from pleasant to deadly within an hour — even in July.",
+  "why": "Mount Washington is the high point of a north–south ridge that stands across the westerlies, and several storm tracks converge over it. In the editor’s reading, wind striking the range is forced up and over the crest, and the summit, the most prominent peak east of the Mississippi, takes the full force: gusts reach hurricane force on about 110 days a year. The same lift helps wring out about 2,300 mm of precipitation a year, and height keeps the summit station’s July mean near 10 °C, too cold for trees. The result is fog, rime and tundra on a mountain whose base has a humid continental climate.",
+  "feel": "Cold, wet and windy. At an elevation of 1,917 m the summit stands above the treeline and in cloud most of the time; winter afternoons average about −8 °C and nights about −17 °C, and summer afternoons reach only about 13 °C.",
   "seasons": {
-   "winter": "Arctic and violent — afternoons near −8°C, nights near −17°C, and winds that reach hurricane force on many winter days, pushing windchills far below −40°C. Rime ice coats the summit buildings in thick feathers that grow into the wind. Fog and blowing snow make visibility near zero for days at a time, and the observatory staff work in shifts, venturing outside only roped up.",
-   "spring": "Winter in disguise — afternoons climbing from about −5°C in March to near 7°C by late May, storms still dropping heavy snow, and fog clinging to the summit. On the mountain's flanks, Tuckerman Ravine fills with deep snow that draws daring skiers to its steep headwall into June.",
-   "summer": "Cool, foggy and changeable — afternoons near 13°C, nights around 6°C, and fog covering the summit on most days. Thunderstorms and cold fronts can bring hail, sleet and dangerous winds without warning. On clear days the view stretches to the Atlantic and into Canada, and hikers, cog railway riders and drivers crowd the summit.",
-   "autumn": "Fast and harsh — the first snow can fall in September, and by October the summit is back in winter, with afternoons near freezing and ice already forming. Below, the valleys blaze with autumn colour while the summit wears a white cap. Storms grow more frequent and the Auto Road closes for the season by late October."
+   "winter": "Afternoons near −8 °C and nights near −17 °C in the gridded record, and hurricane-force gusts on many days. The station’s 1991–2020 normals give about 336 cm of snow from December to February, much of it blown off the summit into the ravines.",
+   "spring": "Winter lingers above the treeline. Afternoons climb from about −5 °C in March to about 7 °C in May, and from early April into July skiers climb into Tuckerman Ravine, about 1 km south-southeast of the summit, where wind-drifted snow piles up.",
+   "summer": "Afternoons near 13 °C and nights near 7 °C, usually in fog. About 3 cm of snow falls in an average June, and the record high is only 22.2 °C. This is the season when the road, the railway and the summit building are open to visitors.",
+   "autumn": "Winter returns fast. Afternoons fall from about 11 °C in September to about −1 °C in November, October is the wettest month in both the gridded and the station records, and from November the cog trains stop below the summit."
   },
-  "travelerFit": "Visitors come to ride the Cog Railway or drive the Auto Road to the summit, hike the Presidential Range, visit the Mount Washington Observatory's weather museum and see for themselves the place once famed for the fastest surface wind ever recorded.",
-  "residentFit": "Nobody lives on the summit except the observers of the Mount Washington Observatory, who work week-long shifts in one of the harshest weather stations on earth; the valley towns below suit hikers, skiers and mountain guides.",
+  "travelerFit": "Visitors reach the top by the Auto Road on the east side, by the Cog Railway on the west side, or on foot by the Tuckerman Ravine Trail and the Appalachian Trail, which crosses the summit. Check the operators for this year’s dates.",
+  "residentFit": "Nobody lives on the summit year-round except the observatory’s staff, who keep the weather record. The nearest towns are Gorham, about 16 km north-northeast, and Jackson, about 16 km southeast, in the valleys below.",
   "history": [
-   "On the afternoon of 12 April 1934, three men in a small wooden building on the summit of Mount Washington watched their wind instruments with growing disbelief. A storm had been strengthening all day, and the gusts kept climbing. Wendell Stephenson, Alex McKenzie and Salvatore Pagliuca took readings again and again, iced over their instruments, chipped them clear, and checked the calibration. At 1:21 pm a gust hit 372 km/h — the fastest wind speed ever recorded on the surface of the earth. It held the world record for more than sixty years, until a cyclone off Australia beat it in 1996, and it is still the highest wind ever measured by people watching the instrument.",
-   "The Abenaki called the mountain Agiocochook and considered it the home of the Great Spirit, and they were in no hurry to climb it. In 1642 a colonist named Darby Field made the first recorded ascent, with a few Abenaki guides who stopped short of the top. The mountain was named for George Washington in 1784, five years before he became president. In the nineteenth century tourists began to come in large numbers: a stone hotel, the Tip-Top House, opened on the summit in 1853, a road for horse-drawn carriages was completed in 1861, and in 1869 the Mount Washington Cog Railway, the first mountain-climbing rack railway in the world, began carrying passengers to the top. Its inventor, Sylvester Marsh, had been told by the state legislature that he might as well build a railway to the moon.",
-   "Scientists spent the winter of 1870–71 on the summit to see if a person could survive there, and in 1932 the Mount Washington Observatory was founded to staff the summit year-round. More than 160 people have died on the mountain, many of them hikers caught by sudden storms. At the mountain's foot, in the grand Mount Washington Hotel in Bretton Woods, delegates from 44 nations met in July 1944 to design the postwar financial system, creating the International Monetary Fund and the World Bank. Today the summit is a state park with a modern weather station, and the observatory's crew, along with its resident cat, still record some of the world's worst weather."
+   "Before colonists arrived, Abenaki people knew the mountain as Kôttak-Wajo, the hidden mountain, or Agiocochook, the place of the Great Spirit; they held mountaintops to be the dwelling place of the gods and did not climb them. Giovanni da Verrazzano mentioned the mountains from the Atlantic in 1524. In 1642 Darby Field made the first recorded ascent, reportedly guided by local Native Americans, to show the sachem Passaconaway that colonists bargaining for land were not subject to the gods believed to live on the summit.",
+   "A 1784 expedition led by Manasseh Cutler may have named the peak for George Washington; the earliest map with the name dates from 1796. The Crawford Path reached the summit in 1819, and tourism followed: the Summit House opened in 1852 and the Tip-Top House in 1853, the carriage road in 1861 and the Cog Railway in 1869. The Summit House burned in 1908, and the Tip-Top House alone survived the fire. The state bought most of the summit from Dartmouth College in 1964 for a park, and the last 3 ha in 2008.",
+   "Science came with the tourists. The U.S. Signal Service kept weather records on the summit from 1870 to 1892, and in 1932 the Mount Washington Observatory began keeping a year-round record, which in April 1934 caught a gust of 372 km/h. Today the observatory shares the state park’s Sherman Adams building, which is closed to the public in winter, and its staff are the only people who live on the summit year-round."
   ],
-  "deepTitle": "Worst weather",
+  "deepTitle": "Road, rail and radio",
   "deep": [
-   "The first recorded death on the mountain came in 1849, when an English traveller named Frederick Strickland lost his way in a storm. In 1855 a young woman named Lizzie Bourne died of exposure just a few hundred metres from the summit hotel while climbing with her uncle and cousin; a memorial marks the spot. The mountain's weather can turn from calm and sunny to freezing, foggy and windy in minutes, and its many deaths have made it one of the most dangerous small mountains in the world.",
-   "The Cog Railway was a marvel of engineering when it opened. Its little locomotives, tilted so that their boilers stay level on the steep slope, push carriages up a toothed track with grades of more than 37 per cent on the steepest trestle, known as Jacob's Ladder. The railway still runs every summer, now with biodiesel locomotives as well as steam.",
-   "The 1944 Bretton Woods conference brought together economists and diplomats, including John Maynard Keynes, to plan how the world's money would work after the Second World War. They agreed to tie currencies to the US dollar and the dollar to gold, a system that lasted until 1971. The hotel, built in 1902, still stands at the foot of the mountain, its red roof bright against the green forests.",
-   "The observatory's summit crew lives in a building designed to withstand winds well beyond the 1934 record. Its resident cats have become minor celebrities — the most famous, Marty, lived there from 2008 to 2020. Researchers study icing, clouds and climate, and the mountain's long weather records are among the most valuable anywhere for understanding how the climate of the northeastern mountains is changing."
+   "Sylvester Marsh, who conceived the cog railway while climbing the mountain in 1852, won his charter in 1858; one legislator remarked that Marsh should be given a charter not merely up Mount Washington but to the moon. Paying passengers rode the unfinished line from August 1868 and trains reached the summit in July 1869. Its first engine, Old Peppersass, wrecked on a commemorative run in 1929, and in 1967 a derailment at the Skyline switch killed eight passengers. Locomotives burning a biodiesel blend, built in the railway’s own shops, have run since 2008.",
+   "The carriage road up the east side opened in 1861, eight years before the railway, and its long climb became a racecourse: the Mount Washington Hillclimb Auto Race has been run on and off since 1904, and every June hundreds of runners race up the road on foot. Tuckerman Ravine became an important site for extreme skiing in New England after two Dartmouth students first skied its headwall on 11 April 1931.",
+   "Height made the summit a transmitter site. In 1937 the Yankee Network moved an experimental station to the mountain, and with Edwin Armstrong’s help it became an FM broadcaster, on a regular schedule from December 1940. Television followed in 1954, when WMTW built a transmitter here; in its first decades the station served as the ABC affiliate for four markets in two countries, and it moved its transmitter off the mountain in 2002. A generator-room fire in February 2003 cut all power to the summit, and grid power arrived for the first time in 2009.",
+   "About 11 km west of the summit, the Mount Washington Hotel opened at Bretton Woods on 28 July 1902, built by Joseph Stickney with some 250 Italian artisans. In 1944 it hosted the Bretton Woods Conference, which established the International Monetary Fund and the World Bank. It still operates, as the Omni Mount Washington Resort, at the northern end of Crawford Notch."
   ]
  },
  "hero": {
   "file": "White Mountains 12 30 09 81.jpg",
-  "alt": "Presidential Range and Mount Washington in the White Mountains"
+  "alt": "Snow-capped Mount Washington seen from Intervale, New Hampshire, in December 2009"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Summit elevation 1,917 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "Elevation 6,288.3 ft (1,916.7 m) NAVD 88",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Summit at 44.2706, −71.3033",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "wgCoordinates lat 44.2705, lon −71.30325 (page coordinates for the summit)",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Summit in Sargent’s Purchase, Coös County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "The mountain is in several unincorporated townships, with the summit in the township of Sargent's Purchase",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Highest peak in the northeastern United States",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "It is the highest peak in the Northeastern United States at 6,288.2 ft (1,916.6 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Rises more than 1,200 m above the floor of Pinkham Notch",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pinkham_Notch",
+    "quote": "Mount Washington rises more than 4,000 feet (1,200 m) above the floor of the notch.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Plants held to a few centimetres as low as about 1,300 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "elevations as low as 4,400 feet (1,300 m) being too hostile to support any plant life more than a few inches (centimeters) in height",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Summit station ET (July mean 9.9 °C, 1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "The summit station of Mount Washington has an alpine climate or tundra climate (Köppen ETH)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Hurricane-force gusts on about 110 days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "hurricane-force wind gusts are observed from the summit of the mountain on average of 110 days per year",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "1934 gust of 372 km/h on 12 April 1934; world record until 1996",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington_Observatory",
+    "quote": "the observatory staff recorded a wind gust of 231 mph that at the time was the highest recorded wind speed in the world, a record that was held until 1996",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "408 km/h gust on Barrow Island, Cyclone Olivia, 10 April 1996",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cyclone_Olivia",
+    "quote": "At 10:55 UTC on 10 April 1996 along the offshore Barrow Island, an automatic privately operated anemometer recorded a three-second wind gust of 408 km/h",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "WMO announced the Barrow Island record on 26 January 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cyclone_Olivia",
+    "quote": "On 26 January 2010, nearly 14 years later, the World Meteorological Organization announced that the wind gust was the highest recorded worldwide.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "NWS: fastest surface wind observed in Western and Northern Hemispheres and at a staffed station",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/chs/todayinwxhistory",
+    "quote": "making it the fastest surface wind ever observed in the Western and Northern Hemispheres and the fastest wind ever observed at a manned surface station",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summit in fog about 60% of the time",
+    "verdict": "supported",
+    "sourceUrl": "https://mountwashington.org/?p=3607",
+    "quote": "when comparing hours of fog to hours of clear weather, we're in the fog about 60 percent of the time",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Station normals: January high −9.5 °C, July high 12.9 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014755.csv",
+    "quote": "MLY-TMAX-NORMAL January 14.9 °F, July 55.3 °F (USW00014755, 1991–2020)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Station normals: precipitation 2,317 mm, snowfall 716 cm a year (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014755.csv",
+    "quote": "ANN-PRCP-NORMAL 91.23 in; ANN-SNOW-NORMAL 281.8 in (USW00014755, 1991–2020)",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Monthly snowfall series equals MLY-SNOW-NORMAL × 2.54",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014755.csv",
+    "quote": "MLY-SNOW-NORMAL Jan 41.4, Feb 43.3, Mar 46.2, Apr 33.1, May 12.9, Jun 1.3 ... Dec 47.7 in",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "About 336 cm of snow Dec–Feb (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014755.csv",
+    "quote": "DJF-SNOW-NORMAL 132.4 in (USW00014755)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Frost on about 233 nights, highs at or below freezing on about 159 days, precipitation on about 216 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014755.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 233.2; ANN-TMAX-AVGNDS-LSTH032 158.5; ANN-PRCP-AVGNDS-GE001HI 216.3",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "January mean −14.6 °C, July mean 9.9 °C, station at 1,910 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014755.csv",
+    "quote": "ELEVATION 1910.2; MLY-TAVG-NORMAL January 5.8 °F, July 49.9 °F",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Gridded winter highs −7.8 °C, lows −17.2 °C; summer highs 13.3 °C, lows 6.5 °C; March −5.0, May 7.3, Sep 10.9, Nov −1.4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal winter meanHighC −7.8 meanLowC −17.2; summer meanHighC 13.3 meanLowC 6.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "growability.orchard",
+    "claim": "About 147 growing degree-days, longest dry spell 12 days, snow on the ground about 346 days, zero days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 147, longestDrySpellDays 12, snowpackDays 345.9, daysAbove35C 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Grid: summer highs about 0.1 °C and January lows about 0.5 °C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020 jjaHighDeltaC 0.1, janLowDeltaC 0.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "October is the wettest month in both records",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014755.csv",
+    "quote": "MLY-PRCP-NORMAL October 9.99 in, the highest month; Daymet October 233.5 mm, also highest",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Record high 22.2 °C on 26 June 2003 and 2 August 1975",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "The official record high temperature at the summit is 72 °F (22.2 °C) on June 26, 2003, and August 2, 1975",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record low −45.6 °C on 22 January 1885",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "Mount Washington's official record low of −50 °F (−45.6 °C) was recorded on January 22, 1885.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "US record wind chill −77.8 °C on 3–4 February 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "a temperature of −47 °F (−43.9 °C) combined to produce a new US record low windchill temperature of −108 °F (−77.8 °C)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Wind chill below −45.6 °C for 71 hours in January 2004",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "During a 71-hour period from approximately 3 p.m. on January 13 to 2 p.m. on January 16, 2004, the wind chill on the summit never went above −50 °F",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Record 281 mm in 24 hours in October 1996",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "in October 1996, a record 11.07 in (281.2 mm) of precipitation fell during a single 24-hour period",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Generator-room fire 9 February 2003 destroyed the transmitter building and cut power",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "on February 9, 2003, a major fire broke out in the generator room of the transmitter building ... disrupting all power to the summit",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Grid power to the summit first in 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "power cables were installed in 2009, delivering grid power to the summit for the first time",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "W1XER moved 1937; regular FM schedule from 19 December 1940; WMTW 1954; transmitter moved 2002",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "W1XER did not start broadcast programming on a regular schedule until December 19, 1940",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Storm-track convergence and north–south barrier to westerlies; coastal lows in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "convergence of several storm tracks, mainly from the Atlantic to the south, the Gulf region and the Pacific Northwest",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Most topographically prominent mountain east of the Mississippi",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "the most topographically prominent mountain east of the Mississippi River",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Summit building designed for 480 km/h winds; structures chained",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "The primary summit building was designed to withstand 300 mph (480 km/h) winds; other structures are chained to the mountain.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Signal Service records 1870–1892; first station of its kind",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "conducted by the U.S. Signal Service, a precursor of the National Weather Service, from 1870 to 1892. The Mount Washington station was the first of its kind in the world",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Observatory is a private non-profit; records since 1932",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington_Observatory",
+    "quote": "The Mount Washington Observatory (MWObs) is a private, non-profit scientific and educational institution",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "NWS Gray, Maine, runs NOAA Weather Radio KZZ41 from the summit",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "The National Weather Service (NWS) forecast office in Gray, Maine, operates NOAA Weather Radio station KZZ41 on 162.5 MHz from the summit",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "About 26 ha of tundra, most east of Colorado",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "Mount Washington itself contains around 65 acres of tundra on its peak, the most of any mountain east of Colorado.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Alpine Garden plateau at about 1,600 m with endemic and Arctic-outlier plants",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "a plateau known as the Alpine Gardens extends south from Chandler Ridge at about 5,200 feet (1,600 m) elevation",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Bedrock Devonian banded schist and quartzite",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "Mount Washington is underlain by Devonian-era banded schist and quartzite.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Robbins’ cinquefoil 2–4 cm, only above treeline in White Mountains; 3,700 plants in 1980, over 14,000 at delisting August 2002",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Potentilla_robbinsiana",
+    "quote": "known population was a 3,700 plants ... had brought this to over 14,000 plants when it was delisted in August 2002",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Fellfield habitat; frost heaving a requirement",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Potentilla_robbinsiana",
+    "quote": "The primary habitat is an exposed and barren fellfield habitat with high winds and low temperatures. While frost heaving is considered a requirement",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "2023 USDA map shows the Presidential Range summit area in zone 3b, the coldest NH legend class",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NH150_HS.png",
+    "quote": "Legend: 3b, −35 to −30 °F (−37.2 to −34.4 °C), coldest class; magenta 3b patch over the Presidential Range",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Avalanches have killed at least 10 people in Tuckerman Ravine since the 1960s; danger peaks late Dec–early Mar",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tuckerman_Ravine",
+    "quote": "the avalanche danger, peaking from late December to early March ... Avalanches have killed at least 10 people in the ravine since the 1960s.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Forest Service closes Lunch Rocks–Alpine Garden Trail section each spring",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r09/whitemountain/recreation/trails/tuckerman-ravine-trail",
+    "quote": "each spring the section of the trail from Lunch Rocks to the Alpine Garden Trail is closed.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Treat the trail as a mountaineering ascent from late fall to early summer",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r09/whitemountain/recreation/trails/tuckerman-ravine-trail",
+    "quote": "From late fall through late spring or even early summer, think of it more as a mountaineering ascent than a hike.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Tuckerman Ravine Trail 6.6 km, about 1,300 m of climbing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "the 4.1-mile (6.6 km) Tuckerman Ravine Trail. It starts at the Pinkham Notch camp area and gains 4,280 feet (1,300 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Spring skiers from early April into July; wind drops snow into the ravines",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tuckerman_Ravine",
+    "quote": "spring skiers who ascend it on foot and ski down the steep slope from early April into July",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Auto Road opened 1861, 12.2 km, rises 1,408 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "a 7.6-mile (12.2 km) private toll road on the east side of the mountain, rising 4,618 feet (1,408 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Cog Railway about 5 km, max grade 37%, western slope; to Waumbek Station November–early May",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington_Cog_Railway",
+    "quote": "with an average grade of over 25% and a maximum grade of 37%. The railway is approximately 3 miles (5 km) long",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals",
+    "claim": "Cog winter destination Waumbek Station, November–early May",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington_Cog_Railway",
+    "quote": "From November through early May, the Mt. Washington Cog Railway does not run to the summit. Instead, the winter destination is Waumbek Station.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Marsh idea 1852, charter 1858, paying passengers August 1868, summit July 1869",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington_Cog_Railway",
+    "quote": "the first paying customers started riding on August 14, 1868, and the construction reached the summit in July 1869",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "1967 Skyline switch derailment killed eight; Peppersass wreck 1929; diesel from 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington_Cog_Railway",
+    "quote": "On September 17, 1967, eight passengers were killed and 72 injured when locomotive no. 3 derailed at the Skyline switch",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Tip-Top House 1853, alone survived 1908 fire, now state historic site",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "The Tip-Top House alone survived the fire; today it is a state historic site, recently renovated for exhibits.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Dartmouth sold 59 acres in 1964 and the final 8 acres (about 3 ha) in 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington_State_Park",
+    "quote": "Dartmouth sold 59 acres to the State of New Hampshire in 1964 for use as a park and then sold the final 8 acres in 2008",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "State park 24.4 ha; Sherman Adams building houses observatory; observatory museum in summer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington_State_Park",
+    "quote": "Mount Washington State Park is a 60.3-acre (24.4 ha) parcel ... Summer seasonal amenities include ... the Mount Washington Observatory and its museum.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals",
+    "claim": "Sherman Adams building closed to the public in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "The Sherman Adams summit building, which houses the observatory, is closed to the public during the winter",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Abenaki names, Verrazzano 1524, Darby Field 1642 and Passaconaway",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "In 1642, Darby Field claimed to have made the first ascent ... to demonstrate to the Abenaki chief Passaconaway",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Field supposedly guided by local Native Americans",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington_State_Park",
+    "quote": "In 1642, Darby Field was the first to climb to the summit of Mount Washington. He supposedly had guidance by local Native Americans.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Cutler 1784, map 1796, Crawford Path 1819, Summit House 1852",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "Manasseh Cutler, the leader of a 1784 geological survey expedition, may have first named the mountain after George Washington.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Hillclimb since 1904; June road race; headwall first skied 11 April 1931 by Dartmouth students",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tuckerman_Ravine",
+    "quote": "The headwall was first run by two Dartmouth students, John Carleton and Charles Proctor, on April 11, 1931",
+    "via": "page"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "178 known fatalities and missing persons since 1849; most from exposure or falls",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_people_who_died_on_the_Presidential_Range",
+    "quote": "The following table lists 178 known fatalities and missing persons within the Presidential Range. Many fatalities occur during spring, autumn and winter",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Pinkham Notch Dfb; record high 34 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pinkham_Notch",
+    "quote": "Pinkham Notch has a humid continental climate, abbreviated “Dfb” ... The hottest temperature recorded in Pinkham Notch was 93 °F (34 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Gorham 2,698 (2020); railroad 1851; Glen House; carriage road 1861",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gorham,_New_Hampshire",
+    "quote": "The population was 2,698 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Jackson 1,028 (2020); painters from 1847; Jackson X-C 100 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jackson,_New_Hampshire",
+    "quote": "In 1847, artists of the White Mountain School began arriving in Jackson to paint the scenic beauty of the White Mountains.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Carroll 820 (2020); villages Bretton Woods and Twin Mountain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Carroll,_New_Hampshire",
+    "quote": "Villages Bretton Woods Twin Mountain ... Population (2020) 820",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Hotel opened 28 July 1902; Stickney; 250 Italian artisans; 1944 conference founded IMF and World Bank",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington_Hotel",
+    "quote": "Stickney brought in 250 Italian artisans to build it ... the Y-shaped hotel, which opened on July 28, 1902.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Distances and bearings: Gorham 16 km NNE, Jackson 16 km SE, hotel 11 km W, Pinkham Notch 4 km ESE, Tuckerman 1 km SSE, Stowe 112 km WNW",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "quote": "Computed from page coordinates: Gorham 15.9 km at 30°, Jackson 16.0 km at 142°, hotel 11.0 km at 262°",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "NH warmed 2–3 °F in a century; heavy-storm precipitation up 70% since 1958; more rain, less snow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nh.pdf",
+    "quote": "Most of the state has warmed two to three degrees (F) in the last century.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "EPA forecast alert for central, south and western NH on 6 June 2023 from Quebec and northern Ontario fires",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/newsreleases/canadian-wildfires-prompt-poor-air-quality-alert-connecticut-massachusetts-new",
+    "quote": "due to wildfires in Quebec and Northern Ontario ... New Hampshire (central, south and western parts of the state)",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file shows Mount Washington from Intervale, NH, 30 December 2009, CC BY-SA 2.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Mountains_12_30_09_81.jpg",
+    "quote": "Mount Washington from Intervale, NH ... 30 December 2009 ... Creative Commons Attribution-Share Alike 2.0 Generic license",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.municipality",
+    "was": "Mt. Washington Summit",
+    "now": "Sargent’s Purchase (unincorporated township), Coös County",
+    "why": "Wikipedia’s Mount Washington article places the summit in the unincorporated township of Sargent’s Purchase, Coös County; “Mt. Washington Summit” is not a municipality."
+   },
+   {
+    "field": "place.growability.growsWell[1]",
+    "was": "Robbins’ cinquefoil, which grows only above the treeline in the White Mountains",
+    "now": "Robbins’ cinquefoil, found only above the treeline in the White Mountains, including near the Crawford Path on this mountain",
+    "why": "The source places the plant above the treeline in the White Mountains and along the Crawford Path, not on the summit itself."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "frost heaving shapes the exposed fellfields where Robbins’ cinquefoil grows.",
+    "now": "Robbins’ cinquefoil, a White Mountains alpine plant, needs exposed fellfields where frost heaves the ground.",
+    "why": "The draft implied the plant grows on the summit; the source says only that its habitat is exposed fellfield where frost heaving is a requirement."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Smoke from fires in Quebec and Ontario brought an EPA poor air quality alert for central, southern and western New Hampshire on 6 June 2023.",
+    "now": "Smoke from fires in Quebec and northern Ontario led EPA to forecast unhealthy air for sensitive groups in central, southern and western New Hampshire on 6 June 2023.",
+    "why": "The EPA release (4 June 2023) is a forecast alert for 6 June and names northern Ontario."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "at the foot of the mountain’s eastern wall",
+    "now": "at the foot of the mountain’s eastern slopes",
+    "why": "Wikipedia: Mount Washington forms the western wall of Pinkham Notch; the notch is not the mountain’s eastern wall."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "About 16 km southeast; a resort town since White Mountain School painters began arriving in 1847, with the Jackson X-C trail network of about 100 km.",
+    "now": "About 16 km southeast; a resort area where White Mountain School painters began arriving in 1847, known for the Jackson X-C network of about 100 km of cross-country trails.",
+    "why": "Wikipedia dates the painters’ arrival to 1847 but the resort hotels later (from 1858); the draft merged the two."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Most visitors come now, when the road, the railway and the summit building are open.",
+    "now": "This is the season when the road, the railway and the summit building are open to visitors.",
+    "why": "No source gives the share of visitors by season; the state park page gives summer amenities."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "Most visitors come now, when the road, the railway and the summit building are open.",
+    "now": "This is the season when the road, the railway and the summit building are open to visitors.",
+    "why": "No source gives the share of visitors by season; the state park page gives summer amenities."
+   },
+   {
+    "field": "experience.texture",
+    "was": "many in spring, autumn and winter when the valleys below are mild.",
+    "now": "many in spring, autumn and winter, often when the valleys below are a little milder than usual.",
+    "why": "The list says deaths cluster when lower-elevation weather is slightly above average for the season, not simply when the valleys are mild."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "and expects warmer winters to bring more rain and less snow.",
+    "now": "and says warmer winters may bring more rain and less snow.",
+    "why": "EPA writes “may bring”, not an expectation."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "EPA expects Northeast precipitation and heavy downpours to keep rising through the century, with most of the increase in winter and spring.",
+    "now": "EPA expects average precipitation and the frequency of heavy downpours to keep rising over the next century, with the increase falling mainly in winter and spring.",
+    "why": "Matched to EPA’s wording (annual precipitation and downpour frequency; winter and spring increases, little change in summer and fall)."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "Robbins’ cinquefoil, which grows only here in the White Mountains, recovered",
+    "now": "Robbins’ cinquefoil, which grows wild only above the treeline in the White Mountains, recovered",
+    "why": "The plant is endemic to the White Mountains, not to this summit."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "Wind and ice make unstaffed instruments hard to keep working here, which is one reason the summit has had a staffed observatory since 1932 and why its temperature readings are still taken with a hand-swung sling psychrometer.",
+    "now": "Wind and ice make unmanned equipment hard to use here; the observatory has been staffed since 1932, and its temperature and humidity readings have been collected with a sling psychrometer, a simple device with two mercury thermometers.",
+    "why": "The source does not link the staffing to the instrument problem or say the psychrometer is “still” used; the causal claim was the writer’s."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "The 2009 edition of Nicholas Howe’s Not Without Peril blames many of them on poor planning and on not grasping how different the mountains are from Boston.",
+    "now": "The foreword to the 2009 edition of Nicholas Howe’s Not Without Peril attributes many of them to poor planning and to not understanding the difference in weather between Boston and the mountains.",
+    "why": "Wikipedia attributes the statement to the book’s 2009 foreword."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "The rarest of them is Robbins’ cinquefoil, a nearly stemless yellow-flowered plant two to four centimetres across that grows only above the treeline in the White Mountains, on exposed fellfields shaped by wind, cold and frost heaving. Collectors and hikers on the Crawford Path once trampled and picked it;",
+    "now": "Another White Mountains rarity is Robbins’ cinquefoil, a nearly stemless yellow-flowered plant two to four centimetres across that grows only above the treeline in these mountains, on exposed fellfields shaped by wind, cold and frost heaving. Collectors took more than 850 specimens in the 19th century, and in the 1970s hikers on the Crawford Path picked and trampled it;",
+    "why": "“The rarest of them” placed the plant among the Alpine Garden flora and ranked it without a source; Wikipedia separates the collectors (850 specimens) from the 1970s Crawford Path hikers."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "reportedly with Native guides, partly to show the sachem Passaconaway that colonists bargaining for land did not fear the summit’s gods.",
+    "now": "reportedly guided by local Native Americans, to show the sachem Passaconaway that colonists bargaining for land were not subject to the gods believed to live on the summit.",
+    "why": "Wikipedia: Field climbed to show that the Europeans “were not subject to the gods believed to inhabit the summit”, a primarily political move."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "A 1908 fire destroyed every summit building except the Tip-Top House.",
+    "now": "The Summit House burned in 1908, and the Tip-Top House alone survived the fire.",
+    "why": "Matched to Wikipedia’s wording; it does not list every building on the summit."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "one legislator remarked that he might as well be chartered to the moon.",
+    "now": "one legislator remarked that Marsh should be given a charter not merely up Mount Washington but to the moon.",
+    "why": "Matched to the source’s account of the remark."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "The carriage road from the Glen House opened in 1861",
+    "now": "The carriage road up the east side opened in 1861",
+    "why": "No page read says the road began at the Glen House; the Auto Road page puts its foot on Route 16 north of Pinkham Notch."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "Television followed in 1954, when WMTW built a transmitter here that served four markets in two countries until 2002.",
+    "now": "Television followed in 1954, when WMTW built a transmitter here; in its first decades the station served as the ABC affiliate for four markets in two countries, and it moved its transmitter off the mountain in 2002.",
+    "why": "Wikipedia gives the four-market coverage for the station’s first decades only, and 2002 as the year the transmitter moved."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "In July 1944 it hosted the Bretton Woods Conference",
+    "now": "In 1944 it hosted the Bretton Woods Conference",
+    "why": "The hotel page read gives the year, not the month."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "The hotel still operates, at the northern end of Crawford Notch.",
+    "now": "It still operates, as the Omni Mount Washington Resort, at the northern end of Crawford Notch.",
+    "why": "Named as it is today on its Wikipedia page."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "hazard levels and the reading of the mechanism are editorial.",
+    "now": "hazard levels and the reading of the mechanism are editorial. Köppen ET rests on the station’s July mean of 9.9 °C; the grid cell’s warmest month averages about 11 °C, which on its own would class as subarctic (Dfc). Zone 3b is read from the 2023 USDA state map, not a point lookup.",
+    "why": "Added the basis of the Köppen class and hardiness zone, which the datasheet alone does not support."
+   }
+  ],
+  "removed": []
  }
 }

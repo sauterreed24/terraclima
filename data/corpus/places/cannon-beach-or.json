@@ -1,6 +1,6 @@
 {
  "id": "cannon-beach-or",
- "group": "usa-12",
+ "group": "usa-24",
  "place": {
   "id": "cannon-beach-or",
   "tier": "C",
@@ -10,23 +10,23 @@
   "name": "Cannon Beach",
   "lat": 45.8917,
   "lon": -123.9615,
-  "elevationM": 10,
-  "reliefContext": "Pacific coast immediately west of the Coast Range; Haystack Rock emblematic of the exposed shoreline.",
-  "biome": "Temperate coastal Sitka spruce rainforest",
+  "elevationM": 14,
+  "reliefContext": "Cannon Beach lies on the open Pacific shore of Clatsop County, between Tillamook Head, about 300 m high, to the north and the Arch Cape headland to the south, with forested hills of the Coast Range rising behind the town.",
+  "biome": "Coastal coniferous forest on the outer Pacific shore, with sand beach, sea stacks and rocky intertidal pools",
   "koppen": "Csb",
   "archetypes": [
-   "hyper-maritime",
-   "fog-belt-coast",
-   "cool-summer-maritime"
+   "cool-summer-maritime",
+   "coastal-upwelling",
+   "hyper-maritime"
   ],
   "drivers": [
-   "marine-layer",
    "upwelling",
+   "marine-layer",
    "orographic-lift"
   ],
-  "summaryShort": "An outer-coast Oregon beach town where summer highs rarely exceed 21°C and winter lows rarely drop below 3°C — one of the most temperature-stable climates in the Lower 48.",
-  "summaryImmersive": "Cannon Beach demonstrates what happens when the Pacific dictates climate from both directions. Summer afternoons rarely break 21°C; morning fog from ocean upwelling spills over the low Coast Range and then burns off by midday (sometimes). Winters are mild, damp, and never freeze more than a handful of times. The annual temperature range is only about 10°C, remarkably narrow for 46°N. Rain falls on about 150 days per year, concentrated heavily in November through March; July and August are the dry, bright months, though marine fog often hangs on through the morning while the inland Willamette Valley bakes.",
-  "whyDistinct": "North Pacific summer upwelling off the Oregon coast delivers 9–11°C surface water directly adjacent to the beach — as cold as Alaska's Inside Passage. Sea breeze keeps afternoons cool; the Coast Range blocks continental warming from the Willamette Valley.",
+  "summaryShort": "A resort town on the Oregon coast facing Haystack Rock, with August afternoons near 20 °C, frost on about 20 nights a year and some 2,300 mm of rain.",
+  "summaryImmersive": "At low tide the sand runs out to the foot of Haystack Rock, a basalt sea stack about 72 m high where tufted puffins nest and tide pools hold sea stars, anemones and chitons. The water around it is cold. From April to September, NOAA says, north winds push surface water offshore along Oregon and draw deep, cool water up in its place, and the atlas grid record keeps August afternoons near 20.5 °C and winter nights near 3 °C; the warmest month averages only about 9 °C warmer than the coldest. Winter is the wet half of the year: about 2,300 mm falls in an average year, more than 340 mm in each of November, December and January, against about 26 mm in July. Frost comes on about 20 nights and snow almost never lies. Haystack Rock alone draws about 350,000 visitors a year to a town of 1,489 (2020), and much of the town lies in the zone a Cascadia tsunami would flood.",
+  "whyDistinct": "NOAA Fisheries describes strong northerly winds along the Oregon coast from April to September that push surface water offshore and replace it with deep, cool water. That cold sea is the likely reason Cannon Beach’s summer afternoons stay near 19 °C; no local sea-and-air measurement was found. In winter the same ocean keeps nights near 3 °C, and Pacific storms meet Tillamook Head and the hills behind town, which in the editor’s reading helps explain about 2,300 mm of rain a year, about 30% more than the atlas record for Astoria.",
   "climate": {
    "tempHighC": [
     9,
@@ -105,83 +105,95 @@
    "diurnalSummerC": 8
   },
   "soil": {
-   "texture": "Sandy loam over beach and spruce duff",
+   "texture": "Sandy beach and dune deposits along the shore, with finer soils on the forested hills behind; not confirmed from a soil survey",
    "drainage": "good",
    "phRange": [
     5.2,
     6.3
    ],
-   "organicMatterPct": [
-    4,
-    8
-   ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The 1987 Clatsop County soil survey could not be opened for this check, so the texture, the pH range of 5.2–6.3 and the water holding are an editor’s estimate; test before planting."
   },
   "growability": {
    "score": 58,
+   "hardinessZone": "9a",
    "growsWell": [
-    "Cool-season greens",
-    "Brassicas",
-    "Berries",
-    "Hardy Mediterranean herbs",
-    "Hydrangeas (voluminous)"
+    "Cole crops such as cabbage, kale and broccoli, which OSU Extension lists for the coast",
+    "Root crops, lettuce, spinach and peas",
+    "Strawberries, blueberries, raspberries and blackberries, each covered by an OSU guide for the Oregon coast",
+    "Scab-resistant apples such as Liberty and Prima"
    ],
    "tricky": [
-    "Tomatoes, peppers",
-    "Any crop needing 30°C+"
+    "Tomatoes, which an OSU Extension Master Gardener says do poorly on the coast; cherry and grape types ripen soonest",
+    "Peppers, for which OSU Extension says cloches may be essential on the coast",
+    "Berries and other plants exposed to salt spray and wind near the ocean; OSU’s coast berry guides advise windbreaks",
+    "Apples and other fruit prone to scab after wet springs"
    ],
-   "homeGarden": "Classic cool-maritime gardening: brassicas, lettuce, peas, kale grow year-round. Anything heat-demanding needs tunnel or greenhouse."
+   "orchard": "OSU Extension says wet spring weather spreads apple scab and that very high humidity and low air flow on the Oregon coast raise the risk; it advises extra pruning for air circulation and lists Akane, Chehalis, Liberty and Prima among resistant apples.",
+   "homeGarden": "With about 820 growing degree days (base 10 °C) and about 236 frost-free days, the season is long but cool. OSU Extension advises short-season vegetables that mature in 75–85 days, windbreaks of fencing or wind-hardy shrubs, and cloches for heat-loving crops such as tomatoes, cucumbers, basil and peppers."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 2,300 mm of rain a year keeps fire rare at the shore, but the 1933 Tillamook Burn, centred about 65 km southeast in the Coast Range, made its biggest run on hot east winds and was checked only when the wind dropped and fog came in from the ocean, and EPA expects the area burned in the Northwest to more than double by 2100."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Great Coastal Gale of December 2007 brought widespread record flooding to the region, and the grid record’s wettest five-day spell averages about 205 mm a year; in 1964 a tsunami from Alaska flooded parts of the town and washed away the highway bridge on its north side."
    },
    "drought": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "July averages about 26 mm of rain. The city’s water comes from three springs, with an intake on the west fork of Ecola Creek used as needed because spring output varies with the seasons, according to the state’s review of its 2017 water master plan."
    },
    "extremeHeat": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The grid record shows no days above 35 °C; Seaside’s station, about 11 km north-northeast, reaches about 30 °C on the hottest day of an average year (1991–2020), and its highest reading in records since 1930 is 35 °C."
    },
    "extremeCold": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −4.7 °C in the grid record and frost comes on about 20 nights, though Seaside’s station has recorded −15 °C (records since 1930)."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "In September 2020 Clatsop County Public Health warned residents to expect significantly poor air quality as shifting winds carried smoke from Oregon’s large wildfires into the county; DEQ lifted its coastal air-quality advisory on 16 September."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening",
-    "note": "Pacific storms and 'atmospheric rivers' intense."
+    "trend": "stable",
+    "note": "The Great Coastal Gale of December 2007 gusted to 208 km/h at Bay City on the Oregon coast, and on 21 October 1934 winds near 175 km/h hurled rocks into Tillamook Rock Light, offshore from Tillamook Head."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "worsening"
-   },
-   "coastal": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "Beach erosion; CSZ tsunami exposure is severe."
+    "note": "Two large landslides, in 1962 and 1975, eroded parts of the original recreation areas in Ecola State Park; slides after an atmospheric river damaged its roads and closed the park from 11 December 2025 until April 2026, and the west section of the Clatsop Loop Trail closed again on 19 April 2026."
+   },
+   "coastal": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "Oregon’s tsunami guidance, from DOGAMI and Clatsop County, says a Cascadia tsunami can reach the coast within 15 to 20 minutes, so people should not wait for an official warning and should go on foot to high ground; the 1964 tsunami from Alaska washed out the town’s north bridge."
    }
   },
   "nearbyContrasts": [
    {
     "placeId": "astoria-or",
     "label": "Astoria, OR",
-    "note": "30 km north, cooler and cloudier at the Columbia mouth."
+    "note": "About 34 km north-northeast on the Columbia River estuary. The atlas record gives Astoria about 1,790 mm of precipitation a year against about 2,320 mm here, with August afternoons about 1 °C warmer."
+   },
+   {
+    "placeId": "forks-wa",
+    "label": "Forks, WA",
+    "note": "About 230 km north on Washington’s Olympic Peninsula and wetter still: about 2,770 mm a year in the atlas record, winter afternoons about 2.3 °C cooler, and snow on the ground on about one day a year."
    },
    {
     "placeId": "point-reyes-ca",
     "label": "Point Reyes, CA",
-    "note": "Similar upwelling-cooled coastal climate, slightly milder winters."
+    "note": "About 875 km south on the California coast; the atlas record there gives summer afternoons about 4.7 °C warmer and an almost rainless summer, about 8 mm from June to August against about 145 mm here."
    }
   ],
   "scores": {
@@ -195,15 +207,19 @@
   "liveSignals": {
    "costPressure": 72,
    "accessFriction": 48,
-   "note": "The temperature profile is superb for heat-averse people, but housing cost, tourism seasonality, tsunami exposure, and dependence on Seaside/Astoria services shape the live-here feel.",
+   "note": "The 2020 census counted 1,888 housing units in Cannon Beach, 62.7% of them vacant, and a median age of 53.2; the population fell from 1,690 in 2010 to 1,489. The nearest hospital is Providence Seaside Hospital in Seaside, a critical access hospital licensed for 56 beds that operated 25 in 2015, and Portland is about 108 km east-southeast. The app’s Census figures show housing costs.",
    "sources": [
     {
-     "label": "City of Cannon Beach - emergency and planning context",
-     "url": "https://www.ci.cannon-beach.or.us/"
+     "label": "Wikipedia — Cannon Beach, Oregon (2020 census housing and age)",
+     "url": "https://en.wikipedia.org/wiki/Cannon_Beach,_Oregon"
     },
     {
-     "label": "Oregon Department of Geology - coastal hazards",
-     "url": "https://www.oregongeology.org/"
+     "label": "Wikipedia — Providence Seaside Hospital",
+     "url": "https://en.wikipedia.org/wiki/Providence_Seaside_Hospital"
+    },
+    {
+     "label": "NOAA NCEI — 1991–2020 normals, Seaside, OR (USC00357641)",
+     "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00357641.csv"
     }
    ]
   },
@@ -211,151 +227,1019 @@
    {
     "name": "Cannon Beach",
     "role": "resort",
-    "population": "~1,500",
-    "note": "The iconic beach-town core, strongest for walkability, fog, visitors, and housing pressure."
+    "population": "1,489 (2020)",
+    "note": "The incorporated city along the shore south of Ecola Creek; the 2020 census counted 1,888 housing units, 62.7% of them vacant, which in a resort town usually means second homes and rentals."
+   },
+   {
+    "name": "Tolovana Park",
+    "role": "village",
+    "note": "A neighbourhood of the city south of the downtown core, next to Tolovana Beach State Recreation Site, the state park unit that includes Haystack Rock."
    },
    {
     "name": "Seaside",
     "role": "town",
-    "population": "~7,000",
-    "note": "The practical service fallback north of the headlands for groceries, clinics, schools, and cheaper errands."
+    "population": "7,115 (2020)",
+    "note": "About 12 km north-northeast beyond Tillamook Head; home to Providence Seaside Hospital and to Seaside High School, which serves Cannon Beach, and the site where the Lewis and Clark Expedition made salt in early 1806."
    },
    {
     "name": "Arch Cape",
-    "role": "village",
-    "note": "Quieter south-coast pocket where landslide, tsunami, and storm-road checks become more explicit."
+    "role": "hamlet",
+    "note": "Unincorporated community about 7 km south, between Hug Point and Oswald West State Park; US 101 passes the headland through a tunnel about 374 m long, completed in 1940."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Haystack Rock tide-pool check",
-    "kind": "nature",
-    "season": "low tides",
-    "note": "Cold upwelling, fog, wind, and intertidal life are visible in one walk."
+    "label": "Tide pools and seabirds at Haystack Rock",
+    "kind": "wildlife",
+    "season": "spring and summer low tides",
+    "note": "About 1 km south-southwest of the town centre. Oregon Parks and Recreation manages the rock below the high-water line and the Fish and Wildlife Service above it, as refuge land closed to climbing; USFWS says nesting puffins can be seen on the Oregon coast from May to August."
    },
    {
-    "label": "Ecola State Park headlands",
+    "label": "Ecola State Park and Tillamook Head",
     "kind": "trail",
-    "season": "dry summer windows",
-    "note": "Spruce forest, bluff exposure, and marine-layer breakup show the coast-range edge."
+    "season": "dry summer days",
+    "note": "About 3 km north-northwest; the state park holds about 13 km of the Oregon Coast Trail and the viewpoint where Clark admired the coast in 1806. Landslides closed the park from December 2025 until April 2026 and part of the Clatsop Loop Trail closed again that April, so check Oregon State Parks before going."
    },
    {
-    "label": "Winter storm watch",
+    "label": "NeCus’ Park",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A small city park on the bank of Ecola Creek at the site of the Nehalem village of NeCus’, where William Clark bought whale oil and blubber in January 1806; a cedar welcoming pole carved by Guy Capoeman has stood at its edge since 2016."
+   },
+   {
+    "label": "Cannon Beach History Center",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Shows the capstan and a carronade from the U.S. Navy schooner Shark, wrecked on the Columbia bar in 1846; the gun washed up north of Arch Cape and gave the town its name."
+   },
+   {
+    "label": "Sandcastle contest",
+    "kind": "seasonal",
+    "season": "early summer",
+    "note": "An annual June contest that began in 1964, when the tsunami had cut the town off from the highway and residents wanted to bring visitors back."
+   },
+   {
+    "label": "Tillamook Rock Light from the shore",
+    "kind": "vista",
+    "season": "clear days",
+    "note": "The decommissioned lighthouse stands on a basalt rock about 7 km northwest, visible from Cannon Beach and Ecola State Park; it is privately owned and part of the wildlife refuge."
+   },
+   {
+    "label": "Winter storm watching and the Stormy Weather Arts Festival",
     "kind": "seasonal",
     "season": "winter",
-    "note": "A practical test for wind load, power resilience, surf violence, and whether wet mildness still feels good."
-   },
-   {
-    "label": "Seaside errand loop",
-    "kind": "urban",
-    "season": "year-round",
-    "note": "The live-here check for service access beyond the postcard core."
+    "note": "November to January each bring more than 340 mm of rain in the grid record, and the town’s galleries hold the Stormy Weather Arts Festival in November."
    }
   ],
   "relocationFit": [
-   "cool-summer lovers",
-   "maritime-climate devotees",
-   "sensitive gardeners"
+   "heat-averse households",
+   "retirees",
+   "coastal naturalists",
+   "arts community"
   ],
   "travelFit": [
-   "summer beach",
+   "tide pools",
+   "seabird watching",
+   "coastal hiking",
    "winter storm watching",
-   "tide pools"
+   "sandcastle contest"
   ],
-  "whoWouldLove": "Hot-weather haters, heavy sleepers (cool nights), garden nerds comfortable in fog.",
-  "whoMightNot": "Anyone who needs regular hot days or deep sun.",
-  "confidence": "high"
+  "whoWouldLove": "People who sleep badly in heat and want August afternoons near 20 °C, tide-pool and seabird watchers, walkers of long beaches and headland trails, and anyone who likes a winter storm from indoors.",
+  "whoMightNot": "Anyone who wants summer warmth for swimming or tomatoes, dislikes months of steady rain, needs a hospital in town rather than in Seaside, or will not plan for a Cascadia earthquake and tsunami.",
+  "confidence": "moderate"
  },
  "experience": {
-  "feel": "Cannon Beach feels like the Pacific on a leash — one of the Lower 48's narrowest annual temperature ranges where summer highs rarely break 21°C, upwelling keeps the surf frigid, Haystack Rock anchors a fog-dripping spruce coast, and July can be sunnier than Portland's Willamette fog.",
+  "feel": "Cool, damp and mild for most of the year. August afternoons average about 20.5 °C and January nights about 3.7 °C in the grid record, Seaside’s station, about 11 km north-northeast, averages about 1,950 mm of precipitation and measurable precipitation on about 181 days a year (1991–2020 normals), and frost comes on only about 20 nights.",
   "seasons": {
-   "winter": "Mild and wet — highs near 9°C, nights near 3°C, and Pacific storms that can stack 300 mm in a month while the annual range barely notices.",
-   "spring": "Fog and brightening — highs climbing through the low teens, wildflowers on the headlands, and the first dry windows that draw weekenders from Portland.",
-   "summer": "The gentle season — highs near 20°C, morning marine layer burning off by midday on good days, and beach walks where the upwelling keeps toes numb even in August.",
-   "autumn": "Storm season returns — November rains can exceed 330 mm, gales rake the headlands, and tsunami and CSZ exposure sit in the background of every coastal parcel check."
+   "winter": "Wet and mild, with afternoons near 10 °C and nights near 3 °C from December to February and about 940 mm of rain in those three months. Frost comes on scattered nights, snow almost never lies, and storms drive heavy surf onto the beach.",
+   "spring": "Slow and showery. April afternoons average about 13.6 °C and nights about 5 °C, and rain eases from about 270 mm in March to about 120 mm in May as the north winds that drive upwelling set in from April.",
+   "summer": "Mild and mostly dry, with afternoons near 19 °C and nights near 11 °C from June to August and only about 26 mm of rain in July. The upwelled sea stays cold, and puffins nest on Haystack Rock through the summer.",
+   "autumn": "September afternoons still average about 19.9 °C, close to August, before the rain returns hard: about 220 mm in October and about 350 mm in November, when the galleries hold the Stormy Weather Arts Festival."
   },
-  "travelerFit": "Visitors come for Haystack Rock, storm-watching, and one of the continent's most temperature-stable beach towns.",
-  "residentFit": "It rewards heat-averse coastal lovers who accept tourism-season housing pressure and dependence on Seaside/Astoria for daily services.",
-  "texture": "A real-tradeoff place: coastal erosion, tsunami exposure, and elevated housing costs are the main filters behind the superb temperature profile."
+  "travelerFit": "Visitors come for Haystack Rock’s tide pools and puffins, the beach walk south toward Arch Cape, Ecola State Park’s trails over Tillamook Head, the galleries, the June sandcastle contest and winter storms.",
+  "residentFit": "It suits people who want cool summers and a walkable small town and can live with heavy winter rain, a hospital in Seaside rather than in town, many houses empty out of season, and a tsunami evacuation plan.",
+  "texture": "The ocean that keeps summers cool also sets the terms. Most housing units stood vacant on census day in 2020, landslides closed Ecola State Park from December 2025 until April 2026, and DOGAMI warns that a local Cascadia tsunami can come onshore within 15 to 20 minutes of the shaking."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Astoria / Seaside coop stations",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid-only; station validation pending.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Seaside, OR (USC00357641), monthly normals",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "note": "Station about 11 km north-northeast; precipitation normals sum to about 1,950 mm a year, July about 24 mm, with about 181 days of at least 0.25 mm and about 129 days of at least 2.5 mm.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00357641.csv"
    },
    {
-    "label": "Oregon Climate Service — coastal upwelling summaries",
-    "kind": "academic"
+    "label": "Wikipedia — Seaside, Oregon (climate box: 1991–2020 normals, extremes since 1930; 2020 population)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Seaside,_Oregon"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA Fisheries — Oceanography of the Northern California Current study area (summer upwelling)",
+    "kind": "noaa",
+    "url": "https://www.fisheries.noaa.gov/west-coast/science-data/oceanography-northern-california-current-study-area"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon",
+    "kind": "usda",
+    "note": "North Clatsop coast shaded zone 9a; the grid’s coldest night of an average year, about −4.7 °C, also falls in 9a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png"
+   },
+   {
+    "label": "Wikipedia — Cannon Beach, Oregon (history, 2020 census, economy, events)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cannon_Beach,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Haystack Rock (height, geology, management)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Haystack_Rock"
+   },
+   {
+    "label": "USFWS — Tufted Puffin monitoring at Haystack Rock",
+    "kind": "other",
+    "url": "https://www.fws.gov/project/tufted-puffin-monitoring-haystack-rock"
+   },
+   {
+    "label": "USFWS — Keeping track of seabirds at Oregon Islands National Wildlife Refuge (search excerpt)",
+    "kind": "other",
+    "url": "https://www.fws.gov/story/keeping-track-seabirds-oregon-islands-national-wildlife-refuge"
+   },
+   {
+    "label": "National Park Service — NeCus’ Village / Ecola Creek Village",
+    "kind": "other",
+    "url": "https://www.nps.gov/places/necus-village-ecola-creek-village.htm"
+   },
+   {
+    "label": "DOGAMI Open-File Report O-24-12 — evacuation options in Seaside and Cannon Beach (search excerpt)",
+    "kind": "other",
+    "url": "https://www.oregon.gov/dogami/pubs/pages/ofr/p-o-24-12.aspx"
+   },
+   {
+    "label": "Wikipedia — 1700 Cascadia earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1700_Cascadia_earthquake"
+   },
+   {
+    "label": "Wikipedia — Ecola State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ecola_State_Park"
+   },
+   {
+    "label": "KPTV — Landslides force closure of Ecola State Park (December 2025)",
+    "kind": "other",
+    "url": "https://www.kptv.com/2025/12/17/landslides-force-closure-ecola-state-park-oregon-coast/"
+   },
+   {
+    "label": "Wikipedia — Tillamook Rock Light",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tillamook_Rock_Light"
+   },
+   {
+    "label": "Wikipedia — USS Shark (1821)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/USS_Shark_(1821)"
+   },
+   {
+    "label": "Wikipedia — Oregon Beach Bill",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oregon_Beach_Bill"
+   },
+   {
+    "label": "Wikipedia — Arch Cape, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Arch_Cape,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Great Coastal Gale of 2007",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_Coastal_Gale_of_2007"
+   },
+   {
+    "label": "Wikipedia — Tillamook Burn",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tillamook_Burn"
+   },
+   {
+    "label": "Wikipedia — Climate change in Oregon (quoting EPA, What Climate Change Means for Oregon, 2016)",
+    "kind": "epa",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Oregon"
+   },
+   {
+    "label": "OSU Extension — Coastal gardening brings challenges and rewards",
+    "kind": "academic",
+    "url": "https://extension.oregonstate.edu/news/coastal-gardening-brings-challenges-rewards"
+   },
+   {
+    "label": "OSU Extension — Growing berries on the Oregon coast (EM 9177)",
+    "kind": "academic",
+    "url": "https://extension.oregonstate.edu/catalog/em-9177-growing-berries-oregon-coast-overview"
+   },
+   {
+    "label": "Wikipedia — Providence Seaside Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Providence_Seaside_Hospital"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Seaside, OR (USC00357641), annual normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00357641.csv",
+    "note": "181.1 days with at least 0.25 mm; 128.6 days with at least 2.5 mm; about 1,950 mm a year."
+   },
+   {
+    "label": "National Park Service — Haystack Rock at the Oregon Islands National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.nps.gov/places/haystack-rock.htm"
+   },
+   {
+    "label": "National Park Service — NeCus’ Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/places/necus-park.htm"
+   },
+   {
+    "label": "Wikipedia — Oregon Islands National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oregon_Islands_National_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — U.S. Route 101 in Oregon (Oregon Coast Highway completed 1936)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/U.S._Route_101_in_Oregon"
+   },
+   {
+    "label": "DOGAMI — Tsunami FAQ (15–20 minute arrival; search excerpt)",
+    "kind": "other",
+    "url": "https://oregon.gov/dogami/tsuclearinghouse/pages/faq-tsunami.aspx"
+   },
+   {
+    "label": "KPTV — Landslide closes Ecola State Park hiking trail (April 2026; search excerpt)",
+    "kind": "other",
+    "url": "https://www.kptv.com/2026/04/20/landslide-closes-ecola-state-park-hiking-trail-cannon-beach/"
+   },
+   {
+    "label": "Tillamook County Pioneer — Clatsop County Public Health smoke warning, 9 September 2020 (search excerpt)",
+    "kind": "other",
+    "url": "https://www.tillamookcountypioneer.net/?p=41886"
+   },
+   {
+    "label": "Oregon DEQ — Air quality advisory lifted for Oregon Coast, 16 September 2020 (search excerpt)",
+    "kind": "other",
+    "url": "https://apps.oregon.gov/oregon-newsroom/OR/DEQ/Posts/Post/air-quality-update--advisory-lifted-for-oregon-coast--smoke-to-remain-elsewhere-next-couple-of-days-71145"
+   },
+   {
+    "label": "Oregon Health Authority — review of Cannon Beach Water System Master Plan, December 2017 (search excerpt)",
+    "kind": "other",
+    "url": "https://yourwater.oregon.gov/docs/prletters/00164-PR-2018-29-FA.pdf"
+   },
+   {
+    "label": "OSU Extension — Coastal gardening: how to succeed in wind and microclimates (search excerpt)",
+    "kind": "academic",
+    "url": "https://extension.oregonstate.edu/news/coastal-gardening-how-succeed-wind-microclimates"
+   },
+   {
+    "label": "OSU Extension — The best vegetables to grow in Oregon’s coastal climate (search excerpt)",
+    "kind": "academic",
+    "url": "https://extension.oregonstate.edu/gardening/vegetables/best-vegetables-grow-oregons-coastal-climate"
+   },
+   {
+    "label": "OSU Extension — How to manage apple scab during Oregon’s wet spring months (search excerpt)",
+    "kind": "academic",
+    "url": "https://extension.oregonstate.edu/news/how-manage-apple-scab-during-oregons-wet-spring-months"
+   },
+   {
+    "label": "Plantmaps — ZIP 97110 hardiness zone (2023: 9a; search excerpt)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/97110"
+   },
+   {
+    "label": "Cannon Beach Chamber — Sandcastle Contest history (1964; search excerpt)",
+    "kind": "other",
+    "url": "https://www.cannonbeach.org/events-and-festivals/sandcastle-contest/sc-history/"
+   },
+   {
+    "label": "Wikimedia Commons — File:Cannon Beach October 2019 001.jpg (hero photo, CC BY-SA 4.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Cannon_Beach_October_2019_001.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the datasheet marks them grid-only with station validation pending, so treat them as estimates. Rain-day counts and the record highs and lows come from the Seaside station about 11 km away (NCEI 1991–2020 normals; extremes since 1930). The upwelling mechanism rests on NOAA Fisheries’ description of the Oregon coast; no local sea-and-air measurement was found, and the extra rain from the headlands is inference. DOGAMI and several city documents were read only through search excerpts. Hazard levels, scores, soil texture and the pH range are editorial estimates.",
   "climateChange": {
-   "outlook2050": "Slightly warmer summers but marine-layer persistence protects coastal moderation; ocean acidification affecting intertidal life.",
-   "outlook2100": "Upwelling dynamics expected to intensify in some models, offsetting marine warming; very mild climate character persists.",
+   "outlook2050": "EPA reports that most of Oregon has warmed by about 1.1 °C over the past century and expects the state’s coastal waters to grow more acidic in the coming decades; the upwelling that cools this coast brings relatively acidic deep water, which has already harmed young oysters at a hatchery in Netarts Bay. The 1996–2025 grid record’s summer afternoons are about 0.2 °C warmer than its 1991–2020 means.",
+   "outlook2100": "EPA expects rising seas to threaten homes and public property through erosion and to squeeze beaches and wetlands against coastal structures, and expects the area burned by forest fires in the Northwest in an average year to more than double by the end of the century, which would mean more smoke on the coast. No downscaled projection for Cannon Beach was found.",
    "keyShifts": [
     {
-     "variable": "Coastal erosion",
-     "direction": "up"
+     "variable": "Ocean acidity",
+     "direction": "up",
+     "note": "EPA: Oregon’s coastal waters will become more acidic, and upwelled deep water is already relatively acidic."
     },
     {
-     "variable": "Ocean pH",
-     "direction": "down"
+     "variable": "Sea level and beach erosion",
+     "direction": "up",
+     "note": "EPA: erosion will threaten homes and public property along the shore as seas rise."
     },
     {
-     "variable": "Storm intensity",
-     "direction": "up"
+     "variable": "Wildfire smoke",
+     "direction": "up",
+     "note": "EPA expects the Northwest’s average burned area to more than double by 2100; in September 2020 smoke from Oregon’s large wildfires brought significantly poor air to Clatsop County."
+    },
+    {
+     "variable": "Summer afternoon warmth",
+     "direction": "up",
+     "note": "Small so far: the grid record’s June–August afternoons rose about 0.2 °C against the 1991–2020 means."
     }
    ],
-   "resilienceNote": "One of the more climate-resilient microclimates in the Pacific NW in terms of temperature; coastal erosion is the real long-term risk."
+   "resilienceNote": "In the editor’s reading the cold sea should keep buffering summer heat better than inland Oregon, but the gravest threats here are not temperature: a Cascadia earthquake and tsunami, landslides on the headlands, and erosion as seas rise."
   },
   "deepSections": [
    {
-    "id": "cannon-beach-temperature-stability",
-    "title": "A year without much temperature change",
+    "id": "cannon-beach-cold-water",
+    "title": "Cold water, cool afternoons",
     "paragraphs": [
-     "Cannon Beach faces the open Pacific, and the sea sets its temperature. In summer, northerly winds draw cold water to the surface along the coast, and the sea breeze holds August afternoons to about 21°C. In winter the same ocean keeps afternoons near 10°C and nights above freezing. Afternoons in the coldest month are only about 10 °C cooler than in the warmest.",
-     "It is a wet climate, with about 2300 mm of rain a year and more than 300 mm in each month from November to January. July and August are the dry break, with 25 to 35 mm each. Summer days often start in fog or low cloud that clears by afternoon."
+     "NOAA Fisheries describes the summer pattern off Oregon: from April to September strong northerly winds blow along the coast, push surface water offshore and replace it with deep, cool, salty water rich in nutrients. Cannon Beach faces that sea directly, and the grid record shows afternoons near 19 °C from June to August and about 20.5 °C in August, the warmest month.",
+     "Winter runs the other way. Nights from December to February average about 3 °C, frost comes on about 20 nights a year, and the coldest night of an average year is near −4.7 °C. The warmest month averages only about 9 °C warmer than the coldest. Heat does reach the coast now and then: Seaside’s station, about 11 km north-northeast, puts the hottest day of an average year near 30 °C and its record at 35 °C."
     ]
    },
    {
-    "id": "cannon-beach-resort-friction",
-    "title": "A small resort town on an exposed coast",
+    "id": "cannon-beach-wet-winter-dry-july",
+    "title": "A wet winter and a dry July",
     "paragraphs": [
-     "About 1,500 people live here year-round, and many of the houses are second homes or rentals, so prices are high and long-term rentals are few. The headlands are prone to landslides, and winter storms bring high surf and strong wind. The town lies in the tsunami zone for a Cascadia earthquake, and the evacuation routes to high ground are signposted.",
-     "Seaside, about 13 km north, has the hospital, the larger grocery stores and more year-round housing. Spend time in both towns before deciding, and visit in November as well as in August."
+     "About 2,320 mm of precipitation falls in an average year in the grid record, nearly all of it as rain: more than 340 mm in each of November, December and January, against about 26 mm in July and 35 mm in August. Seaside’s station averaged about 1,950 mm a year in its 1991–2020 normals, with measurable precipitation on about 181 days; the two records differ in period and method, but both show the same shape.",
+     "In the editor’s reading the extra rain here, about 30% more than the atlas record for Astoria, comes from storms meeting Tillamook Head and the hills behind town. The dry summer has a cost. The city’s water comes from three springs, and because their output varies with the seasons an intake on the west fork of Ecola Creek supplements them as needed, according to the state’s review of the 2017 water master plan."
+    ]
+   },
+   {
+    "id": "cannon-beach-tsunami-zone",
+    "title": "Living in the tsunami zone",
+    "paragraphs": [
+     "The Cascadia subduction zone last broke on the evening of 26 January 1700, in an earthquake estimated at magnitude 8.7–9.2 whose tsunami crossed the Pacific to Japan. DOGAMI warns that a Cascadia tsunami can reach the Oregon coast within 15 to 20 minutes, and Clatsop County tells residents not to wait for a siren or other official warning but to go to high ground on foot as soon as the shaking stops.",
+     "DOGAMI’s 2024 study of evacuation in Seaside and Cannon Beach estimated that about 90% of Cannon Beach’s residents would survive, because high ground lies close to most neighbourhoods. Its model left out day visitors, who can add as many as about 6,000 people to Cannon Beach. In 1964 a distant tsunami from Alaska washed away the town’s north bridge."
     ]
    }
   ]
  },
  "history": {
-  "why": "Cannon Beach sits on the outer Oregon coast where summer upwelling brings cold Pacific water against the sand, and a marine layer or sea breeze keeps afternoons cool. The Coast Range blocks Willamette Valley heat from the east. Winters are wet and near ice-free because the ocean is the thermostat. Orographic lift on the headlands wrings extra rain from Pacific storms. Haystack Rock is scenery; the mechanism is a cold current plus mountain wall plus latitude 46°, producing one of the most temperature-stable climates in the Lower 48.",
-  "seasons": {
-   "winter": "Stormy, wet and dramatic — afternoons near 10°C, nights around 4°C, and Pacific storms that roll in one after another with sideways rain, gales over 100 km/h and surf exploding against Haystack Rock. Frost and snow are rare. Between storms the beach is empty and luminous, and storm watchers sit by fires in the inns to watch the waves.",
-   "summer": "Cool, often foggy and gently sunny — afternoons near 20°C, nights around 11°C, and mornings that frequently start under a blanket of grey marine fog that may or may not burn off by afternoon. While the Willamette Valley bakes in heat, Cannon Beach stays mild. Puffins nest on Haystack Rock, tide pools teem with sea stars, and the beach fills with sandcastle builders and kites."
-  },
+  "why": "Cannon Beach faces the open Pacific, and in summer that sea is cold: NOAA Fisheries describes north winds from April to September that push surface water offshore and draw deep, cool water up along the Oregon coast. The grid record holds August afternoons near 20.5 °C and finds no days above 35 °C. In winter the same ocean keeps nights near 3 °C, and storms meeting Tillamook Head and the forested hills drop about 2,320 mm of rain a year, the heaviest of it from November to January. The result is a small temperature range, a long wet season and a short dry summer.",
   "history": [
-   "In January 1806, word reached the Lewis and Clark expedition at Fort Clatsop, their winter camp near the mouth of the Columbia, that a whale had washed up on the beach to the south. William Clark set out with a small party to buy some of the blubber, and Sacagawea insisted on coming. She had travelled thousands of kilometres with the expedition, she said, and had not yet seen the great waters; now there was a monstrous fish to see as well, and she thought it very hard that she should not be allowed to see either. Clark took her. They crossed Tillamook Head, looked down on a view he called the grandest and most pleasing he had ever seen, and found the whale already stripped to the bones by the Tillamook people at the creek he named Ecola, after the Chinookan word for whale. He bought about 135 kg of blubber and oil.",
-   "The Tillamook and Clatsop peoples had lived along this coast for thousands of years, gathering shellfish, fishing salmon and harvesting the occasional stranded whale. In 1846 the US Navy schooner Shark was wrecked at the mouth of the Columbia, and part of its deck, with a small cannon attached, drifted south and washed ashore. Settlers found the cannon decades later, and the beach was named for it. In 1922 the town of Ecola changed its name to Cannon Beach because postal clerks kept confusing it with Eola, a town in the Willamette Valley. Getting there was a struggle: early visitors came by stagecoach or wagon on a muddy road with dozens of hairpin curves.",
-   "In 1913 Governor Oswald West declared Oregon's ocean beaches a public highway, a clever move that kept them open to everyone, and in 1967 the Oregon Beach Bill confirmed that the whole dry sand belongs to the public. In March 1964 a tsunami from the great Alaska earthquake swept into Cannon Beach and washed away its bridge; that summer, the town held a sandcastle contest to lift its spirits, and it has run ever since. Cannon Beach became an arts colony and resort, famous for Haystack Rock, a 72-m sea stack that featured in the opening of The Goonies. Today its biggest worry is the next tsunami — from the Cascadia fault just offshore."
+   "Nehalem people, the northern Tillamook, lived at NeCus’, a village at the mouth of Ecola Creek whose name the National Park Service gives as “place of the receding tide.” In 1806 it held four cedar-plank longhouses and perhaps 100 people, who fished, gathered crabs and mussels at low tide and traded with Clatsop and other Chinookan neighbours. In January 1806 William Clark came from Fort Clatsop with a party that included Sacagawea to see a beached whale; he bought oil and blubber at the village and named the creek Ecola, from the Chinook Jargon word for whale.",
+   "A carronade from the U.S. Navy schooner Shark, wrecked on the Columbia bar in September 1846, washed ashore north of Arch Cape and was found again in 1898. The settlement near the creek was called Elk Creek until 1922, when the Post Office Department, troubled by confusion with Eola, insisted on a new name and it became Cannon Beach. The Oregon Coast Highway was completed in 1936, and the town incorporated in 1956.",
+   "The beach itself became public by law. In 1913 the legislature, pressed by Governor Oswald West, declared the ocean shore a state highway; in 1966 a Cannon Beach motel owner, William Hay, fenced off dry sand above the high-tide line for private use, and the outcry led to the 1967 Beach Bill. Tourism became the economy. After the 1964 tsunami cut the highway bridge, residents held a sandcastle contest to bring visitors back, and the town has since discouraged chain stores to keep its small-town character."
   ],
   "deepTitle": "Whale and cannon",
   "deep": [
-   "The cannon that gave the town its name was found in 1898 near Arch Cape and is now displayed in the town's museum. In 2008 winter storms stripped the sand from the beach and exposed two more old cannons, which archaeologists confirmed came from the Shark. The ship had been surveying the Columbia when it hit the treacherous bar at the river's mouth, a hazard that has sunk hundreds of ships and earned the area the name Graveyard of the Pacific.",
-   "Out to sea off Tillamook Head stands Tillamook Rock Lighthouse, built on a tiny sea stack between 1879 and 1881 at great cost; a surveyor drowned trying to land on the rock. Keepers called it Terrible Tilly because waves crashed over the top of the lighthouse in winter storms, sometimes hurling rocks through the lantern windows. It was decommissioned in 1957 and for a time was used as a columbarium for storing ashes.",
-   "Geologists have discovered that the Cascadia subduction zone, a fault running along the coast from northern California to Vancouver Island, produces enormous earthquakes every few hundred years. The last one struck on the night of 26 January 1700, and its tsunami crossed the Pacific and flooded villages in Japan, where records allowed scientists to date it to the hour. Native stories of the coast also describe a great flood and shaking. Cannon Beach has tsunami evacuation routes on every street and has worked on building a city hall designed to survive the next one.",
-   "Haystack Rock and the other sea stacks are protected as part of the Oregon Islands National Wildlife Refuge, and volunteers patrol the tide pools at low tide to keep visitors from trampling the sea stars, anemones and chitons. Tufted puffins nest in burrows on the rock each spring and summer, and the town's strict building rules have kept the village small, low and shingled."
+   "The National Park Service describes Haystack Rock, about 72 m high, as basalt that formed some 17 million years ago when lava flowed down the old Columbia River drainage and intruded soft marine sediments; erosion and uplift later exposed it. Oregon Parks and Recreation manages it below mean high water and the Fish and Wildlife Service above, as part of Oregon Islands National Wildlife Refuge, established on 6 May 1935 and now covering 1,853 rocks, reefs and islands. The state made the rock a marine garden in 1990, and in July 2023 it closed briefly after a cougar was seen climbing it for the first time.",
+   "Tufted puffins dig nest burrows into the soil on top of islands like this one, and USFWS says nesting puffins can be seen along the Oregon coast from May to August. The Service has monitored the Haystack Rock colony since 2010 and reports that tufted puffin numbers in Oregon and Washington have fallen by more than 95% since the mid-1990s, with ocean plastic, gill nets and introduced predators among the threats.",
+   "Offshore to the northwest stands Tillamook Rock Light. Congress funded a light for Tillamook Head in 1878, but the headland, about 300 m high, was too often in fog, so the builders chose a basalt rock instead; in 1879 the surveyor John Trewavas was swept off it and drowned. Lit on 21 January 1881, the station earned the name Terrible Tilly. On 21 October 1934 winds near 175 km/h hurled boulders into the lantern and destroyed the lens. It closed in 1957 and later served as a columbarium until its licence was revoked in 1999.",
+   "The Shark had come to the Columbia in 1846 to gather information and show the flag. Leaving on 10 September, it struck an uncharted shoal and was swept into the breakers. Two more carronades believed to be from the ship turned up on the beach near Arch Cape on 16 February 2008; they were restored at Texas A&M University and are now shown at the Columbia River Maritime Museum in Astoria, along with a rock etched with words and dates thought to be the work of survivors."
   ]
  },
  "hero": {
   "file": "Cannon Beach October 2019 001.jpg",
-  "alt": "Haystack Rock and the Needles rising from Cannon Beach on the Oregon coast",
+  "alt": "Haystack Rock and the Needles at Cannon Beach, Oregon, photographed in October 2019",
   "focusY": 22
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryShort",
+    "claim": "August afternoons near 20 °C, frost on about 20 nights, some 2,300 mm of rain",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC Aug 20.5; frostDays 19.7; annual precipMm 2317.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter nights near 3 °C; warmest month about 9 °C warmer than the coldest; >340 mm in Nov, Dec, Jan; about 26 mm in July",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanLowC 3.4; Aug mean 16.3 vs Dec 6.8; precip Nov 347.2, Dec 359.2, Jan 342.5, Jul 25.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Summer afternoons near 19 °C; winter nights near 3 °C; about 2,300 mm a year, about 30% more than Astoria",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 19.4; winter meanLowC 3.4; annual 2317.8 mm vs astoria-or 1787.8 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter afternoons near 10 °C, nights near 3 °C, about 940 mm; spring April 13.6/5 °C, March 270 to May 120 mm; summer near 19/11 °C, July 26 mm; September 19.9 °C, October 220 mm, November 350 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter 10.4/3.4/939.7; Apr 13.6/5.0; Mar 269.3; May 119.5; summer 19.4/11.2; Jul 25.7; Sep 19.9; Oct 222.3; Nov 347.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "August afternoons about 20.5 °C, January nights about 3.7 °C, frost on about 20 nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Aug 20.5; lowC Jan 3.7; frostDays 19.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csb",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July 25.7 mm (<40 and < one third of Dec 359.2); warmest month mean about 16.3 °C; six months above 10 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 820 growing degree days and 236 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 820; frostFreeDays 236",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "Wettest five-day spell about 205 mm; no days above 35 °C; coldest night of an average year about −4.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wettest5DayMm 204.7; daysAbove35C 0; coldestNightOfAnAverageYearC -4.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Astoria 1,790 mm and August 1 °C warmer; Forks 2,770 mm, winter afternoons 2.3 °C cooler, snow on ground about one day; Point Reyes summer 4.7 °C warmer, about 8 mm Jun–Aug",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "astoria 1787.8, Aug 21.5; forks 2770.3, winter hi 8.1, snowpack 1.3; point-reyes summer hi 24.1, summer precip 7.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "Seaside station: about 1,950 mm a year and measurable precipitation on about 181 days (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00357641.csv",
+    "quote": "ANN-PRCP-NORMAL 76.71; ANN-PRCP-AVGNDS-GE001HI 181.1",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Seaside hottest day of an average year about 30 °C; record 35 °C; record low −15 °C (since 1930)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Seaside,_Oregon",
+    "quote": "Climate data for Seaside, Oregon (1991–2020 normals, extremes 1930–present) … Mean maximum 86.0(30.0) … Record high 95(35) … Record low 5(−15)",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone",
+    "claim": "Seaside population 7,115 (2020); Lewis and Clark salt-making in 1806",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Seaside,_Oregon",
+    "quote": "The city’s population was 7,115 at the 2020 census … January 1, 1806, a group of men from the Lewis and Clark Expedition built a salt-making cairn",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Population 1,489 (2020); Haystack Rock about 72 m; tide pools with sea stars, anemones, chitons; puffins nest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Haystack_Rock",
+    "quote": "Haystack Rock is a 235 ft-tall (72 m) sea stack … tide pools are home to … starfish, sea anemone, crabs, chitons … nesting site … puffins",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Haystack Rock draws about 350,000 visitors a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Haystack_Rock",
+    "quote": "As of 2023, the rock averages an annual count of 350,000 visitors.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "1,888 housing units, 62.7% vacant; median age 53.2; 1,690 in 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cannon_Beach,_Oregon",
+    "quote": "There were 1,888 housing units, of which 62.7% were vacant … The median age was 53.2 years … in 2010, there were 1,690 people",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Carronade from Shark washed ashore north of Arch Cape, found 1898; Elk Creek renamed 1922 at Post Office insistence because of confusion with Eola; incorporated 1956",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cannon_Beach,_Oregon",
+    "quote": "In 1922, Elk Creek was renamed Cannon Beach … at the insistence of the Post Office Department because the name was frequently confused with Eola.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "1964 tsunami washed away the highway bridge; sandcastle contest to attract visitors; chain stores discouraged",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cannon_Beach,_Oregon",
+    "quote": "washed away the highway bridge located on the north side of city … decided to attract visitors by holding a sand castle contest",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Sandcastle contest every June; Stormy Weather Arts Festival in November",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cannon_Beach,_Oregon",
+    "quote": "an annual late-fall festival called the Stormy Weather Arts Festival, held in November",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Sandcastle contest began in 1964",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cannonbeach.org/events-and-festivals/sandcastle-contest/sc-history/",
+    "quote": "Cannon Beach Sandcastle Contest tradition was born in August 1964",
+    "via": "search-snippet"
+   },
+   {
+    "field": "settlementsWithinZone",
+    "claim": "Tolovana Park south of downtown, adjacent to Tolovana Beach State Recreation Site, which includes Haystack Rock",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Haystack_Rock",
+    "quote": "Haystack Rock is part of the Tolovana Beach State Recreation Site.",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone",
+    "claim": "Seaside High School serves Cannon Beach",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cannon_Beach,_Oregon",
+    "quote": "It is in the Seaside School District 10. The comprehensive high school of that district is Seaside High School.",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cannon_Beach,_Oregon",
+    "quote": "Cannon Beach has a warm-summer Mediterranean climate, abbreviated “Csb” on climate maps.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Haystack Rock basalt, about 17 million years old; Oregon Islands NWR established 6 May 1935; 1,853 rocks, reefs and islands",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/haystack-rock.htm",
+    "quote": "Rising 235 feet above the shoreline, Haystack Rock is an irregular basalt formation … first created some 17 million years ago",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Marine garden 1990; cougar July 2023; OPRD below mean high water, USFWS above",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Haystack_Rock",
+    "quote": "The area below the mean high water (MHW) level is managed by Oregon Parks and Recreation. The area above … Fish and Wildlife Service",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Puffins burrow in soil; nesting May–August; >95% decline since mid-1990s; plastic, gill nets, introduced predators",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/project/tufted-puffin-monitoring-haystack-rock",
+    "quote": "From May to August, colonies of nesting puffins can be seen along the entire Oregon coast … plummeted more than 95 percent",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "USFWS has monitored Haystack Rock puffins since 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/story/keeping-track-seabirds-oregon-islands-national-wildlife-refuge",
+    "quote": "in 2010 the U.S. Fish and Wildlife Service began monitoring the rock’s tufted puffin population",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "1878 funding; Tillamook Head about 300 m and foggy; Trewavas drowned 1879; lit 21 January 1881; Terrible Tilly; 1934 winds 175 km/h; closed 1957; columbarium licence revoked 1999",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tillamook_Rock_Light",
+    "quote": "Winds had reached 109 miles per hour (175 km/h), launching boulders and debris into the tower",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Tillamook Rock Light privately owned, part of the refuge, visible from Cannon Beach and Ecola",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tillamook_Rock_Light",
+    "quote": "Today the lighthouse remains privately owned … part of the Oregon Islands National Wildlife Refuge … visible from … Cannon Beach",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Shark sent to gather information and show the flag; struck an uncharted shoal on 10 September 1846; two carronades found 16 February 2008; Texas A&M; Columbia River Maritime Museum; Shark Rock",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/USS_Shark_(1821)",
+    "quote": "on 10 September the Shark attempted to exit the Columbia River … hit another uncharted shoal, was swept into the breakers",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "History Center shows Shark’s capstan and a carronade",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/USS_Shark_(1821)",
+    "quote": "The schooner’s capstan and one carronade are on display at the Cannon Beach History Center",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "NeCus’ “place of the receding tide”; four cedar-plank longhouses, about 100 people; crabs and mussels; Sacagawea; whale oil and blubber",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/necus-village-ecola-creek-village.htm",
+    "quote": "In 1806, there were four longhouses at NeCus’, built mostly from cedar planks … some 100 people may have lived in the village",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Clark named the creek Ecola, Chinook Jargon for whale",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cannon_Beach,_Oregon",
+    "quote": "Ekoli is a Chinook Jargon word for “whale”.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "NeCus’ Park at the village site; welcoming pole carved by Guy Capoeman, 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/necus-park.htm",
+    "quote": "In 2016, a 10-foot cedar statue of a young Clatsop man, called a welcoming pole, was erected along the bank of Ecola Creek",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Ecola State Park: about 13 km of the Oregon Coast Trail; Clark’s viewpoint",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ecola_State_Park",
+    "quote": "Included within the park are 8 miles (13 km) of the Oregon Coast Trail.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Large slides in 1962 and 1975",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ecola_State_Park",
+    "quote": "Several landslides, including two large slides in 1962 and 1975, have eroded some of the original recreation areas",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Park closed 11 December 2025 after an atmospheric-river landslide, reopened April 2026; Clatsop Loop west section closed 19 April 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.kptv.com/2026/04/20/landslide-closes-ecola-state-park-hiking-trail-cannon-beach/",
+    "quote": "the west section of the Clatsop Loop, including the Lighthouse Trail, was closed on April 19, 2026 because of an active landslide",
+    "via": "search-snippet"
+   },
+   {
+    "field": "settlementsWithinZone",
+    "claim": "Arch Cape between Hug Point and Oswald West; tunnel about 374 m long completed 1940",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arch_Cape,_Oregon",
+    "quote": "began work on a 1,228-foot tunnel through the Arch Cape headland … Work was completed in March 1940.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Oregon Coast Highway completed 1936",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/U.S._Route_101_in_Oregon",
+    "quote": "The Oregon Coast Highway was declared complete on October 3, 1936",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "1913 ocean shore declared a highway under Oswald West; William Hay 1966; Beach Bill 1967",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oregon_Beach_Bill",
+    "quote": "challenged in 1966, when Cannon Beach motel owner William Hay fenced some dry sands above the high tide line",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Great Coastal Gale gust 208 km/h at Bay City; widespread record flooding",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Coastal_Gale_of_2007",
+    "quote": "129 mph (208 km/h) at Bay City on the Oregon Coast … producing widespread record flooding",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "1933 Tillamook Burn, east-wind run stopped by ocean fog",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tillamook_Burn",
+    "quote": "The fire was stopped only by the fact that the wind ceased and a thick, wet blanket of fog drifted in from the ocean.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "EPA: Northwest area burned likely to more than double by 2100",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Oregon",
+    "quote": "likely to more than double the area in the Northwest burned by forest fires during an average year by the end of the 21 st century",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Oregon warmed about 1.1 °C; acidic coastal waters; Netarts Bay oysters; erosion threatens homes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Oregon",
+    "quote": "At the Whiskey Creek Hatchery in Netarts Bay … acidic seawater during spawning has reduced the growth rates and survival of young oysters",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "1700 Cascadia earthquake, evening of 26 January 1700, magnitude 8.7–9.2, tsunami to Japan",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1700_Cascadia_earthquake",
+    "quote": "put the earthquake at about 9:00 PM Pacific Time on the evening of 26 January 1700",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "A Cascadia tsunami can reach the Oregon coast within 15 to 20 minutes; do not wait for an official warning",
+    "verdict": "supported",
+    "sourceUrl": "https://oregon.gov/dogami/tsuclearinghouse/pages/faq-tsunami.aspx",
+    "quote": "A Cascadia tsunami can reach the Oregon coast within 15 to 20 minutes",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "DOGAMI: about 90% of Cannon Beach would survive; day visitors could add about 6,000 people",
+    "verdict": "supported",
+    "sourceUrl": "https://www.oregon.gov/dogami/pubs/pages/ofr/p-o-24-12.aspx",
+    "quote": "We estimate 90% of the total population in Cannon Beach will survive due to the prevalence of high ground adjacent to most neighborhoods.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Providence Seaside Hospital, critical access, 56 licensed beds, 25 operated (2015)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Providence_Seaside_Hospital",
+    "quote": "The hospital is licensed for 56 beds, but operates 25 as of 2015.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "North winds April–September push surface water offshore and bring deep cool water",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fisheries.noaa.gov/west-coast/science-data/oceanography-northern-california-current-study-area",
+    "quote": "Strong, northerly winds that blow from April to September drive upwelling along the Oregon and Washington coasts.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Clatsop County Public Health warned of poor air from wildfire smoke, September 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.tillamookcountypioneer.net/?p=41886",
+    "quote": "The Clatsop County Public Health Department is warning all residents to expect significantly poor air quality lasting into this weekend",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Three springs plus a West Fork Ecola Creek intake used as springs vary seasonally",
+    "verdict": "supported",
+    "sourceUrl": "https://yourwater.oregon.gov/docs/prletters/00164-PR-2018-29-FA.pdf",
+    "quote": "3 springs (Howell, Haskins, and Main Spring) 1 surface water intake (West Fork Elk/Ecola Creek)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "USDA 2023 zone 9a",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png",
+    "quote": "Map shades the north Clatsop coastal strip in the 9a colour (−6.7 to −3.9 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "USDA 2023 zone 9a (ZIP 97110)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/97110",
+    "quote": "2023 Hardiness Zone as Zone 9a: 20°F to 25°F",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "Cole crops, root crops, lettuce, spinach, peas suit the coast; 75–85 day crops; tomatoes poor, cherry/grape better; windbreaks; cloches for tomatoes and peppers",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/news/coastal-gardening-how-succeed-wind-microclimates",
+    "quote": "planting short-season crops that take 75–85 days to reach maturity … cherry or grape tomatoes do better",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Scab-resistant apples Akane, Chehalis, Liberty, Prima; coast humidity raises risk",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/news/how-manage-apple-scab-during-oregons-wet-spring-months",
+    "quote": "names Akane, Chehalis, Liberty, Prima … very high humidity and low air flow raise scab risk",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "OSU guides for strawberries, blueberries, raspberries and blackberries on the coast",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/catalog/em-9177-growing-berries-oregon-coast-overview",
+    "quote": "advises weighing salt and wind risk when choosing a site … suggests windbreaks",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Haystack Rock and the Needles, Cannon Beach, Oregon; CC BY-SA 4.0; taken 30 October 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannon_Beach_October_2019_001.jpg",
+    "quote": "Haystack Rock and the Needles, Cannon Beach, Oregon.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Tillamook Head about 300 m high",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tillamook_Rock_Light",
+    "quote": "due to the approximately 1,000 feet (300 m) height of the Head",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "The town of 1,489 (2020) fills with weekend visitors from Portland, and it lies within the zone a Cascadia tsunami would reach.",
+    "now": "Haystack Rock alone draws about 350,000 visitors a year to a town of 1,489 (2020), and much of the town lies in the zone a Cascadia tsunami would flood.",
+    "why": "No source found for weekend visitors from Portland; Wikipedia gives the rock’s visitor count (as of 2023). DOGAMI maps evacuation from the town’s low ground."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": ", and an Oregon State University study notes that the cool upwelled water promotes fog",
+    "now": "",
+    "why": "No Oregon State University source tying upwelled water to fog could be found; removed."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "ran on hot east winds until ocean fog stopped it",
+    "now": "made its biggest run on hot east winds and was checked only when the wind dropped and fog came in from the ocean",
+    "why": "Wikipedia: the 24–25 August run stopped when the wind ceased and fog drifted in; the fire itself burned until autumn rains on 5 September."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "The Great Coastal Gale of December 2007 brought widespread record flooding to the region, and the grid record’s wettest five-day spell averages about 205 mm a year; low ground by Ecola Creek also lies in the tsunami zone.",
+    "now": "The Great Coastal Gale of December 2007 brought widespread record flooding to the region, and the grid record’s wettest five-day spell averages about 205 mm a year; in 1964 a tsunami from Alaska flooded parts of the town and washed away the highway bridge on its north side.",
+    "why": "“Low ground by Ecola Creek lies in the tsunami zone” had no source as worded; replaced with the 1964 flooding Wikipedia describes."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "July averages about 26 mm of rain. The city draws its water mainly from springs feeding Ecola Creek, and its 2020 water plan reports that drought-like conditions twice cut spring flows sharply.",
+    "now": "July averages about 26 mm of rain. The city’s water comes from three springs, with an intake on the west fork of Ecola Creek used as needed because spring output varies with the seasons, according to the state’s review of its 2017 water master plan.",
+    "why": "No 2020 water plan or “drought-like conditions” wording was found; the 2017 master plan review describes three springs and a creek intake that backs them up seasonally."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "In September 2020 wildfires across Oregon covered Clatsop County in smoke, and the county issued an air-quality advisory for Seaside and Gearhart when readings reached Very Unhealthy.",
+    "now": "In September 2020 Clatsop County Public Health warned residents to expect significantly poor air quality as shifting winds carried smoke from Oregon’s large wildfires into the county; DEQ lifted its coastal air-quality advisory on 16 September.",
+    "why": "No source for a Very Unhealthy advisory for Seaside and Gearhart; the county warning and DEQ advisory are documented."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Landslides in 1962 and 1975 destroyed parts of Ecola State Park; slides after an atmospheric river in December 2025 cracked the park road and closed it to vehicles until spring 2026, and part of the Clatsop Loop Trail closed again in April 2026.",
+    "now": "Two large landslides, in 1962 and 1975, eroded parts of the original recreation areas in Ecola State Park; slides after an atmospheric river damaged its roads and closed the park from 11 December 2025 until April 2026, and the west section of the Clatsop Loop Trail closed again on 19 April 2026.",
+    "why": "Wikipedia says the 1962 and 1975 slides eroded recreation areas; Oregon Parks closed the whole park, not only its road to vehicles, until it reopened in April 2026."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "DOGAMI warns that a local Cascadia tsunami can come onshore within 15 to 20 minutes of the earthquake, so the shaking may be the only warning, and advises walking to high ground; the 1964 Alaska tsunami washed out the town’s north bridge.",
+    "now": "Oregon’s tsunami guidance, from DOGAMI and Clatsop County, says a Cascadia tsunami can reach the coast within 15 to 20 minutes, so people should not wait for an official warning and should go on foot to high ground; the 1964 tsunami from Alaska washed out the town’s north bridge.",
+    "why": "The 15–20 minute figure comes from DOGAMI’s tsunami FAQ and the county; reworded to match their advice (no siren needed, evacuate on foot)."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Providence Seaside Hospital, a 25-bed critical access hospital in Seaside",
+    "now": "Providence Seaside Hospital in Seaside, a critical access hospital licensed for 56 beds that operated 25 in 2015",
+    "why": "Wikipedia gives 56 licensed beds, 25 operated as of 2015."
+   },
+   {
+    "field": "place.thingsToDo[Ecola].note",
+    "was": "Landslides closed its road from December 2025 to spring 2026, so check the state parks site before going.",
+    "now": "Landslides closed the park from December 2025 until April 2026 and part of the Clatsop Loop Trail closed again that April, so check Oregon State Parks before going.",
+    "why": "The whole park was closed, and it reopened in April 2026."
+   },
+   {
+    "field": "place.thingsToDo[NeCus].note",
+    "was": "At the mouth of Ecola Creek inside the city, National Park Service wayside exhibits mark the Nehalem village of NeCus’, where William Clark bought whale oil and blubber in January 1806.",
+    "now": "A small city park on the bank of Ecola Creek at the site of the Nehalem village of NeCus’, where William Clark bought whale oil and blubber in January 1806; a cedar welcoming pole carved by Guy Capoeman has stood at its edge since 2016.",
+    "why": "The NPS page for NeCus’ Park does not mention wayside exhibits or Les Shirley Park; it describes the village site and the 2016 welcoming pole."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "Peppers rarely get enough heat…; OSU advises shelter for berries within about 30 m of the ocean",
+    "now": "Peppers: cloches may be essential; berries near the ocean: windbreaks",
+    "why": "The 30 m figure was not found in OSU’s berry guides; OSU says cloches may be essential for peppers rather than that they rarely ripen."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "OSU Extension says wet weather in April and May builds apple scab, and that high coastal humidity with little air movement raises the risk; it lists Akane, Chehalis, Liberty and Prima among resistant apples. An Extension answer for the Oregon coast adds Enterprise, Pristine and Redfree and advises two varieties on dwarf or semi-dwarf rootstock for cross-pollination.",
+    "now": "OSU Extension says wet spring weather spreads apple scab and that very high humidity and low air flow on the Oregon coast raise the risk; it advises extra pruning for air circulation and lists Akane, Chehalis, Liberty and Prima among resistant apples.",
+    "why": "The Ask Extension list (Enterprise, Pristine, Redfree, rootstock advice) could not be confirmed; removed."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "With about 820 growing degree days (base 10 °C) and about 236 frost-free days, the season is long but cool. OSU Extension advises short-season vegetables that mature in 75–85 days, windbreaks of fencing or shrubs against drying wind, organic matter for sandy soil, and cloches or a greenhouse for heat-loving crops.",
+    "now": "With about 820 growing degree days (base 10 °C) and about 236 frost-free days, the season is long but cool. OSU Extension advises short-season vegetables that mature in 75–85 days, windbreaks of fencing or wind-hardy shrubs, and cloches for heat-loving crops such as tomatoes, cucumbers, basil and peppers.",
+    "why": "“Organic matter for sandy soil” had no OSU source found; cloche advice reworded to OSU’s own list."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The 1987 Clatsop County soil survey could not be opened for this check, so the texture, the pH range of 5.2–6.3 and the water holding are an editor’s estimate. OSU Extension warns that many coastal soils are sandy and hold water poorly and advises adding organic matter; test before planting.",
+    "now": "The 1987 Clatsop County soil survey could not be opened for this check, so the texture, the pH range of 5.2–6.3 and the water holding are an editor’s estimate; test before planting.",
+    "why": "No OSU source found for “many coastal soils are sandy and hold water poorly”; removed."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Seaside’s station nearby logs measurable rain on about 129 days a year (1991–2020)",
+    "now": "Seaside’s station, about 11 km north-northeast, averages about 1,950 mm of precipitation and measurable precipitation on about 181 days a year (1991–2020 normals)",
+    "why": "NCEI 1991–2020 normals: 181.1 days with at least 0.01 in; 129 is the count of days with at least 0.10 in (about 2.5 mm). Station annual total added per owner note."
+   },
+   {
+    "field": "experience.texture",
+    "was": "landslides closed Ecola State Park’s road through the winter of 2025–26",
+    "now": "landslides closed Ecola State Park from December 2025 until April 2026",
+    "why": "The whole park was closed, not just its road."
+   },
+   {
+    "field": "history.why",
+    "was": "Cannon Beach faces the open Pacific with no bay or island in between, and",
+    "now": "Cannon Beach faces the open Pacific, and",
+    "why": "Haystack Rock and the Needles are islets offshore; the absence claim was not sourced."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "fenced off dry sand for his guests",
+    "now": "fenced off dry sand above the high-tide line for private use",
+    "why": "Wikipedia (Oregon Beach Bill) says he reserved it for private use."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "Haystack Rock is basalt from lava flows that poured west about 15–17 million years ago, according to the sources Wikipedia cites; erosion later cut it off from the shore.",
+    "now": "The National Park Service describes Haystack Rock, 235 ft (about 72 m) high, as basalt that formed some 17 million years ago when lava flowed down the old Columbia River drainage and intruded soft marine sediments; erosion and uplift later exposed it.",
+    "why": "Geology restated from the NPS Haystack Rock page, per the owner note (federal source for Haystack Rock facts)."
+   },
+   {
+    "field": "profile.citations[NCEI Seaside].note",
+    "was": "about 129 days of at least 0.01 in (0.25 mm)",
+    "now": "about 181 days of at least 0.25 mm and about 129 days of at least 2.5 mm",
+    "why": "NCEI annual normals: GE001HI 181.1, GE010HI 128.6."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "with measurable rain on about 129 days",
+    "now": "with measurable precipitation on about 181 days",
+    "why": "NCEI 1991–2020: 181.1 days at or above 0.01 in."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "The city draws its water mainly from springs that feed Ecola Creek, with the creek itself as a backup, and its 2020 water plan reports that drought-like conditions twice cut spring flows sharply.",
+    "now": "The city’s water comes from three springs, and because their output varies with the seasons an intake on the west fork of Ecola Creek supplements them as needed, according to the state’s review of the 2017 water master plan.",
+    "why": "No 2020 plan or drought wording found; the 2017 master plan review describes the springs and creek intake."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "DOGAMI’s evacuation brochure for Cannon Beach warns that a local tsunami can come onshore within 15 to 20 minutes of the earthquake, before an official warning can arrive, so the shaking may be the only signal; it advises leaving on foot for high ground.",
+    "now": "DOGAMI warns that a Cascadia tsunami can reach the Oregon coast within 15 to 20 minutes, and Clatsop County tells residents not to wait for a siren or other official warning but to go to high ground on foot as soon as the shaking stops.",
+    "why": "Attributed to the DOGAMI tsunami FAQ and Clatsop County guidance that state it; the Cannon Beach brochure could not be read."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[Wildfire smoke].note",
+    "was": "EPA expects the Northwest’s average burned area to more than double by 2100; smoke blanketed Clatsop County in September 2020.",
+    "now": "EPA expects the Northwest’s average burned area to more than double by 2100; in September 2020 smoke from Oregon’s large wildfires brought significantly poor air to Clatsop County.",
+    "why": "“Smoke blanketed Clatsop County” restated in the county health department’s own terms."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.whyDistinct",
+    "claim": "An Oregon State University study notes that the cool upwelled water promotes fog",
+    "why": "No OSU study making this link was found; a search returned only separate upwelling and fog studies."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Zucchini, leeks and onions",
+    "why": "No OSU Extension coastal source naming these was found."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "An Extension answer adds Enterprise, Pristine and Redfree and advises two varieties on dwarf or semi-dwarf rootstock",
+    "why": "The Ask Extension page could not be confirmed."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "An Oregon State University study notes that the cool upwelled water promotes fog.",
+    "why": "No such OSU study was found."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "against about a quarter of those in Seaside’s inundation zone",
+    "why": "No Seaside survival figure was found in the report’s summary."
+   }
+  ]
  }
 }

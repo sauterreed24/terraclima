@@ -10,23 +10,22 @@
   "name": "Stanley (Sawtooth Valley)",
   "lat": 44.2157,
   "lon": -114.9319,
-  "elevationM": 1947,
-  "reliefContext": "High enclosed valley east of the Sawtooth Mountains; the valley floor is a classic cold sink drained by the Salmon River.",
-  "biome": "Montane sagebrush / lodgepole",
-  "koppen": "Dfc",
+  "elevationM": 1917,
+  "reliefContext": "Stanley lies at an elevation of 1,917 m at the north end of the Sawtooth Valley, where the Salmon River turns east. The valley, about 48 km long, is walled by the Sawtooth Mountains to the west and the White Cloud Mountains to the east, whose Castle Peak reaches 3,601 m; its floor climbs southward to over 2,290 m below Galena Summit, so the town sits at the valley’s low end.",
+  "biome": "Montane meadows on the valley floor, with lodgepole pine forest on the surrounding moraines and slopes",
+  "koppen": "Dsc",
   "archetypes": [
    "cold-air-pool",
-   "frost-hollow",
-   "alpine-tundra"
+   "frost-hollow"
   ],
   "drivers": [
    "cold-air-drainage",
    "inversion",
    "elevation-lapse-rate"
   ],
-  "summaryShort": "Often the coldest place in the Lower 48 — a high valley so effective at radiative cooling that summer frosts happen any month of the year.",
-  "summaryImmersive": "Stanley sits in the Sawtooth Valley at nearly 2,000 m, ringed by 3,000 m peaks. The valley's shape — broad, flat, ringed — is textbook cold-air pool geometry. On clear calm nights, any time of year, cold air drains off the peaks into the valley and settles under an inversion lid. Summer highs can hit 27°C while the following dawn reaches −4°C. The town has recorded a frost in every calendar month; its July minimum averages only about 2°C. In winter, the national news regularly picks up Stanley's overnight low on cold outbreaks — sometimes colder than points in Montana or North Dakota.",
-  "whyDistinct": "Small enclosed high-altitude valley + dry, clear continental-interior air + lack of nighttime mixing = near-perfect radiative cooling. Same mechanism as Peter Sinks, Utah and Rogers Pass, Montana (world-record cold), but inhabited.",
+  "summaryShort": "A town of 116 on the Sawtooth Valley floor whose weather station, in its 1991–2020 normals, logs frost on about 294 nights a year, nine of them in July.",
+  "summaryImmersive": "On a still July morning in Stanley, frost can whiten the meadows by the Salmon River, and by afternoon the air is near 27 °C. The town sits at an elevation of 1,917 m at the north end of the Sawtooth Valley, with the jagged Sawtooths to the west and the White Clouds to the east, and the Sawtooth National Recreation Area surrounds it. Its weather station’s 1991–2020 normals count about 294 nights a year at or below freezing and about 60 at or below −17.8 °C. The usual explanation is cold air sliding off the slopes on clear, calm nights and settling on the valley floor. The station measures the cold; no network of slope and valley thermometers was found, so the pooling itself is inferred from terrain. Summers are short and dry, winters long and snowy, and the nearest large towns are a mountain drive away.",
+  "whyDistinct": "On clear, calm nights the ground and snow lose heat to a dry sky, and the chilled air, being denser, drains downslope and gathers on the lowest ground beneath warmer air. Stanley sits at the low northern end of a valley whose floor rises southward to over 2,290 m and whose walls stand above 3,200 m, a shape that favours such pooling. When the atlas corrected its 1 km climate grid to the town station, the station’s nights ran colder by 3–6 °C than the grid’s. That contrast is measured; that drainage and pooling cause it is inference from terrain, the explanation Wikipedia’s climate summary also gives.",
   "climate": {
    "tempHighC": [
     -2,
@@ -100,83 +99,94 @@
    ],
    "annualPrecipMm": 530,
    "frostFreeDays": 28,
-   "hardinessZone": "3a",
+   "hardinessZone": "3b",
    "chillHours": 3500,
    "diurnalSummerC": 22,
    "diurnalWinterC": 15
   },
   "soil": {
-   "texture": "Glacial till, silt loam, gravelly",
+   "texture": "Granitic glacial deposits: moraines and outwash left by Pleistocene glaciers from the Sawtooth Range; texture not confirmed from a soil survey",
    "drainage": "good",
    "phRange": [
     6.2,
     7.2
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The Sawtooth Range was extensively glaciated in the Pleistocene, and the Forest Service says intense glaciation left moraines, now forested, along the base of the mountains, which are built mostly of the granitic Sawtooth, Idaho and Atlanta batholiths. No published soil pH for the town was found, so the pH range shown is an editor’s estimate, as are drainage and water holding; a soil test is the only way to know a given lot."
   },
   "growability": {
    "score": 24,
+   "hardinessZone": "3b",
    "growsWell": [
-    "Hardy greens",
-    "Potatoes (short-season)",
-    "Root vegetables",
-    "Arctic raspberry"
+    "Frost-hardy cool-season vegetables, the group University of Idaho Extension says can be grown in most of Idaho’s short-season, high-altitude areas",
+    "Leafy greens and root crops under row cover or in a cold frame (editor’s reading)",
+    "Native wildflowers, which the Forest Service says are best seen in late spring after the snow melts and the ground warms"
    ],
    "tricky": [
-    "Tomatoes, peppers, most garden staples"
+    "Tender warm-season vegetables such as tomatoes and peppers, which frost damages and which need a long, warm season",
+    "Fruit trees and most ornamental woody plants, whose choices Extension calls severely restricted in short-season, high-altitude Idaho",
+    "Anything left uncovered on a clear summer night: the station averages about nine July nights at or below freezing (1991–2020)"
    ],
-   "homeGarden": "Frost-free season is sometimes under 30 days. Short-season cultivars and season extension are mandatory."
+   "orchard": "University of Idaho Extension notes that choices of hardy woody plants are severely restricted in the state’s short-season, high-altitude regions. With freezing nights in every month at the Stanley station and a median freeze-free run of about 13 days (1991–2020 normals), the editor does not expect tree fruit to ripen reliably outdoors here.",
+   "homeGarden": "Extension Bulletin 857 lists Stanley among Idaho’s short-season sites, with about 15 frost-free days, and the USDA’s 2023 map shades the valley floor zone 3b. A garden here means cold-hardy greens and roots, row covers, cold frames or a greenhouse, and a plan for frost in midsummer."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The 2024 Wapiti Fire burned more than 520 km² across Boise and Custer counties, destroyed eight homes and forced evacuation of Lower Stanley in late August; the 2022 Ross Fork Fire destroyed most remaining structures at Sawtooth City. EPA expects the area burned in the Northwest to more than double by 2100."
    },
    "flood": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Stanley sits where the young Salmon River turns east, and its flow follows snowmelt; EPA expects melt to come earlier, raising late-winter and early-spring flows. No local flood history was found, so the level is an editor’s estimate."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Summers are dry: the station-corrected record gives about 6 mm of rain in July and a longest dry spell averaging about 44 days, and EPA says summer flow in some Idaho streams may be 50 percent less by mid-century."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The station-corrected record averages 0.2 days a year above 35 °C, and the highest reading in the station’s table, which runs from 1916, is 37 °C."
    },
    "extremeCold": {
     "level": "very-high",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The Stanley station’s NCEI 1991–2020 normals give about 60 nights a year at or below −17.8 °C; the National Weather Service figures in its climate table put the lowest reading of an average year (1991–2020) near −35.6 °C, and the lowest since 1916 at −48 °C."
    },
    "smoke": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 27 August 2024 the Wapiti Fire threw embers across SH-21 and a spot fire took hold northwest of Lower Stanley after, InciWeb reported, smoke limited helicopters’ visibility; EPA notes that increasing wildfires pollute the air."
    },
    "storm": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The main road south climbs SH-75 over Galena Summit, at an elevation of 2,652 m and described as the highest highway summit in the Northwest, so winter storms can slow or close access (editor’s reading)."
    },
    "landslide": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The magnitude 6.5 earthquake of 31 March 2020, centred about 32 km north-northwest of town, was followed by overflights that found avalanches it may have caused and a few landslides across minor highways, and the Sawtooth Fault, about 64 km long, runs through the valley."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland: Redfish Lake’s sockeye travel over 1,400 km by river from the ocean."
    }
   },
-  "localContrast": [
-   {
-    "radiusKm": 25,
-    "winterLowDeltaC": -8,
-    "note": "vs surrounding ridges during inversion events."
-   }
-  ],
   "nearbyContrasts": [
    {
     "placeId": "gunnison-co",
     "label": "Gunnison, CO",
-    "note": "Same cold-pool archetype at similar elevation — Stanley's basin is tighter, though Gunnison's winter nights run colder still."
+    "note": "Another inhabited cold pool, at an elevation of about 2,347 m in Colorado. In the atlas records its January nights average colder by about 2.5 °C than Stanley’s, but its summers are far kinder to gardens: about 88 frost-free days a year against about 10 here."
+   },
+   {
+    "placeId": "driggs-id",
+    "label": "Teton Valley (Driggs), ID",
+    "note": "About 311 km east, at a similar elevation of about 1,873 m. The atlas record gives Driggs about 103 frost-free days and a coldest night of an average year of about −26 °C, against about 10 days and −32 °C at Stanley."
    }
   ],
   "scores": {
@@ -188,111 +198,1066 @@
    "tradeoff": 74
   },
   "relocationFit": [
-   "extreme-cold enthusiasts",
-   "river guides",
-   "off-grid homesteaders"
+   "deep solitude",
+   "outdoor and river guiding",
+   "seasonal lodging work",
+   "cold-climate living"
   ],
   "travelFit": [
    "Sawtooth backpacking",
    "Salmon River rafting",
-   "dark-sky observers (Central Idaho DSR)"
+   "dark-sky stargazing",
+   "alpine lakes",
+   "mining history"
   ],
-  "whoWouldLove": "People who find 30°C diurnal swings clarifying and silence medicinal.",
-  "whoMightNot": "Gardeners; anyone whose knees mind persistent cold.",
+  "whoWouldLove": "People who want cold, clear nights, dark skies, a town of about a hundred people, and lakes, peaks and the Salmon River close to the door.",
+  "whoMightNot": "Gardeners who want tomatoes outdoors, anyone who needs a large town’s services close at hand, and people who dread long winters with about 60 nights a year at or below −17.8 °C.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 36,
    "accessFriction": 56,
+   "note": "The 2020 census counted 116 residents and 169 housing units. Two state highways meet in town, SH-21 (the Ponderosa Pine Scenic Byway) and SH-75; the Wapiti Fire closed SH-21 west of Stanley from 20 August 2024 until it reopened between Lowman and Stanley on 20 September 2024. The Forest Service’s Stanley Ranger Station is listed as closed to visitors.",
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Stanley",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Stanley, Idaho (population, housing units, highways)",
+     "url": "https://en.wikipedia.org/wiki/Stanley,_Idaho"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "USDA Forest Service — Stanley Ranger Station, Sawtooth National Recreation Area",
+     "url": "https://www.fs.usda.gov/r04/sawtooth/offices/stanley-ranger-station-sawtooth-national-recreation-area"
+    },
+    {
+     "label": "InciWeb — Wapiti Fire update, 20 September 2024 (SH-21 open to public traffic; read via search results)",
+     "url": "https://inciweb.wildfire.gov/incident-publication/idbof-wapiti-fire/wapiti-fire-update-09-20-2024"
     }
    ]
-  }
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Stanley",
+    "role": "hub",
+    "population": "116 (2020)",
+    "note": "Town where SH-21 meets SH-75 at the bend of the Salmon River; the 2020 census counted 169 housing units, and the town is surrounded by the Sawtooth National Recreation Area."
+   },
+   {
+    "name": "Lower Stanley",
+    "role": "hamlet",
+    "note": "Small settlement on the Salmon River near the town; it was evacuated as the Wapiti Fire advanced in late August 2024."
+   },
+   {
+    "name": "Clayton",
+    "role": "village",
+    "population": "10 (2020)",
+    "note": "Founded in 1881 as a smelter site for nearby mines, on SH-75 beside the Salmon River about 44 km east of Stanley."
+   },
+   {
+    "name": "Custer",
+    "role": "ghost-town",
+    "note": "Mining town established in 1877 on Yankee Fork Road, about 27 km northeast of Stanley; now a National Register historic district, mostly within Land of the Yankee Fork State Park."
+   },
+   {
+    "name": "Sawtooth City",
+    "role": "ghost-town",
+    "note": "Mining camp founded after a mine opened in 1878, at an elevation of 2,238 m about 36 km south-southeast of Stanley; most remaining structures burned in the 2022 Ross Fork Fire."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Redfish Lake",
+    "kind": "water",
+    "season": "summer",
+    "note": "The largest lake in the Sawtooth National Recreation Area, centred about 11 km south of town, with campgrounds, beaches, trailheads and Redfish Lake Lodge, which runs a summer cross-lake ferry for hikers; its visitor center is described as the oldest National Forest visitor center in the contiguous US."
+   },
+   {
+    "label": "Stanley Lake beneath McGown Peak",
+    "kind": "vista",
+    "season": "summer",
+    "note": "Lake at an elevation of 1,985 m about 11 km west-northwest of town, reached by a 5 km spur road from SH-21, with three campgrounds, a day-use area, a boat launch and trails."
+   },
+   {
+    "label": "Stargazing in the Central Idaho Dark Sky Reserve",
+    "kind": "stargazing",
+    "season": "year-round",
+    "note": "Designated on 18 December 2017 as the first gold-tier dark sky preserve in the United States; SH-75 between Redfish and Pettit lakes roughly traverses its core areas."
+   },
+   {
+    "label": "Raft or kayak the Salmon River",
+    "kind": "water",
+    "season": "summer",
+    "note": "The Salmon, which turns east at Stanley, is popular for whitewater rafting and kayaking and is described as the longest undammed river in the contiguous United States; go with an outfitter or check Forest Service river information first."
+   },
+   {
+    "label": "Custer ghost town and the Yankee Fork",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Mining town established in 1877, about 27 km northeast of Stanley, mostly within Land of the Yankee Fork State Park, which also includes the historic Yankee Fork gold dredge."
+   },
+   {
+    "label": "Stanley Museum",
+    "kind": "culture",
+    "season": "summer",
+    "note": "Run since the early 1980s by the Sawtooth Interpretive and Historical Association in the original Valley Creek Ranger Station."
+   },
+   {
+    "label": "Galena Overlook",
+    "kind": "vista",
+    "season": "summer",
+    "note": "Viewpoint at an elevation of 2,560 m just west of Galena Summit, looking over the Sawtooths and the headwaters of the Salmon; renamed in 2006 for Frank and Bethine Church."
+   },
+   {
+    "label": "Late-spring wildflowers",
+    "kind": "nature",
+    "season": "spring",
+    "note": "The Forest Service says viewing is best in late spring after the snow melts; the Stanley Basin has three endemic sensitive plants, Stanley whitlow grass, Stanley thlaspi and guardian buckwheat."
+   }
+  ]
  },
  "experience": {
-  "feel": "Stanley feels like the bottom of a cold bowl: the Sawtooth Valley, at almost 2,000 m, traps cold air on calm nights, so even July mornings flirt with frost and winter lows rank among the coldest in the lower 48 — beneath peaks and lakes that make it one of the most beautiful high valleys in the West.",
+  "feel": "Thin, dry air and cold nights: even in July the town station logs frost on about nine nights, while afternoons reach about 27 °C, and in winter the valley floor regularly falls far below −17 °C.",
   "seasons": {
-   "winter": "Bitter at night. Afternoons average −2°C, but nights average −18°C and plunge much further when the sky clears over fresh snow. About 150 cm falls over the three months.",
-   "spring": "Snow lingers on the valley floor into April or May. Afternoons average 10°C, nights −7°C, and the road over Galena Summit can still be wintry.",
-   "summer": "Days are warm and dry, near 25°C, yet the nights average barely above freezing, so frost is possible in any week. The Salmon River runs clear, and the Sawtooths keep their snow patches.",
-   "autumn": "Gold aspens, empty trails and hard frost. Afternoons average 13°C and nights −7°C, and snow closes the high country by late October."
+   "winter": "Afternoons near −2 °C and nights near −18 °C from December to February, with about 47 winter nights at or below −17.8 °C in the station’s 1991–2020 normals. Snow lies on the ground on about 220 days a year in the atlas record.",
+   "spring": "Slow to arrive: afternoons climb from about 6 °C in March to 16 °C in May, while nights still average about −2 °C in May. The Forest Service says wildflowers are best in late spring, after the snow melts and the ground warms.",
+   "summer": "Afternoons near 25 °C and nights near 1 °C from June to August. July is the driest month, at about 6 mm, and the station still records about 39 summer nights at or below freezing (1991–2020 normals).",
+   "autumn": "Afternoons fall from about 22 °C in September to 4 °C in November and nights from about −3 °C to −11 °C. With a median freeze-free season of only about 13 days at the station, autumn frost follows summer warmth almost without a gap."
   },
-  "travelerFit": "Visitors come for Redfish Lake, backpacking in the Sawtooths, rafting on the Salmon and its Middle Fork, hot springs, and very dark night skies.",
-  "residentFit": "Only a handful of people stay the winter. They are guides, innkeepers and others who want exactly this much solitude and cold.",
-  "texture": "Cold is the defining fact, with frost in every month and a growing season too short for a garden. Wildfire smoke now fills the valley in many late summers, and services are an hour or more away."
+  "travelerFit": "Visitors come for Redfish and Stanley lakes, backpacking and climbing in the Sawtooths, rafting on the Salmon, mining history at Custer, and the dark skies of the Central Idaho Dark Sky Reserve.",
+  "residentFit": "The 2020 census counted 116 people in town. Year-round life suits those who work in recreation and lodging or want deep quiet, and who accept long winters, frost in summer and a long drive to a large town.",
+  "texture": "The cold that makes Stanley known also limits it: gardens are a gamble and the valley’s forests burn. The 2024 Wapiti Fire forced evacuations at Lower Stanley, and the 2020 magnitude 6.5 earthquake struck about 32 km north-northwest of town."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Stanley Ranger Station records",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to GHCN-Daily USC00108676 Stanley (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Stanley, ID (USC00108676), monthly normals",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "note": "Station at an elevation of 1,905 m; nights at or below 0 °C by month, including 8.7 in July; no monthly snowfall normal is published for this station.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00108676.csv"
    },
    {
-    "label": "Idaho Climate Office — Sawtooth Valley cold-pool analysis",
-    "kind": "academic"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Stanley, ID (USC00108676), annual and seasonal normals",
+    "kind": "noaa",
+    "note": "293.5 nights a year at or below 0 °C; 60 at or below −17.8 °C; median freeze-free (0 °C) season 13 days.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00108676.csv"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "Wikipedia — Stanley, Idaho (history, census, climate table with NWS extremes from 1916)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Stanley,_Idaho"
+   },
+   {
+    "label": "Wikipedia — Sawtooth Valley",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sawtooth_Valley"
+   },
+   {
+    "label": "Wikipedia — Sawtooth National Recreation Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sawtooth_National_Recreation_Area"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Idaho (EPA 430-F-16-014, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Idaho",
+    "kind": "usda",
+    "note": "The Sawtooth Valley floor near Stanley is shaded zone 3b (−37.2 to −34.4 °C).",
+    "url": "https://planthardiness.ars.usda.gov/system/files/ID300_HS.png"
+   },
+   {
+    "label": "USDA Forest Service — Celebrating Wildflowers: Sawtooth Valley",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/wildflowers/regions/intermountain/SawtoothValley/index.shtml"
+   },
+   {
+    "label": "Wikipedia — Redfish Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Redfish_Lake"
+   },
+   {
+    "label": "Wikipedia — Sockeye salmon (Redfish Lake migration; Snake River listing)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sockeye_salmon"
+   },
+   {
+    "label": "Wikipedia — Salmon River (Idaho)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Salmon_River_(Idaho)"
+   },
+   {
+    "label": "Wikipedia — Tukudeka",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tukudeka"
+   },
+   {
+    "label": "Wikipedia — Sheepeater War",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sheepeater_War"
+   },
+   {
+    "label": "Wikipedia — 2020 Central Idaho earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2020_Central_Idaho_earthquake"
+   },
+   {
+    "label": "Wikipedia — Central Idaho Dark Sky Reserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Central_Idaho_Dark_Sky_Reserve"
+   },
+   {
+    "label": "Wikipedia — 2024 Idaho wildfires (Wapiti Fire)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2024_Idaho_wildfires"
+   },
+   {
+    "label": "Wikipedia — Sawtooth City, Idaho",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sawtooth_City,_Idaho"
+   },
+   {
+    "label": "Wikipedia — Galena Summit",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Galena_Summit"
+   },
+   {
+    "label": "Wikipedia — Sawtooth Range (Idaho)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sawtooth_Range_(Idaho)"
+   },
+   {
+    "label": "G. King (2007), The Hottest and Coldest Places in the Conterminous United States, Yearbook of the Association of Pacific Coast Geographers 69 (abstract read via search results)",
+    "kind": "academic",
+    "url": "https://muse.jhu.edu/article/218990"
+   },
+   {
+    "label": "University of Idaho Extension — Bulletin 857, Introduction to Short-Season Gardening in Idaho (Stanley: zone 3, 15 frost-free days; read via search results)",
+    "kind": "other",
+    "url": "https://www.uidaho.edu/extension/publications/bul-0857"
+   },
+   {
+    "label": "Wikimedia Commons — McGown Peak reflected on Stanley Lake, Idaho (CC BY 2.0, Frank Kovalchek)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:McGown_Peak_reflected_on_Stanley_Lake,_Idaho.jpg"
+   },
+   {
+    "label": "Wikipedia — Stanley Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Stanley_Lake"
+   },
+   {
+    "label": "Wikipedia — Clayton, Idaho",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clayton,_Idaho"
+   },
+   {
+    "label": "Wikipedia — Custer, Idaho",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Custer,_Idaho"
+   },
+   {
+    "label": "Wikipedia — Land of the Yankee Fork State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Land_of_the_Yankee_Fork_State_Park"
+   },
+   {
+    "label": "Wikipedia — Cecil D. Andrus–White Clouds Wilderness",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cecil_D._Andrus%E2%80%93White_Clouds_Wilderness"
+   },
+   {
+    "label": "USDA Forest Service — Geologic wonders: glacial activity (Sawtooth National Forest, Galena Overlook)",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r04/recreation/geologic-wonders/glacial-activity"
+   },
+   {
+    "label": "InciWeb — Wapiti Fire daily update, 28 August 2024 (spotting across SH-21; read via search results)",
+    "kind": "other",
+    "url": "https://inciweb.wildfire.gov/incident-publication/idbof-wapiti-fire/wapiti-fire-daily-update-wednesday-08-28-2024"
+   },
+   {
+    "label": "InciWeb — Wapiti Fire update, 20 September 2024 (SH-21 reopened; read via search results)",
+    "kind": "other",
+    "url": "https://inciweb.wildfire.gov/incident-publication/idbof-wapiti-fire/wapiti-fire-update-09-20-2024"
+   },
+   {
+    "label": "Idaho Transportation Department — Lower Stanley evacuating due to Wapiti Fire (read via search results)",
+    "kind": "other",
+    "url": "https://itd.idaho.gov/news/lower-stanley-evacuating-due-to-wapiti-fire/"
+   },
+   {
+    "label": "Idaho Fish and Game — Sockeye salmon conservation (Lonesome Larry, 1992; read via search results)",
+    "kind": "other",
+    "url": "https://idfg.idaho.gov/conservation/sockeye"
+   },
+   {
+    "label": "University of Idaho Extension — Bulletin 861, herbaceous ornamentals (“choices for hardy woody plants are severely restricted”; read via search results)",
+    "kind": "other",
+    "url": "https://www.uidaho.edu/extension/publications/bul-0861"
+   },
+   {
+    "label": "University of Idaho Extension — Bulletin 863, choosing and growing adapted vegetable varieties (read via search results)",
+    "kind": "other",
+    "url": "https://verso.uidaho.edu/esploro/outputs/report/Short-Season-High-Altitude-Gardening-Choosing-and-Growing/996749628301851"
+   },
+   {
+    "label": "USDA Forest Service — Stanley Ranger Station, Sawtooth National Recreation Area",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r04/sawtooth/offices/stanley-ranger-station-sawtooth-national-recreation-area"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km means for 1996–2025, corrected to GHCN-Daily station USC00108676 (Stanley, 0.6 km away, 28 overlapping years), because the town station’s nights ran colder and its precipitation lower than the grid. Frost and cold-night counts and the freeze-free season are the station’s NCEI 1991–2020 normals; NCEI publishes no monthly snowfall normal for this station, so the prose gives no snowfall amount and the stored snowfall series is a legacy value. Cold-air pooling is inferred from terrain and the station record, not measured by a slope-and-valley network. Hazard levels, scores, soil texture and the pH range are editorial estimates.",
   "climateChange": {
-   "outlook2050": "Shorter snow season; summer highs warmer by ~3°C; frost frequency slightly reduced but cold-pool geometry persists.",
-   "outlook2100": "Cold-pool mechanism is geometric, not meteorological — the valley will continue producing extreme lows even as averages warm.",
+   "outlook2050": "EPA says most of Idaho warmed by about 0.6–1.1 °C over the past century, that April snowpack depth has fallen at a measuring site near Galena Summit and at another in the valley below, and that summer flow in some streams may be 50 percent less by mid-century. In the atlas record, 1996–2025 summer afternoons run about 0.5 °C warmer than the 1991–2020 means and January nights about 0.3 °C colder: too short a window to call a local trend.",
+   "outlook2100": "EPA expects the area of Northwest forest burned in an average year to more than double by the end of the century, and mountain pine beetle infestations to spread in the coming decades. No source found projects how the valley’s calm-night cold will change; in the editor’s reading it depends on terrain and clear, still nights as much as on average temperature, so hard frosts are likely to stay part of Stanley’s climate.",
    "keyShifts": [
     {
-     "variable": "Snowpack depth",
-     "direction": "down"
+     "variable": "Snowpack",
+     "direction": "down",
+     "note": "EPA: April snowpack depth has decreased near Galena Summit and at a site in the valley below, and has declined at most Idaho sites since the 1950s."
     },
     {
-     "variable": "Summer heat",
-     "direction": "up"
+     "variable": "Summer streamflow",
+     "direction": "down",
+     "note": "EPA: earlier melt raises late-winter and spring flows but lowers summer flows, by as much as 50 percent in some streams by mid-century."
     },
     {
-     "variable": "Fire season",
-     "direction": "up"
+     "variable": "Area burned",
+     "direction": "up",
+     "note": "EPA: climate change is likely to more than double the Northwest forest area burned in an average year by 2100."
     },
     {
-     "variable": "Extreme cold frequency",
-     "direction": "down"
+     "variable": "Pine beetle infestation",
+     "direction": "up",
+     "note": "EPA expects more Northwest pine forest infested; a 1998–2010 outbreak already killed thousands of lodgepole pines in the Sawtooth Valley."
     }
    ],
-   "resilienceNote": "Geographic drivers of cold are robust; dependent economy (fishing, skiing, tourism) is more climate-exposed than the climate itself."
-  }
+   "resilienceNote": "In the editor’s reading, Stanley’s cold nights rest on the valley’s shape and dry, clear air and should persist, while the things the town lives on (snow, cold rivers for salmon, forests and clean summer air) are the parts most exposed to warming and fire."
+  },
+  "deepSections": [
+   {
+    "id": "counting-the-cold",
+    "title": "Counting the cold: what the station measures",
+    "paragraphs": [
+     "Stanley’s reputation rests on a cooperative weather station in town, NOAA’s USC00108676, at an elevation of 1,905 m. Its 1991–2020 normals count about 294 nights a year at or below 0 °C, with freezing nights in every month: about nine in July and fifteen in August. About 60 nights a year fall to −17.8 °C or lower, and the median run of days between spring and autumn freezes is only about 13.",
+     "The often-repeated claim that Stanley is the coldest place in the lower 48 needs care. A 2007 study by Guy King, using National Weather Service daily extremes published in USA Today for 1995–2005, found that “Stanley, Idaho, had the highest number of coldest days (398)”, yet its abstract concludes that no single place in the conterminous United States can claim to be the coldest. The same abstract names Darwin Ranch, Wyoming, as coldest by mean yearly minimum and Mount Washington, New Hampshire, by mean yearly temperature. The station’s lowest reading since 1916 is −48 °C.",
+     "The atlas climate record uses a 1 km Daymet grid for 1996–2025, corrected to this station because the grid ran warmer at night. Its averages are close to the station’s normals but not identical, since the periods differ; where this page gives a count of frost nights or cold nights, it comes from the station."
+    ]
+   },
+   {
+    "id": "why-cold-air-settles",
+    "title": "Why cold air settles in the Sawtooth Valley",
+    "paragraphs": [
+     "The valley is about 48 km long, with the Sawtooths on one side, the White Clouds on the other and a floor that falls from over 2,290 m below Galena Summit to about 1,917 m at Stanley. On clear, calm nights the snow and ground radiate heat to a dry sky, the air touching them cools and grows dense, and it can drain down slopes and along the valley toward the lowest ground.",
+     "That is the explanation Wikipedia’s climate summary gives for Stanley’s cold: a protected valley that traps cold air from the surrounding mountains and creates strong temperature inversions. The measured part is the station itself, whose nights ran colder by 3–6 °C than the surrounding 1 km grid when the atlas corrected the grid to it. No network of thermometers on the valley slopes was found, so how deep the cold layer is, and how much warmer the benches stay, is inferred rather than measured.",
+     "The USDA’s 2023 hardiness map, built by the PRISM Climate Group from 1991–2020 extreme-minimum temperatures, picks out a matching pattern: a narrow band of zone 3b along the valley floor near Stanley, shaded colder than much of the surrounding mountain country. A map pattern is still a model of the cold, not a slope measurement, but it agrees with the station."
+    ]
+   },
+   {
+    "id": "fire-beetles-snow",
+    "title": "Fire, beetles and a thinning snowpack",
+    "paragraphs": [
+     "Between 1998 and 2010 a mountain pine beetle outbreak killed thousands of lodgepole pines across the Sawtooth Valley, and the Forest Service has since used prescribed fire, logging and thinning to cut fuels, with plans shaped by local residents through the Sawtooth Valley Wildfire Collaborative.",
+     "The fires came anyway. The 2022 Ross Fork Fire destroyed most of the remaining structures at Sawtooth City, and in 2024 the lightning-caused Wapiti Fire grew to more than 520 km² across Boise and Custer counties, destroyed eight homes, threw embers across SH-21 northeast of Valley Creek and forced evacuation of Lower Stanley. EPA expects the area burned in the Northwest to more than double by 2100.",
+     "Snow is the other exposure. EPA cites a long-term measuring site near Galena Summit, at the head of the valley, where April snowpack depth has decreased, as it has at another site in the valley below. Less snow means earlier runoff and lower summer flows, which matters for the cold-water fish the upper Salmon still holds."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Stanley sits in a broad, high valley at nearly 2,000 m, ringed by the Sawtooths and drained by the Salmon. On clear, calm nights, cold air slides off 3,000 m peaks and ponds on the valley floor under an inversion lid. Dry continental air radiates heat to space efficiently; peat and grass do not store it. Frost can occur in any month, and winter readings often undercut much of the northern Plains. The town is an inhabited cold sink of the same family as other Rocky Mountain frost hollows, tightened by elevation and enclosure.",
-  "seasons": {
-   "winter": "Brutally cold on clear nights — afternoons hovering around freezing, nights near −18°C, and still mornings when cold air pools in the basin and the thermometer can plunge below −35°C, making Stanley the coldest spot in the lower forty-eight on the national weather map. Snow piles up steadily, the Sawtooths glitter, and the town of barely a hundred people hunkers down while snowmobilers and backcountry skiers come for the powder.",
-   "spring": "A slow thaw — afternoons climbing from about 5°C in March to 15°C by late May, but nights stay well below freezing well into May, and snow lingers in the forests into June. The Salmon River swells with snowmelt, elk and deer return to the valley meadows, and the first wildflowers appear in the sagebrush.",
-   "summer": "Warm, dry days and freezing nights — afternoons near 26°C, but nights that can drop to around 0°C even in July, with frost possible any month. Clear skies and thin air make for brilliant stargazing. River rafters and hikers fill the valley, and wildfire smoke can drift in from late July.",
-   "autumn": "Short, golden and frosty — September afternoons near 21°C but nights already below freezing, aspens and willows turning gold along the river, and the first snow often dusting the Sawtooths by late September. By November afternoons barely reach 5°C, snow is settling in, and the town empties until the snowmobilers arrive."
-  },
+  "why": "Stanley lies at an elevation of 1,917 m at the low, northern end of the Sawtooth Valley, where the Salmon River turns east. Mountains above 3,200 m wall the valley on both sides. On clear, calm nights the snow and ground lose heat to a dry sky, and the chilled air is thought to drain off the slopes and settle on the valley floor. The town station records the result: freezing nights in every month of the 1991–2020 normals and about 60 nights a year at or below −17.8 °C. The draining and pooling are inferred from terrain; no slope network measures them.",
   "history": [
-   "In the summer of 1992, biologists at Redfish Lake, just south of Stanley, waited for the year's run of sockeye salmon to return from the Pacific. These fish make the longest and highest migration of any sockeye in the world, swimming some 1,450 km up the Columbia, Snake and Salmon rivers and climbing nearly 2,000 m higher to reach the lake where they were born. The lake got its name because in the nineteenth century so many spawning salmon crowded its shallows that the water seemed to turn red. That year, only one fish came back: a male that the biologists nicknamed Lonesome Larry. His genes went into a captive-breeding program that has kept the run alive, and in good years, hundreds of sockeye now make it home.",
-   "The Sawtooth Valley was the home of the Tukudeka, the Mountain Shoshone known as Sheepeaters for the bighorn sheep they hunted; they fished salmon and moved with the seasons through the mountains. Fur trappers crossed the basin in the 1820s but found few beaver. In 1863 a party of gold prospectors led by Captain John Stanley, a Civil War veteran, explored the valley and left behind his name. Mining camps sprang up in the surrounding hills — Custer, Bonanza, Vienna — and in 1879 the army fought the Sheepeater War, forcing the Tukudeka onto reservations. When the mines played out, the camps were abandoned, and a few ranchers stayed on in the cold valley.",
-   "Stanley stayed tiny; its streets were not even surveyed until 1919, and it still has only about a hundred year-round residents. In the late 1960s a mining company proposed a huge open-pit molybdenum mine in the White Cloud Mountains east of the valley, and the fight against it helped elect an Idaho governor and persuaded Congress to protect the area. In 1972 President Nixon signed the law creating the Sawtooth National Recreation Area, which preserves both the mountains and the ranching character of the valley. In 2017 the region became the first International Dark Sky Reserve in the United States, protecting the brilliant starry skies above Stanley."
+   "The Tukudeka, the Mountain Sheepeaters, a band of Shoshone, had homelands along the Salmon River in the Sawtooth Mountains, hunting bighorn sheep and fishing mountain streams with weirs. Hudson’s Bay Company trappers reached the Stanley Basin in the 1820s but mostly avoided it for lack of beaver. In 1863 or 1864 Captain John Stanley, a Confederate veteran, led 23 prospectors through the basin; they found little gold and moved on. The town was not surveyed until 1919.",
+   "Mining shaped the surrounding country first: Custer in the Yankee Fork was established in 1877, Sawtooth City grew after a mine opened in 1878, and Clayton was founded in 1881 as a smelter site. The camps faded, and in 1972 Congress created the Sawtooth National Recreation Area around Stanley to protect the area’s “natural, scenic, historic, pastoral, and fish and wildlife values”. Today the town is surrounded by it.",
+   "In 1879 the Tukudeka were blamed, without evidence, for the killing of five Chinese miners near Loon Creek, and the Army campaign that followed, the Sheepeater War, ended with 51 captured and moved to the Fort Hall Reservation. Tukudeka descendants are enrolled today in the Shoshone-Bannock Tribes of Fort Hall and the Eastern Shoshone of Wind River. Stanley itself stays small: 116 people in 2020, up from 63 in 2010, and in 2005 it elected a 22-year-old mayor, Hannah Stauts."
   ],
-  "deepTitle": "Salmon and sawteeth",
+  "deepTitle": "Sockeye and skies",
   "deep": [
-   "The decline of Idaho's sockeye was caused largely by the dams built on the Snake and Columbia rivers in the twentieth century. Young salmon heading downstream to the sea must pass eight dams, and many die along the way. In 1991 the Snake River sockeye became the first salmon in the Columbia basin listed as endangered under the Endangered Species Act. Debates over whether to breach the four lower Snake River dams to help the salmon have gone on for decades, and Stanley's own future as a fishing destination is tied to their outcome.",
-   "The mining camp of Custer, in the Yankee Fork valley north of Stanley, boomed in the 1880s and was abandoned by 1911; its buildings are preserved as a ghost-town museum. Nearby sits the Yankee Fork Gold Dredge, a giant floating machine that worked the river from 1940 to 1952, leaving behind kilometres of gravel tailings. The dredge is now a museum too, and the river is being restored for salmon.",
-   "The Sheepeater War of 1879 began after the deaths of several Chinese miners and two settlers were blamed on the Tukudeka, though the evidence was thin. Army troops chased small bands through some of the most rugged country in the West for months; the Sheepeaters, numbering only a few dozen fighters, eventually surrendered and were sent to the Fort Hall reservation. It was one of the last Indian wars in the Pacific Northwest.",
-   "The fight over the White Clouds in the late 1960s made Cecil Andrus, who opposed the mine, governor of Idaho in 1970; he later served as Secretary of the Interior. Senator Frank Church guided the Sawtooth bill through Congress. The White Clouds themselves were finally protected as wilderness in 2015. Stanley's ranches, rustic lodges and view of the jagged Sawtooths, rising more than 1,000 m above the valley floor, have changed little since."
+   "Redfish Lake, just south of town, is named for the sockeye salmon that once returned in such numbers that the lake shimmered red at spawning time. Its fish make the farthest inland sockeye journey, over 1,400 km by river from the ocean to a lake at an elevation of about 2,000 m. Snake River sockeye were listed as endangered in November 1991 after the Shoshone-Bannock Tribes petitioned the National Marine Fisheries Service.",
+   "In 1992, Idaho Fish and Game says, only one sockeye made it back to Redfish Lake, nicknamed Lonesome Larry, and the few adults that returned in the 1990s were taken into a captive broodstock program that kept the run alive. Wikipedia’s Salmon River article ties the run’s continuing weakness largely to four federal dams on the lower Snake River, which young fish and returning adults must pass.",
+   "Hollywood found the valley too: Clint Eastwood’s Pale Rider was filmed in the recreation area in the autumn of 1984, mostly in the Boulder Mountains, with its opening credits shot south of Stanley in front of the Sawtooths; the film was released in 1985.",
+   "The darkness above the valley is now protected as well. On 18 December 2017 the International Dark-Sky Association designated the Central Idaho Dark Sky Reserve, the first gold-tier dark sky preserve in the United States, with its core areas roughly along SH-75 between Redfish and Pettit lakes. The White Clouds east of town became wilderness on 7 August 2015 and were renamed for Governor Cecil Andrus in 2018."
   ]
  },
  "hero": {
   "file": "McGown Peak reflected on Stanley Lake, Idaho.jpg",
-  "alt": "McGown Peak reflected in Stanley Lake in the Sawtooths",
+  "alt": "McGown Peak reflected in Stanley Lake in the Sawtooth National Recreation Area, Idaho",
   "focusY": 22
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Stanley elevation 1,917 m (6,290 ft, GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stanley,_Idaho",
+    "quote": "Elevation[2] 6,290 ft (1,920 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Population 116 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stanley,_Idaho",
+    "quote": "The population was 116 at the 2020 census; up from 63 in 2010.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "About 294 nights a year at or below 0 °C, about nine in July (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00108676.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 293.5; monthly MLY-TMIN-AVGNDS-LSTH032 July 8.7, August 14.8",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 60 nights a year at or below −17.8 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00108676.csv",
+    "quote": "STANLEY, ID US: ANN-TMIN-AVGNDS-LSTH000 (nights with minimum at or below 0 °F) 60.0",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons near 27 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC July 27.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Stanley is surrounded by the Sawtooth National Recreation Area",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stanley,_Idaho",
+    "quote": "Stanley is surrounded by the Sawtooth National Recreation Area.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Valley about 48 km long; Sawtooths west, White Clouds east; Castle Peak 3,601 m; floor from just under 1,920 m near Stanley to over 2,290 m below Galena Summit",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sawtooth_Valley",
+    "quote": "Valley floor elevations range from just under 6,300 feet (1,920 m) near Stanley to over 7,500 feet (2,290 m) below Galena Summit.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Salmon River flows north through the Sawtooth Valley and turns east at Stanley",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sawtooth_National_Recreation_Area",
+    "quote": "the river flows north through the Sawtooth Valley before turning east in Stanley",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Walls above 3,200 m on both sides (Castle Peak 3,601 m east; Thompson Peak 3,266 m west)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sawtooth_Valley",
+    "quote": "11,815 feet (3,601 m) at Castle Peak … and 10,715 feet (3,266 m) at Thompson Peak in the Sawtooth Mountains to the west",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Town station nights 3–6 °C colder than the 1 km grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "town station nights 3–6°C colder and markedly drier than the grid",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Wikipedia attributes the cold to a protected valley that traps cold air, creating strong inversions",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stanley,_Idaho",
+    "quote": "The cold weather is due to Stanley's location in a protected valley that traps cold air from the surrounding mountains, creating strong temperature inversions.",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dsc: coldest month mean below −3 °C, three months above 10 °C mean, July 6.3 mm under a third of December’s 53.7 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC/lowC Jul 27.3/2.4, Jan −3.5/−18.7; precipMm Jul 6.3, Dec 53.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "USDA 2023 map shades the valley floor near Stanley zone 3b (−37.2 to −34.4 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/ID300_HS.png",
+    "quote": "Legend: 3b −37.2 to −34.4 °C; pink-purple band along the Stanley Basin and Sawtooth Valley",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Station mean annual lowest reading −35.6 °C (1991–2020), inside the 3b range",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stanley,_Idaho",
+    "quote": "Mean minimum °F (°C) … −32.0 (−35.6)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Bulletin 857 lists Stanley with 15 frost-free days, zone 3",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uidaho.edu/extension/publications/bul-0857",
+    "quote": "BUL 857 lists Stanley at 6,260 feet elevation, zone 3, with 15 frost-free days",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Choices for hardy woody plants severely restricted in short-season, high-altitude Idaho",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uidaho.edu/extension/publications/bul-0861",
+    "quote": "our choices for hardy woody plants are severely restricted",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Median freeze-free season 13 days; frost nights in every month",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00108676.csv",
+    "quote": "ANN-TMIN-PRBGSL-T32FP50 13.0; MLY-TMIN-AVGNDS-LSTH032 above 0 in all 12 months",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Frost-hardy vegetables can be grown in all or most short-season, high-altitude regions",
+    "verdict": "supported",
+    "sourceUrl": "https://verso.uidaho.edu/esploro/outputs/report/Short-Season-High-Altitude-Gardening-Choosing-and-Growing/996749628301851",
+    "quote": "frost-hardy vegetables can be grown in all or most of Idaho's short-season, high-altitude regions",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Best wildflower viewing in late spring after snow melts",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/wildflowers/regions/intermountain/SawtoothValley/index.shtml",
+    "quote": "The best wildflower viewing is in the late spring after the snow melts and the ground warms.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Three endemic sensitive plants of the Stanley Basin",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/wildflowers/regions/intermountain/SawtoothValley/index.shtml",
+    "quote": "three sensitive plant species that are endemic to the Stanley Basin: Stanley Whitlow Grass … Stanley Thalaspi … Guardian Buckwheat",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Pleistocene glaciation; forested moraines; Sawtooth, Idaho and Atlanta batholiths",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r04/recreation/geologic-wonders/glacial-activity",
+    "quote": "Intense glaciation as recent at 14,000 years ago carved the rough Sawtooth Range and left glacial moraines now forested along the base",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Wapiti Fire 129,063 acres (about 522 km²) in Boise and Custer counties, lightning, eight homes lost",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2024_Idaho_wildfires",
+    "quote": "the Wapiti Fire … devastated over 129,000 acres across Boise and Custer counties … including eight in the Wapiti Fire",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Lower Stanley evacuated in late August 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://itd.idaho.gov/news/lower-stanley-evacuating-due-to-wapiti-fire/",
+    "quote": "The Custer County Sheriff's Office later ordered evacuations for the Lower Stanley and Gateway communities.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Most remaining Sawtooth City structures destroyed in 2022 Ross Fork Fire",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sawtooth_City,_Idaho",
+    "quote": "Most of the remaining structures were destroyed in the 2022 Ross Fork Fire.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Northwest area burned likely to more than double by end of century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf",
+    "quote": "likely to more than double the area in the Northwest burned by forest fires during an average year by the end of the 21st century",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Earlier melt raises late-winter and early-spring flows",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf",
+    "quote": "flows of fresh water in rivers and streams increase during late winter and early spring, but decrease during summer",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "July about 6 mm; longest dry spell about 44 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm July 6.3; longestDrySpellDays 44.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Summer flow in some streams may be 50 percent less by mid-century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf",
+    "quote": "the flow of water during summer may be 50 percent less by mid-century than it is today",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "0.2 days a year above 35 °C; record high 37 °C since 1916",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stanley,_Idaho",
+    "quote": "Record high °F (°C) … 98 (37); extremes 1916–present",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record low −48 °C (−54 °F), extremes 1916–present",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stanley,_Idaho",
+    "quote": "Record low °F (°C) … −54 (−48)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "27 August 2024: spotting across SH-21 northeast of Valley Creek; spot fire northwest of Lower Stanley; smoke limited visibility",
+    "verdict": "supported",
+    "sourceUrl": "https://inciweb.wildfire.gov/incident-publication/idbof-wapiti-fire/wapiti-fire-daily-update-wednesday-08-28-2024",
+    "quote": "spotting across Highway 21 northeast of Valley Creek. The spot fire crossed Welp Lane … northwest of Lower Stanley. … smoke limited visibility",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Increasing wildfires pollute the air",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf",
+    "quote": "Increasing wildfires also threaten homes and pollute the air.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Galena Summit 2,652 m on SH-75, highest highway summit in the Northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Galena_Summit",
+    "quote": "at an elevation of 8,701 feet (2,652 m) … It is the highest summit of a highway in the Northwest.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "M6.5 on 31 March 2020, 31 km northwest of Stanley (about 32 km NNW by coordinates); a few landslides across minor highways",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2020_Central_Idaho_earthquake",
+    "quote": "19 miles (31 km) northwest of Stanley … Two overflights revealed some avalanches that may have been caused as well as a few landslides across minor highways.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Sawtooth Fault about 64 km long through the valley",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sawtooth_National_Recreation_Area",
+    "quote": "The Sawtooth Fault stretches 40 mi (64 km) long, and runs through the Sawtooth Valley",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Redfish Lake over 1,400 km by river from the ocean",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sockeye_salmon",
+    "quote": "Redfish Lake, Idaho, over 1,400 km (900 mi) by river from the ocean and 2,000 m (6,500 ft) in elevation",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Gunnison January lows about 2.5 °C colder (−21.2 vs −18.7 °C); frost-free 88 vs 10 days; elevation 2,347 m",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "gunnison-co lowC Jan −21.2, frostFreeDays 88; stanley-id lowC Jan −18.7, frostFreeDays 10",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Driggs 103 frost-free days, coldest night −25.9 °C vs Stanley −32.2 °C; about 311 km east",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "driggs-id frostFreeDays 103, coldestNightOfAnAverageYearC −25.9; stanley-id −32.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Stanley: 169 housing units (2020); SH-21 and SH-75",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stanley,_Idaho",
+    "quote": "As of the census of 2020 there were 116 people in Stanley. There were 169 housing units.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Clayton: 10 (2020), founded 1881 as smelter site, beside the Salmon on SH-75; 44 km east by coordinates",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clayton,_Idaho",
+    "quote": "The population was 10 at the 2020 census … It is adjacent to the Salmon River. Clayton was founded in 1881 as a smelter site",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Custer established 1877 on Yankee Fork Road, NRHP district, mostly in the state park; 27 km NE by coordinates",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Custer,_Idaho",
+    "quote": "Established in 1877 … It lies along Yankee Fork Road … Most of Custer is now included in the Land of the Yankee Fork State Park",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Sawtooth City: mine opened 1878; 2,238 m; 36 km SSE by coordinates",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sawtooth_City,_Idaho",
+    "quote": "it sits at an altitude of 7,342 feet (2,238 m) … founded after a mine was opened in the area on July 2, 1878",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Redfish Lake: largest lake in the SNRA, lodge with summer cross-lake ferry, campgrounds, beaches, trailheads",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Redfish_Lake",
+    "quote": "It is the largest lake within the Sawtooth National Recreation Area. … Redfish Lake Lodge, which offers a cross-lake ferry service for hikers",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Redfish Visitor Center oldest National Forest visitor center in the contiguous US",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sawtooth_National_Recreation_Area",
+    "quote": "the Redfish Visitor Center and Gallery is the oldest National Forest visitor center in the contiguous US",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Stanley Lake 1,985 m, 5 km spur road from SH-21, three campgrounds, day use, boat launch, trails",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stanley_Lake",
+    "quote": "readily accessed via a three-mile (5 km) spur road from State Highway 21 … three campgrounds … a day use area, a boat launch, and hiking trails",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Central Idaho Dark Sky Reserve designated 18 December 2017, first gold-tier in the US; SH-75 between Redfish and Pettit lakes roughly traverses core areas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Central_Idaho_Dark_Sky_Reserve",
+    "quote": "It was designated on December 18, 2017, and is the first gold-tier dark sky preserve in the United States.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Salmon popular for rafting and kayaking; longest undammed river in the contiguous US",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salmon_River_(Idaho)",
+    "quote": "The Salmon River is the longest undammed river in the contiguous United States.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Stanley Museum run by SIHA since early 1980s in the original Valley Creek Ranger Station",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sawtooth_National_Recreation_Area",
+    "quote": "SIHA has managed the Stanley Museum since the early 1980s. The Stanley Museum was the original Valley Creek Ranger Station.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Galena Overlook 2,560 m, a little more than 1.6 km west of the summit, renamed 2006 for Frank and Bethine Church",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Galena_Summit",
+    "quote": "Galena Overlook, a scenic viewpoint at 8,400 feet (2,560 m) … renamed in 2006 for Frank and Bethine Church",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "SH-21 closed 20 August 2024; reopened between Lowman and Stanley 20 September 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://inciweb.wildfire.gov/incident-publication/idbof-wapiti-fire/wapiti-fire-update-09-20-2024",
+    "quote": "Highway 21 is now open to public traffic. Drivers are urged to exercise caution traveling between Lowman and Stanley.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Stanley Ranger Station closed to visitors",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r04/sawtooth/offices/stanley-ranger-station-sawtooth-national-recreation-area",
+    "quote": "Hours of Operation: Closed to visitors.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near −2 °C, nights near −18 °C; snow on the ground about 220 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC −2.2, meanLowC −17.8; snowpackDays 220.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "About 47 winter nights at or below −17.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00108676.csv",
+    "quote": "STANLEY, ID US: DJF-TMIN-AVGNDS-LSTH000 (winter nights at or below 0 °F) 46.7",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March high 6 °C, May high 16 °C, May low −2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 5.5, May 15.5; lowC May −2.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 25 °C, nights near 1 °C; July about 6 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 24.9, meanLowC 1.4; precipMm Jul 6.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "About 39 summer nights at or below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00108676.csv",
+    "quote": "STANLEY, ID US: JJA-TMIN-AVGNDS-LSTH032 (summer nights at or below 32 °F) 38.6",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Sept high 22 °C to Nov 4 °C; nights −3 to −11 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 21.5, Nov 4.0; lowC Sep −2.8, Nov −11.0",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Station USC00108676 at 1,905 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00108676.csv",
+    "quote": "STATION USC00108676 … ELEVATION 1904.7",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "King (2007): Stanley had the highest number of coldest days (398), NWS data in USA Today 1995–2005; no single place can claim to be the coldest",
+    "verdict": "supported",
+    "sourceUrl": "https://muse.jhu.edu/article/218990",
+    "quote": "Stanley, Idaho, had the highest number of coldest days (398).",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "2023 map by PRISM Climate Group from 1991–2020 average annual extreme minimum",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/ID300_HS.png",
+    "quote": "Average Annual Extreme Minimum Temperature 1991-2020 … Mapping by the PRISM Climate Group",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Mountain pine beetle killed thousands of lodgepole pines 1998–2010; Sawtooth Valley Wildfire Collaborative",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sawtooth_National_Recreation_Area",
+    "quote": "Between 1998 and 2010 an outbreak of Mountain pine beetle killed thousands of Lodgepole Pine across the Sawtooth Valley.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Most of Idaho warmed one to two °F (about 0.6–1.1 °C) over the past century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf",
+    "quote": "Over the past century, most of the state has warmed one to two degrees (F).",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "April snowpack depth decreased near Galena Summit and at a valley site",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf",
+    "quote": "April snowpack depth has decreased here and at another site in the valley below.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "More Northwest pine forest likely infested by mountain pine beetles",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-id.pdf",
+    "quote": "likely to increase the area of pine forests in the Northwest infested with mountain pine beetles over the next few decades",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "1996–2025 summer highs 0.5 °C above, January lows 0.3 °C below 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.5; janLowDeltaC −0.3; annualPrecipDeltaPct −2.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.history",
+    "claim": "Tukudeka homelands along the Salmon in the Sawtooths; bighorn; weirs; 1879 Chinese miners; 51 to Fort Hall; enrolled in Shoshone-Bannock and Eastern Shoshone",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tukudeka",
+    "quote": "Despite a lack of evidence, the Tukudeka were blamed for the murders … Fifty-one Tukudeka were captured and relocated to the Fort Hall Reservation.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Hudson’s Bay trappers in the 1820s; Captain John Stanley with 23 prospectors 1863 or 1864; surveyed 1919; mayor Hannah Stauts at 22 in 2005",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stanley,_Idaho",
+    "quote": "led a party of twenty-three prospectors through the area in 1863 (or 1864) … not considered a town until 1919",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "SNRA established 1972 to protect natural, scenic, historic, pastoral, and fish and wildlife values",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/wildflowers/regions/intermountain/SawtoothValley/index.shtml",
+    "quote": "established by Congress in 1972 “…in order to assure the preservation and protection of the natural, scenic, historic, pastoral, and fish and wildlife values",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Redfish Lake named for sockeye that made it shimmer red; listing November 1991 after Shoshone-Bannock petition",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sockeye_salmon",
+    "quote": "The Snake River sockeye salmon was listed as endangered in November 1991, after the Shoshone-Bannock Tribe at Fort Hall Indian Reservation petitioned",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "1992: only Lonesome Larry returned to Redfish Lake",
+    "verdict": "supported",
+    "sourceUrl": "https://idfg.idaho.gov/conservation/sockeye",
+    "quote": "in 1992 only one – Lonesome Larry – made it back to Redfish Lake",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Four federal dams on the lower Snake, passed by juveniles and adults",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salmon_River_(Idaho)",
+    "quote": "four federal dams and reservoirs on the lower Snake river, through which both juvenile salmon and returning adults must pass",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Pale Rider filmed in SNRA in fall 1984, opening credits south of Stanley; released 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sawtooth_National_Recreation_Area",
+    "quote": "Clint Eastwood's 1985 film Pale Rider was filmed in the SNRA, mostly in the Boulder Mountains in the fall of 1984.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "White Clouds Wilderness 7 August 2015; renamed for Cecil Andrus 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cecil_D._Andrus%E2%80%93White_Clouds_Wilderness",
+    "quote": "In 2018 it was renamed to honor the late Idaho Governor Cecil Andrus",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "McGown Peak reflected on Stanley Lake, SNRA; CC BY 2.0, Frank Kovalchek",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:McGown_Peak_reflected_on_Stanley_Lake,_Idaho.jpg",
+    "quote": "McGown Peak reflected on Stanley Lake in the Sawtooth National Recreation Area, Idaho.",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.landslide.note",
+    "was": "set off avalanches and a few landslides across minor highways",
+    "now": "was followed by overflights that found avalanches it may have caused and a few landslides across minor highways",
+    "why": "Wikipedia says overflights revealed avalanches that may have been caused by the quake and a few landslides; causation was not established."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Smoke limited visibility around Lower Stanley as the Wapiti Fire crossed SH-21 in late August 2024, per incident updates, and EPA",
+    "now": "On 27 August 2024 the Wapiti Fire threw embers across SH-21 and a spot fire took hold northwest of Lower Stanley after, InciWeb reported, smoke limited helicopters’ visibility; EPA",
+    "why": "InciWeb’s 28 August update places the SH-21 crossing northeast of Valley Creek and the spot fire northwest of Lower Stanley; smoke limited visibility for the helicopters, not ‘around Lower Stanley’ generally."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The Stanley station’s 1991–2020 normals give about 60 nights a year at or below −17.8 °C and a mean annual lowest reading of about −35.6 °C; its lowest reading since 1916 is −48 °C.",
+    "now": "The Stanley station’s NCEI 1991–2020 normals give about 60 nights a year at or below −17.8 °C; the National Weather Service figures in its climate table put the lowest reading of an average year (1991–2020) near −35.6 °C, and the lowest since 1916 at −48 °C.",
+    "why": "The −35.6 °C mean annual minimum and the record come from NWS figures in the Wikipedia climate table, not from the NCEI normals file; attribution made exact."
+   },
+   {
+    "field": "profile.deepSections[fire-beetles-snow].paragraphs[1]",
+    "was": "burned through what was left of Sawtooth City … crossed SH-21 near Stanley Lake",
+    "now": "destroyed most of the remaining structures at Sawtooth City … threw embers across SH-21 northeast of Valley Creek",
+    "why": "Wikipedia says most remaining structures were destroyed; InciWeb (28 August 2024) places the SH-21 spotting northeast of Valley Creek. No source found for a crossing near Stanley Lake (the fire burned south of Stanley Lake on 25 August)."
+   },
+   {
+    "field": "profile.deepSections[counting-the-cold].paragraphs[1]",
+    "was": "The station’s lowest reading since 1916 is −48 °C; other places hold lower records and lower annual means.",
+    "now": "The same abstract names Darwin Ranch, Wyoming, as coldest by mean yearly minimum and Mount Washington, New Hampshire, by mean yearly temperature. The station’s lowest reading since 1916 is −48 °C.",
+    "why": "“Other places hold lower records” was unsourced as written; replaced with the places the King (2007) abstract itself names."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "a male nicknamed Lonesome Larry, and a captive broodstock program used his milt to keep the run alive.",
+    "now": "nicknamed Lonesome Larry, and the few adults that returned in the 1990s were taken into a captive broodstock program that kept the run alive.",
+    "why": "IDFG confirms only that one fish, Lonesome Larry, returned in 1992; that residual adults of 1992–1995 joined the captive broodstock is from NOAA and program sources via search. The milt detail rests on a popular blog only."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The Sawtooth Range was extensively glaciated in the Pleistocene, and its moraines and lakes are built from the granitic rock of the Sawtooth and Idaho batholiths; studies of the Sawtooth Valley and Stanley Basin map piedmont moraines from two glaciations.",
+    "now": "The Sawtooth Range was extensively glaciated in the Pleistocene, and the Forest Service says intense glaciation left moraines, now forested, along the base of the mountains, which are built mostly of the granitic Sawtooth, Idaho and Atlanta batholiths.",
+    "why": "The two-glaciation mapping was read only from a search snippet; replaced with the Forest Service’s opened Sawtooth geology text."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "the Wapiti Fire closed SH-21 west of Stanley from about 20 August until 20 September 2024.",
+    "now": "the Wapiti Fire closed SH-21 west of Stanley from 20 August 2024 until it reopened between Lowman and Stanley on 20 September 2024.",
+    "why": "ITD and InciWeb (via search) give the closure date of 20 August and the reopening between Lowman and Stanley on 20 September 2024."
+   },
+   {
+    "field": "place.growability.growsWell[2]",
+    "was": "Native meadow plants of the Stanley Basin, which the Forest Service says peak in late spring after snowmelt",
+    "now": "Native wildflowers, which the Forest Service says are best seen in late spring after the snow melts and the ground warms",
+    "why": "The Forest Service page says the best wildflower viewing is in late spring; it does not speak of meadow plants ‘peaking’ in the Stanley Basin."
+   },
+   {
+    "field": "place.settlementsWithinZone[Lower Stanley].note",
+    "was": "Riverside settlement on the Salmon below the town; it was evacuated as the Wapiti Fire advanced in late August 2024.",
+    "now": "Small settlement on the Salmon River near the town; it was evacuated as the Wapiti Fire advanced in late August 2024.",
+    "why": "No opened source gives Lower Stanley’s position as ‘below the town’; kept to what the sources show."
+   },
+   {
+    "field": "place.thingsToDo[Custer].note",
+    "was": "kept by Land of the Yankee Fork State Park",
+    "now": "mostly within Land of the Yankee Fork State Park",
+    "why": "Wikipedia says most of Custer is included in the state park."
+   }
+  ],
+  "removed": [
+   {
+    "field": "history.history[0]",
+    "claim": "but the name stayed",
+    "why": "The Wikipedia history section does not say the town was named for Captain John Stanley; not verified from an opened source."
+   }
+  ]
  }
 }

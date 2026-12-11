@@ -1,6 +1,6 @@
 {
  "id": "south-padre-tx",
- "group": "usa-12",
+ "group": "usa-24",
  "place": {
   "id": "south-padre-tx",
   "tier": "C",
@@ -11,21 +11,19 @@
   "lat": 26.1068,
   "lon": -97.1681,
   "elevationM": 2,
-  "reliefContext": "Barrier island on the southern Texas Gulf coast; the climatological boundary between subtropical and tropical regimes.",
-  "biome": "Subtropical coastal dune / maritime savanna",
-  "koppen": "Cfa/BSh",
+  "reliefContext": "The town, at an elevation of 2 m, fills the southern end of South Padre Island, a barrier island with the Gulf of Mexico on its windward side and the Laguna Madre to leeward. Its limits stretch about 10 km up the island from the northern edge of Isla Blanca Park, and Brazos Santiago Pass separates the island from Brazos Island and Boca Chica to the south.",
+  "biome": "Beach, coastal dunes and sand flats of a young barrier island, facing the seagrass meadows of the lower Laguna Madre, where shoalgrass now shares the bottom with manatee grass and turtle grass",
+  "koppen": "Cfa",
   "archetypes": [
-   "hurricane-coast",
-   "tropical-isothermal"
+   "hurricane-coast"
   ],
   "drivers": [
    "sea-breeze",
-   "hurricane-track",
-   "marine-layer"
+   "hurricane-track"
   ],
-  "summaryShort": "One of the mildest subtropical coasts in the continental US — July highs barely reach 32°C and January lows rarely drop below 10°C, moderated by the Gulf on both sides.",
-  "summaryImmersive": "South Padre sits at the southern tip of Texas's barrier-island chain, a narrow ribbon of sand separating the Gulf of Mexico from Laguna Madre. The ocean buffers temperature from both sides: summer highs rarely top 33°C because of reliable afternoon sea breeze, and winter lows rarely approach freezing because Gulf water stays near 18–20°C. The annual range here is remarkably narrow for Texas — about 13°C between coolest and warmest months, versus a range of about 18°C in inland San Antonio. The trade-off is hurricane exposure: Padre lies in one of the most active tropical-cyclone corridors in the US, and every few decades a major storm reshapes the entire island.",
-  "whyDistinct": "Double-water exposure (Gulf + Laguna Madre) compresses the annual temperature range; low latitude + subsidence inversion limits summer heat; Texas gulf upwelling is minimal but marine-layer moderation is still substantial.",
+  "summaryShort": "A resort town on a barrier island between the Gulf and the salty Laguna Madre, where frost almost never comes, August afternoons average near 33°C, and hurricanes set the terms.",
+  "summaryImmersive": "The town fills the southern tip of a barrier island, a strip of sand with the Gulf of Mexico on one side and the shallow, hypersaline Laguna Madre on the other. Hotels and condominiums line the Gulf beach, a single bridge about 3.8 km long crosses the lagoon to Port Isabel, and Starship launches from SpaceX’s Starbase at Boca Chica can be watched across Brazos Santiago Pass. In the 1996–2025 grid record frost comes on less than one night a year, January nights average about 12°C and August afternoons about 33°C. Rain is modest for a Gulf shore, about 730 mm a year, and a fifth of it falls in September, the month of the 1933 hurricane and of Beulah in 1967. Those storms drove storm tides several metres high across the island, and its low dunes remain the first line against the next one.",
+  "whyDistinct": "Water wraps the town on both sides, the Gulf of Mexico to the east and the shallow Laguna Madre to the west, so air reaching it has usually crossed water, which should blunt both extremes. The grid record shows frost on less than one night a year and the coldest night of an average year near 2°C, and puts August afternoons near 33°C, against 35.7°C in the 1991–2020 normals at the Brownsville airport station about 33 km to the southwest. No station on the island checks the grid, so the size of this sea-breeze effect is an inference, not a measurement.",
   "climate": {
    "tempHighC": [
     21,
@@ -85,68 +83,79 @@
    ],
    "annualPrecipMm": 762,
    "frostFreeDays": 360,
-   "hardinessZone": "9b/10a"
+   "hardinessZone": "10b"
   },
   "soil": {
-   "texture": "Sandy marine deposits, shelly",
-   "drainage": "excessive",
+   "texture": "Fine sand of beach, dunes and flats, formed in wind-blown and storm-washover sediments",
+   "drainage": "imperfect",
    "phRange": [
-    7.5,
-    8.5
+    7.4,
+    8.4
    ],
    "waterHolding": "low",
-   "notes": "Salt-tolerant dune vegetation dominates; agriculture limited."
+   "notes": "NRCS describes the Mustang series, whose type location is on Padre Island, as very deep, poorly drained fine sand formed in sandy eolian and storm-washover sediments on barrier islands, neutral to strongly alkaline in reaction. Which series underlie the town was not checked against the Cameron County soil survey, so the pH range here is the editor’s estimate."
   },
   "growability": {
    "score": 42,
    "growsWell": [
-    "Salt-tolerant natives",
-    "Sea-oats",
-    "Some citrus (inland, not island)"
+    "Highly salt-tolerant and halophytic native coastal plants",
+    "Plants set behind dunes, walls or buildings, out of the salt spray",
+    "Citrus such as Rio Red grapefruit in sheltered, frost-protected spots"
    ],
    "tricky": [
-    "Most gardens due to salt spray"
+    "Anything exposed to direct salt spray and blowing sand on the Gulf side",
+    "Plants that need acid or rich, moisture-holding soil",
+    "Tender tropicals in a freeze year such as February 2021"
    ],
-   "homeGarden": "A challenging environment — salt, wind, and sand demand specialty plantings."
+   "homeGarden": "A Texas Extension bulletin on coastal landscapes says that the more a site is exposed to wind and salt water, the fewer plants survive, and that windbreaks such as hedges or fences widen the choice; it suggests working loam into sandy beds. Texas Parks and Wildlife says plants of this coastal region must be highly salt tolerant or halophytic. On sandy, alkaline ground that holds little water, shelter and added organic matter help most.",
+   "hardinessZone": "10b",
+   "orchard": "Texas citrus is almost wholly in the Lower Rio Grande Valley, mostly in Hidalgo County with the rest in Cameron and Willacy, and about 70% of it is grapefruit, with Rio Red among the main varieties; the February 2021 freeze cost the Valley’s citrus about $230 million, by the National Weather Service’s early count. On the island itself, wind, salt and sand make fruit trees a sheltered-yard project, in the editor’s reading."
   },
   "risks": {
    "wildfire": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "Editor’s rating: the town is built over with water on both sides; EPA notes that more than 1% of Texas land has burned each decade since 1984."
    },
    "flood": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "Hurricane Dolly dropped about 300–460 mm of rain or more across Cameron and neighbouring counties in July 2008, and in July 2020 Hanna’s west winds pushed the Laguna Madre about 0.3–0.6 m higher against the island’s bay side, into docks and low ground."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid record’s longest dry spell averages about 54 days a year. Upstream on the Rio Grande, the Texas Water Development Board’s May 2026 report had Amistad reservoir 29.2% full and Falcon 23.5% full, and EPA expects longer dry spells."
    },
    "extremeHeat": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The grid record has only about six days a year above 35°C but nights above 20°C on about 214 days; EPA expects three or four times as many days above 37.8°C across Texas within 70 years."
    },
    "extremeCold": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "Frost comes on less than one night a year in the grid record, with the coldest night of an average year near 2°C, but the killing freeze of 14–16 February 2021, the region’s most intense arctic outbreak since December 1989, killed nearly 3.5 million fish in the Lower Laguna Madre and stunned thousands of sea turtles."
    },
    "smoke": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "Editor’s rating: little burnable land lies nearby, though EPA notes that wildfire smoke can increase medical visits for breathing and heart problems."
    },
    "storm": {
     "level": "very-high",
     "trend": "worsening",
-    "note": "Hurricane Beulah 1967, Dolly 2008, Hanna 2020."
+    "note": "NWS Brownsville: Beulah (20–22 September 1967) swept the island with a storm tide estimated at 2.4–4.3 m high, and Dolly (23 July 2008) brought frequent hurricane-force gusts from the town to Harlingen."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "A flat sand island at an elevation of 2 m has no slopes to fail; beach and dune erosion is its ground hazard, listed under coastal."
    },
    "coastal": {
     "level": "very-high",
     "trend": "worsening",
-    "note": "Low barrier-island elevation; sea-level rise is existential."
+    "note": "NOAA’s Port Isabel gauge (8779770) shows relative sea level rising about 4.4 mm a year over 1944–2024; Ike eroded the island’s beaches severely in 2008, and the southern half of Padre Island is in an erosional stage."
    }
   },
   "scores": {
@@ -158,118 +167,1044 @@
    "tradeoff": 70
   },
   "relocationFit": [
-   "winter-residents",
-   "surfers",
-   "subtropical-coast lovers"
+   "winter residents",
+   "beach life",
+   "anglers and boaters",
+   "retirees with a hurricane plan"
   ],
   "travelFit": [
    "spring break",
-   "sea turtle nesting (Kemp's ridley)",
-   "birding"
+   "sea turtle rescue",
+   "birding",
+   "kiteboarding",
+   "jetty fishing",
+   "rocket launch viewing"
   ],
-  "whoWouldLove": "Anyone who wants Florida-like mildness without humidity maximum; anglers and surfers.",
-  "whoMightNot": "Hurricane-averse; storm-anxious; those who need seasons.",
+  "whoWouldLove": "Winter residents who want January nights near 12°C and almost no frost, anglers, kiteboarders and birders, and anyone who wants the Gulf beach a short walk from the door.",
+  "whoMightNot": "Anyone unwilling to plan around hurricane season and a single-bridge evacuation route, gardeners who want deep rich soil, or people who dislike spring-break crowds and a town where housing units far outnumber households.",
   "confidence": "moderate",
   "liveSignals": {
    "costPressure": 44,
    "accessFriction": 62,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for South Padre Island",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — South Padre Island, Texas (transport; 2000 census housing)",
+     "url": "https://en.wikipedia.org/wiki/South_Padre_Island,_Texas"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Queen Isabella Memorial Bridge (only road to the mainland)",
+     "url": "https://en.wikipedia.org/wiki/Queen_Isabella_Causeway"
+    },
+    {
+     "label": "NWS Brownsville — Hurricane history of the Rio Grande Valley and Deep South Texas",
+     "url": "https://www.weather.gov/bro/hurrprep_history"
     }
-   ]
-  }
+   ],
+   "note": "The Queen Isabella Memorial Bridge is the island’s only road to the mainland. Brownsville/South Padre Island International Airport and Valley International Airport in Harlingen serve the island, and the free Island Metro shuttle runs its length and across to Port Isabel. In 2000 the census counted 4,685 housing units for 2,422 residents, in the editor’s reading a sign of how much of the town is second homes and rentals."
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "South Padre Island",
+    "role": "hub",
+    "population": "2,066 (2020)",
+    "note": "Resort town incorporated in 1973 at the island’s southern end; its limits stretch about 10 km up the island from the northern edge of Isla Blanca Park, and tourism is its main industry."
+   },
+   {
+    "name": "Port Isabel",
+    "role": "town",
+    "population": "5,028 (2020)",
+    "note": "Mainland city about 6 km southwest at the far end of the causeway, incorporated in 1928 and home of the 1852 Point Isabel lighthouse."
+   },
+   {
+    "name": "Laguna Vista",
+    "role": "town",
+    "population": "3,520 (2020)",
+    "note": "Mainland town about 13 km west of South Padre Island, bordering Laguna Heights on its west side."
+   },
+   {
+    "name": "Laguna Heights",
+    "role": "village",
+    "population": "962 (2020)",
+    "note": "Census-designated place about 9 km west-southwest on the mainland, between Port Isabel and Laguna Vista."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Visit Sea Turtle, Inc.",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "Founded by Ila Loetscher, the “Turtle Lady”, in 1977; a sea turtle rescue and rehabilitation centre on the island whose patients are mostly juvenile green turtles. It also protects nests, most of them Kemp’s ridley, and releases the hatchlings."
+   },
+   {
+    "label": "Fish the jetties at Isla Blanca Park",
+    "kind": "water",
+    "season": "year-round",
+    "note": "A Cameron County park with camping at the island’s southern tip, on Brazos Santiago Pass; check the county’s site for this year’s permits."
+   },
+   {
+    "label": "Visit the Port Isabel Lighthouse",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A brick tower about 25 m high, built in 1852 to guide ships through Brazos Santiago Pass and now Port Isabel Lighthouse State Historic Site, about 5 km southwest across the causeway."
+   },
+   {
+    "label": "Look for aplomado falcons at Laguna Atascosa National Wildlife Refuge",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "Created in 1946 to protect habitat for migratory birds, especially redhead ducks, on the mainland about 29 km northwest; the Peregrine Fund began reintroducing northern aplomado falcons there in 1985, and ocelots live in the refuge."
+   },
+   {
+    "label": "Join a bird walk at the South Padre Island Birding and Nature Center",
+    "kind": "wildlife",
+    "season": "spring and autumn migration",
+    "note": "Guided bird walks are offered; flocks of migrants reach Padre Island in early spring and in autumn, and thousands of birds spend the winter."
+   },
+   {
+    "label": "Kiteboard on the Laguna Madre",
+    "kind": "water",
+    "season": "year-round",
+    "note": "Kiteboarding, parasailing, snorkeling and surfing are among the island’s listed activities; the shallow lagoon lies along the town’s bay side."
+   },
+   {
+    "label": "Watch a Starship launch across Brazos Santiago Pass",
+    "kind": "vista",
+    "season": "when launches are scheduled",
+    "note": "SpaceX’s Starbase launch site at Boca Chica can be seen from the island; the city of Starbase, incorporated in May 2025, lies about 13 km south."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Brownsville airport station",
+    "note": "About 33 km southwest and inland: the NOAA 1991–2020 normals give August afternoons of 35.7°C, January nights of 11.7°C and about 680 mm of rain a year, against about 33.4°C, 11.9°C and 730 mm in the island’s 1996–2025 grid record; periods and methods differ."
+   },
+   {
+    "placeId": "corpus-christi-tx",
+    "label": "Corpus Christi, TX",
+    "note": "About 190 km north up the coast: in the atlas grid record winter nights run about 3°C colder, frost comes on about two nights a year, and days above 35°C number about 21 a year, against about six on the island."
+   }
+  ]
  },
  "experience": {
-  "feel": "South Padre Island feels like a ribbon of sand with warm water on both sides. Between the Gulf of Mexico and the shallow, salty Laguna Madre, a near-constant sea breeze holds summer afternoons near 33°C while the Rio Grande Valley inland bakes, and January nights average about 12°C; of its roughly 730 mm of rain a year, the most falls in September, the peak of hurricane season.",
+  "feel": "Warm, bright and salty, with water on both sides. In the grid record January nights average about 12°C and August afternoons about 33°C, frost comes less than once a year, and of roughly 730 mm of rain a year the most, about 150 mm, falls in September, the month of the 1933 hurricane and of Beulah.",
   "seasons": {
-   "winter": "Mild and breezy, with afternoons near 22°C and nights near 13°C. Northers bring a few gray, windy days, and winter residents fill the RV parks.",
-   "spring": "Windy, with afternoons near 28°C. March brings spring-break crowds, and April brings migrating songbirds that drop onto the island after crossing the Gulf.",
-   "summer": "Hot, but steadied by the sea breeze: about 33°C by day and 26°C at night. Kemp's ridley sea turtles nest on these beaches in early summer.",
-   "autumn": "September is the month to watch for hurricanes, and the wettest. Afternoons average 29°C, and the water stays warm into November."
+   "winter": "Mild and mostly dry: December to February afternoons average about 22°C, nights about 13°C, and the three months bring only about 100 mm of rain. Winter Texans come for the season. A hard freeze is rare but possible: the killing freeze of February 2021 stunned thousands of sea turtles along this coast.",
+   "spring": "By May afternoons reach about 30°C, up from about 25°C in March, and nights warm from about 17°C to 23°C. Spring break brings college crowds, flocks of migrating birds arrive, and Kemp’s ridley sea turtles, which nest from mid-March through August, come ashore by day.",
+   "summer": "Hot and humid but rarely extreme: afternoons near 33°C and nights near 26°C, with only about six days a year above 35°C. Hurricanes Dolly in 2008 and Hanna in 2020 both crossed the region in late July, on 23 and 25 July.",
+   "autumn": "September is the wettest month, at about 150 mm. Its afternoons, about 32°C, have cooled to about 26°C by November, when nights are back near 17°C. The 1933 hurricane and Beulah in 1967 both came in September."
   },
-  "travelerFit": "Visitors come for the beach, fishing and kiteboarding on the Laguna Madre, birding, and the sea turtle rescue center.",
-  "residentFit": "A resort island with a small permanent population. It suits winter residents and people in tourism who accept that everything is exposed to the Gulf.",
-  "texture": "A barrier island is the most hurricane-exposed ground on the coast, and this one has a single causeway for evacuation. Erosion and salt are constant."
+  "travelerFit": "Visitors come for the Gulf beach, Sea Turtle, Inc., fishing from the jetties at Isla Blanca Park, kiteboarding on the Laguna Madre, birding, and Starship launches seen across Brazos Santiago Pass. Airports in Brownsville and Harlingen serve the island.",
+  "residentFit": "It suits winter residents, retirees and people working in tourism who accept a town of 2,066 (2020) that swells and empties with the visitor seasons, one bridge to the mainland, and a hurricane plan that is taken seriously every summer.",
+  "texture": "Everything depends on one bridge. When four barges knocked down part of the causeway in September 2001, eight people died and ferries carried cars until it reopened on 21 November; in 2001 the bridge also carried the island’s power lines and fresh water, and it is the only road out before a storm."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Brownsville airport normals (nearby)",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid-only; station validation pending.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "NHC hurricane climatology",
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Brownsville airport (USW00012919)",
     "kind": "noaa",
-    "url": "https://www.nhc.noaa.gov/climo/"
+    "note": "August mean high 35.7°C; January mean low 11.7°C; annual rain about 680 mm.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012919.csv"
+   },
+   {
+    "label": "NWS Brownsville — Hurricane history of the Rio Grande Valley and Deep South Texas",
+    "kind": "noaa",
+    "note": "1933 surge about 4 m high; Beulah storm tide about 2.4–4.3 m high; Dolly gusts and about 300–460 mm of rain; Ike beach erosion.",
+    "url": "https://www.weather.gov/bro/hurrprep_history"
+   },
+   {
+    "label": "NWS Brownsville — Hurricane Hanna, July 2020",
+    "kind": "noaa",
+    "note": "Landfall in Kenedy County on 25 July 2020; lagoon water pushed about 0.3–0.6 m higher on the island’s bay side.",
+    "url": "https://www.weather.gov/bro/2020event_hanna"
+   },
+   {
+    "label": "NOAA CO-OPS — Linear sea level trends, U.S. stations (Port Isabel 8779770)",
+    "kind": "noaa",
+    "note": "4.37 ± 0.31 mm a year over 1944–2024; read through a search result because the host could not be opened.",
+    "url": "https://tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Texas (EPA 430-F-16-045, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, East Texas",
+    "kind": "usda",
+    "note": "South Padre Island and the Port Isabel tip shaded 10b; most of mainland Cameron County 10a (read from the state map).",
+    "url": "https://planthardiness.ars.usda.gov/system/files/TX_E300_HS.png"
+   },
+   {
+    "label": "NPS Padre Island National Seashore — The importance of the 1554 shipwrecks",
+    "kind": "other",
+    "url": "https://www.nps.gov/pais/learn/historyculture/1554-1.htm"
+   },
+   {
+    "label": "NPS Padre Island National Seashore — Kemp’s ridley sea turtle",
+    "kind": "other",
+    "url": "https://www.nps.gov/pais/learn/nature/kridley.htm"
+   },
+   {
+    "label": "NPS Padre Island National Seashore — Ranching (John Singer)",
+    "kind": "other",
+    "url": "https://www.nps.gov/pais/learn/historyculture/ranching.htm"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description, Mustang",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/Mustang.html",
+    "note": "Read through a search result: very deep, poorly drained sands in eolian and storm-washover sediments; neutral to strongly alkaline."
+   },
+   {
+    "label": "Wikipedia — South Padre Island, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Padre_Island,_Texas"
+   },
+   {
+    "label": "Wikipedia — Padre Island (geology, Ballí grant, Karankawa)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Padre_Island"
+   },
+   {
+    "label": "Wikipedia — Queen Isabella Memorial Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Queen_Isabella_Causeway"
+   },
+   {
+    "label": "NWS Brownsville — The February 2021 freeze",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/bro/2021event_februaryfreeze"
+   },
+   {
+    "label": "Wikipedia — Sea Turtle, Inc.",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sea_Turtle,_Inc."
+   },
+   {
+    "label": "Wikipedia — Ila Loetscher",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ila_Loetscher"
+   },
+   {
+    "label": "Wikipedia — San Esteban (1554 shipwreck)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Esteban_(1554_shipwreck)"
+   },
+   {
+    "label": "Wikipedia — Port Isabel Lighthouse",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Isabel_Lighthouse"
+   },
+   {
+    "label": "Wikipedia — Laguna Atascosa National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Laguna_Atascosa_National_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — Battle of Palmito Ranch",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Palmito_Ranch"
+   },
+   {
+    "label": "Wikipedia — Starbase, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Starbase,_Texas"
+   },
+   {
+    "label": "Wikipedia — Laguna Madre (United States)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Laguna_Madre_(United_States)"
+   },
+   {
+    "label": "Wikipedia — Port Isabel, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Isabel,_Texas"
+   },
+   {
+    "label": "Wikipedia — Laguna Vista, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Laguna_Vista,_Texas"
+   },
+   {
+    "label": "Wikipedia — Laguna Heights, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Laguna_Heights,_Texas"
+   },
+   {
+    "label": "Texas A&M AgriLife — South Texas citrus (read through a search result)",
+    "kind": "academic",
+    "url": "https://southtexas.tamu.edu/programs-and-services/horticulture/citrus"
+   },
+   {
+    "label": "Texas Parks and Wildlife — Wildscapes plant guidance, Gulf Coast Prairies and Marshes (read through a search result)",
+    "kind": "other",
+    "url": "https://tpwd.texas.gov/wildlife/wildlife-diversity/wildscapes/wildscapes-plant-guidance-by-ecoregion/gulf-coast-prairies-and-marshes/"
+   },
+   {
+    "label": "Texas Agricultural Extension Service — coastal landscape bulletin (read through a search result)",
+    "kind": "academic",
+    "url": "https://core.ac.uk/download/84815355.pdf"
+   },
+   {
+    "label": "Texas Water Development Board — Texas Water Conditions, May 2026 (read through a search result)",
+    "kind": "other",
+    "url": "https://www.twdb.texas.gov/publications/reports/waterconditions/twc_pdf_archives/2026/TWCMay2026.pdf"
+   },
+   {
+    "label": "South Padre Island Birding and Nature Center — Guided tours (read through a search result)",
+    "kind": "other",
+    "url": "https://www.spibirding.com/guided-tours"
+   },
+   {
+    "label": "Campendium — Isla Blanca Park (read through a search result)",
+    "kind": "other",
+    "url": "https://campendium.com/isla-blanca-county-park"
+   },
+   {
+    "label": "PlantMaps — South Padre Island climate data, hardiness zone (read through a search result)",
+    "kind": "other",
+    "url": "https://plantmaps.com/en/clim/f/us/texas/south-padre-island/climate-data"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the datasheet marks them grid-only, with station validation pending and low confidence. Brownsville comparisons are NOAA 1991–2020 station normals, a different period and method. The hardiness zone was read from the coarse 2023 USDA state map, the Port Isabel sea-level rate from NOAA’s published table as quoted in a search result, and the soil series from search results because the NRCS host could not be opened. Risk levels and the sea-breeze explanation are editorial.",
   "climateChange": {
-   "outlook2050": "Rising seas eroding the island; stronger hurricanes; warmer Gulf increasing tropical storm intensification.",
-   "outlook2100": "Portions of the island likely submerged or requiring engineered protection; climate itself remains mild.",
+   "outlook2050": "EPA expects storms in Texas to become more severe, summers to become increasingly hot and dry, and the sea to keep rising. The island’s grid record has changed little so far: summer afternoons in 1996–2025 run only about 0.2°C warmer than the 1991–2020 mean. No downscaled projection for the town is used here.",
+   "outlook2100": "If the oceans and atmosphere keep warming, EPA expects seas about 0.6–1.5 m higher along much of the Texas coast within the next century, three or four times as many days a year above 37.8°C across Texas within 70 years, and higher hurricane wind speeds and rainfall rates.",
    "keyShifts": [
     {
-     "variable": "Hurricane intensity",
-     "direction": "up"
-    },
-    {
      "variable": "Sea level",
-     "direction": "up"
+     "direction": "up",
+     "note": "NOAA’s Port Isabel gauge: about 4.4 mm a year over 1944–2024."
     },
     {
-     "variable": "Summer night warmth",
-     "direction": "up"
+     "variable": "Hurricane wind and rainfall rates",
+     "direction": "up",
+     "note": "EPA: likely to increase as the climate warms, though it is unsure whether recent intensification is a long-term trend."
     },
     {
-     "variable": "Fall rainfall",
-     "direction": "mixed"
+     "variable": "Days above 37.8°C",
+     "direction": "up",
+     "note": "EPA: three or four times as many across Texas within 70 years."
+    },
+    {
+     "variable": "Longest dry spell",
+     "direction": "up",
+     "note": "EPA: likely to be at least three days longer within 70 years."
     }
    ],
-   "resilienceNote": "Island geography is inherently vulnerable; the climate is mild, the environment is not."
-  }
- },
- "history": {
-  "why": "South Padre is a barrier island between the Gulf of Mexico and the hypersaline Laguna Madre, so water buffers temperature from both sides. Low latitude keeps winter nights far from freezing; afternoon sea breeze caps summer heat that inland South Texas still suffers. A subsidence inversion and marine layer do additional work on the hottest days. The annual range is narrow for Texas because the island is a sand ribbon, not a prairie. Hurricane tracks across this same corridor are the price of that double-water moderation.",
-  "feel": "South Padre Island feels like the tropics' first outpost in Texas. A thin ribbon of sand between the Gulf of Mexico and the shallow, salty Laguna Madre, it has warm water on both sides and a steady sea breeze that keeps summer bearable and winter mild — palm trees, pelicans and kites in a sky that is almost always moving. Northers can still bring a sharp chill in winter, and from August to October, everyone keeps one eye on the Gulf.",
-  "seasons": {
-   "winter": "Mild and breezy — afternoons near 22°C, nights around 13°C, and many sunny days broken by the occasional norther that sweeps down from the plains and drops the temperature 10°C in a few hours, with grey skies and gusty winds for a day or two. The winter Texans arrive from the north, birders walk the boardwalks, and the water is cool but swimmable on warm days.",
-   "spring": "Windy and warming — afternoons rising from about 25°C in March to 30°C by late May, with strong southeasterly breezes that make the Laguna Madre one of the best places for kiteboarding and windsurfing in the country. College students flood the island for spring break in March, and sea turtles begin nesting on the beaches by April.",
-   "summer": "Hot, humid and breezy — afternoons near 33°C, nights around 26°C, and a steady Gulf breeze that keeps the island several degrees cooler than the mainland. The Gulf water is as warm as a bath. Thunderstorms are occasional, and the hurricane season looms from June, with the greatest risk in August and September.",
-   "autumn": "Hurricane season's peak, then the island's finest weather — September and early October bring the wettest weeks of the year, with tropical storms and heavy downpours, but by late October afternoons ease to about 28°C, the humidity falls and the water stays warm. Migrating birds and monarch butterflies pass through on their way south."
+   "resilienceNote": "In the editor’s reading, the water that keeps the island mild will go on doing so; the risks lie in the water itself, rising seas, higher surges and an eroding shore, and in a single bridge that carries the island’s road, power and water."
   },
-  "residentFit": "It suits winter Texans escaping northern cold, fishermen, birders and surfers who are happy on a narrow barrier island, plan seriously for hurricane season and do not mind spring break crowds for a few weeks each March.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Brownsville (≈35 km W, inland)",
-    "note": "Away from the sea breeze, summer afternoons in the Rio Grande Valley run several degrees hotter and the humidity feels heavier."
+    "id": "water-on-both-sides",
+    "title": "Water on both sides",
+    "paragraphs": [
+     "South Padre Island is a narrow sand barrier: the Gulf of Mexico lies on its windward flank and the Laguna Madre, a long, shallow and hypersaline lagoon, on its leeward side. In the 1996–2025 grid record the town averages January nights near 12°C and August afternoons near 33°C, with frost on less than one night a year and nights above 20°C on about 214 days.",
+     "Inland, the Brownsville airport station, about 33 km to the southwest, averages August afternoons of 35.7°C and January nights of 11.7°C in the NOAA 1991–2020 normals, with about 680 mm of rain a year. The gap in summer afternoons fits the idea that the water and its breezes take the edge off the heat on the island, but the island figures are a grid estimate with no station check and the periods differ, so the size of the effect is not measured.",
+     "Up the coast at Corpus Christi, about 190 km north, the atlas grid record gives winter nights about 3°C colder than the island’s, frost on about two nights a year rather than less than one, and about 21 days a year above 35°C against about six. In the editor’s reading, the lower latitude does much of that work, with the water adding to it."
+    ]
    },
    {
-    "label": "Corpus Christi (≈200 km N)",
-    "note": "Further up the coast, winter northers bite harder and more often, and January nights run a few degrees colder."
+    "id": "storm-tides-on-a-low-island",
+    "title": "Storm tides on a low island",
+    "paragraphs": [
+     "On 4–5 September 1933 a storm surge about 4 m high flooded coastal Cameron County, levelled every dune on South Padre Island and cut more than 40 channels through it; the National Weather Service passes on accounts that developed areas along the coast were abandoned until after World War II. On 20–22 September 1967 Hurricane Beulah drove a storm tide estimated at 2.4–4.3 m high across South Padre Island, Port Isabel and Boca Chica, and it remains the storm of record for long-time residents of the Valley.",
+     "Later storms struck in different ways. Dolly, on 23 July 2008, brought frequent hurricane-force gusts from the town through Port Isabel to Harlingen and about 300–460 mm of rain across the Valley. Ike came ashore far up the coast in September 2008 but still eroded the island’s beaches severely. Hanna made landfall in Kenedy County on 25 July 2020; on the island the Gulf ran up to the dune line, and when the wind swung west it pushed the lagoon about 0.3–0.6 m higher against the bay side."
+    ]
+   },
+   {
+    "id": "an-island-on-the-move",
+    "title": "An island on the move",
+    "paragraphs": [
+     "Padre Island is young. It began as a submerged sand bar about 4,500 years ago, and the emerged island may be 1,000–1,500 years younger. Its northern shoreline is roughly in balance, but the southern half is eroding, and the southern island has probably been retreating landward for a long time, while storm washovers and wind-blown sand build its lagoon side at the expense of the Laguna Madre.",
+     "NOAA’s tide gauge at Port Isabel, station 8779770, shows relative sea level rising about 4.4 mm a year over 1944–2024, a rate that, if steady, would leave seas about 0.44 m higher after a century. EPA expects seas about 0.6–1.5 m higher along much of the Texas coast within the next century if warming continues, and notes that storm surges will rise with them, so low ground will flood more often whether or not storms grow stronger."
+    ]
+   },
+   {
+    "id": "turtles-on-the-day-shift",
+    "title": "Turtles on the day shift",
+    "paragraphs": [
+     "The Kemp’s ridley is the smallest and most critically endangered sea turtle, according to the National Park Service, and unlike other sea turtles it nests by day, often in mass nesting events called arribadas. Its nesting season runs from mid-March through August. About 95% of the world’s nesting is in Tamaulipas, Mexico, with about 55 females nesting in Texas each year, against at least 40,000 nesting in Mexico in the 1940s.",
+     "Ila Loetscher, a pioneering pilot, moved to the island after her husband died in 1955. From 1963 to 1967 she went with other residents to Mexico to collect Kemp’s ridley eggs to plant and protect on the island, and she was licensed by the state to care for sick and injured turtles. In 1977 she founded Sea Turtle, Inc., and she appeared on national television, The Tonight Show among other programmes."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "South Padre is a sand barrier between the Gulf of Mexico and the hypersaline Laguna Madre, so the air reaching the town has usually crossed water. The grid record shows what that buys: frost on less than one night a year and the coldest night of an average year near 2°C, while August afternoons near 33°C stay below the Brownsville airport normals inland. The same position leaves the island open to the Gulf’s storms. Storm surges levelled its dunes in 1933 and Beulah’s storm tide swept it in 1967, and NOAA’s Port Isabel tide gauge shows the sea rising about 4.4 mm a year since 1944.",
   "history": [
-   "In April 1554 a fleet of four Spanish ships, bound from Veracruz to Spain with a cargo of silver, was caught by a storm and three of them were wrecked on Padre Island. About three hundred survivors struggled ashore and began walking south along the beach toward the Spanish settlements at Pánuco, hundreds of kilometres away. Without food or water, and attacked along the way, nearly all of them died. One of the few survivors, a friar named Marcos de Mena, was badly wounded and left for dead — his companions, by tradition, buried him in the sand to protect him from the sun — but he recovered and staggered on to reach safety. In the 1960s treasure hunters began raising the silver, and Texas responded by passing one of the first laws in the nation to protect shipwrecks as historic sites.",
-   "The Karankawa and other coastal peoples had camped along the island for centuries, fishing and gathering shellfish in the Laguna Madre. In the early 1800s a Spanish priest, Padre José Nicolás Ballí, received a land grant on the island and ran cattle there with his nephew; the island still bears his title. Later John Singer, brother of the inventor of the Singer sewing machine, was shipwrecked here in 1847 and settled down to ranch. When the Civil War broke out, legend says he buried his family's fortune in the dunes before fleeing; it has never been found. The last land battle of the Civil War was fought at Palmito Ranch, near the mouth of the Rio Grande just southwest of the island, in May 1865 — weeks after Lee had surrendered.",
-   "For most of its history the island was reachable only by boat. The Queen Isabella Causeway opened in 1954, linking it to the mainland at Port Isabel, and a resort town grew up on the island's southern tip. In September 2001 a barge struck the causeway and knocked down part of the bridge, and eight people died when their cars plunged into the gap. Today South Padre Island is a spring-break and winter-Texan destination, with high-rise hotels, fishing piers, and a famous sea turtle rescue centre. Just across the channel at Boca Chica, rockets from SpaceX's Starbase now rise over the beach."
+   "Karankawa people used and occupied Padre Island seasonally when Europeans arrived, and Karankawa and Coahuiltecan peoples were probably the first to know the Laguna Madre, which formed about 3,000 years ago. The first documented Europeans on the island came by accident. In April 1554 a storm drove three Spanish ships out of Veracruz onto Padre Island, the wreck of one, the San Esteban, about 57 km north of the town. About 300 people died of hunger, thirst and attacks as they tried to walk south to safety. Brother Marcos de Mena, left for dead with arrow wounds, recovered and reached Pánuco.",
+   "In 1759 the Spanish crown granted the island to Nicolás Ballí. His grandson, Padre José Nicolás Ballí, a priest who ranched it, founded Rancho Santa Cruz de Buena Vista there in 1804; title was granted only after his death in 1829, jointly to him and his nephew Juan José Ballí, and the island still bears his title, Padre. John Singer, brother of the sewing-machine maker, was wrecked here in 1847, bought land across from Port Isabel and lived by ranching, salvage and selling vegetables until his Northern sympathies forced him off in 1861; rumours that he buried a fortune have never been borne out.",
+   "The modern town came with the road. A first causeway from Port Isabel opened in the early 1950s, the town was incorporated in 1973, and the present bridge replaced the old one in 1974. South Padre Island became a spring-break and family resort and a winter home for winter Texans, and tourism is its main industry. At the 2020 census the town had 2,066 people."
   ],
-  "deepTitle": "Silver and turtles",
+  "deepTitle": "Wrecks and bridges",
   "deep": [
-   "The 1554 shipwreck is one of the earliest documented in North America. The fleet carried silver coins and bars, along with the possessions of wealthy colonists returning to Spain. The Spanish salvaged part of the treasure soon after, but much remained under the sand. When a company began salvaging the wrecks in 1967, a legal battle over who owned the artefacts led to the Texas Antiquities Code of 1969, which declared that wrecks in state waters belonged to the people of Texas.",
-   "Padre Ballí's ranch was the first European settlement on the island. Under the Spanish grant he and his nephew Juan José Ballí raised cattle, horses and sheep, and the family's claims to the island were argued over in Texas courts for more than a century. A statue of Padre Ballí greets visitors at the entrance to the island.",
-   "Ila Loetscher, known as the Turtle Lady, founded Sea Turtle Inc. on the island in 1977 to protect the endangered Kemp's ridley sea turtle, whose population had collapsed to only a few hundred nesting females. She gave talks dressed in costume alongside her turtles and became a beloved local character. Thanks to conservation efforts on both sides of the border, the Kemp's ridley has begun to recover, and the hatchlings are released on the island's beaches each summer.",
-   "Hurricanes have repeatedly reshaped the island. A storm in 1933 swept away early resort plans, Hurricane Beulah in 1967 cut channels through the island and flooded the lower Rio Grande Valley, and Hurricane Dolly in 2008 and Hurricane Hanna in 2020 brought damaging winds and rain. The Gulf's warming waters make strong hurricanes more likely, and the island's dunes are its first and best defence."
+   "The 1554 wrecks changed Texas law. When the remains were found and a private company, Platoro, Ltd., began excavating them in 1967, Texas had no law governing antiquities. The state won the long legal fight, the legislature passed the Antiquities Code in 1969, and the artefacts, among them the world’s oldest mariner’s astrolabe with a confirmed date, are curated at the Corpus Christi Museum of Science and History.",
+   "Brazos Santiago Pass made the southern tip strategic. Congress authorized a lighthouse in 1850, and the brick tower at Point Isabel, about 25 m high, was built in 1852; both sides used it as a lookout in the Civil War. On 12–13 May 1865, more than a month after Lee’s surrender, Union and Confederate troops fought at Palmito Ranch on the Rio Grande east of Brownsville, by some criteria the war’s final battle.",
+   "On the mainland shore of the lagoon, Laguna Atascosa National Wildlife Refuge was created in 1946 to protect habitat for migratory birds, especially redhead ducks. From 1985 the Peregrine Fund reintroduced captive-bred northern aplomado falcons there, birds nearly extirpated from the Southwestern United States, and the refuge also shelters the endangered ocelot.",
+   "In the early morning of 15 September 2001, four loaded barges struck a support column of the Queen Isabella Causeway. Two spans fell, leaving a gap about 49 m wide next to the bridge’s highest point, where approaching drivers could hardly notice it, and eight people died as their cars fell about 26 m into the water. The reinforced bridge, fitted with a fibre-optic collapse warning system, was later renamed the Queen Isabella Memorial Bridge."
   ]
  },
  "hero": {
   "file": "South Padre Island beach panorama.jpg",
-  "alt": "South Padre Island beach and Gulf water on the Texas coast"
+  "alt": "Stitched panorama of the beach outside a condominium on South Padre Island, Texas, photographed in June 2022"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.koppen",
+    "claim": "Cfa: annual rain 731 mm above the dry threshold near 616 mm; coldest month mean about 16.4 °C; warmest month mean about 29.6 °C; no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 731.3; Jan high 20.9 low 11.9; Aug high 33.4 low 25.7; summer-half share 59%",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Wikipedia also classes South Padre Island Cfa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Padre_Island,_Texas",
+    "quote": "South Padre Island experiences a warm humid subtropical climate (Köppen Cfa), transitioning into a hot semi-arid climate (BSh).",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January nights about 12 °C, August afternoons about 33 °C, frost less than one night a year, about 730 mm of rain, a fifth in September",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "lowC Jan 11.9; highC Aug 33.4; frostDays 0.6; annual precipMm 731.3; Sep 148.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Coldest night of an average year near 2 °C; days above 35 °C about six; nights above 20 °C about 214",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC 1.7; daysAbove35C 6.2; nightsAbove20C 213.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter highs about 22 °C, lows about 13 °C, about 100 mm; summer highs near 33 °C, lows near 26 °C; May 30 °C, March 25 °C; Sep 32 °C, Nov 26 °C and 17 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHigh 21.8 meanLow 12.9 precip 100.9; summer 32.8/25.6; Mar 24.7, May 30.2; Sep 31.9; Nov 25.6/17",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Longest dry spell averages about 54 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longestDrySpellDays 53.9 (Daymet 1996–2025)",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer afternoons about 0.2 °C warmer than the 1991–2020 mean",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.2 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Corpus Christi winter nights about 3 °C colder, frost about two nights, about 21 days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "corpus-christi-tx winter meanLowC 9.9; frostDays 2.1; daysAbove35C 20.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Brownsville airport 1991–2020 normals: August high 35.7 °C, January low 11.7 °C, about 680 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012919.csv",
+    "quote": "BROWNSVILLE, TX US normals: Aug MLY-TMAX 35.7 °C, Jan MLY-TMIN 11.7 °C, monthly PRCP sums to about 680 mm (converted from °F and inches)",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 2 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Padre_Island,_Texas",
+    "quote": "Elevation [about 2 m] (infobox, 6.6 ft converted)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "2,066 people at the 2020 census; incorporated 1973; tourism the primary industry",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Padre_Island,_Texas",
+    "quote": "The population was 2,066 at the 2020 census. ... officially incorporated in 1973 ... Tourism is the primary industry",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Town limits from the northern edge of Isla Blanca Park, about 10 km; Laguna Madre leeward, Gulf windward",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Padre_Island,_Texas",
+    "quote": "town limits extending from the northern edge of Isla Blanca Park in the south to the end of development ... a distance of [about 10 km]",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Shoalgrass meadows in the lower Laguna Madre beside the island",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Padre_Island,_Texas",
+    "quote": "dense, prolific seagrass meadow, primarily Halodule wrightii (shoalgrass)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Starships launched from Starbase can be observed across Brazos Santiago Pass; kiteboarding, parasailing, snorkeling, surfing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Padre_Island,_Texas",
+    "quote": "SpaceX Starships are launched from the SpaceX Starbase facility and can be observed across the Brazos Santiago Pass",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Original causeway early 1950s; replaced 1974; spring break and family resort; winter Texans",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Padre_Island,_Texas",
+    "quote": "construction of the original causeway in the early 1950s ... In 1974, this causeway was replaced by the Queen Isabella Causeway",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Airports in Brownsville and Harlingen; free Island Metro shuttle including a route to Port Isabel; 2000 census 4,685 housing units, 2,422 people",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Padre_Island,_Texas",
+    "quote": "there were 2,422 people ... There were 4,685 housing units",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Brazos Santiago Pass separates Padre Island from Brazos Island",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Padre_Island",
+    "quote": "The southern end of the island is separated from Brazos Island by the Brazos Santiago Pass.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Began as a submerged bar about 4,500 years ago; emerged island 1,000–1,500 years younger; southern half erosional; washovers build the lagoon side",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Padre_Island",
+    "quote": "Padre Island began forming as a submerged sand bar some 4500 years ago ... the southern half ... is in an erosional stage.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Ballí grant 1759; Rancho Santa Cruz de Buena Vista 1804; title after 1829 jointly with nephew Juan José Ballí; Karankawa seasonal use",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Padre_Island",
+    "quote": "After Ballí died in 1829, the government granted title ... jointly in his name and that of his nephew Juan José Ballí.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Flocks of migratory birds arrive in early spring or fall and winter; thousands winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Padre_Island",
+    "quote": "Flocks of migratory birds arrive at the island during either early spring or fall and winter, with thousands of birds spending the winter",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Bridge 2.37 mi (3.81 km) across the Laguna Madre, the only road to the mainland",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Queen_Isabella_Causeway",
+    "quote": "Stretching [about 3.81 km] across the Laguna Madre ... the only road connecting South Padre Island to mainland Texas.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "15 September 2001: four barges, two spans fell, 49 m gap near highest point, eight killed, cars fell 26 m; ferries; reopened 21 November; fibre-optic warning; renamed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Queen_Isabella_Causeway",
+    "quote": "leaving a [about 49 m] gap ... Eight people were killed as their cars fell [about 26 m] into the water.",
+    "via": "page"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Bridge carried electricity lines and fresh water in 2001; ferries; reopened 21 November 2001",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Queen_Isabella_Causeway",
+    "quote": "The bridge also carried electricity lines and fresh water to the island. State officials brought in ferries",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Port Isabel 5,028 (2020), incorporated as a city in 1928",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Isabel,_Texas",
+    "quote": "The population was 5,028 at the 2020 census. ... When it was incorporated as a city in 1928",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Laguna Vista 3,520 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Laguna_Vista,_Texas",
+    "quote": "Laguna Vista is a town in Cameron County ... The population was 3,520 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Laguna Heights CDP 962 (2020), bordered by Port Isabel and Laguna Vista",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Laguna_Heights,_Texas",
+    "quote": "The population was 962 at the 2020 census ... bordered to the south and east by the city of Port Isabel and to the west by the town of Laguna Vista.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Laguna Madre is a long, shallow, hypersaline lagoon formed about 3,000 years ago; Karankawa and Coahuiltecan probably first to encounter it",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Laguna_Madre_(United_States)",
+    "quote": "The Laguna Madre is a long, shallow, hypersaline lagoon ... formed about 3,000 years ago",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "Loetscher moved to SPI after husband died 1955; egg trips 1963–1967; state licence; founded Sea Turtle, Inc. 1977; TV appearances",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ila_Loetscher",
+    "quote": "In 1977, Loetscher founded Sea Turtle, Inc. ... From 1963 to 1967, she accompanied fellow island residents on trips to Mexico",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Rescue and rehabilitation centre; most patients juvenile greens; protects nests, mostly Kemp’s ridley, and releases hatchlings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sea_Turtle,_Inc.",
+    "quote": "Sea Turtle, Inc. is a nonprofit sea turtle rescue and rehabilitation center in South Padre Island ... Most patients are juvenile Atlantic greens",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "April 1554 storm wrecked three ships from Veracruz; Marcos de Mena left for dead, reached Pánuco; San Esteban site 26.617, −97.167",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Esteban_(1554_shipwreck)",
+    "quote": "One, Brother Marcos de Mena, was left for dead after receiving multiple arrow wounds. He recovered and managed to reach Pánuco",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Antiquities Code 1969; world’s oldest mariner’s astrolabe with a confirmed date",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Esteban_(1554_shipwreck)",
+    "quote": "triggered the Texas legislature to pass the Antiquities Code in 1969 ... the world's oldest mariner's astrolabe with a confirmed date",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "About 300 died of hunger, thirst and attacks; first documented Europeans on the island; Platoro 1967; no antiquities law; state won",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pais/learn/historyculture/1554-1.htm",
+    "quote": "the wrecks were the first documented occurrence of Europeans on the island ... Texas had no laws governing antiquities at the time",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "John Singer wrecked 1847, ranch across from Port Isabel, ranching, wrecking, vegetables; forced off 1861; treasure never found",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pais/learn/historyculture/ranching.htm",
+    "quote": "he was forced off the island in 1861 ... no one has ever found his legendary treasure",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "Kemp’s ridley smallest and most critically endangered; nests by day in arribadas; mid-March–August; 95% in Tamaulipas; about 55 females in Texas; 40,000 in 1940s",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pais/learn/nature/kridley.htm",
+    "quote": "Nesting season: Mid-March through August ... about 55 females nesting in Texas annually",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "4–5 September 1933 surge about 4 m high; all dunes levelled; over 40 cuts; coast abandoned until after WWII",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/bro/hurrprep_history",
+    "quote": "A 13 foot storm surge inundated coastal Cameron County. All dunes on south padre island were leveled, and over 40 separate cuts",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Beulah 20–22 September 1967 storm tide about 2.4–4.3 m high; Dolly 23 July 2008 frequent hurricane-force gusts from the town to Harlingen; about 300–460 mm of rain",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/bro/hurrprep_history",
+    "quote": "An estimated storm tide of [about 2.4–4.3 m] swept South Padre Island, Port Isabel, and Boca Chica",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Ike caused severe erosion on the island’s beaches in September 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/bro/hurrprep_history",
+    "quote": "It was ike which caused severe erosion on the South Padre Island beaches",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Hanna landfall Kenedy County 25 July 2020; run-up to the dune line; west winds piled about 0.3–0.6 m of lagoon water on the bay side",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/bro/2020event_hanna",
+    "quote": "those westerly winds piled an estimated [about 0.3–0.6 m] of Laguna Madre Bay water onto the Laguna Madre side of South Padre Island",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Hanna 2020 the first direct track since Dolly, July 23–24, 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/bro/2020event_hanna",
+    "quote": "for the first time since Hurricane Dolly in 2008, which coincidentally crossed the Valley just a few days earlier (July 23-24, 2008)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Killing freeze 14–16 Feb 2021, worst since Dec 1989; 3.5 million fish killed in Lower Laguna Madre; thousands of stunned turtles; $230 million to citrus",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/bro/2021event_februaryfreeze",
+    "quote": "3.8 million fish killed in the Laguna Madre, with nearly 3.5 million in Lower Laguna Madre alone",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Port Isabel 8779770 relative sea level trend 4.37 ± 0.31 mm/yr, 1944–2024",
+    "verdict": "supported",
+    "sourceUrl": "https://tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf",
+    "quote": "Port Isabel, TX (station 8779770) at 4.37 mm/yr (±0.31 mm/yr ...), using 1944–2024 data",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Seas about 0.6–1.5 m higher in the next century; hurricane winds and rain rates likely up; 3–4 times as many days above 37.8 °C; dry spell three days longer; 1% burned per decade; smoke",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+    "quote": "sea level is likely to rise two to five feet in the next century along much of the Texas coast",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA map shades the island tip 10b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/TX_E300_HS.png",
+    "quote": "East Texas state map: darker 10b (1.7 to 4.4 °C) shading at the Port Isabel–South Padre tip of Cameron County",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Third-party ZIP lookup gives 10b for South Padre Island",
+    "verdict": "supported",
+    "sourceUrl": "https://plantmaps.com/en/clim/f/us/texas/south-padre-island/climate-data",
+    "quote": "South Padre Island is located in USDA Plant Hardiness Zone 10b",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Lighthouse authorized 1850, built 1852, brick tower about 25 m high, lookout for both sides, now a State Historic Site",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Isabel_Lighthouse",
+    "quote": "When complete, the lighthouse was an 82-foot-high brick tower ... occupied by soldiers from both sides as a look-out post",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Refuge created 1946 for redhead ducks; aplomado reintroduction from 1985; ocelot",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Laguna_Atascosa_National_Wildlife_Refuge",
+    "quote": "The Peregrine Fund began reintroducing captive-bred northern aplomado falcons ... to the refuge in 1985",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Palmito Ranch 12–13 May 1865 on the Rio Grande east of Brownsville, by some criteria the final battle",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Palmito_Ranch",
+    "quote": "fought May 12 and 13, 1865, on the banks of the Rio Grande east of Brownsville",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Starbase incorporated 20 May 2025; about 13 km south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Starbase,_Texas",
+    "quote": "(incorporation) May 20, 2025",
+    "via": "page"
+   },
+   {
+    "field": "place.hero",
+    "claim": "CC BY-SA 4.0 stitched panorama of the beach outside a condo on South Padre Island, 11 June 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_Padre_Island_beach_panorama.jpg",
+    "quote": "Stitched panoramic photo of the beach outside a condo on South Padre Island, Texas.",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Mustang: very deep, poorly drained soils in sandy eolian and storm washover sediments; barrier islands; neutral to strongly alkaline",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/Mustang.html",
+    "quote": "very deep, poorly drained, very slowly permeable soils that formed in sandy eolian and storm washover sediments",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Texas citrus almost entirely in the Lower Rio Grande Valley, mostly Hidalgo, rest Cameron and Willacy; 70% grapefruit",
+    "verdict": "supported",
+    "sourceUrl": "https://southtexas.tamu.edu/programs-and-services/horticulture/citrus",
+    "quote": "The Texas citrus industry is almost completely located in the Lower Rio Grande Valley",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Coastal plants must be highly salt tolerant or halophytic",
+    "verdict": "supported",
+    "sourceUrl": "https://tpwd.texas.gov/wildlife/wildlife-diversity/wildscapes/wildscapes-plant-guidance-by-ecoregion/gulf-coast-prairies-and-marshes/",
+    "quote": "the plants of this region must be highly salt tolerant or halophytic",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Exposure to wind and salt water limits plant survival; windbreaks widen the choice; mix loam into sand",
+    "verdict": "supported",
+    "sourceUrl": "https://core.ac.uk/download/84815355.pdf",
+    "quote": "a site's exposure to wind and salt water directly determines how many plants will survive",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "TWDB May 2026: Amistad 29.2% full, Falcon 23.5% full",
+    "verdict": "supported",
+    "sourceUrl": "https://www.twdb.texas.gov/publications/reports/waterconditions/twc_pdf_archives/2026/TWCMay2026.pdf",
+    "quote": "Amistad (29.2 percent full) ... Falcon (23.5 percent full)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Birding and Nature Center offers guided birding tours with naturalists",
+    "verdict": "supported",
+    "sourceUrl": "https://www.spibirding.com/guided-tours",
+    "quote": "guided birding tours with experienced naturalists year-round",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Isla Blanca Park, a Cameron County park with camping at the island’s southern tip",
+    "verdict": "supported",
+    "sourceUrl": "https://campendium.com/isla-blanca-county-park",
+    "quote": "a huge RV park occupying the entire southern tip of South Padre Island",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "The town fills the southern end of South Padre Island, a barrier island at an elevation of 2 m with the Gulf of Mexico on its windward side and the Laguna Madre to leeward. Its limits run about 10 km north from Isla Blanca Park, and Brazos Santiago Pass separates the island from Brazos Island and Boca Chica to the south.",
+    "now": "The town, at an elevation of 2 m, fills the southern end of South Padre Island, a barrier island with the Gulf of Mexico on its windward side and the Laguna Madre to leeward. Its limits stretch about 10 km up the island from the northern edge of Isla Blanca Park, and Brazos Santiago Pass separates the island from Brazos Island and Boca Chica to the south.",
+    "why": "The 2 m figure is the town's published elevation, not the island's; and Wikipedia gives the 10 km as the length of the town limits along the island, not a distance north of the town's coordinates (the bearing check reads “10 km north” as a direction)."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "and across Brazos Santiago Pass the SpaceX launch site at Boca Chica sends rockets up over the water.",
+    "now": "and Starship launches from SpaceX’s Starbase at Boca Chica can be watched across Brazos Santiago Pass.",
+    "why": "Wikipedia says Starships launched from Starbase can be observed across Brazos Santiago Pass; reworded to what the source states."
+   },
+   {
+    "field": "place.soil.drainage",
+    "was": "excessive",
+    "now": "imperfect",
+    "why": "NRCS describes the Mustang barrier-island series as poorly drained and the Galveston series as moderately well drained; no source supports “excessive”."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "NRCS describes the Mustang series, whose type location is on Padre Island, as very deep fine sand formed in wind-blown and storm-washover sediments, poorly drained on low flats and moderately alkaline (about pH 8.1–8.3 in its typical profile); the Galveston series of coastal sands runs pH 5.6–8.4 in its upper layers. Which series underlie the town was not checked against the Cameron County survey, so the pH range here is the editor’s estimate from those descriptions.",
+    "now": "NRCS describes the Mustang series, whose type location is on Padre Island, as very deep, poorly drained fine sand formed in sandy eolian and storm-washover sediments on barrier islands, neutral to strongly alkaline in reaction. Which series underlie the town was not checked against the Cameron County soil survey, so the pH range here is the editor’s estimate.",
+    "why": "The typical-pedon pH 8.1–8.3 and the Galveston pH 5.6–8.4 could not be confirmed (the NRCS host was unreachable; search results give Mustang as neutral to strongly alkaline and Galveston as pH 6.6–9.3)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Texas Extension guidance for coastal sites says the choice of plants shrinks as exposure to wind, blowing sand and salt spray grows, and favours locally native plants; Texas Parks and Wildlife says this coast needs highly salt-tolerant or halophytic species. On sandy, alkaline ground that holds little water, shelter, mulch and compost help most.",
+    "now": "A Texas Extension bulletin on coastal landscapes says that the more a site is exposed to wind and salt water, the fewer plants survive, and that windbreaks such as hedges or fences widen the choice; it suggests working loam into sandy beds. Texas Parks and Wildlife says plants of this coastal region must be highly salt tolerant or halophytic. On sandy, alkaline ground that holds little water, shelter and added organic matter help most.",
+    "why": "The bulletin as found speaks of wind and salt-water exposure and windbreaks; “blowing sand” and a preference for locally native plants were not confirmed."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "The Texas citrus industry lies almost wholly in the Lower Rio Grande Valley, mostly in Hidalgo County with the rest in Cameron and Willacy, and Rio Red grapefruit is its backbone; the February 2021 freeze caused heavy losses. On the island itself, wind, salt and sand make fruit trees a sheltered-yard project, in the editor’s reading.",
+    "now": "Texas citrus is almost wholly in the Lower Rio Grande Valley, mostly in Hidalgo County with the rest in Cameron and Willacy, and about 70% of it is grapefruit, with Rio Red among the main varieties; the February 2021 freeze cost the Valley’s citrus about $230 million, by the National Weather Service’s early count. On the island itself, wind, salt and sand make fruit trees a sheltered-yard project, in the editor’s reading.",
+    "why": "AgriLife names Rio Red as one of the main grapefruit varieties, not “the backbone”; the freeze loss is now given with its NWS source."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "Editor’s rating: the town is built over with water on both sides; EPA notes more than 1% of Texas land has burned each decade since 1984, mostly far inland.",
+    "now": "Editor’s rating: the town is built over with water on both sides; EPA notes that more than 1% of Texas land has burned each decade since 1984.",
+    "why": "“mostly far inland” is not in the EPA source."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Hurricane Dolly dropped about 300–460 mm of rain across Cameron County in July 2008, and in July 2020 Hanna’s west winds pushed the Laguna Madre about 0.3–0.6 m higher against the island’s bay side, into docks and low ground.",
+    "now": "Hurricane Dolly dropped about 300–460 mm of rain or more across Cameron and neighbouring counties in July 2008, and in July 2020 Hanna’s west winds pushed the Laguna Madre about 0.3–0.6 m higher against the island’s bay side, into docks and low ground.",
+    "why": "NWS gives Dolly’s 12–18 inches “or more” across Cameron, Hidalgo, Willacy and Starr counties, not Cameron alone."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The grid record’s longest dry spell averages about 54 days a year; the Valley’s water comes from the Rio Grande via Amistad and Falcon reservoirs, whose U.S. storage stood near 26% of conservation capacity in May 2026, and EPA expects longer dry spells.",
+    "now": "The grid record’s longest dry spell averages about 54 days a year. Upstream on the Rio Grande, the Texas Water Development Board’s May 2026 report had Amistad reservoir 29.2% full and Falcon 23.5% full, and EPA expects longer dry spells.",
+    "why": "The “26% of conservation capacity on 9 May 2026” figure could not be matched to a source with a stated base, and the claim about where the Valley’s water comes from was not checked; replaced with TWDB end-of-May figures."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "Frost comes on less than one night a year in the grid record, with the coldest night of an average year near 2°C, but in February 2021 the island fell to at least −4°C.",
+    "now": "Frost comes on less than one night a year in the grid record, with the coldest night of an average year near 2°C, but the killing freeze of 14–16 February 2021, the region’s most intense arctic outbreak since December 1989, killed nearly 3.5 million fish in the Lower Laguna Madre and stunned thousands of sea turtles.",
+    "why": "No source gives an island temperature of −4°C in February 2021 (the Wikipedia statement cited is not on the current page); replaced with NWS Brownsville’s account of the freeze."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "NOAA’s Port Isabel gauge shows relative sea level rising about 4.4 mm a year over 1944–2024; Ike eroded the island’s beaches severely in 2008, and the southern half of Padre Island is in an erosional stage.",
+    "now": "NOAA’s Port Isabel gauge (8779770) shows relative sea level rising about 4.4 mm a year over 1944–2024; Ike eroded the island’s beaches severely in 2008, and the southern half of Padre Island is in an erosional stage.",
+    "why": "Adds the gauge number the owner asked for."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The Queen Isabella Memorial Bridge is the island’s only road to the mainland. Brownsville/South Padre Island International Airport and Valley International Airport in Harlingen serve the island, and the free Island Metro shuttle runs its length and across to Port Isabel. In 2000 the census counted 4,685 housing units for 1,222 households, in the editor’s reading a sign of how much of the town is second homes and rentals.",
+    "now": "The Queen Isabella Memorial Bridge is the island’s only road to the mainland. Brownsville/South Padre Island International Airport and Valley International Airport in Harlingen serve the island, and the free Island Metro shuttle runs its length and across to Port Isabel. In 2000 the census counted 4,685 housing units for 2,422 residents, in the editor’s reading a sign of how much of the town is second homes and rentals.",
+    "why": "Wikipedia gives two different 2000 household counts (1,222 and 1,211); the units-to-residents pair is stated in one sentence."
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "was": "Resort town incorporated in 1973 at the island’s southern end; its limits run about 10 km north from Isla Blanca Park, and tourism is its main industry.",
+    "now": "Resort town incorporated in 1973 at the island’s southern end; its limits stretch about 10 km up the island from the northern edge of Isla Blanca Park, and tourism is its main industry.",
+    "why": "Bearing check: “10 km north” read as a direction from the town; the source gives the length of the town limits."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "Town on the mainland shore of the Laguna Madre about 13 km west of South Padre Island.",
+    "now": "Mainland town about 13 km west of South Padre Island, bordering Laguna Heights on its west side.",
+    "why": "The Laguna Vista page does not place it on the lagoon shore; the Laguna Heights page says Laguna Heights is bordered to the west by Laguna Vista."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "Founded on the island by Ila Loetscher, the “Turtle Lady”, in 1977; a rescue and rehabilitation centre for sea turtles, especially the Kemp’s ridley, which also holds public hatchling releases.",
+    "now": "Founded by Ila Loetscher, the “Turtle Lady”, in 1977; a sea turtle rescue and rehabilitation centre on the island whose patients are mostly juvenile green turtles. It also protects nests, most of them Kemp’s ridley, and releases the hatchlings.",
+    "why": "Sea Turtle, Inc.’s Wikipedia page says most patients are juvenile greens; public hatchling releases rested on a travel-guide snippet."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "Created in 1946 for migratory waterfowl, especially redhead ducks, on the mainland shore of the lagoon about 29 km northwest; the Peregrine Fund has reintroduced northern aplomado falcons there since 1985, and ocelots live in the refuge.",
+    "now": "Created in 1946 to protect habitat for migratory birds, especially redhead ducks, on the mainland about 29 km northwest; the Peregrine Fund began reintroducing northern aplomado falcons there in 1985, and ocelots live in the refuge.",
+    "why": "The source does not place the refuge on the lagoon shore, and says the reintroduction began in 1985, not that it continues."
+   },
+   {
+    "field": "place.thingsToDo[3].season",
+    "was": "autumn to spring",
+    "now": "year-round",
+    "why": "“Autumn to spring” was unsourced; falcons and ocelots are present all year."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Warm, bright and salty, with water on both sides. In the grid record January nights average about 12°C and August afternoons about 33°C, frost comes less than once a year, and of roughly 730 mm of rain a year the most, about 150 mm, falls in September, the month of the island’s worst hurricanes.",
+    "now": "Warm, bright and salty, with water on both sides. In the grid record January nights average about 12°C and August afternoons about 33°C, frost comes less than once a year, and of roughly 730 mm of rain a year the most, about 150 mm, falls in September, the month of the 1933 hurricane and of Beulah.",
+    "why": "“The island’s worst hurricanes” is a superlative no source states; named the two September storms instead."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Winter Texans fill the town. A hard freeze is rare but possible: in February 2021 the island fell to at least −4°C.",
+    "now": "Winter Texans come for the season. A hard freeze is rare but possible: the killing freeze of February 2021 stunned thousands of sea turtles along this coast.",
+    "why": "No source for −4°C on the island; “fill the town” overstated what Wikipedia says."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "the Gulf beach and its clear water,",
+    "now": "the Gulf beach,",
+    "why": "Water clarity in the sources refers to the lagoon’s seagrass beds, not the Gulf beach."
+   },
+   {
+    "field": "experience.texture",
+    "was": "the same bridge carries the island’s power lines and fresh water, and it is the only road out before a storm.",
+    "now": "in 2001 the bridge also carried the island’s power lines and fresh water, and it is the only road out before a storm.",
+    "why": "The source states this for 2001 only (past tense)."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "EPA expects storms along the Texas coast to become more severe",
+    "now": "EPA expects storms in Texas to become more severe",
+    "why": "EPA’s statement is for Texas, not the coast specifically."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "a rate that would leave seas about 0.44 m higher after a century",
+    "now": "a rate that, if steady, would leave seas about 0.44 m higher after a century",
+    "why": "A linear trend projects only if it holds steady."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "and her television appearances made the “Turtle Lady” widely known.",
+    "now": "and she appeared on national television, The Tonight Show among other programmes.",
+    "why": "Wikipedia says she appeared on these shows; that they made her widely known is not stated."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "Europeans came by accident. In April 1554 three Spanish ships out of Veracruz were driven ashore by a storm near today’s Port Mansfield Channel, about 57 km north of the town;",
+    "now": "The first documented Europeans on the island came by accident. In April 1554 a storm drove three Spanish ships out of Veracruz onto Padre Island, the wreck of one, the San Esteban, about 57 km north of the town.",
+    "why": "Pineda is believed to have met the Laguna Madre earlier; NPS calls the wrecks the first documented Europeans on the island. Only the Santa Maria de Yciar is placed at the Mansfield Channel; the 57 km matches the San Esteban site."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Stitched panorama of the Gulf beach on South Padre Island, Texas, photographed in June 2022",
+    "now": "Stitched panorama of the beach outside a condominium on South Padre Island, Texas, photographed in June 2022",
+    "why": "The Commons description says “the beach outside a condo on South Padre Island, Texas”; it does not say Gulf beach."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.extremeCold.note / experience.seasons.winter",
+    "claim": "In February 2021 the island fell to at least −4°C",
+    "why": "Not on the current Wikipedia page cited, and NWS Brownsville’s freeze report gives no island reading."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Mustang typical profile about pH 8.1–8.3; Galveston series pH 5.6–8.4 in upper layers",
+    "why": "NRCS host unreachable; search results give different ranges (Galveston pH 6.6–9.3)."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "The Valley’s water comes from the Rio Grande via Amistad and Falcon reservoirs, whose U.S. storage stood near 26% of conservation capacity in May 2026",
+    "why": "Figure not matched to a source with a stated base; supply route for the island not checked."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "Sea Turtle, Inc. holds public hatchling releases; especially the Kemp’s ridley",
+    "why": "Public releases rested on a travel guide; most patients are green turtles per Wikipedia."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Texas Extension favours locally native plants; blowing sand",
+    "why": "Not confirmed in the bulletin as found."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "burning mostly far inland",
+    "why": "Not in the EPA source."
+   },
+   {
+    "field": "experience.travelerFit",
+    "claim": "the Gulf beach and its clear water",
+    "why": "No source on Gulf water clarity."
+   },
+   {
+    "field": "experience.feel",
+    "claim": "September is the month of the island’s worst hurricanes",
+    "why": "Superlative not stated by any source."
+   }
+  ]
  }
 }
