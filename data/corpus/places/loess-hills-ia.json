@@ -10,12 +10,11 @@
   "name": "Loess Hills",
   "lat": 41.556,
   "lon": -95.8977,
-  "elevationM": 380,
-  "reliefContext": "A ~320 km north–south ridge of wind-deposited loess up to 60 m thick rising ~90 m above the Missouri River floodplain — topography this steep on loess exists in only one other place on Earth (Shaanxi, China).",
-  "biome": "Tallgrass / bluestem prairie mosaic with oak-hickory on north slopes",
+  "elevationM": 305,
+  "reliefContext": "The Loess Hills are a band of wind-laid silt about 320 km long on the Iowa side of the Missouri River; USGS describes them rising about 60 m above the flat plains, and Murray Hill in Harrison County rises more than 110 m above the floodplain. The atlas point sits in Missouri Valley, a railroad town at an elevation of 305 m within the hills’ belt, near the lower Boyer River, and the climate figures describe that town’s grid cell, not the ridge crests.",
+  "biome": "Tallgrass prairie remnants (big and little bluestem, Indian grass, sideoats grama) on dry crests, with oak–hickory woodland and invading eastern red cedar on the slopes",
   "koppen": "Dfa",
   "archetypes": [
-   "driftless-relief",
    "thermal-belt",
    "frost-hollow"
   ],
@@ -24,9 +23,9 @@
    "cold-air-drainage",
    "continentality"
   ],
-  "summaryShort": "A narrow ribbon of Pleistocene wind-deposited silt forming the sharpest bluffs in the Midwest — a landscape geomorphologists call globally rare.",
-  "summaryImmersive": "The Loess Hills rise abruptly from the Missouri River's flat floodplain like a wrinkled spine running from Sioux City south to the Missouri state line. The loess — silt blown off the dry glacial-outwash plain during the late Pleistocene — piled deep enough here (up to 60 m) that even gentle streams cut astonishingly steep, angular ridges and 'peaks' called catsteps and razor-backs. The result is a topographic anomaly surrounded by flat corn country. South-facing bluff crests host dry-prairie species (yucca, prickly pear) normally found hundreds of kilometers southwest, while cool north-facing coves shelter mesic hardwood forest. The climate is squarely Upper Midwestern continental, but the hills themselves create exaggerated aspect-driven microclimates that are rare at this latitude.",
-  "whyDistinct": "Loess deposits this thick, this steeply dissected, and this linear exist in only two places globally (here and the Loess Plateau of China). The result is a string of dry-prairie refugia in the middle of the rain-soaked Corn Belt — and micro-scale climate contrasts of 4–7°C between adjacent north and south slopes in summer.",
+  "summaryShort": "Wind-blown silt stacked up to 60 m thick into steep ridges above the Missouri floodplain; the climate figures here describe Missouri Valley, the railroad town at the hills’ foot.",
+  "summaryImmersive": "Around Missouri Valley a floodplain as flat as a table meets a band of narrow, grass-topped ridges with little terraces stepped into their sides. Those ridges are dust. At the end of the last ice age, westerly winds lifted silt off the Missouri’s drying mud flats and piled it along the valley’s eastern edge, as much as 60 m thick. USGS calls Shaanxi, China, the only other location where loess layers are as deep and extensive. The town itself has a plain continental climate: July afternoons reach about 30 °C, January nights fall to about −11 °C, and snow lies on the ground on about 75 days. On the hills, yucca and prickly pear grow far east of their usual range, hawks ride updrafts off the bluffs each autumn, and the same silt that stands in vertical cuts when dry slumps when soaked.",
+  "whyDistinct": "The relief, not the regional climate, makes this place. Loess stands in near-vertical walls when dry but loses its cohesion when wet, so streams and slumping have cut it into razor ridges, peak-and-saddle crests and cat-step terraces that rise abruptly from the floodplain. Slopes that steep face the sun at sharply different angles, which is the likely reason dry-prairie plants such as yucca and prickly pear, more common in Nebraska’s Sandhills, persist on the crests. Descriptions of the Loess Hills District AVA note that hillside vineyard sites keep cool air from pooling above the vines, implying that hollows and the floodplain collect it on calm nights. No local station measures these slope contrasts; they are inferred from terrain, plants and growers’ experience.",
   "climate": {
    "tempHighC": [
     -1.2,
@@ -121,93 +120,94 @@
    "diurnalWinterC": 10
   },
   "soil": {
-   "texture": "Ida / Monona loess silt (very deep aeolian silt)",
+   "texture": "Very deep silt loam formed in loess: Ida soils in calcareous loess on steep slopes, Monona soils on interfluves and side slopes",
    "drainage": "good",
    "phRange": [
-    6.2,
-    7.8
-   ],
-   "organicMatterPct": [
-    2,
-    4
+    6.1,
+    8.4
    ],
    "waterHolding": "high",
-   "notes": "Loess is highly erodible when disturbed — the characteristic 'catsteps' (terracettes) are a gravity-sorting response to the substrate. Crop agriculture is limited to footslopes and floodplain; uplands work best as managed prairie."
+   "notes": "USDA’s official series descriptions, both established in Monona County, give Monona soils as very deep and well drained in loess, slightly acid to slightly alkaline in the upper horizons and moderately alkaline below, and Ida soils as calcareous loess, neutral to moderately alkaline with 6–14% calcium carbonate. The pH range is those published reaction classes expressed as numbers. Locals call loess “sugar clay”: hard when dry, it loses all cohesion when wet, so bare slopes erode quickly."
   },
   "growability": {
    "score": 64,
    "hardinessZone": "5b",
    "growsWell": [
-    "Prairie-adapted perennials",
-    "Stone fruit on south-facing slopes",
-    "Vineyards (small)",
-    "Hardy heirloom vegetables"
+    "Chambourcin, Noiret and Norton wine grapes on hillside sites",
+    "Orchard fruit, as at Small’s Fruit Farm near Mondamin",
+    "Native prairie grasses: big and little bluestem, Indian grass, sideoats grama",
+    "Corn and soybeans on the floodplain in a normal year"
    ],
    "tricky": [
-    "Anything on eroding slopes",
-    "Heavy-duty row crops on upper bluffs"
+    "Vines and fruit trees in hollows where cold air pools",
+    "Anything that leaves steep loess bare",
+    "Corn in hot, droughty summers such as 2012",
+    "Floodplain fields in Missouri River flood years"
    ],
-   "homeGarden": "South-facing slopes give an honest Zone-6 feel and ripen peaches and grapes unusually well for this latitude. North slopes stay cool and moist — good for ferns, hostas, and shade vegetables."
+   "homeGarden": "The 2023 USDA map puts Missouri Valley in zone 5b, with patches of 6a in the hills near Council Bluffs. About 178 frost-free days and 1,900 growing degree days (base 10 °C) leave room for warm-season vegetables; deep, well-drained silt is easy to dig but washes away fast on bare slopes, so mulch and terrace.",
+   "orchard": "The Loess Hills District AVA, established in 2016, counted about 66 commercial vineyards growing grapes such as Chambourcin, Noiret and Norton; hillside vineyard sites keep cool air from pooling above the vines, which reduces frost risk. The Park Service describes Small’s Fruit Farm, an orchard of about 13 ha east of Mondamin, as growing fruit since 1895."
   },
   "risks": {
    "wildfire": {
-    "level": "low",
-    "trend": "worsening",
-    "note": "Prescribed prairie fire is welcome; wildfire exposure is low but rising with fuel load on unmanaged slopes."
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The prairie slopes carry fire readily: the 2025 Loess Hills cooperative burn week treated about 11 km² in Fremont, Mills and Pottawattamie counties to hold back cedar and keep the hills open. In the editor’s reading, the same cured grass can carry an accidental fire in dry, windy weather."
    },
    "flood": {
-    "level": "moderate",
+    "level": "elevated",
     "trend": "worsening",
-    "note": "Missouri River flooding on bottomlands; 2011 and 2019 were major events."
+    "note": "The 2011 Missouri River flood did its worst property and crop damage between Sioux City and Council Bluffs (EPA), and a levee breach nearly inundated DeSoto refuge; in 2019 record flooding led Iowa to declare a disaster in all 99 counties. The hills sit above the river; bottomland does not."
    },
    "drought": {
-    "level": "low",
-    "trend": "mixed"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "EPA illustrates Iowa’s drought risk with drought-stricken corn at Missouri Valley in August 2012, and expects summer droughts to grow more severe even as springs get wetter; the grid’s longest dry spell in an average year is about 30 days."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid averages about five days a year above 35 °C and 20 nights above 20 °C; EPA expects Iowa to have 10 to 20 more days a year above 35 °C within 70 years."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −25 °C in the grid record, with about 141 frost days and snow on the ground on about 75 days; the 2023 USDA map puts Missouri Valley in zone 5b."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The state DNR warned of Canadian wildfire smoke over Iowa in May 2023, and on 3 June 2025 it issued a statewide air quality alert after northwestern Iowa had read unhealthy for several hours."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Iowa averages about 50 tornadoes a year, EPA notes, and scientists do not yet know whether a warming climate will make them more or less frequent."
    },
    "landslide": {
-    "level": "moderate",
+    "level": "elevated",
     "trend": "worsening",
-    "note": "Loess slumps are a recognized hazard on over-steepened bluffs."
+    "note": "Loess loses all cohesion when wet: by 1857 erosion had carried much of Sergeant Floyd’s bluff-top grave into the river, and Iowa DOT lists tension cracks in steep loess cuts and water perched on loess–till contacts among the conditions that affect slope stability."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland on the Missouri River in western Iowa, so there is no coastal flooding or storm-surge exposure."
    }
   },
-  "localContrast": [
-   {
-    "radiusKm": 10,
-    "summerHighDeltaC": 2,
-    "winterLowDeltaC": -2,
-    "precipDeltaPct": -5,
-    "note": "Ridge crests are drier and more diurnally extreme than adjacent floodplain; aspect contrasts dominate at the 100-m scale."
-   }
-  ],
   "nearbyContrasts": [
    {
-    "label": "Omaha, NE",
-    "note": "~45 km southwest across the river — urban heat island on flat floodplain; climate similar, topography opposite."
+    "label": "Council Bluffs, IA",
+    "note": "About 36 km south, a city of 62,799 (2020) built against the same bluffs across the river from Omaha; the 2023 USDA map shades patches of the hills there zone 6a, against 5b at Missouri Valley."
+   },
+   {
+    "placeId": "des-moines-ia",
+    "label": "Des Moines, IA",
+    "note": "About 189 km east, away from the hills; the atlas records are almost the same (winter afternoons near 1 °C, summer afternoons near 29 °C, about 179 frost-free days), so the difference is terrain, not climate."
    },
    {
     "placeId": "viroqua-wi",
     "label": "Driftless Area (Viroqua, WI)",
-    "note": "Sister landscape 500 km east — both unglaciated-relief oases in a glaciated Midwest, but glacial loess here vs. bedrock-dissected coulees there."
+    "note": "About 467 km east-northeast in Wisconsin’s Driftless Area, which the last ice sheets never covered: streams cut an old plateau into loess-capped ridges and valleys, where here the ridges are carved from the loess itself."
    }
   ],
   "scores": {
@@ -221,210 +221,1064 @@
   "liveSignals": {
    "costPressure": 36,
    "accessFriction": 38,
-   "note": "Loess Hills land stays relatively affordable compared with Omaha metro, but steep-road maintenance, limited specialty care beyond Council Bluffs, and erosion-sensitive parcels are the lived-friction story.",
+   "note": "Missouri Valley lies on US 30 at Interstate 29, about 36 km north of Council Bluffs, which faces Omaha across the river. Its population peaked at 4,230 in 1930 and was 2,678 in 2020, when 11.6% of its 1,285 housing units stood vacant; the nearest city is Council Bluffs, a principal city of the Omaha–Council Bluffs metro.",
    "sources": [
     {
-     "label": "Loess Hills National Scenic Byway",
-     "url": "https://www.visitloesshills.org/"
+     "label": "Wikipedia — Missouri Valley, Iowa (census history, 2020 housing, transportation)",
+     "url": "https://en.wikipedia.org/wiki/Missouri_Valley,_Iowa"
     },
     {
-     "label": "Iowa Geological Survey — Loess Hills",
-     "url": "https://www.iowadnr.gov/"
-    },
-    {
-     "label": "Harrison County — community services",
-     "url": "https://www.harrisoncountyia.org/"
+     "label": "Wikipedia — Council Bluffs, Iowa (2020 population; Omaha–Council Bluffs metro)",
+     "url": "https://en.wikipedia.org/wiki/Council_Bluffs,_Iowa"
     }
    ]
   },
   "relocationFit": [
-   "prairie-restoration people",
-   "small-farm homesteaders",
-   "landscape photographers"
+   "prairie restoration volunteers",
+   "small-acreage landowners",
+   "Omaha–Council Bluffs commuters",
+   "grape and orchard growers"
   ],
   "travelFit": [
-   "fall color",
+   "scenic drives",
+   "autumn hawk migration",
    "prairie wildflowers",
-   "scenic-drive enthusiasts",
-   "geology buffs"
+   "geology",
+   "Lewis and Clark history"
   ],
-  "whoWouldLove": "Anyone captivated by a landscape that should not be this steep, and anyone who thinks 'Iowa is flat' and wants to be wrong.",
-  "whoMightNot": "Seekers of big mountains, humid subtropical warmth, or year-round beach weather.",
-  "confidence": "high",
+  "whoWouldLove": "People who want rugged prairie walking, autumn hawk migration and a small town about 36 km north of Council Bluffs, which faces Omaha across the river, and who enjoy a landscape USGS calls a rare geologic feature.",
+  "whoMightNot": "Anyone who wants mild winters or cool summers, flat building lots free of erosion problems, or a home safely away from Missouri River bottomland that flooded in 2011 and 2019.",
+  "confidence": "moderate",
   "settlementsWithinZone": [
-   {
-    "name": "Sioux City",
-    "role": "hub",
-    "population": "~85,000",
-    "note": "Northern anchor of the Loess Hills; Sgt. Floyd Monument sits on a loess bluff above the Missouri."
-   },
    {
     "name": "Missouri Valley",
     "role": "town",
-    "population": "~2,800",
-    "note": "Midpoint on the byway; classic stop at DeSoto National Wildlife Refuge."
+    "population": "2,678 (2020)",
+    "note": "The town the atlas point sits in, on US 30 at Interstate 29; laid out in 1867 when the Chicago and North Western Railway arrived."
+   },
+   {
+    "name": "Council Bluffs",
+    "role": "hub",
+    "population": "62,799 (2020)",
+    "note": "About 36 km south; known as Kanesville until about 1853, the recognised head of the Mormon Trail, built against the bluffs facing Omaha."
+   },
+   {
+    "name": "Sioux City",
+    "role": "hub",
+    "population": "85,797 (2020)",
+    "note": "About 113 km north-northwest; the Sergeant Floyd Monument stands on Floyd’s Bluff, and Stone State Park lies near the hills’ northern end."
    },
    {
     "name": "Onawa",
     "role": "town",
-    "population": "~2,900",
-    "note": "Claims 'widest main street in America'; gateway to Lewis and Clark State Park."
+    "population": "2,906 (2020)",
+    "note": "About 54 km north-northwest; Monona County seat, platted in 1857, which claims the widest main street in the continental United States."
    },
    {
     "name": "Glenwood",
     "role": "town",
-    "population": "~5,100",
-    "note": "Southern Loess Hills with unusually well-preserved prairie remnants at Glenwood Lake."
+    "population": "5,073 (2020)",
+    "note": "About 58 km south-southeast in a hollow of the hills; founded by Mormons in 1848 as Coonsville, with an earth-lodge replica in Glenwood Lake Park."
    },
    {
-    "name": "Sidney",
+    "name": "Pisgah",
     "role": "village",
-    "population": "~1,200",
-    "note": "Home of the Iowa Championship Rodeo; south-end Loess Hills ranching culture."
-   },
-   {
-    "name": "Hamburg",
-    "role": "village",
-    "population": "~1,000",
-    "note": "On the Missouri border; dramatic loess exposures along Waubonsie State Park."
+    "population": "249 (2020)",
+    "note": "About 31 km north on the Soldier River in the midst of the hills; Preparation Canyon State Park lies to its north."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Drive the Loess Hills National Scenic Byway end-to-end (Akron to Hamburg)",
-    "kind": "vista",
-    "season": "year-round; peak color mid-October",
-    "note": "~350 km of ridgeline cruising plus signed excursion loops to bluff-top overlooks."
-   },
-   {
-    "label": "Hike the Loess Hills State Forest (Preparation Canyon, Jones Creek)",
+    "label": "Hike Preparation Canyon and the Loess Hills State Forest",
     "kind": "trail",
-    "season": "October – April (ticks drop after first frost)",
-    "note": "Sharp ridge walking that climbs ~150 m in each 1 km in places."
+    "season": "spring and autumn",
+    "note": "The state forest’s four units cover about 43 km² of Harrison and Monona counties; Preparation Canyon State Park, about 37 km north, has backpacking trails and ten hike-in campsites."
    },
    {
-    "label": "Stargaze atop Hitchcock Nature Center",
-    "kind": "stargazing",
-    "season": "year-round",
-    "note": "Pottawattamie County's darkest designated site; raptor-migration viewing platform doubles as an astronomy platform."
-   },
-   {
-    "label": "Watch fall raptor migration at Hitchcock Hawk Watch",
+    "label": "Watch the autumn hawk migration at Hitchcock Nature Center",
     "kind": "wildlife",
-    "season": "mid-September – early December",
-    "note": "One of the top inland migration counts in the Midwest; broad-wings peak in late September."
+    "season": "September–December",
+    "note": "Run by the Pottawattamie County Conservation Board near Honey Creek; prevailing winds striking the bluffs make updrafts, and the volunteer HawkWatch counts thousands of migrating raptors each autumn."
    },
    {
-    "label": "Visit DeSoto National Wildlife Refuge",
+    "label": "Visit DeSoto National Wildlife Refuge and the steamboat Bertrand collection",
     "kind": "wildlife",
-    "season": "November for snow geese; April for warblers",
-    "note": "Floodplain oxbow lake that hosts up to 500,000 snow geese at peak."
+    "season": "spring and autumn migration",
+    "note": "About 11 km west-southwest, on an oxbow lake left when the Missouri was rechannelled in 1960; the visitor center shows cargo recovered from the Bertrand, which sank in 1865."
    },
    {
-    "label": "Explore Lewis and Clark State Park",
-    "kind": "historic",
-    "season": "May – October",
-    "note": "Replica keelboat on-site; summer Expedition Days reenactments."
+    "label": "Drive the Loess Hills Scenic Byway",
+    "kind": "vista",
+    "season": "year-round; prairie colour in autumn",
+    "note": "The byway runs along the hills from Westfield to Hamburg, with many views over the Missouri valley."
    },
    {
-    "label": "Walk the prairie remnants at Broken Kettle Grasslands",
+    "label": "Walk the prairie at Broken Kettle Grasslands",
     "kind": "nature",
-    "season": "June – September",
-    "note": "Nature Conservancy preserve; one of the largest bison herds east of the Missouri River."
+    "season": "summer",
+    "note": "A Nature Conservancy preserve in the northern hills, the largest contiguous tract of native prairie left in Iowa and home to its last known prairie rattlesnakes."
+   },
+   {
+    "label": "Visit the Sergeant Floyd Monument",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A white sandstone obelisk about 30 m high on Floyd’s Bluff in Sioux City, about 108 km north-northwest; designated the first National Historic Landmark in 1960."
+   },
+   {
+    "label": "See the Glenwood earth lodge replica",
+    "kind": "historic",
+    "season": "summer",
+    "note": "In Glenwood Lake Park, where the Mills County Museum also stands, recalling the Glenwood culture that built earth lodges in these hills from about 900 to 1300."
    }
   ]
  },
  "experience": {
-  "feel": "The Loess Hills feel like a geomorphological anomaly in flat corn country — a 320 km ribbon of wind-deposited silt forming razor-back ridges where south-facing crests host yucca and prickly pear while north-facing coves shelter mesic hardwood forest, all within a few meters of each other.",
+  "feel": "Continental and changeable. July afternoons reach about 30 °C and January nights fall to about −11 °C, about 860 mm of precipitation falls in a year, most of it from May to August, and the steep, grassy ridges stand over a floodplain as flat as a table.",
   "seasons": {
-   "winter": "Classic Upper Midwest — afternoons near freezing, nights near −12°C, and the Missouri River floodplain visible from bluff crests that stay colder on north slopes.",
-   "spring": "Late green-up on north slopes, early ephemerals on south-facing catsteps, and afternoons climbing through the teens as the bluffs wake before the surrounding flatland.",
-   "summer": "Aspect-driven microclimates at full expression — south crests running 4–7°C warmer than north coves, peaches and grapes ripening unusually well for the latitude on sun-facing benches.",
-   "autumn": "Golden bluff country — prairie grasses turning on south slopes, hardwood color in north coves, and a crisp return to single-digit afternoons by November."
+   "winter": "January is the coldest month. Winter afternoons average near 2 °C and nights near −10 °C, snow lies on the ground on about 75 days, and winter is the driest season, at about 80 mm, with the prairie ridges standing bare above the floodplain.",
+   "spring": "March afternoons average about 10 °C and May afternoons about 23 °C, and May and June are the wettest months, at about 130 mm each. Late March and April bring prescribed burns on the prairie (the 2025 cooperative burn week ran from 31 March to 4 April), and heavy rain on bare loess sends silt down the gullies.",
+   "summer": "Hot and humid. Summer afternoons average near 29 °C and nights stay near 17 °C; about five days a year top 35 °C and 20 nights stay above 20 °C. Yucca and prairie grasses hold the dry crests while oak–hickory woods shade other slopes.",
+   "autumn": "September afternoons still reach about 26 °C; by November they average about 10 °C. Hawks and eagles ride the updrafts off the bluffs from September to December, and October is still fairly wet, at about 60 mm."
   },
-  "travelerFit": "Visitors come for the Loess Hills Scenic Byway, globally rare loess topography, and dry-prairie refugia that exist nowhere else in the Corn Belt.",
-  "residentFit": "It rewards prairie restorationists and gardeners who understand aspect — south slopes for fruit, north slopes for shade crops — and accept loess erosion risk on disturbed slopes.",
-  "texture": "A globally rare landform in the middle of Iowa — the main things to weigh are slope erosion on disturbed loess, extreme aspect microclimates, and limited services outside Missouri Valley."
+  "travelerFit": "Visitors come for the Loess Hills Scenic Byway, autumn hawk migration at Hitchcock Nature Center, hiking in Preparation Canyon, DeSoto refuge and the steamboat Bertrand, and Lewis and Clark history at Floyd’s Bluff.",
+  "residentFit": "It suits people who want acreage and prairie within reach of Council Bluffs and Omaha, and gardeners and growers who will choose slope and aspect with care, provided they accept cold winters, hot humid summers and erodible ground.",
+  "texture": "The silt that makes the hills is also their weakness. Bare loess slumps and gullies after heavy rain, cedar spreads wherever fire is kept out, and parts of the floodplain below flooded in 2011 and 2019; buyers should check slope, drainage and flood maps before anything else."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Sioux City / Council Bluffs stations, 1991–2020 normals",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record, Missouri Valley grid cell)",
+    "kind": "daymet",
+    "note": "Grid cell elevation about 310 m; awaiting reviewed station mapping.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "USDA NRCS — Ida Series type description",
-    "kind": "usda",
-    "url": "https://planthardiness.ars.usda.gov/"
-   },
-   {
-    "label": "Iowa Geological Survey — Loess Hills stratigraphy",
+    "label": "USGS — Geology of the Loess Hills, Iowa (1999)",
     "kind": "usgs",
-    "url": "https://www.usgs.gov/"
+    "note": "Hills rise about 60 m above the plains along a band about 320 km long; loess up to about 60 m thick; Shaanxi, China, the only other location where loess layers are as deep and extensive.",
+    "url": "https://www.usgs.gov/publications/geology-loess-hills-iowa"
    },
    {
-    "label": "Loess Hills National Scenic Byway",
+    "label": "Wikipedia — Loess Hills",
     "kind": "other",
-    "url": "https://www.visitloesshills.org/"
+    "note": "Formation, landforms, prairie species, Hitchcock HawkWatch, public lands, Glenwood culture, Preparation.",
+    "url": "https://en.wikipedia.org/wiki/Loess_Hills"
+   },
+   {
+    "label": "Wikipedia — Missouri Valley, Iowa",
+    "kind": "other",
+    "note": "Elevation 305 m (GNIS); 2020 population 2,678; railroad history.",
+    "url": "https://en.wikipedia.org/wiki/Missouri_Valley,_Iowa"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Iowa",
+    "kind": "usda",
+    "note": "Missouri Valley area shaded 5b; patches of 6a in the hills near Council Bluffs.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/IA300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Iowa (2016)",
+    "kind": "epa",
+    "note": "2011 Missouri River flood damage, 2012 drought at Missouri Valley, heat-day and heavy-rain trends.",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ia.pdf"
+   },
+   {
+    "label": "NWS Central Region — Historic flooding of 2019",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/crh/historic_flooding_2019"
+   },
+   {
+    "label": "USDA NRCS — Official series description, Ida",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/I/IDA.html"
+   },
+   {
+    "label": "USDA NRCS — Official series description, Monona",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MONONA.html"
+   },
+   {
+    "label": "Wikipedia — Loess Hills District AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Loess_Hills_District_AVA"
+   },
+   {
+    "label": "Wikipedia — Preparation Canyon State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Preparation_Canyon_State_Park"
+   },
+   {
+    "label": "Wikipedia — Charles B. Thompson",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charles_B._Thompson"
+   },
+   {
+    "label": "Wikipedia — Sergeant Floyd Monument",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sergeant_Floyd_Monument"
+   },
+   {
+    "label": "Wikipedia — DeSoto National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/DeSoto_National_Wildlife_Refuge"
+   },
+   {
+    "label": "National Park Service — Mondamin, Iowa (Lewis and Clark Trail)",
+    "kind": "other",
+    "url": "https://www.nps.gov/places/mondamin-iowa.htm"
+   },
+   {
+    "label": "Wikipedia — Council Bluffs, Iowa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Council_Bluffs,_Iowa"
+   },
+   {
+    "label": "Wikipedia — Tabor, Iowa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tabor,_Iowa"
+   },
+   {
+    "label": "Wikipedia — Sioux City, Iowa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sioux_City,_Iowa"
+   },
+   {
+    "label": "Wikipedia — Onawa, Iowa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Onawa,_Iowa"
+   },
+   {
+    "label": "Wikipedia — Glenwood, Iowa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Glenwood,_Iowa"
+   },
+   {
+    "label": "Wikipedia — Pisgah, Iowa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pisgah,_Iowa"
+   },
+   {
+    "label": "Wikipedia — Hitchcock Nature Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hitchcock_Nature_Center"
+   },
+   {
+    "label": "Wikipedia — Driftless Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Driftless_Area"
+   },
+   {
+    "label": "Iowa DNR — 2025 Loess Hills burn week release (search result)",
+    "kind": "other",
+    "url": "https://www.iowadnr.gov/news-release/2025-04-15/hands-learning-habitat-work-goal-annual-burn-week"
+   },
+   {
+    "label": "Iowa DNR — air quality advisory, 3 June 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.iowadnr.gov/news-release/2025-06-03/dnr-issues-air-quality-advisory-through-thursday"
+   },
+   {
+    "label": "Iowa DNR — Canadian smoke, 18 May 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.iowadnr.gov/news-release/2023-05-18/smoke-canadian-fires-expected-impact-iowa-today-and-tomorrow"
+   },
+   {
+    "label": "Iowa DOT Design Manual 200F-10 — landslide analysis (search result)",
+    "kind": "other",
+    "url": "https://iowadot.gov/design-manual/chapter-200-geotechnical-design/200f-10-landslide-analysis-and-mitigation"
+   },
+   {
+    "label": "Iowa DNR AQuIA — Boyer River near Missouri Valley (search result)",
+    "kind": "other",
+    "url": "https://programs.iowadnr.gov/aquia/Sites/10430001"
+   },
+   {
+    "label": "PlantMaps — Missouri Valley, Iowa (search result)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/iowa/missouri-valley/climate-data"
+   },
+   {
+    "label": "Wikimedia Commons — File:Loess hills.jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Loess_hills.jpg"
    }
   ],
-  "confidenceNotes": "Climate values blended from NOAA stations at Council Bluffs, Sioux City, and Missouri Valley; soil mapping follows USDA Ida and Monona series.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025 for the Missouri Valley cell (about 310 m); the record awaits a reviewed station mapping, so no station correction has been applied and confidence is moderate. They describe the town at the hills’ foot, not the ridge crests. Slope and cold-air contrasts are inferred from terrain, plant ranges and growers’ accounts, not measured. The hardiness zone is read from the 2023 USDA map; the pH range translates the Ida and Monona series’ published reaction classes; risk levels and scores are editorial. The soil reaction classes, smoke alerts, the 2025 burn week and the Iowa DOT landslide wording rest on search results; the USDA soil-series pages could not be opened from here.",
   "climateChange": {
-   "outlook2050": "Warmer summers with more extreme rainfall events; increased slope-erosion risk on disturbed loess.",
-   "outlook2100": "Growing season lengthens but heavy precipitation events threaten the landscape's physical integrity.",
+   "outlook2050": "EPA reports that most of Iowa warmed by less than 0.6 °C over the last century and that floods are becoming more frequent; it expects wetter springs, more intense rainstorms and more severe summer droughts. In this grid, summer afternoons in 1996–2025 rose by about 0.3 °C against 1991–2020. No downscaled projection for Missouri Valley is used here.",
+   "outlook2100": "EPA expects Iowa to see 10 to 20 more days a year above 35 °C within 70 years, with heat stress on corn and livestock. On bare loess, heavier downpours would mean faster gullying; in the editor’s reading, plant cover will matter more than ever.",
    "keyShifts": [
     {
-     "variable": "Extreme rain events",
-     "direction": "up"
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "Rain on the four wettest days of the year has risen about 35% across most of the Midwest in the last half century (EPA)."
     },
     {
-     "variable": "Growing season",
-     "direction": "up"
+     "variable": "River flooding",
+     "direction": "up",
+     "note": "Flow in the worst flood of the year has risen more than 20% in most Midwest streams (EPA)."
     },
     {
-     "variable": "Soil-erosion pressure",
-     "direction": "up"
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "EPA: 10 to 20 more a year in Iowa within 70 years."
+    },
+    {
+     "variable": "Summer drought severity",
+     "direction": "up",
+     "note": "EPA expects higher evaporation and less summer rain to make droughts more severe."
     }
    ],
-   "resilienceNote": "Loess is the landscape's strength and its fragility — keeping prairie cover intact is the single most decisive climate-resilience lever."
+   "resilienceNote": "The hills stand above the river floods, but the floodplain at their foot does not, and the loess itself erodes fast when stripped. In the editor’s reading, keeping prairie cover and using fire against cedar are the practical levers; how the slope microclimates will shift is not known from the sources consulted."
   },
   "deepSections": [
    {
-    "id": "loess-hills-global-rarity",
-    "title": "A globally rare loess ridge",
+    "id": "loess-hills-dust-from-a-drying-river",
+    "title": "Dust from a drying river",
     "paragraphs": [
-     "Loess is wind-built silt, but in western Iowa it accumulated deeply enough to behave like a sculpted mountain material. Streams and gravity cut the deposit into narrow ridges, catsteps, and knife-edge slopes that feel out of scale with the surrounding Corn Belt.",
-     "The steep ground makes the local climate as well: slope angle and aspect produce dry prairie, oak shade and frost pockets within a short walk of each other. Around the hills the climate is ordinary for the Midwest."
+     "At the end of the last ice age, glaciers to the north ground rock into a fine flour, and meltwater carried it down the Missouri valley and spread it across the floodplain as mud flats. When the flats dried, strong westerly winds lifted the silt and dropped it along the valley’s eastern edge, the coarsest closest to the river, building dune fields that grass later held in place.",
+     "USGS describes Iowa’s loess as extraordinarily thick, as much as about 60 m in places, and names Shaanxi, China, as the only other location where loess layers are as deep and extensive. Older and thicker, the Shaanxi deposits have been heavily altered by people and nature, USGS adds, so they no longer keep their original form.",
+     "The material explains the shapes. Loess is called “sugar clay” locally: very hard when dry, it loses all cohesion when wet. It stands in near-vertical walls, then slumps and shears, leaving razor ridges often less than 3 m wide, peak-and-saddle crests, and the cat-step terraces that line the slopes."
     ]
    },
    {
-    "id": "loess-hills-erosion-prairie",
-    "title": "Prairie cover as climate infrastructure",
+    "id": "loess-hills-slopes-sun-cold-air",
+    "title": "Slopes, sun and night air",
     "paragraphs": [
-     "The same fine silt that makes the bluffs dramatic also makes them fragile. Native prairie roots slow slumping and sheet erosion; bare cuts, trails, and oversteepened roads can fail quickly during heavy rain.",
-     "Climate resilience here is therefore practical land management. Keeping slopes covered does more for long-term stability than any single drainage project, especially as extreme rainfall events intensify."
+     "Spiny-leafed yucca and prickly pear, more common in Nebraska’s Sandhills, grow on the Loess Hills prairies far east of their usual range. The likely reason is the ground itself: steep crests drain fast and face the sun at sharp angles. No station on the ridges measures this, so the slope contrast is an inference from plants and terrain, not a figure.",
+     "Growers make a similar point about the night. Descriptions of the Loess Hills District AVA say hillside vineyard sites keep cool air from pooling above the vines, reducing frost risk, which implies that the hollows and the floodplain gather the cold. The 2023 USDA map shades patches of the hills near Council Bluffs zone 6a against 5b around Missouri Valley.",
+     "The bluffs shape the air by day too. As air moves off the Great Plains and sinks into the Missouri valley, the prevailing winds strike the sharp rise of the hills and make updrafts, and migrating hawks and eagles use them, sometimes circling in “kettles”. Since it began, the Hitchcock HawkWatch has identified 20 raptor species, and in 2005 it counted a record 16,000 birds in one season."
+    ]
+   },
+   {
+    "id": "loess-hills-floodplain-and-fire",
+    "title": "Floodplain below, fire above",
+    "paragraphs": [
+     "The towns sit where the hills meet the floodplain, and the river is the larger hazard. In the spring of 2011 heavy rain and rapid snowmelt upstream flooded the Missouri, damaging property and closing the river to navigation; EPA says the most extensive damage fell between Sioux City and Council Bluffs. In March 2019 rivers rose to record levels across the region, and Iowa declared a disaster in all 99 counties.",
+     "Up on the slopes the threat is slower. Without the fires that once swept the prairie, eastern red cedar and other woody plants have spread over prairie and oak savanna, which weakens the fragile soils as well as the native plant communities. Agencies and conservation groups now hold a cooperative burn week each spring; in 2025 it covered about 11 km² across three Iowa counties and one in Nebraska."
     ]
    }
   ]
  },
  "history": {
-  "why": "Wind-laid silt this thick, this steeply dissected, and this linear exists in only two places globally. The result is a string of dry-prairie refugia in the middle of the rain-soaked Corn Belt, with micro-scale contrasts of several degrees between adjacent north and south slopes in summer. Catsteps and razor-backs rise about ninety metres above the Missouri floodplain. South crests dry enough for yucca; north coves keep oak-hickory. The climate is ordinary Upper Midwestern continental. The landform is not, and every land-use choice here is an argument with erosion after the next cloudburst.",
+  "why": "Missouri Valley sits where a table-flat floodplain meets a wall of steep, grassy ridges made almost entirely of wind-blown dust. Westerly winds at the end of the last ice age piled silt from the Missouri’s dried mud flats up to about 60 m thick, and USGS names Shaanxi, China, as the only other place with loess as deep and extensive. The town’s climate is ordinary Iowa: hot, humid summers and cold winters. The ridges are not. Their crests hold dry-prairie plants from farther west, hollows likely gather cold night air, and the silt that stands in cliffs when dry slumps when soaked.",
   "history": [
-   "On 20 August 1804, three months into their journey up the Missouri, the men of the Lewis and Clark expedition buried one of their own on a high bluff above the river. Sergeant Charles Floyd, twenty-two, had fallen violently ill a few days earlier, probably with a burst appendix that no doctor in the world could then have treated. He was the only member of the Corps of Discovery to die on the whole two-year expedition. His grave on the bluff, now in Sioux City, is marked by a white stone obelisk 30 m tall, and in 1960 it became the very first registered National Historic Landmark in the United States. The bluff it stands on is made not of rock but of dust.",
-   "At the end of the last ice age, glaciers grinding across the northern plains ground rock into fine silt, which meltwater carried down the Missouri and dumped across its floodplain. When the floodplain dried, the prevailing winds picked the silt up and piled it along the eastern edge of the valley, layer upon layer, until it stood as much as 60 m thick. Streams then carved it into knife-edged ridges and steep, terraced slopes. Only in China's Loess Plateau does wind-blown silt form hills as tall and steep. The Ioway, Omaha and Oto farmed the valley and hunted the bluffs, and a thousand years ago people of the Glenwood culture built earth lodges in the southern hills.",
-   "The Mormon pioneers wintered across the river from Omaha in the 1840s on their way west, and some of their splinter groups stayed behind. In the 1850s a self-proclaimed prophet named Charles B. Thompson led his followers into a hollow north of the Soldier River, named their town Preparation, and persuaded them to sign over their property to him; in 1858 they revolted, and Thompson fled for his life. Further south, the town of Tabor became a station on the Underground Railroad and a base for the abolitionist John Brown. Farmers ploughed the flat floodplain but found the steep loess slopes useless for crops, so the hills stayed in prairie and pasture — which is why some of the largest remnants of native prairie in Iowa survive here today."
+   "People farmed and built here long before the railroad. From about 900 to 1300 the Glenwood culture raised hundreds of earth lodges in the hills of present-day Mills County, farming the valley bottoms. Yankton Sioux lived around present-day Sioux City when traders arrived, and on 2 August 1804 Lewis and Clark held their first council with the Otoe on the Nebraska side of the river. In the 1830s the Iowa side became a reservation for Potawatomi, Ottawa and Chippewa people forced from the Chicago area; the Potawatomi were moved again, to Kansas, by 1846.",
+   "The Hills still hold some of the last remaining stands of native prairie in the region, with big and little bluestem, Indian grass and sideoats grama. As wildfire was suppressed, eastern red cedar spread across prairie and oak savanna, threatening the fragile soils. Today much of the land is private, but thousands of acres are public, in the Loess Hills State Forest, state and county parks, wildlife areas and Nature Conservancy preserves, and two National Natural Landmarks lie in the hills. In 2016 the hills also gave their name to a wine appellation, the Loess Hills District AVA.",
+   "Mormon emigrants arrived in 1846, and Kanesville, later Council Bluffs, became the head of the Mormon Trail; Mormons also founded Glenwood in 1848. Most went on to Utah; some did not. In 1853 Charles B. Thompson led his followers to Monona County and founded a commune called Preparation, and in October 1858 they ran him out of town. Further south, families from Oberlin, Ohio, founded Tabor in 1852; it lay on a route for antislavery partisans bound for Kansas, and the abolitionist John Brown wintered there in 1857–1858, training men."
   ],
-  "deepTitle": "Hills of dust",
+  "deepTitle": "Dust and rails",
   "deep": [
-   "Loess is a strange material. Its fine, angular grains lock together so firmly that it can stand in vertical cliffs, yet when it gets wet and loses its plant cover it slumps and washes away with alarming speed. Farmers who tried to plough the hills in the nineteenth and twentieth centuries watched gullies swallow their fields. The ridges' distinctive catsteps, rows of little terraces on the slopes, are formed by the loess slowly slipping downhill.",
-   "Charles B. Thompson called himself Baneemy, a title he said meant the mouth of God, and promised his followers that their sacrifices would prepare them for the coming end of the world. Many of them gave him their land, livestock and money. When they realised how little they were getting back, they confronted him, and he escaped; the courts later returned much of the property. The village of Preparation faded away, and its site is now part of the Loess Hills State Forest, where hikers walk through Preparation Canyon.",
-   "Tabor, a town founded by abolitionists from Ohio, sheltered people escaping slavery from Missouri on their way north and stored weapons for John Brown during the struggle over Kansas. Brown and his men drilled there in 1857, and the townspeople's support only cooled when he arrived with freed slaves and stolen horses after a raid in 1858. The John Todd House, a Congregational minister's home where Brown stayed, still stands.",
-   "The Loess Hills prairies shelter rare plants and animals found nowhere else in Iowa, including the prairie rattlesnake and the plains pocket mouse, and they serve as a corridor for migrating hawks and eagles each autumn. Without the fires that once swept the prairie, cedar trees have been invading the slopes, and land managers now use controlled burns to keep the hills open. The Loess Hills Scenic Byway winds for more than 300 km along the ridges, and in some places, the view across the Missouri valley stretches all the way to Nebraska."
+   "Sergeant Charles Floyd died on 20 August 1804, most likely of a ruptured appendix, the only member of the Lewis and Clark Expedition to die on the journey; the men buried him on a bluff above the Missouri and named it for him. The loess did not hold. By 1857 erosion had carried much of the grave, cedar marker and all, into the river, and citizens reburied what they could recover farther back. The 30 m obelisk raised over him in 1901 became the first designated National Historic Landmark in 1960.",
+   "Thompson called himself Baneemy and told his followers to call him Father Ephraim. At its height Preparation had 67 houses, a post office, a skating rink and a blacksmith’s shop, but the fight over the commune’s property ran until the Iowa Supreme Court settled it in 1867. By 1900 the town was deserted except for a stockyard, which closed in 1946. Walter and Martha Perrin, descendants of the original settlers, sold the first land for Preparation Canyon State Park to Iowa in 1934.",
+   "Missouri Valley began in 1856 as St. John’s, moved about 3 km after wildcat banks failed in 1858, and was laid out under its present name in 1867 when the Chicago and North Western Railway arrived. The Sioux City and Pacific kept its headquarters and shops there, and by 1896 about 25 passenger trains a day served the town of nearly 4,000. In 1900 the city resolved that the railroads were its chief industry.",
+   "Just west of town the river itself has moved. In 1960 an Army Corps of Engineers channel cut straightened a bend and left DeSoto Lake, an oxbow inside a federal wildlife refuge created in 1958. Digging there in 1968 uncovered the steamboat Bertrand, which sank in 1865 bound for Montana Territory, and more than 500,000 items came out of the wreck. In June 2011 a levee breach nearly inundated the refuge and closed it."
   ]
  },
  "hero": {
   "file": "Loess hills.jpg",
-  "alt": "Steep, grass-topped Loess Hills rising behind farm fields east of Mondamin, Iowa"
+  "alt": "The Loess Hills east of Mondamin, Iowa, photographed in August 2008"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons about 30 °C, January nights about −11 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul high 30.3; Jan low −10.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Snow on the ground on about 75 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual snowpackDays 75 (days with snow on the ground)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "About 860 mm a year, most of it May–August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual 858.8 mm; May–Aug 474.9 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 2 °C, nights near −10 °C, about 80 mm, driest season; January coldest",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "DJF high 1.6, low −9.5, 77.9 mm (lowest season); Jan high −0.1, low −10.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March about 10 °C, May about 23 °C afternoons; May and June about 130 mm each",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Mar high 10.3; May high 23.1; May 131 mm; Jun 130.9 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 29 °C, nights near 17 °C, about five days above 35 °C, 20 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "JJA high 29.4, low 17.2; daysAbove35C 5.4; nightsAbove20C 20",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September about 26 °C, November about 10 °C, October about 60 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep high 26; Nov high 10.1; Oct 62.5 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 178 frost-free days and 1,900 GDD base 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 178; growingDegreeDaysBase10C 1896",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −25 °C; about 141 frost days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC −25.1; frostDays 141.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Longest dry spell about 30 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longestDrySpellDays 29.6 days in an average year",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer afternoons rose by about 0.3 °C against 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020 jjaHighDeltaC 0.3 °C for summer highs",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfa: coldest month mean about −5.5 °C, warmest about 24.4 °C, driest winter month not under a tenth of wettest summer month",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high −0.1/low −10.9; Jul 30.3/18.4; Jan 20.7 mm vs Jun 130.9 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[Des Moines]",
+    "claim": "Des Moines record: winter afternoons near 1 °C, summer near 29 °C, about 179 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "des-moines-ia: DJF high 1.3; JJA high 28.9; frostFreeDays 179",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Missouri Valley area in zone 5b on the 2023 USDA map, with 6a patches in the hills near Council Bluffs",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/IA300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map, Iowa: southwest Harrison County shaded 5b (−15 to −10 °F); green 6a patches in Pottawattamie and Mills hills",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Missouri Valley in zone 5b (second source)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/iowa/missouri-valley/climate-data",
+    "quote": "Missouri Valley, Iowa is located in USDA Plant Hardiness Zone 5b",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Average coldest night −25.1 °C falls in the 5b band",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC −25.1 (5b: −26.1 to −23.3 °C)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Hills rise about 60 m above the plains in a band about 320 km long",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/geology-loess-hills-iowa",
+    "quote": "the Loess Hills rise 200 feet above the flat plains forming a narrow band running north-south 200 miles along the Missouri River",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Loess as much as 60 m thick; Shaanxi the only other location as deep and extensive",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/geology-loess-hills-iowa",
+    "quote": "as much as 200 feet in some places … Shaanxi, China, is the only other location where loess layers are as deep and extensive",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Shaanxi deposits older, thicker, altered by people and nature",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/geology-loess-hills-iowa",
+    "quote": "much older … and much thicker … have been greatly altered by both natural and human activity and no longer retain their original characteristics",
+    "via": "page"
+   },
+   {
+    "field": "place.whoWouldLove",
+    "claim": "USGS calls the hills a rare geologic feature",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/geology-loess-hills-iowa",
+    "quote": "make them a rare geologic feature",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Murray Hill in Harrison County rises more than 110 m above the floodplain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Loess_Hills",
+    "quote": "such as Murray Hill in Harrison County, Iowa, the Loess Hills can rise over 350 feet (110 m) above the adjacent Missouri River floodplain",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Glacial flour, mud flats, westerly winds, coarsest silt near the river, dune fields stabilised by grass",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Loess_Hills",
+    "quote": "The heavier, coarser silt was deposited close to the Missouri River flood plain, forming vast dune fields … stabilized by grass",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Razor ridges under 3 m wide, peak-and-saddle, cat-step terraces; stands vertical when dry",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Loess_Hills",
+    "quote": "“razor ridges” (narrow ridges, often less than 10 feet (3 m) wide … and “cat-step” terraces",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Loess called “sugar clay”, hard when dry, loses cohesion when wet",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Loess_Hills",
+    "quote": "known locally as “sugar clay” because it can be extremely hard when dry, but when wet, loses all cohesion",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Big and little bluestem, Indian grass, sideoats grama; oak–hickory; invading red cedar",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Loess_Hills",
+    "quote": "native prairie comprise big bluestem and little bluestem, Indian grass, sideoats grama … invasion … by woodland species such as red cedar",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Yucca and prickly pear more common in Nebraska’s Sandhills",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Loess_Hills",
+    "quote": "spiny-leafed yucca and prickly pear cactus being more common further west, in the Sandhills of central Nebraska",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Air sinks into the valley; prevailing winds hit the hills, making updrafts; kettles; September–December",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Loess_Hills",
+    "quote": "prevailing winds across the floodplain then hit the sharp rise of the Loess Hills, creating thermal updrafts",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Hitchcock]",
+    "claim": "HawkWatch record of 16,000 birds in 2005; 20 species",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Loess_Hills",
+    "quote": "20 species of raptor have been identified in a single season since the Hitchcock Nature Center HawkWatch started, with a record count of 16,000 birds",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Broken Kettle]",
+    "claim": "Largest contiguous tract of native prairie in Iowa; last known prairie rattlesnakes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Loess_Hills",
+    "quote": "Broken Kettle Grasslands Preserve—the largest contiguous tract of native prairie left in Iowa",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[State Forest]",
+    "claim": "Four units, about 43 km², Harrison and Monona counties; backpacking to hike-in campsites",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Loess_Hills",
+    "quote": "comprises four units totaling 10,600 acres (43 km2) … Backpacking trails lead to hike-in campsites",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Byway]",
+    "claim": "Byway from Westfield to Hamburg",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Loess_Hills",
+    "quote": "The Loess Hills Scenic Byway affords many scenic views from Westfield, Iowa, and to Hamburg",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Glenwood culture 900–1300, hundreds of earth lodges, farming valley bottoms; replica in Glenwood Lake Park with Mills County Museum",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Loess_Hills",
+    "quote": "lived in the area from roughly 900 A.D. to 1300 A.D. and built hundreds of earth lodges … farming the rich valley bottoms",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Two National Natural Landmarks; thousands of acres public; red cedar threatening soils",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Loess_Hills",
+    "quote": "thousands of acres of public land exist in state and county parks, wildlife areas and preserves … Two National Natural Landmarks are located in the Loess Hills",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Hitchcock]",
+    "claim": "Run by Pottawattamie County Conservation Board in Honey Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hitchcock_Nature_Center",
+    "quote": "a nature preserve located in Honey Creek, Pottawattamie County, Iowa, and maintained by the Pottawattamie County Conservation Board",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Missouri Valley elevation 305 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missouri_Valley,_Iowa",
+    "quote": "Elevation 1,001 ft (305 m) … GNIS feature ID 2395356",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Missouri Valley]",
+    "claim": "2,678 (2020); laid out 1867 with the C&NW",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missouri_Valley,_Iowa",
+    "quote": "Missouri Valley was formally laid out in 1867 when the Chicago and North Western Railway was extended to that point",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "On US 30 east of I-29; 1,285 housing units, 11.6% vacant; peak 4,230 in 1930",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missouri_Valley,_Iowa",
+    "quote": "There were 1,285 housing units, of which 11.6% were vacant",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "St. John’s 1856, moved 2 miles after 1858 bank collapse; 25 trains a day by 1896; 1900 resolution",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missouri_Valley,_Iowa",
+    "quote": "By 1896 population was approaching 4,000 and 25 passenger trains were coming in and out of Missouri Valley each day",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Boyer River near Missouri Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://programs.iowadnr.gov/aquia/Sites/10430001",
+    "quote": "Boyer River near Missouri Valley",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Missouri Valley lies within the Loess Hills",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missouri_Valley,_Iowa",
+    "quote": "Missouri Valley is located within Iowa’s Loess Hills",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "AVA established 2016; about 66 vineyards; Chambourcin, Noiret, Norton; hillside sites prevent cold pooling",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Loess_Hills_District_AVA",
+    "quote": "These hillside vineyard sites prevent cool air from pooling above the vines, reducing the risk of frost",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Small’s Fruit Farm 33-acre orchard east of Mondamin, growing fruit since 1895",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/mondamin-iowa.htm",
+    "quote": "visit Small’s Fruit Farm’s 33-acre orchard, just 3 miles east of Mondamin. Since 1895, Small’s has been growing delicious fruit",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Preparation Canyon]",
+    "claim": "Ten hike-in campsites; north of Pisgah",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Preparation_Canyon_State_Park",
+    "quote": "Preparation Canyon State Park is located north of Pisgah … camping in ten hike-in camp sites",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "67 houses, post office, skating rink, blacksmith; stockyard closed 1946; Perrins sold first land 1934",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Preparation_Canyon_State_Park",
+    "quote": "At one time the town had 67 houses, a post office, skating rink, and blacksmith shop … stockyard, which closed in 1946",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Thompson moved followers to Monona County in 1853, ran out of town October 1858",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charles_B._Thompson",
+    "quote": "In September 1853, Thompson moved his followers to Monona County, Iowa … In October 1858, Thompson’s followers “ran him out of town”",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Baneemy title; Iowa Supreme Court resolved property in 1867",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charles_B._Thompson",
+    "quote": "The property owned by the commune was the subject of a lengthy court battle which was not resolved by the Iowa Supreme Court until 1867",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Floyd died 20 August 1804, likely ruptured appendix; grave eroded by 1857; obelisk 1901; first NHL 1960",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sergeant_Floyd_Monument",
+    "quote": "By 1857, erosion had caused much of Floyd’s grave—even the original cedar post marker … to slide into the river",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Floyd]",
+    "claim": "White sandstone obelisk 30 m high; first National Historic Landmark 1960",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sergeant_Floyd_Monument",
+    "quote": "The obelisk of white sandstone standing 100 feet (30 m) high was completed on May 30, 1901",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Refuge 1958; 1960 channelization left DeSoto Lake; Bertrand sank 1865, found 1968, 500,000 items; 2011 levee breach",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/DeSoto_National_Wildlife_Refuge",
+    "quote": "In 1865, the sternwheel steamboat Bertrand, bound for the Montana Territory, sank … Over 500,000 items were excavated",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "June 2011 levee breach nearly inundated DeSoto refuge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/DeSoto_National_Wildlife_Refuge",
+    "quote": "Five days later, a levee breach resulted in the refuge closing after being nearly totally inundated",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Council Bluffs]",
+    "claim": "62,799 (2020); Kanesville until about 1853; recognized head of the Mormon Trail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Council_Bluffs,_Iowa",
+    "quote": "Until about 1853, Council Bluffs was known as Kanesville … it is the recognized head of the Mormon Trail",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Otoe council 2 August 1804 on the Nebraska side; Potawatomi reservation 1830s, moved to Kansas by 1846",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Council_Bluffs,_Iowa",
+    "quote": "It was named by Lewis and Clark for a bluff where they met the Otoe people on August 2, 1804",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Mormon influx from 1846",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Council_Bluffs,_Iowa",
+    "quote": "Beginning in 1846, a large influx of Latter-day Saints entered the area",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Tabor founded 1852 by Oberlin families; antislavery route; John Brown wintered 1857–1858",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tabor,_Iowa",
+    "quote": "In 1857–1858 abolitionist John Brown spent the winter in Tabor, assembling and training men",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Sioux City]",
+    "claim": "85,797 (2020); Stone State Park near the hills’ northern extent; Yankton Sioux",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sioux_City,_Iowa",
+    "quote": "Stone Park is near the northernmost extent of the Loess Hills",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Onawa]",
+    "claim": "2,906 (2020); county seat; platted 1857; widest main street",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Onawa,_Iowa",
+    "quote": "Onawa was platted in 1857 … known for having the widest main street in the continental United States",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Glenwood]",
+    "claim": "5,073 (2020); in a hollow of the Loess Hills; Mormons 1848 as Coonsville",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Glenwood,_Iowa",
+    "quote": "Located in a hollow of the Loess Hills … Glenwood was established by Mormons in 1848 as Coonsville",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Pisgah]",
+    "claim": "249 (2020); on the Soldier River in the midst of the hills",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pisgah,_Iowa",
+    "quote": "Pisgah is a city in Harrison County, Iowa, United States, along the Soldier River. The community is located in the midst of the Loess Hills",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Viroqua]",
+    "claim": "Driftless Area never covered by the last ice; eroded plateau overlain by loess",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Driftless_Area",
+    "quote": "The Driftless Area was never covered by ice during the Last Glacial Period … an eroded plateau, with bedrock overlain by varying thicknesses of loess",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "2011 Missouri flood damage worst between Sioux City and Council Bluffs",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ia.pdf",
+    "quote": "with the most extensive property damage and crop loss occurring between Sioux City and Council Bluffs",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Drought-stricken corn at Missouri Valley, August 2012; summer droughts more severe",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ia.pdf",
+    "quote": "Drought-stricken corn in Missouri Valley in August 2012",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "10 to 20 more days above 35 °C within 70 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ia.pdf",
+    "quote": "Seventy years from now, Iowa is likely to have 10 to 20 more days per year with temperatures above 95°F",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "About 50 tornadoes a year; future frequency unknown",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ia.pdf",
+    "quote": "Because Iowa experiences about 50 tornadoes a year, such research is closely followed",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Most of Iowa warmed 0.3–0.6 °C; four wettest days +35%; worst-flood flow +20%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ia.pdf",
+    "quote": "Most of the state has warmed one-half to one degree (F) in the last century, and floods are becoming more frequent",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Spring 2011 heavy rain and snowmelt flooded the Missouri, closing navigation",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ia.pdf",
+    "quote": "heavy rains and rapid snowmelt upstream led to flooding along the Missouri River, which damaged property and closed the river to navigation",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Iowa declared a disaster in all 99 counties in 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/crh/historic_flooding_2019",
+    "quote": "The state of Iowa has declared a disaster for all 99 of their counties",
+    "via": "page"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Ida: very deep, well drained, calcareous loess; neutral to moderately alkaline; CaCO3 6–14%; established Monona County",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/I/IDA.html",
+    "quote": "Calcium carbonate equivalent runs from 6 to 14 percent, and the reaction range is neutral to moderately alkaline",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Monona: very deep, well drained, loess; slightly acid to slightly alkaline, C horizon to moderately alkaline",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MONONA.html",
+    "quote": "overall reaction as slightly acid to slightly alkaline … C horizon reaction as slightly acid to moderately alkaline",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "2025 burn week about 11 km² (2,651 acres) in Fremont, Mills, Pottawattamie and Washington County, Neb.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.iowadnr.gov/news-release/2025-04-15/hands-learning-habitat-work-goal-annual-burn-week",
+    "quote": "fire projects on an estimated 2,651 acres across Fremont, Mills and Pottawattamie counties, plus Washington County, Nebraska",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "2025 burn week ran 31 March–4 April",
+    "verdict": "supported",
+    "sourceUrl": "https://www.iowadnr.gov/news-release/2025-04-15/hands-learning-habitat-work-goal-annual-burn-week",
+    "quote": "The 2025 Loess Hills cooperative burn week ran March 31 to April 4",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "3 June 2025 statewide alert; northwestern Iowa unhealthy for several hours",
+    "verdict": "supported",
+    "sourceUrl": "https://www.iowadnr.gov/news-release/2025-06-03/dnr-issues-air-quality-advisory-through-thursday",
+    "quote": "levels in northwestern Iowa have been measured in the unhealthy category for the last several hours",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "May 2023 DNR warning of Canadian smoke",
+    "verdict": "supported",
+    "sourceUrl": "https://www.iowadnr.gov/news-release/2023-05-18/smoke-canadian-fires-expected-impact-iowa-today-and-tomorrow",
+    "quote": "Smoke from Canadian fires expected to impact Iowa today and tomorrow",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Iowa DOT: tension cracks in steep loess cuts and perched water at loess/till contacts affect slope stability",
+    "verdict": "supported",
+    "sourceUrl": "https://iowadot.gov/design-manual/chapter-200-geotechnical-design/200f-10-landslide-analysis-and-mitigation",
+    "quote": "Loess/till interfaces that may contain perched water, tension cracks in near-vertical or deep loess cuts",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Loess hills.jpg: CC BY-SA 3.0, “Loess Hills, east of Mondamin, Iowa”, 11 August 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loess_hills.jpg",
+    "quote": "English: Loess Hills, east of Mondamin, Iowa · Date 11 August 2008 · CC BY-SA 3.0",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "Missouri Valley, a railroad town at an elevation of 305 m where the Boyer River valley meets the Missouri floodplain,",
+    "now": "Missouri Valley, a railroad town at an elevation of 305 m within the hills’ belt, near the lower Boyer River,",
+    "why": "No source places the town at the meeting of the Boyer valley and the floodplain; Wikipedia puts it within the Loess Hills and Iowa DNR names a Boyer River site near Missouri Valley."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "West of Missouri Valley the land drops to a floodplain as flat as a table; east of it the ground folds into narrow, grass-topped ridges with little terraces stepped into their sides.",
+    "now": "Around Missouri Valley a floodplain as flat as a table meets a band of narrow, grass-topped ridges with little terraces stepped into their sides.",
+    "why": "The west/east layout around the town is not stated by any source; USGS describes the general contrast of bluffs against floodplain."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Apples on loess slopes",
+    "now": "Orchard fruit, as at Small’s Fruit Farm near Mondamin",
+    "why": "The NPS page names fruit, pies and cider, not apples specifically, and says nothing about slopes."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "The Park Service describes Small’s Fruit Farm, an orchard of about 13 ha in the hills east of Mondamin, as growing fruit since 1895; whether it still opens to visitors was not confirmed.",
+    "now": "The Park Service describes Small’s Fruit Farm, an orchard of about 13 ha east of Mondamin, as growing fruit since 1895.",
+    "why": "NPS says the orchard is east of Mondamin, not that it is in the hills; the unconfirmed-visiting clause added nothing checkable."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "a levee breach nearly drowned DeSoto refuge; in March 2019 record flooding led Iowa to declare a disaster in all 99 counties.",
+    "now": "a levee breach nearly inundated DeSoto refuge; in 2019 record flooding led Iowa to declare a disaster in all 99 counties.",
+    "why": "Wikipedia says “nearly totally inundated”; the NWS page gives the 2019 event and the 99-county declaration but no month."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Canadian wildfire smoke reached unhealthy levels in Iowa in May 2023 and June 2025, when the state DNR issued a statewide air quality alert and northwestern Iowa read unhealthy for hours.",
+    "now": "The state DNR warned of Canadian wildfire smoke over Iowa in May 2023, and on 3 June 2025 it issued a statewide air quality alert after northwestern Iowa had read unhealthy for several hours.",
+    "why": "The May 2023 DNR release was a forecast of smoke, not a measured unhealthy reading; the measured unhealthy hours belong to June 2025."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Iowa DOT treats wet loess cuts and loess–till contacts as landslide hazards.",
+    "now": "Iowa DOT lists tension cracks in steep loess cuts and water perched on loess–till contacts among the conditions that affect slope stability.",
+    "why": "Aligned to the Iowa DOT design manual wording (search result)."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Its population fell from nearly 4,000 in its railroad heyday to 2,678 in 2020, when 11.6% of its 1,285 housing units stood vacant; specialist services are in the Council Bluffs–Omaha metro.",
+    "now": "Its population peaked at 4,230 in 1930 and was 2,678 in 2020, when 11.6% of its 1,285 housing units stood vacant; the nearest city is Council Bluffs, a principal city of the Omaha–Council Bluffs metro.",
+    "why": "Census table on the Wikipedia page shows the peak at 4,230 in 1930, not “nearly 4,000”; the specialist-services claim had no source."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "was": "a small town about 36 km from Council Bluffs and Omaha,",
+    "now": "a small town about 36 km north of Council Bluffs, which faces Omaha across the river,",
+    "why": "Omaha is farther than 36 km; the figure is the distance to Council Bluffs."
+   },
+   {
+    "field": "place.thingsToDo[Preparation Canyon].note",
+    "was": "Preparation Canyon State Park, about 38 km north,",
+    "now": "Preparation Canyon State Park, about 37 km north,",
+    "why": "Straight-line distance from the atlas point to the park’s Wikipedia coordinates is 37.4 km."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "April is the season for prescribed burns on the prairie,",
+    "now": "Late March and April bring prescribed burns on the prairie (the 2025 cooperative burn week ran from 31 March to 4 April),",
+    "why": "The 2025 burn week ran 31 March–4 April per Iowa DNR (search result), not April alone."
+   },
+   {
+    "field": "experience.texture",
+    "was": "the floodplain below went under in 2011 and 2019;",
+    "now": "parts of the floodplain below flooded in 2011 and 2019;",
+    "why": "Sources document flood damage on the floodplain, not that all of it went under."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "The Hitchcock HawkWatch has counted 20 raptor species in a single season.",
+    "now": "Since it began, the Hitchcock HawkWatch has identified 20 raptor species, and in 2005 it counted a record 16,000 birds in one season.",
+    "why": "Wikipedia’s wording is ambiguous between one season and the watch’s whole record; the new phrasing does not overstate it."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Settlers farmed the rich floodplain and its corn country spread to the east, but … thousands of acres are public: two National Natural Landmarks, …",
+    "now": "The Hills still hold … thousands of acres are public, in the Loess Hills State Forest, state and county parks, wildlife areas and Nature Conservancy preserves, and two National Natural Landmarks lie in the hills.",
+    "why": "The settler-farming clause had no source; Wikipedia does not say the National Natural Landmarks are public land."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "abolitionist families from Oberlin, Ohio, founded Tabor in 1852",
+    "now": "families from Oberlin, Ohio, founded Tabor in 1852; it lay on a route for antislavery partisans bound for Kansas",
+    "why": "Wikipedia calls the founders Congregationalist families from Oberlin; the antislavery role is stated for the town, not the founders as “abolitionist families”."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Grass-topped ridges of the Loess Hills east of Mondamin, Iowa, photographed in 2008",
+    "now": "The Loess Hills east of Mondamin, Iowa, photographed in August 2008",
+    "why": "The Commons description says only “Loess Hills, east of Mondamin, Iowa”, dated 11 August 2008."
+   }
+  ],
+  "removed": [
+   {
+    "field": "history.history[1]",
+    "claim": "Settlers farmed the rich floodplain and its corn country spread to the east",
+    "why": "No source opened states it."
+   }
+  ]
  }
 }

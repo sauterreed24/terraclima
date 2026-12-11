@@ -11,22 +11,20 @@
   "lat": 36.4015,
   "lon": -93.7377,
   "elevationM": 430,
-  "reliefContext": "Perched at the northern rim of the Springfield Plateau where ~200 m of Ordovician carbonate strata are exposed in a tight knot of spring-fed hollows. The town itself is built on three steeply dissected ridges with 90 m of relief in less than 500 m of horizontal distance.",
-  "biome": "Oak-hickory upland forest with mesic cove-hardwood seeps",
+  "reliefContext": "Eureka Springs fills a narrow valley at the headwaters of Leatherwood Creek, a north-flowing tributary of the White River, on the Springfield Plateau of the Arkansas Ozarks. Houses and streets climb both sides of the valley to the ridgecrests, and US 62 follows a ridgecrest through the south of town. The upper rock is the cherty Mississippian limestone of the Boone Formation, the layer in which USGS mapping along the Buffalo National River found caves and springs concentrated.",
+  "biome": "Oak–hickory upland forest of the Ozark Plateaus, with damp, spring-fed hollows",
   "koppen": "Cfa",
   "archetypes": [
-   "limestone-karst",
-   "thermal-belt",
-   "mild-winter-foothills"
+   "limestone-karst"
   ],
   "drivers": [
    "karst-infiltration",
    "aspect-slope",
    "cold-air-drainage"
   ],
-  "summaryShort": "A Victorian spa town stitched into an Ozark karst maze — steep enough that roofs in one block sit level with the foundations of the next.",
-  "summaryImmersive": "Eureka Springs is geomorphically improbable. Sixty-plus mineralized springs emerge from the Ordovician carbonate at the northern escarpment of the Springfield Plateau, and the town grew in the 1880s as a Victorian health resort oriented around bathing in them. The result is a street grid that bends, forks, and occasionally switches back — Gilded-Age hotels lean into the hillside, and trolley tours require practiced drivers. Climate is humid subtropical, solidly Cfa, but the karst terrain produces micro-scale variety: north-facing limestone slots stay 3–5°C cooler in summer, cold-air drains into the deeper hollows at night, and protected south-facing benches carry the earliest spring ephemerals in the region. Lake Beaver and the Buffalo National River lie within a short drive, adding clean-water recreation to a landscape otherwise defined by stone and spring water.",
-  "whyDistinct": "Few places in the humid eastern US display Ozark karst relief at this density and verticality. The combination of escarpment position, carbonate bedrock, and spring-line hydrology produces a place where microclimate changes meaningfully at the scale of a city block — unusual for the humid subtropics.",
+  "summaryShort": "A Victorian spa town stacked up a narrow Ozark valley, some buildings entered from more than one street level, its cold springs drawn from limestone, its summers hot and humid.",
+  "summaryImmersive": "Spring Street winds through the hollow past storefronts of local stone, and some buildings here have a street-level door on more than one floor. Eureka Springs grew in a rush after 1879 around springs believed to heal, and the whole town as it stood in 1970 is now a historic district. The water comes out of fractured Boone limestone; more than 140 springs are counted in town, all of them cold, though pumping has cut their flow. The climate is humid subtropical: the station-corrected record gives July afternoons near 31.5 °C, January nights near −2 °C and about 1,265 mm of rain a year, with May the wettest month. Snow lies on the ground on about 20 days. Cool, damp hollows and sun-warmed ridge lots are what the terrain suggests, but no one has measured the difference street by street.",
+  "whyDistinct": "Rain soaks into the Boone limestone, a highly fractured, porous layer, and moves through it until it meets less permeable rock; where the valley cuts down to that level, it leaves as springs, and water from deeper layers surfaces where erosion has stripped the Chattanooga Shale, as in Dairy Hollow and along Leatherwood Creek. The same narrow valley should collect cold air draining off the slopes on calm, clear nights. That night-time pooling is an inference from the terrain: no paired valley and ridge thermometers were found, though the nearby Eureka Springs 3 WNW station runs milder nights than the surrounding 1 km grid.",
   "climate": {
    "tempHighC": [
     8.4,
@@ -121,91 +119,93 @@
    "diurnalWinterC": 11
   },
   "soil": {
-   "texture": "Clarksville cherty silt loam over limestone residuum",
+   "texture": "Cherty silt loams on ridgetops and side slopes, of the kind described by the Clarksville and Nixa series, formed in residuum from cherty limestone; their mapping in Eureka Springs was not confirmed from the county soil survey",
    "drainage": "good",
    "phRange": [
-    5.8,
-    7.2
+    4.5,
+    6.5
    ],
    "organicMatterPct": [
-    2,
-    4
+    1,
+    3
    ],
-   "waterHolding": "moderate",
-   "notes": "Shallow soils over bedrock on ridgetops; deep cove soils in hollow bottoms. Spring-line seeps create persistent moist microsites useful to native plant gardeners."
+   "waterHolding": "low",
+   "notes": "The Clarksville series is described as very deep, somewhat excessively drained soil on steep side slopes and narrow ridgetops, formed over residuum from cherty limestone or dolomite; Nixa soils occupy similar ridgetops and sideslopes but carry a fragipan about 35–70 cm down that can perch water. In the editor’s reading, chert fragments make digging hard and let soils dry out quickly. The pH range and organic matter are an editor’s estimate for acid Ozark upland soils, not a published figure for Eureka Springs; test before liming."
   },
   "growability": {
    "score": 70,
    "hardinessZone": "7a",
    "growsWell": [
-    "Stone fruit on south-facing benches",
-    "Grapes (Ozark-adapted)",
-    "Cool-season greens",
-    "Native shrubs and ferns in seeps",
-    "Pollinator perennials"
+    "Apples and pears, which Arkansas extension calls much more forgiving than peaches for home gardens",
+    "Blackberries, which extension says are adapted to every region of Arkansas and can be grown with fewer inputs than most other fruit crops",
+    "Cool-season greens planted for the mild spring and autumn, when afternoons average about 21 °C",
+    "Ferns and shade plants in damp hollows below springs and seeps"
    ],
    "tricky": [
-    "Broccoli through Arkansas summers",
-    "Anything intolerant of thin ridge soils"
+    "Peaches, which extension calls the hardest home fruit to grow in Arkansas",
+    "Anything needing a large level bed: lots climb steep valley sides",
+    "Plants rated only for zone 8 or warmer; the coldest night of an average year is about −14.7 °C"
    ],
-   "homeGarden": "South-facing limestone benches feel a solid half-step warmer than the nominal Zone 7a. Hollow bottoms run cooler overnight — useful for lettuces into June, less useful for frost-shy tomatoes. Raised beds are often the simplest answer on the thin ridgetops."
+   "homeGarden": "The 2023 USDA map shades western Carroll County zone 7a, with patches of 7b to the east, and the station-corrected record’s coldest night of an average year, about −14.7 °C, sits at the line between them. About 222 frost-free days give a long season. Cherty, quick-draining soils and steep lots favour raised beds and terraces.",
+   "orchard": "Arkansas extension advises apples and pears for home orchards and warns that peaches need a thorough spray schedule. In the editor’s reading, mid-slope sites should escape some of the cold air that may settle in the valley bottom on frosty spring nights."
   },
   "risks": {
    "wildfire": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Carroll County was among Arkansas counties under burn bans in February 2024, and the town is built into wooded valley slopes."
    },
    "flood": {
-    "level": "moderate",
+    "level": "elevated",
     "trend": "worsening",
-    "note": "Flash flooding in the Kings River and White River drainages."
+    "note": "On 29–30 April 2017 parts of northwest Arkansas got more than 150 mm of rain in about a day; a young woman tubing in a drainage ditch in Eureka Springs was swept under a bridge and drowned."
    },
    "drought": {
-    "level": "low",
-    "trend": "mixed"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "EPA expects droughts in Arkansas to grow more severe, with yearly runoff and groundwater recharge likely to fall by 5% or more; the local record’s longest dry spell averages about 23 days."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The station-corrected record averages about 9 days a year above 35 °C and 57 nights above 20 °C; EPA expects 30–60 days a year above 35 °C statewide within seventy years."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −14.7 °C in the station-corrected record, and snow lies on the ground on about 20 days."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Arkansas regulators filed an exceptional-events demonstration for 2022–2023 Canadian and Mexican wildfire smoke that affected the state’s air quality."
    },
    "storm": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "In the January 2009 ice storm, about 25–50 mm of ice coated northwest Arkansas; at the height of the storm nearly every electric customer in Carroll County was without power, and some remote rural customers in the region waited more than two weeks for it to return."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening",
-    "note": "Karst sinkholes and bench-slump hazards on steep slopes."
+    "trend": "mixed",
+    "note": "In June 2018 a century-old tunnel carrying a branch of Leatherwood Creek collapsed beneath a parking lot along Main Street, opening a large hole; local reporting says sinkholes are common on that street. In the editor’s reading, steep cut slopes and karst add ground risk."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland Ozark town, hundreds of kilometres from any coast; no coastal exposure."
    }
   },
-  "localContrast": [
-   {
-    "radiusKm": 6,
-    "summerHighDeltaC": -2,
-    "winterLowDeltaC": -1,
-    "note": "Hollow-bottom stream corridors run noticeably cooler than ridgetop benches across the summer; cold-air drainage nets about a 1°C winter low difference over a few hundred vertical meters."
-   }
-  ],
   "nearbyContrasts": [
    {
-    "label": "Fayetteville, AR",
-    "note": "~80 km southwest — larger city at similar elevation but far gentler topography; climate broadly similar, micro-variety absent."
+    "placeId": "mount-magazine-ar",
+    "label": "Mount Magazine, AR",
+    "note": "About 138 km south, Arkansas’s highest point rises to an elevation of 839 m; its atlas record gives summer afternoons near 28 °C, against about 31 °C in Eureka Springs, and about 1,890 mm of rain a year."
    },
    {
-    "label": "Buffalo River, AR",
-    "note": "~70 km southeast — river-cut canyon country with distinctly cooler hollow bottoms and steeper gradients than Eureka's karst bowl."
+    "placeId": "eminence-mo",
+    "label": "Eminence, MO",
+    "note": "About 228 km east-northeast in the Missouri Ozarks, north of the state line, where USGS finds karst more developed and springs larger than in Arkansas’s southern Springfield Plateau; its record gives winter nights near −3.5 °C and about 191 frost-free days, against 222 here."
    }
   ],
   "scores": {
@@ -219,225 +219,1129 @@
   "liveSignals": {
    "costPressure": 42,
    "accessFriction": 40,
-   "note": "Victorian tourism and arts anchor the economy, but steep vertical streets, limited wheelchair access, and Fayetteville-or-Springfield specialty backup are the lived-friction story behind the karst microclimate charm.",
+   "note": "Median age was 55.7 at the 2020 census, and about a fifth of the town’s 1,439 housing units stood vacant. Eureka Springs Transit runs fixed-route and paratransit service, with intercity buses from Berryville. The town’s hospital converted to a rural emergency hospital around the end of 2023, keeping a 24-hour emergency room but ending its longer inpatient and swing-bed services; patients needing longer hospital care are transferred to larger hospitals.",
    "sources": [
     {
-     "label": "City of Eureka Springs — municipal services",
-     "url": "https://www.cityofeurekasprings.org/"
+     "label": "Wikipedia — Eureka Springs, Arkansas (2020 census, transit)",
+     "url": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas"
     },
     {
-     "label": "Mercy Hospital Northwest Arkansas — regional healthcare",
-     "url": "https://www.mercy.net/"
+     "label": "Becker’s Hospital Review — Arkansas hospital transitioning to rural emergency status",
+     "url": "https://beckershospitalreview.com/finance/arkansas-hospital-transitioning-to-rural-emergency-status.html"
     },
     {
-     "label": "Buffalo National River — NPS",
-     "url": "https://www.nps.gov/buff/"
+     "label": "Wikipedia — Berryville, Arkansas (US 62 distances, county seat)",
+     "url": "https://en.wikipedia.org/wiki/Berryville,_Arkansas"
+    },
+    {
+     "label": "KY3 — Eureka Springs hospital transitions to rural emergency to survive (October 2023)",
+     "url": "https://www.ky3.com/2023/10/24/eureka-springs-ark-hospital-transitions-rural-emergency-survive/"
     }
    ]
   },
   "relocationFit": [
-   "artists",
-   "remote workers",
-   "small-town retirees wanting topography"
+   "artists and writers",
+   "retirees at ease with stairs and slopes",
+   "LGBTQ+ community",
+   "small-town historic living"
   ],
   "travelFit": [
-   "spring wildflowers",
-   "fall color",
-   "karst-geology tours",
-   "Victorian architecture fans"
+   "Victorian architecture",
+   "spring and autumn walks",
+   "Ozark float trips",
+   "lake days",
+   "architecture pilgrims"
   ],
-  "whoWouldLove": "Anyone charmed by a small town built out of limestone and mineral springs; anyone who wants humid-subtropical summers with real hill-country relief.",
-  "whoMightNot": "Wheelchair-accessibility-sensitive travelers (the town is relentlessly vertical); dry-climate devotees.",
-  "confidence": "high",
+  "whoWouldLove": "People who like stone streets that wind up a hollow, Victorian buildings in daily use, galleries and festivals, and easy reach of Beaver Lake, Thorncrown Chapel and the Buffalo River.",
+  "whoMightNot": "Anyone who needs level, step-free streets, inpatient hospital care in town, cool summer nights or quiet weekends: about 57 nights a year stay above 20 °C, and visitors crowd the streets.",
+  "confidence": "moderate",
   "settlementsWithinZone": [
    {
     "name": "Eureka Springs",
     "role": "hub",
-    "population": "~2,200",
-    "note": "Entire historic district on the National Register; Crescent Hotel (1886) crowns the escarpment."
+    "population": "2,166 (2020)",
+    "note": "One of Carroll County’s two seats; the town as it stood in 1970 is listed on the National Register as the Eureka Springs Historic District."
    },
    {
     "name": "Berryville",
     "role": "town",
-    "population": "~5,500",
-    "note": "Carroll County seat 15 km east; flatter plateau top, ranching and apple country."
+    "population": "5,682 (2020)",
+    "note": "About 15 km east-southeast; Carroll County’s largest city and its other seat, founded in 1850, on US 62."
    },
    {
     "name": "Holiday Island",
     "role": "resort",
-    "population": "~2,500",
-    "note": "Planned lakeside community on Table Rock Lake 10 km north of Eureka."
+    "population": "2,533 (2020)",
+    "note": "About 9 km north on Table Rock Lake; a planned retirement and vacation community that voted to incorporate in November 2020."
    },
    {
     "name": "Beaver",
     "role": "village",
-    "population": "~80",
-    "note": "One-lane suspension bridge across the White River; starting point for float trips."
+    "population": "67 (2020)",
+    "note": "About 9 km north-northwest on the White River, known for the Beaver Bridge, a suspension bridge on the National Register."
    },
    {
     "name": "Green Forest",
     "role": "town",
-    "population": "~2,900",
-    "note": "Poultry-industry hub 25 km east; working-country Ozarks foil to tourist-focused Eureka."
+    "population": "2,972 (2020)",
+    "note": "About 29 km east-southeast in Carroll County; a younger town, with a median age of 32.9 at the 2020 census."
    },
    {
     "name": "Harrison",
     "role": "town",
-    "population": "~13,000",
-    "note": "50 km east, Boone County seat; another Ozark-rim base for Buffalo River access."
+    "population": "13,069 (2020)",
+    "note": "About 58 km east-southeast; Boone County seat and the Park Service’s starting point for directions to the Buffalo National River."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Walk the Historic Loop through downtown Eureka Springs",
+    "label": "Walk the historic downtown from Basin Spring",
     "kind": "historic",
-    "season": "year-round; mildest March–May & September–November",
-    "note": "Turn-by-turn pocket guide available at the visitor center; no two blocks on the loop are level."
+    "season": "spring and autumn",
+    "note": "Stone buildings line limestone streets that curve around the hills in a loop of about 8 km, with few streets meeting at right angles."
    },
    {
-    "label": "Tour Thorncrown Chapel",
+    "label": "Visit Thorncrown Chapel",
     "kind": "culture",
-    "season": "March – December",
-    "note": "E. Fay Jones's 1980 glass-walled chapel in a steep cove of oaks; repeatedly ranked among the 20th century's finest American buildings."
+    "season": "spring and autumn",
+    "note": "E. Fay Jones’s 1980 chapel of wood and 425 windows, about 15 m high, about 3.5 km west-northwest of downtown; it won the AIA Twenty-five Year Award in 2006. Check the chapel’s own site for opening dates."
    },
    {
-    "label": "Float the Buffalo National River",
-    "kind": "water",
-    "season": "mid-April – early July (water-level dependent)",
-    "note": "America's first National River; Kyles Landing to Pruitt is a classic multi-day float."
-   },
-   {
-    "label": "Explore Beaver Lake by boat",
-    "kind": "water",
-    "season": "May – October",
-    "note": "Limestone-bluff lake on the White River; exceptional smallmouth bass fishing and swimming holes."
-   },
-   {
-    "label": "Visit Blue Spring Heritage Center",
-    "kind": "nature",
-    "season": "March – November",
-    "note": "about 144 million litres a day emerge at 13°C year-round — a walk-up demonstration of the area's karst hydrology."
+    "label": "See the Crescent Hotel",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The 1886 hotel at 75 Prospect Avenue was a women’s college and then Norman Baker’s fraudulent cancer hospital before returning to hotel use."
    },
    {
     "label": "Ride the Eureka Springs & North Arkansas Railway",
     "kind": "historic",
-    "season": "April – October",
-    "note": "Restored 1920s passenger cars run a short excursion through ridge-and-hollow country."
+    "season": "spring to autumn (check this year’s schedule)",
+    "note": "A tourist railway founded in 1981 runs short excursions over about 4 km of restored track of the old North Arkansas Line, with trestles over Leatherwood Creek."
    },
    {
-    "label": "Catch a play at The Great Passion Play Amphitheatre",
+    "label": "Boat or camp on Beaver Lake",
+    "kind": "water",
+    "season": "summer",
+    "note": "An Army Corps of Engineers reservoir on the White River, with limestone bluffs and twelve developed parks; the dam lies about 10 km west-northwest of town."
+   },
+   {
+    "label": "Float the Buffalo National River",
+    "kind": "water",
+    "season": "spring",
+    "note": "Established in 1972, the river runs free for about 217 km through bluff country; the Park Service gives its directions from Harrison and warns that GPS is unreliable there."
+   },
+   {
+    "label": "Walk the Pea Ridge battlefield",
+    "kind": "historic",
+    "season": "autumn",
+    "note": "Pea Ridge National Military Park, about 27 km west-northwest, protects the site of the Union victory of 7–8 March 1862."
+   },
+   {
+    "label": "See Christ of the Ozarks and the Great Passion Play",
     "kind": "culture",
-    "season": "May – October",
-    "note": "Outdoor amphitheater carved into the escarpment; also where the Christ of the Ozarks statue presides."
-   },
-   {
-    "label": "Stargaze at Lost Bridge on Beaver Lake",
-    "kind": "stargazing",
-    "season": "year-round",
-    "note": "Bortle-3 sky once you step away from Eureka's modest downtown glow; Milky Way is easy in summer."
-   },
-   {
-    "label": "Drive Highway 23 (Pig Trail) south toward Ozark",
-    "kind": "vista",
-    "season": "year-round; peak color last week of October",
-    "note": "One of the most celebrated motorcycle roads in the US; switchbacks lace the Boston Mountains."
+    "season": "summer",
+    "note": "A statue about 20 m high, dedicated in 1966 on Magnetic Mountain, on the same estate as the amphitheatre of an outdoor play founded in 1968."
    }
   ]
  },
  "experience": {
-  "feel": "Eureka Springs feels like a Victorian spa town stitched into an Ozark karst maze — steep enough that roofs in one block sit level with the foundations of the next, with sixty mineral springs emerging from Ordovician limestone and microclimate shifting at the scale of a city block.",
+  "feel": "Humid, green and vertical: streets wind up a narrow hollow, July afternoons reach about 31.5 °C, and about 1,265 mm of rain a year feeds springs that leave the limestone cold.",
   "seasons": {
-   "winter": "Mild Ozark winter — afternoons near 9°C, nights near −1°C, occasional light snow, and north-facing limestone slots staying 3–5°C cooler than south benches.",
-   "spring": "Ephemeral season — dogwoods and redbuds in the hollows, the earliest spring flowers on protected south-facing benches, and afternoons climbing through the teens.",
-   "summer": "Humid subtropical but karst-modulated — highs near 33°C in the open, cooler in north-facing slots, cold-air draining into deeper hollows at night.",
-   "autumn": "Long and gentle — hardwood color on the escarpment, Buffalo National River within a short drive, and a crisp return to single-digit afternoons by November."
+   "winter": "Afternoons near 10 °C and nights near −1 °C, with frost on about 63 nights a year and snow on the ground on about 20 days; the January 2009 ice storm cut power to nearly all of Carroll County.",
+   "spring": "Afternoons climb from about 16.5 °C in March to 25 °C in May and nights from 4 °C to 14 °C, while about 420 mm of rain falls; May, the wettest month, brings about 160 mm.",
+   "summer": "Hot and humid: afternoons near 31 °C and nights near 20 °C, about 9 days a year above 35 °C, and about 300 mm of rain across June, July and August.",
+   "autumn": "Afternoons ease from about 27.5 °C in September to 15 °C in November and nights from 16 °C to 5 °C, with about 315 mm of rain; Halloween is among the town’s busiest holidays."
   },
-  "travelerFit": "Visitors come for Victorian architecture, mineral springs, the Buffalo National River, and an Ozark escarpment where karst terrain creates block-scale microclimate variety.",
-  "residentFit": "It rewards artists, retirees, and gardeners who understand slope — south benches for stone fruit, hollow bottoms for cool-season greens — and accept tourist-town energy.",
-  "texture": "A geomorphically improbable spa town — the main things to weigh are thin ridge soils, tourist-season congestion, and karst runoff routing extra rainfall through spring systems."
+  "travelerFit": "Visitors come for the Victorian downtown and its springs, Thorncrown Chapel, the Crescent Hotel, festivals through the year, and Beaver Lake and the Buffalo River within a drive.",
+  "residentFit": "It suits artists, writers, retirees and an established LGBTQ community, provided they accept steep lots, tourist crowds, an older population and hospital admissions out of town.",
+  "texture": "The narrow valley that gives the town its stacked streets also funnels storm water: a drainage ditch along North Main Street turned deadly in April 2017, and a century-old creek tunnel beneath a Main Street parking lot collapsed in 2018."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Eureka Springs 3WNW station",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Eureka Springs 3 WNW station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Arkansas Geological Survey — Springfield Plateau karst",
-    "kind": "usgs",
-    "url": "https://www.usgs.gov/"
-   },
-   {
-    "label": "USDA NRCS — Clarksville Series",
-    "kind": "usda",
-    "url": "https://planthardiness.ars.usda.gov/"
-   },
-   {
-    "label": "Buffalo National River — NPS",
+    "label": "Wikipedia — Eureka Springs, Arkansas (history, geography, 2020 census)",
     "kind": "other",
-    "url": "https://www.nps.gov/buff/"
+    "url": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas"
+   },
+   {
+    "label": "USGS — Hydrogeology and hydrologic conditions of the Ozark Plateaus aquifer system (SIR 2016-5137), abstract",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/publications/hydrogeology-and-hydrologic-conditions-ozark-plateaus-aquifer-system"
+   },
+   {
+    "label": "USGS — Geologic mapping studies at Buffalo National River, northern Arkansas",
+    "kind": "usgs",
+    "note": "Springs and caves concentrated in the Mississippian Boone Formation, about 120 m thick.",
+    "url": "https://www.usgs.gov/centers/gecsc/science/geologic-mapping-studies-buffalo-national-river-northern-arkansas"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Arkansas",
+    "kind": "usda",
+    "note": "Western Carroll County shaded zone 7a, with patches of 7b to the east.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/AR300_HS.png"
+   },
+   {
+    "label": "US EPA — What Climate Change Means for Arkansas (EPA 430-F-16-006, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ar.pdf"
+   },
+   {
+    "label": "NWS Little Rock — heavy rain and flooding, 29–30 April 2017",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lzk/rain0417byr.htm"
+   },
+   {
+    "label": "NWS Tulsa — Storm Data, January 2009 (ice storm)",
+    "kind": "noaa",
+    "note": "Ice accumulations of about 25–50 mm; nearly 100% of Carroll County customers without power.",
+    "url": "https://www.weather.gov/media/tsa/stormdata/tsajan09.pdf"
+   },
+   {
+    "label": "NPS — Buffalo National River",
+    "kind": "other",
+    "url": "https://www.nps.gov/buff/index.htm"
+   },
+   {
+    "label": "Wikipedia — Berryville, Arkansas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Berryville,_Arkansas"
+   },
+   {
+    "label": "Wikipedia — Holiday Island, Arkansas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Holiday_Island,_Arkansas"
+   },
+   {
+    "label": "Wikipedia — Beaver, Arkansas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Beaver,_Arkansas"
+   },
+   {
+    "label": "Wikipedia — Green Forest, Arkansas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Green_Forest,_Arkansas"
+   },
+   {
+    "label": "Wikipedia — Harrison, Arkansas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Harrison,_Arkansas"
+   },
+   {
+    "label": "Wikipedia — Mount Magazine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Magazine"
+   },
+   {
+    "label": "Wikipedia — Thorncrown Chapel",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thorncrown_Chapel"
+   },
+   {
+    "label": "Wikipedia — Crescent Hotel (Eureka Springs, Arkansas)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Crescent_Hotel_(Eureka_Springs,_Arkansas)"
+   },
+   {
+    "label": "Wikipedia — Eureka Springs and North Arkansas Railway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eureka_Springs_and_North_Arkansas_Railway"
+   },
+   {
+    "label": "Wikipedia — Beaver Lake (Arkansas)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Beaver_Lake_(Arkansas)"
+   },
+   {
+    "label": "Wikipedia — Pea Ridge National Military Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pea_Ridge_National_Military_Park"
+   },
+   {
+    "label": "Wikipedia — Christ of the Ozarks",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Christ_of_the_Ozarks"
+   },
+   {
+    "label": "Wikipedia — Norman G. Baker",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Norman_G._Baker"
+   },
+   {
+    "label": "Wikipedia — Carrie Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Carrie_Nation"
+   },
+   {
+    "label": "NPS — Buffalo National River, directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/buff/planyourvisit/directions.htm"
+   },
+   {
+    "label": "HMdb — Eureka Springs karst geology marker (Calif Spring)",
+    "kind": "other",
+    "url": "https://www.hmdb.org/m.asp?m=90703"
+   },
+   {
+    "label": "Plantmaps — Eureka Springs, Arkansas climate data (2023 zone 7a)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/f/us/arkansas/eureka-springs/climate-data"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description: Clarksville",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CLARKSVILLE.html"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description: Nixa",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NIXA.html"
+   },
+   {
+    "label": "University of Arkansas Extension — Tree Fruits (Master Gardener)",
+    "kind": "academic",
+    "url": "https://www.uaex.uada.edu/yard-garden/master-gardeners/Tree%20Fruits.pdf"
+   },
+   {
+    "label": "University of Arkansas Extension — Berries",
+    "kind": "academic",
+    "url": "https://uaex.uada.edu/yard-garden/fruits-nuts/berries.aspx"
+   },
+   {
+    "label": "Arkadelphian — Conditions poor for burning (27 February 2024 burn-ban list)",
+    "kind": "other",
+    "url": "https://arkadelphian.com/2024/02/27/conditions-poor-for-burning/"
+   },
+   {
+    "label": "Arkansas DEQ — 2022–2023 PM2.5 wildfire exceptional events demonstration",
+    "kind": "other",
+    "url": "https://www.adeq.state.ar.us/air/planning/sip/pdfs/final-2022-23-ee-pm25-arkansas-apr2025.pdf"
+   },
+   {
+    "label": "Northwest Arkansas Democrat-Gazette, 3 May 2017 (via PressReader)",
+    "kind": "other",
+    "url": "https://www.pressreader.com/usa/northwest-arkansas-democrat-gazette/20170503/281479276317810"
+   },
+   {
+    "label": "Arkansas Democrat-Gazette — Tunnel collapse opens large hole in lot (7 June 2018)",
+    "kind": "other",
+    "url": "https://www.arkansasonline.com/news/2018/jun/07/tunnel-collapse-opens-large-hole-lot-along-popular/"
+   },
+   {
+    "label": "KUAF — Century-old underground aqueduct collapses in Eureka Springs (13 June 2018)",
+    "kind": "other",
+    "url": "https://www.kuaf.com/ozarks-at-large-stories/2018-06-13/century-old-underground-aqueduct-collapses-in-eureka-springs"
+   },
+   {
+    "label": "Becker’s Hospital Review — Arkansas hospital transitioning to rural emergency status",
+    "kind": "other",
+    "url": "https://beckershospitalreview.com/finance/arkansas-hospital-transitioning-to-rural-emergency-status.html"
+   },
+   {
+    "label": "KY3 — Eureka Springs hospital transitions to rural emergency (October 2023)",
+    "kind": "other",
+    "url": "https://www.ky3.com/2023/10/24/eureka-springs-ark-hospital-transitions-rural-emergency-survive/"
+   },
+   {
+    "label": "Wikimedia Commons — Aerial shot of downtown Eureka Springs, Arkansas (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Aerial_shot_of_downtown_Eureka_Springs,_Arkansas.jpg"
    }
   ],
-  "confidenceNotes": "Climate values reflect NOAA Eureka Springs 3WNW and Fayetteville Experiment Station 1991–2020 normals; karst descriptions follow Arkansas Geological Survey publications.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, with temperature corrected to GHCN-Daily station USC00032356 (Eureka Springs 3 WNW, 5.1 km away, 19 overlapping years), which runs milder nights than the grid. The NCEI 1991–2020 normals archive returned no file for that station, so no station normals or snowfall are quoted and the stored snowfall series is unverified. The spring geology rests on a historical marker and regional USGS work, not a town-specific study. Cold-air pooling in the valley is inferred from terrain. Hazard levels, scores, soil pH and organic matter are editorial estimates.",
   "climateChange": {
-   "outlook2050": "Warmer summers and more intense rainfall; karst terrain will route the extra runoff through existing spring systems with some spring-flow variability.",
-   "outlook2100": "Chill-hour decline pressures apple/peach viability; humid heat load rises.",
+   "outlook2050": "EPA notes that, unlike most of the nation, Arkansas did not warm during the last 50–100 years, but rainfall has increased and more of it arrives in heavy downpours; it expects the state to warm as the sulfate pollution that held temperatures down declines. The local record shows summer afternoons and January nights within 0.1 °C of the 1991–2020 means.",
+   "outlook2100": "EPA expects Arkansas to see 30–60 days a year above 35 °C within about seventy years, against 15–30 now statewide, along with more severe droughts and, in northern Arkansas, forests with more pine and fewer hickories.",
    "keyShifts": [
     {
-     "variable": "Heavy-rain events",
-     "direction": "up"
+     "variable": "Heavy downpours",
+     "direction": "up",
+     "note": "Rain falling in the heaviest storms rose 27% in the Southeast from 1958, and EPA expects the trend to continue."
     },
     {
-     "variable": "Chill hours",
-     "direction": "down"
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "EPA: 30–60 days a year statewide within seventy years; the local record averages about 9 now."
     },
     {
-     "variable": "Humid-heat days",
-     "direction": "up"
+     "variable": "Runoff and groundwater recharge",
+     "direction": "down",
+     "note": "EPA expects yearly runoff and recharge to fall by 5% or more; USGS found recharge across the Ozarks rose about 5% from 1951 to 2011."
     }
    ],
-   "resilienceNote": "The landscape's spring-fed hydrology and deep cove soils give it good baseline resilience; the human economy's reliance on tourism is more sensitive to summer heat-wave frequency."
+   "resilienceNote": "In the editor’s reading, springs fed through fractured limestone respond quickly to rain and to drought alike, so heavier downpours and longer dry spells both reach the town’s water and its narrow valley floor."
   },
   "deepSections": [
    {
     "id": "eureka-spring-line",
-    "title": "Spring-line hydrology and karst storage",
+    "title": "Springs from fractured limestone",
     "paragraphs": [
-     "Eureka Springs sits where water moving through limestone finds exits along bedding planes, fractures, and slope breaks. Springs are not decorative here; they are the visible plumbing of a karst system that stores and routes rainfall through rock.",
-     "That routing can make the town feel lush even when nearby ridgetops are dry. It also means contamination, sinkholes, and rapid storm response deserve more attention than a simple humid-subtropical label would suggest."
+     "The springs that made the town come out of the Boone Formation, a highly fractured limestone that a historical marker in town describes as very porous and up to about 75 m thick. Rain soaks into it and travels through cracks and solution channels until it reaches less permeable rock, then leaves along the valley sides. Water from deeper layers appears only where erosion has removed the Chattanooga Shale, as in Dairy Hollow and along Leatherwood Creek.",
+     "Regional work by the US Geological Survey puts this in context. Across the Ozark Plateaus, recharge is about a quarter of yearly precipitation, and nearly 90% of it returns to springs and streams. Karst is more developed, with larger springs, north of the Missouri line than in the southern Springfield Plateau in Arkansas, where thicker regolith and less pure carbonate slow it. More than 140 springs are counted in Eureka Springs, all cold, and over-extraction has greatly reduced their flow."
     ]
    },
    {
     "id": "eureka-ridge-hollow-town",
-    "title": "Ridges, hollows, and block-scale microclimate",
+    "title": "A town stacked up a narrow valley",
     "paragraphs": [
-     "The town's vertical street pattern turns climate into a walking experience. A shaded hollow can hold cool damp air while a south-facing limestone bench a few blocks away warms early, dries fast, and supports a different garden palette.",
-     "The town is built up the sides of a steep hollow, with streets stacked one above another, so the contrast is met on an ordinary walk to the shops."
+     "The centre of town lies in a narrow valley at the head of Leatherwood Creek, and houses and streets climb both sides to the ridgecrests. Limestone streets curve around the hills and rise and fall with the land in a loop of about 8 km, and few streets meet at right angles. The Basin Park Hotel, built in 1905 into the mountainside, has front doors on the floor below the first and a ground-level exit at the back of the fifth floor.",
+     "That shape should matter for climate. On calm, clear nights, air chilled against the slopes drains downhill and can pool in a valley like this one, while south-facing lots near the ridgecrests warm earlier in the day. No paired thermometers were found to measure the effect here, so it remains an inference. The nearest long record, the Eureka Springs 3 WNW station about 5 km away, runs milder nights than the 1 km grid around it."
+    ]
+   },
+   {
+    "id": "eureka-storm-water",
+    "title": "Storm water in a steep, old town",
+    "paragraphs": [
+     "Rain arrives in bursts. The station-corrected record’s wettest five days of an average year bring about 143 mm, and on 29–30 April 2017 parts of northwest Arkansas received more than 150 mm in about a day. In Eureka Springs a young woman tubing in a drainage ditch disappeared under a bridge; her body was found downstream the next morning. Local reporting placed the ditch along North Main Street, where Leatherwood Creek runs.",
+     "The town’s buried plumbing is old too. In June 2018 a century-old, hand-built tunnel carrying a branch of Leatherwood Creek collapsed beneath a parking lot along Main Street, opening a large hole; reporting at the time noted that sinkholes are common on that street. Winter brings a different hazard: in January 2009 freezing rain left about 25–50 mm of ice across northwest Arkansas, and at the height of the storm nearly every electric customer in Carroll County was without power; some remote rural customers in the region waited more than two weeks."
     ]
    }
   ]
  },
  "history": {
-  "why": "Few places in the humid eastern United States display Ozark karst relief at this density and verticality. Escarpment position, carbonate bedrock, and spring-line hydrology produce a town where climate changes meaningfully at the scale of a city block. Springs emerge near 13 °C; north-facing limestone slots stay cooler in summer; hollow bottoms pond cold air at night. About 90 m of relief in less than 500 m of horizontal distance is the civic geometry. The humidity is still Ozark. The streets are not a generic plateau grid.",
+  "why": "Eureka Springs exists because water leaves the rock here. Rain sinks into the fractured Boone limestone and returns as cold springs along a narrow valley at the head of Leatherwood Creek, and in the 1880s visitors came by the thousands believing the water could heal. The town was built where the springs were, so its streets climb the valley sides and some buildings open onto the slope at more than one floor. The same valley probably holds cold air on calm nights, though that is inferred rather than measured. Summers are hot and humid, winters mild, and storm water runs fast down the hollow.",
   "seasons": {
-   "summer": "Hot, humid and leafy — afternoons near 32°C, nights around 20°C, and thick green forests that close over the winding streets like a canopy. Afternoon thunderstorms pop up often, and the steep hollows hold the heat and moisture. Visitors cool off on Beaver Lake or float the Buffalo River, and the evenings bring fireflies and the sound of cicadas."
+   "summer": "Hot and humid: afternoons near 31 °C and nights near 20 °C, with about 57 nights a year above 20 °C. Visitors head for Beaver Lake, the Buffalo River and the evening shows at the Passion Play amphitheatre."
   },
   "history": [
-   "In 1937 the Crescent Hotel, a grand limestone resort perched on the ridge above Eureka Springs, was bought by a man named Norman Baker. Baker was a former vaudeville performer and inventor who had made a fortune broadcasting on the radio and claimed to have found a cure for cancer. He turned the hotel into the Baker Hospital, painted it in garish colours, and invited desperate patients to come and be cured by his secret injections, which turned out to be a mixture of glycerine, alcohol and carbolic acid. In 1940 he was convicted of mail fraud and sent to prison. The hotel survived, and today it bills itself as one of the most haunted hotels in America, with ghost tours of the old hospital rooms.",
-   "Eureka Springs began with water. The Osage hunted these hills in the eighteenth century, and the springs that bubble out of the limestone hollows were well known to them. In the 1850s a doctor named Alvah Jackson claimed to have cured his son's eye ailment with water from a spring here. In 1879 a judge who believed the water had cured him spread the word, and within months thousands of people flocked to the hollows, camping in tents and shacks. The town was named Eureka Springs, and within a couple of years it was one of the largest towns in Arkansas. In 1883 a railroad arrived, and in 1886 the Crescent Hotel opened, built by a company headed by the former governor Powell Clayton.",
-   "Eureka Springs' streets wind up and down the steep hillsides, and many buildings have entrances on two levels, one from the street above and another from the street below. When the mineral-water craze faded in the early twentieth century, the town declined but was never torn down. Carry Nation, the hatchet-wielding temperance crusader, retired here in 1908 and lived in a house she called Hatchet Hall. In the 1960s new attractions arrived: a giant Christ of the Ozarks statue and a Passion Play. Artists and later a large LGBTQ community moved in, and in 1980 the architect E. Fay Jones built Thorncrown Chapel, a soaring glass-and-wood church in the woods outside town."
+   "Paleoindian peoples lived in the region thousands of years ago, and later Archaic and Woodland inhabitants made tools from local chert. By the time of the Louisiana Purchase the hills were part of the ancestral lands claimed by the Osage Nation, who used much of northern Arkansas as hunting territory, and bands of Delaware and Shawnee also lived here before removal. The Osage ceded northern Arkansas in 1825. No historical evidence shows that they credited the springs with healing powers; such stories began among visitors in the late nineteenth century.",
+   "Dr. Alvah Jackson is credited with locating one of the major springs in 1856; he said Basin Spring water cured his eyes and later sold “Dr. Jackson’s Eye Water.” In 1879 Judge J. B. Saunders said the water had cured him, and thousands arrived to live in tents and shacks. The city was incorporated on 14 February 1880, ranked fourth in Arkansas by 1881 and second by 1889. The Eureka Springs Railway, chartered in 1882, linked the town to Seligman, Missouri, and the Crescent Hotel opened in 1886. Bottled spring water was sold as Ozarka from 1905. As faith in cures faded, tourism declined, rail shops moved to Harrison and the population fell; Beaver Lake in the 1960s brought new visitors.",
+   "Freedmen settled here after the Civil War and built a school and an African Methodist Episcopal chapel in the 1890s, but segregation, Klan activity and economic decline reduced the community, and its last known resident died in 1975. Artists arrived from 1939, when Louis and Elsie Freund opened a summer art school. Back-to-the-land settlers came in the 1960s and 1970s, and the town became known for its LGBT community; in 2014 it was the first city in Arkansas to issue marriage licences to same-sex couples. At the 2020 census its 2,166 residents had a median age of 55.7."
   ],
-  "deepTitle": "Springs and spirits",
+  "deepTitle": "Cures and crusades",
   "deep": [
-   "The springs of Eureka Springs, more than sixty of them, flow from cracks in the limestone. Like most mineral water, their curative powers were greatly exaggerated by promoters, but in the late nineteenth century spas were big business, and Eureka Springs competed with Hot Springs in southern Arkansas for visitors. Basin Spring, at the heart of town, was the first to draw crowds, and several springs have been restored with stone basins and gardens.",
-   "Norman Baker's radio station had already been shut down by federal authorities in Iowa when he moved to Arkansas. He was a showman who attacked the American Medical Association as a conspiracy and dressed in white suits and lavender shirts. His patients paid large sums for treatments that did nothing; many of them died. He served four years in prison and died in Florida in 1958.",
-   "Carry Nation spent the last years of her life in Eureka Springs after a career smashing saloons in Kansas with her hatchet. She bought a house, started a school, and continued to campaign against alcohol until she collapsed during a speech in Eureka Springs in 1911; she died a few months later. Her house still stands.",
-   "Thorncrown Chapel, designed by Fay Jones, a student of Frank Lloyd Wright, is one of the most admired buildings of twentieth-century America. It is made of local wood and more than 400 windows, and its frame of crossed timbers rises 15 m into the oak forest. In 2000 the American Institute of Architects ranked it fourth on its list of the top buildings of the century. Visitors from around the world come to sit in its pews and look out at the trees."
+   "Norman Baker came to Eureka Springs after Iowa had sought an injunction against him for practising medicine without a licence over a cancer “cure” he sold in Muscatine. In 1937 he bought the Crescent Hotel, decorated it in his trademark purples and opened it as a hospital, treating thousands of desperate patients. Federal prosecutors charged him with mail fraud; in January 1940 the court called the cure a “pure hoax,” and he served four years. In 2019 an excavation behind the hotel turned up roughly 500 bottles from his hospital.",
+   "Carrie Nation, the temperance campaigner known for smashing saloons with a hatchet, spent her last years in Eureka Springs at a house she called Hatchet Hall on Steele Street. She collapsed partway through her final speech on 14 January 1911 and died on 9 June 1911 in a hospital in Leavenworth, Kansas.",
+   "Gerald L. K. Smith, a radio evangelist whose activism was marked by antisemitism and racism, retired to Eureka Springs and in 1966 dedicated the Christ of the Ozarks, a concrete statue about 20 m high by Emmet Sullivan, on Magnetic Mountain. Two years later he founded The Great Passion Play, staged in a 4,100-seat amphitheatre on the same estate.",
+   "A quieter commission became the town’s most honoured building. Jim Reed, a retired schoolteacher, bought woodland west of town in 1971 for a non-denominational chapel, and E. Fay Jones, who had apprenticed with Frank Lloyd Wright, designed Thorncrown Chapel in 1980. No structural piece could be larger than two people could carry through the woods; the American Institute of Architects gave it its Twenty-five Year Award in 2006."
   ]
  },
  "hero": {
-  "file": "Eurekaandsuch 291.jpg",
-  "alt": "Victorian storefronts along Spring Street in Eureka Springs, Arkansas"
+  "file": "Aerial shot of downtown Eureka Springs, Arkansas.jpg",
+  "alt": "Aerial view of downtown Eureka Springs, Arkansas, its Victorian-era buildings set among the steep, winding terrain of the Ozark Mountains"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons near 31.5 °C, January nights near −2 °C, about 1,265 mm a year, May wettest",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "warmestMonthHighC 31.5; Jan lowC −2.2; annual precipMm 1264.6; May precipMm 158.5 (largest month)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Snow on the ground on about 20 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual snowpackDays 20 in the generated record",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 10 °C, nights near −1 °C, frost on about 63 nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 9.6, meanLowC −0.7; frostDays 62.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March 16.5 °C to May 25 °C afternoons, nights 4–14 °C, about 420 mm, May about 160 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Mar high 16.5 low 4.4; May high 24.8 low 14; spring precipMm 418.5; May 158.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 31 °C, nights near 20 °C, about 9 days above 35 °C, about 300 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 30.7, meanLowC 19.9; daysAbove35C 9.2; summer precipMm 301",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September 27.5 °C to November 15 °C afternoons, nights 16 to 5 °C, about 315 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep high 27.5 low 16.2; Nov high 15.4 low 4.6; autumn precipMm 315.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 9 days above 35 °C and 57 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 9.2; nightsAbove20C 57.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −14.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC −14.7 in the generated record",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Longest dry spell averages about 23 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longestDrySpellDays 22.7 in the generated record",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[eureka-storm-water]",
+    "claim": "Wettest five days of an average year about 143 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual wettest5DayMm 142.7 in the generated record",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 222 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frostFreeDays 222 in the generated record",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer afternoons and January nights within 0.1 °C of 1991–2020 means",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.1; janLowDeltaC −0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa: coldest month mean about 3 °C, warmest month mean about 26 °C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high 8.2 low −2.2; Jul high 31.5 low 20.8; every month above 70 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Eureka Springs 3 WNW station, 5.1 km away, runs milder nights than the grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "corrected to GHCN-Daily USC00032356 (EUREKA SPRINGS 3 WNW, 5.1 km, 19 overlapping years): milder nights than the grid",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[mount-magazine-ar]",
+    "claim": "Summer afternoons near 28 °C, about 1,890 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "mount-magazine-ar summer meanHighC 27.9; annual precipMm 1889.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[eminence-mo]",
+    "claim": "Winter nights near −3.5 °C, about 191 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "eminence-mo winter meanLowC −3.5; frostFreeDays 191",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[mount-magazine-ar]",
+    "claim": "Arkansas’s highest point, 839 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Magazine",
+    "quote": "Highest point in Arkansas … Elevation 2,753 ft (839 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 433 m (GNIS) is within 5 m of the stored 430 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas",
+    "quote": "Elevation 1,421 ft (433 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Narrow valley at the headwaters of Leatherwood Creek, north-flowing tributary of the White River; US 62 along a ridgecrest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas",
+    "quote": "The center of the city is in a narrow valley at the headwaters of Leatherwood Creek, a north-flowing tributary of the White River.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Caves and springs concentrated in the 120 m Boone Formation",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/centers/gecsc/science/geologic-mapping-studies-buffalo-national-river-northern-arkansas",
+    "quote": "concentrated within the 120-m-thick, Mississippian-aged limestone of the Boone Formation",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[downtown walk]",
+    "claim": "Limestone streets in a loop of about 8 km, few meeting at right angles",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas",
+    "quote": "rise and fall with the topography in a five-mile-long loop … with few intersecting at right angles",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "More than 140 springs, all cold; over-extraction has reduced flow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas",
+    "quote": "Over-extraction of water from the springs has greatly diminished their flow rates. All of the more than 140 springs in the town are cold-water springs.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Whole town as of 1970 is the Eureka Springs Historic District",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas",
+    "quote": "In 1970, the entire city, as of its borders at that time, was listed on the National Register of Historic Places",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[eureka-ridge-hollow-town]",
+    "claim": "Basin Park Hotel 1905, front entrances on floor below first, ground-level exit on fifth floor",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas",
+    "quote": "the Basin Park Hotel has its front entrances on the floor below first, and a ground-level emergency exit in the back of the building on the fifth floor",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Boone highly fractured, porous, up to about 250 ft (76 m); deeper water where Chattanooga Shale eroded, Dairy Hollow and Leatherwood Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://www.hmdb.org/m.asp?m=90703",
+    "quote": "Boone … limestone with high fracturing and porosity … up to 250 feet … springs from lower layers where erosion removed the Chattanooga Shale",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts[eminence-mo]",
+    "claim": "Karst more developed, springs larger north of the Arkansas–Missouri line",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/hydrogeology-and-hydrologic-conditions-ozark-plateaus-aquifer-system",
+    "quote": "Karst development is more advanced—as evidenced by larger springs … generally north of the Arkansas-Missouri border",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[eureka-spring-line]",
+    "claim": "Recharge about a quarter of precipitation; nearly 90% returns to springs and streams",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/hydrogeology-and-hydrologic-conditions-ozark-plateaus-aquifer-system",
+    "quote": "represents about 24 percent … nearly 90 percent of groundwater recharge returned to springs and streams",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Recharge rose about 5% from 1951 to 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/hydrogeology-and-hydrologic-conditions-ozark-plateaus-aquifer-system",
+    "quote": "during the period 1951 through 2011 increased recharge by approximately 5 percent",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "2023 USDA map: western Carroll County 7a, 7b patches to the southeast",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/AR300_HS.png",
+    "quote": "Map image: western Carroll County in the 7a (0 to 5 °F) shade; 7b patches in the county’s south-east",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Eureka Springs in zone 7a on the 2023 map",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/f/us/arkansas/eureka-springs/climate-data",
+    "quote": "Eureka Springs is located in USDA Plant Hardiness Zone 7a",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Clarksville: very deep, somewhat excessively drained, steep side slopes and narrow ridgetops, cherty limestone or dolomite",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CLARKSVILLE.html",
+    "quote": "very deep and somewhat excessively drained … residuum from cherty dolomite or limestone … steep side slopes and narrow ridgetops",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Nixa on ridgetops and sideslopes, fragipan at 14–27 in",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NIXA.html",
+    "quote": "Nixa soils are on ridgetops and sideslopes of uplands … fragipan … 14 to 27 inches",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "Apples and pears more forgiving; peaches hardest, need a thorough spray schedule",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uaex.uada.edu/yard-garden/master-gardeners/Tree%20Fruits.pdf",
+    "quote": "Apples and pears are much more forgiving … peaches require a thorough spray schedule",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Blackberries adapted to all regions, fewer inputs",
+    "verdict": "supported",
+    "sourceUrl": "https://uaex.uada.edu/yard-garden/fruits-nuts/berries.aspx",
+    "quote": "blackberries are adapted to all regions of Arkansas … grown with fewer inputs than most other fruit crops",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Carroll County under burn ban, February 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://arkadelphian.com/2024/02/27/conditions-poor-for-burning/",
+    "quote": "Ashley, Carroll, Columbia, Faulkner, Fulton, Independence, Madison, Ouachita, Phillips, Searcy, Sharp, Union, Van Buren, and White",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "29–30 April 2017: over six inches; Eureka Springs woman tubing in ditch went under a bridge",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lzk/rain0417byr.htm",
+    "quote": "At Eureka Springs (Carroll County), a young woman was inner tubing in a drainage ditch and disappeared under a bridge.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[eureka-storm-water]",
+    "claim": "Ditch was Leatherwood Creek along North Main Street",
+    "verdict": "supported",
+    "sourceUrl": "https://www.pressreader.com/usa/northwest-arkansas-democrat-gazette/20170503/281479276317810",
+    "quote": "Leatherwood Creek, which is basically a drainage ditch along North Main Street",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "January 2009: 1–2 in of ice; nearly 100% of Carroll County without power; remote customers over two weeks",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/tsa/stormdata/tsajan09.pdf",
+    "quote": "one to two inch accumulations … nearly 100 percent were without power in Carroll County. Some remote, rural customers … more than two weeks.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "June 2018 century-old creek tunnel collapse under Main Street parking lot",
+    "verdict": "supported",
+    "sourceUrl": "https://www.kuaf.com/ozarks-at-large-stories/2018-06-13/century-old-underground-aqueduct-collapses-in-eureka-springs",
+    "quote": "century-old underground aqueduct beneath the parking lot next to the Basin Spring Bathhouse",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Sinkholes common on the street; creek runs through a tunnel",
+    "verdict": "supported",
+    "sourceUrl": "https://www.arkansasonline.com/news/2018/jun/07/tunnel-collapse-opens-large-hole-lot-along-popular/",
+    "quote": "eastern branch of Leatherwood Creek … flows … through a tunnel … Sinkholes are common on this street",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "ADEQ exceptional-events demonstration for 2022–2023 Canada and Mexico wildfire smoke",
+    "verdict": "supported",
+    "sourceUrl": "https://www.adeq.state.ar.us/air/planning/sip/pdfs/final-2022-23-ee-pm25-arkansas-apr2025.pdf",
+    "quote": "2022 and 2023 wildfire exceptional event … Canadian … Mexico fires",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "EPA: droughts more severe; runoff and recharge decline 5% or more",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ar.pdf",
+    "quote": "water running off into rivers or recharging ground water each year is likely to decline by 5 percent or more",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Arkansas not warmed in 50–100 years; heavy-storm rain up 27% in Southeast since 1958; sulfates; 30–60 days above 95°F in seventy years; more pine, fewer hickory",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ar.pdf",
+    "quote": "Seventy years from now … 30 to 60 days per year with temperatures above 95°F, compared with 15 to 30 days today",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Median age 55.7; 1,439 housing units, 19.9% vacant; Eureka Springs Transit; Jefferson Lines in Berryville",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas",
+    "quote": "The median age was 55.7 years … There were 1,439 housing units, of which 19.9% were vacant.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Hospital converted to rural emergency hospital, ER open 24 hours, ended longer inpatient and swing-bed services",
+    "verdict": "supported",
+    "sourceUrl": "https://beckershospitalreview.com/finance/arkansas-hospital-transitioning-to-rural-emergency-status.html",
+    "quote": "converted from critical access hospital status to rural emergency hospital status in 2023",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone[Eureka Springs]",
+    "claim": "2,166 (2020); one of two county seats",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas",
+    "quote": "As of the 2020 census, the city population was 2,166 … one of two county seats",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Berryville]",
+    "claim": "5,682 (2020); largest city in Carroll County; co-seat; founded 1850; on US 62",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Berryville,_Arkansas",
+    "quote": "The population was 5,682 at the 2020 census making it the largest city in Carroll County … founded … in 1850",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Holiday Island]",
+    "claim": "2,533 (2020); planned retirement and vacation community on Table Rock Lake; voted to incorporate November 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Holiday_Island,_Arkansas",
+    "quote": "planned retirement and vacation community … voted to incorporate in November 2020 … population was 2,533",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Beaver]",
+    "claim": "67 (2020); on the White River; Beaver Bridge suspension bridge on the NRHP",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beaver,_Arkansas",
+    "quote": "population of 67 … on the White River … Beaver Bridge, a two-panel suspension bridge … National Register",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Green Forest]",
+    "claim": "2,972 (2020); median age 32.9",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Green_Forest,_Arkansas",
+    "quote": "Green Forest had a population of 2,972. The median age was 32.9 years.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Harrison]",
+    "claim": "13,069 (2020); Boone County seat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Harrison,_Arkansas",
+    "quote": "county seat of Boone County … Harrison had a population of 13,069",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Buffalo]",
+    "claim": "Established 1972, flows freely 135 miles (217 km)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/buff/index.htm",
+    "quote": "Established in 1972, Buffalo National River flows freely for 135 miles",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Buffalo]",
+    "claim": "GPS very unreliable; directions from Harrison",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/buff/planyourvisit/directions.htm",
+    "quote": "GPS is very unreliable in this area … Using Harrison as a starting point",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Thorncrown]",
+    "claim": "E. Fay Jones, 1980; 15 m high; 425 windows; AIA Twenty-five Year Award 2006; Jim Reed 1971; two-men rule; 3.5 km WNW",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thorncrown_Chapel",
+    "quote": "stands 48 feet (15 meters) high … 425 windows … no structural element could be larger than what two men could carry",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Crescent]",
+    "claim": "1886 hotel at 75 Prospect Avenue; college; Baker hospital; 2019 bottles",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crescent_Hotel_(Eureka_Springs,_Arkansas)",
+    "quote": "In 2019 … Roughly 500 jam jar sized bottles … buried at the edge of the woods behind the hotel",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[railway]",
+    "claim": "Founded 1981; 2.5 miles (4.0 km) of North Arkansas Line track; trestles over Leatherwood Creek; Eureka Springs Railway chartered 1882 from Seligman",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka_Springs_and_North_Arkansas_Railway",
+    "quote": "The original railway chartered at the site in 1882 was the Eureka Springs Railway, extending from Seligman, Missouri",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Beaver Lake]",
+    "claim": "Corps of Engineers reservoir on White River; limestone bluffs; twelve developed parks; dam at 36.421 N 93.848 W (10.1 km, bearing 283°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beaver_Lake_(Arkansas)",
+    "quote": "Paved access roads wind through twelve developed parks … Coordinates 36.4212833°N 93.8476167°W",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Pea Ridge]",
+    "claim": "Battle of 7–8 March 1862, Union victory; 27 km WNW",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pea_Ridge_National_Military_Park",
+    "quote": "protects the site of the Battle of Pea Ridge, fought March 7 and 8, 1862. The battle was a victory for the Union",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Christ of the Ozarks]",
+    "claim": "65.5 ft (20 m), 1966, Magnetic Mountain, Emmet Sullivan, 4,100-seat amphitheatre",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Christ_of_the_Ozarks",
+    "quote": "The statue stands 65.5 feet (20.0 meters) high … 4,100-seat amphitheater",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Osage, Delaware, Shawnee; Osage ceded 1825; no evidence of medicinal attribution",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas",
+    "quote": "there is no historical or archaeological evidence that the Osage or other Native American groups attributed specific medicinal properties to the water",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Jackson 1856; Saunders 1879; incorporated 14 Feb 1880; 4th 1881, 2nd 1889; Crescent 1886; Ozarka 1905; rail shops to Harrison; Beaver Lake 1960s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas",
+    "quote": "On February 14, 1880, Eureka Springs was incorporated as a city … By 1881 … fourth-largest city, and by 1889 it ranked second",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Population fell after the boom",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas",
+    "quote": "Census: 1880 3,984 … 1960 1,437",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "School and AME chapel 1890s; Klan activity; last known resident died 1975; Freunds 1939; back-to-the-land; first in Arkansas to issue same-sex marriage licences 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas",
+    "quote": "On May 10, 2014, Eureka Springs became the first city in Arkansas to issue marriage licenses to same-sex couples.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Halloween one of the busiest holidays",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas",
+    "quote": "Halloween is one of the busiest holidays of the year in Eureka Springs.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Baker: Iowa injunction; bought Crescent 1937; purple decor; thousands of patients; “pure hoax” January 1940; four years",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Norman_G._Baker",
+    "quote": "In January 1940, the court found Baker’s cure a “pure hoax” … Baker was sentenced to four years",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Carrie Nation: Hatchet Hall; collapsed in final speech 14 January 1911; died 9 June 1911 in Leavenworth",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Carrie_Nation",
+    "quote": "She gave her final speech on January 14, 1911, collapsing mid-way through … Leavenworth, Kansas, where she eventually died on June 9, 1911",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Hatchet Hall on Steele Street",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas",
+    "quote": "temperance activist Carrie Nation moved to Eureka Springs, where she founded Hatchet Hall on Steele Street",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Gerald L. K. Smith dedicated statue 1966; founded Passion Play 1968",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas",
+    "quote": "On June 25, 1966, Smith dedicated the seven-story Christ of the Ozarks statue … In 1968, Smith founded The Great Passion Play",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file, CC BY-SA 4.0, description names Eureka Springs",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_shot_of_downtown_Eureka_Springs,_Arkansas.jpg",
+    "quote": "Eureka Springs Arkansas, nestled in the heart of the Ozark Mountains … numerous Victorian-style buildings … CC BY-SA 4.0",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "The upper rock is the fractured Mississippian limestone of the Boone Formation, which in this region holds most springs and caves.",
+    "now": "The upper rock is the cherty Mississippian limestone of the Boone Formation, the layer in which USGS mapping along the Buffalo National River found caves and springs concentrated.",
+    "why": "The USGS page says caves and springs are concentrated in the Boone within Buffalo National River, not across the whole region."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Spring Street bends down the hollow past stone storefronts toward Basin Spring, and many buildings",
+    "now": "Spring Street winds through the hollow past storefronts of local stone, and some buildings",
+    "why": "No source places Spring Street running toward Basin Spring; Wikipedia says “some buildings”, not many, have street-level entrances on more than one floor."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The town’s hospital became a rural emergency hospital in 2023, keeping a 24-hour emergency room but no inpatient beds, so patients needing admission are transferred elsewhere.",
+    "now": "The town’s hospital converted to a rural emergency hospital around the end of 2023, keeping a 24-hour emergency room but ending its longer inpatient and swing-bed services; patients needing longer hospital care are transferred to larger hospitals.",
+    "why": "Reporting says the hospital still offers short overnight stays; it ended longer inpatient and swing-bed services, so “no inpatient beds” overstated it. Conversion date is reported as late 2023 or January 2024."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "under burn bans during dry spells in 2024",
+    "now": "under burn bans in February 2024",
+    "why": "The Agriculture Department notice confirms Carroll County in the February 2024 burn-ban list; no other 2024 listing was confirmed."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "nearly every electric customer in Carroll County lost power, some for more than two weeks.",
+    "now": "at the height of the storm nearly every electric customer in Carroll County was without power, and some remote rural customers in the region waited more than two weeks for it to return.",
+    "why": "NWS Storm Data gives the two-week outages for remote rural customers across the region, not for Carroll County specifically."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "In June 2018 an old underground storm-water tunnel collapsed under a parking lot on Main Street, opening a large hole; steep cut slopes and karst add ground risk.",
+    "now": "In June 2018 a century-old tunnel carrying a branch of Leatherwood Creek collapsed beneath a parking lot along Main Street, opening a large hole; local reporting says sinkholes are common on that street. In the editor’s reading, steep cut slopes and karst add ground risk.",
+    "why": "Reporting describes a hand-built creek tunnel (aqueduct), not a storm-water tunnel; the slope and karst risk is an editorial judgement."
+   },
+   {
+    "field": "place.nearbyContrasts[eminence-mo].note",
+    "was": "About 228 km east-northeast, in the Current River spring country of the Missouri Ozarks, north of the state line,",
+    "now": "About 228 km east-northeast in the Missouri Ozarks, north of the state line,",
+    "why": "Eminence lies on the Jacks Fork, not the Current River; the river reference was not checked against a source and was dropped."
+   },
+   {
+    "field": "place.thingsToDo[Beaver Lake].note",
+    "was": "the dam lies about 14 km northwest of town.",
+    "now": "the dam lies about 10 km west-northwest of town.",
+    "why": "Wikipedia’s “9 miles (14 km) northwest” is not the straight line: the dam’s coordinates are 10.1 km from town at a bearing of 283°."
+   },
+   {
+    "field": "place.thingsToDo[Buffalo].note",
+    "was": "the Park Service routes visitors through Harrison",
+    "now": "the Park Service gives its directions from Harrison",
+    "why": "NPS uses Harrison as a starting point for directions; it does not route visitors through it."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Halloween weekend is among the town’s busiest.",
+    "now": "Halloween is among the town’s busiest holidays.",
+    "why": "Wikipedia says Halloween is one of the busiest holidays; it does not single out the weekend."
+   },
+   {
+    "field": "experience.texture",
+    "was": "a century-old storm-water tunnel under Main Street collapsed in 2018.",
+    "now": "a century-old creek tunnel beneath a Main Street parking lot collapsed in 2018.",
+    "why": "Reporting describes a tunnel carrying Leatherwood Creek beneath a parking lot, not a storm-water tunnel under the street."
+   },
+   {
+    "field": "profile.deepSections[eureka-storm-water]",
+    "was": "her body was found about 800 m downstream.",
+    "now": "her body was found downstream the next morning.",
+    "why": "NWS gives “a half mile” from reports while police, as quoted by the Democrat-Gazette, gave 704 yards (about 640 m); the distance was dropped."
+   },
+   {
+    "field": "profile.deepSections[eureka-storm-water]",
+    "was": "In June 2018 a century-old underground storm-water tunnel collapsed beneath a parking lot along Main Street, opening a large hole, and a city storm-sewer official described much of the system as creaky.",
+    "now": "In June 2018 a century-old, hand-built tunnel carrying a branch of Leatherwood Creek collapsed beneath a parking lot along Main Street, opening a large hole; reporting at the time noted that sinkholes are common on that street.",
+    "why": "Reporting calls it a hand-built aqueduct carrying the creek; no source found for an official calling the system “creaky”."
+   },
+   {
+    "field": "profile.deepSections[eureka-storm-water]",
+    "was": "and nearly every electric customer in Carroll County lost power, some for more than two weeks.",
+    "now": "and at the height of the storm nearly every electric customer in Carroll County was without power; some remote rural customers in the region waited more than two weeks.",
+    "why": "NWS gives the two-week outages for remote rural customers across the region."
+   },
+   {
+    "field": "history.history",
+    "was": "Dr. Alvah Jackson is credited with locating Basin Spring in 1856 and later sold “Dr. Jackson’s Eye Water.”",
+    "now": "Dr. Alvah Jackson is credited with locating one of the major springs in 1856; he said Basin Spring water cured his eyes and later sold “Dr. Jackson’s Eye Water.”",
+    "why": "Wikipedia credits Jackson with locating “one of the major springs” in 1856, not Basin Spring by name."
+   },
+   {
+    "field": "history.history",
+    "was": "As faith in cures faded, rail shops moved to Harrison and the town shrank;",
+    "now": "As faith in cures faded, tourism declined, rail shops moved to Harrison and the population fell;",
+    "why": "Wording tightened to the census series (3,984 in 1880, 1,437 in 1960)."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "which Arkansas extension rates the most forgiving tree fruits for home gardens",
+    "now": "which Arkansas extension calls much more forgiving than peaches for home gardens",
+    "why": "Extension says apples and pears are “much more forgiving”; it does not rank them the most forgiving."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "need little or no spraying at home",
+    "now": "can be grown with fewer inputs than most other fruit crops",
+    "why": "Extension wording found says “fewer inputs than most other fruit crops”; “little or no spraying” was not found."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Arkansas extension advises apples and pears for home orchards, with two compatible varieties for pollination, and warns that peaches need a thorough spray schedule; in northern Arkansas it advises planting fruit trees in spring.",
+    "now": "Arkansas extension advises apples and pears for home orchards and warns that peaches need a thorough spray schedule.",
+    "why": "Pollination-pair and spring-planting advice could not be confirmed in any extension text found."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Cherty silt loams on ridgetops and side slopes, of the Clarksville and Nixa kind, formed in residuum from cherty limestone; not confirmed lot by lot from the county soil survey",
+    "now": "Cherty silt loams on ridgetops and side slopes, of the kind described by the Clarksville and Nixa series, formed in residuum from cherty limestone; their mapping in Eureka Springs was not confirmed from the county soil survey",
+    "why": "The series descriptions were confirmed, but not that these series are mapped in town."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Nixa soils occupy similar ridgetops and sideslopes. Chert fragments make digging hard and dry out quickly.",
+    "now": "Nixa soils occupy similar ridgetops and sideslopes but carry a fragipan about 35–70 cm down that can perch water. In the editor’s reading, chert fragments make digging hard and let soils dry out quickly.",
+    "why": "The Nixa series has a fragipan at 14–27 in (about 35–70 cm); the chert remark is editorial."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Aerial view of downtown Eureka Springs, Arkansas, among wooded Ozark hills, photographed on 22 August 2016",
+    "now": "Aerial view of downtown Eureka Springs, Arkansas, its Victorian-era buildings set among the steep, winding terrain of the Ozark Mountains",
+    "why": "The Commons description names Victorian-style buildings, mountainous terrain and winding streets; it does not describe woods."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "its buildings entered from more than one street level",
+    "now": "some buildings entered from more than one street level",
+    "why": "Wikipedia says “some buildings” have street-level entrances on more than one floor."
+   },
+   {
+    "field": "history.why",
+    "was": "so its streets climb the valley sides and buildings open onto the slope at more than one floor.",
+    "now": "so its streets climb the valley sides and some buildings open onto the slope at more than one floor.",
+    "why": "Wikipedia says “some buildings”."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.orchard",
+    "claim": "two compatible varieties for pollination; spring planting advised in northern Arkansas",
+    "why": "Not found in any extension text reachable; writer’s search snippet only."
+   },
+   {
+    "field": "profile.deepSections[eureka-storm-water]",
+    "claim": "a city storm-sewer official described much of the system as creaky",
+    "why": "No source found for the quotation."
+   },
+   {
+    "field": "profile.deepSections[eureka-storm-water]",
+    "claim": "her body was found about 800 m downstream",
+    "why": "Sources disagree (NWS half mile from reports; police 704 yards)."
+   }
+  ]
  }
 }

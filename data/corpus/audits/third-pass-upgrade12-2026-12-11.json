@@ -1,0 +1,336 @@
+{
+ "results": [
+  {
+   "place": "valentine-ne",
+   "field": "thingsToDo[5]",
+   "claim": "Valentine NWR 71,516 acres in the Sandhills",
+   "verdict": "correct",
+   "evidence": "USFWS refuge page: 'The 71,516-acre refuge' (= 28,941 ha), established 1935 in the Nebraska Sandhills; Wikipedia: about 32 km (20 mi) south of Valentine off US 83; USFWS describes it as a staging area for migrating waterfowl and sandhill cranes, with shallow marshy lakes. Nebraska lies in the Central Flyway.",
+   "sourceUrl": "https://www.fws.gov/refuge/valentine",
+   "fix": ""
+  },
+  {
+   "place": "valentine-ne",
+   "field": "history.history[2]",
+   "claim": "Refuge 11 January 1912; bison 1913",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Fort Niobrara NWR): refuge created 11 January 1912; American Bison Society 'brought a bison herd to the reservation in 1913'. Wikipedia (Fort Niobrara): abandonment ordered 1906, 'used as a remount station from 1906 to 1911'. Valentine 2020 population 2,633 and Valentine's Day re-mailing confirmed on Wikipedia (Valentine, Nebraska).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Niobrara_National_Wildlife_Refuge",
+   "fix": ""
+  },
+  {
+   "place": "valentine-ne",
+   "field": "growability.growsWell",
+   "claim": "Bush cherries hardy to zone 2, can go in a windbreak",
+   "verdict": "correct",
+   "evidence": "Nebraska Extension (Lancaster County) 'Bush Cherries' article, as indexed in search: bush cherries are 'extremely hardy (Zone 2)'; Nebraska Extension (Knox County) notes they can be planted to add structure to a windbreak. unl.edu host could not be fetched directly in this session; search-index text used.",
+   "sourceUrl": "https://lancaster.unl.edu/bush-cherries",
+   "fix": ""
+  },
+  {
+   "place": "valentine-ne",
+   "field": "settlementsWithinZone[3]",
+   "claim": "Wood Lake 46 (2020); 1882; trees at a nearby lake",
+   "verdict": "correct",
+   "evidence": "Wikipedia: Wood Lake population 46 (2020); founded 1882 when the Fremont, Elkhorn and Missouri Valley Railroad reached it; 'named for the trees at a nearby lake'. Coordinates 42.63861, -100.23750 give 36.5 km at 135 deg (SE) from the place point.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Wood_Lake,_Nebraska",
+   "fix": ""
+  },
+  {
+   "place": "valentine-ne",
+   "field": "place.reliefContext",
+   "claim": "Valley 60–90 m deep, 0.8–3.2 km wide east of Valentine; south bank steeper",
+   "verdict": "correct",
+   "evidence": "NPS Niobrara: 'East of Valentine, the Niobrara has cut a valley 200 to 300 feet deep [61-91 m] and between one-half to two miles wide [0.8-3.2 km]'; 'Valley side slopes are generally steeper on the south bank with vertical cliffs and over 230 waterfalls', most on south-bank tributaries. Wikipedia gives Valentine elevation 786 m.",
+   "sourceUrl": "https://www.nps.gov/niob/learn/nature/naturalfeaturesandecosystems.htm",
+   "fix": ""
+  },
+  {
+   "place": "valentine-ne",
+   "field": "history.deep[1]",
+   "claim": "One survivor, tax-free pension; Weaver 1970; Foraker of Ohio",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Brownsville affair): 167 soldiers discharged without honor on Inspector General Garlington's recommendation; news held until after 1906 elections; Foraker of Ohio fought it; fourteen later reinstated; John D. Weaver's The Brownsville Raid (1970); 1972 Army investigation, records changed to honorable discharges; Congress passed a tax-free pension for the last survivor, Dorsie Willis.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Brownsville_affair",
+   "fix": ""
+  },
+  {
+   "place": "loess-hills-ia",
+   "field": "place.settlementsWithinZone[Onawa]",
+   "claim": "2,906 (2020); county seat; platted 1857; widest main street",
+   "verdict": "correct",
+   "evidence": "Wikipedia: Onawa 2,906 (2020), seat of Monona County, platted 1857, 'known for having the widest main street in the continental United States'. Coordinates 42.01194, -96.10778 give 53.6 km at 341 deg (NNW).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Onawa,_Iowa",
+   "fix": ""
+  },
+  {
+   "place": "loess-hills-ia",
+   "field": "place.soil",
+   "claim": "Ida: very deep, well drained, calcareous loess; neutral to moderately alkaline; CaCO3 6–14%; established Monona County",
+   "verdict": "correct",
+   "evidence": "USDA OSD for Ida (search-indexed text; host blocked here): very deep, well drained soils formed in calcareous loess; reaction neutral to moderately alkaline; calcium carbonate equivalent 6 to 14 percent; established Monona County, Iowa, 1956. Monona OSD: very deep, well drained, in loess, established Monona County, 1957.",
+   "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/I/IDA.html",
+   "fix": ""
+  },
+  {
+   "place": "loess-hills-ia",
+   "field": "place.thingsToDo[Hitchcock]",
+   "claim": "HawkWatch record of 16,000 birds in 2005; 20 species",
+   "verdict": "unverifiable",
+   "evidence": "No reachable source gives a 16,000-raptor record in 2005. Wikipedia (Hitchcock Nature Center) confirms it is in Honey Creek, run with the Pottawattamie County Conservation Board, HawkWatch formed 1992, but gives no counts. Hitchcock reports in search results give a 20-year fall average of about 9,542 raptors, a 2007 season of 9,273 (worst in five full years), and a programme average of about 13,000. A HawkCount note mentions a day record that 'had stood since 2005' (a single-day record, not a season). pottconservation.com, iowabirds.org and sora.unm.edu are blocked in this session.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hitchcock_Nature_Center",
+   "fix": "Run by the Pottawattamie County Conservation Board near Honey Creek; prevailing winds striking the bluffs make updrafts, and the volunteer HawkWatch counts thousands of migrating raptors each autumn."
+  },
+  {
+   "place": "loess-hills-ia",
+   "field": "place.thingsToDo[Byway]",
+   "claim": "Byway from Westfield to Hamburg",
+   "verdict": "correct",
+   "evidence": "Wikipedia: the byway 'affords many scenic views from Westfield, Iowa, and to Hamburg'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Loess_Hills_Scenic_Byway",
+   "fix": ""
+  },
+  {
+   "place": "loess-hills-ia",
+   "field": "place.summaryImmersive",
+   "claim": "Loess as much as 60 m thick; Shaanxi the only other location as deep and extensive",
+   "verdict": "correct",
+   "evidence": "USGS 'Geology of the Loess Hills, Iowa': loess 'as much as 200 feet [61 m] in some places'; 'Shaanxi, China, is the only other location where loess layers are as deep and extensive'.",
+   "sourceUrl": "https://www.usgs.gov/publications/geology-loess-hills-iowa",
+   "fix": ""
+  },
+  {
+   "place": "loess-hills-ia",
+   "field": "place.reliefContext",
+   "claim": "Missouri Valley lies within the Loess Hills",
+   "verdict": "correct",
+   "evidence": "Wikipedia: 'Missouri Valley is located within Iowa's Loess Hills'; elevation 1,001 ft (305 m); laid out 1867 when the Chicago and North Western Railway arrived; 'a true railroad town'. USGS: hills about 200 miles (320 km) long, rising 200 ft (60 m) above the plains; Murray Hill rises more than 350 ft (110 m) above the floodplain (Harrison County Conservation / Wikipedia Loess Hills).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Missouri_Valley,_Iowa",
+   "fix": ""
+  },
+  {
+   "place": "flint-hills-ks",
+   "field": "place.thingsToDo[Scenic Byway]",
+   "claim": "K-177 by the preserve has no shoulder and blind hills",
+   "verdict": "correct",
+   "evidence": "NPS Tallgrass Prairie directions: 'The 60 mph highway has no shoulder, sloped drainage, blind hills, and infrequent driveways.' Wikipedia: Flint Hills Scenic Byway is a National Scenic Byway from I-35 near Cassoday to US-56 in Council Grove via Matfield Green, Cottonwood Falls and Strong City.",
+   "sourceUrl": "https://www.nps.gov/tapr/planyourvisit/directions.htm",
+   "fix": ""
+  },
+  {
+   "place": "flint-hills-ks",
+   "field": "history.history[1]",
+   "claim": "Pike named the hills in 1806: “passed very ruff flint hills”",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Flint Hills): Pike coined the name in 1806, writing 'passed very ruff flint hills'. Wikipedia (Cottonwood Falls): Seth Hayes ranch 1854, post office 1858, courthouse 1873. (See separate note on Strong City's 1881 name.)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Flint_Hills",
+   "fix": ""
+  },
+  {
+   "place": "flint-hills-ks",
+   "field": "place.liveSignals.note",
+   "claim": "Cottonwood Falls belongs to the Emporia Micropolitan Statistical Area",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Cottonwood Falls): 'part of the Emporia Micropolitan Statistical Area'; the July 2023 OMB delineation (Bulletin 23-01) keeps Lyon and Chase counties in the Emporia uSA. Emporia (38.4039, -96.1817) is 31.7 km at 83 deg (E). Chase County 2020 population 2,572 per Wikipedia.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Cottonwood_Falls,_Kansas",
+   "fix": ""
+  },
+  {
+   "place": "flint-hills-ks",
+   "field": "place.growability.orchard",
+   "claim": "Apricots and peaches most vulnerable to late frost",
+   "verdict": "correct",
+   "evidence": "K-State Research and Extension (Ward Upham, 2023, search-indexed; host blocked here): 'apricot and peach trees are by far the most vulnerable' to late frost; apricots bloom earlier than peaches; Intrepid listed as a late-blooming peach. NCEI 1991-2020 normals for Cottonwood Falls (USC00141858): median last 0 deg C freeze 19 April, first 18 October, 180-day season.",
+   "sourceUrl": "https://www.ksre.k-state.edu/news/stories/2023/01/horticulture-fruit-trees-and-frost.html",
+   "fix": ""
+  },
+  {
+   "place": "flint-hills-ks",
+   "field": "place.koppen",
+   "claim": "Dfa with 0 °C isotherm, Cfa with −3 °C isotherm",
+   "verdict": "correct",
+   "evidence": "NCEI 1991-2020 monthly normals, Cottonwood Falls USC00141858: January mean 29.5 F (-1.4 C), July mean 78.7 F (25.9 C). Coldest month below 0 C gives Dfa; above -3 C gives Cfa, so 'Dfa / Cfa margin' holds.",
+   "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00141858.csv",
+   "fix": ""
+  },
+  {
+   "place": "flint-hills-ks",
+   "field": "place.risks.smoke.note",
+   "claim": "KDHE issues air-quality advisories for burn smoke",
+   "verdict": "correct",
+   "evidence": "KDHE (search-indexed; host blocked here): led the voluntary 2010 Flint Hills Smoke Management Plan, activates a smoke modeling tool each March, and issues air quality advisories for Flint Hills burn smoke (e.g. April 2023, March 2026). EPA Region 7 (Regional Administrator's op-ed) names its partnership with KDHE and the Kansas Department of Agriculture.",
+   "sourceUrl": "https://www.epa.gov/ks/desk-regional-administrator-fire-air-quality-and-strong-economy-flint-hills",
+   "fix": ""
+  },
+  {
+   "place": "eureka-springs-ar",
+   "field": "place.soil.notes",
+   "claim": "Nixa on ridgetops and sideslopes, fragipan at 14–27 in",
+   "verdict": "correct",
+   "evidence": "USDA OSD for Nixa (search-indexed; host blocked here): very deep, moderately well drained, very slowly permeable soils on upland ridgetops and sideslopes of the Ozark Highlands; depth to fragipan 14 to 27 inches (36-69 cm), matching 'about 35-70 cm'.",
+   "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NIXA.html",
+   "fix": ""
+  },
+  {
+   "place": "eureka-springs-ar",
+   "field": "place.elevationM",
+   "claim": "Town elevation 433 m (GNIS) is within 5 m of the stored 430 m",
+   "verdict": "correct",
+   "evidence": "Wikipedia infobox (GNIS 2403579): elevation 1,421 ft (433 m), 3 m from the stored 430 m.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas",
+   "fix": ""
+  },
+  {
+   "place": "eureka-springs-ar",
+   "field": "place.thingsToDo[downtown walk]",
+   "claim": "Limestone streets in a loop of about 8 km, few meeting at right angles",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Eureka Springs): buildings along 'limestone streets that curve around the hills' in a loop five miles (8 km) long, 'few intersecting at right angles'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas",
+   "fix": ""
+  },
+  {
+   "place": "eureka-springs-ar",
+   "field": "profile.deepSections[eureka-spring-line]",
+   "claim": "Recharge about a quarter of precipitation; nearly 90% returns to springs and streams",
+   "verdict": "correct",
+   "evidence": "USGS SIR 2016-5137 abstract: recharge 'about 24 percent, or 11 inches, of 43.9 inches annual precipitation'; 'nearly 90 percent of groundwater recharge returned to springs and streams'; karst more advanced in the Salem Plateau and northern Springfield Plateau, less in the southern Springfield Plateau in Arkansas because of thicker regolith and less pure carbonate.",
+   "sourceUrl": "https://www.usgs.gov/publications/hydrogeology-and-hydrologic-conditions-ozark-plateaus-aquifer-system",
+   "fix": ""
+  },
+  {
+   "place": "eureka-springs-ar",
+   "field": "place.thingsToDo[Crescent]",
+   "claim": "1886 hotel at 75 Prospect Avenue; college; Baker hospital; 2019 bottles",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Crescent Hotel): 75 Prospect Avenue; built 1886; Crescent College and Conservatory for Young Women from 1908; 1937 con man Norman Baker's cancer 'hospital', mail fraud conviction 1940; later restored for hotel use.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Crescent_Hotel_(Eureka_Springs,_Arkansas)",
+   "fix": ""
+  },
+  {
+   "place": "eureka-springs-ar",
+   "field": "place.settlementsWithinZone[Green Forest]",
+   "claim": "2,972 (2020); median age 32.9",
+   "verdict": "correct",
+   "evidence": "Wikipedia: Green Forest 2,972 (2020); 'The median age was 32.9 years' (2020 census). Coordinates 36.33472, -93.43083 give 28.5 km at 105 deg (ESE).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Green_Forest,_Arkansas",
+   "fix": ""
+  },
+  {
+   "place": "brookings-or",
+   "field": "place.growability.growsWell",
+   "claim": "Beets, chard, potatoes and onions do well on the coast",
+   "verdict": "correct",
+   "evidence": "OSU Extension 'The best vegetables to grow in Oregon's coastal climate': beets do well, chard performs especially well, all potato types grow well, bulb onions/shallots/leeks perform very well; cloches may be essential for tomatoes, peppers and basil near the coast.",
+   "sourceUrl": "https://extension.oregonstate.edu/gardening/vegetables/best-vegetables-grow-oregons-coastal-climate",
+   "fix": ""
+  },
+  {
+   "place": "brookings-or",
+   "field": "place.settlementsWithinZone[1]",
+   "claim": "Harbor CDP 2,551 (2020); post office 1894; Chetco post office 1863; Tolowa name chit",
+   "verdict": "correct",
+   "evidence": "Wikipedia: Harbor is an unincorporated community and CDP across the Chetco River from Brookings; population 2,551 (2020); Harbor post office established 1894 (earlier Chetco office 1863).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Harbor,_Oregon",
+   "fix": ""
+  },
+  {
+   "place": "brookings-or",
+   "field": "hero",
+   "claim": "CC BY 2.0 photo; description names Harris Beach north of Brookings",
+   "verdict": "correct",
+   "evidence": "Wikimedia Commons file page: author Rick Obst, licence CC BY 2.0 Generic; description 'Harris Beach State Park is an Oregon State Park located on US Highway 101, north of Brookings.'",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sea_Stacks_at_Harris_Beach_State_Park_near_Brookings,_Oregon.jpg",
+   "fix": ""
+  },
+  {
+   "place": "brookings-or",
+   "field": "profile.deepSections[0].paragraphs[1]",
+   "claim": "Thermal trough offshore; Medford pressure always higher; 850 mb flow; dry-adiabatic estimate",
+   "verdict": "correct",
+   "evidence": "NWS WR Technical Attachment 92-36 (Buehner, 17 Nov 1992): 'The California surface thermal trough extends north just off the southern Oregon coast'; 'Sea-level pressure at Medford was always higher than that at Brookings'; 850 mb contours NE-SW parallel to the Chetco basin, 'close to the top of the mountainous terrain of the river's headwaters'; warm the 850 mb temperature dry adiabatically to sea level; effect fails if the trough moves onto the coast or 850 mb flow turns more northerly or easterly. Also confirms 20-30 F (11-17 C) jumps, 90s vs 60s F at Crescent City, state monthly records Nov-Mar.",
+   "sourceUrl": "https://www.weather.gov/media/wrh/online_publications/TAs/ta9236.pdf",
+   "fix": ""
+  },
+  {
+   "place": "brookings-or",
+   "field": "place.thingsToDo[3].note",
+   "claim": "Azalea Park 13 ha with wild azaleas",
+   "verdict": "correct",
+   "evidence": "Travel Oregon and AAA: a 33-acre (13.4 ha) city park; Jefferson Public Radio 'As It Was' (search-indexed): five wild species of old-growth azaleas; blooms peak in spring and the park hosts the Azalea Festival.",
+   "sourceUrl": "https://traveloregon.com/things-to-do/destinations/parks-forests-wildlife-areas/azalea-park/",
+   "fix": ""
+  },
+  {
+   "place": "brookings-or",
+   "field": "place.risks.smoke.note",
+   "claim": "Smoke hazed Gold Beach and Brookings, August 2017",
+   "verdict": "unverifiable",
+   "evidence": "Wikipedia (Chetco Bar Fire): on 24 August 2017 smoke 'began impacting visibility along Highway 101' and created 'dramatic hazes in Gold Beach and in Brookings' - this part is supported. No reachable source confirms that smoke limited firefighting aircraft on 21 August; Wikipedia does not mention it, and the InciWeb/NWCC updates could not be opened (hosts blocked).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Chetco_Bar_Fire",
+   "fix": "In late August 2017 smoke from the Chetco Bar Fire hazed Brookings and Gold Beach and cut visibility along Highway 101."
+  },
+  {
+   "place": "medford-or",
+   "field": "place.whyDistinct",
+   "claim": "Rain shadow between the Cascades and Siskiyous, drier and sunnier than the Willamette Valley; inversions can last for weeks",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Medford): sits in a rain shadow between the Cascade Range and Siskiyou Mountains and is 'drier and sunnier than the Willamette Valley'; winter inversions 'can last for weeks' (tagged failed verification). The text's milder 'for days' is supported by NWS stagnation/freezing-fog advisories.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Medford,_Oregon",
+   "fix": ""
+  },
+  {
+   "place": "medford-or",
+   "field": "place.thingsToDo[5]",
+   "claim": "OSF founded 1935 by Angus Bowmer; three theatres; 350,000 to nearly 400,000 a year",
+   "verdict": "framing",
+   "evidence": "Wikipedia: founded 1935 by Angus L. Bowmer; three theatres; annual audience 'nearly 400,000' and 'draws 350,000 visitors annually' - undated pre-pandemic figures. 2024-2026 reporting (Ashland.news, JPR, OPB) says ticket sales 'plummeted' during COVID and the festival is still recovering (2025 ticket sales just under USD 15 million); no current figure near 350,000-400,000 found, so 'now ... about 350,000 to 400,000 a year' overstates. Ashland is 20.0 km at 137 deg (SE): correct.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Oregon_Shakespeare_Festival",
+   "fix": "Founded in 1935 by Angus Bowmer in Ashland, about 20 km southeast; it stages classic and new plays in three theatres, and before the pandemic drew audiences of about 350,000 to 400,000 a year."
+  },
+  {
+   "place": "medford-or",
+   "field": "place.risks.extremeHeat / profile.deepSections[0]",
+   "claim": "Airport 1991–2020: about 61 days at 32.2 °C or more, 11 at 37.8 °C or more; median last freeze 8 April, first 29 October; 64 freezing nights",
+   "verdict": "correct",
+   "evidence": "NCEI 1991-2020 annual normals, Medford Intl AP USW00024225: ANN-TMAX-AVGNDS-GRTH090 61.2 days; GRTH100 10.6 days; ANN-TMIN-AVGNDS-LSTH032 63.9 nights; median last spring freeze (T32FP50) 04/08, first autumn 10/29; annual precipitation 18.43 in (468 mm); snowfall 3.4 in (8.6 cm). Wikipedia: 115 F (46 C) on 20 July 1946 and 28 June 2021.",
+   "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024225.csv",
+   "fix": ""
+  },
+  {
+   "place": "medford-or",
+   "field": "place.settlementsWithinZone[1]",
+   "claim": "Central Point 18,997 (2020); shares southern border with Medford; Jackson County Fair in July; named by an 1852 settler for a crossroads",
+   "verdict": "correct",
+   "evidence": "Wikipedia: Central Point population 18,997 (2020); 'shares its southern border with Medford'; home of the Jackson County Fair in July; Isaac Constant, settled 1852, named it for 'a crossroads in the middle of the Rogue Valley'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Central_Point,_Oregon",
+   "fix": ""
+  },
+  {
+   "place": "medford-or",
+   "field": "place.risks.drought",
+   "claim": "Talent Irrigation District shut its entire system on 15 June 2021 for at least two weeks",
+   "verdict": "correct",
+   "evidence": "Talent Irrigation District press release (search-indexed): 'will be shutting the entire irrigation system down on Tuesday, June 15, 2021 for a period of at least two weeks ... to extend the extremely limited water supply'; canals refilled from 28 June.",
+   "sourceUrl": "https://talentid-or.gov/?p=621",
+   "fix": ""
+  },
+  {
+   "place": "medford-or",
+   "field": "profile.deepSections[0]",
+   "claim": "Table Rocks: winds under about 10 km/h and about 460 mm of rain a year, rain shadow of the Klamath Mountains",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Table Rocks): 'average wind speed in the area is less than 6 miles per hour (10 km/h)'; 'annual precipitation is approximately 18 inches (460 mm)' due to the rain shadow of the Klamath Mountains (which include the Siskiyous). Coordinates 42.465, -122.935 give 16.2 km at 342 deg (NNW).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Table_Rocks",
+   "fix": ""
+  }
+ ],
+ "counts": {
+  "correct": 33,
+  "wrong": 0,
+  "framing": 1,
+  "unverifiable": 2,
+  "total": 36
+ },
+ "notes": "Upgrade batch 12 (Valentine, Loess Hills, Flint Hills, Eureka Springs, Brookings, Medford): 36 claims drawn at random (6 per place, seed 30, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block. 33 correct, 0 wrong, 1 framing (Oregon Shakespeare Festival audiences were pre-pandemic figures stated as current), 2 unverifiable (Hitchcock HawkWatch 'record 16,000 raptors in 2005'; Chetco Bar smoke limiting aircraft on 21 August 2017); all reworded to what sources support. Outside the sample: Strong City was named Strong in 1881 and Strong City from 1945; Medford's 'inversions can last for weeks' rested on a Wikipedia sentence tagged 'failed verification' and was removed (the text keeps 'for days'). All fixed."
+}

@@ -18657,8 +18657,8 @@
     },
     {
       "placeId": "brookings-or",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-11",
+      "status": "needs-review",
       "sources": [
         {
           "id": "brookings-or-src-daymet-v4r1",
@@ -18666,7 +18666,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=42.0526 lon=-124.2840 placeId=brookings-or",
@@ -18679,7 +18679,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for brookings-or",
@@ -18691,7 +18691,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Brookings (Chetco Effect) · Oregon · 42.0526,-124.2840",
           "geography": "municipality"
         },
@@ -18701,7 +18701,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "SSURGO context near 42.0526,-124.2840",
           "geography": "point"
         },
@@ -18711,26 +18711,333 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Oregon National Risk Index context for brookings-or",
           "geography": "county"
         },
         {
           "id": "brookings-or-src-cite-0",
-          "title": "NOAA — Brookings area COOP / Chetco effect case studies",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Brookings station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "Basis of all monthly, seasonal and annual figures for the place.",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-1",
+          "title": "NOAA NCEI — 1991–2020 monthly normals, Brookings (USC00351058)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00351058.csv",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "January mean high about 12.1 °C, mean low about 6.4 °C; annual precipitation about 1,971 mm.",
           "geography": "region"
         },
         {
           "id": "brookings-or-src-cite-2",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NOAA NCEI — 1991–2020 annual and seasonal normals, Brookings (USC00351058)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00351058.csv",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "About 5.2 nights a year at or below 0 °C; about 1 day a year at or above 32 °C; median last spring freeze 31 January; computed from 12–15 years of record.",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-3",
+          "title": "NWS Western Region Technical Attachment 92-36, “The Brookings Effect” (Buehner, 1992)",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/wrh/online_publications/TAs/ta9236.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Mechanism, composite pattern, forecast method and the Oregon monthly records Brookings held as of 1992.",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-4",
+          "title": "USDA Forest Service and BLM — 2017 Pacific Northwest Fire Narrative (Chetco Bar Fire appendix)",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/media/28224",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Day-by-day account of the Chetco Bar Fire, its “Chetco Effect” wind events and the 24 August 2017 evacuation notice for Brookings.",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-5",
+          "title": "Wikipedia — Brookings, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Brookings,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Founding, Maybeck plat, 2011 tsunami, record high and 1991–2020 climate table.",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-6",
+          "title": "Wikipedia — Chetco River",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chetco_River",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Basin geography, 1964 peak flow, settlement history and redwood grove.",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-7",
+          "title": "Wikipedia — Chetco Bar Fire",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chetco_Bar_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Final area about 773 km², cited to InciWeb and the Forest Service.",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-8",
+          "title": "Wikipedia — Chetco people",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chetco_people",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Villages, language and removal to the Siletz Reservation.",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-9",
+          "title": "Wikipedia — Nobuo Fujita",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Nobuo_Fujita",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-10",
+          "title": "Wikipedia — Lookout Air Raids",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lookout_Air_Raids",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-11",
+          "title": "Wikipedia — Crescent City, California (1991–2020 normals, Del Norte County Airport)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Crescent_City,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-12",
+          "title": "Wikipedia — Cascadia subduction zone",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cascadia_subduction_zone",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-13",
+          "title": "EPA — What Climate Change Means for Oregon (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-14",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "A zone 10a pocket is marked on the coast just north of the California line, at Brookings and Harbor; the rest of the Curry coast is 9b.",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-15",
+          "title": "Wikipedia — Harbor, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Harbor,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-16",
+          "title": "Wikipedia — Smith River, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Smith_River,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-17",
+          "title": "Wikipedia — Pistol River, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pistol_River,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-18",
+          "title": "Wikipedia — Gold Beach, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Gold_Beach,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-19",
+          "title": "Wikipedia — Harris Beach State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Harris_Beach_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-20",
+          "title": "Wikipedia — Samuel H. Boardman State Scenic Corridor",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Samuel_H._Boardman_State_Scenic_Corridor",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-21",
+          "title": "Wikipedia — Alfred A. Loeb State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Alfred_A._Loeb_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-22",
+          "title": "Wikipedia — Biscuit Fire",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Biscuit_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-23",
+          "title": "Wikipedia — Curry County, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Curry_County,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-24",
+          "title": "Wikimedia Commons — Sea Stacks at Harris Beach State Park near Brookings, Oregon (CC BY 2.0, Rick Obst)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Sea_Stacks_at_Harris_Beach_State_Park_near_Brookings,_Oregon.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-25",
+          "title": "AGU Landslide Blog — US 101 landslide north of Brookings (1 March 2019)",
+          "publisher": "OTHER",
+          "url": "https://blogs.agu.org/landslideblog/2019/03/01/us101/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-26",
+          "title": "National Park Service NPGallery — Wheeler Ridge Japanese Bombing Site, National Register nomination",
+          "publisher": "OTHER",
+          "url": "https://npgallery.nps.gov/AssetDetail/d71b67a5-1a37-4e55-b928-aa5162bcd3c9",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-27",
+          "title": "America magazine — the Easter lily and the farmers who grow it (2018)",
+          "publisher": "OTHER",
+          "url": "https://www.americamagazine.org/faith/2018/03/09/remarkable-life-easter-lily-and-farmers-who-make-it-happen",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-28",
+          "title": "OSU Extension — Growing vegetables in the Pacific Northwest coastal region (EM 9695)",
+          "publisher": "OTHER",
+          "url": "https://extension.oregonstate.edu/catalog/em-9695-growing-vegetables-pacific-northwest-coastal-region",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-29",
+          "title": "OSU Extension — The best vegetables to grow in Oregon’s coastal climate (EM 9499)",
+          "publisher": "OTHER",
+          "url": "https://extension.oregonstate.edu/gardening/vegetables/best-vegetables-grow-oregons-coastal-climate",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-30",
+          "title": "OSU Extension — How to manage apple scab during Oregon’s wet spring months",
+          "publisher": "OTHER",
+          "url": "https://extension.oregonstate.edu/news/how-manage-apple-scab-during-oregons-wet-spring-months",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-31",
+          "title": "USDA NRCS Official Soil Series — Ferrelo",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//F/FERRELO.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-32",
+          "title": "USDA NRCS Official Soil Series — Blacklock",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BLACKLOCK.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-33",
+          "title": "AAA — Azalea Park, Brookings",
+          "publisher": "OTHER",
+          "url": "https://www.aaa.com/travelinfo/or/brookings/attractions/azalea-park-501015.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "brookings-or-src-cite-34",
+          "title": "Plantmaps — Oregon plant hardiness zones (2023 and 2012 by city)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/us/f/hz/state/oregon/plant-hardiness-zones",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
           "geography": "region"
         }
       ],
@@ -18750,7 +19057,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -18765,7 +19072,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -18784,7 +19091,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -18797,7 +19104,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -18813,7 +19120,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "brookings-or-claim-risks",
@@ -18833,7 +19140,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "brookings-or-claim-lived",
@@ -18847,7 +19154,7 @@
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -18865,7 +19172,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -18879,7 +19186,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -18893,7 +19200,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -18907,7 +19214,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -18921,7 +19228,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -18935,7 +19242,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -18949,7 +19256,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -18963,7 +19270,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -18977,7 +19284,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -18991,7 +19298,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -19005,7 +19312,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -19019,7 +19326,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -19033,7 +19340,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -19047,8 +19354,60 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "brookings-or-claim-deep-east-wind-down-the-chetco",
+          "fieldPaths": [
+            "deepSections.east-wind-down-the-chetco"
+          ],
+          "sourceIds": [
+            "brookings-or-src-gnis-or-census",
+            "brookings-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "brookings-or-claim-deep-averages-and-extremes",
+          "fieldPaths": [
+            "deepSections.averages-and-extremes"
+          ],
+          "sourceIds": [
+            "brookings-or-src-gnis-or-census",
+            "brookings-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "brookings-or-claim-deep-fire-on-the-east-wind",
+          "fieldPaths": [
+            "deepSections.fire-on-the-east-wind"
+          ],
+          "sourceIds": [
+            "brookings-or-src-gnis-or-census",
+            "brookings-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "brookings-or-claim-deep-rain-river-and-harbor",
+          "fieldPaths": [
+            "deepSections.rain-river-and-harbor"
+          ],
+          "sourceIds": [
+            "brookings-or-src-gnis-or-census",
+            "brookings-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
         }
       ],
       "unresolved": []
@@ -44329,8 +44688,8 @@
     },
     {
       "placeId": "eureka-springs-ar",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-11",
+      "status": "needs-review",
       "sources": [
         {
           "id": "eureka-springs-ar-src-daymet-v4r1",
@@ -44338,7 +44697,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=36.4015 lon=-93.7377 placeId=eureka-springs-ar",
@@ -44351,7 +44710,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for eureka-springs-ar",
@@ -44363,7 +44722,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Eureka Springs & the Ozark Escarpment · Arkansas · 36.4015,-93.7377",
           "geography": "municipality"
         },
@@ -44373,7 +44732,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "SSURGO context near 36.4015,-93.7377",
           "geography": "point"
         },
@@ -44383,63 +44742,354 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Arkansas National Risk Index context for eureka-springs-ar",
           "geography": "county"
         },
         {
           "id": "eureka-springs-ar-src-cite-0",
-          "title": "NOAA — Eureka Springs 3WNW station",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Eureka Springs 3 WNW station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "geography": "region"
         },
         {
           "id": "eureka-springs-ar-src-cite-1",
-          "title": "Arkansas Geological Survey — Springfield Plateau karst",
-          "publisher": "USGS",
-          "url": "https://www.usgs.gov/",
+          "title": "Wikipedia — Eureka Springs, Arkansas (history, geography, 2020 census)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "geography": "region"
         },
         {
           "id": "eureka-springs-ar-src-cite-2",
-          "title": "USDA NRCS — Clarksville Series",
-          "publisher": "USDA",
-          "url": "https://planthardiness.ars.usda.gov/",
+          "title": "USGS — Hydrogeology and hydrologic conditions of the Ozark Plateaus aquifer system (SIR 2016-5137), abstract",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/hydrogeology-and-hydrologic-conditions-ozark-plateaus-aquifer-system",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "geography": "region"
         },
         {
           "id": "eureka-springs-ar-src-cite-3",
-          "title": "Buffalo National River — NPS",
-          "publisher": "OTHER",
-          "url": "https://www.nps.gov/buff/",
+          "title": "USGS — Geologic mapping studies at Buffalo National River, northern Arkansas",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/centers/gecsc/science/geologic-mapping-studies-buffalo-national-river-northern-arkansas",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "Springs and caves concentrated in the Mississippian Boone Formation, about 120 m thick.",
           "geography": "region"
         },
         {
-          "id": "eureka-springs-ar-src-lived-0",
-          "title": "City of Eureka Springs — municipal services",
-          "publisher": "Lived indicator source",
-          "url": "https://www.cityofeurekasprings.org/",
+          "id": "eureka-springs-ar-src-cite-4",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Arkansas",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/AR300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "locator": "Western Carroll County shaded zone 7a, with patches of 7b to the east.",
+          "geography": "region"
         },
         {
-          "id": "eureka-springs-ar-src-lived-1",
-          "title": "Mercy Hospital Northwest Arkansas — regional healthcare",
-          "publisher": "Lived indicator source",
-          "url": "https://www.mercy.net/",
+          "id": "eureka-springs-ar-src-cite-5",
+          "title": "US EPA — What Climate Change Means for Arkansas (EPA 430-F-16-006, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ar.pdf",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-6",
+          "title": "NWS Little Rock — heavy rain and flooding, 29–30 April 2017",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/lzk/rain0417byr.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-7",
+          "title": "NWS Tulsa — Storm Data, January 2009 (ice storm)",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/tsa/stormdata/tsajan09.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Ice accumulations of about 25–50 mm; nearly 100% of Carroll County customers without power.",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-8",
+          "title": "NPS — Buffalo National River",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/buff/index.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-9",
+          "title": "Wikipedia — Berryville, Arkansas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Berryville,_Arkansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-10",
+          "title": "Wikipedia — Holiday Island, Arkansas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Holiday_Island,_Arkansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-11",
+          "title": "Wikipedia — Beaver, Arkansas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Beaver,_Arkansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-12",
+          "title": "Wikipedia — Green Forest, Arkansas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Green_Forest,_Arkansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-13",
+          "title": "Wikipedia — Harrison, Arkansas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Harrison,_Arkansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-14",
+          "title": "Wikipedia — Mount Magazine",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Magazine",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-15",
+          "title": "Wikipedia — Thorncrown Chapel",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Thorncrown_Chapel",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-16",
+          "title": "Wikipedia — Crescent Hotel (Eureka Springs, Arkansas)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Crescent_Hotel_(Eureka_Springs,_Arkansas)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-17",
+          "title": "Wikipedia — Eureka Springs and North Arkansas Railway",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Eureka_Springs_and_North_Arkansas_Railway",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-18",
+          "title": "Wikipedia — Beaver Lake (Arkansas)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Beaver_Lake_(Arkansas)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-19",
+          "title": "Wikipedia — Pea Ridge National Military Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pea_Ridge_National_Military_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-20",
+          "title": "Wikipedia — Christ of the Ozarks",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Christ_of_the_Ozarks",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-21",
+          "title": "Wikipedia — Norman G. Baker",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Norman_G._Baker",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-22",
+          "title": "Wikipedia — Carrie Nation",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Carrie_Nation",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-23",
+          "title": "NPS — Buffalo National River, directions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/buff/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-24",
+          "title": "HMdb — Eureka Springs karst geology marker (Calif Spring)",
+          "publisher": "OTHER",
+          "url": "https://www.hmdb.org/m.asp?m=90703",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-25",
+          "title": "Plantmaps — Eureka Springs, Arkansas climate data (2023 zone 7a)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/f/us/arkansas/eureka-springs/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-26",
+          "title": "USDA NRCS — Official soil series description: Clarksville",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CLARKSVILLE.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-27",
+          "title": "USDA NRCS — Official soil series description: Nixa",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NIXA.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-28",
+          "title": "University of Arkansas Extension — Tree Fruits (Master Gardener)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uaex.uada.edu/yard-garden/master-gardeners/Tree%20Fruits.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-29",
+          "title": "University of Arkansas Extension — Berries",
+          "publisher": "ACADEMIC",
+          "url": "https://uaex.uada.edu/yard-garden/fruits-nuts/berries.aspx",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-30",
+          "title": "Arkadelphian — Conditions poor for burning (27 February 2024 burn-ban list)",
+          "publisher": "OTHER",
+          "url": "https://arkadelphian.com/2024/02/27/conditions-poor-for-burning/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-31",
+          "title": "Arkansas DEQ — 2022–2023 PM2.5 wildfire exceptional events demonstration",
+          "publisher": "OTHER",
+          "url": "https://www.adeq.state.ar.us/air/planning/sip/pdfs/final-2022-23-ee-pm25-arkansas-apr2025.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-32",
+          "title": "Northwest Arkansas Democrat-Gazette, 3 May 2017 (via PressReader)",
+          "publisher": "OTHER",
+          "url": "https://www.pressreader.com/usa/northwest-arkansas-democrat-gazette/20170503/281479276317810",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-33",
+          "title": "Arkansas Democrat-Gazette — Tunnel collapse opens large hole in lot (7 June 2018)",
+          "publisher": "OTHER",
+          "url": "https://www.arkansasonline.com/news/2018/jun/07/tunnel-collapse-opens-large-hole-lot-along-popular/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-34",
+          "title": "KUAF — Century-old underground aqueduct collapses in Eureka Springs (13 June 2018)",
+          "publisher": "OTHER",
+          "url": "https://www.kuaf.com/ozarks-at-large-stories/2018-06-13/century-old-underground-aqueduct-collapses-in-eureka-springs",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-35",
+          "title": "Becker’s Hospital Review — Arkansas hospital transitioning to rural emergency status",
+          "publisher": "OTHER",
+          "url": "https://beckershospitalreview.com/finance/arkansas-hospital-transitioning-to-rural-emergency-status.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-36",
+          "title": "KY3 — Eureka Springs hospital transitions to rural emergency (October 2023)",
+          "publisher": "OTHER",
+          "url": "https://www.ky3.com/2023/10/24/eureka-springs-ark-hospital-transitions-rural-emergency-survive/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "eureka-springs-ar-src-cite-37",
+          "title": "Wikimedia Commons — Aerial shot of downtown Eureka Springs, Arkansas (hero photo)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Aerial_shot_of_downtown_Eureka_Springs,_Arkansas.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -44458,7 +45108,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -44473,7 +45123,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -44492,7 +45142,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -44505,7 +45155,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -44521,7 +45171,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "eureka-springs-ar-claim-risks",
@@ -44541,7 +45191,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "eureka-springs-ar-claim-lived",
@@ -44551,13 +45201,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "eureka-springs-ar-src-gnis-or-census",
-            "eureka-springs-ar-src-lived-0",
-            "eureka-springs-ar-src-lived-1"
+            "eureka-springs-ar-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -44575,7 +45223,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -44585,13 +45233,11 @@
           ],
           "sourceIds": [
             "eureka-springs-ar-src-gnis-or-census",
-            "eureka-springs-ar-src-daymet-v4r1",
-            "eureka-springs-ar-src-lived-0",
-            "eureka-springs-ar-src-lived-1"
+            "eureka-springs-ar-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44601,13 +45247,11 @@
           ],
           "sourceIds": [
             "eureka-springs-ar-src-gnis-or-census",
-            "eureka-springs-ar-src-daymet-v4r1",
-            "eureka-springs-ar-src-lived-0",
-            "eureka-springs-ar-src-lived-1"
+            "eureka-springs-ar-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44617,13 +45261,11 @@
           ],
           "sourceIds": [
             "eureka-springs-ar-src-gnis-or-census",
-            "eureka-springs-ar-src-daymet-v4r1",
-            "eureka-springs-ar-src-lived-0",
-            "eureka-springs-ar-src-lived-1"
+            "eureka-springs-ar-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44633,13 +45275,11 @@
           ],
           "sourceIds": [
             "eureka-springs-ar-src-gnis-or-census",
-            "eureka-springs-ar-src-daymet-v4r1",
-            "eureka-springs-ar-src-lived-0",
-            "eureka-springs-ar-src-lived-1"
+            "eureka-springs-ar-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44649,13 +45289,11 @@
           ],
           "sourceIds": [
             "eureka-springs-ar-src-gnis-or-census",
-            "eureka-springs-ar-src-daymet-v4r1",
-            "eureka-springs-ar-src-lived-0",
-            "eureka-springs-ar-src-lived-1"
+            "eureka-springs-ar-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44665,13 +45303,11 @@
           ],
           "sourceIds": [
             "eureka-springs-ar-src-gnis-or-census",
-            "eureka-springs-ar-src-daymet-v4r1",
-            "eureka-springs-ar-src-lived-0",
-            "eureka-springs-ar-src-lived-1"
+            "eureka-springs-ar-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44681,13 +45317,11 @@
           ],
           "sourceIds": [
             "eureka-springs-ar-src-gnis-or-census",
-            "eureka-springs-ar-src-daymet-v4r1",
-            "eureka-springs-ar-src-lived-0",
-            "eureka-springs-ar-src-lived-1"
+            "eureka-springs-ar-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44697,13 +45331,11 @@
           ],
           "sourceIds": [
             "eureka-springs-ar-src-gnis-or-census",
-            "eureka-springs-ar-src-daymet-v4r1",
-            "eureka-springs-ar-src-lived-0",
-            "eureka-springs-ar-src-lived-1"
+            "eureka-springs-ar-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44713,13 +45345,11 @@
           ],
           "sourceIds": [
             "eureka-springs-ar-src-gnis-or-census",
-            "eureka-springs-ar-src-daymet-v4r1",
-            "eureka-springs-ar-src-lived-0",
-            "eureka-springs-ar-src-lived-1"
+            "eureka-springs-ar-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44729,13 +45359,11 @@
           ],
           "sourceIds": [
             "eureka-springs-ar-src-gnis-or-census",
-            "eureka-springs-ar-src-daymet-v4r1",
-            "eureka-springs-ar-src-lived-0",
-            "eureka-springs-ar-src-lived-1"
+            "eureka-springs-ar-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44745,13 +45373,11 @@
           ],
           "sourceIds": [
             "eureka-springs-ar-src-gnis-or-census",
-            "eureka-springs-ar-src-daymet-v4r1",
-            "eureka-springs-ar-src-lived-0",
-            "eureka-springs-ar-src-lived-1"
+            "eureka-springs-ar-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44761,13 +45387,11 @@
           ],
           "sourceIds": [
             "eureka-springs-ar-src-gnis-or-census",
-            "eureka-springs-ar-src-daymet-v4r1",
-            "eureka-springs-ar-src-lived-0",
-            "eureka-springs-ar-src-lived-1"
+            "eureka-springs-ar-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44777,13 +45401,11 @@
           ],
           "sourceIds": [
             "eureka-springs-ar-src-gnis-or-census",
-            "eureka-springs-ar-src-daymet-v4r1",
-            "eureka-springs-ar-src-lived-0",
-            "eureka-springs-ar-src-lived-1"
+            "eureka-springs-ar-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44793,13 +45415,11 @@
           ],
           "sourceIds": [
             "eureka-springs-ar-src-gnis-or-census",
-            "eureka-springs-ar-src-daymet-v4r1",
-            "eureka-springs-ar-src-lived-0",
-            "eureka-springs-ar-src-lived-1"
+            "eureka-springs-ar-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "eureka-springs-ar-claim-deep-eureka-ridge-hollow-town",
@@ -44808,13 +45428,24 @@
           ],
           "sourceIds": [
             "eureka-springs-ar-src-gnis-or-census",
-            "eureka-springs-ar-src-daymet-v4r1",
-            "eureka-springs-ar-src-lived-0",
-            "eureka-springs-ar-src-lived-1"
+            "eureka-springs-ar-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "eureka-springs-ar-claim-deep-eureka-storm-water",
+          "fieldPaths": [
+            "deepSections.eureka-storm-water"
+          ],
+          "sourceIds": [
+            "eureka-springs-ar-src-gnis-or-census",
+            "eureka-springs-ar-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
         }
       ],
       "unresolved": []
@@ -46929,8 +47560,8 @@
     },
     {
       "placeId": "flint-hills-ks",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-11",
+      "status": "needs-review",
       "sources": [
         {
           "id": "flint-hills-ks-src-daymet-v4r1",
@@ -46938,7 +47569,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=38.3706 lon=-96.5428 placeId=flint-hills-ks",
@@ -46951,7 +47582,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for flint-hills-ks",
@@ -46963,7 +47594,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Flint Hills · Kansas · 38.3706,-96.5428",
           "geography": "municipality"
         },
@@ -46973,7 +47604,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "SSURGO context near 38.3706,-96.5428",
           "geography": "point"
         },
@@ -46983,54 +47614,397 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Kansas National Risk Index context for flint-hills-ks",
           "geography": "county"
         },
         {
           "id": "flint-hills-ks-src-cite-0",
-          "title": "NOAA — Cottonwood Falls & Manhattan normals",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Cottonwood Falls, KS (USC00141858), monthly",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00141858.csv",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Station at an elevation of 375.5 m.",
           "geography": "region"
         },
         {
           "id": "flint-hills-ks-src-cite-2",
-          "title": "Tallgrass Prairie National Preserve — NPS",
-          "publisher": "OTHER",
-          "url": "https://www.nps.gov/tapr/",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Cottonwood Falls, KS (USC00141858), annual and seasonal",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00141858.csv",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "Median last spring freeze 19 April, first autumn freeze 18 October; about 6.8 days a year at or above 37.8 °C; about 965 mm of precipitation a year.",
           "geography": "region"
         },
         {
           "id": "flint-hills-ks-src-cite-3",
-          "title": "USDA NRCS — Florence Series",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Kansas",
           "publisher": "USDA",
-          "url": "https://planthardiness.ars.usda.gov/",
+          "url": "https://planthardiness.ars.usda.gov/system/files/KS300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "Chase County shaded zone 6b (−20.6 to −17.8 °C); checked by sampling the map’s colours against the legend.",
           "geography": "region"
         },
         {
-          "id": "flint-hills-ks-src-lived-1",
-          "title": "Chase County — community profile",
-          "publisher": "Lived indicator source",
-          "url": "https://www.chasecountyks.com/",
+          "id": "flint-hills-ks-src-cite-4",
+          "title": "US EPA — What Climate Change Means for Kansas (EPA 430-F-16-018, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ks.pdf",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "geography": "region"
         },
         {
-          "id": "flint-hills-ks-src-lived-2",
-          "title": "Konza Prairie Biological Station LTER",
-          "publisher": "Lived indicator source",
-          "url": "https://konza.k-state.edu/",
+          "id": "flint-hills-ks-src-cite-5",
+          "title": "US EPA Region 7 — Fire, Air Quality, and a Strong Economy in the Flint Hills (23 February 2026)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/ks/desk-regional-administrator-fire-air-quality-and-strong-economy-flint-hills",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-6",
+          "title": "NPS — Tallgrass Prairie National Preserve, Weather",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/tapr/planyourvisit/weather.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-7",
+          "title": "NPS — Tallgrass Prairie National Preserve, A Complex Prairie Ecosystem",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/tapr/learn/nature/a-complex-prairie-ecosystem.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-8",
+          "title": "NPS — Tallgrass Prairie National Preserve, Directions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/tapr/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-9",
+          "title": "USDA NRCS — Official Series Description, Florence series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FLORENCE.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read through search results; the page host was not reachable for this check.",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-10",
+          "title": "K-State Research and Extension — Horticulture: fruit trees and frost (2023)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.ksre.k-state.edu/news/stories/2023/01/horticulture-fruit-trees-and-frost.html",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-11",
+          "title": "Kansas Historical Society — Symphony in the Flint Hills, Inc. records, 2004–2025",
+          "publisher": "OTHER",
+          "url": "https://www.kansashistory.gov/p/symphony-in-the-flint-hills-inc-records-2004-2025/21165",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-12",
+          "title": "Wikipedia — Flint Hills",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Flint_Hills",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-13",
+          "title": "Wikipedia — Cottonwood Falls, Kansas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cottonwood_Falls,_Kansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-14",
+          "title": "Wikipedia — Chase County, Kansas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chase_County,_Kansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-15",
+          "title": "Wikipedia — Tallgrass Prairie National Preserve",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tallgrass_Prairie_National_Preserve",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-16",
+          "title": "Wikipedia — Kaw people",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kaw_people",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-17",
+          "title": "Wikipedia — Council Grove, Kansas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Council_Grove,_Kansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-18",
+          "title": "Wikipedia — Strong City, Kansas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Strong_City,_Kansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-19",
+          "title": "Wikipedia — Konza Prairie Biological Station",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Konza_Prairie_Biological_Station",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-20",
+          "title": "Wikipedia — K-177 and the Flint Hills Scenic Byway",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Flint_Hills_Scenic_Byway",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-21",
+          "title": "Wikipedia — Great Flood of 1951",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Great_Flood_of_1951",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-22",
+          "title": "Wikipedia — 1931 Transcontinental & Western Air Fokker F-10 crash",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/1931_Transcontinental_%26_Western_Air_Fokker_F-10_crash",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-23",
+          "title": "Wikimedia Commons — Flint Hills - 51424666164.jpg (CC BY 2.0, Larry Mills)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Flint_Hills_-_51424666164.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-24",
+          "title": "Wikipedia — Matfield Green, Kansas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Matfield_Green,_Kansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-25",
+          "title": "Wikipedia — Cassoday, Kansas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cassoday,_Kansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-26",
+          "title": "Wikipedia — Emporia, Kansas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Emporia,_Kansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-27",
+          "title": "Wikipedia — Manhattan, Kansas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Manhattan,_Kansas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-28",
+          "title": "USDA NRCS — Official Series Description, Matfield series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MATFIELD.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-29",
+          "title": "Lawrence Journal-World — Garden Variety: K-State recommended fruit cultivars (2020)",
+          "publisher": "OTHER",
+          "url": "https://www2.ljworld.com/living/home-garden/2020/feb/22/garden-variety-what-to-keep-in-mind-when-planting-fruit-trees",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-30",
+          "title": "US patent PP12357 — Peach tree named ‘Intrepid’",
+          "publisher": "OTHER",
+          "url": "https://patents.google.com/patent/USPP12357",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-31",
+          "title": "Hutchinson Post — Marion and Chase County grass fire (11 March 2021)",
+          "publisher": "OTHER",
+          "url": "https://hutchpost.com/posts/a4494ea8-8353-4e1b-8fdc-a8100300ab48",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-32",
+          "title": "Associated Press via Washington Times — Grass fire burns through 7,000 acres, 2 homes in Kansas (11 March 2021)",
+          "publisher": "OTHER",
+          "url": "https://m.washingtontimes.com/news/2021/mar/11/grass-fire-burns-through-7000-acres-2-homes-in-kan/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read through search results; about 2,800 ha.",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-33",
+          "title": "KDHE — Flint Hills Smoke Management Plan",
+          "publisher": "OTHER",
+          "url": "https://www.kdhe.ks.gov/DocumentCenter/View/2792/Flint-Hills-Smoke-Management-Plan-PDF",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read through search results; voluntary plan with a modeling tool.",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-34",
+          "title": "KSHB — KDHE issues air quality advisory due to smoke from prescribed burns in Flint Hills region",
+          "publisher": "OTHER",
+          "url": "https://www.kshb.com/news/local-news/kdhe-issues-air-quality-advisory-due-to-smoke-from-prescribed-burns-in-flint-hills-region",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-35",
+          "title": "Konza Prairie LTER — Burn history",
+          "publisher": "ACADEMIC",
+          "url": "https://lter.konza.ksu.edu/research/burn-history.html",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "locator": "Read through search results; burn intervals of 1, 2, 4 and 20 years since 1972.",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-36",
+          "title": "The Nature Conservancy — Tallgrass Prairie Preserve, Oklahoma",
+          "publisher": "OTHER",
+          "url": "https://www.nature.org/en-us/get-involved/how-to-help/places-we-protect/tallgrass-prairie-preserve/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-37",
+          "title": "The Nature Conservancy — Tallgrass serenade (Symphony in the Flint Hills)",
+          "publisher": "OTHER",
+          "url": "https://www.nature.org/en-us/magazine/magazine-articles/tallgrass-serenade-1/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-38",
+          "title": "1350 KMAN — Symphony in the Flint Hills to end after 2025 event",
+          "publisher": "OTHER",
+          "url": "https://1350kman.com/2025/02/symphony-in-the-flint-hills-to-end-after-2025-event/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-39",
+          "title": "K-State — damaged fruit after late freeze (April 2014)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.k-state.edu/news/newsreleases/apr14/damagedfruit42314.html",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "flint-hills-ks-src-cite-40",
+          "title": "Plantmaps — Cottonwood Falls, Kansas hardiness zone",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/kansas/cottonwood-falls/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Second source for zone 6b; read through search results.",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -47049,7 +48023,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -47064,7 +48038,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -47083,7 +48057,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -47096,7 +48070,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -47112,7 +48086,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "flint-hills-ks-claim-risks",
@@ -47132,7 +48106,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "flint-hills-ks-claim-lived",
@@ -47142,13 +48116,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "flint-hills-ks-src-gnis-or-census",
-            "flint-hills-ks-src-lived-1",
-            "flint-hills-ks-src-lived-2"
+            "flint-hills-ks-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -47166,7 +48138,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -47176,13 +48148,11 @@
           ],
           "sourceIds": [
             "flint-hills-ks-src-gnis-or-census",
-            "flint-hills-ks-src-daymet-v4r1",
-            "flint-hills-ks-src-lived-1",
-            "flint-hills-ks-src-lived-2"
+            "flint-hills-ks-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -47192,13 +48162,11 @@
           ],
           "sourceIds": [
             "flint-hills-ks-src-gnis-or-census",
-            "flint-hills-ks-src-daymet-v4r1",
-            "flint-hills-ks-src-lived-1",
-            "flint-hills-ks-src-lived-2"
+            "flint-hills-ks-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -47208,13 +48176,11 @@
           ],
           "sourceIds": [
             "flint-hills-ks-src-gnis-or-census",
-            "flint-hills-ks-src-daymet-v4r1",
-            "flint-hills-ks-src-lived-1",
-            "flint-hills-ks-src-lived-2"
+            "flint-hills-ks-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -47224,13 +48190,11 @@
           ],
           "sourceIds": [
             "flint-hills-ks-src-gnis-or-census",
-            "flint-hills-ks-src-daymet-v4r1",
-            "flint-hills-ks-src-lived-1",
-            "flint-hills-ks-src-lived-2"
+            "flint-hills-ks-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -47240,13 +48204,11 @@
           ],
           "sourceIds": [
             "flint-hills-ks-src-gnis-or-census",
-            "flint-hills-ks-src-daymet-v4r1",
-            "flint-hills-ks-src-lived-1",
-            "flint-hills-ks-src-lived-2"
+            "flint-hills-ks-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -47256,13 +48218,11 @@
           ],
           "sourceIds": [
             "flint-hills-ks-src-gnis-or-census",
-            "flint-hills-ks-src-daymet-v4r1",
-            "flint-hills-ks-src-lived-1",
-            "flint-hills-ks-src-lived-2"
+            "flint-hills-ks-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -47272,13 +48232,11 @@
           ],
           "sourceIds": [
             "flint-hills-ks-src-gnis-or-census",
-            "flint-hills-ks-src-daymet-v4r1",
-            "flint-hills-ks-src-lived-1",
-            "flint-hills-ks-src-lived-2"
+            "flint-hills-ks-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -47288,13 +48246,11 @@
           ],
           "sourceIds": [
             "flint-hills-ks-src-gnis-or-census",
-            "flint-hills-ks-src-daymet-v4r1",
-            "flint-hills-ks-src-lived-1",
-            "flint-hills-ks-src-lived-2"
+            "flint-hills-ks-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -47304,13 +48260,11 @@
           ],
           "sourceIds": [
             "flint-hills-ks-src-gnis-or-census",
-            "flint-hills-ks-src-daymet-v4r1",
-            "flint-hills-ks-src-lived-1",
-            "flint-hills-ks-src-lived-2"
+            "flint-hills-ks-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -47320,13 +48274,11 @@
           ],
           "sourceIds": [
             "flint-hills-ks-src-gnis-or-census",
-            "flint-hills-ks-src-daymet-v4r1",
-            "flint-hills-ks-src-lived-1",
-            "flint-hills-ks-src-lived-2"
+            "flint-hills-ks-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -47336,13 +48288,11 @@
           ],
           "sourceIds": [
             "flint-hills-ks-src-gnis-or-census",
-            "flint-hills-ks-src-daymet-v4r1",
-            "flint-hills-ks-src-lived-1",
-            "flint-hills-ks-src-lived-2"
+            "flint-hills-ks-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -47352,13 +48302,11 @@
           ],
           "sourceIds": [
             "flint-hills-ks-src-gnis-or-census",
-            "flint-hills-ks-src-daymet-v4r1",
-            "flint-hills-ks-src-lived-1",
-            "flint-hills-ks-src-lived-2"
+            "flint-hills-ks-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -47368,44 +48316,51 @@
           ],
           "sourceIds": [
             "flint-hills-ks-src-gnis-or-census",
-            "flint-hills-ks-src-daymet-v4r1",
-            "flint-hills-ks-src-lived-1",
-            "flint-hills-ks-src-lived-2"
+            "flint-hills-ks-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
-          "id": "flint-hills-ks-claim-deep-flint-hills-chert-prairie",
+          "id": "flint-hills-ks-claim-deep-chert-and-the-plow",
           "fieldPaths": [
-            "deepSections.flint-hills-chert-prairie"
+            "deepSections.chert-and-the-plow"
           ],
           "sourceIds": [
             "flint-hills-ks-src-gnis-or-census",
-            "flint-hills-ks-src-daymet-v4r1",
-            "flint-hills-ks-src-lived-1",
-            "flint-hills-ks-src-lived-2"
+            "flint-hills-ks-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
-          "id": "flint-hills-ks-claim-deep-flint-hills-fire-season",
+          "id": "flint-hills-ks-claim-deep-fire-and-smoke",
           "fieldPaths": [
-            "deepSections.flint-hills-fire-season"
+            "deepSections.fire-and-smoke"
           ],
           "sourceIds": [
             "flint-hills-ks-src-gnis-or-census",
-            "flint-hills-ks-src-daymet-v4r1",
-            "flint-hills-ks-src-lived-1",
-            "flint-hills-ks-src-lived-2"
+            "flint-hills-ks-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "flint-hills-ks-claim-deep-open-ground-weather",
+          "fieldPaths": [
+            "deepSections.open-ground-weather"
+          ],
+          "sourceIds": [
+            "flint-hills-ks-src-gnis-or-census",
+            "flint-hills-ks-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
         }
       ],
       "unresolved": []
@@ -76243,8 +77198,8 @@
     },
     {
       "placeId": "loess-hills-ia",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-11",
+      "status": "needs-review",
       "sources": [
         {
           "id": "loess-hills-ia-src-daymet-v4r1",
@@ -76252,7 +77207,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=41.5560 lon=-95.8977 placeId=loess-hills-ia",
@@ -76265,7 +77220,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for loess-hills-ia",
@@ -76277,7 +77232,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Loess Hills · Iowa · 41.5560,-95.8977",
           "geography": "municipality"
         },
@@ -76287,7 +77242,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "SSURGO context near 41.5560,-95.8977",
           "geography": "point"
         },
@@ -76297,63 +77252,285 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Iowa National Risk Index context for loess-hills-ia",
           "geography": "county"
         },
         {
           "id": "loess-hills-ia-src-cite-0",
-          "title": "NOAA — Sioux City / Council Bluffs stations, 1991–2020 normals",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record, Missouri Valley grid cell)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "Grid cell elevation about 310 m; awaiting reviewed station mapping.",
           "geography": "region"
         },
         {
           "id": "loess-hills-ia-src-cite-1",
-          "title": "USDA NRCS — Ida Series type description",
-          "publisher": "USDA",
-          "url": "https://planthardiness.ars.usda.gov/",
+          "title": "USGS — Geology of the Loess Hills, Iowa (1999)",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/geology-loess-hills-iowa",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "Hills rise about 60 m above the plains along a band about 320 km long; loess up to about 60 m thick; Shaanxi, China, the only other location where loess layers are as deep and extensive.",
           "geography": "region"
         },
         {
           "id": "loess-hills-ia-src-cite-2",
-          "title": "Iowa Geological Survey — Loess Hills stratigraphy",
-          "publisher": "USGS",
-          "url": "https://www.usgs.gov/",
+          "title": "Wikipedia — Loess Hills",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Loess_Hills",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "Formation, landforms, prairie species, Hitchcock HawkWatch, public lands, Glenwood culture, Preparation.",
           "geography": "region"
         },
         {
           "id": "loess-hills-ia-src-cite-3",
-          "title": "Loess Hills National Scenic Byway",
+          "title": "Wikipedia — Missouri Valley, Iowa",
           "publisher": "OTHER",
-          "url": "https://www.visitloesshills.org/",
+          "url": "https://en.wikipedia.org/wiki/Missouri_Valley,_Iowa",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "Elevation 305 m (GNIS); 2020 population 2,678; railroad history.",
           "geography": "region"
         },
         {
-          "id": "loess-hills-ia-src-lived-1",
-          "title": "Iowa Geological Survey — Loess Hills",
-          "publisher": "Lived indicator source",
-          "url": "https://www.iowadnr.gov/",
+          "id": "loess-hills-ia-src-cite-4",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Iowa",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/IA300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "locator": "Missouri Valley area shaded 5b; patches of 6a in the hills near Council Bluffs.",
+          "geography": "region"
         },
         {
-          "id": "loess-hills-ia-src-lived-2",
-          "title": "Harrison County — community services",
-          "publisher": "Lived indicator source",
-          "url": "https://www.harrisoncountyia.org/",
+          "id": "loess-hills-ia-src-cite-5",
+          "title": "EPA — What Climate Change Means for Iowa (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ia.pdf",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "locator": "2011 Missouri River flood damage, 2012 drought at Missouri Valley, heat-day and heavy-rain trends.",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-6",
+          "title": "NWS Central Region — Historic flooding of 2019",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/crh/historic_flooding_2019",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-7",
+          "title": "USDA NRCS — Official series description, Ida",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/I/IDA.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-8",
+          "title": "USDA NRCS — Official series description, Monona",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MONONA.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-9",
+          "title": "Wikipedia — Loess Hills District AVA",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Loess_Hills_District_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-10",
+          "title": "Wikipedia — Preparation Canyon State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Preparation_Canyon_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-11",
+          "title": "Wikipedia — Charles B. Thompson",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Charles_B._Thompson",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-12",
+          "title": "Wikipedia — Sergeant Floyd Monument",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sergeant_Floyd_Monument",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-13",
+          "title": "Wikipedia — DeSoto National Wildlife Refuge",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/DeSoto_National_Wildlife_Refuge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-14",
+          "title": "National Park Service — Mondamin, Iowa (Lewis and Clark Trail)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/places/mondamin-iowa.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-15",
+          "title": "Wikipedia — Council Bluffs, Iowa",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Council_Bluffs,_Iowa",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-16",
+          "title": "Wikipedia — Tabor, Iowa",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tabor,_Iowa",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-17",
+          "title": "Wikipedia — Sioux City, Iowa",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sioux_City,_Iowa",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-18",
+          "title": "Wikipedia — Onawa, Iowa",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Onawa,_Iowa",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-19",
+          "title": "Wikipedia — Glenwood, Iowa",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Glenwood,_Iowa",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-20",
+          "title": "Wikipedia — Pisgah, Iowa",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pisgah,_Iowa",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-21",
+          "title": "Wikipedia — Hitchcock Nature Center",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hitchcock_Nature_Center",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-22",
+          "title": "Wikipedia — Driftless Area",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Driftless_Area",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-23",
+          "title": "Iowa DNR — 2025 Loess Hills burn week release (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.iowadnr.gov/news-release/2025-04-15/hands-learning-habitat-work-goal-annual-burn-week",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-24",
+          "title": "Iowa DNR — air quality advisory, 3 June 2025 (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.iowadnr.gov/news-release/2025-06-03/dnr-issues-air-quality-advisory-through-thursday",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-25",
+          "title": "Iowa DNR — Canadian smoke, 18 May 2023 (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.iowadnr.gov/news-release/2023-05-18/smoke-canadian-fires-expected-impact-iowa-today-and-tomorrow",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-26",
+          "title": "Iowa DOT Design Manual 200F-10 — landslide analysis (search result)",
+          "publisher": "OTHER",
+          "url": "https://iowadot.gov/design-manual/chapter-200-geotechnical-design/200f-10-landslide-analysis-and-mitigation",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-27",
+          "title": "Iowa DNR AQuIA — Boyer River near Missouri Valley (search result)",
+          "publisher": "OTHER",
+          "url": "https://programs.iowadnr.gov/aquia/Sites/10430001",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-28",
+          "title": "PlantMaps — Missouri Valley, Iowa (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/iowa/missouri-valley/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "loess-hills-ia-src-cite-29",
+          "title": "Wikimedia Commons — File:Loess hills.jpg",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Loess_hills.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -76372,7 +77549,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -76387,7 +77564,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -76406,7 +77583,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -76419,7 +77596,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -76435,7 +77612,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "loess-hills-ia-claim-risks",
@@ -76455,7 +77632,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "loess-hills-ia-claim-lived",
@@ -76465,13 +77642,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "loess-hills-ia-src-gnis-or-census",
-            "loess-hills-ia-src-lived-1",
-            "loess-hills-ia-src-lived-2"
+            "loess-hills-ia-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -76489,7 +77664,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -76499,13 +77674,11 @@
           ],
           "sourceIds": [
             "loess-hills-ia-src-gnis-or-census",
-            "loess-hills-ia-src-daymet-v4r1",
-            "loess-hills-ia-src-lived-1",
-            "loess-hills-ia-src-lived-2"
+            "loess-hills-ia-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76515,13 +77688,11 @@
           ],
           "sourceIds": [
             "loess-hills-ia-src-gnis-or-census",
-            "loess-hills-ia-src-daymet-v4r1",
-            "loess-hills-ia-src-lived-1",
-            "loess-hills-ia-src-lived-2"
+            "loess-hills-ia-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76531,13 +77702,11 @@
           ],
           "sourceIds": [
             "loess-hills-ia-src-gnis-or-census",
-            "loess-hills-ia-src-daymet-v4r1",
-            "loess-hills-ia-src-lived-1",
-            "loess-hills-ia-src-lived-2"
+            "loess-hills-ia-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76547,13 +77716,11 @@
           ],
           "sourceIds": [
             "loess-hills-ia-src-gnis-or-census",
-            "loess-hills-ia-src-daymet-v4r1",
-            "loess-hills-ia-src-lived-1",
-            "loess-hills-ia-src-lived-2"
+            "loess-hills-ia-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76563,13 +77730,11 @@
           ],
           "sourceIds": [
             "loess-hills-ia-src-gnis-or-census",
-            "loess-hills-ia-src-daymet-v4r1",
-            "loess-hills-ia-src-lived-1",
-            "loess-hills-ia-src-lived-2"
+            "loess-hills-ia-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76579,13 +77744,11 @@
           ],
           "sourceIds": [
             "loess-hills-ia-src-gnis-or-census",
-            "loess-hills-ia-src-daymet-v4r1",
-            "loess-hills-ia-src-lived-1",
-            "loess-hills-ia-src-lived-2"
+            "loess-hills-ia-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76595,13 +77758,11 @@
           ],
           "sourceIds": [
             "loess-hills-ia-src-gnis-or-census",
-            "loess-hills-ia-src-daymet-v4r1",
-            "loess-hills-ia-src-lived-1",
-            "loess-hills-ia-src-lived-2"
+            "loess-hills-ia-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76611,13 +77772,11 @@
           ],
           "sourceIds": [
             "loess-hills-ia-src-gnis-or-census",
-            "loess-hills-ia-src-daymet-v4r1",
-            "loess-hills-ia-src-lived-1",
-            "loess-hills-ia-src-lived-2"
+            "loess-hills-ia-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76627,13 +77786,11 @@
           ],
           "sourceIds": [
             "loess-hills-ia-src-gnis-or-census",
-            "loess-hills-ia-src-daymet-v4r1",
-            "loess-hills-ia-src-lived-1",
-            "loess-hills-ia-src-lived-2"
+            "loess-hills-ia-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76643,13 +77800,11 @@
           ],
           "sourceIds": [
             "loess-hills-ia-src-gnis-or-census",
-            "loess-hills-ia-src-daymet-v4r1",
-            "loess-hills-ia-src-lived-1",
-            "loess-hills-ia-src-lived-2"
+            "loess-hills-ia-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76659,13 +77814,11 @@
           ],
           "sourceIds": [
             "loess-hills-ia-src-gnis-or-census",
-            "loess-hills-ia-src-daymet-v4r1",
-            "loess-hills-ia-src-lived-1",
-            "loess-hills-ia-src-lived-2"
+            "loess-hills-ia-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76675,13 +77828,11 @@
           ],
           "sourceIds": [
             "loess-hills-ia-src-gnis-or-census",
-            "loess-hills-ia-src-daymet-v4r1",
-            "loess-hills-ia-src-lived-1",
-            "loess-hills-ia-src-lived-2"
+            "loess-hills-ia-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76691,44 +77842,51 @@
           ],
           "sourceIds": [
             "loess-hills-ia-src-gnis-or-census",
-            "loess-hills-ia-src-daymet-v4r1",
-            "loess-hills-ia-src-lived-1",
-            "loess-hills-ia-src-lived-2"
+            "loess-hills-ia-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
-          "id": "loess-hills-ia-claim-deep-loess-hills-global-rarity",
+          "id": "loess-hills-ia-claim-deep-loess-hills-dust-from-a-drying-river",
           "fieldPaths": [
-            "deepSections.loess-hills-global-rarity"
+            "deepSections.loess-hills-dust-from-a-drying-river"
           ],
           "sourceIds": [
             "loess-hills-ia-src-gnis-or-census",
-            "loess-hills-ia-src-daymet-v4r1",
-            "loess-hills-ia-src-lived-1",
-            "loess-hills-ia-src-lived-2"
+            "loess-hills-ia-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
-          "id": "loess-hills-ia-claim-deep-loess-hills-erosion-prairie",
+          "id": "loess-hills-ia-claim-deep-loess-hills-slopes-sun-cold-air",
           "fieldPaths": [
-            "deepSections.loess-hills-erosion-prairie"
+            "deepSections.loess-hills-slopes-sun-cold-air"
           ],
           "sourceIds": [
             "loess-hills-ia-src-gnis-or-census",
-            "loess-hills-ia-src-daymet-v4r1",
-            "loess-hills-ia-src-lived-1",
-            "loess-hills-ia-src-lived-2"
+            "loess-hills-ia-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "loess-hills-ia-claim-deep-loess-hills-floodplain-and-fire",
+          "fieldPaths": [
+            "deepSections.loess-hills-floodplain-and-fire"
+          ],
+          "sourceIds": [
+            "loess-hills-ia-src-gnis-or-census",
+            "loess-hills-ia-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
         }
       ],
       "unresolved": []
@@ -84386,8 +85544,8 @@
     },
     {
       "placeId": "medford-or",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-11",
+      "status": "needs-review",
       "sources": [
         {
           "id": "medford-or-src-daymet-v4r1",
@@ -84395,7 +85553,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=42.3265 lon=-122.8756 placeId=medford-or",
@@ -84408,7 +85566,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for medford-or",
@@ -84420,7 +85578,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Medford (Rogue Valley) · Oregon · 42.3265,-122.8756",
           "geography": "municipality"
         },
@@ -84430,7 +85588,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "SSURGO context near 42.3265,-122.8756",
           "geography": "point"
         },
@@ -84440,36 +85598,382 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Oregon National Risk Index context for medford-or",
           "geography": "county"
         },
         {
           "id": "medford-or-src-cite-0",
-          "title": "NOAA — Medford AP normals",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to Medford airport (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "Corrected to GHCN-Daily USW00024225 (Medford Intl AP, 5.4 km, 35 overlapping years).",
           "geography": "region"
         },
         {
           "id": "medford-or-src-cite-1",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Medford Intl AP (USW00024225)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024225.csv",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "July normal high about 33.1 °C; snowfall normals by month (about 8.6 cm a year).",
           "geography": "region"
         },
         {
-          "id": "medford-or-src-lived-0",
-          "title": "U.S. Census Bureau — QuickFacts search for Medford",
-          "publisher": "Lived indicator source",
-          "url": "https://www.census.gov/quickfacts/",
+          "id": "medford-or-src-cite-2",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Medford Intl AP (USW00024225)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024225.csv",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "locator": "About 61 days a year at 32.2 °C or more, 11 at 37.8 °C or more, 64 nights at or below freezing; median last spring freeze 8 April, first autumn freeze 29 October.",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Rogue Valley floor at Medford shaded 8b.",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-4",
+          "title": "EPA — What Climate Change Means for Oregon (EPA 430-F-16-039, August 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-5",
+          "title": "National Weather Service Medford — February 2019 climate summary",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/mfr/ClimateSummaries/Feb_2019_Climate_Summary.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-6",
+          "title": "National Park Service — Crater Lake weather and snowfall",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/crla/planyourvisit/weather.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-7",
+          "title": "National Park Service — Crater Lake directions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/crla/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-8",
+          "title": "Wikipedia — Medford, Oregon (history, climate, economy, transport)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Medford,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-9",
+          "title": "Wikipedia — 2020 Oregon wildfires (Almeda Drive Fire)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/2020_Oregon_wildfires",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-10",
+          "title": "Wikipedia — Table Rocks",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Table_Rocks",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-11",
+          "title": "Wikipedia — Takelma",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Takelma",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-12",
+          "title": "Wikipedia — Rogue River Wars",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Rogue_River_Wars",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-13",
+          "title": "Wikipedia — Harry & David",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Harry_%26_David",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-14",
+          "title": "Wikipedia — Camp White",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Camp_White",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-15",
+          "title": "USDA NRCS — Medford official soil series description (search result)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MEDFORD.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-16",
+          "title": "Wikipedia — Rogue Valley",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Rogue_Valley",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-17",
+          "title": "Wikipedia — Rogue Valley AVA",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Rogue_Valley_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-18",
+          "title": "Wikipedia — Bear Creek (Rogue River tributary)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bear_Creek_(Rogue_River_tributary)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-19",
+          "title": "Wikipedia — Central Point, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Central_Point,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-20",
+          "title": "Wikipedia — Jacksonville, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Jacksonville,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-21",
+          "title": "Wikipedia — Phoenix, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Phoenix,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-22",
+          "title": "Wikipedia — Talent, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Talent,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-23",
+          "title": "Wikipedia — Ashland, Oregon (coordinates, elevation)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ashland,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-24",
+          "title": "Wikipedia — Klamath Falls, Oregon (coordinates, elevation)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Klamath_Falls,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-25",
+          "title": "Wikipedia — Crater Lake (coordinates)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Crater_Lake",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-26",
+          "title": "Wikipedia — Roxy Ann Peak (coordinates)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Roxy_Ann_Peak",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-27",
+          "title": "Wikipedia — Oregon Shakespeare Festival",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Oregon_Shakespeare_Festival",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-28",
+          "title": "Wikipedia — DeAutremont Brothers",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/DeAutremont_Brothers",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-29",
+          "title": "USDA NRCS — Central Point official soil series description (search result)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CENTRAL_POINT.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-30",
+          "title": "Oregon DEQ — Wildfire Smoke Trends report, 2024 (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.oregon.gov/deq/wildfires/Documents/wf2024wfTrendsRep.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-31",
+          "title": "Jefferson Public Radio — Rogue Valley air peaks at hazardous level, 8 August 2018 (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.ijpr.org/environment-energy-and-transportation/2018-08-08/rogue-valley-air-peaks-at-hazardous-level-wednesday-night",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-32",
+          "title": "Jefferson Public Radio — Talent Irrigation District shuts off flows, 15 June 2021 (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.ijpr.org/environment-energy-and-transportation/2021-06-15/talent-irrigation-district-shuts-off-flows-for-at-least-two-weeks",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-33",
+          "title": "Ashland Daily Tidings — Jackson County declares drought disaster, 31 March 2021 (search result)",
+          "publisher": "OTHER",
+          "url": "https://ashlandtidings.com/environment/2021/03/31/jackson-county-declares-drought-disaster-2",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-34",
+          "title": "City of Ashland — Flood protection (search result)",
+          "publisher": "OTHER",
+          "url": "https://ashlandoregon.gov/191/Flood-Protection",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-35",
+          "title": "Jackson County — Bear Creek Greenway (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.jacksoncountyor.gov/departments/parks/greenway/bear_creek_greenway.php",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-36",
+          "title": "Jackson County — Landslide susceptibility map service (search result)",
+          "publisher": "OTHER",
+          "url": "https://jcportal.jacksoncountyor.gov/server/rest/services/Terrain/Landslide_Susceptibility/MapServer/2/iteminfo",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-37",
+          "title": "Oregon Encyclopedia — Pears and the pear industry (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.oregonencyclopedia.org/articles/pears_the_pear_industry/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-38",
+          "title": "Jefferson Public Radio — What hardiness zone changes mean, 3 June 2024 (search result: Medford moved from 8a to 8b)",
+          "publisher": "OTHER",
+          "url": "https://www.ijpr.org/show/the-jefferson-exchange/2024-06-03/tue-9-am-what-hardiness-zone-changes-mean-for-plants-and-their-growers",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-39",
+          "title": "NWS Medford — non-precipitation advisory text, 16 January 2025, via Iowa Environmental Mesonet (search result)",
+          "publisher": "NOAA",
+          "url": "https://mesonet3.agron.iastate.edu/api/1/nwstext/202501161949-KMFR-WWUS76-NPWMFR",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "medford-or-src-cite-40",
+          "title": "Wikimedia Commons — File:Medford Oregon.jpg (hero photo)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Medford_Oregon.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -84488,7 +85992,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -84503,7 +86007,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -84522,7 +86026,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -84535,7 +86039,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -84551,7 +86055,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "medford-or-claim-risks",
@@ -84571,7 +86075,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "medford-or-claim-lived",
@@ -84581,12 +86085,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "medford-or-src-gnis-or-census",
-            "medford-or-src-lived-0"
+            "medford-or-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -84604,7 +86107,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -84614,12 +86117,11 @@
           ],
           "sourceIds": [
             "medford-or-src-gnis-or-census",
-            "medford-or-src-daymet-v4r1",
-            "medford-or-src-lived-0"
+            "medford-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -84629,12 +86131,11 @@
           ],
           "sourceIds": [
             "medford-or-src-gnis-or-census",
-            "medford-or-src-daymet-v4r1",
-            "medford-or-src-lived-0"
+            "medford-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -84644,12 +86145,11 @@
           ],
           "sourceIds": [
             "medford-or-src-gnis-or-census",
-            "medford-or-src-daymet-v4r1",
-            "medford-or-src-lived-0"
+            "medford-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -84659,12 +86159,11 @@
           ],
           "sourceIds": [
             "medford-or-src-gnis-or-census",
-            "medford-or-src-daymet-v4r1",
-            "medford-or-src-lived-0"
+            "medford-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -84674,12 +86173,11 @@
           ],
           "sourceIds": [
             "medford-or-src-gnis-or-census",
-            "medford-or-src-daymet-v4r1",
-            "medford-or-src-lived-0"
+            "medford-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -84689,12 +86187,11 @@
           ],
           "sourceIds": [
             "medford-or-src-gnis-or-census",
-            "medford-or-src-daymet-v4r1",
-            "medford-or-src-lived-0"
+            "medford-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -84704,12 +86201,11 @@
           ],
           "sourceIds": [
             "medford-or-src-gnis-or-census",
-            "medford-or-src-daymet-v4r1",
-            "medford-or-src-lived-0"
+            "medford-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -84719,12 +86215,11 @@
           ],
           "sourceIds": [
             "medford-or-src-gnis-or-census",
-            "medford-or-src-daymet-v4r1",
-            "medford-or-src-lived-0"
+            "medford-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -84734,12 +86229,11 @@
           ],
           "sourceIds": [
             "medford-or-src-gnis-or-census",
-            "medford-or-src-daymet-v4r1",
-            "medford-or-src-lived-0"
+            "medford-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -84749,12 +86243,11 @@
           ],
           "sourceIds": [
             "medford-or-src-gnis-or-census",
-            "medford-or-src-daymet-v4r1",
-            "medford-or-src-lived-0"
+            "medford-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -84764,12 +86257,11 @@
           ],
           "sourceIds": [
             "medford-or-src-gnis-or-census",
-            "medford-or-src-daymet-v4r1",
-            "medford-or-src-lived-0"
+            "medford-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -84779,12 +86271,11 @@
           ],
           "sourceIds": [
             "medford-or-src-gnis-or-census",
-            "medford-or-src-daymet-v4r1",
-            "medford-or-src-lived-0"
+            "medford-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -84794,13 +86285,51 @@
           ],
           "sourceIds": [
             "medford-or-src-gnis-or-census",
-            "medford-or-src-daymet-v4r1",
-            "medford-or-src-lived-0"
+            "medford-or-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "medford-or-claim-deep-dry-floor-of-the-rogue",
+          "fieldPaths": [
+            "deepSections.dry-floor-of-the-rogue"
+          ],
+          "sourceIds": [
+            "medford-or-src-gnis-or-census",
+            "medford-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "medford-or-claim-deep-inversions-frost-and-fog",
+          "fieldPaths": [
+            "deepSections.inversions-frost-and-fog"
+          ],
+          "sourceIds": [
+            "medford-or-src-gnis-or-census",
+            "medford-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "medford-or-claim-deep-fire-and-smoke-season",
+          "fieldPaths": [
+            "deepSections.fire-and-smoke-season"
+          ],
+          "sourceIds": [
+            "medford-or-src-gnis-or-census",
+            "medford-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
         }
       ],
       "unresolved": []
@@ -144851,8 +146380,8 @@
     },
     {
       "placeId": "valentine-ne",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-11",
+      "status": "needs-review",
       "sources": [
         {
           "id": "valentine-ne-src-daymet-v4r1",
@@ -144860,7 +146389,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=42.8725 lon=-100.5503 placeId=valentine-ne",
@@ -144873,7 +146402,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for valentine-ne",
@@ -144885,7 +146414,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Valentine & the Nebraska Sandhills · Nebraska · 42.8725,-100.5503",
           "geography": "municipality"
         },
@@ -144895,7 +146424,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "SSURGO context near 42.8725,-100.5503",
           "geography": "point"
         },
@@ -144905,54 +146434,367 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "locator": "Nebraska National Risk Index context for valentine-ne",
           "geography": "county"
         },
         {
           "id": "valentine-ne-src-cite-0",
-          "title": "NOAA Valentine Lake 4SSW — 1991–2020 normals",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "Validation status: reviewed exception, awaiting a reviewed station mapping; confidence moderate.",
           "geography": "region"
         },
         {
           "id": "valentine-ne-src-cite-1",
-          "title": "USDA NRCS — Valentine Series soil type description",
-          "publisher": "USDA",
-          "url": "https://planthardiness.ars.usda.gov/",
+          "title": "NOAA NCEI — U.S. Monthly Climate Normals 1991–2020, Valentine Miller Field (USW00024032)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024032.csv",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
+          "locator": "Monthly snowfall normals sum to about 87 cm a year; used for the snowfall series.",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-2",
+          "title": "NOAA NCEI — U.S. Annual/Seasonal Climate Normals 1991–2020, Valentine Miller Field (USW00024032)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024032.csv",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "About 41 days at or above 32.2 °C, seven at or above 37.8 °C and about 18 nights at or below −17.8 °C a year; median last spring freeze 12 May, first autumn freeze 29 September.",
           "geography": "region"
         },
         {
           "id": "valentine-ne-src-cite-3",
-          "title": "Niobrara National Scenic River — NPS",
-          "publisher": "OTHER",
-          "url": "https://www.nps.gov/niob/",
+          "title": "USGS — New geochemical evidence for the origin of North America’s largest dune field, the Nebraska Sand Hills",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/new-geochemical-evidence-origin-north-americas-largest-dune-field-nebraska-sand-hills",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-11",
           "geography": "region"
         },
         {
-          "id": "valentine-ne-src-lived-0",
-          "title": "City of Valentine — municipal services",
-          "publisher": "Lived indicator source",
-          "url": "https://www.valentine-ne.com/",
+          "id": "valentine-ne-src-cite-4",
+          "title": "NPS — Niobrara National Scenic River: Natural Features & Ecosystems",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/niob/learn/nature/naturalfeaturesandecosystems.htm",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "locator": "Valley about 60–90 m deep and 0.8–3.2 km wide east of Valentine; six ecosystem types converge.",
+          "geography": "region"
         },
         {
-          "id": "valentine-ne-src-lived-1",
-          "title": "Cherry County Hospital — regional healthcare",
-          "publisher": "Lived indicator source",
-          "url": "https://www.cherrycountyhospital.com/",
+          "id": "valentine-ne-src-cite-5",
+          "title": "NPS — Geodiversity Atlas: Niobrara National Scenic River",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-niobrara-national-scenic-river-nebraska.htm",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-6",
+          "title": "NPS — National Park Getaway: Niobrara National Scenic River",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/articles/getaway-niob.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-7",
+          "title": "NPS — Niobrara National Scenic River: History & Culture",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/niob/learn/historyculture/index.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-8",
+          "title": "NPS — Buffalo Soldiers of Fort Niobrara",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/articles/000/buffalo-soldiers-of-fort-niobrara.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-9",
+          "title": "EPA — What Climate Change Means for Nebraska (August 2016, EPA 430-F-16-029)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ne.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-10",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Nebraska",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/NE300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Valentine shaded zone 5a.",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-11",
+          "title": "NWS North Platte — Mid-December 2022 Blizzard",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/lbf/December2022Blizzard",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-12",
+          "title": "NWS North Platte — February 2021 Arctic blast",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/lbf/ArcticBlast2021",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Valentine Airport about −36 °C on the morning of 15 February 2021.",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-13",
+          "title": "Wikipedia — Sandhills (Nebraska)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sandhills_(Nebraska)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-14",
+          "title": "Wikipedia — Valentine, Nebraska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Valentine,_Nebraska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-15",
+          "title": "Wikipedia — Smith Falls State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Smith_Falls_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-16",
+          "title": "Wikipedia — Fort Niobrara",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fort_Niobrara",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-17",
+          "title": "Wikipedia — Brownsville affair",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Brownsville_affair",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-18",
+          "title": "Wikipedia — Cherry County, Nebraska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cherry_County,_Nebraska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-19",
+          "title": "Wikipedia — Fort Niobrara National Wildlife Refuge",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fort_Niobrara_National_Wildlife_Refuge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-20",
+          "title": "US Fish and Wildlife Service — Valentine National Wildlife Refuge",
+          "publisher": "OTHER",
+          "url": "https://www.fws.gov/refuge/valentine",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "About 28,900 ha of Sandhills prairie and wetlands; established in 1935.",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-21",
+          "title": "Wikipedia — Morrill Fire (March 2026)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Morrill_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "About 260,000 ha in five counties; largest wildfire in Nebraska history.",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-22",
+          "title": "Nebraska State Climate Office — Wildfires set state record for acres burned (March 2026)",
+          "publisher": "ACADEMIC",
+          "url": "https://nsco.unl.edu/news/wildfires-set-state-record-acres-burned",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "locator": "Read via search result.",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-23",
+          "title": "Insurance Journal — North-Central Nebraska Wildfires 100 Percent Contained (August 2012)",
+          "publisher": "OTHER",
+          "url": "https://www.insurancejournal.com/news/midwest/2012/08/01/257898.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Fairfield Creek fire; read via search result.",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-24",
+          "title": "InciWeb — Bovee Fire update, 7 October 2022",
+          "publisher": "OTHER",
+          "url": "https://inciweb.wildfire.gov/incident-publication/nenbf-bovee/bovee-fire-update-1072022",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read via search result.",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-25",
+          "title": "USDA NRCS — Official Series Description: Valentine",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/V/Valentine.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "Read via search result; page not reachable from the checker.",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-26",
+          "title": "Nebraska Extension (Lancaster County) — Selecting Fruit Trees for Eastern Nebraska",
+          "publisher": "ACADEMIC",
+          "url": "https://lancaster.unl.edu/selecting-fruit-trees-eastern-nebraska/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "locator": "Read via search result.",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-27",
+          "title": "Nebraska Extension — NebGuide G2354, Fruit Tree Cultivars for Nebraska",
+          "publisher": "ACADEMIC",
+          "url": "https://extensionpubs.unl.edu/publication/g2354/fruit-tree-cultivars-for-nebraska",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "locator": "Read via search result.",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-28",
+          "title": "Nebraska Extension (Lancaster County) — Bush Cherries",
+          "publisher": "ACADEMIC",
+          "url": "https://lancaster.unl.edu/bush-cherries",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-11",
+          "locator": "Read via search result.",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-29",
+          "title": "Wikipedia — Merritt Reservoir",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Merritt_Reservoir",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-30",
+          "title": "Wikipedia — Cowboy Trail",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cowboy_Trail",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-31",
+          "title": "Wikipedia — Samuel R. McKelvie National Forest",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Samuel_R._McKelvie_National_Forest",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-32",
+          "title": "Wikipedia — Crookston, Nebraska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Crookston,_Nebraska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-33",
+          "title": "Wikipedia — Kilgore, Nebraska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kilgore,_Nebraska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-34",
+          "title": "Wikipedia — Wood Lake, Nebraska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wood_Lake,_Nebraska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-35",
+          "title": "Wikipedia — Cody, Nebraska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cody,_Nebraska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-36",
+          "title": "Wikipedia — Ainsworth, Nebraska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ainsworth,_Nebraska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "geography": "region"
+        },
+        {
+          "id": "valentine-ne-src-cite-37",
+          "title": "Wikimedia Commons — Fort Niobrara National Wildlife Refuge (51535322291).jpg",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Fort_Niobrara_National_Wildlife_Refuge_(51535322291).jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-11",
+          "locator": "US Fish and Wildlife Service photo, public domain.",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -144971,7 +146813,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -144986,7 +146828,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -145005,7 +146847,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -145018,7 +146860,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -145034,7 +146876,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "valentine-ne-claim-risks",
@@ -145054,7 +146896,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
           "id": "valentine-ne-claim-lived",
@@ -145064,13 +146906,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "valentine-ne-src-gnis-or-census",
-            "valentine-ne-src-lived-0",
-            "valentine-ne-src-lived-1"
+            "valentine-ne-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -145088,7 +146928,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -145098,13 +146938,11 @@
           ],
           "sourceIds": [
             "valentine-ne-src-gnis-or-census",
-            "valentine-ne-src-daymet-v4r1",
-            "valentine-ne-src-lived-0",
-            "valentine-ne-src-lived-1"
+            "valentine-ne-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -145114,13 +146952,11 @@
           ],
           "sourceIds": [
             "valentine-ne-src-gnis-or-census",
-            "valentine-ne-src-daymet-v4r1",
-            "valentine-ne-src-lived-0",
-            "valentine-ne-src-lived-1"
+            "valentine-ne-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -145130,13 +146966,11 @@
           ],
           "sourceIds": [
             "valentine-ne-src-gnis-or-census",
-            "valentine-ne-src-daymet-v4r1",
-            "valentine-ne-src-lived-0",
-            "valentine-ne-src-lived-1"
+            "valentine-ne-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -145146,13 +146980,11 @@
           ],
           "sourceIds": [
             "valentine-ne-src-gnis-or-census",
-            "valentine-ne-src-daymet-v4r1",
-            "valentine-ne-src-lived-0",
-            "valentine-ne-src-lived-1"
+            "valentine-ne-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -145162,13 +146994,11 @@
           ],
           "sourceIds": [
             "valentine-ne-src-gnis-or-census",
-            "valentine-ne-src-daymet-v4r1",
-            "valentine-ne-src-lived-0",
-            "valentine-ne-src-lived-1"
+            "valentine-ne-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -145178,13 +147008,11 @@
           ],
           "sourceIds": [
             "valentine-ne-src-gnis-or-census",
-            "valentine-ne-src-daymet-v4r1",
-            "valentine-ne-src-lived-0",
-            "valentine-ne-src-lived-1"
+            "valentine-ne-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -145194,13 +147022,11 @@
           ],
           "sourceIds": [
             "valentine-ne-src-gnis-or-census",
-            "valentine-ne-src-daymet-v4r1",
-            "valentine-ne-src-lived-0",
-            "valentine-ne-src-lived-1"
+            "valentine-ne-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -145210,13 +147036,11 @@
           ],
           "sourceIds": [
             "valentine-ne-src-gnis-or-census",
-            "valentine-ne-src-daymet-v4r1",
-            "valentine-ne-src-lived-0",
-            "valentine-ne-src-lived-1"
+            "valentine-ne-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -145226,13 +147050,11 @@
           ],
           "sourceIds": [
             "valentine-ne-src-gnis-or-census",
-            "valentine-ne-src-daymet-v4r1",
-            "valentine-ne-src-lived-0",
-            "valentine-ne-src-lived-1"
+            "valentine-ne-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -145242,13 +147064,11 @@
           ],
           "sourceIds": [
             "valentine-ne-src-gnis-or-census",
-            "valentine-ne-src-daymet-v4r1",
-            "valentine-ne-src-lived-0",
-            "valentine-ne-src-lived-1"
+            "valentine-ne-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -145258,13 +147078,11 @@
           ],
           "sourceIds": [
             "valentine-ne-src-gnis-or-census",
-            "valentine-ne-src-daymet-v4r1",
-            "valentine-ne-src-lived-0",
-            "valentine-ne-src-lived-1"
+            "valentine-ne-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -145274,13 +147092,11 @@
           ],
           "sourceIds": [
             "valentine-ne-src-gnis-or-census",
-            "valentine-ne-src-daymet-v4r1",
-            "valentine-ne-src-lived-0",
-            "valentine-ne-src-lived-1"
+            "valentine-ne-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -145290,44 +147106,64 @@
           ],
           "sourceIds": [
             "valentine-ne-src-gnis-or-census",
-            "valentine-ne-src-daymet-v4r1",
-            "valentine-ne-src-lived-0",
-            "valentine-ne-src-lived-1"
+            "valentine-ne-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-11",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
-          "id": "valentine-ne-claim-deep-valentine-dune-grass-water",
+          "id": "valentine-ne-claim-deep-valentine-grass-held-dunes",
           "fieldPaths": [
-            "deepSections.valentine-dune-grass-water"
+            "deepSections.valentine-grass-held-dunes"
           ],
           "sourceIds": [
             "valentine-ne-src-gnis-or-census",
-            "valentine-ne-src-daymet-v4r1",
-            "valentine-ne-src-lived-0",
-            "valentine-ne-src-lived-1"
+            "valentine-ne-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
         },
         {
-          "id": "valentine-ne-claim-deep-valentine-niobrara-crossroads",
+          "id": "valentine-ne-claim-deep-valentine-water-under-sand",
           "fieldPaths": [
-            "deepSections.valentine-niobrara-crossroads"
+            "deepSections.valentine-water-under-sand"
           ],
           "sourceIds": [
             "valentine-ne-src-gnis-or-census",
-            "valentine-ne-src-daymet-v4r1",
-            "valentine-ne-src-lived-0",
-            "valentine-ne-src-lived-1"
+            "valentine-ne-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "valentine-ne-claim-deep-valentine-cool-canyons",
+          "fieldPaths": [
+            "deepSections.valentine-cool-canyons"
+          ],
+          "sourceIds": [
+            "valentine-ne-src-gnis-or-census",
+            "valentine-ne-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "id": "valentine-ne-claim-deep-valentine-station-record",
+          "fieldPaths": [
+            "deepSections.valentine-station-record"
+          ],
+          "sourceIds": [
+            "valentine-ne-src-gnis-or-census",
+            "valentine-ne-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-11"
         }
       ],
       "unresolved": []

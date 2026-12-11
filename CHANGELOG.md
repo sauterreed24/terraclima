@@ -4,6 +4,10 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### The older places, upgraded: twelfth six (Valentine, Loess Hills, Flint Hills, Eureka Springs, Brookings, Medford)
+
+- **Six more places brought to full depth:** Valentine and the Nebraska Sandhills, the Loess Hills, the Flint Hills, Eureka Springs, Brookings and Medford. Every statement was checked against a source by a separate checker (127 corrected, 16 removed), and a third check of 36 random statements found none wrong; three that could not be confirmed or overstated were reworded. The two regions now say which town their climate figures describe, Valentine’s fire risk reflects Nebraska’s record 2026 Morrill Fire, and Valentine’s and the Flint Hills’ snowfall charts come from their stations’ official averages.
+
 ### The older places, upgraded: eleventh six (Stanley, Mount Washington, Yuma, South Padre Island, Ely, Cannon Beach)
 
 - **Six more places brought to full depth:** Stanley (Idaho), the Mount Washington summit, Yuma, South Padre Island, Ely and Cannon Beach. Every statement was checked against a source by a separate checker (136 corrected, 19 removed), and a third check of 36 random statements found one wrong (where Ely’s 2011 Pagami Creek fire started), now fixed. Stanley’s reputation for cold is now stated exactly as the study behind it puts it, Mount Washington is described as the weather observatory it is, and Yuma’s and Cannon Beach’s elevations are the published 78 m and 14 m.

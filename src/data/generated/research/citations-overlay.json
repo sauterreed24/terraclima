@@ -4135,14 +4135,189 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Brookings area COOP / Chetco effect case studies",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Brookings station (generated climate record)",
+        "kind": "daymet",
+        "note": "Basis of all monthly, seasonal and annual figures for the place.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
+        "label": "NOAA NCEI — 1991–2020 monthly normals, Brookings (USC00351058)",
+        "kind": "noaa",
+        "note": "January mean high about 12.1 °C, mean low about 6.4 °C; annual precipitation about 1,971 mm.",
+        "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00351058.csv"
+      },
+      {
+        "label": "NOAA NCEI — 1991–2020 annual and seasonal normals, Brookings (USC00351058)",
+        "kind": "noaa",
+        "note": "About 5.2 nights a year at or below 0 °C; about 1 day a year at or above 32 °C; median last spring freeze 31 January; computed from 12–15 years of record.",
+        "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00351058.csv"
+      },
+      {
+        "label": "NWS Western Region Technical Attachment 92-36, “The Brookings Effect” (Buehner, 1992)",
+        "kind": "noaa",
+        "note": "Mechanism, composite pattern, forecast method and the Oregon monthly records Brookings held as of 1992.",
+        "url": "https://www.weather.gov/media/wrh/online_publications/TAs/ta9236.pdf"
+      },
+      {
+        "label": "USDA Forest Service and BLM — 2017 Pacific Northwest Fire Narrative (Chetco Bar Fire appendix)",
+        "kind": "other",
+        "note": "Day-by-day account of the Chetco Bar Fire, its “Chetco Effect” wind events and the 24 August 2017 evacuation notice for Brookings.",
+        "url": "https://www.fs.usda.gov/media/28224"
+      },
+      {
+        "label": "Wikipedia — Brookings, Oregon",
+        "kind": "other",
+        "note": "Founding, Maybeck plat, 2011 tsunami, record high and 1991–2020 climate table.",
+        "url": "https://en.wikipedia.org/wiki/Brookings,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Chetco River",
+        "kind": "other",
+        "note": "Basin geography, 1964 peak flow, settlement history and redwood grove.",
+        "url": "https://en.wikipedia.org/wiki/Chetco_River"
+      },
+      {
+        "label": "Wikipedia — Chetco Bar Fire",
+        "kind": "other",
+        "note": "Final area about 773 km², cited to InciWeb and the Forest Service.",
+        "url": "https://en.wikipedia.org/wiki/Chetco_Bar_Fire"
+      },
+      {
+        "label": "Wikipedia — Chetco people",
+        "kind": "other",
+        "note": "Villages, language and removal to the Siletz Reservation.",
+        "url": "https://en.wikipedia.org/wiki/Chetco_people"
+      },
+      {
+        "label": "Wikipedia — Nobuo Fujita",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Nobuo_Fujita"
+      },
+      {
+        "label": "Wikipedia — Lookout Air Raids",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lookout_Air_Raids"
+      },
+      {
+        "label": "Wikipedia — Crescent City, California (1991–2020 normals, Del Norte County Airport)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Crescent_City,_California"
+      },
+      {
+        "label": "Wikipedia — Cascadia subduction zone",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cascadia_subduction_zone"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Oregon (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon",
+        "kind": "usda",
+        "note": "A zone 10a pocket is marked on the coast just north of the California line, at Brookings and Harbor; the rest of the Curry coast is 9b.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png"
+      },
+      {
+        "label": "Wikipedia — Harbor, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Harbor,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Smith River, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Smith_River,_California"
+      },
+      {
+        "label": "Wikipedia — Pistol River, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pistol_River,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Gold Beach, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Gold_Beach,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Harris Beach State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Harris_Beach_State_Park"
+      },
+      {
+        "label": "Wikipedia — Samuel H. Boardman State Scenic Corridor",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Samuel_H._Boardman_State_Scenic_Corridor"
+      },
+      {
+        "label": "Wikipedia — Alfred A. Loeb State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Alfred_A._Loeb_State_Park"
+      },
+      {
+        "label": "Wikipedia — Biscuit Fire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Biscuit_Fire"
+      },
+      {
+        "label": "Wikipedia — Curry County, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Curry_County,_Oregon"
+      },
+      {
+        "label": "Wikimedia Commons — Sea Stacks at Harris Beach State Park near Brookings, Oregon (CC BY 2.0, Rick Obst)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Sea_Stacks_at_Harris_Beach_State_Park_near_Brookings,_Oregon.jpg"
+      },
+      {
+        "label": "AGU Landslide Blog — US 101 landslide north of Brookings (1 March 2019)",
+        "kind": "other",
+        "url": "https://blogs.agu.org/landslideblog/2019/03/01/us101/"
+      },
+      {
+        "label": "National Park Service NPGallery — Wheeler Ridge Japanese Bombing Site, National Register nomination",
+        "kind": "other",
+        "url": "https://npgallery.nps.gov/AssetDetail/d71b67a5-1a37-4e55-b928-aa5162bcd3c9"
+      },
+      {
+        "label": "America magazine — the Easter lily and the farmers who grow it (2018)",
+        "kind": "other",
+        "url": "https://www.americamagazine.org/faith/2018/03/09/remarkable-life-easter-lily-and-farmers-who-make-it-happen"
+      },
+      {
+        "label": "OSU Extension — Growing vegetables in the Pacific Northwest coastal region (EM 9695)",
+        "kind": "other",
+        "url": "https://extension.oregonstate.edu/catalog/em-9695-growing-vegetables-pacific-northwest-coastal-region"
+      },
+      {
+        "label": "OSU Extension — The best vegetables to grow in Oregon’s coastal climate (EM 9499)",
+        "kind": "other",
+        "url": "https://extension.oregonstate.edu/gardening/vegetables/best-vegetables-grow-oregons-coastal-climate"
+      },
+      {
+        "label": "OSU Extension — How to manage apple scab during Oregon’s wet spring months",
+        "kind": "other",
+        "url": "https://extension.oregonstate.edu/news/how-manage-apple-scab-during-oregons-wet-spring-months"
+      },
+      {
+        "label": "USDA NRCS Official Soil Series — Ferrelo",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//F/FERRELO.html"
+      },
+      {
+        "label": "USDA NRCS Official Soil Series — Blacklock",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BLACKLOCK.html"
+      },
+      {
+        "label": "AAA — Azalea Park, Brookings",
+        "kind": "other",
+        "url": "https://www.aaa.com/travelinfo/or/brookings/attractions/azalea-park-501015.html"
+      },
+      {
+        "label": "Plantmaps — Oregon plant hardiness zones (2023 and 2012 by city)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/us/f/hz/state/oregon/plant-hardiness-zones"
       }
     ],
     "brown-county-in": [
@@ -9069,34 +9244,197 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Eureka Springs 3WNW station",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Eureka Springs 3 WNW station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "Arkansas Geological Survey — Springfield Plateau karst",
+        "label": "Wikipedia — Eureka Springs, Arkansas (history, geography, 2020 census)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Eureka_Springs,_Arkansas"
+      },
+      {
+        "label": "USGS — Hydrogeology and hydrologic conditions of the Ozark Plateaus aquifer system (SIR 2016-5137), abstract",
         "kind": "usgs",
-        "url": "https://www.usgs.gov/"
+        "url": "https://www.usgs.gov/publications/hydrogeology-and-hydrologic-conditions-ozark-plateaus-aquifer-system"
       },
       {
-        "label": "USDA NRCS — Clarksville Series",
+        "label": "USGS — Geologic mapping studies at Buffalo National River, northern Arkansas",
+        "kind": "usgs",
+        "note": "Springs and caves concentrated in the Mississippian Boone Formation, about 120 m thick.",
+        "url": "https://www.usgs.gov/centers/gecsc/science/geologic-mapping-studies-buffalo-national-river-northern-arkansas"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Arkansas",
         "kind": "usda",
-        "url": "https://planthardiness.ars.usda.gov/"
+        "note": "Western Carroll County shaded zone 7a, with patches of 7b to the east.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/AR300_HS.png"
       },
       {
-        "label": "Buffalo National River — NPS",
-        "kind": "other",
-        "url": "https://www.nps.gov/buff/"
+        "label": "US EPA — What Climate Change Means for Arkansas (EPA 430-F-16-006, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ar.pdf"
       },
       {
-        "label": "City of Eureka Springs — municipal services",
-        "kind": "other",
-        "url": "https://www.cityofeurekasprings.org/"
+        "label": "NWS Little Rock — heavy rain and flooding, 29–30 April 2017",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/lzk/rain0417byr.htm"
       },
       {
-        "label": "Mercy Hospital Northwest Arkansas — regional healthcare",
+        "label": "NWS Tulsa — Storm Data, January 2009 (ice storm)",
+        "kind": "noaa",
+        "note": "Ice accumulations of about 25–50 mm; nearly 100% of Carroll County customers without power.",
+        "url": "https://www.weather.gov/media/tsa/stormdata/tsajan09.pdf"
+      },
+      {
+        "label": "NPS — Buffalo National River",
         "kind": "other",
-        "url": "https://www.mercy.net/"
+        "url": "https://www.nps.gov/buff/index.htm"
+      },
+      {
+        "label": "Wikipedia — Berryville, Arkansas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Berryville,_Arkansas"
+      },
+      {
+        "label": "Wikipedia — Holiday Island, Arkansas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Holiday_Island,_Arkansas"
+      },
+      {
+        "label": "Wikipedia — Beaver, Arkansas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Beaver,_Arkansas"
+      },
+      {
+        "label": "Wikipedia — Green Forest, Arkansas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Green_Forest,_Arkansas"
+      },
+      {
+        "label": "Wikipedia — Harrison, Arkansas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Harrison,_Arkansas"
+      },
+      {
+        "label": "Wikipedia — Mount Magazine",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Magazine"
+      },
+      {
+        "label": "Wikipedia — Thorncrown Chapel",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Thorncrown_Chapel"
+      },
+      {
+        "label": "Wikipedia — Crescent Hotel (Eureka Springs, Arkansas)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Crescent_Hotel_(Eureka_Springs,_Arkansas)"
+      },
+      {
+        "label": "Wikipedia — Eureka Springs and North Arkansas Railway",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Eureka_Springs_and_North_Arkansas_Railway"
+      },
+      {
+        "label": "Wikipedia — Beaver Lake (Arkansas)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Beaver_Lake_(Arkansas)"
+      },
+      {
+        "label": "Wikipedia — Pea Ridge National Military Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pea_Ridge_National_Military_Park"
+      },
+      {
+        "label": "Wikipedia — Christ of the Ozarks",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Christ_of_the_Ozarks"
+      },
+      {
+        "label": "Wikipedia — Norman G. Baker",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Norman_G._Baker"
+      },
+      {
+        "label": "Wikipedia — Carrie Nation",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Carrie_Nation"
+      },
+      {
+        "label": "NPS — Buffalo National River, directions",
+        "kind": "other",
+        "url": "https://www.nps.gov/buff/planyourvisit/directions.htm"
+      },
+      {
+        "label": "HMdb — Eureka Springs karst geology marker (Calif Spring)",
+        "kind": "other",
+        "url": "https://www.hmdb.org/m.asp?m=90703"
+      },
+      {
+        "label": "Plantmaps — Eureka Springs, Arkansas climate data (2023 zone 7a)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/f/us/arkansas/eureka-springs/climate-data"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description: Clarksville",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CLARKSVILLE.html"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description: Nixa",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NIXA.html"
+      },
+      {
+        "label": "University of Arkansas Extension — Tree Fruits (Master Gardener)",
+        "kind": "academic",
+        "url": "https://www.uaex.uada.edu/yard-garden/master-gardeners/Tree%20Fruits.pdf"
+      },
+      {
+        "label": "University of Arkansas Extension — Berries",
+        "kind": "academic",
+        "url": "https://uaex.uada.edu/yard-garden/fruits-nuts/berries.aspx"
+      },
+      {
+        "label": "Arkadelphian — Conditions poor for burning (27 February 2024 burn-ban list)",
+        "kind": "other",
+        "url": "https://arkadelphian.com/2024/02/27/conditions-poor-for-burning/"
+      },
+      {
+        "label": "Arkansas DEQ — 2022–2023 PM2.5 wildfire exceptional events demonstration",
+        "kind": "other",
+        "url": "https://www.adeq.state.ar.us/air/planning/sip/pdfs/final-2022-23-ee-pm25-arkansas-apr2025.pdf"
+      },
+      {
+        "label": "Northwest Arkansas Democrat-Gazette, 3 May 2017 (via PressReader)",
+        "kind": "other",
+        "url": "https://www.pressreader.com/usa/northwest-arkansas-democrat-gazette/20170503/281479276317810"
+      },
+      {
+        "label": "Arkansas Democrat-Gazette — Tunnel collapse opens large hole in lot (7 June 2018)",
+        "kind": "other",
+        "url": "https://www.arkansasonline.com/news/2018/jun/07/tunnel-collapse-opens-large-hole-lot-along-popular/"
+      },
+      {
+        "label": "KUAF — Century-old underground aqueduct collapses in Eureka Springs (13 June 2018)",
+        "kind": "other",
+        "url": "https://www.kuaf.com/ozarks-at-large-stories/2018-06-13/century-old-underground-aqueduct-collapses-in-eureka-springs"
+      },
+      {
+        "label": "Becker’s Hospital Review — Arkansas hospital transitioning to rural emergency status",
+        "kind": "other",
+        "url": "https://beckershospitalreview.com/finance/arkansas-hospital-transitioning-to-rural-emergency-status.html"
+      },
+      {
+        "label": "KY3 — Eureka Springs hospital transitions to rural emergency (October 2023)",
+        "kind": "other",
+        "url": "https://www.ky3.com/2023/10/24/eureka-springs-ark-hospital-transitions-rural-emergency-survive/"
+      },
+      {
+        "label": "Wikimedia Commons — Aerial shot of downtown Eureka Springs, Arkansas (hero photo)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Aerial_shot_of_downtown_Eureka_Springs,_Arkansas.jpg"
       }
     ],
     "fairbanks-ak": [
@@ -9670,29 +10008,228 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Cottonwood Falls & Manhattan normals",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Cottonwood Falls, KS (USC00141858), monthly",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Station at an elevation of 375.5 m.",
+        "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00141858.csv"
       },
       {
-        "label": "Tallgrass Prairie National Preserve — NPS",
-        "kind": "other",
-        "url": "https://www.nps.gov/tapr/"
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Cottonwood Falls, KS (USC00141858), annual and seasonal",
+        "kind": "noaa",
+        "note": "Median last spring freeze 19 April, first autumn freeze 18 October; about 6.8 days a year at or above 37.8 °C; about 965 mm of precipitation a year.",
+        "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00141858.csv"
       },
       {
-        "label": "USDA NRCS — Florence Series",
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Kansas",
         "kind": "usda",
-        "url": "https://planthardiness.ars.usda.gov/"
+        "note": "Chase County shaded zone 6b (−20.6 to −17.8 °C); checked by sampling the map’s colours against the legend.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/KS300_HS.png"
       },
       {
-        "label": "Chase County — community profile",
-        "kind": "other",
-        "url": "https://www.chasecountyks.com/"
+        "label": "US EPA — What Climate Change Means for Kansas (EPA 430-F-16-018, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ks.pdf"
       },
       {
-        "label": "Konza Prairie Biological Station LTER",
+        "label": "US EPA Region 7 — Fire, Air Quality, and a Strong Economy in the Flint Hills (23 February 2026)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/ks/desk-regional-administrator-fire-air-quality-and-strong-economy-flint-hills"
+      },
+      {
+        "label": "NPS — Tallgrass Prairie National Preserve, Weather",
         "kind": "other",
-        "url": "https://konza.k-state.edu/"
+        "url": "https://www.nps.gov/tapr/planyourvisit/weather.htm"
+      },
+      {
+        "label": "NPS — Tallgrass Prairie National Preserve, A Complex Prairie Ecosystem",
+        "kind": "other",
+        "url": "https://www.nps.gov/tapr/learn/nature/a-complex-prairie-ecosystem.htm"
+      },
+      {
+        "label": "NPS — Tallgrass Prairie National Preserve, Directions",
+        "kind": "other",
+        "url": "https://www.nps.gov/tapr/planyourvisit/directions.htm"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Florence series",
+        "kind": "usda",
+        "note": "Read through search results; the page host was not reachable for this check.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FLORENCE.html"
+      },
+      {
+        "label": "K-State Research and Extension — Horticulture: fruit trees and frost (2023)",
+        "kind": "academic",
+        "note": "Read through search results.",
+        "url": "https://www.ksre.k-state.edu/news/stories/2023/01/horticulture-fruit-trees-and-frost.html"
+      },
+      {
+        "label": "Kansas Historical Society — Symphony in the Flint Hills, Inc. records, 2004–2025",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.kansashistory.gov/p/symphony-in-the-flint-hills-inc-records-2004-2025/21165"
+      },
+      {
+        "label": "Wikipedia — Flint Hills",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Flint_Hills"
+      },
+      {
+        "label": "Wikipedia — Cottonwood Falls, Kansas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cottonwood_Falls,_Kansas"
+      },
+      {
+        "label": "Wikipedia — Chase County, Kansas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Chase_County,_Kansas"
+      },
+      {
+        "label": "Wikipedia — Tallgrass Prairie National Preserve",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tallgrass_Prairie_National_Preserve"
+      },
+      {
+        "label": "Wikipedia — Kaw people",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Kaw_people"
+      },
+      {
+        "label": "Wikipedia — Council Grove, Kansas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Council_Grove,_Kansas"
+      },
+      {
+        "label": "Wikipedia — Strong City, Kansas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Strong_City,_Kansas"
+      },
+      {
+        "label": "Wikipedia — Konza Prairie Biological Station",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Konza_Prairie_Biological_Station"
+      },
+      {
+        "label": "Wikipedia — K-177 and the Flint Hills Scenic Byway",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Flint_Hills_Scenic_Byway"
+      },
+      {
+        "label": "Wikipedia — Great Flood of 1951",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Great_Flood_of_1951"
+      },
+      {
+        "label": "Wikipedia — 1931 Transcontinental & Western Air Fokker F-10 crash",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/1931_Transcontinental_%26_Western_Air_Fokker_F-10_crash"
+      },
+      {
+        "label": "Wikimedia Commons — Flint Hills - 51424666164.jpg (CC BY 2.0, Larry Mills)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Flint_Hills_-_51424666164.jpg"
+      },
+      {
+        "label": "Wikipedia — Matfield Green, Kansas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Matfield_Green,_Kansas"
+      },
+      {
+        "label": "Wikipedia — Cassoday, Kansas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cassoday,_Kansas"
+      },
+      {
+        "label": "Wikipedia — Emporia, Kansas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Emporia,_Kansas"
+      },
+      {
+        "label": "Wikipedia — Manhattan, Kansas",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Manhattan,_Kansas"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Matfield series",
+        "kind": "usda",
+        "note": "Read through search results.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MATFIELD.html"
+      },
+      {
+        "label": "Lawrence Journal-World — Garden Variety: K-State recommended fruit cultivars (2020)",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www2.ljworld.com/living/home-garden/2020/feb/22/garden-variety-what-to-keep-in-mind-when-planting-fruit-trees"
+      },
+      {
+        "label": "US patent PP12357 — Peach tree named ‘Intrepid’",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://patents.google.com/patent/USPP12357"
+      },
+      {
+        "label": "Hutchinson Post — Marion and Chase County grass fire (11 March 2021)",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://hutchpost.com/posts/a4494ea8-8353-4e1b-8fdc-a8100300ab48"
+      },
+      {
+        "label": "Associated Press via Washington Times — Grass fire burns through 7,000 acres, 2 homes in Kansas (11 March 2021)",
+        "kind": "other",
+        "note": "Read through search results; about 2,800 ha.",
+        "url": "https://m.washingtontimes.com/news/2021/mar/11/grass-fire-burns-through-7000-acres-2-homes-in-kan/"
+      },
+      {
+        "label": "KDHE — Flint Hills Smoke Management Plan",
+        "kind": "other",
+        "note": "Read through search results; voluntary plan with a modeling tool.",
+        "url": "https://www.kdhe.ks.gov/DocumentCenter/View/2792/Flint-Hills-Smoke-Management-Plan-PDF"
+      },
+      {
+        "label": "KSHB — KDHE issues air quality advisory due to smoke from prescribed burns in Flint Hills region",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.kshb.com/news/local-news/kdhe-issues-air-quality-advisory-due-to-smoke-from-prescribed-burns-in-flint-hills-region"
+      },
+      {
+        "label": "Konza Prairie LTER — Burn history",
+        "kind": "academic",
+        "note": "Read through search results; burn intervals of 1, 2, 4 and 20 years since 1972.",
+        "url": "https://lter.konza.ksu.edu/research/burn-history.html"
+      },
+      {
+        "label": "The Nature Conservancy — Tallgrass Prairie Preserve, Oklahoma",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.nature.org/en-us/get-involved/how-to-help/places-we-protect/tallgrass-prairie-preserve/"
+      },
+      {
+        "label": "The Nature Conservancy — Tallgrass serenade (Symphony in the Flint Hills)",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.nature.org/en-us/magazine/magazine-articles/tallgrass-serenade-1/"
+      },
+      {
+        "label": "1350 KMAN — Symphony in the Flint Hills to end after 2025 event",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://1350kman.com/2025/02/symphony-in-the-flint-hills-to-end-after-2025-event/"
+      },
+      {
+        "label": "K-State — damaged fruit after late freeze (April 2014)",
+        "kind": "academic",
+        "note": "Read through search results.",
+        "url": "https://www.k-state.edu/news/newsreleases/apr14/damagedfruit42314.html"
+      },
+      {
+        "label": "Plantmaps — Cottonwood Falls, Kansas hardiness zone",
+        "kind": "other",
+        "note": "Second source for zone 6b; read through search results.",
+        "url": "https://www.plantmaps.com/en/clim/c/us/kansas/cottonwood-falls/climate-data"
       }
     ],
     "forks-wa": [
@@ -15500,34 +16037,160 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Sioux City / Council Bluffs stations, 1991–2020 normals",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record, Missouri Valley grid cell)",
+        "kind": "daymet",
+        "note": "Grid cell elevation about 310 m; awaiting reviewed station mapping.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "USDA NRCS — Ida Series type description",
-        "kind": "usda",
-        "url": "https://planthardiness.ars.usda.gov/"
-      },
-      {
-        "label": "Iowa Geological Survey — Loess Hills stratigraphy",
+        "label": "USGS — Geology of the Loess Hills, Iowa (1999)",
         "kind": "usgs",
-        "url": "https://www.usgs.gov/"
+        "note": "Hills rise about 60 m above the plains along a band about 320 km long; loess up to about 60 m thick; Shaanxi, China, the only other location where loess layers are as deep and extensive.",
+        "url": "https://www.usgs.gov/publications/geology-loess-hills-iowa"
       },
       {
-        "label": "Loess Hills National Scenic Byway",
+        "label": "Wikipedia — Loess Hills",
         "kind": "other",
-        "url": "https://www.visitloesshills.org/"
+        "note": "Formation, landforms, prairie species, Hitchcock HawkWatch, public lands, Glenwood culture, Preparation.",
+        "url": "https://en.wikipedia.org/wiki/Loess_Hills"
       },
       {
-        "label": "Iowa Geological Survey — Loess Hills",
+        "label": "Wikipedia — Missouri Valley, Iowa",
         "kind": "other",
-        "url": "https://www.iowadnr.gov/"
+        "note": "Elevation 305 m (GNIS); 2020 population 2,678; railroad history.",
+        "url": "https://en.wikipedia.org/wiki/Missouri_Valley,_Iowa"
       },
       {
-        "label": "Harrison County — community services",
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Iowa",
+        "kind": "usda",
+        "note": "Missouri Valley area shaded 5b; patches of 6a in the hills near Council Bluffs.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/IA300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Iowa (2016)",
+        "kind": "epa",
+        "note": "2011 Missouri River flood damage, 2012 drought at Missouri Valley, heat-day and heavy-rain trends.",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ia.pdf"
+      },
+      {
+        "label": "NWS Central Region — Historic flooding of 2019",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/crh/historic_flooding_2019"
+      },
+      {
+        "label": "USDA NRCS — Official series description, Ida",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/I/IDA.html"
+      },
+      {
+        "label": "USDA NRCS — Official series description, Monona",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MONONA.html"
+      },
+      {
+        "label": "Wikipedia — Loess Hills District AVA",
         "kind": "other",
-        "url": "https://www.harrisoncountyia.org/"
+        "url": "https://en.wikipedia.org/wiki/Loess_Hills_District_AVA"
+      },
+      {
+        "label": "Wikipedia — Preparation Canyon State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Preparation_Canyon_State_Park"
+      },
+      {
+        "label": "Wikipedia — Charles B. Thompson",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Charles_B._Thompson"
+      },
+      {
+        "label": "Wikipedia — Sergeant Floyd Monument",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sergeant_Floyd_Monument"
+      },
+      {
+        "label": "Wikipedia — DeSoto National Wildlife Refuge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/DeSoto_National_Wildlife_Refuge"
+      },
+      {
+        "label": "National Park Service — Mondamin, Iowa (Lewis and Clark Trail)",
+        "kind": "other",
+        "url": "https://www.nps.gov/places/mondamin-iowa.htm"
+      },
+      {
+        "label": "Wikipedia — Council Bluffs, Iowa",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Council_Bluffs,_Iowa"
+      },
+      {
+        "label": "Wikipedia — Tabor, Iowa",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tabor,_Iowa"
+      },
+      {
+        "label": "Wikipedia — Sioux City, Iowa",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sioux_City,_Iowa"
+      },
+      {
+        "label": "Wikipedia — Onawa, Iowa",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Onawa,_Iowa"
+      },
+      {
+        "label": "Wikipedia — Glenwood, Iowa",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Glenwood,_Iowa"
+      },
+      {
+        "label": "Wikipedia — Pisgah, Iowa",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pisgah,_Iowa"
+      },
+      {
+        "label": "Wikipedia — Hitchcock Nature Center",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hitchcock_Nature_Center"
+      },
+      {
+        "label": "Wikipedia — Driftless Area",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Driftless_Area"
+      },
+      {
+        "label": "Iowa DNR — 2025 Loess Hills burn week release (search result)",
+        "kind": "other",
+        "url": "https://www.iowadnr.gov/news-release/2025-04-15/hands-learning-habitat-work-goal-annual-burn-week"
+      },
+      {
+        "label": "Iowa DNR — air quality advisory, 3 June 2025 (search result)",
+        "kind": "other",
+        "url": "https://www.iowadnr.gov/news-release/2025-06-03/dnr-issues-air-quality-advisory-through-thursday"
+      },
+      {
+        "label": "Iowa DNR — Canadian smoke, 18 May 2023 (search result)",
+        "kind": "other",
+        "url": "https://www.iowadnr.gov/news-release/2023-05-18/smoke-canadian-fires-expected-impact-iowa-today-and-tomorrow"
+      },
+      {
+        "label": "Iowa DOT Design Manual 200F-10 — landslide analysis (search result)",
+        "kind": "other",
+        "url": "https://iowadot.gov/design-manual/chapter-200-geotechnical-design/200f-10-landslide-analysis-and-mitigation"
+      },
+      {
+        "label": "Iowa DNR AQuIA — Boyer River near Missouri Valley (search result)",
+        "kind": "other",
+        "url": "https://programs.iowadnr.gov/aquia/Sites/10430001"
+      },
+      {
+        "label": "PlantMaps — Missouri Valley, Iowa (search result)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/iowa/missouri-valley/climate-data"
+      },
+      {
+        "label": "Wikimedia Commons — File:Loess hills.jpg",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Loess_hills.jpg"
       }
     ],
     "logan-ut": [
@@ -17296,14 +17959,213 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Medford AP normals",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to Medford airport (generated climate record)",
+        "kind": "daymet",
+        "note": "Corrected to GHCN-Daily USW00024225 (Medford Intl AP, 5.4 km, 35 overlapping years).",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Medford Intl AP (USW00024225)",
+        "kind": "noaa",
+        "note": "July normal high about 33.1 °C; snowfall normals by month (about 8.6 cm a year).",
+        "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024225.csv"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Medford Intl AP (USW00024225)",
+        "kind": "noaa",
+        "note": "About 61 days a year at 32.2 °C or more, 11 at 37.8 °C or more, 64 nights at or below freezing; median last spring freeze 8 April, first autumn freeze 29 October.",
+        "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024225.csv"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon",
+        "kind": "usda",
+        "note": "Rogue Valley floor at Medford shaded 8b.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Oregon (EPA 430-F-16-039, August 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
+      },
+      {
+        "label": "National Weather Service Medford — February 2019 climate summary",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/media/mfr/ClimateSummaries/Feb_2019_Climate_Summary.pdf"
+      },
+      {
+        "label": "National Park Service — Crater Lake weather and snowfall",
+        "kind": "other",
+        "url": "https://www.nps.gov/crla/planyourvisit/weather.htm"
+      },
+      {
+        "label": "National Park Service — Crater Lake directions",
+        "kind": "other",
+        "url": "https://www.nps.gov/crla/planyourvisit/directions.htm"
+      },
+      {
+        "label": "Wikipedia — Medford, Oregon (history, climate, economy, transport)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Medford,_Oregon"
+      },
+      {
+        "label": "Wikipedia — 2020 Oregon wildfires (Almeda Drive Fire)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2020_Oregon_wildfires"
+      },
+      {
+        "label": "Wikipedia — Table Rocks",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Table_Rocks"
+      },
+      {
+        "label": "Wikipedia — Takelma",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Takelma"
+      },
+      {
+        "label": "Wikipedia — Rogue River Wars",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Rogue_River_Wars"
+      },
+      {
+        "label": "Wikipedia — Harry & David",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Harry_%26_David"
+      },
+      {
+        "label": "Wikipedia — Camp White",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Camp_White"
+      },
+      {
+        "label": "USDA NRCS — Medford official soil series description (search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MEDFORD.html"
+      },
+      {
+        "label": "Wikipedia — Rogue Valley",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Rogue_Valley"
+      },
+      {
+        "label": "Wikipedia — Rogue Valley AVA",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Rogue_Valley_AVA"
+      },
+      {
+        "label": "Wikipedia — Bear Creek (Rogue River tributary)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bear_Creek_(Rogue_River_tributary)"
+      },
+      {
+        "label": "Wikipedia — Central Point, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Central_Point,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Jacksonville, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Jacksonville,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Phoenix, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Phoenix,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Talent, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Talent,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Ashland, Oregon (coordinates, elevation)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ashland,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Klamath Falls, Oregon (coordinates, elevation)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Klamath_Falls,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Crater Lake (coordinates)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Crater_Lake"
+      },
+      {
+        "label": "Wikipedia — Roxy Ann Peak (coordinates)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Roxy_Ann_Peak"
+      },
+      {
+        "label": "Wikipedia — Oregon Shakespeare Festival",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Oregon_Shakespeare_Festival"
+      },
+      {
+        "label": "Wikipedia — DeAutremont Brothers",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/DeAutremont_Brothers"
+      },
+      {
+        "label": "USDA NRCS — Central Point official soil series description (search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CENTRAL_POINT.html"
+      },
+      {
+        "label": "Oregon DEQ — Wildfire Smoke Trends report, 2024 (search result)",
+        "kind": "other",
+        "url": "https://www.oregon.gov/deq/wildfires/Documents/wf2024wfTrendsRep.pdf"
+      },
+      {
+        "label": "Jefferson Public Radio — Rogue Valley air peaks at hazardous level, 8 August 2018 (search result)",
+        "kind": "other",
+        "url": "https://www.ijpr.org/environment-energy-and-transportation/2018-08-08/rogue-valley-air-peaks-at-hazardous-level-wednesday-night"
+      },
+      {
+        "label": "Jefferson Public Radio — Talent Irrigation District shuts off flows, 15 June 2021 (search result)",
+        "kind": "other",
+        "url": "https://www.ijpr.org/environment-energy-and-transportation/2021-06-15/talent-irrigation-district-shuts-off-flows-for-at-least-two-weeks"
+      },
+      {
+        "label": "Ashland Daily Tidings — Jackson County declares drought disaster, 31 March 2021 (search result)",
+        "kind": "other",
+        "url": "https://ashlandtidings.com/environment/2021/03/31/jackson-county-declares-drought-disaster-2"
+      },
+      {
+        "label": "City of Ashland — Flood protection (search result)",
+        "kind": "other",
+        "url": "https://ashlandoregon.gov/191/Flood-Protection"
+      },
+      {
+        "label": "Jackson County — Bear Creek Greenway (search result)",
+        "kind": "other",
+        "url": "https://www.jacksoncountyor.gov/departments/parks/greenway/bear_creek_greenway.php"
+      },
+      {
+        "label": "Jackson County — Landslide susceptibility map service (search result)",
+        "kind": "other",
+        "url": "https://jcportal.jacksoncountyor.gov/server/rest/services/Terrain/Landslide_Susceptibility/MapServer/2/iteminfo"
+      },
+      {
+        "label": "Oregon Encyclopedia — Pears and the pear industry (search result)",
+        "kind": "other",
+        "url": "https://www.oregonencyclopedia.org/articles/pears_the_pear_industry/"
+      },
+      {
+        "label": "Jefferson Public Radio — What hardiness zone changes mean, 3 June 2024 (search result: Medford moved from 8a to 8b)",
+        "kind": "other",
+        "url": "https://www.ijpr.org/show/the-jefferson-exchange/2024-06-03/tue-9-am-what-hardiness-zone-changes-mean-for-plants-and-their-growers"
+      },
+      {
+        "label": "NWS Medford — non-precipitation advisory text, 16 January 2025, via Iowa Environmental Mesonet (search result)",
+        "kind": "noaa",
+        "url": "https://mesonet3.agron.iastate.edu/api/1/nwstext/202501161949-KMFR-WWUS76-NPWMFR"
+      },
+      {
+        "label": "Wikimedia Commons — File:Medford Oregon.jpg (hero photo)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Medford_Oregon.jpg"
       }
     ],
     "medicine-hat-ab": [
@@ -28220,29 +29082,210 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA Valentine Lake 4SSW — 1991–2020 normals",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Validation status: reviewed exception, awaiting a reviewed station mapping; confidence moderate.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Monthly Climate Normals 1991–2020, Valentine Miller Field (USW00024032)",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Monthly snowfall normals sum to about 87 cm a year; used for the snowfall series.",
+        "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024032.csv"
       },
       {
-        "label": "USDA NRCS — Valentine Series soil type description",
+        "label": "NOAA NCEI — U.S. Annual/Seasonal Climate Normals 1991–2020, Valentine Miller Field (USW00024032)",
+        "kind": "noaa",
+        "note": "About 41 days at or above 32.2 °C, seven at or above 37.8 °C and about 18 nights at or below −17.8 °C a year; median last spring freeze 12 May, first autumn freeze 29 September.",
+        "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024032.csv"
+      },
+      {
+        "label": "USGS — New geochemical evidence for the origin of North America’s largest dune field, the Nebraska Sand Hills",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/publications/new-geochemical-evidence-origin-north-americas-largest-dune-field-nebraska-sand-hills"
+      },
+      {
+        "label": "NPS — Niobrara National Scenic River: Natural Features & Ecosystems",
+        "kind": "other",
+        "note": "Valley about 60–90 m deep and 0.8–3.2 km wide east of Valentine; six ecosystem types converge.",
+        "url": "https://www.nps.gov/niob/learn/nature/naturalfeaturesandecosystems.htm"
+      },
+      {
+        "label": "NPS — Geodiversity Atlas: Niobrara National Scenic River",
+        "kind": "other",
+        "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-niobrara-national-scenic-river-nebraska.htm"
+      },
+      {
+        "label": "NPS — National Park Getaway: Niobrara National Scenic River",
+        "kind": "other",
+        "url": "https://www.nps.gov/articles/getaway-niob.htm"
+      },
+      {
+        "label": "NPS — Niobrara National Scenic River: History & Culture",
+        "kind": "other",
+        "url": "https://www.nps.gov/niob/learn/historyculture/index.htm"
+      },
+      {
+        "label": "NPS — Buffalo Soldiers of Fort Niobrara",
+        "kind": "other",
+        "url": "https://www.nps.gov/articles/000/buffalo-soldiers-of-fort-niobrara.htm"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Nebraska (August 2016, EPA 430-F-16-029)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ne.pdf"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Nebraska",
         "kind": "usda",
-        "url": "https://planthardiness.ars.usda.gov/"
+        "note": "Valentine shaded zone 5a.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/NE300_HS.png"
       },
       {
-        "label": "Niobrara National Scenic River — NPS",
-        "kind": "other",
-        "url": "https://www.nps.gov/niob/"
+        "label": "NWS North Platte — Mid-December 2022 Blizzard",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/lbf/December2022Blizzard"
       },
       {
-        "label": "City of Valentine — municipal services",
-        "kind": "other",
-        "url": "https://www.valentine-ne.com/"
+        "label": "NWS North Platte — February 2021 Arctic blast",
+        "kind": "noaa",
+        "note": "Valentine Airport about −36 °C on the morning of 15 February 2021.",
+        "url": "https://www.weather.gov/lbf/ArcticBlast2021"
       },
       {
-        "label": "Cherry County Hospital — regional healthcare",
+        "label": "Wikipedia — Sandhills (Nebraska)",
         "kind": "other",
-        "url": "https://www.cherrycountyhospital.com/"
+        "url": "https://en.wikipedia.org/wiki/Sandhills_(Nebraska)"
+      },
+      {
+        "label": "Wikipedia — Valentine, Nebraska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Valentine,_Nebraska"
+      },
+      {
+        "label": "Wikipedia — Smith Falls State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Smith_Falls_State_Park"
+      },
+      {
+        "label": "Wikipedia — Fort Niobrara",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fort_Niobrara"
+      },
+      {
+        "label": "Wikipedia — Brownsville affair",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Brownsville_affair"
+      },
+      {
+        "label": "Wikipedia — Cherry County, Nebraska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cherry_County,_Nebraska"
+      },
+      {
+        "label": "Wikipedia — Fort Niobrara National Wildlife Refuge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fort_Niobrara_National_Wildlife_Refuge"
+      },
+      {
+        "label": "US Fish and Wildlife Service — Valentine National Wildlife Refuge",
+        "kind": "other",
+        "note": "About 28,900 ha of Sandhills prairie and wetlands; established in 1935.",
+        "url": "https://www.fws.gov/refuge/valentine"
+      },
+      {
+        "label": "Wikipedia — Morrill Fire (March 2026)",
+        "kind": "other",
+        "note": "About 260,000 ha in five counties; largest wildfire in Nebraska history.",
+        "url": "https://en.wikipedia.org/wiki/Morrill_Fire"
+      },
+      {
+        "label": "Nebraska State Climate Office — Wildfires set state record for acres burned (March 2026)",
+        "kind": "academic",
+        "note": "Read via search result.",
+        "url": "https://nsco.unl.edu/news/wildfires-set-state-record-acres-burned"
+      },
+      {
+        "label": "Insurance Journal — North-Central Nebraska Wildfires 100 Percent Contained (August 2012)",
+        "kind": "other",
+        "note": "Fairfield Creek fire; read via search result.",
+        "url": "https://www.insurancejournal.com/news/midwest/2012/08/01/257898.htm"
+      },
+      {
+        "label": "InciWeb — Bovee Fire update, 7 October 2022",
+        "kind": "other",
+        "note": "Read via search result.",
+        "url": "https://inciweb.wildfire.gov/incident-publication/nenbf-bovee/bovee-fire-update-1072022"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description: Valentine",
+        "kind": "usda",
+        "note": "Read via search result; page not reachable from the checker.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/V/Valentine.html"
+      },
+      {
+        "label": "Nebraska Extension (Lancaster County) — Selecting Fruit Trees for Eastern Nebraska",
+        "kind": "academic",
+        "note": "Read via search result.",
+        "url": "https://lancaster.unl.edu/selecting-fruit-trees-eastern-nebraska/"
+      },
+      {
+        "label": "Nebraska Extension — NebGuide G2354, Fruit Tree Cultivars for Nebraska",
+        "kind": "academic",
+        "note": "Read via search result.",
+        "url": "https://extensionpubs.unl.edu/publication/g2354/fruit-tree-cultivars-for-nebraska"
+      },
+      {
+        "label": "Nebraska Extension (Lancaster County) — Bush Cherries",
+        "kind": "academic",
+        "note": "Read via search result.",
+        "url": "https://lancaster.unl.edu/bush-cherries"
+      },
+      {
+        "label": "Wikipedia — Merritt Reservoir",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Merritt_Reservoir"
+      },
+      {
+        "label": "Wikipedia — Cowboy Trail",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cowboy_Trail"
+      },
+      {
+        "label": "Wikipedia — Samuel R. McKelvie National Forest",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Samuel_R._McKelvie_National_Forest"
+      },
+      {
+        "label": "Wikipedia — Crookston, Nebraska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Crookston,_Nebraska"
+      },
+      {
+        "label": "Wikipedia — Kilgore, Nebraska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Kilgore,_Nebraska"
+      },
+      {
+        "label": "Wikipedia — Wood Lake, Nebraska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wood_Lake,_Nebraska"
+      },
+      {
+        "label": "Wikipedia — Cody, Nebraska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cody,_Nebraska"
+      },
+      {
+        "label": "Wikipedia — Ainsworth, Nebraska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ainsworth,_Nebraska"
+      },
+      {
+        "label": "Wikimedia Commons — Fort Niobrara National Wildlife Refuge (51535322291).jpg",
+        "kind": "other",
+        "note": "US Fish and Wildlife Service photo, public domain.",
+        "url": "https://commons.wikimedia.org/wiki/File:Fort_Niobrara_National_Wildlife_Refuge_(51535322291).jpg"
       }
     ],
     "valle-de-bravo-mx": [

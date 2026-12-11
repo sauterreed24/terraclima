@@ -10,23 +10,22 @@
   "name": "Valentine & the Nebraska Sandhills",
   "lat": 42.8725,
   "lon": -100.5503,
-  "elevationM": 775,
-  "reliefContext": "Grass-stabilized dune sea covering roughly 50,000 km² — the largest sand-dune formation in the western hemisphere — dissected by the Niobrara River canyon, which drops ~90 m below the surrounding dune surface.",
-  "biome": "Mixed-grass prairie on stabilized aeolian sand; Niobrara canyon gallery forest",
-  "koppen": "BSk",
+  "elevationM": 786,
+  "reliefContext": "Valentine stands at an elevation of 786 m just north of the Niobrara River, on the northern edge of the Sandhills. East of town the river has cut a valley about 60–90 m deep and 0.8–3.2 km wide, steeper on the south bank, where side streams fall over cliffs; to the south the grass-covered dunes begin, some of them more than 100 m high.",
+  "biome": "Sandhills mixed-grass prairie on grass-stabilized dunes; in the Niobrara valley, northern boreal forest, ponderosa pine forest and eastern deciduous forest meet tallgrass, mixed-grass and shortgrass prairie.",
+  "koppen": "Dfa",
   "archetypes": [
-   "badland-steppe",
-   "high-desert-escape",
-   "thermal-belt"
+   "canyon-sheltered",
+   "cold-air-pool"
   ],
   "drivers": [
    "continentality",
    "aspect-slope",
    "cold-air-drainage"
   ],
-  "summaryShort": "A grass-anchored dune sea of some 50,000 km² — abnormally hilly for the Plains, with one of the darkest night skies in the Lower 48.",
-  "summaryImmersive": "The Sandhills are one of North America's great hidden landscapes — roughly 50,000 square kilometers of late-Pleistocene dunes held in place by a thin skin of prairie grass. Ride north out of Valentine and the topography keeps unfolding: rolling 40–90 m dunes, hundreds of interdune lakes fed by the Ogallala Aquifer, and almost no people. The Niobrara River has carved a steep-walled canyon across the region's northern edge, producing a remarkable biological crossroads where six distinct biomes meet — eastern deciduous, northern boreal, Rocky Mountain coniferous, and three prairie types. Climate is semi-arid continental: hot windy summers, cold dry winters with Colorado-low snowstorms, and cobalt-clear nights most of the year.",
-  "whyDistinct": "Stabilized dune topography is nationally rare and produces the strongest topographic relief in the central Plains. Interdune blowouts trap cold air in winter and create strong micro-scale thermal differences. The Ogallala Aquifer surfaces as springs and lakes, supporting wetland mosaics inside an otherwise dry grassland. Skies are among the darkest in the Lower 48 thanks to sparse settlement (Cherry County has ~1 person/km²).",
+  "summaryShort": "A ranch town on the Niobrara’s north bank, where the Sandhills begin: grass-held dunes the USGS calls North America’s largest dune field, and cool side canyons sheltering northern trees.",
+  "summaryImmersive": "South of Main Street the land drops to the Niobrara, a river running over its own bedrock, with riffles and rapids, between bluffs that stand about 60–90 m above it east of town. Beyond the river the Sandhills start: dunes, some more than 100 m high, held in place by prairie grass, with lakes in the hollows where the Ogallala Aquifer reaches the surface. The climate is deep continental. Winter afternoons average about 3 °C and nights about −10 °C, and the airport station’s 1991–2020 normal is about 87 cm of snowfall a year; summer afternoons reach about 30 °C, with June the wettest month. In shaded canyons along the river, paper birch and aspen survive from a colder age, and the Park Service counts six ecosystems meeting in the valley. Valentine is still a cattle town, in a county with fewer than one person for every two square kilometres.",
+  "whyDistinct": "Valentine sits in the middle of the continent, far from any ocean, so its seasons swing hard: the 1996–2025 grid record gives January nights near −10 °C and July afternoons near 32 °C, with winter far drier than late spring. The Niobrara adds relief to that plain. Its valley, cut 60–90 m into the land east of town, holds narrow side canyons on the south bank, sheltered from direct sun and cool enough for relic paper birch, while the plains north of the river are drier because they take more sun. In the dune country, calm clear nights should let cold air drain into the interdune valleys, but that pooling is inferred from the terrain; no local measurement of it was found.",
   "climate": {
    "tempHighC": [
     0.6,
@@ -71,18 +70,18 @@
     10
    ],
    "snowCm": [
-    22,
-    18,
-    20,
-    8,
+    11.2,
+    16.5,
+    15.2,
+    14.2,
+    0.3,
     0,
     0,
     0,
     0,
-    0,
-    3,
-    14,
-    22
+    5.1,
+    11.7,
+    12.7
    ],
    "humidity": [
     72,
@@ -115,99 +114,99 @@
    "annualPrecipMm": 502,
    "frostFreeDays": 132,
    "gdd10": 1650,
-   "hardinessZone": "4b",
+   "hardinessZone": "5a",
    "chillHours": 2500,
    "diurnalSummerC": 16,
    "diurnalWinterC": 13
   },
   "soil": {
-   "texture": "Valentine fine sand (deeply drained aeolian sand) over Ogallala Aquifer",
+   "texture": "Valentine fine sand: very deep, excessively drained soil formed in windblown sand on dunes and interdunes",
    "drainage": "excessive",
    "phRange": [
-    6.4,
-    7.8
-   ],
-   "organicMatterPct": [
-    1,
-    3
+    5.6,
+    7.3
    ],
    "waterHolding": "low",
-   "notes": "Sand cover is thin over the Ogallala; surface hydrology is fragile. Interdune wetlands are groundwater expressions, not surface-fed, so they rise and fall with the aquifer."
+   "notes": "The Valentine series, whose type location is in Cherry County, covers more than 2 million ha, mostly in north-central Nebraska. Its official description gives a reaction of moderately acid to neutral; the 5.6–7.3 range here is the editor’s translation of those classes, not a measured local value. Sand this coarse holds little water, so gardens and lawns dry out fast."
   },
   "growability": {
    "score": 48,
-   "hardinessZone": "4b",
+   "hardinessZone": "5a",
    "growsWell": [
-    "Cold-hardy hay species",
-    "Windbreak trees (pine, cedar)",
-    "Short-season kitchen garden",
-    "Pumpkins and squash (strong summer GDD)"
+    "Tart (sour) cherries",
+    "Bush cherries (rated hardy to zone 2)",
+    "Hardy apples and plums",
+    "Cool-season vegetables with irrigation"
    ],
    "tricky": [
-    "Anything frost-sensitive",
-    "Clay-loving perennials",
-    "Irrigation-dependent orchards"
+    "Apricots, which bloom early and are exposed to spring frost",
+    "Plants that need moisture-holding soil",
+    "Frost-tender crops planted before mid-May"
    ],
-   "homeGarden": "Sandy, fast-draining soils demand irrigation and organic-matter building for vegetable gardens. Windbreaks are almost mandatory. North-facing dune leeward slopes produce significantly more vigorous gardens than wind-exposed crests."
+   "orchard": "Nebraska Extension advises choosing home-orchard fruit from apples, pears, sour cherries and plums, because apricots bloom so early that spring frost catches them; its NebGuide on fruit-tree cultivars warns that fruit trees get harder to grow westward because of low rainfall, low humidity, high winds, greater elevation and higher soil pH. Bush cherries, rated hardy to zone 2, can be planted in a windbreak.",
+   "homeGarden": "The 2023 USDA map puts Valentine in zone 5a. At the airport station the median last spring freeze (1991–2020) comes on 12 May and the first autumn freeze on 29 September, about 140 days apart, so tender crops go in late; the fine sand drains fast and needs regular water and added organic matter."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
+    "level": "elevated",
     "trend": "worsening",
-    "note": "Grass-fire season lengthening; 2012 and 2022 fire seasons were large by regional standards."
+    "note": "In July 2012 the lightning-caused Fairfield Creek fire burned about 27,000 ha along the Niobrara in Keya Paha, Brown and Cherry counties, in what was then Nebraska’s record fire year; in March 2026 the Morrill Fire burned about 260,000 ha in five counties of western Nebraska, by far the largest wildfire in state history. EPA expects hotter, drier summers."
    },
    "flood": {
     "level": "low",
-    "trend": "stable"
+    "trend": "mixed",
+    "note": "The town stands just north of the river, and the wettest five days of an average year bring about 80 mm; EPA expects heavier downpours across Nebraska, which raises the flood risk."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "EPA expects Nebraska summers to grow hotter and drier and soils to keep drying, and cites the severe drought of 2012; the grid record’s longest dry spell in an average year is about 34 days."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Valentine station’s 1991–2020 normals give about 41 days a year at or above 32.2 °C and seven at or above 37.8 °C; EPA expects the number of days above 37.8 °C to double in 70 years."
    },
    "extremeCold": {
     "level": "elevated",
-    "trend": "improving",
-    "note": "Arctic outbreaks remain; deep-winter frequency declining."
+    "trend": "mixed",
+    "note": "The station averages about 18 nights a year at or below −17.8 °C (1991–2020), and Valentine’s airport fell to about −36 °C on the morning of 15 February 2021, a record for the date."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Large grass fires do burn in and near the Sandhills: Fairfield Creek along the Niobrara in 2012, the Bovee fire near Halsey in 2022 and the Morrill Fire in western Nebraska in 2026, the largest in state history."
    },
    "storm": {
     "level": "elevated",
     "trend": "stable",
-    "note": "Severe convective storms and April blizzards."
+    "note": "In December 2022 the National Weather Service recorded several days of blizzard conditions across north-central Nebraska, with deep drifts in the Sandhills and highway closures lasting several days."
    },
    "landslide": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "Exposure is limited to the Niobrara valley, whose south bank the Park Service describes as steep, with vertical cliffs and many waterfalls."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Valentine lies in north-central Nebraska, in the middle of the continent, far from any coast."
    }
   },
-  "localContrast": [
-   {
-    "radiusKm": 20,
-    "summerHighDeltaC": -1.5,
-    "winterLowDeltaC": -2,
-    "growingSeasonDeltaDays": -8,
-    "note": "Niobrara canyon floor is cooler at night (cold-air pooling) but measurably warmer on sunny winter afternoons in the lee of its walls."
-   }
-  ],
   "nearbyContrasts": [
    {
-    "label": "Ainsworth, NE",
-    "note": "About 70 km east, edge of Sandhills — rainier, flatter, less topographic drama."
+    "placeId": "rapid-city-sd",
+    "label": "Rapid City, SD",
+    "note": "About 255 km west-northwest, at the foot of the Black Hills: the atlas record gives winter afternoons near 4 °C and summer afternoons near 28 °C, against Valentine’s 3 °C and 30 °C, and about 495 mm of precipitation a year against about 570 mm."
    },
    {
-    "label": "Chadron, NE",
-    "note": "200 km west — Pine Ridge escarpment and ponderosa; cooler and drier."
+    "placeId": "scottsbluff-ne",
+    "label": "Scottsbluff, NE",
+    "note": "About 280 km west-southwest in the North Platte valley: drier, with about 380 mm of precipitation a year, and hotter, with about 20 days a year above 35 °C in the atlas record against about 15 at Valentine."
+   },
+   {
+    "label": "Smith Falls State Park",
+    "note": "About 19 km east, a spring-fed side canyon on the south bank of the Niobrara so shaded and cool that paper birch and aspen grow there, unlike the open Sandhills around it."
    }
   ],
   "scores": {
@@ -221,212 +220,1053 @@
   "liveSignals": {
    "costPressure": 34,
    "accessFriction": 58,
-   "note": "Cherry County's sparse Sandhills ranch country keeps housing relatively affordable, but Niobrara River canyon logistics, long drives to North Platte specialty care, and wind-driven winter road closures are the live-here filter.",
+   "note": "Cherry County had 5,455 people on about 15,400 km² of land at the 2020 census, about 0.4 people per km², and 2,979 housing units for 2,427 households. US 20 and US 83 cross the county, and Open Plains Transit runs a weekday dial-a-ride service in Valentine.",
    "sources": [
     {
-     "label": "City of Valentine — municipal services",
-     "url": "https://www.valentine-ne.com/"
+     "label": "Wikipedia — Cherry County, Nebraska (2020 census; highways)",
+     "url": "https://en.wikipedia.org/wiki/Cherry_County,_Nebraska"
     },
     {
-     "label": "Cherry County Hospital — regional healthcare",
-     "url": "https://www.cherrycountyhospital.com/"
-    },
-    {
-     "label": "NPS Niobrara National Scenic River",
-     "url": "https://www.nps.gov/niob/"
+     "label": "Wikipedia — Valentine, Nebraska (2020 population; transportation)",
+     "url": "https://en.wikipedia.org/wiki/Valentine,_Nebraska"
     }
    ]
   },
   "relocationFit": [
+   "ranchers and outdoor workers",
+   "people seeking very low density",
    "dark-sky lovers",
-   "ranchers",
-   "remote-living self-starters"
+   "river and fishing enthusiasts"
   ],
   "travelFit": [
-   "dark-sky stargazing",
    "river floats",
-   "wildlife viewing",
-   "landscape photography"
+   "dark-sky stargazing",
+   "bison and wildlife viewing",
+   "waterfall hikes",
+   "rail-trail cycling"
   ],
-  "whoWouldLove": "Anyone who wants genuine emptiness, unlimited horizons, and a surprising amount of relief for the Plains.",
-  "whoMightNot": "Mild-winter seekers, those needing dense amenities or humid greenery.",
-  "confidence": "high",
+  "whoWouldLove": "People who want open country and a big river canyon on the doorstep, a summer of paddling and tubing, dark skies at Merritt Reservoir, and a ranch town where neighbours are few.",
+  "whoMightNot": "Anyone who needs mild winters, city services close at hand, or who wants a garden without irrigation: nights fall to about −10 °C in winter and blizzards can close roads for days.",
+  "confidence": "moderate",
   "settlementsWithinZone": [
    {
     "name": "Valentine",
     "role": "hub",
-    "population": "~2,600",
-    "note": "County seat of Cherry County; the cultural center of the Sandhills."
+    "population": "2,633 (2020)",
+    "note": "County seat of Cherry County, founded in 1882 and named for the Nebraska congressman Edward K. Valentine; it sits just north of the Niobrara River."
+   },
+   {
+    "name": "Crookston",
+    "role": "village",
+    "population": "71 (2020)",
+    "note": "About 17 km west-northwest; it began in 1885 after the railroad was built and was named for a railroad official, W. T. Crook."
+   },
+   {
+    "name": "Kilgore",
+    "role": "village",
+    "population": "63 (2020)",
+    "note": "About 34 km west-northwest; founded in 1883 as Boulware when the railroad arrived, renamed Georgia, then Kilgore in 1904."
+   },
+   {
+    "name": "Wood Lake",
+    "role": "village",
+    "population": "46 (2020)",
+    "note": "About 36 km southeast in the Sandhills; founded in 1882 on the railroad and named for the trees at a nearby lake."
+   },
+   {
+    "name": "Cody",
+    "role": "village",
+    "population": "168 (2020)",
+    "note": "About 57 km west; platted in 1886 when the railroad reached it and named for a railroad foreman, Thomas Cody."
    },
    {
     "name": "Ainsworth",
     "role": "town",
-    "population": "~1,600",
-    "note": "Eastern gateway; classic plains ranch-country downtown."
-   },
-   {
-    "name": "Thedford",
-    "role": "village",
-    "population": "~180",
-    "note": "Improbable Sandhills crossroads at the Thomas County courthouse."
-   },
-   {
-    "name": "Mullen",
-    "role": "village",
-    "population": "~490",
-    "note": "Heart of the dune country on the Sandhills Journey Byway; base for Dismal River canoeing."
-   },
-   {
-    "name": "Cody",
-    "role": "hamlet",
-    "population": "~140",
-    "note": "Home of the iconic 'Cody Store' on the Bridges to Buttes Byway (US 20)."
-   },
-   {
-    "name": "Merriman",
-    "role": "ranching",
-    "population": "~100",
-    "note": "Arthur Bowring Sandhills Ranch state historical park nearby."
+    "population": "1,616 (2020)",
+    "note": "About 67 km east-southeast; county seat of Brown County, platted on the railroad in 1883."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Float the Niobrara National Scenic River from Cornell Bridge to Rocky Ford",
+    "label": "Paddle or tube the Niobrara National Scenic River",
     "kind": "water",
-    "season": "late May – early September",
-    "note": "One of the most beloved river trips in the Great Plains; tubes, kayaks, or canoes."
+    "season": "summer",
+    "note": "The western section has a rocky bed, bluffs and Class I–II rapids suited to beginners, plus the Class III Rocky Ford rapid; outfitters rent canoes, kayaks and tubes. Weekends draw crowds."
    },
    {
-    "label": "Watch sandhill cranes stage on the Platte to the south in spring",
-    "kind": "wildlife",
-    "season": "mid-March – early April",
-    "note": "500,000+ cranes funnel through central Nebraska roosting on sandbars at dusk."
-   },
-   {
-    "label": "Stargaze the Sandhills dark-sky region (Bortle 1–2)",
-    "kind": "stargazing",
-    "season": "year-round; best October – April",
-    "note": "Merritt Reservoir and Samuel R. McKelvie Forest offer near-zero light pollution."
-   },
-   {
-    "label": "Hike Smith Falls State Park",
+    "label": "Walk to Smith Falls in Smith Falls State Park",
     "kind": "trail",
-    "season": "year-round",
-    "note": "Nebraska's tallest waterfall (~20 m) in a cool side-canyon of the Niobrara."
+    "season": "summer",
+    "note": "Nebraska’s highest waterfall, about 19 m high, reached by a footbridge over the river; the trail passes basswood, aspen, ponderosa pine and Sandhills prairie. The park is about 19 km east of town."
    },
    {
-    "label": "Drive the Sandhills Journey Scenic Byway (Hwy 2 from Grand Island to Alliance)",
-    "kind": "vista",
-    "season": "year-round; vivid greens May – early July",
-    "note": "BNSF coal trains follow this corridor day and night — a highly underrated rail viewpoint."
-   },
-   {
-    "label": "Visit Fort Niobrara National Wildlife Refuge",
+    "label": "Drive and hike Fort Niobrara National Wildlife Refuge",
     "kind": "wildlife",
     "season": "year-round",
-    "note": "Free-ranging bison, elk, and prairie dogs in a restored Sandhills ecosystem."
+    "note": "A US Fish and Wildlife Service refuge about 8 km east of Valentine with a bison herd, elk and prairie dogs, a wildlife drive and a hike to a waterfall."
    },
    {
-    "label": "Tour the Arthur Bowring Sandhills Ranch State Historical Park",
-    "kind": "historic",
-    "season": "May – September",
-    "note": "Working cattle ranch preserved as a window into early 20th-century Sandhills life."
+    "label": "Stargaze at Merritt Reservoir",
+    "kind": "stargazing",
+    "season": "clear moonless nights",
+    "note": "A noted dark-sky site southwest of town and home of the annual Nebraska Star Party; the state recreation area on its east side has camping."
+   },
+   {
+    "label": "Cross the Niobrara on the Cowboy Trail bridge",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "The rail trail has a trailhead in Valentine; its bridge over the Niobrara east of town is about 400 m long and 45 m high."
+   },
+   {
+    "label": "Look for waterbirds at Valentine National Wildlife Refuge",
+    "kind": "wildlife",
+    "season": "spring and autumn",
+    "note": "About 28,900 ha of Sandhills south of town; the region’s lakes and marshes are resting places on the Central Flyway for cranes, geese and ducks."
+   },
+   {
+    "label": "Walk the planted pine ‘islands’ of Samuel R. McKelvie National Forest",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "A national forest entirely within Cherry County, a mix of prairie grassland and pine-forest ‘islands’, most of them planted by hand; Merritt Reservoir lies just to its south and east."
    }
   ]
  },
  "experience": {
-  "feel": "Valentine feels like a grass-anchored dune sea of some 50,000 km² — rolling 40–90 m dunes held in place by prairie grass, interdune lakes fed by the Ogallala Aquifer, and cobalt-clear nights under some of the darkest skies in the Lower 48.",
+  "feel": "Dry, bright and wide open: about 572 mm of precipitation a year, most of it from April to August, January nights near −10 °C and July afternoons near 32 °C, with the green Niobrara canyon cutting through the grassland just south of town.",
   "seasons": {
-   "winter": "Cold and dry — afternoons near 2°C, nights near −10°C, Colorado-low snowstorms punctuating long clear stretches, and blowouts trapping cold air in interdune hollows.",
-   "spring": "Windy and awakening — the Niobrara canyon greening, prairie birds returning, and afternoons climbing through the teens as the dune sea turns gold.",
-   "summer": "Hot, windy, and bright — highs near 31°C, dry continental air, and the biological crossroads of the Niobrara canyon where six biomes meet within a short drive.",
-   "autumn": "Crisp and empty — cottonwoods along the Niobrara turning, the first hard frosts in October, and a landscape so sparsely settled the Milky Way dominates most nights."
+   "winter": "Afternoons near 3 °C and nights near −10 °C, with snow on the ground on about 84 days a year in the grid record. Winter is the dry season, about 41 mm in three months, but storms like the December 2022 blizzard can drift the Sandhills roads shut for days.",
+   "spring": "Afternoons climb from about 10 °C in March to 21 °C in May and nights from −4 °C to 7 °C. The station’s snowfall normal for April, about 14 cm, is nearly as much as February’s, and the median last freeze comes on 12 May.",
+   "summer": "Afternoons near 30 °C and nights near 15 °C; June is the wettest month, about 103 mm, and the grid record averages about 15 days a year above 35 °C. Floating crowds fill the Niobrara on summer weekends, and cool side canyons offer shade.",
+   "autumn": "Afternoons ease from about 26 °C in September to 10 °C in November and nights from 10 °C to −4 °C. The median first freeze at the station comes on 29 September, and about 104 mm of precipitation falls in the three months before the dry winter."
   },
-  "travelerFit": "Visitors come for the Niobrara River canyon, dark-sky stargazing, Sandhills prairie ecology, and one of North America's great hidden landscapes.",
-  "residentFit": "It rewards solitude seekers, prairie ecologists, and outdoor workers who accept semi-arid continental extremes and Cherry County's ~1 person/km² isolation.",
-  "texture": "A nationally rare stabilized dune landscape — the main things to weigh are Ogallala aquifer drawdown, wind-exposed gardening, and long drives to specialty care."
+  "travelerFit": "Visitors come to paddle or tube the Niobrara, walk to Smith Falls, watch bison at Fort Niobrara refuge, stargaze at Merritt Reservoir and ride the Cowboy Trail’s high bridge.",
+  "residentFit": "It suits ranchers, outdoor workers and people who want very few neighbours, provided they accept a long freezing season, blizzard road closures, sandy soil that needs irrigation, and long drives for anything a small county seat lacks.",
+  "texture": "The river that makes Valentine beautiful also sets its limits: the canyon carries the trees, water and visitors, while the open dune country around it is dry, sparsely settled and exposed to grass fires and to winter blizzards."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA Valentine Lake 4SSW — 1991–2020 normals",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Validation status: reviewed exception, awaiting a reviewed station mapping; confidence moderate."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Monthly Climate Normals 1991–2020, Valentine Miller Field (USW00024032)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024032.csv",
+    "note": "Monthly snowfall normals sum to about 87 cm a year; used for the snowfall series."
    },
    {
-    "label": "USDA NRCS — Valentine Series soil type description",
-    "kind": "usda",
-    "url": "https://planthardiness.ars.usda.gov/"
+    "label": "NOAA NCEI — U.S. Annual/Seasonal Climate Normals 1991–2020, Valentine Miller Field (USW00024032)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024032.csv",
+    "note": "About 41 days at or above 32.2 °C, seven at or above 37.8 °C and about 18 nights at or below −17.8 °C a year; median last spring freeze 12 May, first autumn freeze 29 September."
    },
    {
-    "label": "Nebraska Sandhills Task Force — ecological assessments",
-    "kind": "academic"
+    "label": "USGS — New geochemical evidence for the origin of North America’s largest dune field, the Nebraska Sand Hills",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/publications/new-geochemical-evidence-origin-north-americas-largest-dune-field-nebraska-sand-hills"
    },
    {
-    "label": "Niobrara National Scenic River — NPS",
+    "label": "NPS — Niobrara National Scenic River: Natural Features & Ecosystems",
     "kind": "other",
-    "url": "https://www.nps.gov/niob/"
+    "url": "https://www.nps.gov/niob/learn/nature/naturalfeaturesandecosystems.htm",
+    "note": "Valley about 60–90 m deep and 0.8–3.2 km wide east of Valentine; six ecosystem types converge."
+   },
+   {
+    "label": "NPS — Geodiversity Atlas: Niobrara National Scenic River",
+    "kind": "other",
+    "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-niobrara-national-scenic-river-nebraska.htm"
+   },
+   {
+    "label": "NPS — National Park Getaway: Niobrara National Scenic River",
+    "kind": "other",
+    "url": "https://www.nps.gov/articles/getaway-niob.htm"
+   },
+   {
+    "label": "NPS — Niobrara National Scenic River: History & Culture",
+    "kind": "other",
+    "url": "https://www.nps.gov/niob/learn/historyculture/index.htm"
+   },
+   {
+    "label": "NPS — Buffalo Soldiers of Fort Niobrara",
+    "kind": "other",
+    "url": "https://www.nps.gov/articles/000/buffalo-soldiers-of-fort-niobrara.htm"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Nebraska (August 2016, EPA 430-F-16-029)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ne.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Nebraska",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NE300_HS.png",
+    "note": "Valentine shaded zone 5a."
+   },
+   {
+    "label": "NWS North Platte — Mid-December 2022 Blizzard",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lbf/December2022Blizzard"
+   },
+   {
+    "label": "NWS North Platte — February 2021 Arctic blast",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lbf/ArcticBlast2021",
+    "note": "Valentine Airport about −36 °C on the morning of 15 February 2021."
+   },
+   {
+    "label": "Wikipedia — Sandhills (Nebraska)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sandhills_(Nebraska)"
+   },
+   {
+    "label": "Wikipedia — Valentine, Nebraska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Valentine,_Nebraska"
+   },
+   {
+    "label": "Wikipedia — Smith Falls State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Smith_Falls_State_Park"
+   },
+   {
+    "label": "Wikipedia — Fort Niobrara",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Niobrara"
+   },
+   {
+    "label": "Wikipedia — Brownsville affair",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Brownsville_affair"
+   },
+   {
+    "label": "Wikipedia — Cherry County, Nebraska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cherry_County,_Nebraska"
+   },
+   {
+    "label": "Wikipedia — Fort Niobrara National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Niobrara_National_Wildlife_Refuge"
+   },
+   {
+    "label": "US Fish and Wildlife Service — Valentine National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/valentine",
+    "note": "About 28,900 ha of Sandhills prairie and wetlands; established in 1935."
+   },
+   {
+    "label": "Wikipedia — Morrill Fire (March 2026)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Morrill_Fire",
+    "note": "About 260,000 ha in five counties; largest wildfire in Nebraska history."
+   },
+   {
+    "label": "Nebraska State Climate Office — Wildfires set state record for acres burned (March 2026)",
+    "kind": "academic",
+    "url": "https://nsco.unl.edu/news/wildfires-set-state-record-acres-burned",
+    "note": "Read via search result."
+   },
+   {
+    "label": "Insurance Journal — North-Central Nebraska Wildfires 100 Percent Contained (August 2012)",
+    "kind": "other",
+    "url": "https://www.insurancejournal.com/news/midwest/2012/08/01/257898.htm",
+    "note": "Fairfield Creek fire; read via search result."
+   },
+   {
+    "label": "InciWeb — Bovee Fire update, 7 October 2022",
+    "kind": "other",
+    "url": "https://inciweb.wildfire.gov/incident-publication/nenbf-bovee/bovee-fire-update-1072022",
+    "note": "Read via search result."
+   },
+   {
+    "label": "USDA NRCS — Official Series Description: Valentine",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/V/Valentine.html",
+    "note": "Read via search result; page not reachable from the checker."
+   },
+   {
+    "label": "Nebraska Extension (Lancaster County) — Selecting Fruit Trees for Eastern Nebraska",
+    "kind": "academic",
+    "url": "https://lancaster.unl.edu/selecting-fruit-trees-eastern-nebraska/",
+    "note": "Read via search result."
+   },
+   {
+    "label": "Nebraska Extension — NebGuide G2354, Fruit Tree Cultivars for Nebraska",
+    "kind": "academic",
+    "url": "https://extensionpubs.unl.edu/publication/g2354/fruit-tree-cultivars-for-nebraska",
+    "note": "Read via search result."
+   },
+   {
+    "label": "Nebraska Extension (Lancaster County) — Bush Cherries",
+    "kind": "academic",
+    "url": "https://lancaster.unl.edu/bush-cherries",
+    "note": "Read via search result."
+   },
+   {
+    "label": "Wikipedia — Merritt Reservoir",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Merritt_Reservoir"
+   },
+   {
+    "label": "Wikipedia — Cowboy Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cowboy_Trail"
+   },
+   {
+    "label": "Wikipedia — Samuel R. McKelvie National Forest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Samuel_R._McKelvie_National_Forest"
+   },
+   {
+    "label": "Wikipedia — Crookston, Nebraska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Crookston,_Nebraska"
+   },
+   {
+    "label": "Wikipedia — Kilgore, Nebraska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kilgore,_Nebraska"
+   },
+   {
+    "label": "Wikipedia — Wood Lake, Nebraska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wood_Lake,_Nebraska"
+   },
+   {
+    "label": "Wikipedia — Cody, Nebraska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cody,_Nebraska"
+   },
+   {
+    "label": "Wikipedia — Ainsworth, Nebraska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ainsworth,_Nebraska"
+   },
+   {
+    "label": "Wikimedia Commons — Fort Niobrara National Wildlife Refuge (51535322291).jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Fort_Niobrara_National_Wildlife_Refuge_(51535322291).jpg",
+    "note": "US Fish and Wildlife Service photo, public domain."
    }
   ],
-  "confidenceNotes": "Climate values based on NOAA Valentine Lake 4SSW normals 1991–2020 and nearby Ainsworth station. Soil description follows USDA Valentine Series type location.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the grid cell’s elevation matches the town’s published 786 m, and the record awaits a reviewed station mapping, so confidence is moderate. Station figures (snowfall, hot and cold day counts, freeze dates) are the NCEI 1991–2020 normals for Valentine Miller Field. The Köppen class is computed from the grid record and is borderline: the station’s own normals classify as Dwa. Cold-air pooling in interdune valleys is inferred from terrain, not measured. Risk levels and the resilience note are editorial.",
   "climateChange": {
-   "outlook2050": "Warmer summers with rising evapotranspiration; Ogallala recharge pressure intensifies. Winter snow events fewer but more disruptive when they occur.",
-   "outlook2100": "Dune-stabilizing prairie grass cover is climate-sensitive; prolonged drought could reactivate portions of the dune field — a process observed repeatedly in the Holocene.",
+   "outlook2050": "EPA expects Nebraska summers to become hotter and drier, soils to keep drying, and water demand to rise by more than a quarter over 50 years, mostly for irrigation, while winter and spring precipitation and heavy downpours increase. No downscaled projection for Valentine is used here.",
+   "outlook2100": "EPA expects days above 37.8 °C in Nebraska to roughly double over the next 70 years. Proxy records show Sandhills dunes were active as recently as the Medieval Warm Period, and some researchers warn that warming with more fire and drought could unsettle the grass cover again; how far is not known.",
    "keyShifts": [
     {
-     "variable": "Aquifer pressure",
-     "direction": "up"
+     "variable": "Days above 37.8 °C",
+     "direction": "up",
+     "note": "EPA: likely to double in Nebraska over the next 70 years; the station now averages seven a year (1991–2020)."
     },
     {
-     "variable": "Dune mobilization risk",
-     "direction": "up"
+     "variable": "Summer soil moisture",
+     "direction": "down",
+     "note": "EPA expects drier soils as warmth raises evaporation and summer rainfall likely decreases."
     },
     {
-     "variable": "Growing season length",
-     "direction": "up"
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "Rain on the wettest four days of the year rose about 15% across the Great Plains in the last 50 years (EPA)."
+    },
+    {
+     "variable": "Summer afternoon temperature",
+     "direction": "up",
+     "note": "In the grid record, June–August afternoons for 1996–2025 run about 0.4 °C warmer than for 1991–2020."
+    },
+    {
+     "variable": "Dune stability",
+     "direction": "mixed",
+     "note": "Dunes were active during the Medieval Warm Period; whether present warming will reactivate them is uncertain."
     }
    ],
-   "resilienceNote": "The Sandhills ecosystem depends on a thin grass cover holding dunes in place; moderate warming is absorbable, but sustained megadrought would be existential."
+   "resilienceNote": "In the editor’s reading, the canyon’s shade and springs buffer heat better than the open dunes, but the relic birch at Smith Falls is not reproducing, and the grass that holds the sand depends on summer rain, which EPA expects to decrease."
   },
   "deepSections": [
    {
-    "id": "valentine-dune-grass-water",
-    "title": "Grass, sand, and the Ogallala water table",
+    "id": "valentine-grass-held-dunes",
+    "title": "A dune field held by grass",
     "paragraphs": [
-     "The Sandhills look permanent because prairie grass holds the dunes in place, but the stability is biological. Deep roots bind loose sand, while the Ogallala Aquifer sits close enough to feed interdune lakes, wet meadows, and spring-fed streams.",
-     "That makes drought more consequential than annual rainfall alone implies. If grass cover weakens and groundwater drops, the landscape can shift from quiet ranch country toward moving sand and stressed wetlands."
+     "A USGS study calls the Nebraska Sand Hills North America’s largest dune field. Depending on who draws the boundary, the region covers between about 50,800 and 61,100 km², just over a quarter of the state, and its dunes can stand more than 100 m high. They were designated a National Natural Landmark in 1984, and Valentine sits on their northern edge, where the dunes meet the Niobrara valley.",
+     "The dunes are quiet today because grass holds them. Proxy records and model studies suggest they were active as recently as the Medieval Warm Period, when much of the area was scrub desert. Where wind still breaks the sod it scoops out a blowout, bare sand colonised by specialists such as the endangered blowout penstemon, which grows only here and in a similar setting in central Wyoming."
     ]
    },
    {
-    "id": "valentine-niobrara-crossroads",
-    "title": "The Niobrara canyon as a climate crossroads",
+    "id": "valentine-water-under-sand",
+    "title": "Water under the sand",
     "paragraphs": [
-     "The Niobrara slices through the dune country and creates shaded walls, seep lines, and protected benches that host species from several biomes in one corridor. A float trip is therefore also a climate transect: prairie, ponderosa, deciduous woodland, and cool ravines repeat in quick succession.",
-     "For travelers and land scouts, the canyon is the most legible microclimate. It can feel cooler and more humid than the surrounding grass sea at midday, then collect colder air after sunset."
+     "The Sandhills sit on the Ogallala Aquifer, and the thousands of lakes and ponds in the hollows between dunes are spring-fed surface water from it. Rain alone could not keep them full: humidity is low and evaporation high, and many lakes come and go. The lakes and marshes make the region a resting place on the Central Flyway for cranes, geese and ducks.",
+     "Water is also what the climate outlook turns on. EPA notes that in Nebraska the aquifer was being depleted only in a few western areas, but expects hotter, drier summers to raise water use by more than a quarter over 50 years, mostly for irrigation. In the Sandhills, where most land has never been ploughed, that pressure would fall, in the editor’s reading, on wells, wet meadows and the grass itself."
+    ]
+   },
+   {
+    "id": "valentine-cool-canyons",
+    "title": "Cool canyons on the Niobrara",
+    "paragraphs": [
+     "East of Valentine the Niobrara has cut a valley about 60–90 m deep and 0.8–3.2 km wide, and it is the only river in Nebraska that flows directly over its bedrock. The south bank is steeper, with vertical cliffs and more than 230 waterfalls, most of them on side streams. The plains north of the river are drier, the Park Service says, because they take more sun, have different soils and take in less groundwater.",
+     "Those shaded south-bank canyons are the area’s clearest microclimate. At Smith Falls a spring-fed stream drops about 19 m into a narrow canyon kept cool by shade, and paper birch and a hybrid aspen grove survive there from the colder climate of the last glaciation. The birch is not reproducing, and warming threatens it; the Park Service counts six ecosystem types meeting in the valley."
+    ]
+   },
+   {
+    "id": "valentine-station-record",
+    "title": "What the Valentine station records",
+    "paragraphs": [
+     "The airport station at Miller Field has a long record, and its 1991–2020 normals show the range of the place. Snowfall averages about 87 cm a year, with about 14 cm in April alone. Afternoons reach 32.2 °C or more on about 41 days a year and 37.8 °C on about seven, while about 18 nights a year fall to −17.8 °C or lower.",
+     "Freezes bracket a short season: at the station the median last spring freeze falls on 12 May and the first autumn freeze on 29 September, about 140 days apart, against about 155 frost-free days in the 1 km grid estimate. Extremes on record run from −39.4 °C on 22 December 1989 to 45.6 °C on 2 July 1990."
     ]
    }
   ]
  },
  "history": {
-  "why": "Stabilized dune topography is nationally rare and produces the strongest relief in the central Plains. Interdune blowouts trap cold air in winter and create sharp micro-scale thermal differences. The Ogallala Aquifer surfaces as springs and lakes, supporting wetland mosaics inside an otherwise dry grassland. Skies stay among the darkest in the Lower 48 because Cherry County is so thinly settled. Elevation near 775 m stretches the diurnal range. The inhabited wonder is topographic: a grass-anchored dune sea dissected by a spring canyon, not a generic High Plains grid.",
-  "seasons": {
-   "summer": "Hot days, storm-filled evenings — afternoons near 31°C in July, nights cooling to about 16°C, and dramatic thunderstorms building over the grasslands in the late afternoon, sometimes with hail and spectacular lightning. The Niobrara is busy with canoes and inner tubes, the grass is green after the spring rains, and on clear nights the Milky Way blazes over one of the darkest skies in the country."
-  },
+  "why": "Valentine grew where three things meet: a river, a railroad and the edge of the dunes. The Niobrara gave water, timber and shelter in a dry grassland, which is why the army put a fort on its bank; the railroad followed in 1883. South of the river the Sandhills, grass-held dunes over the Ogallala Aquifer, proved too sandy for most homestead farms but rich in grass, so the country became cattle range. Sandy soil in a dry continental climate kept the land in grass rather than crops, and the river canyon, cut deep into that plain, holds the cooler, wooded pockets that draw visitors today.",
   "history": [
-   "In July 1906 the soldiers of the 25th Infantry, a Black regiment, were transferred from Fort Niobrara, a few kilometres east of Valentine, to Fort Brown in Brownsville, Texas. Within weeks, after a night of gunfire in Brownsville in which a white bartender was killed, the town blamed the Black soldiers. There was no real evidence, and their white officers testified that the men had been in their barracks, but President Theodore Roosevelt dishonourably discharged 167 of them without a trial. It was not until 1972 that the army reversed the discharges, after a congressman reopened the case; by then only one of the soldiers was still alive. The Brownsville Affair remains one of the great injustices in the history of the US Army — and it began in the quiet Sandhills of Nebraska.",
-   "The Niobrara valley was home to the Ponca, who built earth-lodge villages and grew corn along the river, and the surrounding grasslands were hunting grounds for the Lakota, Pawnee and others. The Sandhills themselves are a sea of grass-covered sand dunes, the largest in the Western Hemisphere, formed by wind-blown sand at the end of the last ice age and held in place by the prairie grasses. In 1880 the army built Fort Niobrara to watch over the Lakota at the nearby Rosebud reservation, and in 1882 the town of Valentine was laid out a few kilometres west, named for a Nebraska congressman. The railroad arrived in 1883, bringing cattle ranchers and homesteaders.",
-   "Most homesteaders soon discovered that 65 hectares of sandy grassland would not support a farm; in 1904 Congress passed the Kinkaid Act, allowing settlers in western Nebraska to claim 260 hectares, and the Sandhills became ranching country. Fort Niobrara closed in 1906, and in 1912 its land became a wildlife refuge with bison and elk. In 1991 Congress designated part of the Niobrara as a National Scenic River. Today Valentine is a ranching and tourist town, known for its canoeing, its dark skies and its name — every February, people from around the country send their valentines to be remailed with a heart-shaped postmark."
+   "In the Ponca language, the Park Service says, Niobrara means running or wide-flowing water, and the Pawnee, Lakota and other nations hunted and travelled through the valley. In Lakota, Valentine is called Oínažiŋ or Mnináȟaȟa Otȟúŋwahe, “station stopping place” or “water and waterfall city.” After the Great Sioux War of 1876 the army sited Fort Niobrara on the south bank of the river in 1879 and built it in 1880, to watch over Spotted Tail’s band of about 8,000 Brulé Lakota at the Rosebud Agency, in what is now South Dakota.",
+   "Valentine was founded in 1882, about 6 km west-southwest of Fort Niobrara, and named for the Nebraska congressman Edward K. Valentine; train service began on 1 April 1883, and Cherry County was created the same year. The railroad’s arrival, the Park Service says, opened the area to homesteading and cattle ranching. The 1904 Kinkaid Act let homesteaders claim about 260 ha instead of the usual 65 ha, but attempts to farm the sand generally failed, including DeWitty, a Black homestead settlement in southeastern Cherry County that lasted until the 1930s.",
+   "The fort closed in 1906 and served as a remount station until 1911; in January 1912 its grounds became Fort Niobrara National Wildlife Refuge, and the American Bison Society brought bison there in 1913. Congress designated the Niobrara National Scenic River in 1991. Valentine, a city of 2,633 at the 2020 census, remains a cattle town, celebrated at its annual Bull Bash, and each year thousands of pieces of mail are sent there to be re-mailed with a Valentine’s Day postmark."
   ],
   "deepTitle": "Dunes and soldiers",
   "deep": [
-   "The Brownsville Affair grew out of a Texas town's resentment of Black soldiers. After the shooting, local officials produced spent cartridges they said came from army rifles, but investigators later suggested they had been planted. Roosevelt's decision, announced after the 1906 elections to avoid losing Black votes, caused outrage across the country, and Senator Joseph Foraker of Ohio fought the discharges for years. In 1972 the army cleared the soldiers' records, and the last surviving soldier, Dorsie Willis, received $25,000 in compensation.",
-   "The Sandhills hold one of the largest stores of fresh water in North America, the Ogallala Aquifer, which lies just below the dunes and rises to the surface in thousands of lakes and wetlands. The sand absorbs rain like a sponge, so few streams flood. That water makes the Sandhills a haven for migrating birds and allows ranchers to raise cattle on the grass; the debate over drilling more wells for irrigation is one of the most important in the region.",
-   "The Niobrara River valley is a biological crossroads where eastern deciduous forest, northern boreal forest and western pine forest meet, along with several types of prairie. Paper birch, a tree of the north woods, survives in shaded side canyons, a relic of the ice age. Smith Falls, the tallest waterfall in Nebraska, pours over a cliff into the river. Fossil beds along the river have yielded rhinoceroses, camels and horses that roamed the region millions of years ago.",
-   "Fort Niobrara National Wildlife Refuge began with a gift: in 1912 a Nebraska rancher donated six bison and a herd of elk to restock the land, at a time when bison were nearly extinct. Today the refuge's bison herd numbers several hundred, and visitors can watch them grazing on the hills above the river. Cattle ranching still dominates Cherry County, which is larger than the state of Connecticut and has fewer than six thousand people."
+   "Fort Niobrara’s garrison included Black regiments. The 9th Cavalry, the Buffalo Soldiers, served there in the 1880s, and the 25th Infantry was stationed at the fort from 1902 until July 1906, on good terms with the town. Two weeks after the regiment reached Fort Brown in Brownsville, Texas, on 28 July 1906, a bartender was shot dead and a police lieutenant wounded on the night of 13 August, and townspeople blamed the soldiers, although their white officers said the men had been in barracks.",
+   "On the Inspector General’s recommendation, President Theodore Roosevelt discharged 167 of the soldiers without honour, costing them their pensions; the administration held the news until after the 1906 congressional elections. Senator Joseph B. Foraker of Ohio fought the decision, and only fourteen men were later reinstated. After the historian John D. Weaver’s 1970 book, a new army investigation cleared the men, and in 1972 their records were changed to honourable discharges. One soldier was still alive; Congress voted him a tax-free pension.",
+   "The town has other oddities. As late as 1967 the boundary between the Central and Mountain time zones ran down the middle of Main Street, so the two curbs kept clocks an hour apart. South of town the Bryan Bridge, a steel arched cantilever truss built in 1932, is still open to traffic over the Niobrara just west of the modern US 83 bridge and is listed on the National Register of Historic Places.",
+   "Not all the trees around Valentine are native. In 1902 Roosevelt proclaimed the Niobrara Forest Reserve in Cherry County, and most of its pine stands were later planted by hand; in 1971 its Niobrara Division became the Samuel R. McKelvie National Forest. Eastern redcedar, native but once kept in check by prairie fire, was planted widely in windbreaks and is now one of the main threats to Sandhills grassland."
   ]
  },
  "hero": {
   "file": "Fort Niobrara National Wildlife Refuge (51535322291).jpg",
-  "alt": "Niobrara River valley grasslands and pine breaks near Valentine, Nebraska"
+  "alt": "A scenic overlook at Fort Niobrara National Wildlife Refuge, Valentine, Nebraska (US Fish and Wildlife Service photo, 22 July 2021)"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Valentine elevation 786 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valentine,_Nebraska",
+    "quote": "elevation_ft 2579 (GNIS 2397108) — 2,579 ft is 786 m",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Valley 60–90 m deep, 0.8–3.2 km wide east of Valentine; south bank steeper",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/niob/learn/nature/naturalfeaturesandecosystems.htm",
+    "quote": "East of Valentine, the Niobrara has cut a valley 200 to 300 feet deep and between one-half to two miles wide.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Valentine just north of the Niobrara, northern edge of the Sandhills",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valentine,_Nebraska",
+    "quote": "Valentine is immediately north of the Niobrara River, on the northern edge of the Sandhills physiographic region.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Dunes more than 100 m high",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sandhills_(Nebraska)",
+    "quote": "Dunes in the Sandhills may exceed 330 ft (100 m) in height.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Six ecosystem types meet in the valley",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/niob/learn/nature/naturalfeaturesandecosystems.htm",
+    "quote": "Six major ecosystem types converge in the valley including northern boreal forest, ponderosa pine forest, eastern deciduous forest, tallgrass prairie, mixed-grass prairie, and shortgrass prairie.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "USGS: North America’s largest dune field",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/new-geochemical-evidence-origin-north-americas-largest-dune-field-nebraska-sand-hills",
+    "quote": "The Nebraska Sand Hills region is the largest dune field in North America and has diverse aeolian landforms.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Only river in Nebraska flowing over its bedrock; over 230 waterfalls; north plains drier",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/niob/learn/nature/naturalfeaturesandecosystems.htm",
+    "quote": "the only river in Nebraska that flows directly over its bedrock substrate ... steeper on the south bank with vertical cliffs and over 230 waterfalls.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Plains north of the river drier from more sun",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/niob/learn/nature/naturalfeaturesandecosystems.htm",
+    "quote": "The plains north of the river have drier conditions due to more sun exposure, different soil types, and less ground water infiltration.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Smith Falls canyon narrow, shaded, cool; paper birch and hybrid aspen; birch not reproducing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Smith_Falls_State_Park",
+    "quote": "As the canyon is narrow and sheltered from direct sunlight, it is much cooler ... home to paper birch and an endemic hybrid grove of quaking aspen and bigtooth aspen.",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[1]",
+    "claim": "Smith Falls 19 m, highest in Nebraska, footbridge; about 19 km east",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Smith_Falls_State_Park",
+    "quote": "Smith Falls, at 63 feet (19 m), is the highest waterfall in the state ... 12 miles (19 km) east-northeast of Valentine ... footbridge across the river",
+    "via": "page"
+   },
+   {
+    "field": "place.climate (seasons, feel)",
+    "claim": "Winter afternoons about 3 °C, nights about −10 °C; summer about 30 °C / 15 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal winter meanHighC 3.2, meanLowC −9.8; summer meanHighC 29.9, meanLowC 15.0 (Daymet 1996–2025)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience",
+    "claim": "Annual precipitation about 572 mm; June wettest about 103 mm; winter about 41 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 571.6; June 103.3 mm; winter precipMm 40.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Snow on the ground about 84 days; about 15 days above 35 °C; frost-free 155 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "snowpackDays 83.8; daysAbove35C 14.5; frostFreeDays 155",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfa from the grid record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan mean −4.1 °C, July mean 24.2 °C, Jan 10.8 mm vs June 103.3 mm (ratio under 10): Dfa",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Station snowfall normals 1991–2020, about 87 cm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024032.csv",
+    "quote": "MLY-SNOW-NORMAL 4.4, 6.5, 6.0, 5.6, 0.1, 0, 0, 0, 0, 2.0, 4.6, 5.0 inches (34.2 in a year)",
+    "via": "page"
+   },
+   {
+    "field": "risks.extremeHeat",
+    "claim": "41.3 days ≥32.2 °C, 7.0 days ≥37.8 °C, 17.9 nights ≤−17.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024032.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 41.3; ANN-TMAX-AVGNDS-GRTH100 7.0; ANN-TMIN-AVGNDS-LSTH000 17.9",
+    "via": "page"
+   },
+   {
+    "field": "growability.homeGarden",
+    "claim": "Median last freeze 12 May, first freeze 29 September, 140 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024032.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 05/12; ANN-TMIN-PRBFST-T32FP50 09/29; ANN-TMIN-PRBGSL-T32FP50 140.0",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Record extremes −39.4 °C (22 Dec 1989) and 45.6 °C (2 Jul 1990)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valentine,_Nebraska",
+    "quote": "Extreme temperatures officially range from −39 °F (−39.4 °C) on December 22, 1989, to 114 °F (45.6 °C) on July 2, 1990",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA zone 5a",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NE300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map, Nebraska: Valentine’s dot sits in the 5a shade (−28.9 to −26.1 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Valentine series: very deep, excessively drained, eolian sand; type location Cherry County; moderately acid to neutral; over 5,000,000 acres",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/V/Valentine.html",
+    "quote": "very deep excessively drained soils formed in eolian sands ... Typical Pedon and Type Location was moved ... to Cherry County ... Estimated acreage is over 5,000,000 acres.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability.orchard",
+    "claim": "Home-orchard choices apples, pears, sour cherries, plums; apricots bloom early",
+    "verdict": "supported",
+    "sourceUrl": "https://lancaster.unl.edu/selecting-fruit-trees-eastern-nebraska/",
+    "quote": "Choices for the home orchard are therefore best made from a list that includes apples, pears, sour cherries, and plums.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability.orchard",
+    "claim": "Harder westward: low rainfall, humidity, high winds, elevation, soil pH",
+    "verdict": "supported",
+    "sourceUrl": "https://extensionpubs.unl.edu/publication/g2354/fruit-tree-cultivars-for-nebraska",
+    "quote": "more difficult to grow fruit trees because of a combination of low rainfall, low humidity, high winds, greater elevation, and higher soil pH",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability.growsWell",
+    "claim": "Bush cherries hardy to zone 2, can go in a windbreak",
+    "verdict": "supported",
+    "sourceUrl": "https://lancaster.unl.edu/bush-cherries",
+    "quote": "extremely hardy (Zone 2) ... You can plant them in a windbreak enhancing the structure while supplying delicious cherries to you and wildlife.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.wildfire",
+    "claim": "Fairfield Creek fire, lightning, July 2012, Keya Paha, Brown, Cherry, 66,745 acres",
+    "verdict": "supported",
+    "sourceUrl": "https://www.insurancejournal.com/news/midwest/2012/08/01/257898.htm",
+    "quote": "lightning-sparked fire ... north and south of the Niobrara River in Keya Paha and Brown counties, and part of Cherry County; Fairfield Fire at 66,745 acres",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.wildfire",
+    "claim": "2012 record broken in 2026; Morrill Fire largest in state history, 643,361 acres",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morrill_Fire",
+    "quote": "burned 643,361 acres (260,359 ha) ... by far the largest wildfire in Nebraska state history.",
+    "via": "page"
+   },
+   {
+    "field": "risks.wildfire",
+    "claim": "2026 broke the 2012 state record",
+    "verdict": "supported",
+    "sourceUrl": "https://nsco.unl.edu/news/wildfires-set-state-record-acres-burned",
+    "quote": "2026 has already set a record for most documented acres burned by wildfire in the state, breaking the 2012 record",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.smoke",
+    "claim": "Bovee fire near Halsey, October 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://inciweb.wildfire.gov/incident-publication/nenbf-bovee/bovee-fire-update-1072022",
+    "quote": "The Bovee Fire, which started 3 miles southwest of Halsey, Nebraska, on October 2, 2022 ... 18,930 acres",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.storm",
+    "claim": "December 2022 blizzard: several days, Sandhills drifts, multi-day closures",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lbf/December2022Blizzard",
+    "quote": "several days worth of blizzard conditions to much of western and north central Nebraska ... drifts of snow in the Sandhills and multi-day highway and interstate closures",
+    "via": "page"
+   },
+   {
+    "field": "risks.extremeCold",
+    "claim": "Valentine Airport −33 °F on 15 Feb 2021, a record for the date",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lbf/ArcticBlast2021",
+    "quote": "Feb. 15, 2021 ... Valentine Record low temperature of -33°, previous record of -28° set in 2007",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "EPA: water use up >25% in 50 years; 100 °F days double in 70 years; wettest four days +15%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ne.pdf",
+    "quote": "increase the use of water by more than 25 percent during the next 50 years ... days per year above 100°F is likely to double",
+    "via": "page"
+   },
+   {
+    "field": "risks.drought / flood",
+    "claim": "EPA: summer rainfall likely to decrease; heavy downpours increasing; aquifer depleted only in a few western areas",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ne.pdf",
+    "quote": "average rainfall during summer is likely to decrease ... heavy downpours will account for an increasing fraction of all precipitation",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Area 50,760–61,100 km², just over a quarter of the state, NNL 1984",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sandhills_(Nebraska)",
+    "quote": "covering just over one quarter of the state. The dunes were designated a National Natural Landmark in 1984.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Dunes active in Medieval Warm Period; blowout penstemon endangered",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sandhills_(Nebraska)",
+    "quote": "likely had active sand dunes as recently as the Medieval Warm Period ... Much of the area was a scrub desert",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Lakes spring-fed from Ogallala; Central Flyway; most land never ploughed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sandhills_(Nebraska)",
+    "quote": "The Sandhills' thousands of ponds and lakes are spring-fed surface water areas of the Ogallala Aquifer.",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[0]",
+    "claim": "Class I–II rapids, Class III Rocky Ford, outfitters, weekend crowds",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/getaway-niob.htm",
+    "quote": "This portion is suitable for beginners, who can usually handle the Class I and Class II rapids ... the Class III Rocky Ford rapid",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[2]",
+    "claim": "Fort Niobrara NWR waterfall hike, driving tour with prairie dogs, elk, bison",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/getaway-niob.htm",
+    "quote": "Hike to one of the most beautiful waterfalls in the river valley at Fort Niobrara National Wildlife Refuge. Take a driving tour ... prairie dogs, elk, and bison.",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[3]",
+    "claim": "Merritt Reservoir dark-sky location, Nebraska Star Party, SRA on east side",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Merritt_Reservoir",
+    "quote": "Merritt Reservoir State Recreation Area is adjacent to the eastern side of the reservoir ... a noted dark-sky location, is the location of the annual Nebraska Star Party.",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[4]",
+    "claim": "Cowboy Trail bridge 400 m long, 45 m high, east of Valentine",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cowboy_Trail",
+    "quote": "The bridge across the Niobrara River east of Valentine is a quarter-mile long (400 m) and 148 feet (45 m) high",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[5]",
+    "claim": "Valentine NWR 71,516 acres in the Sandhills",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/valentine",
+    "quote": "established by Congress in 1935 in the Nebraska Sandhills ... The 71,516-acre refuge protects a unique ecosystem of native grass prairies and wetlands",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[6] / history.deep[3]",
+    "claim": "McKelvie: 1902 reserve, 1971 designation, hand-planted pine islands",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Samuel_R._McKelvie_National_Forest",
+    "quote": "The forest is a combination of prairie grasslands and pine forest “islands”. Most of the existing forested sections were manmade, planted by hand",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[0]",
+    "claim": "Valentine 2,633 (2020), founded 1882, named for Edward K. Valentine",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valentine,_Nebraska",
+    "quote": "Valentine was founded in 1882 ... train service began on April 1, 1883. It was named for Edward K. Valentine, a Nebraska representative.",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[1]",
+    "claim": "Crookston 71 (2020); 1885; W. T. Crook",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crookston,_Nebraska",
+    "quote": "The population was 71 at the 2020 census. Crookston got its start in the year 1885 ... named for W. T. Crook, a railroad official.",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[2]",
+    "claim": "Kilgore 63 (2020); Boulware 1883, Georgia, Kilgore 1904",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kilgore,_Nebraska",
+    "quote": "Kilgore was founded, under the name of Boulware, in 1883 ... renamed Georgia ... changed in 1904 to Kilgore",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[3]",
+    "claim": "Wood Lake 46 (2020); 1882; trees at a nearby lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wood_Lake,_Nebraska",
+    "quote": "Wood Lake was founded in 1882 when the Fremont, Elkhorn and Missouri Valley Railroad was extended to that point. It was named for the trees at a nearby lake",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[4]",
+    "claim": "Cody 168 (2020); platted 1886; Thomas Cody",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cody,_Nebraska",
+    "quote": "the village had a total population of 168. Cody was platted in 1886 ... named for Thomas Cody, a railroad foreman.",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[5]",
+    "claim": "Ainsworth 1,616 (2020); Brown County seat; platted 1883",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ainsworth,_Nebraska",
+    "quote": "county seat of Brown County ... its population was 1,616. Ainsworth was platted in 1883 when the railroad was extended to that point.",
+    "via": "page"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "Cherry County 5,455 people, 2,427 households, 2,979 housing units (2020); US 20, US 83",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cherry_County,_Nebraska",
+    "quote": "As of the 2020 census, there were 5,455 people, 2,427 households ... There were 2,979 housing units",
+    "via": "page"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "Open Plains Transit weekday dial-a-ride",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valentine,_Nebraska",
+    "quote": "Open Plains Transit provides dial-a-ride transit service on weekdays.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Niobrara in Ponca means running or wide-flowing waters; Pawnee, Lakota hunted there",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/niob/learn/historyculture/index.htm",
+    "quote": "In the Ponca language, “Niobrara” means running waters or wide-flowing waters. Pawnee, Lakota, and other tribes also hunted and traveled through the Niobrara River valley.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Lakota names for Valentine",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valentine,_Nebraska",
+    "quote": "In the Lakota language, Valentine is known as Oínažiŋ or Mnináȟaȟa Otȟúŋwahe, meaning “station stopping place” or “water and waterfall city”.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Site chosen by Crook 1879, built 1880, south bank; Spotted Tail’s 8,000 Brulé at Rosebud",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Niobrara",
+    "quote": "The site of Fort Niobrara was selected by General George Crook in 1879 and the fort was occupied and constructed in 1880.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Valentine four miles west of the fort",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Niobrara",
+    "quote": "in 1882 Valentine, Nebraska came into existence, located only four miles west of the fort headquarters.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Railroad 1883 opened area to homesteading and ranching",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/niob/learn/historyculture/index.htm",
+    "quote": "The arrival of the Fremont, Elkhorn and Missouri Valley Railroad in 1883 opened the area to homesteading and cattle ranching.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Kinkaid Act 640 vs 160 acres; DeWitty",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sandhills_(Nebraska)",
+    "quote": "The 1904 Kinkaid Act allowed homesteaders to claim 640 acres (260 ha) ... these attempts generally failed. This included Nebraska's largest black settlement, DeWitty",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Fort closed 1906, remount to 1911, refuge 1912; 9th Cavalry",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/000/buffalo-soldiers-of-fort-niobrara.htm",
+    "quote": "The fort was closed in 1906, but served as a remount station until 1911. In 1912, the military fort's grounds were designated as a National Wildlife Refuge",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Refuge 11 January 1912; bison 1913",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Niobrara_National_Wildlife_Refuge",
+    "quote": "culminated in the creation of the refuge on January 11, 1912 ... The American Bison Society brought a bison herd to the reservation in 1913",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Scenic river authorized 1991",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/nps-geodiversity-atlas-niobrara-national-scenic-river-nebraska.htm",
+    "quote": "Authorized on May 24, 1991, NIOB contains approximately 11,776 hectares (29,101 acres)",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Bull Bash; cattle town",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/niob/learn/historyculture/index.htm",
+    "quote": "Today, Valentine is still a cattle town at heart. The ranching heritage is celebrated on Main Street at the annual Bull Bash.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "25th Infantry 1902–July 1906, good relations",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Niobrara",
+    "quote": "The black segregated U.S. 25th Infantry Regiment was stationed at the fort from 1902 to July 1906 ... had good relations with the Nebraskan community",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0-1]",
+    "claim": "Brownsville: 28 July arrival, 13 August shooting, 167 discharged, news held, 14 reinstated, 1972",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brownsville_affair",
+    "quote": "On the night of August 13, 1906, bartender Frank Natus was killed and police lieutenant M. Yonacio (“Joe”) Dominguez was wounded",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "One survivor, tax-free pension; Weaver 1970; Foraker of Ohio",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brownsville_affair",
+    "quote": "Only one man had survived to that time; Congress passed an act to provide him with a tax-free pension.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Time zones split Main Street 1967; Bryan Bridge 1932 NRHP",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valentine,_Nebraska",
+    "quote": "As late as 1967, Valentine was split between two time zones ... Designed by Josef Sorkin and built in 1932, the Bryan Bridge is made of steel",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Eastern redcedar planted as windbreaks, now a threat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sandhills_(Nebraska)",
+    "quote": "Native to the region but controlled by wildfires prior to European settlement, the trees were planted in great numbers as a windbreak",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file: public domain, describes Fort Niobrara NWR overlook, Valentine",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Niobrara_National_Wildlife_Refuge_(51535322291).jpg",
+    "quote": "Scenic Overlook of the Fort Niobrara National Wildlife Refuge, Valentine Nebraska July 22, 2021 Photo: Sandra Uecker\\USFWS ... Public Domain Mark",
+    "via": "page"
+   },
+   {
+    "field": "nearbyContrasts",
+    "claim": "Rapid City 3.9/28.4 °C, 492.7 mm; Scottsbluff 377.8 mm, 20.5 days >35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "rapid-city-sd winter meanHighC 3.9, summer 28.4, precip 492.7; scottsbluff-ne precip 377.8, daysAbove35C 20.5",
+    "via": "datasheet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.growability.growsWell[0]",
+    "was": "Tart cherries such as North Star and Montmorency",
+    "now": "Tart (sour) cherries",
+    "why": "The named cultivars were not found in any Extension source reached; Extension lists sour cherries among home-orchard choices."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "Sweet cherries",
+    "now": "Apricots, which bloom early and are exposed to spring frost",
+    "why": "No source found for sweet cherries; Nebraska Extension says apricots bloom so early they are very susceptible to spring frost."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Nebraska Extension names apples, pears, plums and tart cherries as the home-orchard choices, with North Star, Montmorency and Balaton among the dependable tart cherries, and warns that fruit gets harder to grow westward because of low rain, low humidity, high winds and higher soil pH. Bush cherries, rated hardy to zone 2, can be planted in a windbreak.",
+    "now": "Nebraska Extension advises choosing home-orchard fruit from apples, pears, sour cherries and plums, because apricots bloom so early that spring frost catches them; its NebGuide on fruit-tree cultivars warns that fruit trees get harder to grow westward because of low rainfall, low humidity, high winds, greater elevation and higher soil pH. Bush cherries, rated hardy to zone 2, can be planted in a windbreak.",
+    "why": "Cultivar names (North Star, Montmorency, Balaton) not confirmed by any source reached; wording aligned with the Extension passages found."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "In July 2012 the lightning-caused Fairfield Creek fire burned about 27,000 ha along the Niobrara in Keya Paha, Brown and Cherry counties, in Nebraska’s record fire year; EPA expects hotter, drier summers.",
+    "now": "In July 2012 the lightning-caused Fairfield Creek fire burned about 27,000 ha along the Niobrara in Keya Paha, Brown and Cherry counties, in what was then Nebraska’s record fire year; in March 2026 the Morrill Fire burned about 260,000 ha in five counties of western Nebraska, by far the largest wildfire in state history. EPA expects hotter, drier summers.",
+    "why": "2012 is no longer Nebraska’s record fire year: the Nebraska State Climate Office reported in March 2026 that that year’s fires broke the 2012 record; the Morrill Fire is added."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "No recurring local smoke source was found, but large grass fires such as Fairfield Creek in 2012 and the Bovee fire near Halsey in 2022 burned in the Sandhills.",
+    "now": "Large grass fires do burn in and near the Sandhills: Fairfield Creek along the Niobrara in 2012, the Bovee fire near Halsey in 2022 and the Morrill Fire in western Nebraska in 2026, the largest in state history.",
+    "why": "‘No recurring local smoke source was found’ is a not-found claim; replaced with sourced fires, including the 2026 Morrill Fire."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "Valentine lies in north-central Nebraska, in the middle of the continent; it has no coastal exposure at all.",
+    "now": "Valentine lies in north-central Nebraska, in the middle of the continent, far from any coast.",
+    "why": "Dropped the absolute absence wording; geography alone supports the low rating."
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "was": "A national forest in Cherry County that is mostly grassland, with hand-planted pine stands and blowouts where wind has opened the sand.",
+    "now": "A national forest entirely within Cherry County, a mix of prairie grassland and pine-forest ‘islands’, most of them planted by hand; Merritt Reservoir lies just to its south and east.",
+    "why": "‘Mostly grassland’ and blowouts in the forest were not supported by the McKelvie page (blowouts came from a general Sandhills page); rewritten to the forest page’s wording."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "because they take more sun and hold less groundwater.",
+    "now": "because they take more sun, have different soils and take in less groundwater.",
+    "why": "NPS gives three reasons: more sun exposure, different soil types and less ground water infiltration."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "depends on rain that EPA expects to fall less reliably in summer.",
+    "now": "depends on summer rain, which EPA expects to decrease.",
+    "why": "EPA says average summer rainfall is likely to decrease; it says nothing about reliability."
+   },
+   {
+    "field": "experience.texture",
+    "was": "exposed to grass fires in summer and blizzards in winter.",
+    "now": "exposed to grass fires and to winter blizzards.",
+    "why": "The large Sandhills fires cited include one in July (2012) and one in March (2026), so fire is not a summer-only hazard."
+   },
+   {
+    "field": "history.why",
+    "was": "which is why the army put a fort on its bank and the railroad came.",
+    "now": "which is why the army put a fort on its bank; the railroad followed in 1883.",
+    "why": "No source says the river drew the railroad; NPS dates the railroad’s arrival to 1883."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Valentine was founded in 1882, a few kilometres west of the fort,",
+    "now": "Valentine was founded in 1882, about 6 km west-southwest of Fort Niobrara,",
+    "why": "Wikipedia (Fort Niobrara) gives ‘only four miles west of the fort headquarters’; coordinates put the town about 6 km west-southwest."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Ranchers had begun running cattle on the Sandhills in the 1870s.",
+    "now": "The railroad’s arrival, the Park Service says, opened the area to homesteading and cattle ranching.",
+    "why": "The 1870s cattle claim is marked ‘citation needed’ on Wikipedia; replaced with the NPS statement."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "still carries traffic over the Niobrara beside the modern US 83 bridge",
+    "now": "is still open to traffic over the Niobrara just west of the modern US 83 bridge",
+    "why": "Wikipedia places the Bryan Bridge ‘just to the west’ of the US 83 bridge; ‘beside’ implies touching."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "and pine was later planted there by hand on the open dunes; in 1971 it was renamed the Samuel R. McKelvie National Forest.",
+    "now": "and most of its pine stands were later planted by hand; in 1971 its Niobrara Division became the Samuel R. McKelvie National Forest.",
+    "why": "McKelvie page: forested sections mostly planted by hand; in 1971 Nixon designated the Niobrara Division as the McKelvie forest (not a simple rename of the 1902 reserve). ‘On the open dunes’ is unsourced."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Scenic overlook at Fort Niobrara National Wildlife Refuge near Valentine, Nebraska, photographed by the US Fish and Wildlife Service in July 2021",
+    "now": "A scenic overlook at Fort Niobrara National Wildlife Refuge, Valentine, Nebraska (US Fish and Wildlife Service photo, 22 July 2021)",
+    "why": "Matched to the Commons description (‘Scenic Overlook of the Fort Niobrara National Wildlife Refuge, Valentine Nebraska July 22, 2021’)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "history.seasons.summer",
+    "claim": "Hot days, storm-filled evenings — afternoons near 31°C in July, nights cooling to about 16°C, and dramatic thunderstorms building over the grasslands in the late afternoon, sometimes with hail and spectacular lightning. The Niobrara is busy with canoes and inner tubes, the grass is green after the spring rains, and on clear nights the Milky Way blazes over one of the darkest skies in the country.",
+    "why": "Legacy overlay that overrides experience.seasons.summer; ‘one of the darkest skies in the country’, hail and lightning had no source. The verified experience.seasons.summer now shows."
+   }
+  ]
  }
 }

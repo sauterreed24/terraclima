@@ -772,6 +772,36 @@
    "place": "cannon-beach-or",
    "on": "2026-12-11",
    "decision": "Elevation 14 m (GNIS 46 ft); no sentence states it. Tsunami hazard follows DOGAMI and city wording; arrival time and survival estimates cited as read through search results because oregon.gov is unreachable. Zone 9a from the USDA 2023 map."
+  },
+  {
+   "place": "valentine-ne",
+   "on": "2026-12-11",
+   "decision": "Elevation 786 m (GNIS 2,579 ft). Köppen Dfa from the datasheet (borderline; the station's normals give Dwa, as confidenceNotes says). Zone 5a from the USDA 2023 map. 'Largest' worded as USGS's 'North America's largest dune field'. Snowfall series from Valentine (USW00024032) NCEI 1991–2020 normals. Wildfire note updated for the March 2026 Morrill Fire, now Nebraska's largest."
+  },
+  {
+   "place": "loess-hills-ia",
+   "on": "2026-12-11",
+   "decision": "Landform region: the text names the settlement the figures describe. Elevation 305 m kept (GNIS). Zone 5b from the USDA 2023 map. thermal-belt and frost-hollow tags kept as inferences from the AVA's hillside description, stated as such. Thompson's flight dated October 1858 per his own page."
+  },
+  {
+   "place": "flint-hills-ks",
+   "on": "2026-12-11",
+   "decision": "Region represented by Cottonwood Falls (coordinates about 300 m from its GNIS point); elevation 368 m (GNIS). Snowfall series replaced with Cottonwood Falls (USC00141858) NCEI 1991–2020 monthly normals (about 27 cm, provisional November–March), noted in confidenceNotes; the old series summed to 33 cm with no source. cold-air-pool kept as an inference, labelled so."
+  },
+  {
+   "place": "eureka-springs-ar",
+   "on": "2026-12-11",
+   "decision": "Elevation 430 m kept (GNIS 433 m, within 5 m). Zone 7a (borderline 7b). The station (USC00032356) has no NCEI 1991–2020 normals file, so the stored snowfall series stays unverified; the text states no amount; added to backlog 0k. Hospital conversion dates disagree between sources; the text gives what the sources agree on."
+  },
+  {
+   "place": "brookings-or",
+   "on": "2026-12-11",
+   "decision": "Elevation 67 m (GNIS). Chetco effect described from the Forest Service's foehn description; how often it adds to winter warmth is stated as an inference. Station normals rest on 10–17 years (NCEI), as confidenceNotes says. Zone 10a in a small pocket with 9b on higher ground."
+  },
+  {
+   "place": "medford-or",
+   "on": "2026-12-11",
+   "decision": "Elevation 437 m (GNIS 1,434 ft). Zone 8b from the USDA 2023 map. Almeda Fire with its date and source figures. The 'no passenger trains' statement is attributed to Wikipedia, which states it."
   }
  ]
 }
