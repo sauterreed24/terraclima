@@ -25,8 +25,8 @@
    "marine-layer"
   ],
   "summaryShort": "A cool, rain-heavy harbor town at the Chetco River’s mouth, where on some days a northeast wind down the valley sweeps away the marine layer and brings sudden warmth.",
-  "summaryImmersive": "Brookings sits on terraces above the mouth of the Chetco River, Oregon’s southernmost coastal city. Most days belong to the outer coast. Winter afternoons average near 13 °C and nights near 6 °C, and about 2,130 mm of rain falls in an average year, almost half of it from December to February, while July is nearly dry. Summer afternoons stay near 20 °C. Then, on some days, the pattern flips. When pressure is high inland and the flow aloft runs northeast to southwest, parallel to the Chetco’s valley, air pours down from the Klamath Mountains, warms as it sinks and pushes the marine layer offshore. A National Weather Service study recorded days when Brookings passed 32 °C while Crescent City, to the south, stayed below about 21 °C. The same east wind drove the 2017 Chetco Bar Fire toward town.",
-  "whyDistinct": "The Chetco River drains a basin aligned northeast to southwest out of the Klamath Mountains. When high pressure builds over the interior and the low-level flow lines up with that basin, air descending toward the sea is compressed and warms, and if the offshore flow is strong enough it scours away the marine layer that usually sits over the town. A 1992 National Weather Service study found that Brookings then matches or beats temperatures just inland, and that such hot spells rarely last more than two days in a row. On ordinary days the cold ocean rules, so the effect shows in the extremes rather than in the averages.",
+  "summaryImmersive": "Brookings sits on terraces above the mouth of the Chetco River, Oregon’s southernmost coastal city. Most days belong to the outer coast. Winter afternoons average near 13 °C and nights near 6 °C, and about 2,130 mm of rain falls in an average year, almost half of it from December to February, while July is nearly dry. Summer afternoons stay near 20 °C. Then, on some days, the pattern flips. When pressure is high inland and the flow aloft runs northeast to southwest, parallel to the Chetco’s valley, air pours down from the Klamath Mountains, warms as it sinks and pushes the marine layer offshore. A National Weather Service study recorded days when Brookings passed 32 °C while Crescent City, to the south, stayed below about 21 °C. The same northeast wind drove the 2017 Chetco Bar Fire toward town.",
+  "whyDistinct": "The Chetco River drains a basin aligned northeast to southwest out of the Klamath Mountains. When high pressure builds over the interior and the low-level flow lines up with that basin, air descending toward the sea is compressed and warms, and if the offshore flow is strong enough it scours away the marine layer that usually sits over the town. A 1992 National Weather Service study found that Brookings then matches or beats temperatures just inland, and that such hot spells rarely last more than two days in a row. On ordinary days the ocean sets the temperature, and in the atlas record Brookings’ seasonal averages sit within 0.5 °C of Port Orford’s; the effect shows in the extremes rather than the means.",
   "climate": {
    "tempHighC": [
     13,
@@ -126,9 +126,9 @@
     "Scab-prone apple varieties in the humid coastal air",
     "Melons and other crops that need summer heat"
    ],
-   "homeGarden": "OSU’s coastal vegetable guide warns that cold rain, wind and cool nights keep soils cold well into summer: cover tomatoes, peppers and basil with cloches and pick short-season varieties. Beets, chard, potatoes and onions do well; the 2023 USDA map shades the Brookings coast zone 10a.",
+   "homeGarden": "OSU’s coastal vegetable guide warns that cold rain, wind and cool nights keep soils cold well into summer: cover tomatoes, peppers and basil with cloches and pick short-season varieties. OSU’s coastal crop guide rates beets, chard, potatoes and onions as good performers; the 2023 USDA map marks a small zone 10a pocket on the coast just north of the California line.",
    "hardinessZone": "10a",
-   "orchard": "OSU Extension lists ‘Chehalis’, ‘Prima’ and ‘Liberty’ apples as suited to the coastal region and warns that the coast’s humidity and still air raise scab risk, so choose resistant varieties and avoid wetting the leaves."
+   "orchard": "OSU Extension names scab-resistant apples such as ‘Chehalis’, ‘Liberty’ and ‘Prima’, and warns that the Oregon coast’s high humidity and low air flow raise scab risk: prune for air circulation and water at the base of the tree."
   },
   "risks": {
    "wildfire": {
@@ -149,7 +149,7 @@
    "extremeHeat": {
     "level": "low",
     "trend": "worsening",
-    "note": "The Brookings station averages about one day a year at or above 32 °C (1991–2020 normals), but an east wind pushed it to a record 42 °C on 8 July 2008."
+    "note": "The Brookings station averages about one day a year at or above 32 °C (1991–2020 normals), but it reached a record 42 °C on 8 July 2008, a day when Crescent City, about 34 km south-southeast, recorded only about 20 °C."
    },
    "extremeCold": {
     "level": "very-low",
@@ -159,7 +159,7 @@
    "smoke": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "In August 2017 smoke from the Chetco Bar Fire hazed Brookings and Gold Beach and, on 21 August, grounded firefighting aircraft (USFS, InciWeb)."
+    "note": "In August 2017 smoke from the Chetco Bar Fire hazed Brookings and Gold Beach and, on 21 August, limited the use of firefighting aircraft (USFS, InciWeb)."
    },
    "storm": {
     "level": "elevated",
@@ -169,12 +169,12 @@
    "landslide": {
     "level": "moderate",
     "trend": "mixed",
-    "note": "Steep slopes and heavy rain make landslides common in the Chetco basin; the Hooskanaden Slide north of town closed US 101 in February 2019."
+    "note": "Heavy rain, steep slopes and landslides keep erosion high in the Chetco basin; a surge of the Hooskanaden Slide north of town closed US 101 in late February 2019."
    },
    "coastal": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "The 2011 tsunami from Japan sent a surge nearly 2.4 m high into the Port of Brookings Harbor, wrecking docks; the Cascadia subduction zone offshore last ruptured in January 1700."
+    "note": "The 2011 tsunami from Japan sent a surge estimated at nearly 2.4 m high into the Port of Brookings Harbor, wrecking docks; the Cascadia subduction zone offshore last ruptured in January 1700."
    }
   },
   "scores": {
@@ -237,13 +237,13 @@
     "name": "Smith River",
     "role": "village",
     "population": "906 (2020)",
-    "note": "Just across the California line, about 18 km southeast; farms on the coastal plain grow Easter lily bulbs."
+    "note": "Just across the California line, about 18 km southeast; it calls itself the “Lily Bulb Capital of the World”, and farms on the coastal plain grow Easter lily bulbs."
    },
    {
     "name": "Pistol River",
     "role": "hamlet",
     "population": "89 (2020)",
-    "note": "About 27 km north-northwest, at the north end of the Samuel H. Boardman corridor; the old northern edge of Chetco territory."
+    "note": "About 27 km north-northwest, beyond the north end of the Samuel H. Boardman corridor; the old northern edge of Chetco territory."
    },
    {
     "name": "Gold Beach",
@@ -275,7 +275,7 @@
     "label": "Azalea Park",
     "kind": "seasonal",
     "season": "spring",
-    "note": "A city park of about 13 ha where wild azaleas bloom in late spring; the town’s Azalea Festival is held here."
+    "note": "A city park of about 13 ha with five species of wild azaleas that bloom in spring; several of the town’s events are held here."
    },
    {
     "label": "Wheeler Ridge bomb site trail",
@@ -299,7 +299,7 @@
    {
     "placeId": "medford-or",
     "label": "Medford, OR",
-    "note": "About 120 km east-northeast in the Rogue Valley: summer afternoons are about 12 °C warmer than at Brookings and frost comes on about 53 nights a year. In the 1992 NWS study, sea-level pressure at Medford was always higher than at Brookings on Chetco-effect days."
+    "note": "About 120 km east-northeast in the Rogue Valley: summer afternoons are about 12 °C warmer than at Brookings and frost comes on about 53 nights a year. In the 1992 NWS study, sea-level pressure at Medford was always higher than at Brookings in the warm episodes it studied."
    },
    {
     "label": "Crescent City, CA",
@@ -310,14 +310,14 @@
  "experience": {
   "feel": "Cool, damp and green for most of the year, with winter afternoons near 13 °C and summer afternoons near 20 °C. The ocean sets the baseline; the days when a warm, dry northeast wind pours down the Chetco valley are the ones people remember.",
   "seasons": {
-   "winter": "The wet heart of the year: about 1,000 mm of rain falls from December to February, afternoons sit near 13 °C and nights near 6 °C, and frost comes on only about two nights in an average year. Now and then an east wind clears the sky.",
-   "spring": "Rain eases from about 280 mm in March to about 90 mm in May, while afternoons climb from about 13 °C to 17 °C and nights from about 5 °C to 8 °C. Wild azaleas bloom in Azalea Park late in the season.",
-   "summer": "Cool and dry: afternoons near 20 °C and nights near 11 °C, with only about 6 mm of rain in July. Dry brush in the hills is the season’s worry; the Chetco Bar Fire ran toward town on an east wind in August 2017.",
+   "winter": "The wet heart of the year: about 1,000 mm of rain falls from December to February, afternoons sit near 13 °C and nights near 6 °C, and frost comes on only about two nights in an average year. Now and then a northeast wind down the Chetco brings a warm, dry day; as of 1992 the station held Oregon’s warmest readings for December, January and February.",
+   "spring": "Rain eases from about 280 mm in March to about 90 mm in May, while afternoons climb from about 13 °C to 17 °C and nights from about 5 °C to 8 °C. Native azaleas bloom in Azalea Park in spring.",
+   "summer": "Cool and dry: afternoons near 20 °C and nights near 11 °C, with only about 6 mm of rain in July. Dry brush in the hills is the season’s worry; the Chetco Bar Fire made a run toward town on Chetco-effect winds in August 2017.",
    "autumn": "September afternoons, near 20 °C, are the warmest of the year on average, and the NWS study records Brookings highs above 32 °C in summer and autumn. Then the rain returns: about 160 mm in October and 295 mm in November."
   },
   "travelerFit": "Visitors come for the sea stacks at Harris Beach, the headlands and arches of the Samuel H. Boardman corridor, the redwood grove at Alfred A. Loeb State Park, salmon and steelhead on the Chetco, and the trail to the 1942 bomb site.",
   "residentFit": "It suits retirees and others who want mild, nearly frost-free winters and cool summers, who accept heavy winter rain, and who are content in a small town far from a large city.",
-  "texture": "The price of the mild baseline is exposure: about 2,100 mm of rain a year, winter storms, a harbor that the 2011 tsunami wrecked, and the same east wind that brings warm days also drove the 2017 Chetco Bar Fire to the edge of town."
+  "texture": "The price of the mild baseline is exposure: about 2,100 mm of rain a year, winter storms, a harbor that the 2011 tsunami badly damaged, and the same northeast wind that brings warm days drove the 2017 Chetco Bar Fire toward town and put Brookings under a Level 1 evacuation notice."
  },
  "profile": {
   "citations": [
@@ -337,7 +337,7 @@
     "label": "NOAA NCEI — 1991–2020 annual and seasonal normals, Brookings (USC00351058)",
     "kind": "noaa",
     "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00351058.csv",
-    "note": "About 5.2 nights a year at or below 0 °C; about 1 day a year at or above 32 °C; median last spring freeze 31 January; computed from 12–17 years of record."
+    "note": "About 5.2 nights a year at or below 0 °C; about 1 day a year at or above 32 °C; median last spring freeze 31 January; computed from 12–15 years of record."
    },
    {
     "label": "NWS Western Region Technical Attachment 92-36, “The Brookings Effect” (Buehner, 1992)",
@@ -405,9 +405,109 @@
     "kind": "usda",
     "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png",
     "note": "A zone 10a pocket is marked on the coast just north of the California line, at Brookings and Harbor; the rest of the Curry coast is 9b."
+   },
+   {
+    "label": "Wikipedia — Harbor, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Harbor,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Smith River, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Smith_River,_California"
+   },
+   {
+    "label": "Wikipedia — Pistol River, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pistol_River,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Gold Beach, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gold_Beach,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Harris Beach State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Harris_Beach_State_Park"
+   },
+   {
+    "label": "Wikipedia — Samuel H. Boardman State Scenic Corridor",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Samuel_H._Boardman_State_Scenic_Corridor"
+   },
+   {
+    "label": "Wikipedia — Alfred A. Loeb State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alfred_A._Loeb_State_Park"
+   },
+   {
+    "label": "Wikipedia — Biscuit Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Biscuit_Fire"
+   },
+   {
+    "label": "Wikipedia — Curry County, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Curry_County,_Oregon"
+   },
+   {
+    "label": "Wikimedia Commons — Sea Stacks at Harris Beach State Park near Brookings, Oregon (CC BY 2.0, Rick Obst)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Sea_Stacks_at_Harris_Beach_State_Park_near_Brookings,_Oregon.jpg"
+   },
+   {
+    "label": "AGU Landslide Blog — US 101 landslide north of Brookings (1 March 2019)",
+    "kind": "other",
+    "url": "https://blogs.agu.org/landslideblog/2019/03/01/us101/"
+   },
+   {
+    "label": "National Park Service NPGallery — Wheeler Ridge Japanese Bombing Site, National Register nomination",
+    "kind": "other",
+    "url": "https://npgallery.nps.gov/AssetDetail/d71b67a5-1a37-4e55-b928-aa5162bcd3c9"
+   },
+   {
+    "label": "America magazine — the Easter lily and the farmers who grow it (2018)",
+    "kind": "other",
+    "url": "https://www.americamagazine.org/faith/2018/03/09/remarkable-life-easter-lily-and-farmers-who-make-it-happen"
+   },
+   {
+    "label": "OSU Extension — Growing vegetables in the Pacific Northwest coastal region (EM 9695)",
+    "kind": "other",
+    "url": "https://extension.oregonstate.edu/catalog/em-9695-growing-vegetables-pacific-northwest-coastal-region"
+   },
+   {
+    "label": "OSU Extension — The best vegetables to grow in Oregon’s coastal climate (EM 9499)",
+    "kind": "other",
+    "url": "https://extension.oregonstate.edu/gardening/vegetables/best-vegetables-grow-oregons-coastal-climate"
+   },
+   {
+    "label": "OSU Extension — How to manage apple scab during Oregon’s wet spring months",
+    "kind": "other",
+    "url": "https://extension.oregonstate.edu/news/how-manage-apple-scab-during-oregons-wet-spring-months"
+   },
+   {
+    "label": "USDA NRCS Official Soil Series — Ferrelo",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//F/FERRELO.html"
+   },
+   {
+    "label": "USDA NRCS Official Soil Series — Blacklock",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BLACKLOCK.html"
+   },
+   {
+    "label": "AAA — Azalea Park, Brookings",
+    "kind": "other",
+    "url": "https://www.aaa.com/travelinfo/or/brookings/attractions/azalea-park-501015.html"
+   },
+   {
+    "label": "Plantmaps — Oregon plant hardiness zones (2023 and 2012 by city)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/us/f/hz/state/oregon/plant-hardiness-zones"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025 with temperature corrected to the Brookings station (GHCN-Daily USC00351058, 0.8 km away, 16 overlapping years); a second Brookings station agrees. Station normals quoted are NCEI 1991–2020, computed from 12–17 years of record. The Chetco effect is documented by a 1992 NWS study and the Forest Service’s 2017 fire narrative, but no measured count of events per year was found, and how much it adds to the town’s mild winters is inference. Hazard levels, scores, soil pH and the hardiness reading of the state map are editorial.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025 with temperature corrected to the Brookings station (GHCN-Daily USC00351058, 0.8 km away, 16 overlapping years); a second Brookings station agrees. Station normals quoted are NCEI 1991–2020, computed from 10–17 years of record (annual precipitation from 10 years). The Chetco effect is documented by a 1992 NWS study and the Forest Service’s 2017 fire narrative, but no measured count of events per year was found, and how much it adds to the town’s mild winters is inference. Hazard levels, scores, soil pH and the hardiness reading of the state map are editorial.",
   "climateChange": {
    "outlook2050": "EPA notes that most of Oregon has warmed by about 1.1 °C over the past century and expects coastal waters to grow more acidic and wildfires to become more common. The station-corrected record here shows little change so far: summer afternoons have warmed by about 0.2 °C relative to 1991–2020.",
    "outlook2100": "EPA expects the area burned by forest fires in the Northwest in an average year to more than double by the end of the century, and rising seas to threaten homes, public property and beaches through erosion. The east wind that fans fires here is set by terrain and weather patterns; how often it will blow in a warmer climate is not known.",
@@ -442,7 +542,7 @@
     "paragraphs": [
      "In 1992 the National Weather Service’s Western Region published a short study of the effect by Ted Buehner. The Chetco River drains a basin oriented northeast to southwest out of the Siskiyou Mountains. When the flow aloft runs parallel to that basin, the air warms as it descends, and if the low-level offshore flow is strong enough it erodes the marine layer that usually sits over the town. Brookings then matches or exceeds temperatures just inland.",
      "The study’s composite maps show the setting: a surface thermal trough reaching north just off the southern Oregon coast, sea-level pressure at Medford always higher than at Brookings, and northeasterly flow near the 850 hPa level, close to the height of the headwater ridges. Forecasters can estimate the day’s maximum by warming the 850 hPa temperature dry-adiabatically to sea level. If the trough moves onshore, or the flow turns more northerly or more easterly, the effect fails.",
-     "The jumps can be large. The study notes daily maximums that rise by about 11–17 °C above the previous day’s, and days when Brookings passed 32 °C while Crescent City stayed below about 21 °C. As of 1992 the station held Oregon’s all-time warmest readings for November, December, January, February and March, and the national climate data center had at times doubted its extremes because they stood so far above those of nearby sites."
+     "The jumps can be large. The study notes daily maximums that rise by about 11–17 °C above the previous day’s, and days when Brookings passed 32 °C while Crescent City stayed below about 21 °C. As of 1992 the station held Oregon’s all-time warmest readings for November, December, January, February and March, and the National Climatic Data Center had at times considered its extremes to be in error because they stood so far above those of nearby sites."
     ]
    },
    {
@@ -450,12 +550,12 @@
     "title": "What the averages show and what they hide",
     "paragraphs": [
      "The banana-belt reputation is clearest in the record books. The 1991–2020 normals for the Brookings station give January afternoons near 12 °C and nights near 6 °C, about five nights a year at or below freezing and a median last spring freeze at the end of January. The station-corrected grid used here gives winter afternoons near 13 °C and frost on about two nights a year.",
-     "The neighbours look much the same on average. Port Orford, about 79 km north-northwest, has winter and summer means in the atlas record that agree within 0.5 °C of Brookings’, and the Del Norte County Airport at Crescent City is, if anything, slightly milder on January afternoons. What sets Brookings apart is the size of its warm departures, not a warmer mean. That the town’s few frosts owe something to the same downslope flow is plausible, but no measurement of it was found."
+     "The neighbours look much the same on average. Port Orford, about 79 km north-northwest, has winter and summer means in the atlas record that agree within 0.5 °C of Brookings’, and the Del Norte County Airport at Crescent City is, if anything, slightly milder on January afternoons. In the 1992 study, what sets Brookings apart is the size of its warm departures; the atlas record shows no warmer mean. That the town’s few frosts owe something to the same downslope flow is plausible, but no measurement of it was found."
     ]
    },
    {
     "id": "fire-on-the-east-wind",
-    "title": "Fire on the east wind",
+    "title": "Fire on the Chetco wind",
     "paragraphs": [
      "The Chetco Bar Fire was first reported by an airline pilot on 12 July 2017, a suspected holdover from lightning on 24–25 June, burning in the Kalmiopsis Wilderness inside the scars of the 1987 Silver and 2002 Biscuit fires. Crews built lines to the south in anticipation of “Chetco Effect” winds, which the Forest Service expected two to four times a fire season. On 15–16 August the first such event pushed the fire across the Chetco River.",
      "Growth from 17 to 21 August outpaced the models. On 19 August five homes and 18 smaller structures burned on Gardner Ridge and Cate Road, and evacuation notices soon affected more than 3,000 residences and properties. On 24 August, with the fire past about 421 km², a Level 1 notice took effect for Brookings itself. The fire was declared contained in early November at about 773 km².",
@@ -466,8 +566,8 @@
     "id": "rain-river-and-harbor",
     "title": "Rain, river and harbor",
     "paragraphs": [
-     "The Chetco carries the town’s weather in both directions. More than 14,000 residents of Brookings and Harbor drink its water, and its upper 71.6 km has been a National Wild and Scenic River since 1988. On 22 December 1964, in the great Pacific Northwest flood, it ran at about 38 times its average flow, and after the 2017 fire the Forest Service warned of scour at the municipal intakes during high water.",
-     "The sea is the other threat. The 2011 tsunami from the Tōhoku earthquake in Japan surged nearly 2.4 m high into the Port of Brookings Harbor, damaging docks and sweeping some boats out to sea. Offshore, the Cascadia subduction zone last produced a great earthquake in January 1700; geologists count 41 such events in the past 10,000 years, an average interval of about 243 years."
+     "The river both supplies the town and threatens it. More than 14,000 residents of Brookings and Harbor drink its water, and its upper 71.6 km has been a National Wild and Scenic River since 1988. On 22 December 1964, during the Pacific Northwest flood of 1964, it ran at about 38 times its average flow, and after the 2017 fire the Forest Service warned of scour at the municipal intakes during high water.",
+     "The sea is the other threat. The 2011 tsunami from the Tōhoku earthquake in Japan sent a surge estimated at nearly 2.4 m high into the Port of Brookings Harbor, damaging docks and sweeping some boats out to sea. Offshore, the Cascadia subduction zone last produced a great earthquake in January 1700; geologists count 41 such events in the past 10,000 years, an average interval of about 243 years."
     ]
    }
   ]
@@ -475,332 +575,802 @@
  "history": {
   "why": "Brookings sits where the Chetco River leaves the Klamath Mountains, and the valley’s alignment gives the town an unusual switch. Most days the Pacific rules: cool, often grey, and in winter very wet. But when pressure is high inland and the flow aloft runs northeast to southwest, air pours down the valley, warms as it sinks and shoves the marine layer offshore. A 1992 National Weather Service study found that Brookings then matches or beats inland temperatures, and as of that year it held Oregon’s warmest readings for five months from November to March. The same wind spreads fire: in August 2017 it drove the Chetco Bar Fire across the river toward town.",
   "history": [
-   "The Chetco people, whose language belongs to the Athabaskan family, lived in about nine villages on the lower 23 km of the Chetco River, with twin villages on either side of its mouth, and held the coast from the Pistol River to the Winchuck River. They hunted deer and elk, gathered acorns and mussels, and fished from dugout canoes. Settlers destroyed their villages in 1853, and in 1856, after the Rogue River Wars, the survivors were marched north to the Siletz Reservation; many descendants are members of the Confederated Tribes of Siletz Indians.",
-   "Gold drew settlers to the watershed in the 1850s, and a Chetco post office opened in 1863. The city dates its founding to 1908, when John E. Brookings, president of the Brookings Lumber & Box Company, set out to build a company town; his cousin Robert S. Brookings hired the San Francisco architect Bernard Maybeck to lay out the plat. The Brookings Lumber & Box Company built its sawmill in 1914 and a wharf at the river mouth in 1917. The coast stayed isolated until US 101 was extended north from Crescent City in 1924 and the Rogue River bridge opened in 1932; Brookings incorporated in 1951.",
-   "On 9 September 1942 the Japanese pilot Nobuo Fujita, launched from the submarine I-25, dropped incendiary bombs on Wheeler Ridge on Mount Emily, east of town. Rain the night before had soaked the forest, and Forest Service crews put out the small fire. He was the only Axis pilot of the Second World War to bomb the contiguous United States from the air. Twenty years later Brookings invited him back, and he gave the city his family’s 400-year-old sword. The city counted 6,744 people in 2020."
+   "The Chetco people, whose language belongs to the Athabaskan family, lived in about nine villages on the lower 23 km of the Chetco River, with twin villages on either side of its mouth, and held the coast from the Pistol River to the Winchuck River. They hunted deer and elk, gathered acorns and mussels, and fished from dugout canoes. Settlers destroyed their villages in 1853, and in 1856, after the Rogue River Wars, the survivors were marched north to the Siletz Reservation; descendants are members of the Confederated Tribes of Siletz Indians.",
+   "Gold drew settlers to the watershed in the 1850s, and a Chetco post office opened in 1863. The city dates its founding to 1908, when John E. Brookings, president of the Brookings Lumber & Box Company, set out to build a company town; his cousin Robert S. Brookings hired the San Francisco architect Bernard Maybeck to lay out the plat. The company built its sawmill in 1914, and a wharf was built at the river mouth in 1917. The coast stayed isolated until US 101 was extended north from Crescent City in 1924 and the Rogue River bridge opened in 1932; Brookings incorporated in 1951.",
+   "On 9 September 1942 the Japanese pilot Nobuo Fujita, launched from the submarine I-25, dropped incendiary bombs on Wheeler Ridge on Mount Emily, east of town. Rain the night before had soaked the forest, and Forest Service crews put out the small fire. He was the only Axis pilot of the Second World War to bomb the contiguous United States from the air. Twenty years later he was invited back to Brookings, and he gave the city his family’s 400-year-old sword. The city counted 6,744 people in 2020."
   ],
   "deepTitle": "Bombs and azaleas",
   "deep": [
    "Fujita’s floatplane was spotted by Howard Gardner and Bob Larson at the Mount Emily fire lookout; two other lookouts reported it but could not see it through heavy fog. After the raid an American patrol plane forced I-25 to dive off Port Orford, and on 29 September Fujita flew a second sortie, using the Cape Blanco Light as a beacon, that went unnoticed in the United States. The submarine then sank the SS Camden and the SS Larry Doheny before sailing home.",
    "Before his 1962 visit the Japanese government was assured that he would not be tried as a war criminal. He served as grand marshal of the Azalea Festival and presented the sword there. In 1985 he invited Brookings students to Japan, and he came back in 1990, 1992 and 1995, planting a tree at the bomb site in 1992 and moving the sword to the new library in 1995. He was made an honorary citizen days before his death in September 1997, and in October 1998 his daughter, Yoriko Asakura, buried some of his ashes at the site.",
    "The human story here is far older. At Indian Sands, in the Boardman corridor north of town, archaeological finds point to people on this coast 10,000 to 12,000 years ago. The Chetco knew the river as chit taa-ghii~-li~’, and the tribe’s name is said to come from a word meaning “close to the mouth of the Chetco River.” Harbor, across the river, carries the Tolowa name chit.",
-   "Up the valley stands the world’s northernmost coast redwood grove, near the Chetco’s south bank, with trees 300 to 800 years old. The redwoods were heavily logged early in the twentieth century, the decades when Brookings grew as a lumber town. On the coastal plain to the south, a handful of family farms between Smith River and Brookings now grow most of the Easter lily bulbs sold in North America."
+   "Up the valley stands the world’s northernmost coast redwood grove, near the Chetco’s south bank, with trees 300 to 800 years old. The redwoods were heavily logged early in the twentieth century, the decades when Brookings grew as a lumber town. On the coastal plain to the south, a few family farms between Smith River and Brookings grow most of the world’s Easter lily bulbs."
   ]
  },
  "hero": {
   "file": "Sea Stacks at Harris Beach State Park near Brookings, Oregon.jpg",
-  "alt": "Sea stacks and Pacific surf at Harris Beach State Park, north of Brookings on the southern Oregon coast"
+  "alt": "Sea stacks at Harris Beach State Park, north of Brookings, Oregon"
  },
- "draftSources": [
-  {
-   "field": "place.elevationM",
-   "claim": "Brookings elevation 220 ft (67 m), GNIS 2409916 (infobox)",
-   "url": "https://en.wikipedia.org/wiki/Brookings,_Oregon"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Chetco drains about 912 km², descends from about 975 m; Pearsoll Peak 1,554 m highest point; mouth about 10 km north of the California line",
-   "url": "https://en.wikipedia.org/wiki/Chetco_River"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Chetco River basin oriented northeast to southwest, draining out of the Siskiyou Mountains",
-   "url": "https://www.weather.gov/media/wrh/online_publications/TAs/ta9236.pdf"
-  },
-  {
-   "field": "place.biome",
-   "claim": "Douglas fir, western hemlock, Sitka spruce, Port Orford cedar, tanoak; northernmost redwood grove in the Chetco basin",
-   "url": "https://en.wikipedia.org/wiki/Chetco_River"
-  },
-  {
-   "field": "place.koppen",
-   "claim": "Brookings has a mild Mediterranean climate (Köppen Csb)",
-   "url": "https://en.wikipedia.org/wiki/Brookings,_Oregon"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "Brookings Effect: flow aloft parallels the river basin, adiabatic warming; offshore flow erodes marine layer; temperatures match or exceed inland; episodes rarely more than two days in a row",
-   "url": "https://www.weather.gov/media/wrh/online_publications/TAs/ta9236.pdf"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Brookings highs in the 90s °F while Crescent City, 28 miles south, had highs in the 60s",
-   "url": "https://www.weather.gov/media/wrh/online_publications/TAs/ta9236.pdf"
-  },
-  {
-   "field": "place.climate.hardinessZone",
-   "claim": "Arrow labelled 10a marks the coast just north of the California line in Curry County",
-   "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Ferrelo series: well drained, on dissected Pleistocene marine terraces, type location Curry County",
-   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//F/FERRELO.html"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Blacklock series: poorly drained, shallow to an ortstein pan, sandy marine sediments on marine terraces",
-   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BLACKLOCK.html"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Various forms of loam comprise the Chetco basin soil; erosion high due to precipitation, steep slopes and landslides",
-   "url": "https://en.wikipedia.org/wiki/Chetco_River"
-  },
-  {
-   "field": "place.growability.orchard",
-   "claim": "Chehalis, Prima and Liberty listed as suited to the coastal region (Area IV)",
-   "url": "https://extension.oregonstate.edu/catalog/pub/ec-819-growing-tree-fruits-nuts-home"
-  },
-  {
-   "field": "place.growability.orchard",
-   "claim": "Oregon coast high humidity and low air flow increase apple scab risk; resistant cultivars Akane, Chehalis, Liberty, Prima",
-   "url": "https://extension.oregonstate.edu/news/how-manage-apple-scab-during-oregons-wet-spring-months"
-  },
-  {
-   "field": "place.growability.homeGarden",
-   "claim": "Cold rain, wind and cool nights keep coastal soils cold into summer; cloches for tomatoes, cucumbers, basil, peppers; short-season varieties",
-   "url": "https://extension.oregonstate.edu/catalog/em-9695-growing-vegetables-pacific-northwest-coastal-region"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Coastal Master Gardener: beets, parsnips, beans, squash, chard, potatoes, onion, radish do better than tomatoes on the coast",
-   "url": "https://extension.oregonstate.edu/news/tips-help-oregon-gardeners-grow-better-tomatoes"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Four family farms in the Smith River–Brookings area produce most Easter lily bulbs sold in North America",
-   "url": "https://www.americamagazine.org/faith/2018/03/09/remarkable-life-easter-lily-and-farmers-who-make-it-happen"
-  },
-  {
-   "field": "place.risks.wildfire",
-   "claim": "Chetco Bar Fire lightning-caused, 191,125 acres (773 km²)",
-   "url": "https://en.wikipedia.org/wiki/Chetco_Bar_Fire"
-  },
-  {
-   "field": "place.risks.wildfire",
-   "claim": "24 August 2017 Level 1 evacuation notice for Brookings; five single residences and 20 minor structures destroyed",
-   "url": "https://www.fs.usda.gov/media/28224"
-  },
-  {
-   "field": "place.risks.flood",
-   "claim": "Maximum Chetco flow 85,400 cfs on 22 Dec 1964 vs average 2,263 cfs",
-   "url": "https://en.wikipedia.org/wiki/Chetco_River"
-  },
-  {
-   "field": "place.risks.extremeHeat",
-   "claim": "Record high 108 °F (42 °C) on 8 July 2008; Chetco Effect",
-   "url": "https://en.wikipedia.org/wiki/Brookings,_Oregon"
-  },
-  {
-   "field": "place.risks.extremeHeat",
-   "claim": "ANN-TMAX-AVGNDS-GRTH090 1.0 day; 1991–2020",
-   "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00351058.csv"
-  },
-  {
-   "field": "place.risks.extremeCold",
-   "claim": "December record low 17 °F (about −8 °C), extremes 1913–present",
-   "url": "https://en.wikipedia.org/wiki/Brookings,_Oregon"
-  },
-  {
-   "field": "place.risks.smoke",
-   "claim": "Smoke impacting visibility along Highway 101 and dramatic hazes in Gold Beach and Brookings (InciWeb, Aug 2017)",
-   "url": "https://en.wikipedia.org/wiki/Chetco_Bar_Fire"
-  },
-  {
-   "field": "place.risks.smoke",
-   "claim": "21 August 2017: heavy smoke limited the use of aviation assets",
-   "url": "https://www.fs.usda.gov/media/28224"
-  },
-  {
-   "field": "place.risks.storm",
-   "claim": "Storms can sometimes reach over 100 mph (160 km/h); Columbus Day Storm 1962 brought devastating winds to nearly all of Oregon",
-   "url": "https://en.wikipedia.org/wiki/Chetco_River"
-  },
-  {
-   "field": "place.risks.landslide",
-   "claim": "Hooskanaden landslide closed US 101 north of Brookings in late February 2019",
-   "url": "https://blogs.agu.org/landslideblog/2019/03/01/us101/"
-  },
-  {
-   "field": "place.risks.landslide",
-   "claim": "Erosion high due to steep slopes and landslides",
-   "url": "https://en.wikipedia.org/wiki/Chetco_River"
-  },
-  {
-   "field": "place.risks.coastal",
-   "claim": "Port of Brookings Harbor damaged by 2011 tsunami; largest surge nearly 8 ft (2.4 m); docks damaged, boats swept out",
-   "url": "https://en.wikipedia.org/wiki/Brookings,_Oregon"
-  },
-  {
-   "field": "place.risks.coastal",
-   "claim": "Cascadia has not generated a megathrust earthquake since 26 January 1700; 41 events in 10,000 years, average recurrence 243 years",
-   "url": "https://en.wikipedia.org/wiki/Cascadia_subduction_zone"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Brookings population 6,744 (2020); incorporated 15 October 1951",
-   "url": "https://en.wikipedia.org/wiki/Brookings,_Oregon"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Harbor CDP across the Chetco River from Brookings, 2,551 (2020); Harbor post office established 1894; Chetco post office 1863",
-   "url": "https://en.wikipedia.org/wiki/Harbor,_Oregon"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Smith River population 906 (2020)",
-   "url": "https://en.wikipedia.org/wiki/Smith_River,_California"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Pistol River population 89 (2020), near Pistol River State Scenic Viewpoint",
-   "url": "https://en.wikipedia.org/wiki/Pistol_River,_Oregon"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Gold Beach county seat, 2,341 (2020); named for beach near Rogue River mouth with placer mines",
-   "url": "https://en.wikipedia.org/wiki/Gold_Beach,_Oregon"
-  },
-  {
-   "field": "place.settlementsWithinZone",
-   "claim": "Chetco territory from Pistol River to the Winchuck River",
-   "url": "https://en.wikipedia.org/wiki/Chetco_people"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Harris Beach SP north of Brookings; Bird Island national wildlife refuge, tufted puffin breeding site",
-   "url": "https://en.wikipedia.org/wiki/Harris_Beach_State_Park"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Boardman corridor 12 miles (19 km) long; arches; Oregon Coast Trail; Indian Sands 10,000–12,000 years; north end abuts Pistol River SSV",
-   "url": "https://en.wikipedia.org/wiki/Samuel_H._Boardman_State_Scenic_Corridor"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Loeb SP on the Chetco; 0.75-mile (1.2 km) trail with northernmost coastal redwood grove in the US",
-   "url": "https://en.wikipedia.org/wiki/Alfred_A._Loeb_State_Park"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Azalea Park 33-acre city park with wild azaleas; Azalea Festival",
-   "url": "https://www.aaa.com/travelinfo/or/brookings/attractions/azalea-park-501015.html"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Wheeler Ridge Japanese Bombing Site on the National Register; FS interpretive trail #1118 developed 1973",
-   "url": "https://historypointer.com/nris/resource/06000589"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Chinook, coho, abundant steelhead; 44.5 miles (71.6 km) designated Wild and Scenic on 28 Oct 1988",
-   "url": "https://en.wikipedia.org/wiki/Chetco_River"
-  },
-  {
-   "field": "place.nearbyContrasts",
-   "claim": "Crescent City (Del Norte County Airport) 1991–2020: July high 63.0 °F (17.2 °C), annual 57.98 in (1,473 mm)",
-   "url": "https://en.wikipedia.org/wiki/Crescent_City,_California"
-  },
-  {
-   "field": "place.nearbyContrasts",
-   "claim": "Sea-level pressure at Medford was always higher than at Brookings in the composite",
-   "url": "https://www.weather.gov/media/wrh/online_publications/TAs/ta9236.pdf"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "Curry County 2020: median age 57.5; 35.5% aged 65+; 15.9% of 13,018 housing units vacant",
-   "url": "https://en.wikipedia.org/wiki/Curry_County,_Oregon"
-  },
-  {
-   "field": "experience.seasons.autumn",
-   "claim": "Times in summer and fall when Brookings had highs in the 90s",
-   "url": "https://www.weather.gov/media/wrh/online_publications/TAs/ta9236.pdf"
-  },
-  {
-   "field": "experience.seasons.spring",
-   "claim": "Wild azaleas bloom in Azalea Park in late spring",
-   "url": "https://www.aaa.com/travelinfo/or/brookings/attractions/azalea-park-501015.html"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Composite: thermal trough off coast, Medford pressure higher, 850 mb flow parallel to basin; warm 850 mb temperature dry adiabatically; jumps of 20–30 °F; Oregon monthly records for Nov, Dec, Jan, Feb, Mar as of 1992; NCDC considered extremes in error",
-   "url": "https://www.weather.gov/media/wrh/online_publications/TAs/ta9236.pdf"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Reported 12 July 2017 by an airline pilot; holdover from 24–25 June lightning; Chetco Effect winds expected 2–4 times; first event 15–16 Aug crossed river; 3 Aug 19 homes; >3,000 residences; 104,144 acres 24 Aug; Level 1 for Brookings; scour at municipal intakes",
-   "url": "https://www.fs.usda.gov/media/28224"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Chetco Bar Fire declared 100% contained in early November",
-   "url": "https://en.wikipedia.org/wiki/Chetco_Bar_Fire"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Biscuit Fire nearly 500,000 acres (2,000 km²); 15,000 residents on evacuation notice; burned most of the Kalmiopsis Wilderness",
-   "url": "https://en.wikipedia.org/wiki/Biscuit_Fire"
-  },
-  {
-   "field": "profile.deepSections",
-   "claim": "Over 14,000 residents of Brookings–Harbor depend on the Chetco for drinking water",
-   "url": "https://en.wikipedia.org/wiki/Chetco_River"
-  },
-  {
-   "field": "profile.climateChange",
-   "claim": "Oregon warmed about 2 °F over the past century; NW area burned likely to more than double by 2100; sea level rise and erosion; coastal acidification",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
-  },
-  {
-   "field": "history.history",
-   "claim": "Chetco: Athabaskan language, nine villages on lower 14 miles, twin villages at the mouth; hunted deer and elk, acorns and mussels, dugout canoes; villages destroyed 1853; removed to Siletz 1856; descendants in Confederated Tribes of Siletz Indians",
-   "url": "https://en.wikipedia.org/wiki/Chetco_people"
-  },
-  {
-   "field": "history.history",
-   "claim": "Gold in 1840s–1850s; Brookings Lumber & Box sawmill 1914; wharf 1917; US 101 extended from Crescent City 1924; Patterson Bridge 1932",
-   "url": "https://en.wikipedia.org/wiki/Chetco_River"
-  },
-  {
-   "field": "history.history",
-   "claim": "Founded 1908 by John E. Brookings; Robert S. Brookings hired Bernard Maybeck to lay out the plat",
-   "url": "https://en.wikipedia.org/wiki/Brookings,_Oregon"
-  },
-  {
-   "field": "history.history",
-   "claim": "Fujita, I-25, 9 Sept 1942, Wheeler Ridge on Mount Emily; damp forest; only Axis pilot to bomb contiguous US; 1962 visit, 400-year-old katana",
-   "url": "https://en.wikipedia.org/wiki/Nobuo_Fujita"
-  },
-  {
-   "field": "history.deep",
-   "claim": "Lookout spotters Gardner and Larson; second sortie 29 Sept via Cape Blanco Light; SS Camden and SS Larry Doheny",
-   "url": "https://en.wikipedia.org/wiki/Nobuo_Fujita"
-  },
-  {
-   "field": "history.deep",
-   "claim": "War-criminal assurance; Azalea Festival grand marshal; 1985 students; 1990, 1992, 1995 visits; tree 1992; sword to library 1995; honorary citizen; ashes buried by Yoriko Asakura October 1998",
-   "url": "https://en.wikipedia.org/wiki/Lookout_Air_Raids"
-  },
-  {
-   "field": "history.deep",
-   "claim": "Indian Sands 10,000–12,000 years",
-   "url": "https://en.wikipedia.org/wiki/Samuel_H._Boardman_State_Scenic_Corridor"
-  },
-  {
-   "field": "history.deep",
-   "claim": "River name chit taa-ghii~-li~’; northernmost redwood grove; trees 300–800 years; heavily logged early 20th century",
-   "url": "https://en.wikipedia.org/wiki/Chetco_River"
-  },
-  {
-   "field": "history.deep",
-   "claim": "Harbor’s Tolowa name chit",
-   "url": "https://en.wikipedia.org/wiki/Harbor,_Oregon"
-  },
-  {
-   "field": "hero",
-   "claim": "CC BY 2.0 photo by Rick Obst; description: Harris Beach State Park north of Brookings",
-   "url": "https://commons.wikimedia.org/wiki/File:Sea_Stacks_at_Harris_Beach_State_Park_near_Brookings,_Oregon.jpg"
-  }
- ]
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons near 13 °C, nights near 6 °C; summer afternoons near 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 12.7, meanLowC 5.5; summer meanHighC 19.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 2,130 mm a year, almost half Dec–Feb; July nearly dry",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 2130.2; winter precipMm 997; July 5.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March about 280 mm to May about 90 mm; highs 13 to 17 °C; lows 5 to 8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Mar 284, May 91.2; highC Mar 13.2, May 16.9; lowC Mar 5.4, May 8.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 20 °C, nights near 11 °C, about 6 mm in July",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 19.5, meanLowC 11; July precipMm 5.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September near 20 °C, warmest month; October about 160 mm, November 295 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 20.1 (warmestMonthHighC 20.1); precipMm Oct 157, Nov 294.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "About 1,000 mm Dec–Feb; frost on about two nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter precipMm 997; frostDays 2.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −0.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC is −0.8 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Wettest five days about 213 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual wettest5DayMm is 213.3 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Longest dry spell near 60 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longestDrySpellDays is 60.4 days",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer afternoons warmed by about 0.2 °C relative to 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020 jjaHighDeltaC is 0.2 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csb: driest summer month 5.6 mm, warmest month mean about 15.6 °C, eight months above 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul high 19.9, low 11.3; Jul precip 5.6 vs Dec 391.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Brookings has a Csb climate",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brookings,_Oregon",
+    "quote": "Brookings has a mild Mediterranean climate (Köppen climate classification: Csb).",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Port Orford seasonal means within 0.5 °C; about 1,800 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Port Orford winter 12.8/5.1, summer 19.8/11.5; annual 1798.9 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Medford summer afternoons about 12 °C warmer; frost about 53 nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Medford summer meanHighC 31.8; frostDays 52.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.citations[1].note",
+    "claim": "Brookings station January 12.1/6.4 °C; annual 1,971 mm (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00351058.csv",
+    "quote": "MLY-TMAX-NORMAL Jan 53.7; MLY-TMIN-NORMAL Jan 43.6; ANN-PRCP-NORMAL 77.61 (10 years)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About one day a year at or above 32 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00351058.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 1.0, 14 years",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "About five nights at or below freezing; median last spring freeze 31 January",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00351058.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 5.2; ANN-TMIN-PRBLST-T32FP50 01/31",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Crescent City airport July high 17.2 °C, annual 1,473 mm (1991–2020); Brookings July 19.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crescent_City,_California",
+    "quote": "Climate data for Crescent City (Del Norte County Airport), 1991–2020 normals … 63.0 (17.2) … 57.98 (1,473)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Record 42 °C on 8 July 2008 while Crescent City recorded 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brookings,_Oregon",
+    "quote": "when Brookings recorded its all-time record high on July 8, 2008 of 108 °F (42 °C), Crescent City … recorded a high temperature of just 68 °F (20 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Record low in December about −8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brookings,_Oregon",
+    "quote": "Record low °F … Dec 17 (extremes 1913−present)",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Elevation 67 m, GNIS 2409916",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brookings,_Oregon",
+    "quote": "Elevation 220 ft (67 m) … GNIS feature ID 2409916",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "6,744 (2020); incorporated 1951; southernmost coastal city of Oregon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brookings,_Oregon",
+    "quote": "it is the southernmost coastal city in Oregon … The population was 6,744 as of the 2020 census … incorporated on October 15, 1951",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Founded 1908 by John E. Brookings; Robert S. Brookings hired Bernard Maybeck to lay out the plat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brookings,_Oregon",
+    "quote": "his cousin, Robert S. Brookings … hired Bernard Maybeck, an architect based in San Francisco … to lay out the plat",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "2011 tsunami surge estimated nearly 2.4 m; docks damaged, boats swept to sea",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brookings,_Oregon",
+    "quote": "The largest surge was estimated to be nearly 8 feet (2.4 m). Many boats were damaged and some were even swept out to sea",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Basin 912 km², source about 975 m, Pearsoll Peak 1,554 m, junction of Coast Range and Klamath Mountains",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetco_River",
+    "quote": "drains approximately 352 square miles (912 km2) … descends rapidly from about 3,200 feet (975 m) … 5,098 feet (1,554 m) at the summit of Pearsoll Peak",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mouth about 5 km north of the California line (mouth at 42.045° N; state line on the 42nd parallel)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetco_River",
+    "quote": "Mouth … coordinates 42°02′43″N 124°16′14″W",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Douglas fir, western hemlock, Sitka spruce, Port Orford cedar, tanoak; northernmost redwood grove",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetco_River",
+    "quote": "Douglas fir, western hemlock, white fir, Port Orford cedar … Sitka spruce … tanoak … The world's northernmost redwood grove",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "22 Dec 1964 peak about 38 times average flow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetco_River",
+    "quote": "average flow was 2,263 cubic feet per second … maximum recorded flow was 85,400 cubic feet per second … on December 22, 1964",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Storms above 160 km/h; Columbus Day Storm 1962",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetco_River",
+    "quote": "storms can sometimes reach over 100 miles per hour (160 km/h). The Columbus Day Storm of 1962 brought devastating winds to nearly all of Oregon",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Erosion high from rain, steep slopes and landslides",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetco_River",
+    "quote": "Erosion levels are high due to a combination of high precipitation, steep slopes, and landslides",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "claim": "Chinook, coho, abundant steelhead; 71.6 km Wild and Scenic since 1988",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetco_River",
+    "quote": "On October 28, 1988, a 44.5-mile (71.6 km) stretch … Steelhead are abundant",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "More than 14,000 Brookings–Harbor residents drink Chetco water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetco_River",
+    "quote": "over 14,000 residents of the Brookings–Harbor area depend on the Chetco River for drinking water",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Sawmill 1914; wharf 1917; US 101 from Crescent City 1924; Rogue bridge 1932",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetco_River",
+    "quote": "constructed a sawmill in 1914 … until 1924, when Highway 101 was extended from Crescent City … In 1932, the Isaac Lee Patterson Bridge was completed",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "River name chit taa-ghii~-li~’",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetco_River",
+    "quote": "The Native Americans named the river \"chit taa-ghii~-li~'\"",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Northernmost redwood grove near south bank; 300–800 years; logged early 20th century",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetco_River",
+    "quote": "located near the south bank of the Chetco … Trees here are around 300 to 800 years old … heavily logged in the early 20th century",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Azalea Park 13 ha with wild azaleas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetco_River",
+    "quote": "The 33-acre (13 ha) Azalea Park in Brookings features five species of wild azaleas.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Athabaskan; nine villages on lower 23 km; twin villages at mouth; Pistol River to Winchuck; destroyed 1853; Siletz after Rogue River Wars",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetco_people",
+    "quote": "They had nine villages on the lower 14 miles (23 km) of the Chetco River … Settlers destroyed the Chetco villages in 1853",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Name from a word meaning “close to the mouth of the Chetco River”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetco_people",
+    "quote": "The name Chetco comes from the word meaning \"close to the mouth of the Chetco River\"",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Harbor CDP 2,551 (2020); post office 1894; Chetco post office 1863; Tolowa name chit",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Harbor,_Oregon",
+    "quote": "Harbor (Tolowa: chit) … As of the 2020 census, Harbor had a population of 2,551 … established in 1894",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Smith River 906 (2020); Lily Bulb Capital of the World",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Smith_River,_California",
+    "quote": "As of the 2020 census, the population was 906 … also known as the \"Lily Bulb Capital of the World\"",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Pistol River 89 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pistol_River,_Oregon",
+    "quote": "As of the 2020 census, Pistol River had a population of 89.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Gold Beach county seat, 2,341 (2020), named for placer-mined beach",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gold_Beach,_Oregon",
+    "quote": "As of the 2020 census, Gold Beach had a population of 2,341 … a beach near the mouth of the Rogue River where hundreds of placer mines extracted gold",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "Harris Beach north of town; campground; Bird Island NWR, tufted puffin breeding",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Harris_Beach_State_Park",
+    "quote": "Bird Island … is a National Wildlife Refuge. The island is also a breeding site for rare birds such as the tufted puffin.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "Boardman corridor 19 km; arches; Oregon Coast Trail; Indian Sands 10,000–12,000 years",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Samuel_H._Boardman_State_Scenic_Corridor",
+    "quote": "It is 12 miles (19 km) long … several natural arches … evidence of human activity in this area 10,000 to 12,000 years ago",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "Loeb SP on the Chetco; 1.2 km trail to northernmost coastal redwood grove in the US",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alfred_A._Loeb_State_Park",
+    "quote": "a 0.75-mile (1.2 km) trail that includes the northernmost coastal redwood grove in the United States",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "Biscuit Fire nearly 2,000 km², lightning, 15,000 on evacuation notice, most of Kalmiopsis",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Biscuit_Fire",
+    "quote": "put 15,000 residents on evacuation notice and burned most of the 180,000-acre (730 km2) Kalmiopsis Wilderness",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Chetco Bar Fire lightning-caused, about 773 km²",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetco_Bar_Fire",
+    "quote": "It burned 191,125 acres (773 km2) as of November 4, when it was declared 100% contained.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Smoke hazed Gold Beach and Brookings, August 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetco_Bar_Fire",
+    "quote": "The smoke from the fire began impacting visibility along Highway 101 and creating dramatic hazes in Gold Beach and in Brookings.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Fujita, I-25, 9 Sept 1942, Wheeler Ridge; damp forest; only Axis pilot; 1962 sword",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nobuo_Fujita",
+    "quote": "Rain the night before had made the forest very damp … the only Axis pilot during World War II to aerial bomb the contiguous United States",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Gardner and Larson; fog; patrol plane off Port Orford; 29 Sept sortie via Cape Blanco Light; Camden and Larry Doheny",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nobuo_Fujita",
+    "quote": "Fujita used the Cape Blanco Light as a beacon … The submarine torpedoed and sank the SS Camden and SS Larry Doheny",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "1985 students; 1990, 1992, 1995 visits; tree 1992; sword to library 1995; honorary citizen; ashes 1998",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nobuo_Fujita",
+    "quote": "In 1992, he planted a tree at the bomb site … In October 1998, his daughter, Yoriko Asakura, buried some of Fujita's ashes",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "War-criminal assurance; Azalea Festival grand marshal; sword presented there",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lookout_Air_Raids",
+    "quote": "the Japanese government was assured he would not be tried as a war criminal. In Brookings, Fujita served as Grand Marshal for the local Azalea Festival.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "NE–SW basin; adiabatic warming; erodes marine layer; matches or exceeds inland; rarely more than two days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/wrh/online_publications/TAs/ta9236.pdf",
+    "quote": "extreme temperature episodes at Brookings have rarely extended more than two days in a row",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "claim": "Jumps of 20–30 °F; Brookings in 90s while Crescent City in 60s; Oregon records Nov–Mar; NCDC doubted extremes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/wrh/online_publications/TAs/ta9236.pdf",
+    "quote": "Oregon's all-time warmest temperatures for each of the following months: November … December … January … February … and March",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Thermal trough offshore; Medford pressure always higher; 850 mb flow; dry-adiabatic estimate",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/wrh/online_publications/TAs/ta9236.pdf",
+    "quote": "Sea-level pressure at Medford was always higher than that at Brookings.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Airline pilot 12 July; holdover from 24–25 June lightning; Silver and Biscuit footprints; Chetco winds expected 2–4 times; crossed river 15–16 Aug",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/media/28224",
+    "quote": "in anticipation of “Chetco Effect” winds (a NE to SW flow) which could be expected to occur 2 to 4 times during the fire season",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Five homes and 18 minor structures on 19 Aug; >3,000 residences; Level 1 for Brookings 24 Aug at 104,144 acres",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/media/28224",
+    "quote": "At 5 p.m. a Level 1 evacuation notice went into effect for Brookings … The fire was 104,144 acres",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Five homes destroyed as of 24 August 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/media/28224",
+    "quote": "The August 24 damage assessment confirmed that five single residences and 20 other minor structures had been destroyed.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "21 August heavy smoke limited aircraft",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/media/28224",
+    "quote": "August 21 … Heavy smoke limited the use of aviation assets.",
+    "via": "page"
+   },
+   {
+    "field": "place.drivers",
+    "claim": "Chetco winds are foehn winds funnelled down the valley",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/media/28224",
+    "quote": "Two foehn wind events played a major role in the 2017 fire season. The most notable were the ‘Chetco Effect’ winds",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Oregon warmed about 2 °F; coastal waters more acidic; wildfire more common",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf",
+    "quote": "most of the state has warmed about two degrees (F)",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "NW area burned likely to more than double; erosion threatens homes and public property",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf",
+    "quote": "likely to more than double the area in the Northwest burned by forest fires during an average year by the end of the 21st century",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "Cascadia last megathrust Jan 1700; 41 events in 10,000 years; 243-year average",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cascadia_subduction_zone",
+    "quote": "forty-one subduction zone earthquakes … in the past 10,000 years, suggesting a general average earthquake recurrence interval of only 243 years",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Curry County 2020: median age 57.5; 35.5% 65+; 15.9% vacant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Curry_County,_Oregon",
+    "quote": "35.5% were 65 years of age or older; the median age was 57.5 years … 13,018 housing units, of which 15.9% were vacant",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Zone 10a pocket on the coast just north of the California line",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png",
+    "quote": "Map arrow labelled “10a” at the coast just north of the Oregon–California line (legend 10a: −1.1 to 1.7 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Brookings 10a on the 2023 map",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/us/f/hz/state/oregon/plant-hardiness-zones",
+    "quote": "Brookings … 10a - 30°F to 35°F (2023) … 9b in 2012",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "CC BY 2.0 photo; description names Harris Beach north of Brookings",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sea_Stacks_at_Harris_Beach_State_Park_near_Brookings,_Oregon.jpg",
+    "quote": "Harris Beach State Park is an Oregon State Park located on US Highway 101, north of Brookings.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Hooskanaden Slide closed US 101 north of Brookings in late February 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://blogs.agu.org/landslideblog/2019/03/01/us101/",
+    "quote": "a surge in the slide began February 24, 2019, and closed US 101 … about 12 miles north of Brookings",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "claim": "Wheeler Ridge bomb site on the National Register; trail #1118 built 1973",
+    "verdict": "supported",
+    "sourceUrl": "https://npgallery.nps.gov/AssetDetail/d71b67a5-1a37-4e55-b928-aa5162bcd3c9",
+    "quote": "Added to the National Register July 6, 2006 … trail was constructed by the Siskiyou National Forest in 1973",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Smith River–Brookings farms grow most of the world’s Easter lily bulbs",
+    "verdict": "supported",
+    "sourceUrl": "https://www.americamagazine.org/faith/2018/03/09/remarkable-life-easter-lily-and-farmers-who-make-it-happen",
+    "quote": "Smith River–Brookings area produces about 95% of the world's Easter lily bulbs (figures vary by source)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Cold rain, wind and cool nights keep coastal soils cold into summer; cloches",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/catalog/em-9695-growing-vegetables-pacific-northwest-coastal-region",
+    "quote": "Cold rain, wind, and cool nights can keep coastal soils cold well into summer. Protective structures can make a big difference.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Beets, chard, potatoes and onions do well on the coast",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/gardening/vegetables/best-vegetables-grow-oregons-coastal-climate",
+    "quote": "beets generally do well on the coast … potatoes generally do well in the coastal climate",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Scab-resistant Chehalis, Liberty, Prima; coast humidity and low air flow raise scab risk",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/news/how-manage-apple-scab-during-oregons-wet-spring-months",
+    "quote": "scab-resistant apples including Akane, Chehalis, Liberty, Prima … very high humidity and low air flow increase scab risk",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Ferrelo well drained on marine terraces; Blacklock poorly drained with ortstein pan",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BLACKLOCK.html",
+    "quote": "poorly drained soils that are shallow to an ortstein pan, and formed in sandy marine sediments",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Wild azaleas bloom in spring in Azalea Park",
+    "verdict": "supported",
+    "sourceUrl": "https://www.aaa.com/travelinfo/or/brookings/attractions/azalea-park-501015.html",
+    "quote": "more than 1,000 wild azaleas and rhododendrons bloom in late spring",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "The same east wind drove",
+    "now": "The same northeast wind drove",
+    "why": "The Forest Service describes the Chetco effect as a northeast-to-southwest flow, not an east wind."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "On ordinary days the cold ocean rules, so the effect shows in the extremes rather than in the averages.",
+    "now": "On ordinary days the ocean sets the temperature, and in the atlas record Brookings’ seasonal averages sit within 0.5 °C of Port Orford’s; the effect shows in the extremes rather than the means.",
+    "why": "The original sentence stated an inference as fact; it now names the comparison it rests on."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "pick short-season varieties. Beets, chard, potatoes and onions do well; the 2023 USDA map shades the Brookings coast zone 10a.",
+    "now": "pick short-season varieties. OSU’s coastal crop guide rates beets, chard, potatoes and onions as good performers; the 2023 USDA map marks a small zone 10a pocket on the coast just north of the California line.",
+    "why": "The beets-to-onions claim is from OSU EM 9499; the USDA map marks 10a with an arrow rather than shading the whole coast."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "OSU Extension lists ‘Chehalis’, ‘Prima’ and ‘Liberty’ apples as suited to the coastal region and warns that the coast’s humidity and still air raise scab risk, so choose resistant varieties and avoid wetting the leaves.",
+    "now": "OSU Extension names scab-resistant apples such as ‘Chehalis’, ‘Liberty’ and ‘Prima’, and warns that the Oregon coast’s high humidity and low air flow raise scab risk: prune for air circulation and water at the base of the tree.",
+    "why": "The coastal-region listing (EC 819) could not be opened; the reachable OSU text names these as scab-resistant varieties and advises pruning and base watering."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "grounded firefighting aircraft",
+    "now": "limited the use of firefighting aircraft",
+    "why": "The Forest Service narrative says heavy smoke “limited the use of aviation assets”, not that aircraft were grounded."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "but an east wind pushed it to a record 42 °C on 8 July 2008.",
+    "now": "but it reached a record 42 °C on 8 July 2008, a day when Crescent City, about 34 km south-southeast, recorded only about 20 °C.",
+    "why": "The source gives the record and the Crescent City contrast; it does not say an east wind caused that day’s reading."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Steep slopes and heavy rain make landslides common in the Chetco basin; the Hooskanaden Slide north of town closed US 101 in February 2019.",
+    "now": "Heavy rain, steep slopes and landslides keep erosion high in the Chetco basin; a surge of the Hooskanaden Slide north of town closed US 101 in late February 2019.",
+    "why": "The source says erosion is high because of rain, slopes and landslides; it does not say landslides are common."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "sent a surge nearly 2.4 m high",
+    "now": "sent a surge estimated at nearly 2.4 m high",
+    "why": "The source gives the surge height as an estimate."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "farms on the coastal plain grow Easter lily bulbs.",
+    "now": "it calls itself the “Lily Bulb Capital of the World”, and farms on the coastal plain grow Easter lily bulbs.",
+    "why": "Tied the lily claim to the wording of the source."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "at the north end of the Samuel H. Boardman corridor",
+    "now": "beyond the north end of the Samuel H. Boardman corridor",
+    "why": "The corridor runs about 5–24 km north of Brookings; Pistol River lies beyond its north end, by the Pistol River State Scenic Viewpoint."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "where wild azaleas bloom in late spring; the town’s Azalea Festival is held here.",
+    "now": "with five species of wild azaleas that bloom in spring; several of the town’s events are held here.",
+    "why": "No source opened says the Azalea Festival is held in the park, and bloom timing in sources varies; softened."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "on Chetco-effect days",
+    "now": "in the warm episodes it studied",
+    "why": "The study’s statement applies to its 1987–1991 composite episodes."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Now and then an east wind clears the sky.",
+    "now": "Now and then a northeast wind down the Chetco brings a warm, dry day; as of 1992 the station held Oregon’s warmest readings for December, January and February.",
+    "why": "No source describes an east wind clearing the sky; replaced with the NWS study’s record."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Wild azaleas bloom in Azalea Park late in the season.",
+    "now": "Native azaleas bloom in Azalea Park in spring.",
+    "why": "Sources differ on peak bloom; kept the season only."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "the Chetco Bar Fire ran toward town on an east wind in August 2017.",
+    "now": "the Chetco Bar Fire made a run toward town on Chetco-effect winds in August 2017.",
+    "why": "The Forest Service names the wind as the Chetco effect, a northeast flow."
+   },
+   {
+    "field": "experience.texture",
+    "was": "a harbor that the 2011 tsunami wrecked, and the same east wind that brings warm days also drove the 2017 Chetco Bar Fire to the edge of town.",
+    "now": "a harbor that the 2011 tsunami badly damaged, and the same northeast wind that brings warm days drove the 2017 Chetco Bar Fire toward town and put Brookings under a Level 1 evacuation notice.",
+    "why": "The fire burned about 8 km north of town, not at its edge; “wrecked” overstated docks and boats damaged."
+   },
+   {
+    "field": "profile.citations[2].note",
+    "was": "computed from 12–17 years of record",
+    "now": "computed from 12–15 years of record",
+    "why": "NCEI lists 12, 14 and 15 years for these three normals."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "computed from 12–17 years of record",
+    "now": "computed from 10–17 years of record (annual precipitation from 10 years)",
+    "why": "NCEI computes the annual precipitation normal from 10 years."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "the national climate data center had at times doubted its extremes",
+    "now": "the National Climatic Data Center had at times considered its extremes to be in error",
+    "why": "Named the agency correctly and kept the study’s wording."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "What sets Brookings apart is the size of its warm departures, not a warmer mean.",
+    "now": "In the 1992 study, what sets Brookings apart is the size of its warm departures; the atlas record shows no warmer mean.",
+    "why": "Attributed the point to its sources."
+   },
+   {
+    "field": "profile.deepSections[2].title",
+    "was": "Fire on the east wind",
+    "now": "Fire on the Chetco wind",
+    "why": "The Forest Service describes a northeast-to-southwest Chetco-effect flow."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "The Chetco carries the town’s weather in both directions. More",
+    "now": "The river both supplies the town and threatens it. More",
+    "why": "The original sentence made no checkable claim."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "in the great Pacific Northwest flood,",
+    "now": "during the Pacific Northwest flood of 1964,",
+    "why": "Used the flood’s name as the source gives it."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "surged nearly 2.4 m high into",
+    "now": "sent a surge estimated at nearly 2.4 m high into",
+    "why": "The source gives the surge height as an estimate."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "many descendants are members of",
+    "now": "descendants are members of",
+    "why": "The source says many descendants of two named women are members; generalised without “many”."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "The Brookings Lumber & Box Company built its sawmill in 1914 and a wharf at the river mouth in 1917.",
+    "now": "The company built its sawmill in 1914, and a wharf was built at the river mouth in 1917.",
+    "why": "The source does not say who built the 1917 wharf."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Twenty years later Brookings invited him back,",
+    "now": "Twenty years later he was invited back to Brookings,",
+    "why": "The invitation came from the local Jaycees, not the city."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "a handful of family farms between Smith River and Brookings now grow most of the Easter lily bulbs sold in North America.",
+    "now": "a few family farms between Smith River and Brookings grow most of the world’s Easter lily bulbs.",
+    "why": "Sources disagree on the number of farms; they agree the area grows most of the world’s bulbs."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Sea stacks and Pacific surf at Harris Beach State Park, north of Brookings on the southern Oregon coast",
+    "now": "Sea stacks at Harris Beach State Park, north of Brookings, Oregon",
+    "why": "The Commons description names the sea stacks and the park only."
+   }
+  ],
+  "removed": []
+ }
 }
