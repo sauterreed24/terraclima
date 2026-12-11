@@ -712,6 +712,36 @@
    "place": "viroqua-wi",
    "on": "2026-12-11",
    "decision": "Elevation 383 m (USGS 1:24K via TopoQuest; Wikipedia gives none)."
+  },
+  {
+   "place": "charleston-sc",
+   "on": "2026-12-11",
+   "decision": "Elevation 3 m kept (GNIS 3 ft). Zone 9a kept as read from the USDA 2023 map (downtown may be 9b and the inland airport area 8b; the text says zones vary). Sea-level trend 3.51 mm/yr (1901–2024) and the Clemson figures rest on search results because their hosts are unreachable; kept with citations that say so. No snowfall series: the text gives only how often snow falls."
+  },
+  {
+   "place": "joseph-or",
+   "on": "2026-12-11",
+   "decision": "Elevation 1,278 m (GNIS 4,193 ft); the climate anchor keeps the 1,292 m sample-point height, as for about 70 places. Köppen recorded as Dsb/Dfb: the grid record the app shows gives a dry summer, the Joseph station (USC00354329, 1991–2020) and Wikipedia give Dfb; the monthly shape of the grid record disagrees with the station and is queued as backlog 0l. Zone 6a kept (USDA 2023 map; grid coldest night would be 6b). Rain-shadow archetype kept: the text calls the shelter an inference from terrain. Snowfall series from the station's 1991–2020 monthly normals (about 138 cm)."
+  },
+  {
+   "place": "fairbanks-ak",
+   "on": "2026-12-11",
+   "decision": "Elevation 135 m kept (GNIS 136 m). Zone 2a kept as read from the USDA 2023 Alaska map, with no second source; Köppen Dfc (borderline Dfb). Snowfall series now the airport's NCEI 1991–2020 monthly normals. Sources on blocked hosts (UAF, Geophysical Institute) are cited as search results."
+  },
+  {
+   "place": "sitka-ak",
+   "on": "2026-12-11",
+   "decision": "Elevation 8 m kept. Zone 8a derived from the airport's 1991–2020 mean annual minimum (about −10.4 °C) because the USDA map is unreadable at the shore; stated as derived. The grid gives about 2,966 mm a year against 2,146 mm at the airport (1991–2020); both are shown with their periods and the gap is queued as backlog 0l. Confidence lowered to moderate. No snowfall series: the station publishes no snowfall normal."
+  },
+  {
+   "place": "valdez-ak",
+   "on": "2026-12-11",
+   "decision": "Elevation 30 m (GNIS 98 ft); the climate anchor keeps 10 m. Zone 6b read from the USDA 2023 map. Snowfall series is VALDEZ WSO (USW00026442) NCEI 1991–2020 monthly normals, 826 cm a year; Thompson Pass figures appear only as the pass's own. Relocation 'about 6 km' from Wikipedia and a UAF snippet, with no direction. Confidence lowered to moderate."
+  },
+  {
+   "place": "death-valley-ca",
+   "on": "2026-12-11",
+   "decision": "Elevation −69 m (GNIS −226 ft for Furnace Creek); the climate anchor keeps the station's −59 m. Heat record worded as the WMO-recognised 56.7 °C of 10 July 1913, reliability disputed; 54.4 °C on 16 Aug 2020 and 9 Jul 2021 as NWS-reported, not WMO-validated. Zone 9b read from the USDA 2023 map. Dated road closures from the NPS conditions page of 10 December 2026."
   }
  ]
 }

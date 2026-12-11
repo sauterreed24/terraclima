@@ -180,7 +180,7 @@ const AFTER_CLAUSE_STOP_PAT = /\b(?:and|but|while|whereas|or|then|yet|though|unt
 /** Readings introduced by these words are absolute ("exceed 25°C above the caldera"). */
 const ABSOLUTE_LEAD_PAT = /\b(?:near|around|exceeds?|exceeding|reach(?:es|ed|ing)?|tops?|topping|hits?|hitting|past|at|hover\w*|into)\s*$/;
 /** Hedges that can sit between a delta cue and its number ("by roughly 10 °C"). */
-const APPROX_TAIL_PAT = /\s*(?:about|roughly|nearly|around|approximately|almost|some|over|more than|less than|as much as|~|≈)\s*$/;
+const APPROX_TAIL_PAT = /\s*(?:about|roughly|nearly|around|approximately|almost|some|over|more than|less than|as much as|at least|~|≈)\s*$/;
 // Bare "of" is NOT a delta cue — "lows of −30°C" / "highs of 28°C" /
 // "afternoons of 25°C" are absolute readings. Compound delta forms that
 // happen to contain "of" ("swing of", "drop of", "range of", …) are
@@ -189,7 +189,7 @@ const APPROX_TAIL_PAT = /\s*(?:about|roughly|nearly|around|approximately|almost|
 // Bare "by" is kept because corpus prose uses "warmer by 5°C", "punctuated
 // by 25°C warm-ups", "differs by 8°C", and similar. The one absolute
 // "by 27°C water" phrasing has been rewritten in the corpus.
-const DELTA_BEFORE_PAT = /\b(by(?: only)?|gains?|gained|buys?|swing(?:s|ing)?|plummet(?:s|ed|ing)?|contrasts? of|(?:temperatures?|highs|lows) (?:up|rising)|swings? (?:the mercury|temperatures?)|(?:often|can|may) warm|spik(?:e|es|ed|ing)(?:\s+temperatures?)?|swing of|range of|spread of|delta|differential|diurnal|amplitude|gradient|shift(?:ed|s)? (?:of|by)|lift(?:ed|s)? (?:of|by)|drop(?:ped|s)? (?:of|by)|rise(?:s)? (?:of|by)|fall(?:s)? (?:of|by)|jump(?:s|ed)? (?:of|by)|climb(?:s|ed)? (?:of|by)|plunge(?:s|d)? (?:of|by)|lift|strip(?:s|ped)?|boost(?:s|ed)? (?:by|of)|warm(?:s|ed|ing)? (?:by|up by)|cool(?:s|ed|ing)? (?:by|down by)|moderat\w+ (?:by)|up to|down to|averag(?:es|ing)? (?:\d+°?\s*[CF] )?(?:warmer|cooler|colder)|drop(?:s|ped)?|plunge(?:s|d)?|rise(?:s)?|jump(?:s|ed)?|climb(?:s|ed)?|add(?:s|ed)?|shav(?:e|es|ed|ing)|knock(?:s|ed)?|trim(?:s|med)?|spans?(?: only)?|spanning(?: only)?|warming|cooling|warm(?:s|ed)?|cool(?:s|ed)?|(?:a\s+)?further|another|(?:drop|lift|rais|push|knock|send|bump)\w*\s+(?:the\s+)?(?:temperatures?|mercury|readings?))\s*$/;
+const DELTA_BEFORE_PAT = /\b(by(?: only)?|gains?|gained|buys?|swing(?:s|ing)?|plummet(?:s|ed|ing)?|contrasts? of|(?:temperatures?|highs|lows) (?:up|rising)|swings? (?:the mercury|temperatures?)|(?:often|can|may) warm|spik(?:e|es|ed|ing)(?:\s+temperatures?)?|swing of|range of|spread of|delta|differential|diurnal|amplitude|gradient|shift(?:ed|s)? (?:of|by)|lift(?:ed|s)? (?:of|by)|drop(?:ped|s)? (?:of|by)|rise(?:s)? (?:of|by)|fall(?:s)? (?:of|by)|jump(?:s|ed)? (?:of|by)|climb(?:s|ed)? (?:of|by)|plunge(?:s|d)? (?:of|by)|lift|strip(?:s|ped)?|boost(?:s|ed)? (?:by|of)|warm(?:s|ed|ing)? (?:by|up by)|cool(?:s|ed|ing)? (?:by|down by)|moderat\w+ (?:by)|up to|down to|averag(?:es|ing)? (?:\d+°?\s*[CF] )?(?:warmer|cooler|colder)|drop(?:s|ped)?|plunge(?:s|d)?|rise(?:s)?|jump(?:s|ed)?|climb(?:s|ed)?|add(?:s|ed)?|shav(?:e|es|ed|ing)|knock(?:s|ed)?|trim(?:s|med)?|spans?(?: only)?|spanning(?: only)?|warming|cooling|warm(?:s|ed)?|cool(?:s|ed)?|(?:a\s+)?further|another|rose|risen|(?:agree(?:s|d)?\s+)?(?:to\s+)?within|(?:^|[.;:]\s*)up|gaps?\s+(?:averag\w+|of|is|was)|(?:drop|lift|rais|push|knock|send|bump)\w*\s+(?:the\s+)?(?:temperatures?|mercury|readings?))\s*$/;
 
 /** Characters that terminate a clause for the purposes of delta detection. */
 const CLAUSE_TERMINATORS = /[.;:,\u2014\u2013|\n]/;
@@ -261,6 +261,8 @@ function isDeltaContext(text: string, idx: number, len: number): boolean {
   const stop = afterFull.match(AFTER_CLAUSE_STOP_PAT);
   const after = stop ? afterFull.slice(0, stop.index) : afterFull;
   if (isAbsoluteTemperatureCeilingContext(before)) return false;
+  // A rate ("0.9 °C per century") is always a difference. (round 28)
+  if (/^\s*per (?:decade|century|year)\b/.test(afterFull)) return true;
   if (DELTA_BEFORE_PAT.test(before) || DELTA_BEFORE_PAT.test(lead)) return true;
   // An absolute lead ("near", "at", "to" …) wins over a "diurnal swing" that
   // merely shares the clause: "diurnal swings (summer highs near 27–29°C)".
@@ -487,6 +489,9 @@ export function localizeProse(text: string | null | undefined, unit: TempUnit, d
       const before = beforeClauseWindow(full, offset, 40);
       const delta = isDeltaContext(full, offset, match.length) || signedCelsiusLooksDelta(before, n);
       const f = delta ? (v * 9) / 5 : cToF(v);
+      // A small difference given to a tenth ("agree within 0.2 °C") keeps one
+      // decimal, so it does not round to "within 0°F". (round 28)
+      if (delta && n.includes(".") && Math.abs(f) < 3) return `${formatLocalizedDecimal(f, n.startsWith("+"))}°F`;
       return `${formatLocalized(f, delta && n.startsWith("+"))}°F`;
     });
   }

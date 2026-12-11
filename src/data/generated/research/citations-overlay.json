@@ -4843,15 +4843,150 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Charleston Int'l AP",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USW00013782 (downtown Charleston, 0.7 km; generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "note": "Cross-checks the summer-peaked Lowcountry precipitation regime.",
-        "url": "https://prism.oregonstate.edu/"
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly: Charleston City (USW00013782) and Charleston Intl AP (USW00013880)",
+        "kind": "noaa",
+        "note": "January mean minimum 6.4 °C downtown and 3.8 °C at the airport; July mean maximum 30.8 °C and 32.9 °C.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00013782,USW00013880&format=csv&dataTypes=MLY-TMIN-NORMAL,MLY-TMAX-NORMAL,MLY-PRCP-NORMAL"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual: freezing nights and precipitation, downtown and airport",
+        "kind": "noaa",
+        "note": "Nights at or below 0 °C: 6.1 downtown, 22.4 at the airport; annual precipitation about 1,124 mm downtown and 1,334 mm at the airport.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00013782,USW00013880&format=csv&includeStationLocation=1&includeStationName=1&dataTypes=ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMIN-AVGNDS-LSTH032"
+      },
+      {
+        "label": "NWS Charleston — Coastal Flood Event Database, Charleston Harbor gauge (1 October 1921 – 30 November 2026)",
+        "kind": "noaa",
+        "note": "Minor flood threshold about 2.1 m above mean lower low water; 89 events in 2019, 52 in 2025.",
+        "url": "https://www.weather.gov/chs/coastalflood"
+      },
+      {
+        "label": "NWS Charleston — Charleston Harbor tide events at or above minor flood stage (CSV)",
+        "kind": "noaa",
+        "note": "Highest tides about 3.8 m above mean lower low water on 22 September 1989, 3.1 m on 11 August 1940 and 3.0 m on 11 September 2017.",
+        "url": "https://www.weather.gov/source/chs/charleston_tide_events.csv"
+      },
+      {
+        "label": "NWS Charleston — SC Lowcountry / GA Coastal Empire tropical cyclone history",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/chs/TChistory"
+      },
+      {
+        "label": "NWS Charleston — local forecast challenges: the sea breeze",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/chs/science"
+      },
+      {
+        "label": "NOAA CO-OPS — U.S. linear relative sea-level trends (Charleston 8665530: 3.51 ± 0.19 mm/yr, 1901–2024)",
+        "kind": "noaa",
+        "note": "Read from search results; the NOAA tides site could not be opened from this session.",
+        "url": "https://tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf"
+      },
+      {
+        "label": "US EPA — What Climate Change Means for South Carolina (EPA 430-F-16-042, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-sc.pdf"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, South Carolina",
+        "kind": "usda",
+        "note": "Charleston coast shaded 9a, with 8b inland.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/SC300_HS.png"
+      },
+      {
+        "label": "Wikipedia — Charleston, South Carolina (history, topography, climate, 2020 census)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"
+      },
+      {
+        "label": "Wikipedia — 1886 Charleston earthquake",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/1886_Charleston_earthquake"
+      },
+      {
+        "label": "NPS — Fort Sumter and Fort Moultrie National Historical Park",
+        "kind": "other",
+        "url": "https://www.nps.gov/fosu/index.htm"
+      },
+      {
+        "label": "NPS — Gullah Geechee Cultural Heritage Corridor",
+        "kind": "other",
+        "url": "https://www.nps.gov/guge/index.htm"
+      },
+      {
+        "label": "Clemson HGIC — Changing the pH of your soil (via search results)",
+        "kind": "academic",
+        "url": "https://hgic.clemson.edu/factsheet/changing-the-ph-of-your-soil/"
+      },
+      {
+        "label": "Clemson HGIC — In-ground citrus production (via search results)",
+        "kind": "academic",
+        "url": "https://hgic.clemson.edu/factsheet/in-ground-citrus-production/"
+      },
+      {
+        "label": "Wikipedia — Robert Smalls",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Robert_Smalls"
+      },
+      {
+        "label": "Wikipedia — H. L. Hunley (submarine)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/H._L._Hunley_(submarine)"
+      },
+      {
+        "label": "Wikipedia — North Charleston, South Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/North_Charleston,_South_Carolina"
+      },
+      {
+        "label": "Wikipedia — Mount Pleasant, South Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Pleasant,_South_Carolina"
+      },
+      {
+        "label": "Wikipedia — Sullivan’s Island, South Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sullivan%27s_Island,_South_Carolina"
+      },
+      {
+        "label": "Wikipedia — Folly Beach, South Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Folly_Beach,_South_Carolina"
+      },
+      {
+        "label": "Wikipedia — Charles Towne Landing",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Charles_Towne_Landing"
+      },
+      {
+        "label": "NPS — Fort Sumter and Fort Moultrie: directions",
+        "kind": "other",
+        "url": "https://www.nps.gov/fosu/planyourvisit/directions.htm"
+      },
+      {
+        "label": "NPS — Charles Pinckney National Historic Site",
+        "kind": "other",
+        "url": "https://www.nps.gov/chpi/index.htm"
+      },
+      {
+        "label": "PlantMaps — Charleston, South Carolina climate data (zone 9a; via search results)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/south-carolina/charleston/climate-data"
+      },
+      {
+        "label": "Clemson Agricultural Service Laboratory — soil test terms (via search results)",
+        "kind": "academic",
+        "url": "https://www.clemson.edu/public/regulatory/ag-srvc-lab/soil-testing/terms.html"
+      },
+      {
+        "label": "Clemson HGIC — Figs: how to grow and care for figs in South Carolina (via search results)",
+        "kind": "academic",
+        "url": "https://hgic.clemson.edu/factsheet/figs-how-to-grow-and-care-for-figs-in-south-carolina/"
       }
     ],
     "charlottetown-pei": [
@@ -7045,29 +7180,170 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Death Valley 1913 world heat record",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Validation status: reviewed exception, awaiting station mapping; moderate confidence.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — 1991–2020 monthly normals, Death Valley (USC00042319)",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "July mean maximum 117.4 °F (about 47.4 °C); annual precipitation 2.20 in (about 56 mm); monthly snowfall normal 0.0 in every month.",
+        "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00042319.csv"
       },
       {
-        "label": "PRISM precipitation normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
+        "label": "NOAA NCEI — 1991–2020 annual and seasonal normals, Death Valley (USC00042319)",
+        "kind": "noaa",
+        "note": "June–August mean maximum 114.8 °F (about 46.0 °C); December–February 68.8 °F (about 20.4 °C).",
+        "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00042319.csv"
       },
       {
-        "label": "NPS Death Valley — park conditions and closures",
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
+        "kind": "usda",
+        "note": "Death Valley floor shaded zone 9b (−3.9 to −1.1 °C average annual extreme minimum).",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+      },
+      {
+        "label": "NPS Death Valley — Weather",
+        "kind": "other",
+        "note": "Rain shadow of four ranges; trapped, recycled and compressed air; record temperatures and dry years.",
+        "url": "https://www.nps.gov/deva/planyourvisit/weather.htm"
+      },
+      {
+        "label": "NPS Death Valley — Hurricane Hilary in Death Valley National Park",
+        "kind": "other",
+        "note": "2.2 in (about 56 mm) on 20 August 2023, the wettest day on record at Furnace Creek; the 2022 record was 1.7 in (about 43 mm).",
+        "url": "https://www.nps.gov/deva/learn/nature/hilary.htm"
+      },
+      {
+        "label": "NPS Death Valley — Hottest Summer in Death Valley History (2024)",
+        "kind": "other",
+        "url": "https://www.nps.gov/deva/learn/news/2024-hottest-dv-summer.htm"
+      },
+      {
+        "label": "NPS Death Valley — Record Heat at Death Valley (August 2020)",
+        "kind": "other",
+        "url": "https://www.nps.gov/deva/learn/news/record-heat-at-death-valley.htm"
+      },
+      {
+        "label": "NPS Death Valley — Alerts and conditions (December 2026)",
         "kind": "other",
         "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
       },
       {
-        "label": "Inyo County — emergency services",
+        "label": "NPS Death Valley — Air quality",
         "kind": "other",
-        "url": "https://www.inyocounty.us/services/emergency-services"
+        "url": "https://www.nps.gov/deva/learn/nature/airquality.htm"
       },
       {
-        "label": "NWS Las Vegas — Death Valley heat safety",
+        "label": "NPS Death Valley — Summer guide",
         "kind": "other",
-        "url": "https://www.weather.gov/vef/"
+        "url": "https://www.nps.gov/deva/planyourvisit/summer.htm"
+      },
+      {
+        "label": "NPS Death Valley — Hiking",
+        "kind": "other",
+        "url": "https://www.nps.gov/deva/planyourvisit/hiking.htm"
+      },
+      {
+        "label": "NPS — Badwater Basin",
+        "kind": "other",
+        "url": "https://www.nps.gov/places/badwater-basin.htm"
+      },
+      {
+        "label": "EPA — What Climate Change Means for California (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+      },
+      {
+        "label": "Wikipedia — Highest temperature recorded on Earth",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth"
+      },
+      {
+        "label": "Wikipedia — Death Valley",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Death_Valley"
+      },
+      {
+        "label": "Wikipedia — Death Valley National Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Death_Valley_National_Park"
+      },
+      {
+        "label": "Wikipedia — Furnace Creek, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Furnace_Creek,_California"
+      },
+      {
+        "label": "Wikipedia — Timbisha",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Timbisha"
+      },
+      {
+        "label": "NPS Death Valley — Flash floods",
+        "kind": "other",
+        "url": "https://www.nps.gov/deva/learn/nature/flash-floods.htm"
+      },
+      {
+        "label": "NPS Death Valley — Heat caused man’s death at Natural Bridge (August 2024)",
+        "kind": "other",
+        "url": "https://www.nps.gov/deva/learn/news/fatality-2024-08-01.htm"
+      },
+      {
+        "label": "NPS Death Valley — Climate change",
+        "kind": "other",
+        "url": "https://www.nps.gov/deva/learn/nature/climate-change.htm"
+      },
+      {
+        "label": "Wikipedia — Twenty-mule team",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Twenty-mule_team"
+      },
+      {
+        "label": "Wikipedia — Death Valley Days",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Death_Valley_Days"
+      },
+      {
+        "label": "Wikipedia — Walter E. Scott",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Walter_E._Scott"
+      },
+      {
+        "label": "Wikipedia — Zabriskie Point",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Zabriskie_Point"
+      },
+      {
+        "label": "Wikipedia — Stovepipe Wells, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Stovepipe_Wells,_California"
+      },
+      {
+        "label": "Wikipedia — Shoshone, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Shoshone,_California"
+      },
+      {
+        "label": "Wikipedia — Beatty, Nevada",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Beatty,_Nevada"
+      },
+      {
+        "label": "Wikipedia — Panamint Springs",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Panamint_Springs"
+      },
+      {
+        "label": "Calisphere — Furnace Creek Ranch date palms (historic photo record)",
+        "kind": "other",
+        "url": "https://calisphere.org/item/2ce4c2b0136235b77edb727bb72e27ac/"
+      },
+      {
+        "label": "Wikimedia Commons — Morning at Zabriskie Point, Death Valley2.jpg (CC BY-SA 2.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Morning_at_Zabriskie_Point,_Death_Valley2.jpg"
       }
     ],
     "des-moines-ia": [
@@ -8518,29 +8794,246 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Fairbanks Int'l Airport NORMAL 1991–2020",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Fairbanks Intl AP (USW00026411), monthly",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Station at an elevation of 132 m; monthly snowfall normals (inches × 2.54) give about 164 cm a year; annual precipitation about 296 mm.",
+        "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00026411.csv"
       },
       {
-        "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Fairbanks Intl AP (USW00026411), annual and seasonal",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+        "note": "About 13 days a year at or above 80 °F (about 27 °C); about 114 nights at or below 0 °F (about −18 °C).",
+        "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026411.csv"
       },
       {
-        "label": "Fairbanks North Star Borough — community resources",
+        "label": "Wikipedia — Fairbanks, Alaska (geography, climate, history, 2020 census)",
         "kind": "other",
-        "url": "https://www.fnsb.gov/"
+        "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
       },
       {
-        "label": "Foundation Health Partners — Fairbanks Memorial Hospital",
-        "kind": "other",
-        "url": "https://www.foundationhealth.org/"
+        "label": "EPA Region 10 — Fairbanks air quality plan",
+        "kind": "epa",
+        "url": "https://www.epa.gov/ak/fairbanks-air-quality-plan"
       },
       {
-        "label": "Alaska DEC — interior air quality programs",
+        "label": "EPA — EPA and Alaska to work together on improving Fairbanks air quality (2017)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/archive/epa/newsreleases/epa-alaska-work-together-improving-fairbanks-air-quality.html"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Alaska",
+        "kind": "usda",
+        "note": "Read from the map image: the Fairbanks valley floor is shaded 2a, with warmer zones on the hills to the north.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png"
+      },
+      {
+        "label": "Wikipedia — 1967 Fairbanks flood",
         "kind": "other",
-        "url": "https://dec.alaska.gov/air/"
+        "url": "https://en.wikipedia.org/wiki/1967_Fairbanks_flood"
+      },
+      {
+        "label": "Wikipedia — 2004 Alaska wildfires",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2004_Alaska_wildfires"
+      },
+      {
+        "label": "Wikipedia — Climate change in Alaska (EPA 2016 summary)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Climate_change_in_Alaska"
+      },
+      {
+        "label": "Wikipedia — E. T. Barnette",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/E._T._Barnette"
+      },
+      {
+        "label": "Wikipedia — Felix Pedro",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Felix_Pedro"
+      },
+      {
+        "label": "Wikipedia — Ladd Army Airfield",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ladd_Army_Airfield"
+      },
+      {
+        "label": "Wikipedia — University of Alaska Fairbanks",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/University_of_Alaska_Fairbanks"
+      },
+      {
+        "label": "Wikipedia — Chena River",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Chena_River"
+      },
+      {
+        "label": "Wikipedia — Troth Yeddha’",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Troth_Yeddha%27"
+      },
+      {
+        "label": "Wikipedia — College, Alaska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/College,_Alaska"
+      },
+      {
+        "label": "Wikipedia — Badger, Alaska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Badger,_Alaska"
+      },
+      {
+        "label": "Wikipedia — North Pole, Alaska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/North_Pole,_Alaska"
+      },
+      {
+        "label": "Wikipedia — Ester, Alaska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ester,_Alaska"
+      },
+      {
+        "label": "Wikipedia — Fox, Alaska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fox,_Alaska"
+      },
+      {
+        "label": "Wikipedia — University of Alaska Museum of the North",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/University_of_Alaska_Museum_of_the_North"
+      },
+      {
+        "label": "Wikipedia — Creamer’s Field Migratory Waterfowl Refuge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Creamer%27s_Field_Migratory_Waterfowl_Refuge"
+      },
+      {
+        "label": "Wikipedia — World Ice Art Championships",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/World_Ice_Art_Championships"
+      },
+      {
+        "label": "Wikipedia — Midnight Sun Game",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Midnight_Sun_Game"
+      },
+      {
+        "label": "Wikipedia — Chena Hot Springs, Alaska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Chena_Hot_Springs,_Alaska"
+      },
+      {
+        "label": "Wikipedia — Chena River State Recreation Area",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Chena_River_State_Recreation_Area"
+      },
+      {
+        "label": "Wikipedia — Pioneer Park (Fairbanks, Alaska)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pioneer_Park_(Fairbanks,_Alaska)"
+      },
+      {
+        "label": "Wikipedia — Georgeson Botanical Garden",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Georgeson_Botanical_Garden"
+      },
+      {
+        "label": "Wikipedia — Yukon Quest",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Yukon_Quest"
+      },
+      {
+        "label": "UAF Geophysical Institute, Alaska Science Forum — Live higher, stay warmer (at least in Fairbanks)",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://www.gi.alaska.edu/alaska-science-forum/live-higher-stay-warmer-least-fairbanks"
+      },
+      {
+        "label": "UAF news — Ice fog not often a part of northern life (2024)",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://www.uaf.edu/news/archives/2024/ice-fog-not-often-a-part-of-northern-life.php"
+      },
+      {
+        "label": "USGS — Effect of permafrost on cultivated fields, Fairbanks area, Alaska (Bulletin 989-F, 1954)",
+        "kind": "usgs",
+        "note": "Publication page read; thermokarst findings read as a search result.",
+        "url": "https://www.usgs.gov/publications/effect-permafrost-cultivated-fields-fairbanks-area-alaska"
+      },
+      {
+        "label": "UAF Cooperative Extension — Permafrost: a building problem in Alaska",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://www.uaf.edu/ces/publications/database/housing/permafrost-building-problem.php"
+      },
+      {
+        "label": "UAF news — Thawing permafrost causes ground to sink in cold regions (2025)",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://www.uaf.edu/news/thawing-permafrost-causes-ground-to-sink-in-cold-regions.php"
+      },
+      {
+        "label": "EGU General Assembly 2024 — abstract EGU24-20267 (ground-ice hazard, Fairbanks North Star Borough)",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://meetingorganizer.copernicus.org/EGU24/EGU24-20267.html"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Fairbanks series",
+        "kind": "usda",
+        "note": "Read as a search result; the page itself could not be opened.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FAIRBANKS.html"
+      },
+      {
+        "label": "UAF Cooperative Extension — Recommended variety list for Interior Alaska",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://uaf.edu/ces/publications/database/gardening/recommended-variety.php"
+      },
+      {
+        "label": "UAF Cooperative Extension — Root maggots in Alaska home gardens",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://uaf.edu/ces/publications/database/gardening/root-maggots.php"
+      },
+      {
+        "label": "UAF Cooperative Extension — Raised-bed gardening in Alaska",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://www.uaf.edu/ces/publications/database/gardening/raised-gardening.php"
+      },
+      {
+        "label": "UAF Extension blog — Bolting: the challenge with growing spinach in the land of the midnight sun",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://itgrowsinalaska.community.uaf.edu/page/3"
+      },
+      {
+        "label": "Tanana Chiefs Conference — Growing fruit in Interior Alaska",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.tananachiefs.org/growing-fruit-in-interior-alaska-apples-cherries-plums-and-pears/"
+      },
+      {
+        "label": "Tanana Chiefs Conference — Growing honeyberries or haskaps in Alaska",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.tananachiefs.org/growing-honeyberries-or-haskaps-in-alaska/"
+      },
+      {
+        "label": "Anchorage Daily News — Alaska wildfire season, marked by significant smoke events, closes with below-average totals (2024)",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.adn.com/alaska-news/2024/10/06/alaska-wildfire-season-marked-by-significant-smoke-events-closes-with-below-average-totals/"
+      },
+      {
+        "label": "Wikimedia Commons — Aerial view of Fairbanks Alaska skyline (Quintin Soloviev), CC BY-SA 4.0",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Fairbanks_Alaska_skyline_(Quintin_Soloviev).jpg"
       }
     ],
     "fernie-elk-valley-bc": [
@@ -12683,24 +13176,203 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Enterprise 2S coop",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Joseph station (generated climate record)",
+        "kind": "daymet",
+        "note": "Validated against GHCN-Daily USC00354329 (Joseph, 0.7 km away, 15 overlapping years); the grid overstates precipitation at the foot of the Wallowas.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Joseph, OR (USC00354329), annual normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Station at an elevation of 1,275 m: precipitation about 430 mm, snowfall about 138 cm, median last frost 24 May, first frost 1 October, about 6.5 days at or above 32 °C and 3.1 nights below −18 °C.",
+        "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00354329.csv"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
-      },
-      {
-        "label": "Grande Ronde Hospital — La Grande",
+        "label": "Wikipedia — Joseph, Oregon (history, 2020 census, station records 1893–2012)",
         "kind": "other",
-        "url": "https://www.grh.org/"
+        "url": "https://en.wikipedia.org/wiki/Joseph,_Oregon"
       },
       {
-        "label": "Wallowa County — community profile",
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon",
+        "kind": "usda",
+        "note": "The Wallowa Valley floor around Joseph is shaded zone 6a; the high Wallowas are 5a–5b.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Oregon (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
+      },
+      {
+        "label": "NPS — Old Chief Joseph Gravesite History",
         "kind": "other",
-        "url": "https://www.co.wallowa.or.us/"
+        "url": "https://www.nps.gov/nepe/learn/historyculture/old-chief-joseph-gravesite-history.htm"
+      },
+      {
+        "label": "NPS — Old Chief Joseph Gravesite (place page)",
+        "kind": "other",
+        "url": "https://www.nps.gov/places/old-chief-joseph-gravesite.htm"
+      },
+      {
+        "label": "NPS — The Flight of 1877",
+        "kind": "other",
+        "url": "https://www.nps.gov/nepe/learn/historyculture/1877.htm"
+      },
+      {
+        "label": "NPS — Nez Perce NHP Oregon and Washington sites",
+        "kind": "other",
+        "url": "https://www.nps.gov/nepe/planyourvisit/nez-perce-nhp-oregon-and-washington-sites.htm"
+      },
+      {
+        "label": "Wikipedia — Wallowa Lake",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wallowa_Lake"
+      },
+      {
+        "label": "Wikipedia — Wallowa Mountains",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wallowa_Mountains"
+      },
+      {
+        "label": "Wikipedia — Climate of Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Climate_of_Oregon"
+      },
+      {
+        "label": "Wikipedia — Enterprise, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Enterprise,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Wallowa Lake Tramway",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wallowa_Lake_Tramway"
+      },
+      {
+        "label": "Wikipedia — Eagle Cap Wilderness",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Eagle_Cap_Wilderness"
+      },
+      {
+        "label": "Wikipedia — Hells Canyon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hells_Canyon"
+      },
+      {
+        "label": "Wikipedia — Wallowa, Oregon (Tamkaliks Celebration; name)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wallowa,_Oregon"
+      },
+      {
+        "label": "USDA Forest Service — Hat Point Overlook and Day Use Area",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/hat-point-overlook-and-day-use-area"
+      },
+      {
+        "label": "InciWeb — Double Creek Fire (2022)",
+        "kind": "other",
+        "url": "https://inciweb.wildfire.gov/orwwf-double-creek-fire"
+      },
+      {
+        "label": "Office of the Governor — drought emergency in Wallowa County (2024)",
+        "kind": "other",
+        "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-declares-drought-emergency-in-wallowa-county"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Reavis series",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/REAVIS.html"
+      },
+      {
+        "label": "SARE — season-extension project in the Wallowa Valley",
+        "kind": "academic",
+        "url": "https://projects.sare.org/?p=478795"
+      },
+      {
+        "label": "Nez Perce Tribe — purchase of about 60 ha in Joseph, Oregon (2020)",
+        "kind": "other",
+        "url": "https://nezperce.org/?p=8947"
+      },
+      {
+        "label": "Wikimedia Commons — Joseph OR - aerial.jpg (CC BY 2.0, Sam Beebe)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Joseph_OR_-_aerial.jpg"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Joseph, OR (USC00354329), monthly normals",
+        "kind": "noaa",
+        "note": "Monthly snowfall used for the snow chart; precipitation peaks in May (about 66 mm) and July averages about 22 mm, unlike the grid.",
+        "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00354329.csv"
+      },
+      {
+        "label": "OSU Extension — EC 1622, Selecting fruit tree varieties for Central Oregon",
+        "kind": "academic",
+        "url": "https://extension.oregonstate.edu/catalog/ec-1622-selecting-fruit-tree-varieties-central-oregon-landscaping-home-orchards"
+      },
+      {
+        "label": "InciWeb — Double Creek fire update, 9 September 2022 (closures, evacuations, smoke advisory)",
+        "kind": "other",
+        "url": "https://inciweb.wildfire.gov/incident-publication/orwwf-double-creek-fire/double-creek-sturgill-nebo-goat-mountain-2-fire-update-9092022"
+      },
+      {
+        "label": "East Oregonian — Imnaha fire explodes in size (September 2022)",
+        "kind": "other",
+        "url": "https://eastoregonian.com/?p=522194"
+      },
+      {
+        "label": "Oregon Smoke Information — DEQ advisory for Crook, Jefferson, Wallowa and southern Wasco counties (August 2026)",
+        "kind": "other",
+        "url": "https://www.oregonsmoke.org/2026/08/air-quality-advisory-for-multiple_01351732407.html"
+      },
+      {
+        "label": "Oregon Smoke Information — DEQ advisory including Wallowa County (July 2026)",
+        "kind": "other",
+        "url": "https://www.oregonsmoke.org/2026/07/air-quality-advisory-for-jackson.html"
+      },
+      {
+        "label": "Office of the Governor — drought emergency in Crook, Grant, Jackson, Jefferson, Morrow and Wallowa counties (2026)",
+        "kind": "other",
+        "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-declares-drought-emergency-in-crook-grant-jackson-jefferson-morrow-and-wallowa-counties"
+      },
+      {
+        "label": "East Oregonian — Nez Perce Tribe acquires historic Hayes Farm",
+        "kind": "other",
+        "url": "https://eastoregonian.com/?p=457782"
+      },
+      {
+        "label": "That Oregon Life — Nez Perce Tribe reclaim 148 acres of homeland in Joseph (2021)",
+        "kind": "other",
+        "url": "https://thatoregonlife.com/2021/08/nez-perce-tribe-reclaim-148-acres-of-homeland-in-joseph-oregon"
+      },
+      {
+        "label": "Oregon Encyclopedia — Tamkaliks Celebration and Friendship Feast",
+        "kind": "other",
+        "url": "https://oregonencyclopedia.org/articles/tamkaliks_celebration__friendship_feast"
+      },
+      {
+        "label": "Wikipedia — Imnaha, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Imnaha,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Lostine, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lostine,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Wallowa Lake State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wallowa_Lake_State_Park"
+      },
+      {
+        "label": "Wikipedia — La Grande, Oregon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/La_Grande,_Oregon"
+      },
+      {
+        "label": "Wikipedia — Chief Joseph",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Chief_Joseph"
       }
     ],
     "juneau-ak": [
@@ -23656,19 +24328,245 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Sitka Magnetic Obs / SIT Airport",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid-only; not yet checked against a station.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Sitka Airport (USW00025333), annual normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Annual precipitation 84.47 in (about 2,146 mm); 235.1 days with at least 0.01 in (0.25 mm) and 163.0 days with at least 0.10 in (2.5 mm); station at an elevation of 4.3 m.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00025333&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-PRCP-AVGNDS-GE001HI,ANN-PRCP-AVGNDS-GE010HI,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL&includeStationName=true&includeStationLocation=1"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Sitka Airport (USW00025333), monthly normals file",
+        "kind": "noaa",
+        "note": "June 2.92 in (about 74 mm); September 11.69 in (about 297 mm); October 11.78 in (about 299 mm); November 9.91 in (about 252 mm).",
+        "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00025333.csv"
       },
       {
-        "label": "Niche — Sitka AK",
+        "label": "Wikipedia — Sitka, Alaska (history, climate box, geology, census, transportation, attractions)",
         "kind": "other",
-        "url": "https://www.niche.com/places-to-live/sitka-and-borough-of-sitka-ak/"
+        "note": "Climate box: Japonski Island 1991–2020 normals, extremes 1944–present; mean annual minimum 13.3 °F (about −10.4 °C), mean annual maximum 75.6 °F (about 24.2 °C).",
+        "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska"
+      },
+      {
+        "label": "USGS Landslide Hazards Program — Sitka, AK",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/programs/landslide-hazards/science/sitka-ak"
+      },
+      {
+        "label": "NOAA NCEI — USCRN and heavy precipitation (Sitka, 18 August 2015)",
+        "kind": "noaa",
+        "url": "https://www.ncei.noaa.gov/pub/data/uscrn/publications/events/USCRN%20Heavy%20Precipitation%20Story%20-%20Sept%202015.pdf"
+      },
+      {
+        "label": "NPS — Sitka National Historical Park",
+        "kind": "other",
+        "url": "https://www.nps.gov/sitk/index.htm"
+      },
+      {
+        "label": "NPS — The Battle of 1804",
+        "kind": "other",
+        "url": "https://www.nps.gov/sitk/learn/historyculture/battle1804.htm"
+      },
+      {
+        "label": "NPS — Russian Bishop’s House",
+        "kind": "other",
+        "url": "https://www.nps.gov/sitk/learn/historyculture/russian-bishops-house.htm"
+      },
+      {
+        "label": "NPS — Climate change at Sitka National Historical Park",
+        "kind": "other",
+        "url": "https://www.nps.gov/sitk/learn/nature/climatechange.htm"
+      },
+      {
+        "label": "USGS — Climate projections for Southeast Alaska (Alaska CASC)",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/news/climate-projections-southeast-alaska"
+      },
+      {
+        "label": "USDA Forest Service — 2023 Alaska Region wildfire summary",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/sites/nfs/files/legacy-media/r10/2023%20Alaska%20Region%20Wildfire%20Summary.pdf"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Alaska",
+        "kind": "usda",
+        "note": "Legend: 8a is −12.2 to −9.4 °C; the coastline is drawn too heavily to read the town’s own zone.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png"
+      },
+      {
+        "label": "NOAA Tides & Currents — U.S. linear relative sea level trends (Sitka 9451600), read as a search result",
+        "kind": "noaa",
+        "note": "−2.46 ± 0.24 mm a year, 1924–2024.",
+        "url": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf"
+      },
+      {
+        "label": "KCAW — No tsunami warnings wake Sitkans (23 January 2018), read as a search result",
+        "kind": "other",
+        "note": "Sitka observed a 0.4 ft (about 12 cm) wave at 3:18 a.m.",
+        "url": "https://www.kcaw.org/2018/01/23/no-tsunami-warnings-wake-sitkans/"
+      },
+      {
+        "label": "Alaska DGGS — Tsunami inundation maps of Sitka, Alaska (RI 2013-3), read as a search result",
+        "kind": "other",
+        "url": "https://dggs.alaska.gov/pubs/id/26671"
+      },
+      {
+        "label": "Claims Journal — New map predicts tsunami effects on Sitka (2013), read as a search result",
+        "kind": "other",
+        "note": "Maximum inundation 3–6 ft (about 0.9–1.8 m) over low-lying downtown, some areas up to 15 ft (about 4.6 m).",
+        "url": "https://www.claimsjournal.com/news/west/2013/11/25/240452.htm"
+      },
+      {
+        "label": "AGU abstract — Tsunami source specification for Southeast Alaska with focus on Sitka, read as a search result",
+        "kind": "academic",
+        "url": "https://ui.adsabs.harvard.edu/abs/2012AGUFMNH33A1646S/abstract"
+      },
+      {
+        "label": "KCAW — Autumn gale batters Southeast Alaska (October 2021), read as a search result",
+        "kind": "other",
+        "note": "Highest gust 75 mph (about 121 km/h) at the Sitka airport.",
+        "url": "https://kcaw.org/2021/10/02/hello-october-autumn-gale-batters-southeast-alaska-with-high-winds-heavy-rains"
+      },
+      {
+        "label": "KCAW — High winds topple trees, block traffic (January 2024), read as a search result",
+        "kind": "other",
+        "note": "Gusts peaked at 67 mph (about 108 km/h) in Sitka.",
+        "url": "https://www.kcaw.org/2024/01/29/high-winds-topple-trees-block-traffic/"
+      },
+      {
+        "label": "KCAW — Smoky haze colors Sitka’s days (July 2013), read as a search result",
+        "kind": "other",
+        "url": "https://kcaw.org/2013/07/15/smokey-haze-colors-sitkas-days"
+      },
+      {
+        "label": "KFSK — Alaska’s first air quality alert of 2023 covers the panhandle, read as a search result",
+        "kind": "other",
+        "url": "https://kfsk.org/2023/07/13/alaska-first-air-quality-alert"
+      },
+      {
+        "label": "KCAW — Lake levels renew call for conservation (2011), read as a search result",
+        "kind": "other",
+        "url": "https://www.kcaw.org/2011/11/14/lake-levels-renew-call-for-conservation"
+      },
+      {
+        "label": "RAND — An early warning system for landslides protects Sitka (2023), read as a search result",
+        "kind": "other",
+        "note": "Risk starts to build near 0.84 in (about 21 mm) of rain in three hours and is about 70% certain near 1.3 in (about 33 mm).",
+        "url": "https://www.rand.org/pubs/articles/2023/an-early-warning-system-for-landslides-protects-sitka.html"
+      },
+      {
+        "label": "Wikipedia — Mount Edgecumbe (Alaska)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Edgecumbe_(Alaska)"
+      },
+      {
+        "label": "Wikipedia — St. Michael’s Cathedral (Sitka, Alaska)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/St._Michael%27s_Cathedral_(Sitka,_Alaska)"
+      },
+      {
+        "label": "Wikipedia — Alaska Purchase (transfer ceremony, Ahllund’s account)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Alaska_Purchase"
+      },
+      {
+        "label": "Wikipedia — Saint Lazaria Island",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Saint_Lazaria_Island"
+      },
+      {
+        "label": "Wikipedia — Alaska Current",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Alaska_Current"
+      },
+      {
+        "label": "Wikipedia — Baranof Island",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Baranof_Island"
+      },
+      {
+        "label": "UAF Cooperative Extension — Gardening in Southeast Alaska (HGA-00237), read as a search result",
+        "kind": "academic",
+        "url": "https://uaf.edu/ces/publications/database/gardening/gardening-in-southeast-alaska.php"
+      },
+      {
+        "label": "Alaska Pioneer Fruit Growers Association — Early Alaskan orchard bears fruit tree knowledge (Sitka Experimental Station), read as a search result",
+        "kind": "other",
+        "url": "https://www.apfga.org/early-alaskan-orchard-bears-fruit-tree-knowledge/"
+      },
+      {
+        "label": "Wikimedia Commons — Gavan Hill, Sitka, Alaska May 2013 (CC0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Gavan_Hill,_Sitka,_Alaska_May_2013.jpg"
+      },
+      {
+        "label": "Alaska Public Media — New dashboard warns Sitkans of landslide risk (August 2022), read as a search result",
+        "kind": "other",
+        "url": "https://alaskapublic.org/news/2022-08-23/new-dashboard-warns-sitkans-of-landslide-risk"
+      },
+      {
+        "label": "Drought.gov — Southeast Alaska drought (October 2016–December 2019), read as a search result",
+        "kind": "other",
+        "url": "https://www.drought.gov/documents/southeast-alaska-drought"
+      },
+      {
+        "label": "UAF Cooperative Extension — Potato scab, read as a search result",
+        "kind": "academic",
+        "url": "https://uaf.edu/ces/garden/potato-scab"
+      },
+      {
+        "label": "USDA NRCS Alaska — Planting in a high tunnel, read as a search result",
+        "kind": "usda",
+        "url": "https://www.nrcs.usda.gov/sites/default/files/2025-02/AK%20NRCS%20Planting%20in%20a%20High%20Tunnel%202_25%20WEB.pdf"
+      },
+      {
+        "label": "UAF Cooperative Extension — Recommended variety list for Alaska (HGA-00030), read as a search result",
+        "kind": "academic",
+        "url": "https://uaf.edu/ces/publications/database/gardening/files/pdfs/HGA-00030_varieties.pdf"
+      },
+      {
+        "label": "Sitka Local Foods Network — Sitka Fruit Tree Initiative posts (2010 Health Summit goal), read as a search result",
+        "kind": "other",
+        "url": "https://sitkalocalfoodsnetwork.org/tag/cherries/"
+      },
+      {
+        "label": "Sitka Local Foods Network — St. Peter’s Fellowship Farm posts, read as a search result",
+        "kind": "other",
+        "url": "https://sitkalocalfoodsnetwork.org/tag/st-peters-fellowship-farm-communal-garden/"
+      },
+      {
+        "label": "Wikipedia — Port Alexander, Alaska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Port_Alexander,_Alaska"
+      },
+      {
+        "label": "Wikipedia — Pelican, Alaska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pelican,_Alaska"
+      },
+      {
+        "label": "Wikipedia — Baranof Warm Springs, Alaska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Baranof_Warm_Springs,_Alaska"
+      },
+      {
+        "label": "Wikipedia — Sitka Rocky Gutierrez Airport",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sitka_Rocky_Gutierrez_Airport"
+      },
+      {
+        "label": "Wikipedia — Sitka, Alaska: Transportation and Healthcare",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska#Transportation"
+      },
+      {
+        "label": "Wikipedia — Sitka, Alaska: 2020 census (housing units, vacancy, tenure)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sitka,_Alaska#2020_census"
       }
     ],
     "south-bend-in": [
@@ -26354,19 +27252,167 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Valdez WSO",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Valdez WSO station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "Thompson Pass snowfall records (NWS Anchorage)",
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Valdez WSO (USW00026442), annual and seasonal normals",
         "kind": "noaa",
-        "url": "https://www.weather.gov/afc/"
+        "note": "Annual snowfall 325.3 in (about 826 cm); December–February 200.5 in (about 509 cm); precipitation 67.90 in (about 1,725 mm); snow depth of at least 1 in (about 2.5 cm) on 177.7 days. Station at an elevation of 29 m.",
+        "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026442.csv"
       },
       {
-        "label": "Niche — Valdez AK",
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Valdez WSO (USW00026442), day counts",
+        "kind": "noaa",
+        "note": "Precipitation of at least 0.01 in on 198.0 days; snowfall of at least 0.1 in on 84.4 days and at least 1.0 in (about 2.5 cm) on 56.2 days.",
+        "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026442.csv#day-counts"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Valdez WSO (USW00026442), monthly snowfall",
+        "kind": "noaa",
+        "note": "Monthly snowfall (MLY-SNOW-NORMAL) in inches, January first: 66.6, 63.4, 45.8, 22.3, 3.4, 0, 0, 0, 0.7, 9.1, 43.5, 70.5 (about 169, 161, 116, 57, 9, 0, 0, 0, 2, 23, 110 and 179 cm); place.climate.snowCm uses these.",
+        "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00026442.csv"
+      },
+      {
+        "label": "NWS Alaska–Pacific River Forecast Center — Kiugmek newsletter, spring 2007",
+        "kind": "noaa",
+        "note": "Valdez Weather Service Office storm total of 8.17 in (about 208 mm) from 8 to 12 October 2006 and a record 24-hour total of 4.8 in (about 122 mm) on 9 October.",
+        "url": "https://www.weather.gov/media/aprfc/newsletter/spring07.pdf"
+      },
+      {
+        "label": "USGS — Effects of the earthquake of March 27, 1964, at Valdez, Alaska (Professional Paper 542-C)",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/publications/effects-earthquake-march-27-1964-valdez-alaska"
+      },
+      {
+        "label": "USGS — Source and progression of a submarine landslide and tsunami: the 1964 Great Alaska earthquake at Valdez",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/publications/source-and-progression-a-submarine-landslide-and-tsunami-1964-great-alaska-earthquake"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Alaska",
+        "kind": "usda",
+        "note": "Read from the map image: the head of Port Valdez is shaded mostly 6b with patches of 6a.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png"
+      },
+      {
+        "label": "US EPA — What Climate Change Means for Alaska (EPA 430-F-16-004, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf"
+      },
+      {
+        "label": "Wikipedia — Valdez, Alaska (history, geography, census, NOAA climate table)",
         "kind": "other",
-        "url": "https://www.niche.com/places-to-live/valdez-valdez-cordova-ak/"
+        "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
+      },
+      {
+        "label": "Wikipedia — 1964 Alaska earthquake",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/1964_Alaska_earthquake"
+      },
+      {
+        "label": "Wikipedia — Exxon Valdez oil spill",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Exxon_Valdez_oil_spill"
+      },
+      {
+        "label": "Wikipedia — Thompson Pass",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Thompson_Pass"
+      },
+      {
+        "label": "Wikipedia — Keystone Canyon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Keystone_Canyon"
+      },
+      {
+        "label": "Wikipedia — Worthington Glacier",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Worthington_Glacier"
+      },
+      {
+        "label": "Wikipedia — Columbia Glacier (Alaska)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Columbia_Glacier_(Alaska)"
+      },
+      {
+        "label": "Wikipedia — Chugach people",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Chugach_people"
+      },
+      {
+        "label": "Wikipedia — Tatitlek, Alaska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tatitlek,_Alaska"
+      },
+      {
+        "label": "Wikipedia — Cordova, Alaska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cordova,_Alaska"
+      },
+      {
+        "label": "Wikipedia — Glennallen, Alaska (NOAA 1991–2020 climate table)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Glennallen,_Alaska"
+      },
+      {
+        "label": "Wikipedia — Whittier, Alaska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Whittier,_Alaska"
+      },
+      {
+        "label": "UAF Cooperative Extension — Managing Alaska Soils (read as a search result)",
+        "kind": "academic",
+        "note": "Most Alaska soils run about pH 5–6.5.",
+        "url": "https://www.uaf.edu/ces/publications/database/gardening/managing-alaska-soils.php"
+      },
+      {
+        "label": "UAF Cooperative Extension — Recommended Variety List for Southcentral Alaska (read as a search result)",
+        "kind": "academic",
+        "url": "https://www.uaf.edu/ces/publications/database/gardening/recommended-variety-southcentral.php"
+      },
+      {
+        "label": "UAF Cooperative Extension — Growing Potatoes in the Alaska Garden (read as a search result)",
+        "kind": "academic",
+        "url": "https://www.uaf.edu/ces/publications/database/food/growing-potatoes.php"
+      },
+      {
+        "label": "Alaska Grown directory — Corbin Creek Farm, Valdez (read as a search result)",
+        "kind": "other",
+        "url": "https://dnr.alaska.gov/ag/alaskagrown/profile/1137/corbin-creek-farm"
+      },
+      {
+        "label": "Liu, Olsson and Volz (2008), SAR Observation and Modeling of Gap Winds in the Prince William Sound of Alaska, Sensors (read as a search result)",
+        "kind": "academic",
+        "note": "A northeasterly gap wind of about 25 m/s (about 90 km/h) in Valdez Arm.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3705478/"
+      },
+      {
+        "label": "NOAA Mariners Weather Log, April 2004 (read as a search result)",
+        "kind": "noaa",
+        "note": "Gale and heavy freezing spray warnings as daily headlines in the Port of Valdez marine forecast.",
+        "url": "https://vos.noaa.gov/MWL/april_04/weather.shtml"
+      },
+      {
+        "label": "Wikimedia Commons — View of the Worthington Glacier from the Richardson Highway outside of Valdez, Alaska.jpg (CC BY 4.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:View_of_the_Worthington_Glacier_from_the_Richardson_Highway_outside_of_Valdez,_Alaska.jpg"
+      },
+      {
+        "label": "Tanana Chiefs Conference — Growing Raspberries in Alaska (read as a search result)",
+        "kind": "other",
+        "url": "https://www.tananachiefs.org/growing-raspberries-in-alaska/"
+      },
+      {
+        "label": "UAF Geophysical Institute — Alaska Science Forum: When Valdez moved: the Good Friday earthquake (read as a search result)",
+        "kind": "academic",
+        "url": "https://www.gi.alaska.edu/alaska-science-forum/when-valdez-moved-good-friday-earthquake"
+      },
+      {
+        "label": "Alyeska Pipeline Service Co. — 2006: An oral history of the great flood (read as a search result)",
+        "kind": "other",
+        "url": "https://www.alyeska-pipe.com/?p=3385"
       }
     ],
     "valentine-ne": [

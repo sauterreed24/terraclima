@@ -234,7 +234,7 @@ describe("localizeProse — distances", () => {
     expect(L("pine forests 2000–3000 m in the Sierra")).toBe("pine forests 2000–3000 m in the Sierra");
     expect(L("raised $300 m in bonds")).toBe("raised $300 m in bonds");
     expect(L("5 kg/ha")).toBe("5 kg/ha");
-    expect(L("0.4°C milder January low")).toBe("1°F milder January low");
+    expect(L("0.4°C milder January low")).toBe("0.7°F milder January low");
   });
 
   it("converts kilogram weights to pounds", () => {
@@ -344,7 +344,7 @@ describe("localizeProse — absolute readings vs differences in corpus sentences
     ["A norther drops the temperature 10°C in a few hours.", "drops the temperature 18°F"],
     ["Summer highs warmer by ~3°C; frost frequency slightly reduced.", "warmer by ~5°F"],
     ["Cold-air drainage nets about a 1°C winter low difference over a few hundred metres.", "about a 2°F winter low difference"],
-    ["Warming ~1.5°C; the cloud base rises.", "Warming ~3°F"],
+    ["Warming ~1.5°C; the cloud base rises.", "Warming ~2.7°F"],
     ["Down in the Owens Valley, summer afternoons run about 10°C hotter.", "about 18°F hotter"],
     ["About 7°C colder in winter.", "About 13°F colder"],
     ["Coulee bottoms can run 5 to 10°C colder than the ridgetop town.", "9 to 18°F colder"],
@@ -477,5 +477,30 @@ describe("localizeProse: warming amounts are differences (round 25)", () => {
   it("still reads a warming verb followed by 'to' as an absolute temperature", () => {
     expect(localizeProse("afternoons warm to 25 °C by June", "F", "imperial")).toBe("afternoons warm to 77°F by June");
     expect(localizeProse("nights cool to about 10 °C", "F", "imperial")).toBe("nights cool to about 50°F");
+  });
+});
+
+describe("localizeProse: agreement, rises and rates are differences (round 28)", () => {
+  // Codex found these read as absolute temperatures in Fahrenheit mode
+  // ("agree within 34°F", "rose about 36°F", "warmed at about 34°F per century").
+  it.each([
+    ["monthly temperatures agree within 0.7 °C on average", "monthly temperatures agree within 1.3°F on average"],
+    ["monthly temperatures agree within 0.2 °C on average", "monthly temperatures agree within 0.4°F on average"],
+    ["highs and lows sit within about 1.5 °C of the station", "highs and lows sit within about 2.7°F of the station"],
+    ["mean annual temperature rose about 2.2 °C from 1949 to 2018", "mean annual temperature rose about 4°F from 1949 to 2018"],
+    ["Up about 4.5 °C at the airport from 1949 to 2018.", "Up about 8°F at the airport from 1949 to 2018."],
+    ["New Mexico has warmed by at least about 0.5°C over the last century", "New Mexico has warmed by at least about 0.9°F over the last century"],
+    ["it warmed at about 0.9°C per century from 1895 to 2016", "it warmed at about 1.6°F per century from 1895 to 2016"],
+    ["Across the year the gap averages about 16 °C in summer", "Across the year the gap averages about 29°F in summer"],
+    ["has warmed about 1.7 °C over the past 60 years, and by about 3.3 °C in winter", "has warmed about 3°F over the past 60 years, and by about 6°F in winter"],
+  ])("%s", (c, f) => {
+    expect(localizeProse(c, "F", "imperial")).toBe(f);
+  });
+
+  it("still reads readings as absolute temperatures", () => {
+    expect(localizeProse("September stays warm at about 28 °C", "F", "imperial")).toBe("September stays warm at about 82°F");
+    expect(localizeProse("nights near 10 °C in winter and near 17 °C in summer", "F", "imperial")).toBe("nights near 50°F in winter and near 63°F in summer");
+    expect(localizeProse("a lowest reading of −36.8°C since 1981", "F", "imperial")).toBe("a lowest reading of −34°F since 1981");
+    expect(localizeProse("afternoons rising from about 29°C in March", "F", "imperial")).toBe("afternoons rising from about 84°F in March");
   });
 });
