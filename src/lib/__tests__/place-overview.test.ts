@@ -133,9 +133,11 @@ describe("composePlaceExperience", () => {
   it("replaces generated season templates with a sensory read", () => {
     const asheville = composePlaceExperience(PLACES_BY_ID["asheville-nc"]);
     expect(asheville.seasons.find(s => s.key === "winter")!.detail).not.toMatch(/cold months stay close to/);
-    // The site-history overlay now carries a hand-written winter read.
+    // The authored winter read wins (round 27 rewrote it; read it from the data, not a fixed phrase).
     expect(asheville.seasons.find(s => s.key === "winter")!.authored).toBe(true);
-    expect(asheville.seasons.find(s => s.key === "winter")!.detail).toMatch(/Parkway/);
+    const authoredWinter = PLACES_BY_ID["asheville-nc"].experience?.seasons?.winter ?? "";
+    expect(authoredWinter.length).toBeGreaterThan(40);
+    expect(asheville.seasons.find(s => s.key === "winter")!.detail).toContain(authoredWinter.slice(0, 40));
     expect(asheville.travelerFit).not.toMatch(/most leave surprised/i);
     expect(asheville.texture).not.toMatch(/None of that erases the appeal/i);
   });
