@@ -174,7 +174,7 @@
   "liveSignals": {
    "costPressure": 48,
    "accessFriction": 42,
-   "note": "Moab had 5,366 residents at the 2020 census. US 191 reaches Interstate 70 at Crescent Junction about 50 km by road to the north, and the town has never had passenger rail service. Wikipedia records residents’ concern that second homes are pushing up property values and living costs for low- and middle-income workers, and USGS notes that new growth must rely on groundwater.",
+   "note": "Moab had 5,366 residents at the 2020 census. US 191 reaches Interstate 70 at Crescent Junction about 50 km by road to the north, and the only passenger trains are tourist excursions between Denver and Salt Lake City that have stopped overnight in Moab since 2021. Wikipedia records residents’ concern that second homes are pushing up property values and living costs for low- and middle-income workers, and USGS notes that new growth must rely on groundwater.",
    "sources": [
     {
      "label": "Wikipedia — Moab, Utah (population, transport, second homes)",
@@ -1204,6 +1204,14 @@
     "verdict": "supported",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moab,_Utah_downtown.jpg",
     "quote": "View north along Main Street (U.S. Highway 191) in Moab, Utah, with the downtown below the red rock cliffs and mesas",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Tourist trains (Rockies to the Red Rocks, now Canyon Spirit) stop overnight in Moab",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rocky_Mountaineer",
+    "quote": "Rockies to the Red Rocks: This route operates between Denver and Salt Lake City, with overnight stops in Glenwood Springs and Moab.",
     "via": "page"
    }
   ],
