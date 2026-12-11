@@ -3499,29 +3499,221 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Bozeman-Belgrade AP",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid-only; station validation pending.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Bozeman Montana State Univ (USC00241044)",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Precipitation about 510 mm a year; snowfall about 230 cm; 13.5 days a year with a minimum below −18 °C; station at an elevation of about 1,500 m.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00241044&format=csv"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Bozeman Gallatin Field (USW00024132)",
+        "kind": "noaa",
+        "note": "Precipitation about 340 mm a year; 24.0 days a year with a minimum below −18 °C; station at an elevation of about 1,350 m.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00024132&format=csv"
       },
       {
-        "label": "City of Bozeman — housing and growth",
+        "label": "Wikipedia — Bozeman, Montana (history, 2020 census, MSU climate table 1991–2020 and records)",
         "kind": "other",
-        "url": "https://www.bozeman.net/government/community-development/housing"
+        "url": "https://en.wikipedia.org/wiki/Bozeman,_Montana"
       },
       {
-        "label": "Bozeman Health",
-        "kind": "other",
-        "url": "https://www.bozemanhealth.org/"
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Montana",
+        "kind": "usda",
+        "note": "Bozeman shaded 5a; a patch of the valley floor to the northwest 4b.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/MT300_HS.png"
       },
       {
-        "label": "City of Bozeman — community profile",
+        "label": "EPA — What Climate Change Means for Montana (EPA 430-F-16-028, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mt.pdf"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Bozeman series",
+        "kind": "usda",
+        "note": "Read through search results; the page itself could not be opened from this session.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BOZEMAN.html"
+      },
+      {
+        "label": "Wikipedia — Bozeman Yellowstone International Airport",
         "kind": "other",
-        "url": "https://www.bozeman.net/"
+        "url": "https://en.wikipedia.org/wiki/Bozeman_Yellowstone_International_Airport"
+      },
+      {
+        "label": "Wikipedia — Bridger Bowl Ski Area",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bridger_Bowl_Ski_Area"
+      },
+      {
+        "label": "Wikipedia — Bozeman Pass",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bozeman_Pass"
+      },
+      {
+        "label": "Wikipedia — Fort Ellis",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fort_Ellis"
+      },
+      {
+        "label": "Wikipedia — Bozeman Trail",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bozeman_Trail"
+      },
+      {
+        "label": "Wikipedia — Madison Buffalo Jump State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Madison_Buffalo_Jump_State_Park"
+      },
+      {
+        "label": "Wikipedia — Museum of the Rockies",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Museum_of_the_Rockies"
+      },
+      {
+        "label": "USDA Forest Service — Langohr Campground, Hyalite Canyon",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r01/custergallatin/recreation/langohr-campground"
+      },
+      {
+        "label": "US Fish and Wildlife Service — Bozeman Fish Technology Center",
+        "kind": "other",
+        "url": "https://www.fws.gov/office/bozeman-fish-technology-center"
+      },
+      {
+        "label": "KXLF — Bridger Foothills Fire, five years on",
+        "kind": "other",
+        "note": "Read through search results: 8,224 acres (about 33 km²), 68 structures including 30 homes, no lives lost.",
+        "url": "https://www.kxlf.com/news/local-news/no-lives-lost-former-gallatin-county-sheriff-reflects-on-bridger-foothills-fire-5-yrs-on"
+      },
+      {
+        "label": "Montana Public Radio — Out-of-state wildfires bring smoke to southwest Montana (August 2020)",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.mtpr.org/montana-news/2020-08-22/out-of-state-wildfires-bring-smoke-to-southwest-montana"
+      },
+      {
+        "label": "Wikipedia — Belgrade, Montana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Belgrade,_Montana"
+      },
+      {
+        "label": "Wikipedia — Manhattan, Montana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Manhattan,_Montana"
+      },
+      {
+        "label": "Wikipedia — Three Forks, Montana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Three_Forks,_Montana"
+      },
+      {
+        "label": "Wikipedia — Missouri Headwaters State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Missouri_Headwaters_State_Park"
+      },
+      {
+        "label": "Wikipedia — Livingston, Montana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Livingston,_Montana"
+      },
+      {
+        "label": "Wikipedia — Big Sky, Montana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Big_Sky,_Montana"
+      },
+      {
+        "label": "Wikipedia — Crow people",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Crow_people"
+      },
+      {
+        "label": "USDA Forest Service — Lower Hyalite Group Campground",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r01/custergallatin/recreation/lower-hyalite-group-campground"
+      },
+      {
+        "label": "USDA Forest Service — Custer Gallatin climbing (Hyalite ice climbing), read through search results",
+        "kind": "other",
+        "url": "https://fs.usda.gov/r01/custergallatin/recreation/opportunities/climbing-and-caving"
+      },
+      {
+        "label": "MSU — Horticulture Farm Orchard (read through search results)",
+        "kind": "other",
+        "url": "https://montana.edu/smallfarms/orchard/index.html"
+      },
+      {
+        "label": "MSU WARC — Cold Hardy Berries and Dwarf Sour Cherries (read through search results)",
+        "kind": "other",
+        "url": "https://agresearch.montana.edu/warc/research_current/berries/"
+      },
+      {
+        "label": "MSU WARC — Summary of Montana Growing Conditions (read through search results)",
+        "kind": "other",
+        "url": "https://agresearch.montana.edu/warc/guides/summary_of_Montana_growing_conditions.html"
+      },
+      {
+        "label": "Montana Public Radio — Families reflect on the aftermath of Bozeman-area fire (September 2020)",
+        "kind": "other",
+        "url": "https://www.mtpr.org/montana-news/2020-09-10/families-reflect-on-the-aftermath-of-bozeman-area-fire"
+      },
+      {
+        "label": "Local News 8 — Gallatin County adds up Bridger Foothills fire impact (read through search results)",
+        "kind": "other",
+        "url": "https://localnews8.com/?p=279644"
+      },
+      {
+        "label": "AP via KATU — Smoke fouls air as fires, heat hammer US northern Rockies (July 2021)",
+        "kind": "other",
+        "url": "https://katu.com/news/nation-world/smoke-fouls-air-as-fires-heat-hammer-us-northern-rockies"
+      },
+      {
+        "label": "NBC Montana — Health officials say lingering haze over Bozeman is safe",
+        "kind": "other",
+        "url": "https://nbcmontana.com/news/local/health-officials-say-lingering-haze-over-bozeman-is-safe"
+      },
+      {
+        "label": "Ready Gallatin — Flooding in Gallatin County",
+        "kind": "other",
+        "url": "https://www.readygallatin.com/?p=1676"
+      },
+      {
+        "label": "USGS — Floods of May 1981 in west-central Montana (WRI 82-33)",
+        "kind": "other",
+        "url": "https://pubs.usgs.gov/wri/1982/0033/report.pdf"
+      },
+      {
+        "label": "SERC Carleton — The 1997 floods of Bozeman Creek, Montana",
+        "kind": "other",
+        "url": "https://serc.carleton.edu/NAGTWorkshops/servicelearning/activities/39335.html"
+      },
+      {
+        "label": "Montana Outdoor — Turning up the heat (July 2021 fishing restrictions)",
+        "kind": "other",
+        "url": "https://montanaoutdoor.com/2021/07/turning-up-the-heat"
+      },
+      {
+        "label": "Flathead Beacon — Bozeman hailstorm breaks windows (July 2010)",
+        "kind": "other",
+        "url": "https://flatheadbeacon.com/2010/07/02/bozeman-hailstorm-breaks-windows-damages-vehicles-and-buildings/"
+      },
+      {
+        "label": "MSU — 2010 hail storm projects (storm date)",
+        "kind": "other",
+        "url": "https://montana.edu/pdc/archive/2012/hail-storm-projects.html"
+      },
+      {
+        "label": "Claims Journal — Storms cause damage across wide swath of Montana (August 2013)",
+        "kind": "other",
+        "url": "https://www.claimsjournal.com/news/west/2013/08/05/234190.htm"
+      },
+      {
+        "label": "Wikimedia Commons — File:080510 bozeman scenery.jpg",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:080510_bozeman_scenery.jpg"
       }
     ],
     "broken-bow-ok": [
@@ -4018,29 +4210,177 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Davis 3SE coop",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Validation status: reviewed exception, awaiting a reviewed station mapping; grid cell at an elevation of 988 m.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Canaan Valley #2 (USC00461397), annual normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Station at an elevation of 992 m; about 159 nights a year below freezing; annual precipitation 56.2 in (about 1,430 mm).",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00461397&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-TMIN-AVGNDS-LSTH032,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL"
       },
       {
-        "label": "USGS Allegheny relict bogs",
+        "label": "Wikipedia — Canaan Valley (geography, geology, climate tables for Canaan Valley #2 and Davis 3SE, history, ecology)",
+        "kind": "other",
+        "note": "Climate tables cite NOAA normals and xmACIS; snowfall normal 147.6 in (about 375 cm).",
+        "url": "https://en.wikipedia.org/wiki/Canaan_Valley"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, West Virginia",
+        "kind": "usda",
+        "note": "Editor’s reading of the state map: two small 5b pockets on the Canaan Valley floor within zone 6a. A ZIP lookup for Davis (26260) gives 6a.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/WV300_HS.png"
+      },
+      {
+        "label": "U.S. Fish & Wildlife Service — Canaan Valley National Wildlife Refuge",
+        "kind": "other",
+        "note": "Established 1994 as the 500th refuge; 18,986 acres (about 7,700 ha); largest wetland complex in West Virginia and the central Appalachians.",
+        "url": "https://www.fws.gov/refuge/canaan-valley"
+      },
+      {
+        "label": "U.S. Fish & Wildlife Service — Canaan Valley NWR, Our Work (red spruce and Upper Blackwater restoration)",
+        "kind": "other",
+        "url": "https://www.fws.gov/locations/canaan-valley-national-wildlife-refuge/our-work"
+      },
+      {
+        "label": "National Weather Service Charleston — Spring freeze dates",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/rlx/springfreeze"
+      },
+      {
+        "label": "National Weather Service Charleston — Fall freeze dates",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/rlx/fallfreeze"
+      },
+      {
+        "label": "EPA — What Climate Change Means for West Virginia (EPA 430-F-16-050, August 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/production/files/2016-09/documents/climate-change-wv.pdf"
+      },
+      {
+        "label": "USGS — Depositional aspects of the November 1985 flood on Cheat River and Black Fork, West Virginia",
         "kind": "usgs",
-        "url": "https://www.usgs.gov/"
+        "url": "https://www.usgs.gov/publications/depositional-aspects-november-1985-flood-cheat-river-and-black-fork-west-virginia"
       },
       {
-        "label": "Canaan Valley Resort State Park",
+        "label": "Wikipedia — 1985 Election Day floods",
         "kind": "other",
-        "url": "https://wvstateparks.com/park/canaan-valley-resort-state-park/"
+        "url": "https://en.wikipedia.org/wiki/1985_Election_Day_floods"
       },
       {
-        "label": "Tucker County — community profile",
+        "label": "Wikipedia — Canaan Valley National Wildlife Refuge",
         "kind": "other",
-        "url": "https://tuckercountycommission.com/"
+        "url": "https://en.wikipedia.org/wiki/Canaan_Valley_National_Wildlife_Refuge"
       },
       {
-        "label": "Davis Health System — regional hospital",
+        "label": "Wikipedia — Blackwater Falls State Park",
         "kind": "other",
-        "url": "https://www.davishealthsystem.org/"
+        "url": "https://en.wikipedia.org/wiki/Blackwater_Falls_State_Park"
+      },
+      {
+        "label": "Wikipedia — Canaan Valley Resort State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Canaan_Valley_Resort_State_Park"
+      },
+      {
+        "label": "Wikipedia — Tucker County, West Virginia",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tucker_County,_West_Virginia"
+      },
+      {
+        "label": "Wikimedia Commons — CanaanValley3.JPG (hero photograph, CC BY-SA 4.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:CanaanValley3.JPG"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Davis 3SE (USC00462211), station location",
+        "kind": "noaa",
+        "note": "Station at 39.098° N, 79.432° W, at an elevation of 1,132 m.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00462211&format=csv&dataTypes=ANN-TMIN-NORMAL&includeStationLocation=1&includeStationName=1"
+      },
+      {
+        "label": "National Weather Service Charleston — 10 % spring freeze map (last 32°F, i.e. 0°C)",
+        "kind": "noaa",
+        "note": "Latest class, over the Canaan Valley area: 11–20 June.",
+        "url": "https://www.weather.gov/images/rlx/Climate/10spring.gif"
+      },
+      {
+        "label": "National Weather Service Charleston — 10 % fall freeze map",
+        "kind": "noaa",
+        "note": "Earliest class, over the Canaan Valley area: 15–30 August.",
+        "url": "https://www.weather.gov/images/rlx/Climate/10fall.gif"
+      },
+      {
+        "label": "National Weather Service Charleston — average first fall freeze map",
+        "kind": "noaa",
+        "note": "Pocket over the Canaan Valley area: 10–20 September.",
+        "url": "https://www.weather.gov/images/rlx/Climate/50fall.gif"
+      },
+      {
+        "label": "Wikipedia — Davis, West Virginia",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Davis,_West_Virginia"
+      },
+      {
+        "label": "Wikipedia — Thomas, West Virginia",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Thomas,_West_Virginia"
+      },
+      {
+        "label": "Wikipedia — West Virginia Central and Pittsburg Railway",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/West_Virginia_Central_and_Pittsburg_Railway"
+      },
+      {
+        "label": "Wikipedia — Fairfax Stone Historical Monument State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fairfax_Stone_Historical_Monument_State_Park"
+      },
+      {
+        "label": "Wikipedia — Dolly Sods Wilderness",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Dolly_Sods_Wilderness"
+      },
+      {
+        "label": "Wikipedia — Shawnee Trail (West Virginia)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Shawnee_Trail_(West_Virginia)"
+      },
+      {
+        "label": "Wikipedia — Henry G. Davis",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Henry_G._Davis"
+      },
+      {
+        "label": "Wikipedia — Corridor H",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Corridor_H"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Canaan Valley series (read via search result)",
+        "kind": "usda",
+        "note": "Reaction ultra acid to extremely acid; type pedon near pH 2.9–3.3.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CANAAN_VALLEY.html"
+      },
+      {
+        "label": "GSA 2015 Annual Meeting abstract — radiocarbon dating Histosols in Canaan Valley NWR (read via search result)",
+        "kind": "academic",
+        "note": "Peat 0.4–3.0 m thick, mostly less than 2 m.",
+        "url": "https://gsa.confex.com/gsa/2015AM/webprogram/Paper268178.html"
+      },
+      {
+        "label": "e-WV: The West Virginia Encyclopedia — Superstorm Sandy snow (read via search result)",
+        "kind": "other",
+        "note": "Maximum snow depth 25 in (about 64 cm) at Canaan Heights near Davis.",
+        "url": "https://wvencyclopedia.org/entries/2304"
+      },
+      {
+        "label": "WVDEP — statewide air-quality advisory remains in effect, June 2023 (read via search result)",
+        "kind": "other",
+        "note": "AQI for most of West Virginia 151–200 (red) on 29 June 2023.",
+        "url": "https://dep.wv.gov/news/Pages/Air-Quality-Update---WVDEP,-DHHR-statewide-air-quality-advisory-remains-in-effect.aspx"
       }
     ],
     "cannon-beach-or": [
@@ -13540,29 +13880,225 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Logan USU 1991–2020",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Logan Utah State University (USC00425186), annual normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Annual snowfall normal 61.5 in (about 156 cm); annual precipitation 18.97 in (about 482 mm).",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00425186&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL"
       },
       {
-        "label": "Utah DEQ air quality",
+        "label": "Wikipedia — Logan, Utah (geography, climate table with USU station extremes 1893–present, history, 2020 census)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Logan,_Utah"
+      },
+      {
+        "label": "US EPA — EPA redesignates Logan (Cache County), Utah to attainment for fine particulates (11 May 2021)",
         "kind": "epa",
-        "url": "https://www.epa.gov/"
+        "url": "https://www.epa.gov/newsreleases/epa-redesignates-logan-cache-county-utah-attainment-clean-air-standards-fine"
       },
       {
-        "label": "Utah DEQ — Cache Valley air quality",
-        "kind": "other",
-        "url": "https://deq.utah.gov/air-quality/"
+        "label": "US EPA — Cache Valley Fine Particulate Matter Maintenance Plan (Idaho portion of the Logan UT-ID area)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sips-id/cache-valley-fine-particulate-matter-maintenance-plan"
       },
       {
-        "label": "City of Logan — municipal services",
-        "kind": "other",
-        "url": "https://www.loganutah.org/"
+        "label": "US EPA — What Climate Change Means for Utah (EPA 430-F-16-046, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ut.pdf"
       },
       {
-        "label": "Logan Regional Hospital — Intermountain Health",
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Utah",
+        "kind": "usda",
+        "note": "Logan shaded zone 6a, with patches of 5b elsewhere on the valley floor and in the Bear River Mountains.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/UT300_HS.png"
+      },
+      {
+        "label": "Wikipedia — Cache Valley (Shoshone and trapper history, settlement, communities)",
         "kind": "other",
-        "url": "https://intermountainhealthcare.org/locations/logan-regional"
+        "url": "https://en.wikipedia.org/wiki/Cache_Valley"
+      },
+      {
+        "label": "Wikipedia — Bear River Massacre",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bear_River_Massacre"
+      },
+      {
+        "label": "Wikipedia — Logan Canyon (byway, trails, Garden City Summit station normals)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Logan_Canyon"
+      },
+      {
+        "label": "Wikipedia — Bear Lake (Idaho–Utah) (Bear Lake State Park station normals, water colour)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bear_Lake_(Idaho%E2%80%93Utah)"
+      },
+      {
+        "label": "Wikipedia — Utah State University (founding, creamery, Space Dynamics Laboratory)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Utah_State_University"
+      },
+      {
+        "label": "Wikipedia — Logan Utah Temple",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Logan_Utah_Temple"
+      },
+      {
+        "label": "Wikipedia — Jardine Juniper",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Jardine_Juniper"
+      },
+      {
+        "label": "USU Extension — Spring has sprung but frost still likely (frost-free days in Cache Valley)",
+        "kind": "academic",
+        "note": "Read through a search summary; not opened. Frost-free days 113 in Lewiston and Trenton, 158 on the USU campus.",
+        "url": "https://extension.usu.edu/news_sections/gardening/spring_and_frost_dates"
+      },
+      {
+        "label": "Utah Geological Survey — Deadly landslide along Canyon Road in Logan, July 11, 2009",
+        "kind": "usgs",
+        "note": "State survey page, read through a search summary; not opened.",
+        "url": "https://geology.utah.gov/map-pub/survey-notes/logan-landslide"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description: Millville",
+        "kind": "usda",
+        "note": "Read through search summaries (host not reachable): Cache County type location, 40–60% calcium carbonate equivalent, pH 7.9 in the typical profile.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MILLVILLE.html"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description: Cache",
+        "kind": "usda",
+        "note": "Read through a search summary: lake sediments, poorly drained, strongly calcareous, pH 7.6.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CACHE.html"
+      },
+      {
+        "label": "USU Extension — Utah Air Quality: PM2.5 (Cache Valley bowl-like geography; ammonium nitrate near 90% on the most polluted days)",
+        "kind": "academic",
+        "note": "Read through search summaries; not opened.",
+        "url": "https://extension.usu.edu/sustainability/research/utah-air-quality"
+      },
+      {
+        "label": "USU — Professor and students investigate air pollution in Cache Valley (ammonium nitrate 70% or more during inversions, citing Utah DEQ)",
+        "kind": "academic",
+        "note": "Read through a search summary; not opened.",
+        "url": "https://www.usu.edu/today/story/usu-professor-and-students-investigate-air-pollution-in-cache-valley"
+      },
+      {
+        "label": "USU Institute for Land, Water and Air — Why Utah’s valleys trap winter pollution (2026)",
+        "kind": "academic",
+        "note": "Read through a search summary; not opened.",
+        "url": "https://www.usu.edu/ilwa/reports/2026/air/3b-winter-pollution.php"
+      },
+      {
+        "label": "Twenty-Year Review of Outdoor Air Quality in Utah, USA (2024)",
+        "kind": "academic",
+        "note": "Read through a search summary; not opened.",
+        "url": "https://arxiv.org/pdf/2412.08652"
+      },
+      {
+        "label": "USU Extension — Ask an Expert: Late spring frosts expected to cause fruit famine across Utah",
+        "kind": "academic",
+        "note": "Read through a search summary: spring temperatures below 28 °F (about −2 °C) a damage concern.",
+        "url": "https://extension.usu.edu/news/ask-an-expert-late-spring-frosts-expected-to-cause-fruit-famine-across-utah"
+      },
+      {
+        "label": "USU Extension — Backyard fruit production in Utah’s high mountain valleys",
+        "kind": "academic",
+        "note": "Read through a search summary; not opened.",
+        "url": "https://extension.usu.edu/yardandgarden/research/backyard-fruit-production-in-utah"
+      },
+      {
+        "label": "Penn State Extension — Frost critical temperatures and frost protection (avoid low-lying sites)",
+        "kind": "academic",
+        "note": "Read through a search summary; not opened.",
+        "url": "https://extension.psu.edu/frost-critical-temperatures-and-frost-protection"
+      },
+      {
+        "label": "USU Extension — Alternative crops for Cache Valley (current major crops)",
+        "kind": "academic",
+        "note": "Read through a search summary; not opened.",
+        "url": "https://extension.usu.edu/crops/tools/alternative-crops-for-cache-valley.php"
+      },
+      {
+        "label": "KSL — Fire in Logan forces evacuations near USU, closes US 89 (August 2026)",
+        "kind": "other",
+        "note": "Read through a search summary; not opened.",
+        "url": "https://www.ksl.com/article/51604826/fire-in-logan-forces-evacuations-near-usu-closes-us-89"
+      },
+      {
+        "label": "KSL — Logan prohibits recreational use of Logan River due to flooding (2023)",
+        "kind": "other",
+        "note": "Read through a search summary; not opened.",
+        "url": "https://www.ksl.com/article/50653448/logan-prohibits-recreational-use-of-logan-river-due-to-flooding"
+      },
+      {
+        "label": "Utah Department of Public Safety — Flood season situation report, 24 May 2023",
+        "kind": "other",
+        "note": "Read through a search summary; not opened.",
+        "url": "https://publicsafety.utah.gov/wp-content/uploads/sites/27/2023/05/May-24-2023-Flood-Season-SLB-SitRep.pdf"
+      },
+      {
+        "label": "Utah Public Radio — Smoke from wildfires puts Cache Valley air in the red zone (9 September 2022)",
+        "kind": "other",
+        "note": "Read through a search summary; not opened.",
+        "url": "https://www.upr.org/utah-news/2022-09-09/smoke-from-wildfires-puts-cache-valley-air-in-the-red-zone"
+      },
+      {
+        "label": "KSL — State engineers plan canal cover-up (Logan Northern Canal after the 2009 slide)",
+        "kind": "other",
+        "note": "Read through a search summary; not opened.",
+        "url": "https://www.ksl.com/article/21609239/state-engineers-plan-canal-cover-up-logan-residents-not-happy"
+      },
+      {
+        "label": "Wikipedia — Sagwitch",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sagwitch"
+      },
+      {
+        "label": "Wikipedia — Jim Bridger",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Jim_Bridger"
+      },
+      {
+        "label": "Wikipedia — North Logan, Utah",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/North_Logan,_Utah"
+      },
+      {
+        "label": "Wikipedia — Smithfield, Utah",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Smithfield,_Utah"
+      },
+      {
+        "label": "Wikipedia — Hyrum, Utah",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hyrum,_Utah"
+      },
+      {
+        "label": "Wikipedia — Preston, Idaho",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Preston,_Idaho"
+      },
+      {
+        "label": "Wikipedia — Alta, Utah",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Alta,_Utah"
+      },
+      {
+        "label": "PlantMaps — Logan, Utah climate data (hardiness zone 6a, second source)",
+        "kind": "other",
+        "note": "Read through a search summary; not opened.",
+        "url": "https://www.plantmaps.com/en/clim/c/us/utah/logan/climate-data"
+      },
+      {
+        "label": "Wikimedia Commons — File:Logan Canyon - Bear River Mountains (Utah) 7-9-2014 9-13-23.JPG",
+        "kind": "other",
+        "note": "Description “Logan Canyon, Utah, USA”; CC BY-SA 3.0 / GFDL; Paul Hermans; EXIF 7 September 2014.",
+        "url": "https://commons.wikimedia.org/wiki/File:Logan_Canyon_-_Bear_River_Mountains_(Utah)_7-9-2014_9-13-23.JPG"
       }
     ],
     "lone-pine-ca": [
@@ -15666,14 +16202,226 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Moab 1991–2020",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record for Moab)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Moab, UT (USC00425733), annual normals",
+        "kind": "noaa",
+        "note": "Station at an elevation of 1,235 m, about 0.4 km east of the town point; annual snowfall normal about 24 cm, precipitation about 232 mm.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00425733&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Moab, UT, monthly highs and lows",
+        "kind": "noaa",
+        "note": "July mean high about 37.3 °C; January mean low about −5.9 °C.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00425733&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL&includeStationName=true"
+      },
+      {
+        "label": "NWS Grand Junction — 20 August 2022 Moab flash flooding",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/gjt/Aug20thMoabFlashFlooding"
+      },
+      {
+        "label": "USGS — Groundwater in Moab area less than previously reported",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/news/groundwater-moab-area-less-previously-reported"
+      },
+      {
+        "label": "USGS — Atmospheric warming, loss of snow cover, and declining Colorado River flow",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/mission-areas/water-resources/science/atmospheric-warming-loss-snow-cover-and-declining-colorado"
+      },
+      {
+        "label": "USGS — Dust storm in Moab, UT (photo)",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/media/images/dust-storm-moab-ut-ii"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Utah (state map image, colour sampled at Moab)",
+        "kind": "usda",
+        "url": "https://planthardiness.ars.usda.gov/system/files/UT300_HS.png"
+      },
+      {
+        "label": "NPS — Arches National Park weather",
+        "kind": "other",
+        "url": "https://www.nps.gov/arch/planyourvisit/weather.htm"
+      },
+      {
+        "label": "NPS — Wolfe Ranch, Arches National Park",
+        "kind": "other",
+        "url": "https://www.nps.gov/places/arch-wolfe-ranch.htm"
+      },
+      {
+        "label": "NPS — Island in the Sky, Canyonlands National Park",
+        "kind": "other",
+        "url": "https://www.nps.gov/cany/planyourvisit/islandinthesky.htm"
+      },
+      {
+        "label": "BLM — Slickrock National Recreation Trail",
+        "kind": "other",
+        "url": "https://www.blm.gov/visit/slickrock-national-recreation-trail"
+      },
+      {
+        "label": "BLM — Pack Creek Fire restoration on BLM lands",
+        "kind": "other",
+        "url": "https://www.blm.gov/press-release/blm-completes-pack-creek-fire-restoration-work-all-impacted-blm-lands"
+      },
+      {
+        "label": "NOAA NCICS — State Climate Summaries 2022: Utah (search excerpt)",
+        "kind": "noaa",
+        "url": "https://statesummaries.ncics.org/chapter/ut/"
+      },
+      {
+        "label": "NRCS — Official soil series description: Moab (search excerpt)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MOAB.html"
+      },
+      {
+        "label": "USU Extension — Why are my soils so alkaline?",
+        "kind": "academic",
+        "url": "https://extension.usu.edu/yardandgarden/research/why-are-my-soils-so-alkaline-can-i-lower-my-soils-ph.php"
+      },
+      {
+        "label": "Wikipedia — Moab, Utah",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Moab,_Utah"
+      },
+      {
+        "label": "Wikipedia — Arches National Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Arches_National_Park"
+      },
+      {
+        "label": "Wikipedia — Charles Steen",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Charles_Steen"
+      },
+      {
+        "label": "Wikipedia — Moab uranium mill tailings pile",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Moab_uranium_mill_tailings_pile"
+      },
+      {
+        "label": "Wikipedia — Castle Valley, Utah (NOAA 1991–2020 normals)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Castle_Valley,_Utah"
+      },
+      {
+        "label": "Wikipedia — La Sal, Utah (NOAA 1991–2020 normals)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/La_Sal,_Utah"
+      },
+      {
+        "label": "Wikipedia — La Sal Mountains",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/La_Sal_Mountains"
+      },
+      {
+        "label": "Wikipedia — Dead Horse Point State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Dead_Horse_Point_State_Park"
+      },
+      {
+        "label": "Wikipedia — Spanish Valley, Utah",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Spanish_Valley,_Utah"
+      },
+      {
+        "label": "Wikipedia — Thompson Springs, Utah",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Thompson_Springs,_Utah"
+      },
+      {
+        "label": "Wikipedia — Desert Solitaire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Desert_Solitaire"
+      },
+      {
+        "label": "Wikipedia — Canyonlands National Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Canyonlands_National_Park"
+      },
+      {
+        "label": "Wikipedia — Moab Jeep Safari",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Moab_Jeep_Safari"
+      },
+      {
+        "label": "DOE — Overview of the Moab UMTRA Project (search excerpt)",
+        "kind": "other",
+        "url": "https://www.energy.gov/node/4821867"
+      },
+      {
+        "label": "Moab Happenings — Elk Mountain Mission history (search excerpt)",
+        "kind": "other",
+        "url": "https://moabhappenings.com/Archives/historic0808ElkMtnMission.htm"
+      },
+      {
+        "label": "USU Institute of Outdoor Recreation and Tourism — Slickrock Trail survey (search excerpt)",
+        "kind": "academic",
+        "url": "https://extension.usu.edu/iort/research/slickrock-trail-survey"
+      },
+      {
+        "label": "Utah Geological Survey — Matheson Wetlands Preserve hydrogeology and ecology (search excerpt)",
+        "kind": "other",
+        "url": "https://geology.utah.gov/map-pub/survey-notes/the-hydrogeology-and-ecology-of-the-matheson-wetlands-preserve-a-connected-story/"
+      },
+      {
+        "label": "Utah Watershed Restoration Initiative — Matheson Wetland Habitat Rehabilitation (search excerpt)",
+        "kind": "other",
+        "url": "https://wri.utah.gov/wri/reports/ProjectSummaryReport.html?id=4839"
+      },
+      {
+        "label": "Red Rock 4-Wheelers — About us (search excerpt)",
+        "kind": "other",
+        "url": "https://www.rr4w.com/about-us.cfm"
+      },
+      {
+        "label": "Fox 13 — Pack Creek Fire near Moab burns structures (search excerpt)",
+        "kind": "other",
+        "url": "https://www.fox13now.com/news/local-news/pack-creek-fire-near-moab-burns-structures-forces-evacuations"
+      },
+      {
+        "label": "National Parks Traveler — Dragon Bravo Fire smoke concerns in national parks (search excerpt)",
+        "kind": "other",
+        "url": "https://www.nationalparkstraveler.org/node/26725"
+      },
+      {
+        "label": "Utah DEQ — Air quality conditions during wildfires (search excerpt)",
+        "kind": "other",
+        "url": "https://deq.utah.gov/air-quality/air-quality-conditions-during-wildfires"
+      },
+      {
+        "label": "Utah Geological Survey — Rockfall hazard map, Moab quadrangle (search excerpt)",
+        "kind": "other",
+        "url": "https://www.moabcity.gov/DocumentCenter/View/3368/Rockfall-Hazard"
+      },
+      {
+        "label": "Plantmaps — Moab, Utah climate data and 2023 hardiness zone (search excerpt)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/utah/moab/climate-data"
+      },
+      {
+        "label": "USU Extension — Backyard peach and nectarine pests (search excerpt)",
+        "kind": "academic",
+        "url": "https://extension.usu.edu/planthealth/research/backyard-peach-nectarine-pests.php"
+      },
+      {
+        "label": "Vineyards.com — Spanish Valley Vineyard & Winery (search excerpt)",
+        "kind": "other",
+        "url": "https://vineyards.com/spanish-valley-vineyard-winery"
+      },
+      {
+        "label": "Moab Happenings — Moab is great for growing tomatoes (search excerpt)",
+        "kind": "other",
+        "url": "https://www.moabhappenings.com/Archives/historic1010MoabIsGreatForGrowingTomatoes.htm"
+      },
+      {
+        "label": "Wikimedia Commons — Moab, Utah downtown.jpg",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Moab,_Utah_downtown.jpg"
       }
     ],
     "mobile-al": [
@@ -20126,29 +20874,127 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Redfield coop",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Validation status: reviewed exception at low confidence; grid cell at an elevation of 288 m, near the reservoir’s surface, with no representative station. Snow figures from this grid are snow on the ground, not snowfall.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NWS Buffalo — weather history, February 2007 lake-effect event",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Storm totals off Lake Ontario: Redfield 141 in (about 358 cm), Parish 121 in (about 307 cm), North Osceola and Mexico 106 in (about 269 cm), Oswego 84 in (about 213 cm), Watertown 26 in (about 66 cm); disaster declarations and collapsed buildings.",
+        "url": "https://www.weather.gov/buf/HistoryFEB02.html"
       },
       {
-        "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+        "label": "NWS Buffalo — weather history, 13 February (Tug Hill orographic enhancement)",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+        "note": "Describes lake effect and orographic enhancement giving higher snowfall over the Tug Hill Plateau.",
+        "url": "https://www.weather.gov/buf/HistoryFEB13.html"
       },
       {
-        "label": "NWS Buffalo — lake-effect climatology",
+        "label": "Wikipedia — Tug Hill (geology, history, soils, PRISM table for the Tug Hill Wildlife Management Area, snowfall records)",
         "kind": "other",
-        "url": "https://www.weather.gov/buf/lakeeffect"
+        "note": "PRISM 1981–2010 normals for the Tug Hill Wildlife Management Area, at an elevation of 586 m: record low −36.8°C, record high 32.9°C; average snowfall above 200 in (about 5.1 m) a winter.",
+        "url": "https://en.wikipedia.org/wiki/Tug_Hill"
       },
       {
-        "label": "Oswego County — emergency management",
+        "label": "Wikipedia — Montague, New York (Hooker 1991–2020 normals; 1997 and 1976–77 records)",
         "kind": "other",
-        "url": "https://www.oswegocounty.com/departments/emergency_management/"
+        "note": "NOAA snowfall normal for Hooker 227.7 in (about 578 cm); seasonal record 466.9 in (about 1,186 cm) in 1976–77.",
+        "url": "https://en.wikipedia.org/wiki/Montague,_New_York"
       },
       {
-        "label": "NYS DOT — Tug Hill winter travel advisories",
+        "label": "Wikipedia — Redfield, New York (elevation, population, 2007 storm)",
         "kind": "other",
-        "url": "https://www.dot.ny.gov/"
+        "note": "Town elevation 347 m (GNIS 0979410); 550 people in 2010.",
+        "url": "https://en.wikipedia.org/wiki/Redfield,_New_York"
+      },
+      {
+        "label": "Wikipedia — Salmon River (New York) (dams, floods, hatchery, fishery, Indigenous and colonial history)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Salmon_River_(New_York)"
+      },
+      {
+        "label": "Wikipedia — Salmon River Reservoir (1912 dam, surface elevation, access)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Salmon_River_Reservoir"
+      },
+      {
+        "label": "Wikipedia — Salmon River Falls (unique area, history, ice climbing)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Salmon_River_Falls"
+      },
+      {
+        "label": "Wikipedia — Lake-effect snow (mechanism, fetch, Tug Hill storm totals)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake-effect_snow"
+      },
+      {
+        "label": "Wikipedia — Pulaski, New York (NOAA 1991–2020 normals, population)",
+        "kind": "other",
+        "note": "Annual precipitation normal 48.04 in (about 1,220 mm).",
+        "url": "https://en.wikipedia.org/wiki/Pulaski,_New_York"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New York",
+        "kind": "usda",
+        "note": "Editor’s reading at the atlas point: zone 5a (−28.9 to −26.1°C), with 4b (−31.7 to −28.9°C) on higher ground just east.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/NY300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for New York (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/production/files/2016-09/documents/climate-change-ny.pdf"
+      },
+      {
+        "label": "Wikipedia — Smoke from the 2023 Canadian wildfires",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Smoke_from_the_2023_Canadian_wildfires"
+      },
+      {
+        "label": "Wikipedia — Altmar, New York (2020 population, history)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Altmar,_New_York"
+      },
+      {
+        "label": "Wikipedia — Osceola, New York (North Osceola)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Osceola,_New_York"
+      },
+      {
+        "label": "Wikipedia — Oswego County, New York (2020 population)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Oswego_County,_New_York"
+      },
+      {
+        "label": "EPA — Climate Change Indicators: Great Lakes Ice Cover (January 2025 snapshot)",
+        "kind": "epa",
+        "url": "https://19january2025snapshot.epa.gov/climate-indicators/climate-change-indicators-great-lakes-ice-cover"
+      },
+      {
+        "label": "NYS DEC — Climate change effects and impacts (lake-effect snow outlook)",
+        "kind": "other",
+        "url": "https://dec.ny.gov/environmental-protection/climate-change/effects-impacts"
+      },
+      {
+        "label": "Tug Hill Commission — What is the Tug Hill Commission?",
+        "kind": "other",
+        "url": "https://tughill.org/about/what-is-the-tug-hill-commission/"
+      },
+      {
+        "label": "NOAA press release, 1 May 1997 — Montague 24-hour snowfall review (archived)",
+        "kind": "noaa",
+        "url": "https://webarchive.library.unt.edu/eot2008/20080916065612/http:/www.publicaffairs.noaa.gov/pr97/may97/noaa97-r215.html"
+      },
+      {
+        "label": "TopoQuest — Hooker, Lewis County (GNIS 972623 coordinates)",
+        "kind": "other",
+        "url": "https://topoquest.com/place-detail.php?id=972623"
+      },
+      {
+        "label": "Wikimedia Commons — North Branch Salmon River, Tug Hill region (hero photo)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:North_Branch_Salmon_River,_Tug_Hill_region,_NY_(winter).JPG"
       }
     ],
     "revelstoke-bc": [
@@ -23163,14 +24009,209 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Syracuse Hancock AP",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid-only; station validation pending.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "PRISM Climate Group — gridded 1991–2020 normals",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Syracuse Hancock International Airport (USW00014771)",
+        "kind": "noaa",
+        "note": "Snowfall normal 127.8 in (about 325 cm) a year and 94.9 in (about 241 cm) from December to February; snow depth of 1 in (about 2.5 cm) or more on about 80 days.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00014771&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,DJF-SNOW-NORMAL,ANN-SNWD-AVGNDS-GE001WI,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Ithaca Cornell University (USC00304174)",
+        "kind": "noaa",
+        "note": "Snowfall normal 62.9 in (about 160 cm) a year.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00304174&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL&includeStationName=true"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New York",
+        "kind": "usda",
+        "note": "Syracuse shaded 6a, with 5b on higher ground to the east and south.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/NY300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for New York (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ny.pdf"
+      },
+      {
+        "label": "EPA Region 2 — Superfund job training and the Onondaga Lake dredging (2012)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/9e9e9b6d40a0bdb185257a770066f378.html"
+      },
+      {
+        "label": "USGS — Landslide hazards in glacial lake clays, Tully Valley, New York",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/publications/landslide-hazards-glacial-lake-clays-tully-valley-new-york"
+      },
+      {
+        "label": "NWS — What is lake effect snow?",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/safety/winter-lake-effect-snow"
+      },
+      {
+        "label": "NWS Buffalo — Lake effect event summary, 17–19 January 2016",
+        "kind": "noaa",
+        "note": "Storm totals of 15.7 in (about 40 cm) at the Syracuse airport and 19.0 in (about 48 cm) at Redfield.",
+        "url": "https://www.weather.gov/buf/lake1516_stormf.html"
+      },
+      {
+        "label": "Wikipedia — Syracuse, New York (history, geography, climate)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Syracuse,_New_York"
+      },
+      {
+        "label": "Wikipedia — Onondaga Lake",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Onondaga_Lake"
+      },
+      {
+        "label": "Wikipedia — Lake-effect snow",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake-effect_snow"
+      },
+      {
+        "label": "Wikipedia — Tug Hill",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tug_Hill"
+      },
+      {
+        "label": "Wikipedia — Onondaga Nation",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Onondaga_Nation"
+      },
+      {
+        "label": "Wikipedia — Sainte Marie among the Iroquois",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sainte_Marie_among_the_Iroquois"
+      },
+      {
+        "label": "Wikipedia — Cardiff Giant",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cardiff_Giant"
+      },
+      {
+        "label": "Wikipedia — Jerry Rescue",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Jerry_Rescue"
+      },
+      {
+        "label": "Wikipedia — Green Lakes State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Green_Lakes_State_Park"
+      },
+      {
+        "label": "Wikipedia — Erie Canal Museum",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Erie_Canal_Museum"
+      },
+      {
+        "label": "Wikipedia — Great New York State Fair",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Great_New_York_State_Fair"
+      },
+      {
+        "label": "Wikipedia — LaFayette, New York",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/LaFayette,_New_York"
+      },
+      {
+        "label": "City of Syracuse — Air quality health advisory, 6–7 June 2023",
+        "kind": "other",
+        "note": "Read via search result: AQI 391 at noon on 7 June 2023.",
+        "url": "https://www.syr.gov/News/City-News/City-2023/2023-06-06-Mayors-Office-News-12PM"
+      },
+      {
+        "label": "Wikimedia Commons — Syracuse NY (cropped).jpg",
+        "kind": "other",
+        "note": "CC BY 2.0; downtown Syracuse from a helicopter, Onondaga Lake beyond.",
+        "url": "https://commons.wikimedia.org/wiki/File:Syracuse_NY_(cropped).jpg"
+      },
+      {
+        "label": "Wikipedia — Golden Snowball Award",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Golden_Snowball_Award"
+      },
+      {
+        "label": "Wikipedia — Solvay, New York",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Solvay,_New_York"
+      },
+      {
+        "label": "Wikipedia — Liverpool, New York",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Liverpool,_New_York"
+      },
+      {
+        "label": "Wikipedia — Clinton Square",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Clinton_Square"
+      },
+      {
+        "label": "Wikipedia — Everson Museum of Art",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Everson_Museum_of_Art"
+      },
+      {
+        "label": "Wikipedia — Shot clock",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Shot_clock"
+      },
+      {
+        "label": "Wikipedia — Tully, New York",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tully,_New_York"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Syracuse Hancock International Airport",
+        "kind": "noaa",
+        "note": "Monthly snowfall normals: March 19.8 in (about 50 cm), April 3.0 in (about 8 cm), November 9.8 in (about 25 cm).",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00014771&format=csv&dataTypes=MLY-SNOW-NORMAL,MLY-TMAX-NORMAL,MLY-TMIN-NORMAL"
+      },
+      {
+        "label": "NRCS — Official Soil Series Description, Honeoye",
+        "kind": "other",
+        "note": "Read via search result.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/Honeoye.html"
+      },
+      {
+        "label": "Cornell Garden-Based Learning — Tomato growing guide",
+        "kind": "other",
+        "note": "Read via search result.",
+        "url": "https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/tomato-growing-guide"
+      },
+      {
+        "label": "City of Syracuse — Floodplains",
+        "kind": "other",
+        "note": "Read via search result.",
+        "url": "https://www.syr.gov/Departments/Engineering/Floodplains"
+      },
+      {
+        "label": "WRVO — Flood control options could reduce the number of Syracuse homes on federal flood maps (2016)",
+        "kind": "other",
+        "note": "Read via search result.",
+        "url": "https://www.wrvo.org/politics-and-government/2016-09-21/flood-control-options-could-reduce-the-number-of-syracuse-homes-on-federal-flood-maps"
+      },
+      {
+        "label": "EPA — Onondaga Lake Superfund site reuse profile",
+        "kind": "epa",
+        "note": "Read via search result: NPL 1994, capping completed 2016, habitat 2017.",
+        "url": "https://semspub.epa.gov/work/HQ/100002042.pdf"
+      },
+      {
+        "label": "Onondaga Nation — Inter-American Commission rules land rights case can continue (2023)",
+        "kind": "other",
+        "note": "Read via search result.",
+        "url": "https://www.onondaganation.org/news/2023/the-inter-american-commission-on-human-rights-rules-onondaga-land-rights-case-can-continue/"
+      },
+      {
+        "label": "Onondaga Historical Association — Brine, Boats, & Bureaucrats: Syracuse salt and the canals",
+        "kind": "other",
+        "note": "Read via search result.",
+        "url": "https://www.cnyhistory.org/?p=61398"
       }
     ],
     "taos-nm": [

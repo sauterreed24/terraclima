@@ -10,22 +10,21 @@
   "name": "Bozeman",
   "lat": 45.677,
   "lon": -111.0429,
-  "elevationM": 1474,
-  "reliefContext": "Gallatin Valley between the Bridgers and the Gallatins.",
-  "biome": "Mixed-grass prairie / conifer foothills",
-  "koppen": "Dfb / BSk",
+  "elevationM": 1468,
+  "reliefContext": "Bozeman lies at the southeastern edge of the Gallatin Valley at an elevation of 1,468 m, with the Bridger Range to the north-northeast, the Hyalite Peaks of the Gallatin Range to the south, and Bozeman Pass, between the two ranges, about 18 km east.",
+  "biome": "Mountain-valley grassland and farmland on deep loess soils, with conifer forest on the surrounding ranges",
+  "koppen": "Dfb",
   "archetypes": [
-   "mild-winter-foothills",
-   "chinook-corridor",
-   "river-valley-moderation"
+   "basin-inversion"
   ],
   "drivers": [
-   "chinook-foehn",
-   "river-moderation"
+   "orographic-lift",
+   "cold-air-drainage",
+   "inversion"
   ],
-  "summaryShort": "A sunny, chinook-warmed Gallatin Valley city — cool-summer high plains with mountain access.",
-  "summaryImmersive": "Bozeman sits at 1474 m in the Gallatin Valley, with the Bridger Range to the northeast and the Gallatin Range to the south. The air is dry and the sun strong. Summer afternoons average about 27°C and nights fall to about 9°C. Winter is cold, with afternoons near 2°C and nights near −9°C, and it is broken now and then by a chinook. About 480 mm of precipitation falls in a year, most of it in May and June, and about 140 cm of snow. The frost-free season is short, about four months. Wildfire smoke in late summer is the most common complaint.",
-  "whyDistinct": "Valley position receives chinook moderation and rain-shadow sunshine from surrounding ranges.",
+  "summaryShort": "A university town at the southeastern edge of the Gallatin Valley, where the campus weather station records more precipitation and milder winter nights than the airport on the valley floor.",
+  "summaryImmersive": "Bozeman spreads across the southeastern corner of the Gallatin Valley at an elevation of 1,468 m, with the Bridger Range rising to the north-northeast and the Hyalite Peaks of the Gallatin Range to the south. Winters are long and cold: from December to February afternoons are near 2 °C and nights near −9 °C, and snow lies on the ground on about 113 days a year. Summer brings afternoons near 27 °C, nights near 9 °C and a dry July; May and June are the wettest months. The campus weather station, on higher ground at the edge of town, records more precipitation and milder winter nights than the airport on the lower valley floor, a contrast the terrain probably explains. Montana State University, a dinosaur museum, and ski runs, canyons and trout rivers close at hand draw people here, and the town has grown fast. Wildfire smoke and a short frost-free season are the trade-offs.",
+  "whyDistinct": "Bozeman sits on the higher, southeastern edge of the Gallatin Valley, against the foothills of the Gallatin Range. NOAA’s 1991–2020 normals give the Montana State University station, on campus, about 510 mm of precipitation a year, against about 340 mm at the airport station, about 14 km northwest of downtown and at an elevation of about 1,350 m, and the campus averages about 14 nights a year below −18 °C to the airport’s 24. Air lifted against the mountains and cold air draining to the lower valley floor on calm nights are the likely causes; they are inferred from the terrain, not measured here.",
   "climate": {
    "tempHighC": [
     0.8,
@@ -116,61 +115,79 @@
    "hardinessZone": "5a"
   },
   "soil": {
-   "texture": "Silt loam",
+   "texture": "Silt loam or light silty clay loam formed in loess (Bozeman series)",
    "drainage": "good",
    "phRange": [
-    6.4,
-    7.6
+    6.6,
+    7.8
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The Bozeman series, established in Gallatin County in 1905 with its type location at the Fort Ellis experiment station east of town, is very deep and well drained, formed in loess on valley plains and dissected sideslopes. Its solum is described as neutral or slightly alkaline, which the editor converts to about pH 6.6–7.8 using USDA class limits; the calcium-carbonate layers below are more alkaline, pH 8.8 in the typical pedon. Town lots may be fill or other soils."
   },
   "growability": {
    "score": 52,
    "hardinessZone": "5a",
    "growsWell": [
-    "Hardy apples",
-    "Cool veg"
+    "Haskap (honeyberry)",
+    "Saskatoon serviceberry",
+    "Dwarf sour cherries",
+    "Red and black currants",
+    "Cold-hardy apple varieties",
+    "Cool-season vegetables"
    ],
    "tricky": [
-    "Heat crops"
-   ]
+    "Heat-loving vegetables in a frost-free season of about 123 days",
+    "Early-blooming fruit in a late spring frost",
+    "Fruit trees without irrigation in dry summers"
+   ],
+   "orchard": "Montana State University’s Horticulture Farm on the west side of Bozeman keeps a research orchard of 22 apple, plum and pear varieties, and a plot there tests 21 varieties of haskap, saskatoon, dwarf sour cherry and red and black currant. Extension guidance says most of Montana averages 135 or fewer frost-free days and that orchards need irrigation.",
+   "homeGarden": "With about 123 frost-free days and roughly 970 growing degree days (base 10 °C) on the grid, cool-season vegetables and cold-hardy fruit do better than heat-loving crops. The 2023 USDA map puts the town in zone 5a, with colder 4b ground on the valley floor to the northwest, so plant choice can depend on where in the valley a garden sits."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Bridger Foothills Fire, blamed on lightning, burned about 33 km² in the foothills northeast of town in September 2020 and destroyed about 30 homes; EPA expects Montana’s wildfires to become more severe, frequent and extensive."
    },
    "flood": {
     "level": "moderate",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Gallatin County lists Bozeman Creek and the East Gallatin River among its flood-prone streams, flooding mainly from winter ice jams or spring snowmelt and rain; a USGS report on the floods of May 1981 described damage in and near Bozeman from Rocky Creek, Bridger Creek and the East Gallatin."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In July 2021 low flows and warm water led the state to restrict afternoon fishing on the Gallatin River below Four Corners and close part of the East Gallatin; EPA expects water supplies fed by mountain snowmelt to decline."
    },
    "extremeHeat": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The grid averages about two days a year above 35 °C and no nights above 20 °C; the campus station’s record of 40.6 °C dates from 31 July 1892, and EPA expects Montana’s days above 38 °C to double within 70 years."
    },
    "extremeCold": {
-    "level": "moderate",
-    "trend": "improving"
+    "level": "elevated",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −28 °C on the grid; the campus station averages about 14 nights a year below −18 °C, has recorded about −43 °C, and the airport on the valley floor averages 24 such nights."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke from out-of-state fires pushed Bozeman’s fine-particle readings into the unhealthy range in August 2020, and unhealthy air was recorded in Bozeman again during the heat and smoke of July 2021."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "A hailstorm on 30 June 2010 broke up to 1,000 windows at Montana State University, and in August 2013 golf-ball-sized hail fell in northern Bozeman and Belgrade while gusts near 143 km/h damaged Gallatin County grain."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No recurring landslide problem was found for the city in the sources consulted; in the editor’s reading, steep foothill lots and canyon roads carry more of this risk than the valley floor."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland in the northern Rockies at an elevation of 1,468 m; no coastal exposure."
    }
   },
   "scores": {
@@ -184,122 +201,1165 @@
   "liveSignals": {
    "costPressure": 68,
    "accessFriction": 38,
-   "note": "Montana State University and a growing tech-remote cohort have tightened Gallatin Valley housing; Bozeman Health covers acute care but Billings and Salt Lake City remain specialty-care anchors. Chinook thaws and smoke-season air quality are daily variables.",
+   "note": "Bozeman Yellowstone International Airport, about 14 km northwest of downtown, has been Montana’s busiest airport since 2013. Streamline runs zero-fare buses in the valley and the Skyline service links Bozeman with Big Sky. The city grew 43% and Belgrade 42% between 2010 and 2020; Bozeman Health and Montana State University are among the largest employers.",
    "sources": [
     {
-     "label": "Bozeman Health",
-     "url": "https://www.bozemanhealth.org/"
+     "label": "Wikipedia — Bozeman Yellowstone International Airport (busiest in Montana since 2013)",
+     "url": "https://en.wikipedia.org/wiki/Bozeman_Yellowstone_International_Airport"
     },
     {
-     "label": "City of Bozeman — community profile",
-     "url": "https://www.bozeman.net/"
+     "label": "Wikipedia — Bozeman, Montana (transport, employers, 2020 census)",
+     "url": "https://en.wikipedia.org/wiki/Bozeman,_Montana"
+    },
+    {
+     "label": "Wikipedia — Belgrade, Montana (2010–2020 growth)",
+     "url": "https://en.wikipedia.org/wiki/Belgrade,_Montana"
     }
    ]
   },
   "relocationFit": [
-   "ski-town commuters",
-   "tech remotes"
+   "university staff and students",
+   "remote workers",
+   "skiers and ice climbers",
+   "anglers",
+   "four-season outdoor people"
   ],
   "travelFit": [
-   "Yellowstone north"
+   "Yellowstone trips through Bozeman’s airport",
+   "Bridger Bowl skiing",
+   "dinosaur museum",
+   "Hyalite Canyon hiking and ice climbing",
+   "Missouri headwaters history"
   ],
-  "whoWouldLove": "Outdoor people wanting four real seasons.",
-  "whoMightNot": "Budget-constrained.",
-  "confidence": "high"
+  "whoWouldLove": "People who want four distinct seasons with cool summer nights, skiing within about 19 km of town, a university and a major museum, and a busy commercial airport close by.",
+  "whoMightNot": "Anyone who dislikes long winters, with snow on the ground on about 113 days a year, who wants a long frost-free growing season, or who is sensitive to wildfire smoke in late summer.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Bozeman",
+    "role": "hub",
+    "population": "53,293 (2020)",
+    "note": "Gallatin County seat, incorporated in April 1883, and home to Montana State University’s largest campus; Montana’s fourth-largest city."
+   },
+   {
+    "name": "Belgrade",
+    "role": "town",
+    "population": "10,460 (2020)",
+    "note": "About 15 km northwest of Bozeman beside the airport; it began as a Northern Pacific siding in 1883 and is the most populous Montana city that is not a county seat."
+   },
+   {
+    "name": "Manhattan",
+    "role": "town",
+    "population": "2,086 (2020)",
+    "note": "A Gallatin County town about 31 km northwest of Bozeman, lower in the valley toward the Missouri headwaters."
+   },
+   {
+    "name": "Three Forks",
+    "role": "town",
+    "population": "1,989 (2020)",
+    "note": "About 46 km west-northwest of Bozeman near the official start of the Missouri River; founded on 17 September 1908 by the Milwaukee Land Company."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See the dinosaur halls at the Museum of the Rockies",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Montana State University’s museum, a Smithsonian affiliate since 2005, holds the largest collection of dinosaur fossils in the United States, including 13 Tyrannosaurus rex specimens, as well as a planetarium and a living-history farm."
+   },
+   {
+    "label": "Ski Bridger Bowl",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "A locally owned non-profit ski area about 19 km northeast of town on the Bridger Range, opened in 1955; skiing the expert terrain on “The Ridge” requires an avalanche beacon and a shovel."
+   },
+   {
+    "label": "Hike, ski or ice-climb in Hyalite Canyon",
+    "kind": "trail",
+    "season": "summer and winter",
+    "note": "A canyon of the Custer Gallatin National Forest in the Gallatin Range south of town, known for ice climbing and backcountry skiing as well as summer trails; Hyalite Creek holds Yellowstone cutthroat trout, Arctic grayling and brook trout, and the Forest Service warns that bears frequent the area."
+   },
+   {
+    "label": "Walk to the top of the Madison Buffalo Jump",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A state park about 35 km west-northwest of Bozeman where hunters drove bison over a cliff for about 2,000 years; an interpretive trail climbs to the top."
+   },
+   {
+    "label": "Stand where the Missouri begins at Missouri Headwaters State Park",
+    "kind": "historic",
+    "season": "spring to autumn",
+    "note": "About 44 km northwest of Bozeman near Three Forks, where the Jefferson and Madison rivers meet and the Gallatin joins them; Meriwether Lewis named the three rivers in July 1805."
+   },
+   {
+    "label": "Visit the Bozeman Fish Technology Center",
+    "kind": "wildlife",
+    "season": "spring to autumn",
+    "note": "A US Fish and Wildlife Service research center on Bridger Creek, founded as a trout hatchery in 1892, with nature trails next to the Gallatin National Forest and a pond where children can feed trout."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Bozeman Yellowstone International Airport",
+    "note": "On the valley floor about 14 km northwest; its weather station stands at an elevation of about 1,350 m. NOAA’s 1991–2020 normals there give about 340 mm of precipitation a year, against about 510 mm at the campus station, and about 24 nights a year below −18 °C, against about 14 on campus."
+   },
+   {
+    "label": "Livingston, MT",
+    "note": "About 36 km east, over Bozeman Pass, at an elevation of 1,370 m on the Yellowstone River. Livingston has some of Montana’s warmest winters, but it is one of the windiest places in the United States: from 2000 to 2010 its airport station had the second-highest average wind speed among the country’s airport stations."
+   },
+   {
+    "placeId": "missoula-mt",
+    "label": "Missoula, MT",
+    "note": "About 263 km west-northwest, in a lower valley in western Montana. The atlas record gives Missoula winter nights about 2 °C milder than Bozeman’s, a coldest night of an average year near −23 °C rather than −28 °C, and about 415 mm of precipitation spread more evenly through the year."
+   },
+   {
+    "label": "Big Sky, MT",
+    "note": "About 51 km south-southwest, or about 72 km by road through Gallatin Canyon, with its Meadow area at an elevation of about 1,900 m and its Mountain area at an elevation of about 2,300 m; its climate is borderline between humid continental and subarctic. Population 3,591 (2020)."
+   }
+  ]
  },
  "experience": {
-  "feel": "Bozeman feels like a Gallatin Valley chinook corridor — 1474 m of abundant sunshine and real four-season weather where winter thaws can erase a foot of snow in an afternoon, summers peak in the high 20s without Willamette humidity, and Yellowstone is about 90 minutes south.",
+  "feel": "A high mountain valley with long, snowy winters and short, warm summers: January nights near −9 °C, July afternoons near 29 °C, and ranges rising on nearly every side of town.",
   "seasons": {
-   "winter": "Cold but chinook-punctuated — highs near 1°C, nights near −9°C, and foehn events that can swing temperatures 20°C in hours and chew snowpack on the Bridgers.",
-   "spring": "Runoff and green-up — the Gallatin swelling with snowmelt, afternoons climbing through the teens, and the first mountain-biking days when trails dry on south slopes.",
-   "summer": "Warm and dry — highs near 28°C under deep blue skies, afternoon thunderstorms building over the Tobacco Roots, and smoke-season that can tint August sunsets copper.",
-   "autumn": "Harvest gold — aspen and cottonwood flaring on the slopes, highs retreating into the mid-teens, and the first snow on the Bridgers reminding everyone ski season is near."
+   "winter": "From December to February afternoons are near 2 °C and nights near −9 °C, and snow lies on the ground on about 113 days a year. The Montana State University station records about 230 cm of snowfall in an average year (1991–2020), and on the coldest night of an average year the grid drops to about −28 °C.",
+   "spring": "March afternoons average about 8 °C and May afternoons about 18 °C, while nights climb from about −5 °C to 3 °C. Spring is the wettest season, with about 165 mm of precipitation, and snowfall at the campus station still averages about 33 cm in each of March and April.",
+   "summer": "Afternoons near 27 °C and nights near 9 °C from June to August, with July the warmest month, at about 29 °C, and one of the driest, at about 23 mm. The grid averages about two days a year above 35 °C. In smoky years such as 2020 and 2021, fires elsewhere pushed Bozeman’s air into the unhealthy range.",
+   "autumn": "Afternoons fall from about 23 °C in September to 7 °C in November, and nights from about 6 °C to −5 °C. The grid’s frost-free season averages only about 123 days, and an average October brings about 15 cm of snow at the campus station."
   },
-  "travelerFit": "Visitors come for Yellowstone gateway trips, Bridger Bowl skiing, and a classic Rocky Mountain college town.",
-  "residentFit": "It rewards ski-town commuters and tech remotes who accept elevated housing costs and regional wildfire smoke as the price of four real seasons.",
-  "texture": "It asks for a few compromises: housing pressure from Montana State spillover and elevated smoke are the main filters behind the sunny baseline."
+  "travelerFit": "Visitors come for the Museum of the Rockies, skiing at Bridger Bowl, hiking and ice climbing in Hyalite Canyon, and the airport, Montana’s busiest since 2013, which serves trips to Yellowstone National Park.",
+  "residentFit": "It suits people tied to Montana State University, Bozeman Health or the town’s technology firms, and anyone who wants skiing, trails and rivers close to a city of about 53,000, provided they accept long winters, rapid growth and smoke in some summers.",
+  "texture": "Growth is the constant: Bozeman grew 43% between 2010 and 2020 and neighbouring Belgrade 42%. Wildfire is the sharpest hazard; the Bridger Foothills Fire of September 2020, blamed on lightning, burned about 33 km² northeast of town and destroyed about 30 homes."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Bozeman-Belgrade AP",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid-only; station validation pending.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Bozeman Montana State Univ (USC00241044)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "note": "Precipitation about 510 mm a year; snowfall about 230 cm; 13.5 days a year with a minimum below −18 °C; station at an elevation of about 1,500 m.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00241044&format=csv"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Bozeman Gallatin Field (USW00024132)",
+    "kind": "noaa",
+    "note": "Precipitation about 340 mm a year; 24.0 days a year with a minimum below −18 °C; station at an elevation of about 1,350 m.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00024132&format=csv"
    },
    {
-    "label": "City of Bozeman — housing and growth",
+    "label": "Wikipedia — Bozeman, Montana (history, 2020 census, MSU climate table 1991–2020 and records)",
     "kind": "other",
-    "url": "https://www.bozeman.net/government/community-development/housing"
+    "url": "https://en.wikipedia.org/wiki/Bozeman,_Montana"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Montana",
+    "kind": "usda",
+    "note": "Bozeman shaded 5a; a patch of the valley floor to the northwest 4b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MT300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Montana (EPA 430-F-16-028, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mt.pdf"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Bozeman series",
+    "kind": "usda",
+    "note": "Read through search results; the page itself could not be opened from this session.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BOZEMAN.html"
+   },
+   {
+    "label": "Wikipedia — Bozeman Yellowstone International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bozeman_Yellowstone_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Bridger Bowl Ski Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bridger_Bowl_Ski_Area"
+   },
+   {
+    "label": "Wikipedia — Bozeman Pass",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bozeman_Pass"
+   },
+   {
+    "label": "Wikipedia — Fort Ellis",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Ellis"
+   },
+   {
+    "label": "Wikipedia — Bozeman Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bozeman_Trail"
+   },
+   {
+    "label": "Wikipedia — Madison Buffalo Jump State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Madison_Buffalo_Jump_State_Park"
+   },
+   {
+    "label": "Wikipedia — Museum of the Rockies",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Museum_of_the_Rockies"
+   },
+   {
+    "label": "USDA Forest Service — Langohr Campground, Hyalite Canyon",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r01/custergallatin/recreation/langohr-campground"
+   },
+   {
+    "label": "US Fish and Wildlife Service — Bozeman Fish Technology Center",
+    "kind": "other",
+    "url": "https://www.fws.gov/office/bozeman-fish-technology-center"
+   },
+   {
+    "label": "KXLF — Bridger Foothills Fire, five years on",
+    "kind": "other",
+    "note": "Read through search results: 8,224 acres (about 33 km²), 68 structures including 30 homes, no lives lost.",
+    "url": "https://www.kxlf.com/news/local-news/no-lives-lost-former-gallatin-county-sheriff-reflects-on-bridger-foothills-fire-5-yrs-on"
+   },
+   {
+    "label": "Montana Public Radio — Out-of-state wildfires bring smoke to southwest Montana (August 2020)",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://www.mtpr.org/montana-news/2020-08-22/out-of-state-wildfires-bring-smoke-to-southwest-montana"
+   },
+   {
+    "label": "Wikipedia — Belgrade, Montana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Belgrade,_Montana"
+   },
+   {
+    "label": "Wikipedia — Manhattan, Montana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Manhattan,_Montana"
+   },
+   {
+    "label": "Wikipedia — Three Forks, Montana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Three_Forks,_Montana"
+   },
+   {
+    "label": "Wikipedia — Missouri Headwaters State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Missouri_Headwaters_State_Park"
+   },
+   {
+    "label": "Wikipedia — Livingston, Montana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Livingston,_Montana"
+   },
+   {
+    "label": "Wikipedia — Big Sky, Montana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Big_Sky,_Montana"
+   },
+   {
+    "label": "Wikipedia — Crow people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Crow_people"
+   },
+   {
+    "label": "USDA Forest Service — Lower Hyalite Group Campground",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r01/custergallatin/recreation/lower-hyalite-group-campground"
+   },
+   {
+    "label": "USDA Forest Service — Custer Gallatin climbing (Hyalite ice climbing), read through search results",
+    "kind": "other",
+    "url": "https://fs.usda.gov/r01/custergallatin/recreation/opportunities/climbing-and-caving"
+   },
+   {
+    "label": "MSU — Horticulture Farm Orchard (read through search results)",
+    "kind": "other",
+    "url": "https://montana.edu/smallfarms/orchard/index.html"
+   },
+   {
+    "label": "MSU WARC — Cold Hardy Berries and Dwarf Sour Cherries (read through search results)",
+    "kind": "other",
+    "url": "https://agresearch.montana.edu/warc/research_current/berries/"
+   },
+   {
+    "label": "MSU WARC — Summary of Montana Growing Conditions (read through search results)",
+    "kind": "other",
+    "url": "https://agresearch.montana.edu/warc/guides/summary_of_Montana_growing_conditions.html"
+   },
+   {
+    "label": "Montana Public Radio — Families reflect on the aftermath of Bozeman-area fire (September 2020)",
+    "kind": "other",
+    "url": "https://www.mtpr.org/montana-news/2020-09-10/families-reflect-on-the-aftermath-of-bozeman-area-fire"
+   },
+   {
+    "label": "Local News 8 — Gallatin County adds up Bridger Foothills fire impact (read through search results)",
+    "kind": "other",
+    "url": "https://localnews8.com/?p=279644"
+   },
+   {
+    "label": "AP via KATU — Smoke fouls air as fires, heat hammer US northern Rockies (July 2021)",
+    "kind": "other",
+    "url": "https://katu.com/news/nation-world/smoke-fouls-air-as-fires-heat-hammer-us-northern-rockies"
+   },
+   {
+    "label": "NBC Montana — Health officials say lingering haze over Bozeman is safe",
+    "kind": "other",
+    "url": "https://nbcmontana.com/news/local/health-officials-say-lingering-haze-over-bozeman-is-safe"
+   },
+   {
+    "label": "Ready Gallatin — Flooding in Gallatin County",
+    "kind": "other",
+    "url": "https://www.readygallatin.com/?p=1676"
+   },
+   {
+    "label": "USGS — Floods of May 1981 in west-central Montana (WRI 82-33)",
+    "kind": "other",
+    "url": "https://pubs.usgs.gov/wri/1982/0033/report.pdf"
+   },
+   {
+    "label": "SERC Carleton — The 1997 floods of Bozeman Creek, Montana",
+    "kind": "other",
+    "url": "https://serc.carleton.edu/NAGTWorkshops/servicelearning/activities/39335.html"
+   },
+   {
+    "label": "Montana Outdoor — Turning up the heat (July 2021 fishing restrictions)",
+    "kind": "other",
+    "url": "https://montanaoutdoor.com/2021/07/turning-up-the-heat"
+   },
+   {
+    "label": "Flathead Beacon — Bozeman hailstorm breaks windows (July 2010)",
+    "kind": "other",
+    "url": "https://flatheadbeacon.com/2010/07/02/bozeman-hailstorm-breaks-windows-damages-vehicles-and-buildings/"
+   },
+   {
+    "label": "MSU — 2010 hail storm projects (storm date)",
+    "kind": "other",
+    "url": "https://montana.edu/pdc/archive/2012/hail-storm-projects.html"
+   },
+   {
+    "label": "Claims Journal — Storms cause damage across wide swath of Montana (August 2013)",
+    "kind": "other",
+    "url": "https://www.claimsjournal.com/news/west/2013/08/05/234190.htm"
+   },
+   {
+    "label": "Wikimedia Commons — File:080510 bozeman scenery.jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:080510_bozeman_scenery.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are a Daymet V4 R1 1 km grid estimate for 1996–2025; station validation is still pending, so the record is grid-only and rated low confidence. Checked by hand against NOAA’s 1991–2020 normals for the Montana State University station, the grid’s winter and summer means agree within about 1.1 °C and its annual precipitation within about 6%. Snowfall, record temperatures and the campus–airport contrast come from NOAA station normals; that terrain explains that contrast is the editor’s inference, not a measurement. The hardiness zone is read from the 2023 USDA map and agrees with the grid’s coldest night of an average year (−27.7 °C). The soil pH range is converted by the editor from the Bozeman series’ published reaction classes. Risk levels and scores are editorial, and the fire, smoke, flood and storm facts rest on news and agency pages read through search results.",
   "climateChange": {
-   "outlook2050": "Warmer; some water pressure.",
-   "outlook2100": "Continued warming; fire & smoke.",
+   "outlook2050": "EPA reports that most of Montana has warmed about 1.1 °C in the past century and that snow is melting earlier in spring. It expects the changing climate to reduce water supplies in snowmelt-fed areas and to raise the risk of wildfire. No downscaled projection for Bozeman is used here.",
+   "outlook2100": "EPA expects the number of days above 38 °C in Montana to roughly double within 70 years, and higher temperatures and drought to make wildfires more severe, frequent and extensive. How the contrast between the campus and the valley floor will change is not known from the sources consulted.",
    "keyShifts": [
     {
-     "variable": "Summer heat",
-     "direction": "up"
+     "variable": "Spring snowpack",
+     "direction": "down",
+     "note": "April snowpack has declined at most Montana monitoring sites since the 1950s (EPA)."
+    },
+    {
+     "variable": "Wildfire",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of Montana’s wildfires."
+    },
+    {
+     "variable": "Very hot days",
+     "direction": "up",
+     "note": "EPA: days above 38 °C in Montana are likely to double over the next 70 years."
+    },
+    {
+     "variable": "Summer afternoons",
+     "direction": "up",
+     "note": "The grid’s June–August afternoons for 1996–2025 average 0.4 °C warmer than for 1991–2020, a small difference between overlapping periods."
     }
    ],
-   "resilienceNote": "Elevation buffer."
+   "resilienceNote": "In the editor’s reading, Bozeman’s position at the higher edge of the valley keeps its winter nights milder and its precipitation higher than the valley floor’s, but it does not shield the town from smoke drawn in from fires across the West, or from the shrinking mountain snowpack that feeds its creeks and the Gallatin River."
   },
   "deepSections": [
    {
-    "id": "bozeman-gallatin-valley-and-bridger-chinook",
-    "title": "The Gallatin Valley's dry air and chinook breaks",
+    "id": "bozeman-two-stations-one-valley",
+    "title": "Two weather stations, one valley",
     "paragraphs": [
-     "Bozeman sits at 1474 m near the southeast corner of the Gallatin Valley, below the Bridger Range. The air is dry and the sun strong. Winter is cold, but warm downslope winds break it up, and an afternoon can be 10°C warmer than the day before. Summer days are warm and nights are cool, about 9°C on average.",
-     "On clear, calm nights cold air collects on the valley floor, so the low ground north and west of town records the coldest mornings. Benches and foothill slopes above the valley stay a few degrees milder at night. They also get more snow, and the Bridger Bowl ski area, 25 km to the north, gets several times what falls in town."
+     "NOAA’s 1991–2020 normals give two views of the same valley. The Montana State University station, on the campus at the southern edge of town, averages about 510 mm of precipitation a year. The airport station near Belgrade, about 14 km northwest of downtown and at an elevation of about 1,350 m, averages about 340 mm, roughly a third less.",
+     "Winter nights differ too. The airport averages 24 nights a year below −18 °C against about 14 on campus, and its December–February minimum normal is about 2.5 °C lower, while its summer afternoons run about 1.5 °C warmer. No study measuring the cause was found. In the editor’s reading, air pushed up against the Gallatin Range foothills drops more precipitation on the south side of the valley, and on calm, clear nights the coldest air drains to the lower valley floor, where local writers describe inversions that trap haze. The 2023 USDA map agrees, shading Bozeman zone 5a and a patch of the valley floor to the northwest 4b."
     ]
    },
    {
-    "id": "bozeman-growth-housing-and-gallatin-fire",
-    "title": "Fast growth, housing costs and smoke",
+    "id": "bozeman-snow-in-town-and-on-the-ridge",
+    "title": "Snow in town and on the Bridger Range",
     "paragraphs": [
-     "Bozeman has been one of the fastest-growing small cities in the United States. The university, technology firms and remote workers have driven house prices far above what local wages support. Bozeman Health Deaconess Hospital serves the region, and the airport is the busiest in Montana.",
-     "Wildfire smoke is the usual summer problem. In August and September, smoke from fires across the northern Rockies can settle in the valley for days. Fires also burn in the foothills close to town; the Bridger Foothills Fire of 2020 destroyed about thirty homes. Foothill lots need a look at their wildfire exposure, and lots along the creeks at the floodplain."
+     "Snowfall at the campus station averages about 230 cm a year, spread from October to May, with the most, about 41 cm, in December. Daymet’s grid, which tracks snow lying on the ground rather than snow falling, puts snow cover on about 113 days of an average year, and at the station the deepest snow of an average January or February is about 30 cm.",
+     "Bridger Bowl, about 19 km northeast of town on the east face of the Bridger Range, gets far more: its average snowfall is given as about 8.9 m, on slopes that run from a base at an elevation of about 1,860 m to a summit at an elevation of about 2,650 m. Since 1988 a blue beacon on the Baxter Hotel downtown has flashed for 24 hours whenever the ski area records 5 cm of new snow. EPA reports that April snowpack has declined at most Montana monitoring sites since the 1950s."
+    ]
+   },
+   {
+    "id": "bozeman-fire-smoke-and-water",
+    "title": "Fire, smoke, floods and dry summers",
+    "paragraphs": [
+     "The fire risk is close at hand. The Bridger Foothills Fire, reported on 4 September 2020 and later blamed on lightning, burned about 33 km² in the foothills northeast of Bozeman; the county sheriff later counted about 1,700 people evacuated, and the fire destroyed 68 structures, about 30 of them homes. No one died. Smoke is the more frequent problem. Gallatin County health officials have said that with mountain ranges on all sides, the valley is prone to holding haze.",
+     "Water troubles come at both ends of the year. Gallatin County’s emergency managers list Bozeman Creek and the East Gallatin River among flood-prone streams, with floods mostly from ice jams in winter or from fast snowmelt and rain in spring; in 1997, after a winter snowpack about double the regional norm, Bozeman Creek flooded after decades without serious floods. In dry summers the rivers run low and warm: in July 2021 the state restricted afternoon fishing on the Gallatin River below Four Corners and closed part of the East Gallatin."
     ]
    }
   ]
  },
  "history": {
-  "why": "The Gallatin Valley sits between the Bridger, Gallatin, and Tobacco Root ranges, a foothill basin that catches chinooks and rain-shadow sun. Elevation near 1474 m keeps summer afternoons moderate; surrounding mountains wring moisture that the valley floor only partly shares. Winters are cold but interrupted by downslope warming. It is drier and brighter than Missoula's western-valley woods, cooler in summer than Montana's eastern plains. Yellowstone weather is next door, not overhead — the town's climate is the valley's, not the park's.",
-  "immersive": "Late light on the Bridgers turns the limestone wall salmon while the Gallatin Valley floor is still a windy gold. A chinook can strip a January sidewalk to wet concrete overnight; the next week may be a hard north cold. Summer evenings cool fast enough for a sweater on the MSU mall. That swing is basin-and-range Montana: sun, elevation, and foehn. The university's brick sits on a bench that was supposed to hold a capitol. Growth has filled the benches with roofs, but the wind still owns the gaps between the ranges.",
-  "seasons": {
-   "winter": "Cold, bright and changeable — afternoons near 2°C and nights near −9°C, with arctic outbreaks that can push the thermometer below −25°C for days, then a chinook that strips the sidewalks to wet concrete overnight. Snow arrives in light, frequent helpings in town and much deeper ones on the Bridgers, where Bridger Bowl's ridge collects the cold smoke powder the locals guard jealously.",
-   "summer": "Warm days and sweater evenings — afternoons near 28°C by late July, nights dropping to about 10°C, and the brightest sunshine of the year. June is green and stormy, with thunderstorms building over the Gallatins; by August the valley browns, the rivers run low and clear for fly-fishing, and wildfire smoke can drift in and soften the light for days."
-  },
-  "contrasts": [
-   {
-    "label": "Livingston (≈40 km E, over Bozeman Pass)",
-    "note": "Where the Yellowstone River leaves the mountains, Livingston sits in one of the windiest corridors in America — milder winter afternoons, but gusts that can top 100 km/h."
-   },
-   {
-    "label": "Big Sky (≈55 km S, ≈800 m higher)",
-    "note": "Up in the Madison Range the ski resort gets several times Bozeman's snow, runs about 6°C cooler in summer, and keeps winter well into April."
-   }
-  ],
+  "why": "Bozeman sits where the Gallatin Valley rises toward the Gallatin Range, and that position seems to shape its weather. NOAA’s normals for the campus station, on the higher ground at the southern edge of town, show about half again as much precipitation as the airport on the lower valley floor, and fewer bitter nights. Moist air lifted against the mountains and cold air draining to the valley bottom on calm nights are the likely reasons, though no local study measuring them was found. The result is a cold, snowy winter town with cool summer nights and a short growing season, wetter than much of Montana east of the Continental Divide.",
   "history": [
-   "In July 1806, on the long road home from the Pacific, William Clark led a party east across the Gallatin Valley with the young Shoshone woman Sacagawea, who had been captured near here as a child. Facing a wall of mountains, she pointed out a low gap that led to the Yellowstone River. Clark took her advice, and the gap — now Bozeman Pass, crossed by Interstate 90 — became the way east. Lewis and Clark had already named the valley's river the year before, after the Treasury Secretary Albert Gallatin, at the place where three rivers join to form the Missouri.",
-   "The valley was rich hunting ground for the Crow, shared and contested with the Blackfeet, Shoshone, Salish and others, and buffalo jumps in the surrounding hills show how long people had driven bison over the cliffs here. In 1863 a restless Georgian named John Bozeman blazed a shortcut from the Oregon Trail to the new gold camps at Virginia City, cutting straight through Crow, Lakota and Cheyenne lands; the trail set off Red Cloud's War, and the army abandoned it in 1868. Bozeman himself laid out a town in the valley in 1864 to sell food to the miners, and was killed on the Yellowstone in 1867 — by Blackfeet raiders, said his companion, though some historians have wondered about the companion.",
-   "In 1866 the merchant Nelson Story drove about a thousand Texas longhorns north through the Bozeman Trail's war zone, defying army orders to stop, and founded Montana's cattle industry; his fortune later helped give land for the agricultural college that opened in 1893 and became Montana State University. The Northern Pacific arrived in 1883, and Fort Ellis, east of town, launched both the 1870 expedition that helped make Yellowstone the first national park and, earlier that same year, the massacre of a peaceful Piegan Blackfeet camp on the Marias River. In the 1970s the television newsman Chet Huntley built Big Sky resort to the south, and in recent decades Bozeman has become one of the fastest-growing small cities in America — and one of its most expensive."
+   "The Gallatin Valley lay mainly within the territory of the Apsáalooke (Crow), and Shoshone, Nez Perce, Blackfeet, Salish (Flathead) and Sioux people also travelled through a country remembered as the Valley of the Flowers. In July 1806 William Clark’s party, heading east from Three Forks, camped about 5 km east of today’s town, and on 15 July Sacagawea led them over the pass to the Yellowstone that now bears John Bozeman’s name. Bozeman and John Jacobs opened a trail from the Oregon Trail to the Virginia City gold camps in 1863, and in August 1864 Bozeman, Daniel Rouse and William Beall platted the town.",
+   "Farming and ranching followed. In 1866 Nelson Story drove some 1,000 longhorn cattle up the Bozeman Trail into the Paradise Valley east of town, eluding an army that tried to turn him back, and his herd was one of the first large ones in Montana’s cattle industry. The Northern Pacific Railway arrived in 1883, the year the town incorporated, and the Agricultural College of the State of Montana opened in 1893 as the state’s land-grant college, on land Story later gave. By the 1920s canneries made the valley a major producer of canned peas, and at one point the area grew about three-quarters of the seed peas in the United States.",
+   "The college became Montana State College by the 1920s and Montana State University in 1965; its Bozeman campus enrolled 17,165 students in fall 2025. Bridger Bowl opened in 1955 and the Museum of the Rockies in 1957. Gallatin Field, opened in 1941 and renamed Bozeman Yellowstone International Airport in 2011, has been Montana’s busiest airport since 2013. The city grew 43% between 2010 and 2020, to 53,293 people, and is now Montana’s fourth-largest city."
   ],
-  "deepTitle": "Valley of flowers",
+  "deepTitle": "Peas, forts, fossils",
   "deep": [
-   "The Gallatin Valley's nickname, the Valley of the Flowers, is often said to come from its Native names, and in early summer the hills around it still bloom with lupine, balsamroot and bitterroot. The Madison Buffalo Jump, a limestone cliff west of town, was used for some two thousand years: hunters disguised in wolf and bison skins lured herds toward the edge and stampeded them over it, then butchered the carcasses in camps below.",
-   "The Bozeman Trail was a short road with a long, violent history. In 1866 the army built forts along it to protect travellers, and the Lakota, Cheyenne and Arapaho, under Red Cloud, laid siege to them; Captain William Fetterman and his eighty men were wiped out near Fort Phil Kearny that December. The 1868 Treaty of Fort Laramie closed the trail and gave the Lakota the Powder River country — one of the few wars the United States plainly lost to Native nations, at least for a time.",
-   "Nelson Story's cattle drive became Montana legend, partly because he ran it at night past the forts to avoid the army's order to halt; it is said to be one of the drives that inspired Larry McMurtry's Lonesome Dove. Fort Ellis's officers, meanwhile, joined the 1870 Washburn expedition into the Yellowstone country, whose accounts of geysers and canyons helped persuade Congress to create the national park in 1872. Lieutenant Gustavus Doane's official report was the first government description of the wonders.",
-   "Montana State's Museum of the Rockies made Bozeman famous in another field. Its curator of paleontology, Jack Horner, discovered nesting grounds of the duck-billed dinosaur Maiasaura in the late 1970s — proof that some dinosaurs cared for their young — and later advised the filmmakers of Jurassic Park. The museum's halls of Montana dinosaurs, including Tyrannosaurus rex fossils, are among the largest anywhere. Outside, the valley's hayfields keep giving way to subdivisions, and the town argues constantly about how to grow without losing the views that brought everyone here."
+   "About 35 km west-northwest of town, the Madison Buffalo Jump preserves a cliff over which hunters drove bison for roughly 2,000 years, from about 500 BC until about 1750, without horses or guns. Families camped below the cliff, and many nations used it, among them the Shoshone, Salish, Crow, Blackfeet, Nez Perce, Bannock, Hidatsa and Cheyenne.",
+   "The trail that named the town crossed country the United States had recognised as Crow land in the Fort Laramie treaty of 1851, land that Lakota buffalo hunters and their Cheyenne and Arapaho allies had moved into. In 1866 some 1,200 wagons brought about 2,000 people to Bozeman by the trail. The army built Fort Reno, Fort Phil Kearny and Fort C. F. Smith to guard it, the Lakota under Red Cloud fought back, and the war closed the trail in 1868. John Bozeman was killed in 1867 near the mouth of Mission Creek on the Yellowstone; the story that Blackfeet killed him has long been questioned, and some accounts blame his companion, Tom Cover.",
+   "Fort Ellis, established in August 1867 about 6 km east-southeast of downtown, kept a garrison until 1886. In January 1870 Major Eugene Baker led its Second Cavalry troops against a Piegan camp on the Marias River in what became known as the Marias Massacre. Later that year Lieutenant Gustavus Doane and five cavalrymen from the fort escorted the Washburn party into the Yellowstone country. Little of the fort remains; the site is now a Montana State University experiment station.",
+   "Two research institutions grew from the valley’s water and rock. In 1892 the US Commission of Fish and Fisheries opened a hatchery on Bridger Creek; trout production ended in 1966, and since 1983 the site has been the Bozeman Fish Technology Center, studying the recovery of sensitive and endangered fish. The Museum of the Rockies, founded with a gift from the Butte physician Caroline McGill, drew national notice in the 1980s for Jack Horner’s fossil finds and in 1990 kept a Tyrannosaurus rex skeleton found in Montana, where earlier finds had usually left the state."
   ]
  },
  "hero": {
   "file": "080510 bozeman scenery.jpg",
-  "alt": "Bridger-front scenery on the Gallatin Valley at Bozeman"
+  "alt": "Scenery on the north side of Bozeman, Montana, photographed in May 2008"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Dec–Feb afternoons near 2 °C, nights near −9 °C; snow on the ground about 113 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 2, meanLowC -8.9; snowpackDays 113.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons near 27 °C, nights near 9 °C; dry July; May and June wettest",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 26.9, meanLowC 9; precip Jul 22.7, May 73.9, Jun 73.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "January nights near −9 °C, July afternoons near 29 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "lowC Jan -8.9; highC Jul 29.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March ~8 °C, May ~18 °C afternoons; nights −5 to 3 °C; spring ~165 mm wettest season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 8.3, May 17.7; lowC Mar -4.7, May 3.2; spring precipMm 166.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "July ~29 °C and ~23 mm; about two days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Jul 29.4; precip Jul 22.7; daysAbove35C 2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Afternoons 23 °C Sept to 7 °C Nov; nights 6 to −5 °C; frost-free ~123 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 22.8, Nov 6.7; lowC Sep 5.5, Nov -4.9; frostFreeDays 123",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Coldest night of an average year about −28 °C on the grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC is -27.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 970 growing degree days base 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual growingDegreeDaysBase10C is 974",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "No nights above 20 °C on the grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual nightsAbove20C is 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "June–August afternoons 0.4 °C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020 jjaHighDeltaC is 0.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb: coldest month mean −3.6 °C, warmest 19.9 °C, not arid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high 1.8 low -8.9; Jul high 29.4 low 10.4; annual precip 481.8 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Bozeman humid continental, Köppen Dfb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "Bozeman experiences a humid continental climate ( Köppen : Dfb )",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "MSU station about 510 mm precipitation, 13.5 nights below −18 °C, elevation about 1,500 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00241044&format=csv",
+    "quote": "ANN-PRCP-NORMAL 20.03; ANN-TMIN-AVGNDS-LSTH000 13.5; ELEVATION 1497.5",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Airport station about 340 mm, 24 nights below −18 °C, elevation about 1,350 m; DJF minimum 2.5 °C lower, JJA maximum 1.5 °C higher",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00024132&format=csv",
+    "quote": "ANN-PRCP-NORMAL 13.43; LSTH000 24.0; DJF-TMIN 10.9 vs 15.4; JJA-TMAX 81.1 vs 78.4; ELEVATION 1349.3",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Campus snowfall about 230 cm; about 41 cm in December, 33 cm in March and April, 15 cm in October",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "Average snowfall inches (cm) ... 13.1 (33) 12.9 (33) ... 6.0 (15) ... 16.2 (41) 91.3 (231.35)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Average extreme snow depth about 30 cm in January and February",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "Average extreme snow depth inches (cm) 11.8 (30) 11.9 (30)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Record high 40.6 °C on 31 July 1892",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "The highest temperature ever recorded in Bozeman was 105 °F (40.6 °C) on July 31, 1892.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record low about −43 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "The lowest recorded temperature, −46 °F (−43.3 °C) , occurred in 1957 and 1983.",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Elevation 1,468 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "Elevation 4,817 ft (1,468 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Bridger Mountains to the north-northeast, Hyalite Peaks of the northern Gallatin Range to the south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "The Bridger Mountains are to the north-northeast ... the Hyalite Peaks of the northern Gallatin Range to the south",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Bozeman Pass separates the Bridger and Gallatin ranges east of town (18 km straight line from coordinates)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman_Pass",
+    "quote": "It separates the Bridger and Gallatin mountain ranges. 45.66722°N 110.80778°W",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Sacagawea led Clark through the pass on 15 July 1806",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman_Pass",
+    "quote": "led Captain William Clark and his party of ten men through the pass on July 15, 1806",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone.Bozeman",
+    "claim": "53,293 (2020); fourth-largest city; county seat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "As of the 2020 United States census , Bozeman's population was 53,293, making it Montana's fourth-largest city",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone.Bozeman",
+    "claim": "Incorporated April 1883",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "Bozeman became an incorporated Montana city in April 1883",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Valley mainly Crow territory; tribes travelled through the Valley of the Flowers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "The Gallatin Valley ... was primarily within the territory of the Crow people.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Crow autonym Apsáalooke",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crow_people",
+    "quote": "The Crow Indians , whose autonym is Apsáalooke",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Clark camped about 5 km east of today’s town in July 1806",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "The party camped 3 miles (4.8 km) east of what is now Bozeman, at the mouth of Kelly Canyon.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Town platted August 1864 by Bozeman, Rouse and Beall",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "John Bozeman, with Daniel Rouse and William Beall, platted the town in August 1864",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Nelson Story drove some 1,000 longhorns into Paradise Valley in 1866, eluding the army; later donated land for MSU",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "Story braved the hostile Bozeman Trail to successfully drive some 1,000 head of Longhorn cattle into Paradise Valley",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Northern Pacific reached Bozeman in 1883",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "The Northern Pacific Railway reached Bozeman from the east in 1883.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "College 1893 land-grant; Montana State College by the 1920s; MSU 1965; 17,165 students fall 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "enrolling 17,165 students as of fall 2025",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Canneries; about 75% of US seed peas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "Bozeman produced roughly 75% of all seed peas in the United States",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Bridger Bowl opened 1955",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "Bridger Bowl was Bozeman's first ski area and opened to the public in 1955.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "City grew 43% 2010–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "Census population table: 2020 53,293 43.0%",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Bozeman killed near the mouth of Mission Creek on the Yellowstone; Tom Cover accounts",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "Some accounts suggest that Cover committed the murder and blamed the Blackfeet for it.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "1851 Crow treaty land; 1,200 wagons, 2,000 people in 1866; three forts; Red Cloud",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman_Trail",
+    "quote": "Around 1,200 wagons brought some 2,000 people to the city of Bozeman following the trail that year.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Bozeman and John Jacobs opened the trail in 1863",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman_Trail",
+    "quote": "In 1863, John Bozeman and John Jacobs scouted for a direct route from Virginia City",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Fort Ellis established August 1867, closed 1886; Marias Massacre January 1870; Doane escort 1870; site now MSU station",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Ellis",
+    "quote": "Fort Ellis was a United States Army fort established August 27, 1867 ... closed on August 2, 1886.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "1892 hatchery on Bridger Creek; trout production ended 1966; Fish Technology Center 1983; endangered fish research",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/office/bozeman-fish-technology-center",
+    "quote": "Trout production ceased in 1966 ... In 1983, the facility was designated as a Fish Technology Center",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Fish Technology Center]",
+    "claim": "Nature trails along Bridger Creek next to the Gallatin National Forest; children feed trout",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/office/bozeman-fish-technology-center",
+    "quote": "Children enjoy feeding the trout in the pond ... adjacent to the Gallatin National Forest by walking the nature trails",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Museum of the Rockies]",
+    "claim": "Smithsonian affiliate 2005; largest US dinosaur collection; 13 T. rex",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Museum_of_the_Rockies",
+    "quote": "The museum is now home to 13 Tyrannosaurus rex specimens",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "MOR founded 1957 with Caroline McGill gift; 1990 T. rex stayed in Montana",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Museum_of_the_Rockies",
+    "quote": "This changed in 1990 with the discovery of a Tyrannosaurus rex skeleton that would remain in Montana",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Museum of the Rockies]",
+    "claim": "Planetarium and living history farm; Jack Horner 1980s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "as well as a planetarium and a living history farm",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Bridger Bowl]",
+    "claim": "Locally owned non-profit; Ridge requires beacon and shovel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bridger_Bowl_Ski_Area",
+    "quote": "Bridger Bowl is a locally owned non-profit ski area.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Snowfall 8.9 m; base 1,860 m; summit 2,650 m; east-facing; Baxter Hotel beacon since 1988 at 5 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bridger_Bowl_Ski_Area",
+    "quote": "Snowfall 350 in (29.2 ft; 8.9 m) ... Activated every time Bridger Bowl accumulates two inches (5 cm)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Madison Buffalo Jump]",
+    "claim": "Used about 2,000 years, 500 BC–1750, no horses or guns; interpretive trail; open year-round",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Madison_Buffalo_Jump_State_Park",
+    "quote": "An interpretive hiking trail leads visitors to the top of the cliff.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Missouri Headwaters]",
+    "claim": "Confluence park; official start of the Missouri",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missouri_Headwaters_State_Park",
+    "quote": "at the site of the official start of the Missouri River",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Missouri Headwaters]",
+    "claim": "Lewis named the three rivers in July 1805",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Three_Forks,_Montana",
+    "quote": "were named by Meriwether Lewis in late July 1805",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone.Three Forks",
+    "claim": "1,989 (2020); founded 17 September 1908 by Milwaukee Land Company",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Three_Forks,_Montana",
+    "quote": "founded September 17, 1908 by John Q. Adams , agent for the Milwaukee Land Company",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone.Belgrade",
+    "claim": "10,460 (2020); 1883 Northern Pacific siding; most populous non-county-seat city; 41.6% growth",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Belgrade,_Montana",
+    "quote": "It is the most populous city in Montana that is not a county seat.",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone.Manhattan",
+    "claim": "2,086 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Manhattan,_Montana",
+    "quote": "The population was 2,086 at the 2020 census .",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Airport 8 miles northwest, adjacent to Belgrade, busiest in Montana since 2013; opened 1941, renamed 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman_Yellowstone_International_Airport",
+    "quote": "adjacent to Belgrade , and eight miles (13 km; 7 nmi) northwest of Bozeman ... Montana's busiest airport since 2013",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Streamline zero-fare buses; Skyline to Big Sky; Bozeman Health and MSU top employers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "Public transportation is provided by Streamline, a zero-fare public bus system.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Livingston]",
+    "claim": "Elevation 1,370 m; warmest winters; 2nd-highest airport wind speed 2000–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Livingston,_Montana",
+    "quote": "having the 2nd highest average wind speed among airport/AMOS stations from 2000 to 2010",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Big Sky]",
+    "claim": "3,591 (2020); 72 km by road; Meadow 1,900 m; Mountain 2,300 m; Dfb/Dfc",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sky,_Montana",
+    "quote": "It is 45 miles (72 km) by road southwest of Bozeman",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Missoula]",
+    "claim": "Missoula winter nights about 2 °C milder; coldest night −23 °C; about 415 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "missoula-mt winter meanLowC -7; coldestNight -23.2; precipMm 416.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.thingsToDo[Hyalite]",
+    "claim": "Hyalite Canyon on the Bozeman Ranger District south of town; creek fish; bears frequent the area",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r01/custergallatin/recreation/lower-hyalite-group-campground",
+    "quote": "Hyalite Creek provides great fishing for Yellowstone cutthroat, Arctic grayling and brook trout. ... Bears frequent the area",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Hyalite]",
+    "claim": "Hyalite known for ice climbing",
+    "verdict": "supported",
+    "sourceUrl": "https://fs.usda.gov/r01/custergallatin/recreation/opportunities/climbing-and-caving",
+    "quote": "Hyalite ... an internationally recognized ice climbing venue",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA zone 5a; patch of 4b on the valley floor to the northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/MT300_HS.png",
+    "quote": "Map pixel at Bozeman dot shades 5a (−28.9 to −26.1 °C); darker 4b patch along I-90 northwest",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Second source: Bozeman zone 5a on 2023 map",
+    "verdict": "supported",
+    "sourceUrl": "https://plantmaps.com/en/us/f/hz/state/montana/plant-hardiness-zones",
+    "quote": "Bozeman ... growing zone designation of 5a, based on 1991–2020 weather data",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Bozeman series very deep, well drained, loess; established 1905; type location Ft. Ellis; solum neutral or slightly alkaline",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BOZEMAN.html",
+    "quote": "The solum is neutral or slightly alkaline.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Montana warmed about 1.1 °C in a century; snow melting earlier; April snowpack down since 1950s",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mt.pdf",
+    "quote": "In the past century, most of the state has warmed about two degrees (F).",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Days above 38 °C likely to double over 70 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mt.pdf",
+    "quote": "Over the next 70 years, the number of days above 100°F in Montana is likely to double.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "EPA: wildfires more severe, frequent, extensive; snowmelt water supply likely to decline",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mt.pdf",
+    "quote": "Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires in Montana",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Bridger Foothills Fire 8,224 acres, 68 structures including 30 homes, no lives lost",
+    "verdict": "supported",
+    "sourceUrl": "https://www.kxlf.com/news/local-news/no-lives-lost-former-gallatin-county-sheriff-reflects-on-bridger-foothills-fire-5-yrs-on",
+    "quote": "the fire destroyed 68 structures, including 30 homes ... no lives were lost",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "About 1,700 people evacuated",
+    "verdict": "supported",
+    "sourceUrl": "https://localnews8.com/?p=279644",
+    "quote": "728 homes and 1,674 people evacuated",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "August 2020: out-of-state smoke pushed Bozeman fine particulates into unhealthy",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mtpr.org/montana-news/2020-08-22/out-of-state-wildfires-bring-smoke-to-southwest-montana",
+    "quote": "Fine particulate levels in Bozeman shifted into the unhealthy category around 8 a.m. Saturday",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "July 2021 unhealthy air around Bozeman during heat and smoke",
+    "verdict": "supported",
+    "sourceUrl": "https://katu.com/news/nation-world/smoke-fouls-air-as-fires-heat-hammer-us-northern-rockies",
+    "quote": "Unhealthy air was recorded around most of Montana's larger cities — Billings, Butte, Bozeman and Missoula",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Ranges on all sides let haze linger in the Gallatin Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://nbcmontana.com/news/local/health-officials-say-lingering-haze-over-bozeman-is-safe",
+    "quote": "With mountain ranges on all sides, Gallatin Valley is more susceptible to the haze lingering around.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "County lists East Gallatin River and Bozeman Creek; floods from winter ice or spring snowmelt and rain",
+    "verdict": "supported",
+    "sourceUrl": "https://www.readygallatin.com/?p=1676",
+    "quote": "flooding occurs mostly in winter when rivers become plugged with ice, or in spring from rapid snowmelt and/or rain storms",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "USGS: May 1981 flood damage near Bozeman from Rocky Creek, Bridger Creek, East Gallatin",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.usgs.gov/wri/1982/0033/report.pdf",
+    "quote": "in and near Bozeman from Rocky Creek, Bridger Creek, and the East Gallatin River",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "1997 Bozeman Creek floods after snowpack about double the norm",
+    "verdict": "supported",
+    "sourceUrl": "https://serc.carleton.edu/NAGTWorkshops/servicelearning/activities/39335.html",
+    "quote": "snowpack was about double the long-term regional norm ... Bozeman Creek had not seen significant flooding in decades",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "July 2021 hoot-owl on the Gallatin below Four Corners; East Gallatin closure",
+    "verdict": "supported",
+    "sourceUrl": "https://montanaoutdoor.com/2021/07/turning-up-the-heat",
+    "quote": "A hoot owl began on the Gallatin from Highway 84 in Four Corners to the Missouri confluence",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "30 June 2010 hail broke up to 1,000 windows at MSU",
+    "verdict": "supported",
+    "sourceUrl": "https://flatheadbeacon.com/2010/07/02/bozeman-hailstorm-breaks-windows-damages-vehicles-and-buildings/",
+    "quote": "the hail broke up to 1,000 windows at MSU",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "August 2013 golf-ball hail in Belgrade and northern Bozeman; gusts up to 89 mph (143 km/h) flattened wheat and barley",
+    "verdict": "supported",
+    "sourceUrl": "https://www.claimsjournal.com/news/west/2013/08/05/234190.htm",
+    "quote": "gusts up to 89 mph flattened wheat and barley in Gallatin County",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Horticulture Farm orchard: 22 apple, plum and pear varieties",
+    "verdict": "supported",
+    "sourceUrl": "https://montana.edu/smallfarms/orchard/index.html",
+    "quote": "The Horticulture Farm site contains 22 varieties of apple, plum, and pear trees.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Bozeman plot of 21 haskap, saskatoon, dwarf sour cherry and currant varieties",
+    "verdict": "supported",
+    "sourceUrl": "https://agresearch.montana.edu/warc/research_current/berries/",
+    "quote": "includes 21 varieties of haskaps, saskatoons, dwarf sour cherries, and red and black currants",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Most of Montana 135 or fewer frost-free days; orchards need irrigation",
+    "verdict": "supported",
+    "sourceUrl": "https://agresearch.montana.edu/warc/guides/summary_of_Montana_growing_conditions.html",
+    "quote": "most of it averages 135 or fewer frost-free days ... irrigation is required for an orchard",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "CC BY-SA 2.0 photo; description names the north side of Bozeman; taken 10 May 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:080510_bozeman_scenery.jpg",
+    "quote": "Took this wandering around the north side of Bozeman.",
+    "via": "page"
+   },
+   {
+    "field": "directions",
+    "claim": "All stated N km <direction> distances agree with coordinates",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bozeman,_Montana",
+    "quote": "check-bearings: 7 stated directions checked; 0 disagree with coordinates",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.growability.growsWell",
+    "was": "Cold-hardy apples such as Wealthy",
+    "now": "Cold-hardy apple varieties",
+    "why": "No source opened or found names Wealthy at the Bozeman orchard; WARC maturity table lists other Bozeman varieties."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Montana State University’s Horticulture Farm in Bozeman grows apple, plum and pear trees and rates them for winter survival, bloom time, production and fire-blight resistance; its listed apples include Wealthy, early blooming and extremely cold hardy. A Bozeman plot also tests haskap, saskatoon, dwarf sour cherries and currants. Extension notes that apples in Montana often need irrigation.",
+    "now": "Montana State University’s Horticulture Farm on the west side of Bozeman keeps a research orchard of 22 apple, plum and pear varieties, and a plot there tests 21 varieties of haskap, saskatoon, dwarf sour cherry and red and black currant. Extension guidance says most of Montana averages 135 or fewer frost-free days and that orchards need irrigation.",
+    "why": "Ratings for winter survival, bloom and fire blight and the Wealthy description were not found; replaced with what MSU pages state."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "a 1982 USGS report described flood damage in and near Bozeman from Rocky Creek, Bridger Creek and the East Gallatin",
+    "now": "a USGS report on the floods of May 1981 described damage in and near Bozeman from Rocky Creek, Bridger Creek and the East Gallatin",
+    "why": "The 1982 USGS report (WRI 82-33) is about the floods of May 1981; give the event’s own date."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "A July 2010 hailstorm broke up to 1,000 windows",
+    "now": "A hailstorm on 30 June 2010 broke up to 1,000 windows",
+    "why": "The storm fell on 30 June 2010 (MSU and news reports), not in July."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The lightning-caused Bridger Foothills Fire burned",
+    "now": "The Bridger Foothills Fire, blamed on lightning, burned",
+    "why": "Early reports listed the cause as under investigation; InciWeb later gave lightning."
+   },
+   {
+    "field": "place.thingsToDo[Hyalite].note",
+    "was": "A canyon of the Custer Gallatin National Forest in the Gallatin Range south of town, popular with backcountry skiers and ice climbers; its reservoir, built in the late 1940s, holds cutthroat trout and Arctic grayling, and bears frequent the area.",
+    "now": "A canyon of the Custer Gallatin National Forest in the Gallatin Range south of town, known for ice climbing and backcountry skiing as well as summer trails; Hyalite Creek holds Yellowstone cutthroat trout, Arctic grayling and brook trout, and the Forest Service warns that bears frequent the area.",
+    "why": "Reservoir build date conflicts between sources (late 1940s vs completed 1950); the Forest Service gives the fish for Hyalite Creek, not the reservoir."
+   },
+   {
+    "field": "place.thingsToDo[Hyalite].season",
+    "was": "year-round",
+    "now": "summer and winter",
+    "why": "The canyon road is closed to motor vehicles each spring (Forest Service)."
+   },
+   {
+    "field": "place.thingsToDo[Madison Buffalo Jump].season",
+    "was": "spring to autumn",
+    "now": "year-round",
+    "why": "Wikipedia: a day-use park open year-round."
+   },
+   {
+    "field": "place.nearbyContrasts[airport].note",
+    "was": "On the valley floor about 14 km northwest, at an elevation of about 1,350 m. NOAA’s",
+    "now": "On the valley floor about 14 km northwest; its weather station stands at an elevation of about 1,350 m. NOAA’s",
+    "why": "The airport itself is at an elevation of 1,363 m; 1,350 m is the NOAA station’s elevation (1,349.3 m)."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "the deepest snow of an average winter at the station is about 30 cm, in January and February",
+    "now": "the deepest snow of an average January or February is about 30 cm",
+    "why": "30 cm is the monthly average extreme depth for January and February; the annual average extreme depth is about 39 cm."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "started by lightning ... forced more than 200 people to evacuate ... a Gallatin County health specialist has said air quality suffers mainly in fire season, partly because the valley draws smoke in",
+    "now": "reported on 4 September 2020 and later blamed on lightning ... about 1,700 people evacuated ... with mountain ranges on all sides, the valley is prone to holding haze",
+    "why": "200 was an early count; the sheriff’s later tally was 1,674 people. The health officials’ quoted point is that ranges on all sides let haze linger."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "a winter snowpack about twice the normal in 1996–97 prompted a community flood response along Bozeman Creek",
+    "now": "in 1997, after a winter snowpack about double the regional norm, Bozeman Creek flooded after decades without serious floods",
+    "why": "SERC describes the 1997 floods of Bozeman Creek; the community response was a student service-learning project, not a documented civic response."
+   },
+   {
+    "field": "experience.texture",
+    "was": "the lightning-caused Bridger Foothills Fire",
+    "now": "the Bridger Foothills Fire ..., blamed on lightning,",
+    "why": "Cause was listed as under investigation early on; InciWeb later gave lightning."
+   },
+   {
+    "field": "profile.citations[NOAA].note",
+    "was": "20.03 in (about 510 mm); 91.3 in; below 0 °F",
+    "now": "about 510 mm; about 230 cm; below −18 °C",
+    "why": "House rule: imperial figures converted to metric in citation notes too."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.tricky",
+    "claim": "Apples and pears prone to fire blight",
+    "why": "No source found tying fire blight to Bozeman orchards."
+   }
+  ]
  }
 }

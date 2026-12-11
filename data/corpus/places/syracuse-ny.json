@@ -11,19 +11,18 @@
   "lat": 43.0481,
   "lon": -76.1474,
   "elevationM": 125,
-  "reliefContext": "Central New York; directly downwind of Lake Ontario for northwest flow.",
-  "biome": "Eastern hardwood forest",
-  "koppen": "Dfb",
+  "reliefContext": "Syracuse grew at the northeast corner of the Finger Lakes region, where generally flat land runs north toward Lake Ontario and hillier ground rises to the south. Onondaga Lake borders the city on the northwest, and Oswego, on the Lake Ontario shore, lies about 54 km north-northwest.",
+  "biome": "Northern hardwood country; sugar maple is the commonest tree in the city’s own canopy, which covers about 27% of its land.",
+  "koppen": "Dfa",
   "archetypes": [
-   "lake-effect-snowbelt",
-   "lake-moderated"
+   "lake-effect-snowbelt"
   ],
   "drivers": [
    "lake-effect"
   ],
-  "summaryShort": "America's snowiest major city — over 3 m of annual lake-effect snow from Lake Ontario.",
-  "summaryImmersive": "Syracuse lies about 55 km southeast of Lake Ontario, in the path of the northwest winds that cross the lake in winter. Those winds bring about 380 cm of snow in an average year, which makes it the snowiest large city in the United States in most winters. The snow comes in bursts, a few intense days at a time, and winter skies are grey between them. Winter afternoons average about 2°C and nights about −7°C. Summer is warm and humid, with afternoons near 27°C. About 1090 mm of precipitation falls evenly through the year. The city is well equipped for snow, and the roads usually reopen quickly.",
-  "whyDistinct": "Classic lake-effect setup with no terrain lift needed — just cold NW flow over open Ontario.",
+  "summaryShort": "The snowiest major US metro area by average snowfall: about 325 cm a year at its airport, from Lake Ontario’s lake-effect bands and Atlantic nor’easters.",
+  "summaryImmersive": "Snow in Syracuse usually arrives in small, almost daily doses rather than one great storm: a few centimetres, then a few more, for days on end. Cold winds from Canada cross Lake Ontario, pick up heat and moisture from the open water and drop it as narrow snow bands; Oswego, on the shore, lies about 54 km north-northwest. Nor’easters from the Atlantic add more. The airport’s 1991–2020 normal is about 325 cm of snow a year, and in the grid record winter afternoons average about 2 °C and nights about −7 °C. Then the land turns green and humid: July afternoons reach about 28 °C, and about 1,085 mm of rain and melted snow falls in a year, spread across every month. The city itself is the Salt City of the Erie Canal, built beside Onondaga Lake, where the Haudenosaunee Confederacy was founded and where a long industrial cleanup is still being watched.",
+  "whyDistinct": "When cold air, often from Canada, crosses the unfrozen and relatively warm water of Lake Ontario, the lake feeds heat and moisture into the lowest layer of air; it rises and organizes into narrow bands that can drop 5–8 cm of snow an hour. Bands need a long run over water, typically at least 100 km, and northwest winds give them one before they come ashore on the lake’s southeast side and carry inland toward Syracuse. The city also takes snow from Atlantic nor’easters. Unlike the Tug Hill cuesta to the north-northeast, Syracuse has little high ground under the bands; the editor reads that as one reason its totals, large for a city, stay far below the cuesta’s, though no local study measuring it was found. How much of the city’s snow comes from the lake rather than coastal storms is not measured here.",
   "climate": {
    "tempHighC": [
     -1.6,
@@ -111,65 +110,79 @@
    ],
    "annualPrecipMm": 1106,
    "frostFreeDays": 170,
-   "hardinessZone": "5b"
+   "hardinessZone": "6a"
   },
   "soil": {
-   "texture": "Silty clay loam",
-   "drainage": "moderate",
+   "texture": "Loamy glacial-till soils around the city, such as the Honeoye silt loam; urban fill in the city itself is not surveyed here",
+   "drainage": "good",
    "phRange": [
-    6.4,
-    7.4
+    6,
+    7.5
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The Honeoye series, very deep and well drained soil formed in loamy till, has its type location in the town of Marcellus in Onondaga County and is treated as New York’s state soil; its gentler slopes are among the state’s most productive upland soils. Its published reaction could not be opened, so the pH range here is an editor’s estimate. City lots are often disturbed fill, so test before planting."
   },
   "growability": {
    "score": 60,
-   "hardinessZone": "5b",
+   "hardinessZone": "6a",
    "growsWell": [
-    "Apples",
-    "Concord grapes",
-    "Cool-climate veg"
+    "Apples, the orchard crop of the town of LaFayette, south of the city",
+    "Sugar maples and other northern hardwoods",
+    "Tomatoes and other warm-season vegetables set out well after the last spring frost"
    ],
    "tricky": [
-    "Long-season heat crops"
-   ]
+    "Plants hardy only to zone 6b or warmer, especially on the colder 5b hills east and south of the city",
+    "Very early planting: Cornell’s tomato growing guide advises waiting at least a week or two after the last frost before setting tomatoes out",
+    "Long-season heat crops, with about 1,500 growing degree-days above 10 °C in the grid record"
+   ],
+   "orchard": "Most of the farmland west of LaFayette, a town south of the city, has historically been in apple orchards, and four orchards still operate there. In the editor’s reading, sloping sites that let cold air drain away suit fruit trees best, and the 2023 USDA map shades those southern hills partly 5b.",
+   "homeGarden": "The 2023 USDA map puts the city in zone 6a, with 5b on higher ground to the east and south, so plants hardy to 5b give a margin. The grid record gives about 174 frost-free days; Cornell’s tomato growing guide advises waiting at least a week or two after the last frost before transplanting tomatoes."
   },
   "risks": {
    "wildfire": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "Rain or snow falls in every month, about 70–110 mm in the grid record, and the city is built up; no damaging local wildfire was found in the sources consulted."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The city reports that most of its streams, and Onondaga Lake, have flooded in recent years with property damage, and it publishes flood maps for Onondaga Creek, Harbor Brook, Ley Creek and Meadowbrook, and FEMA treats part of the Meadowbrook floodplain near Scottholm as a repetitive-loss area; EPA expects heavier downpours."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "mixed",
+    "note": "The city drinks unfiltered water from Skaneateles Lake and keeps a backup line from Lake Ontario for droughts; EPA expects drier soils in summer and autumn as the state warms."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid record averages under one day a year above 35 °C and about seven nights above 20 °C; July 2020 was the station’s hottest month on record, and the record high is 39 °C, set in 1936."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −23 °C in the grid record, and the station record low of −32 °C has been reached three times since 1942, most recently in February 1979."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Smoke from Canadian wildfires pushed Syracuse’s Air Quality Index to 391, in the hazardous range, at midday on 7 June 2023, and the city issued a health advisory."
    },
    "storm": {
-    "level": "moderate",
-    "trend": "stable"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "Snowstorms are the main hazard: the March 1993 blizzard dropped 109 cm on the city in 48 hours, and the Labor Day derecho of 1998 destroyed about 30,000 of its trees. EPA notes lake-effect snow has increased with longer ice-free seasons."
    },
    "landslide": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "The city is mostly flat, but on 27 April 1993 a landslide in glacial lake clays in the Tully Valley, about 19 km south, destroyed three homes, according to USGS."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland: Oswego, on the Lake Ontario shore, is about 54 km north-northwest, so lake-level swings and shoreline storms do not reach the city."
    }
   },
   "scores": {
@@ -181,104 +194,1147 @@
    "tradeoff": 38
   },
   "relocationFit": [
-   "snow-resilient families"
+   "snow-tolerant households",
+   "university and hospital workers",
+   "four-season city life",
+   "manufacturing and chip-industry job seekers"
   ],
   "travelFit": [
+   "Erie Canal history",
+   "Haudenosaunee heritage",
+   "state fair",
+   "state parks and lakes",
    "Finger Lakes gateway"
   ],
-  "whoWouldLove": "Snow-happy city folk.",
-  "whoMightNot": "Sun-dependent.",
-  "confidence": "high",
+  "whoWouldLove": "People who want a real snow winter in a mid-sized university and hospital city, with canal and Haudenosaunee history, museums, state parks and Finger Lakes country within an easy drive.",
+  "whoMightNot": "Anyone who dreads shovelling and driving in sudden lake-effect squalls, needs hot dry summers, or wants a house clear of the creek floodplains that bring flood-insurance requirements.",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 76,
    "accessFriction": 18,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Syracuse",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Syracuse, New York (transport, Micron, Community Grid, 2014 ACS)",
+     "url": "https://en.wikipedia.org/wiki/Syracuse,_New_York"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "WRVO — Flood control options could reduce the number of Syracuse homes on federal flood maps (2016)",
+     "url": "https://www.wrvo.org/politics-and-government/2016-09-21/flood-control-options-could-reduce-the-number-of-syracuse-homes-on-federal-flood-maps"
+    },
+    {
+     "label": "City of Syracuse — Floodplains",
+     "url": "https://www.syr.gov/Departments/Engineering/Floodplains"
     }
-   ]
-  }
+   ],
+   "note": "Syracuse sits where I-81 crosses I-90, with Amtrak trains on the Empire Service, Lake Shore Limited and Maple Leaf routes and a city-owned airport in Salina. Since 2023 the I-81 viaduct through downtown is being removed under the Community Grid project, and Micron plans a chip-plant complex in suburban Clay that it says could bring up to 9,000 direct jobs over 20 years; how that will move housing demand is not measured here. The 2014 American Community Survey counted about 35% of city residents below the poverty line, and new federal flood maps that took effect in November 2016 required about 1,600 homeowners to carry flood insurance (generally those with a mortgage)."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "redfield-ny",
+    "label": "Redfield, Tug Hill",
+    "note": "About 59 km north-northeast, on the Tug Hill cuesta, which rises from an elevation of about 110 m in the west to more than 610 m in the east; its snowiest parts average over 760 cm of snow a year, more than twice Syracuse’s normal. In one January 2016 northwest-flow event Redfield measured about 48 cm and the Syracuse airport about 40 cm."
+   },
+   {
+    "placeId": "ithaca-ny",
+    "label": "Ithaca, NY",
+    "note": "About 73 km south-southwest, at the head of Cayuga Lake and farther from Lake Ontario: the Ithaca Cornell University station’s 1991–2020 normal is about 160 cm of snow a year, roughly half the Syracuse airport’s."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Syracuse",
+    "role": "hub",
+    "population": "148,620 (2020)",
+    "note": "County seat of Onondaga County and the largest city in Central New York; the 2020 count was its first census gain since 1930."
+   },
+   {
+    "name": "Solvay",
+    "role": "village",
+    "population": "6,645 (2020)",
+    "note": "About 6 km west of downtown, renamed after the Solvay Process Company built its soda-ash plant there in 1884; the Erie Canal passes through the village."
+   },
+   {
+    "name": "Liverpool",
+    "role": "village",
+    "population": "2,242 (2020)",
+    "note": "About 8 km northwest on Onondaga Lake; a 19th-century salt-making village, and home to the offices of Onondaga Lake Park."
+   },
+   {
+    "name": "Onondaga Nation",
+    "role": "tribal",
+    "note": "About 12 km south: the territory of the Onondaga Nation, a sovereign Haudenosaunee nation with its own council government; the Nation does not consider itself part of the United States and declines to take part in the US census, so no population is given here."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Erie Canal Museum in the Weighlock Building",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Housed in the 1850 Syracuse Weighlock Building, the only surviving weighlock of the Erie Canal, where boats were weighed to set their tolls."
+   },
+   {
+    "label": "Swim and walk at Green Lakes State Park",
+    "kind": "nature",
+    "season": "summer",
+    "note": "About 14 km east of downtown: two small, deep, blue-green glacial lakes and the largest stand of old-growth forest in Central New York, with a swimming beach on Green Lake."
+   },
+   {
+    "label": "Skä•noñh – Great Law of Peace Center",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "On the eastern shore of Onondaga Lake, in the county museum built to recreate the 1656–58 Jesuit mission of Sainte Marie; the Onondaga Historical Association took over its management in 2013 and reopened it in November 2015 as a Haudenosaunee heritage centre. Check the centre’s own site for this year’s hours."
+   },
+   {
+    "label": "Walk or ride along Onondaga Lake Park",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "A county park along the lake’s eastern shore, with about 11 km of shoreline and picnic areas at Willow Bay and Cold Springs."
+   },
+   {
+    "label": "Skate in Clinton Square",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "The old town centre where the Erie Canal once crossed; it has held a winter ice rink since the 1990s and carries a monument to the Jerry Rescue."
+   },
+   {
+    "label": "The Great New York State Fair",
+    "kind": "seasonal",
+    "season": "late summer",
+    "note": "A 13-day fair at the Empire Expo Center on Onondaga Lake in Geddes, at the city’s western edge; the first state fair in the country was held in Syracuse in 1841."
+   },
+   {
+    "label": "Everson Museum of Art",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A downtown museum of American art in a building by I. M. Pei, opened in 1968; its Ceramic National exhibitions began in 1932."
+   }
+  ]
  },
  "experience": {
-  "feel": "Syracuse feels like a city parked directly downwind of a snow machine. When cold northwest winds cross Lake Ontario, bands of lake-effect snow stall over town — about 3 m in a typical winter — under some of the grayest November and December skies in the country; then summer flips to green, humid warmth near 28°C, with thunderstorms rolling across the lake plain.",
+  "feel": "Snowy, then green. From December to February the grid record gives afternoons near 2 °C and nights near −7 °C, and lake-effect bands off Lake Ontario bring snow in small, almost daily doses; by July afternoons reach about 28 °C in humid air, and rain falls in every month.",
   "seasons": {
-   "winter": "In some weeks it snows every day: about 250 cm falls from December to February. Afternoons average 2°C, nights −7°C, and the sun is scarce.",
-   "spring": "Slow, and often snowy into April. Afternoons average 14°C, and the first truly warm days come in May.",
-   "summer": "Warm and humid, with afternoons near 27°C and nights near 15°C. The New York State Fair closes out the season at the end of August.",
-   "autumn": "Pleasant in September and early October, with afternoons averaging 16°C and apple orchards busy to the south. Lake-effect cloud and the first snow arrive in November."
+   "winter": "Afternoons near 2 °C and nights near −7 °C, with January the coldest month at about 0 °C by day and −8 °C at night. The airport’s 1991–2020 normal is about 240 cm of snow from December to February, and the grid record has snow on the ground on about 109 days a year.",
+   "spring": "Afternoons climb from about 6 °C in March to 21 °C in May, and nights from about −4 °C to 8 °C. Snow is still normal in March, about 50 cm at the airport, and a few centimetres fall in April before green-up.",
+   "summer": "Warm and humid: afternoons near 27 °C and nights near 15 °C, with July the warmest month at about 28 °C. June to August is the wettest season in the grid record, about 310 mm, and heat above 35 °C comes on fewer than one day in an average year.",
+   "autumn": "Afternoons ease from about 23 °C in September to 9 °C in November, and October is the wettest single month, about 108 mm. The lake stays open and warm after the land cools, so November brings the first lake-effect snow, about 25 cm at the airport."
   },
-  "travelerFit": "Visitors come for Syracuse University sports, the state fair, and as the gateway to the Finger Lakes and their wineries.",
-  "residentFit": "A university and medical city with low housing costs. It suits people who are untroubled by snow and gray skies and enjoy the summers that follow.",
-  "texture": "Snow is a burden more than a danger, and the city is practiced at clearing it. The larger cost is the cloud: winter here is among the least sunny in the country."
+  "travelerFit": "Visitors come for Erie Canal and Haudenosaunee history, the New York State Fair in late summer, Syracuse University sports, Green Lakes State Park, and as a base for the Finger Lakes to the south and west.",
+  "residentFit": "It suits people drawn by the university, the hospitals and the planned chip plants who are untroubled by long snowy winters, and who want a city with old neighbourhoods, parks and lakes close by.",
+  "texture": "Snow here is routine rather than rare, and the city is built to keep moving through it, but driving in a sudden band is still a real hazard. The other costs are quieter: creek floodplains, a lake still recovering from a century of industry, and smoky days when Canadian forests burn."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Syracuse Hancock AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid-only; station validation pending.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Syracuse Hancock International Airport (USW00014771)",
+    "kind": "noaa",
+    "note": "Snowfall normal 127.8 in (about 325 cm) a year and 94.9 in (about 241 cm) from December to February; snow depth of 1 in (about 2.5 cm) or more on about 80 days.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00014771&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,DJF-SNOW-NORMAL,ANN-SNWD-AVGNDS-GE001WI,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Ithaca Cornell University (USC00304174)",
+    "kind": "noaa",
+    "note": "Snowfall normal 62.9 in (about 160 cm) a year.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00304174&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL&includeStationName=true"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New York",
+    "kind": "usda",
+    "note": "Syracuse shaded 6a, with 5b on higher ground to the east and south.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NY300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for New York (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ny.pdf"
+   },
+   {
+    "label": "EPA Region 2 — Superfund job training and the Onondaga Lake dredging (2012)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/9e9e9b6d40a0bdb185257a770066f378.html"
+   },
+   {
+    "label": "USGS — Landslide hazards in glacial lake clays, Tully Valley, New York",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/publications/landslide-hazards-glacial-lake-clays-tully-valley-new-york"
+   },
+   {
+    "label": "NWS — What is lake effect snow?",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/safety/winter-lake-effect-snow"
+   },
+   {
+    "label": "NWS Buffalo — Lake effect event summary, 17–19 January 2016",
+    "kind": "noaa",
+    "note": "Storm totals of 15.7 in (about 40 cm) at the Syracuse airport and 19.0 in (about 48 cm) at Redfield.",
+    "url": "https://www.weather.gov/buf/lake1516_stormf.html"
+   },
+   {
+    "label": "Wikipedia — Syracuse, New York (history, geography, climate)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Syracuse,_New_York"
+   },
+   {
+    "label": "Wikipedia — Onondaga Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Onondaga_Lake"
+   },
+   {
+    "label": "Wikipedia — Lake-effect snow",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake-effect_snow"
+   },
+   {
+    "label": "Wikipedia — Tug Hill",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tug_Hill"
+   },
+   {
+    "label": "Wikipedia — Onondaga Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Onondaga_Nation"
+   },
+   {
+    "label": "Wikipedia — Sainte Marie among the Iroquois",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sainte_Marie_among_the_Iroquois"
+   },
+   {
+    "label": "Wikipedia — Cardiff Giant",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cardiff_Giant"
+   },
+   {
+    "label": "Wikipedia — Jerry Rescue",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jerry_Rescue"
+   },
+   {
+    "label": "Wikipedia — Green Lakes State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Green_Lakes_State_Park"
+   },
+   {
+    "label": "Wikipedia — Erie Canal Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Erie_Canal_Museum"
+   },
+   {
+    "label": "Wikipedia — Great New York State Fair",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_New_York_State_Fair"
+   },
+   {
+    "label": "Wikipedia — LaFayette, New York",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/LaFayette,_New_York"
+   },
+   {
+    "label": "City of Syracuse — Air quality health advisory, 6–7 June 2023",
+    "kind": "other",
+    "url": "https://www.syr.gov/News/City-News/City-2023/2023-06-06-Mayors-Office-News-12PM",
+    "note": "Read via search result: AQI 391 at noon on 7 June 2023."
+   },
+   {
+    "label": "Wikimedia Commons — Syracuse NY (cropped).jpg",
+    "kind": "other",
+    "note": "CC BY 2.0; downtown Syracuse from a helicopter, Onondaga Lake beyond.",
+    "url": "https://commons.wikimedia.org/wiki/File:Syracuse_NY_(cropped).jpg"
+   },
+   {
+    "label": "Wikipedia — Golden Snowball Award",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Golden_Snowball_Award"
+   },
+   {
+    "label": "Wikipedia — Solvay, New York",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Solvay,_New_York"
+   },
+   {
+    "label": "Wikipedia — Liverpool, New York",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Liverpool,_New_York"
+   },
+   {
+    "label": "Wikipedia — Clinton Square",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clinton_Square"
+   },
+   {
+    "label": "Wikipedia — Everson Museum of Art",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Everson_Museum_of_Art"
+   },
+   {
+    "label": "Wikipedia — Shot clock",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shot_clock"
+   },
+   {
+    "label": "Wikipedia — Tully, New York",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tully,_New_York"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Syracuse Hancock International Airport",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00014771&format=csv&dataTypes=MLY-SNOW-NORMAL,MLY-TMAX-NORMAL,MLY-TMIN-NORMAL",
+    "note": "Monthly snowfall normals: March 19.8 in (about 50 cm), April 3.0 in (about 8 cm), November 9.8 in (about 25 cm)."
+   },
+   {
+    "label": "NRCS — Official Soil Series Description, Honeoye",
+    "kind": "other",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/Honeoye.html",
+    "note": "Read via search result."
+   },
+   {
+    "label": "Cornell Garden-Based Learning — Tomato growing guide",
+    "kind": "other",
+    "url": "https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/tomato-growing-guide",
+    "note": "Read via search result."
+   },
+   {
+    "label": "City of Syracuse — Floodplains",
+    "kind": "other",
+    "url": "https://www.syr.gov/Departments/Engineering/Floodplains",
+    "note": "Read via search result."
+   },
+   {
+    "label": "WRVO — Flood control options could reduce the number of Syracuse homes on federal flood maps (2016)",
+    "kind": "other",
+    "url": "https://www.wrvo.org/politics-and-government/2016-09-21/flood-control-options-could-reduce-the-number-of-syracuse-homes-on-federal-flood-maps",
+    "note": "Read via search result."
+   },
+   {
+    "label": "EPA — Onondaga Lake Superfund site reuse profile",
+    "kind": "epa",
+    "url": "https://semspub.epa.gov/work/HQ/100002042.pdf",
+    "note": "Read via search result: NPL 1994, capping completed 2016, habitat 2017."
+   },
+   {
+    "label": "Onondaga Nation — Inter-American Commission rules land rights case can continue (2023)",
+    "kind": "other",
+    "url": "https://www.onondaganation.org/news/2023/the-inter-american-commission-on-human-rights-rules-onondaga-land-rights-case-can-continue/",
+    "note": "Read via search result."
+   },
+   {
+    "label": "Onondaga Historical Association — Brine, Boats, & Bureaucrats: Syracuse salt and the canals",
+    "kind": "other",
+    "url": "https://www.cnyhistory.org/?p=61398",
+    "note": "Read via search result."
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are a Daymet V4 R1 1 km grid estimate for 1996–2025 that has not yet been validated against a station (the datasheet marks it grid-only, low confidence). As a rough check, the Syracuse Hancock airport’s 1991–2020 normals give mean annual highs and lows within about 0.5 °C of the grid and about 1,015 mm of precipitation against the grid’s 1,085 mm. Snowfall figures are that station’s NOAA normals, because the grid holds only snow on the ground. The hardiness zone is read from the 2023 USDA map and agrees with the grid’s coldest night of an average year (−22.6 °C). The soil pH range is an editor’s estimate; risk levels and scores are editorial. Some flood, smoke, Superfund-date, salt-duty and soil facts rest on search results from the city, EPA, NRCS and Onondaga Historical Association pages rather than opened pages. Köppen Dfa is marginal: the grid’s July mean is about 22.1 °C, just above the 22 °C line.",
   "climateChange": {
-   "outlook2050": "Lake-effect intensification short-term, decline long-term.",
-   "outlook2100": "Shorter, milder winters.",
+   "outlook2050": "EPA reports that most of New York has warmed by about 0.5–1.7 °C over the last century and expects heavier downpours, wetter winters and springs, and drier soils in summer and autumn. Lake-effect snow has increased as the Great Lakes stay ice-free longer, but scientists are not certain that trend will continue. No downscaled projection for Syracuse is used here.",
+   "outlook2100": "EPA expects the Great Lakes to warm by a further 1.7–3.9 °C within 70 years and says warmer winters may bring more rain and less snow to upstate New York. In the grid record the change since the 1991–2020 period is still small: summer afternoons about 0.1 °C warmer and January nights about 0.3 °C warmer.",
    "keyShifts": [
     {
-     "variable": "Lake ice",
-     "direction": "down"
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "Rain from the heaviest storms in the Northeast rose about 70% from 1958, and EPA expects downpours to keep increasing."
+    },
+    {
+     "variable": "Great Lakes water temperature",
+     "direction": "up",
+     "note": "EPA expects a further 1.7–3.9 °C of warming in 70 years, further lengthening the shipping season on the Great Lakes as ice cover shrinks."
+    },
+    {
+     "variable": "Lake-effect snow",
+     "direction": "mixed",
+     "note": "It has increased with longer ice-free seasons, but EPA says it is not certain the trend will last as winters warm."
+    },
+    {
+     "variable": "Snow cover",
+     "direction": "down",
+     "note": "EPA says warmer winters may bring more rain and less snow to upstate New York."
     }
    ],
-   "resilienceNote": "Structural climate resilience relatively high."
-  }
- },
- "history": {
-  "why": "Syracuse sits on the Ontario plain about 50 km south of the lake, in the path of northwest flow that needs no mountain to make snow. Open water supplies heat and moisture; the city is simply downstream. Onondaga Lake is too small to drive the snow machine, yet it adds local humidity and, in the industrial era, a chemical history. Compared with Tug Hill, there is little orographic lift, so totals are large for a major city but smaller than the plateau. Summer humidity and lake-moderated cold are the other half of the same water-body geometry.",
-  "immersive": "Lake-effect bands slide off Ontario and stall over Syracuse as if the city were a catcher’s mitt: wet snow on cinder streets, lake cloud on otherwise dry cold days, and a downtown that learned to move regardless. Onondaga Lake lies at the north edge, a sacred Haudenosaunee water that later became a chemical sump and is now a Superfund recovery. Summers are humid and milder than interior snowbelt towns farther from water. The Finger Lakes sit just south, a different lake story of deep troughs and vineyards. Living here means treating snow as a municipal utility and the lake as both origin story and cleanup site.",
-  "feel": "Syracuse feels like a city that has made a civic religion out of snow. Lake Ontario sits upwind, and every cold northwest wind that crosses its open water arrives loaded — so winter here is not a storm now and then but a season of steady, soft snow that the plough fleets attack day and night. The payoff comes in summer and autumn: humid green summers, long golden Septembers, and some of the best fall colour in the East.",
-  "seasons": {
-   "winter": "The snowiest big city in America — afternoons barely above freezing, nights near −8°C, and lake-effect bands off Ontario that can drop 30 cm in an afternoon on one side of town and nothing on the other. Grey skies are the norm and the sun a rare event. The city keeps moving anyway: sidewalks ploughed, schools rarely closed, and a long-running rivalry with Buffalo and Rochester over who got the most.",
-   "spring": "Late, raw and grudging — afternoons climbing from about 5°C in March to near 20°C by late May, with April snowstorms still possible and plenty of chilly rain in between. Then everything turns green almost at once: magnolias bloom on the campus hill, the lake breeze softens, and by Memorial Day the city's cafés are out on the sidewalks.",
-   "summer": "Warm, humid and green — afternoons near 28°C, nights around 16°C, and frequent thunderstorms rolling off the lake plain. Heat waves are short and the evenings are long. The State Fair fills the end of August, and the Finger Lakes, just to the southwest, offer wineries, waterfalls and cold, clear swimming.",
-   "autumn": "The best season — September afternoons near 23°C, nights crisp, and a blaze of maple and oak colour across the hills by mid-October. The lake stays warm long after the land cools, so the first lake-effect showers arrive with the November winds, and by Thanksgiving the plough trucks are back on the roads."
+   "resilienceNote": "Syracuse lies about 54 km south-southeast of Oswego on Lake Ontario’s shore, and Onondaga Creek has been partly controlled by the Onondaga Dam since 1950, so its exposure is mainly to snowstorms, creek floods and smoke rather than heat or shoreline surge. Whether warming brings more lake-effect snow or less in coming decades is not settled in the sources consulted."
   },
-  "travelerFit": "Visitors come for the Finger Lakes wineries and gorges to the south, the Erie Canal heritage, the New York State Fair in late summer and Syracuse University basketball under the roof of the JMA Wireless Dome.",
-  "residentFit": "It suits families and university people who want an affordable, four-season city and genuinely enjoy snow, because Syracuse gets more of it than almost any other large city in the United States.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Tug Hill Plateau (≈70 km N)",
-    "note": "Where the Ontario snow bands slam into rising ground, the snowiest hamlets on the plateau can get roughly twice Syracuse's snow."
+    "id": "snow-from-an-open-lake",
+    "title": "Snow from an open lake",
+    "paragraphs": [
+     "Lake-effect snow begins when cold air, often from Canada, moves over Great Lakes water that is still unfrozen and relatively warm. Heat and moisture pass into the lowest layer of air, which rises, clouds over and organizes into narrow bands that can drop 5–8 cm of snow an hour, while a few kilometres to either side the sun may be shining. Wind direction decides who is buried, and a run of at least 100 km over open water is typically needed.",
+     "On northwest winds Lake Ontario gives that run, and the bands come ashore on the lake’s southeast side and carry inland. In the storm of 17–19 January 2016, NWS Buffalo described cold air near −20 °C aloft over the open lake and northwest flow carrying snow over the southern and southeastern shorelines; the Syracuse airport measured about 40 cm and Redfield, on Tug Hill, about 48 cm. Syracuse also takes heavy snow from Atlantic nor’easters, so not every big total here is lake snow.",
+     "The result, in the airport’s 1991–2020 normals, is about 325 cm of snow a year, the highest average of any US metropolitan area, though it usually falls a few centimetres at a time over several days. The record season, 1992–93, brought about 488 cm, and January 2004 alone about 198 cm. Five upstate cities, Albany, Binghamton, Buffalo, Rochester and Syracuse, compete for a Golden Snowball for the season’s highest total, and Syracuse has won it more often than any rival."
+    ]
    },
    {
-    "label": "Ithaca & the Finger Lakes (≈80 km SW)",
-    "note": "Sheltered from the main lake-effect bands, Ithaca gets about half Syracuse's snow, with slightly warmer summers in the deep lake valleys."
+    "id": "a-lake-poisoned-and-dredged",
+    "title": "A lake poisoned and dredged",
+    "paragraphs": [
+     "Onondaga Lake, about 7 km long, borders the city on the northwest. By Haudenosaunee history the Peacemaker united five warring nations on its shores under the Great Law of Peace. Industry made it something else. Ice harvesting was banned for pollution as early as 1901 and swimming in 1940; from 1950 Allied Chemical and Dye made chlorine in mercury cells beside the lake, and fishing was banned in 1970 because of mercury in the fish. The main industrial polluter closed in 1986.",
+     "The lake was made a federal Superfund site in 1994. Honeywell, the successor to Allied-Signal, began dredging sediment laced with mercury, PCBs and other chemicals in 2012 under oversight by the state, EPA and the state health department, piping it about 6 km to a lined containment area on old Allied waste beds in Camillus. Federal summaries give 2014 for the end of dredging, 2016 for capping the contaminated lake bed, and 2017 for replanting the shoreline.",
+     "The lake still has an unusual water budget: about a fifth of its yearly inflow is treated wastewater from the county’s Metro plant, a larger share than any other lake in the United States receives. Its water is not fit to drink after decades of industrial dumping; the city draws its supply instead from Skaneateles Lake to the southwest, delivered without filtration, and keeps a backup line from Lake Ontario for droughts."
+    ]
+   },
+   {
+    "id": "creeks-clays-and-brine",
+    "title": "Creeks, clays and brine below the hills",
+    "paragraphs": [
+     "Onondaga Creek runs north through downtown in a channelized bed that speeds its flow, especially in spring, and the city reports that most of its streams, and the lake itself, have flooded in recent years. The city is creating flood-storage areas to cut the creek’s high flows, with the aim of removing residents and buildings from the floodplain, especially on the south side, and the 2016 federal maps left about 1,600 homeowners needing flood insurance.",
+     "South of the city the Tully Valley holds soft clays laid down in a glacial lake. Around midday on 27 April 1993 a landslide at the foot of Bare Mountain in LaFayette, about 19 km south of Syracuse by the USGS’s figure, moved east across about 20 ha, buried Tully Farms Road under debris up to about 4.6 m high, destroyed three homes and forced four more to be evacuated. It was the largest slide in the state in more than 75 years, and no one was seriously hurt.",
+     "The same valleys explain the Salt City. Brine moves north from salt beds near Tully, about 28 km south, and emerges in springs along Onondaga Lake’s shore; from 1883 the Solvay Process Company drilled test holes south of the city and found salt beds about 370 m below the surface at the south end of the Tully Valley. Other firms along the Onondaga Creek valley pumped cooling water from wells and dumped it into streams, raising the salinity of the water that drains to the lake."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Syracuse has no mountain to wring snow from the sky; it has a long reach of open water upwind. When cold northwest winds cross Lake Ontario before it freezes, the lake warms and moistens the lowest air, which rises into narrow snow bands that come ashore on the southeast side and run inland toward the city. Atlantic nor’easters add their share. The ground here is low and fairly flat, and in the editor’s reading that is why the bands drop less than on the Tug Hill cuesta to the north-northeast, yet enough to give Syracuse the highest average snowfall of any large US metro area, mostly in small daily doses.",
   "history": [
-   "In October 1869 two well diggers on a farm in Cardiff, a few kilometres south of Syracuse, struck something hard about a metre down. It was a man — a giant over 3 m tall, apparently turned to stone. Within days thousands of people were paying fifty cents a head to see the Cardiff Giant, and preachers proclaimed it proof that giants had walked the earth in biblical times. It was a hoax: a cigar maker named George Hull had it carved from a block of gypsum in Chicago and buried on his cousin's farm, apparently to mock a Methodist preacher who had insisted to him that the Bible's giants were literally true. When P.T. Barnum could not buy the giant, he made a copy and exhibited it as the real thing, and the two fakes ended up drawing crowds in the same city at the same time.",
-   "The land around Syracuse is the heart of the Haudenosaunee world. By Onondaga tradition, on the shore of Onondaga Lake the Peacemaker and Hiawatha united five warring nations into the Haudenosaunee Confederacy, and the Onondaga have kept the Confederacy's council fire ever since. They showed the French Jesuits the lake's salt springs in 1654, and those brine springs built the city. The state seized the springs after the Revolution, and by the mid-1800s Syracuse — incorporated in 1825 beside the new Erie Canal — was producing much of the nation's salt. It was also a stronghold of abolition. In October 1851 a crowd broke into the city police office and freed William Henry, known as Jerry, a man arrested as a fugitive slave, and smuggled him to Canada; the Jerry Rescue became one of the most famous acts of defiance against the Fugitive Slave Act.",
-   "Salt gave way to soda ash, typewriters, cars, air conditioners and electronics. The Solvay Process Company opened beside the lake in 1884, Carrier moved its air-conditioning business to the city in the 1930s, and Syracuse University, founded in 1870, grew into a major research school. In 1954 Danny Biasone, the owner of the Syracuse Nationals basketball team, invented the 24-second shot clock to keep teams from stalling, and arguably saved professional basketball. Heavy industry left the lake so poisoned with mercury and chemical waste that it was placed on the Superfund list in 1994. The cleanup has brought it slowly back to life."
+   "For centuries before Europeans arrived this was the homeland of the Onondaga, the People of the Hills, one of the five nations of the Haudenosaunee. By their history the Peacemaker united the warring nations on the shore of Onondaga Lake, and the Onondaga village served as the traditional capital of the Confederacy’s Grand Council. In 1654 the Onondaga showed French visitors the lake’s salt springs, and from 1656 to 1658 French Jesuits under Simon Le Moyne kept a mission, Sainte Marie de Gannentaha, on the northeast shore at their invitation.",
+   "After the Revolution, in which an American attack in April 1779 and the Sullivan Expedition devastated the Onondaga, the 1788 Treaty of Fort Stanwix, made with negotiators the nations had not authorized, passed land around the lake to salt makers, and the state set the shore aside as the Onondaga Salt Springs Reservation. A duty on every bushel of salt helped pay for the Erie Canal, which reached the settlement in the 1820s and ran through what is now Clinton Square. The village took the name Syracuse in 1820, incorporated in 1825 and became a city in 1847.",
+   "Salt declined after the Civil War, and soda ash, steel, cars, typewriters and furniture took its place; the Solvay Process Company opened its plant on the lake in 1884, and Carrier made Syracuse its headquarters. Irish, Polish and Ukrainian families settled on the west side, Jewish families on the east, German and Italian on the north and African Americans on the south. Syracuse University was chartered in 1870 as a coeducational school. Manufacturing faltered from the 1970s, and today the largest employers are the hospitals and universities, with Micron planning a chip complex in suburban Clay."
   ],
-  "deepTitle": "Salt and snow",
+  "deepTitle": "Giants and rescues",
   "deep": [
-   "In 1656 French Jesuits and soldiers built a mission called Sainte-Marie among the Iroquois on the shore of Onondaga Lake. Two years later, hearing rumours of a plot against them, they decided to leave without being stopped. They secretly built boats, then threw a huge feast at which, by custom, guests were expected to eat everything served. When their Onondaga hosts fell asleep stuffed, the French slipped away down the river at night. The mission site on the lakeshore is now the Skä•noñh Great Law of Peace Center, which tells the story from the Onondaga side.",
-   "Salt boiling made the shore of Onondaga Lake an industrial landscape of kettles, vats and solar evaporation sheds. The state leased the springs to manufacturers and collected a tax on every bushel, and that revenue helped pay for the Erie Canal, which in turn carried Syracuse salt across the country to pack pork and preserve fish. Production peaked during the Civil War, when Union armies needed salt and Southern supplies were cut off, and the city still calls itself the Salt City.",
-   "The Cardiff Giant now lies in a pit at the Farmers' Museum in Cooperstown, while Barnum's copy has toured fairs and museums for more than a century. The hoax gave American English one of its most famous lines: the remark that there is a sucker born every minute, often credited to Barnum, was probably first said by David Hannum, one of the bankers who owned the original giant, about the crowds lining up to see Barnum's fake.",
-   "The Onondaga Nation remains a sovereign nation on its territory just south of the city, with its own government and the council fire of the Confederacy. In 2005 it filed a land rights action asking the courts to recognise that its lands had been illegally taken and to order the cleanup of Onondaga Lake; the courts dismissed it, but the nation continues to press its case, and it has become a strong voice in the effort to restore the lake it considers sacred."
+   "On 1 October 1851, during a Liberty Party convention in the city, William Henry, a cooper known as Jerry who had escaped slavery in Missouri and settled in Syracuse, was arrested as a fugitive. That evening a crowd armed from a hardware shop stormed the police office, the gas lights went out, and Jerry was carried off to a carriage. He hid for four days in the house of Caleb Davis, a Democrat known for opposing abolitionists, before being taken on to Canada. A monument to the Jerry Rescue stands in Clinton Square.",
+   "In October 1869 men digging a well on William Newell’s farm in Cardiff, south of the city, struck a stone man about 3 m long. It was a hoax by Newell’s cousin, the tobacconist George Hull, who had a block of gypsum quarried in Fort Dodge, Iowa, carved in Chicago and buried the year before, after losing an argument with a Methodist preacher about biblical giants. A syndicate led by David Hannum bought a share and moved the giant to Syracuse for exhibition; when they refused to sell, P. T. Barnum had a copy made and showed it in New York as the real one.",
+   "Hannum is the man the newspapers quoted as saying there was a sucker born every minute, about the crowds paying to see Barnum’s fake; the line is often pinned on Barnum himself. Hull confessed in December 1869, and in February 1870 a court heard both giants revealed as fakes. The original now lies in a museum in Cooperstown. In 1954 the city produced a more lasting invention: Syracuse Nationals owner Danny Biasone and general manager Leo Ferris tried out a 24-second shot clock, which the NBA adopted that year.",
+   "The Onondaga Nation still governs itself on its territory about 12 km south of the city, under a treaty of 1794 in which the United States acknowledged its homeland. In 2005 it filed a land rights action over thousands of square kilometres of ancestral land centred on Syracuse; a federal court dismissed it in 2010, citing disruption to other residents, the appeals court agreed in 2012 and the Supreme Court declined the case in 2013. The Nation then petitioned the Inter-American Commission on Human Rights, which in May 2023 declared two of its claims admissible."
   ]
  },
  "hero": {
   "file": "Syracuse NY (cropped).jpg",
-  "alt": "Downtown Syracuse, New York, from the air with Onondaga Lake beyond"
+  "alt": "Downtown Syracuse, New York, seen from a helicopter, with Onondaga Lake in the background"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryShort",
+    "claim": "Most annual average snow of any US metro area",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse,_New_York",
+    "quote": "Syracuse receives the most annual average snow of any metropolitan area in the United States.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Airport 1991–2020 snowfall normal about 325 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00014771&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,DJF-SNOW-NORMAL,ANN-SNWD-AVGNDS-GE001WI,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "SYRACUSE HANCOCK INTL AP ... ANN-SNOW-NORMAL 127.8 (inches)",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "December–February snowfall normal about 241 cm; snow depth ≥1 in on about 80 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00014771&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,DJF-SNOW-NORMAL,ANN-SNWD-AVGNDS-GE001WI,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "DJF-SNOW-NORMAL 94.9; ANN-SNWD-AVGNDS-GE001WI 79.9",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring/autumn",
+    "claim": "March about 50 cm, April a few cm, November about 25 cm of snow at the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00014771&format=csv&dataTypes=MLY-SNOW-NORMAL,MLY-TMAX-NORMAL,MLY-TMIN-NORMAL",
+    "quote": "MLY-SNOW-NORMAL 03: 19.8; 04: 3.0; 11: 9.8",
+    "via": "page"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Airport normals: annual high 57.6 °F, low 39.4 °F, precipitation 39.88 in",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00014771&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,DJF-SNOW-NORMAL,ANN-SNWD-AVGNDS-GE001WI,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "ANN-PRCP-NORMAL 39.88, ANN-TMAX-NORMAL 57.6, ANN-TMIN-NORMAL 39.4",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Ithaca Cornell snowfall normal about 160 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00304174&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL&includeStationName=true",
+    "quote": "ITHACA CORNELL UNIV, NY US ... ANN-SNOW-NORMAL 62.9",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 2 °C, nights near −7 °C; January 0 °C / −8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 1.7, meanLowC -6.9; January highC 0.1, lowC -8.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 27 °C, nights near 15 °C; July about 28 °C; JJA about 310 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 26.9, meanLowC 15, precipMm 310.3; July highC 28",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March 6 °C to May 21 °C by day; nights −4 °C to 8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC March 6.5, May 21; lowC March -3.9, May 8.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September 23 °C to November 9 °C; October wettest month about 108 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC September 23.4, November 9.3; precipMm October 108.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,085 mm of precipitation a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet annual figure: annual precipMm 1085.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Snow on the ground on about 109 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet annual figure: snowpackDays 108.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Under one day above 35 °C; about seven nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 0.4, nightsAbove20C 6.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −23 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet annual figure: coldestNightOfAnAverageYearC -22.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 174 frost-free days and 1,500 growing degree-days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 174, growingDegreeDaysBase10C 1501",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Monthly precipitation about 70–110 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm from 69.7 (February) to 108.5 (October)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfa: hot-summer humid continental; grid July mean 22.1 °C, January mean −4.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse,_New_York",
+    "quote": "Syracuse has a hot-summer humid continental climate (Dfa), as mean July temperatures are just above the 71.6 °F (22.0 °C) threshold",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Grid change since 1991–2020 small: summer highs +0.1 °C, January lows +0.3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.1, janLowDeltaC 0.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Northeast corner of the Finger Lakes; flat to the north, hilly to the south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse,_New_York",
+    "quote": "The city developed at the northeast corner of the Finger Lakes region. ... Land to the north of Syracuse is generally flat, while land to the south is hilly.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Onondaga Lake immediately northwest of and adjacent to Syracuse; about 7 km long",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Onondaga_Lake",
+    "quote": "Onondaga Lake is located in Central New York, immediately northwest of and adjacent to Syracuse, New York.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "27% tree cover; sugar maple 14.2% of trees",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse,_New_York",
+    "quote": "About 27% of Syracuse's land area is covered by 890,000 trees ... The sugar maple accounts for 14.2% of Syracuse's trees",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Snow falls in small, almost daily doses; lake effect plus nor'easters",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse,_New_York",
+    "quote": "Snow most often falls in small (about 1–3 inches or 2.5–7.6 centimetres), almost daily doses, over a period of several days.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Cold air from Canada over unfrozen, relatively warm lakes; bands of 5–8 cm an hour",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/safety/winter-lake-effect-snow",
+    "quote": "cold air passes over the unfrozen and relatively warm waters ... narrow band that produces 2 to 3 inches of snow per hour or more.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Fetch of at least 100 km typically required",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake-effect_snow",
+    "quote": "typically, a fetch of at least 100 km (60 mi) is required to produce lake-effect precipitation.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "January 2016: NW flow, −20 °C aloft; Syracuse 15.7 in, Redfield 19.0 in",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/buf/lake1516_stormf.html",
+    "quote": "northwest flow over Lake Ontario continued ... carrying the snows over the southern and southeastern shorelines.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Record season 1992–93 about 488 cm; January 2004 about 198 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse,_New_York",
+    "quote": "192.1 in (4.88 m) during the winter of 1992–93, while the snowiest calendar month was January 2004, with 78.1 in (1.98 m)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Five cities compete for the Golden Snowball; Syracuse has most wins",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Golden_Snowball_Award",
+    "quote": "Most wins Syracuse, New York (14) ... The cities that compete for the award are: Albany Binghamton Buffalo Rochester Syracuse",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Tug Hill cuesta rises from about 110 m to over 610 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tug_Hill",
+    "quote": "a cuesta ... rising from about 350 feet (110 m) on the west to over 2,000 feet (610 m) in the east.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Snowiest parts of Tug Hill near Redfield average over 760 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake-effect_snow",
+    "quote": "near the junction of the towns of Montague, Osceola, Redfield, and Worth, average over 300 inches (760 cm) of snow annually.",
+    "via": "page"
+   },
+   {
+    "field": "place.hardinessZone",
+    "claim": "2023 USDA map: Syracuse 6a, 5b east and south",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NY300_HS.png",
+    "quote": "Map shows the Syracuse dot in 6a (−23.3 to −20.6 °C) with 5b shading to its east and south.",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Honeoye: very deep, well drained, loamy till; type location Marcellus; state soil; among most productive upland soils",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/Honeoye.html",
+    "quote": "very deep, well drained soils formed in loamy till ... TYPE LOCATION: Onondaga County, New York; town of Marcellus",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Most farmland west of LaFayette historically apple orchards; four orchards today",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/LaFayette,_New_York",
+    "quote": "most of the agricultural land west of the town has historically held apple orchards. There are a total of four apple orchards in LaFayette today.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Wait at least a week or two after last frost before setting out tomatoes",
+    "verdict": "supported",
+    "sourceUrl": "https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/tomato-growing-guide",
+    "quote": "Wait at least a week or two after the last frost. Nighttime temperatures should be consistently above 45 F.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Most streams and Onondaga Lake have flooded; Meadowbrook repetitive-loss area near Scottholm; Onondaga Dam 1950; flood-storage areas",
+    "verdict": "supported",
+    "sourceUrl": "https://www.syr.gov/Departments/Engineering/Floodplains",
+    "quote": "most streams within Syracuse, including Onondaga Lake have flooded in recent years with associated property damage",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "2016 maps required about 1,600 homeowners to carry flood insurance",
+    "verdict": "supported",
+    "sourceUrl": "https://www.wrvo.org/politics-and-government/2016-09-21/flood-control-options-could-reduce-the-number-of-syracuse-homes-on-federal-flood-maps",
+    "quote": "New federal floodplain maps will go into effect for Syracuse on November 4, and 1,600 affected homeowners will be required to have flood insurance.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Heaviest-storm precipitation in Northeast up 70% since 1958; wetter winter and spring, drier summer and fall soils",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ny.pdf",
+    "quote": "precipitation from extremely heavy storms has increased 70 percent since 1958",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "NY warmed 1–3 °F; Great Lakes 3–7 °F warmer in 70 years; lake-effect snow increased, trend uncertain; more rain and less snow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ny.pdf",
+    "quote": "the amount of lake effect snow has increased with the longer ice-free season on the Great Lakes. Although scientists are not certain whether this trend will continue",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Skaneateles Lake, unfiltered; Lake Ontario backup line for droughts",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse,_New_York",
+    "quote": "Incoming water is left unfiltered ... For periods of drought, there is also a backup line which uses water from Lake Ontario.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Record high 39 °C in 1936; July 2020 hottest month",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse,_New_York",
+    "quote": "The record high of 102 °F (39 °C) was recorded on July 9, 1936 ... July 2020 became the hottest month on record",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record low −32 °C three times since 1942, last 18 February 1979",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse,_New_York",
+    "quote": "the record low of −26 °F (−32 °C) has occurred three times since 1942, the last being February 18, 1979.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "AQI 391 hazardous at noon 7 June 2023; city advisory",
+    "verdict": "supported",
+    "sourceUrl": "https://www.syr.gov/News/City-News/City-2023/2023-06-06-Mayors-Office-News-12PM",
+    "quote": "AQI of 391 as of 12:00 p.m. on June 7, citing AirNow, and labels that level hazardous",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "1993 blizzard 109 cm in 48 hours; 1998 derecho destroyed about 30,000 trees",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse,_New_York",
+    "quote": "Some 42.9 in (109 cm) fell on the city within 48 hours ... a derecho that destroyed approximately 30,000 trees.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "27 April 1993 Tully Valley slide about 12 miles south; three homes destroyed; 50 acres; debris up to 15 ft",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/landslide-hazards-glacial-lake-clays-tully-valley-new-york",
+    "quote": "a large landslide occurred along the foot of Bare Mountain in LaFayette ... about 12 miles south of Syracuse ... destroyed three homes",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "148,620 (2020); most populous city in Central New York; first gain since 1930",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse,_New_York",
+    "quote": "representing the first population increase in a decennial census since 1930",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Solvay 6,645 (2020); renamed after 1884 Solvay plant; Erie Canal passes through",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Solvay,_New_York",
+    "quote": "The village was renamed “Solvay” after 1884, when the Solvay Process Company built a Solvay process plant to produce soda ash.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Liverpool 2,242 (2020) on Onondaga Lake; salt works; Onondaga Lake Park offices",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Liverpool,_New_York",
+    "quote": "As of the 2020 census, the population was 2,242. ... The village is on Onondaga Lake",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Onondaga Nation: own council government; refuses the census; 1794 treaty; land claim history",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Onondaga_Nation",
+    "quote": "The Onondaga Nation does not consider itself part of the United States and refuses to participate in the United States Census.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "IACHR declared two Onondaga claims admissible in 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.onondaganation.org/news/2023/the-inter-american-commission-on-human-rights-rules-onondaga-land-rights-case-can-continue/",
+    "quote": "Report No. 51/23 ... found the petition admissible; Articles II and XVIII admissible",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Erie Canal Museum in the 1850 Weighlock Building, only surviving Erie Canal weighlock",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Erie_Canal_Museum",
+    "quote": "Today it is the only surviving weighlock from the Erie Canal.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Green Lakes: east of Syracuse, two meromictic lakes, largest old growth in Central New York, beach",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Green_Lakes_State_Park",
+    "quote": "preserves the largest stand of old growth forest in Central New York",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "OHA took over the county facility in 2013; reopened November 2015 as Skä•noñh Center",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sainte_Marie_among_the_Iroquois",
+    "quote": "The site reopened in November of 2015, having been renamed the Skä•noñh Center – Great Law of Peace Center",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Onondaga Lake Park: eastern shore, seven miles of shoreline, Willow Bay and Cold Springs",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Onondaga_Lake",
+    "quote": "It hugs the eastern shore of the lake ... The park offers seven miles of shoreline",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Clinton Square: ice rink since 1990s; Jerry Rescue monument; Erie Canal through it",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clinton_Square",
+    "quote": "Since the 1990s, the square has held an ice skating rink in the winter.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "13-day fair at Empire Expo Center in Geddes; first state fair 1841",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_New_York_State_Fair",
+    "quote": "The first fair took place in Syracuse in 1841 ... It was the first state fair in the United States.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Everson: American art; I. M. Pei building opened 1968; Ceramic National from 1932",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Everson_Museum_of_Art",
+    "quote": "in 1968 the new Everson Museum of Art opened. The new building was designed by architect I. M. Pei",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "I-81/I-90; Amtrak routes; airport in Salina; Community Grid 2023; Micron 9,000 jobs; 35.1% poverty",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse,_New_York",
+    "quote": "Syracuse (station stop code SYR) is served by Amtrak's Empire Service, Lake Shore Limited, and Maple Leaf lines.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Ice harvest 1901, swimming 1940, fishing 1970; polluter closed 1986; 20% of inflow from Metro",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Onondaga_Lake",
+    "quote": "Unsafe levels of pollution led to the banning of ice harvesting as early as 1901. In 1940, swimming was banned, and in 1970 fishing was banned",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Dredging began 2012 under DEC/EPA/DOH oversight; piped four miles to lined area on Allied waste bed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/9e9e9b6d40a0bdb185257a770066f378.html",
+    "quote": "Dredged lake sediment is transported four miles by a double-walled pipeline to a lined consolidation area located on the former Allied Chemical waste bed",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "NPL 1994; capping completed 2016; habitat 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://semspub.epa.gov/work/HQ/100002042.pdf",
+    "quote": "EPA added the site to the National Priorities List (NPL) in 1994 ... Capping contaminated sediments (completed in 2016)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Solvay found halite at 371 m in southern Tully Valley; cooling-water wells raised salinity",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Onondaga_Lake",
+    "quote": "Solvay found halite deposits at a depth of 1,216 feet (371 m) below land surface in the southern end of Tully Valley.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Onondaga People of the Hills; Peacemaker at Onondaga Lake; 1654 salt springs; 1656–58 mission at Onondaga invitation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sainte_Marie_among_the_Iroquois",
+    "quote": "The Jesuits built the mission at the invitation of the Onondaga nation ... in use only from 1656 to 1658.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1788 Treaty of Fort Stanwix with unauthorized negotiators transferred lake lands to salt producers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Onondaga_Lake",
+    "quote": "it made the Treaty of Fort Stanwix in 1788 with supposed Haudenosaunee negotiators who were unauthorized by the Nations.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Salt duty per bushel helped fund the Erie Canal",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cnyhistory.org/?p=61398",
+    "quote": "In 1816, for the increase of the canal fund a duty of twelve and a half cents per bushel was laid upon Onondaga salt.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "SU chartered 1870, coeducational; Franklin, Smith Corona, Stickley; Carrier HQ",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Syracuse,_New_York",
+    "quote": "On March 24, 1870, Syracuse University was founded. ... The university was founded as coeducational.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Jerry Rescue 1 October 1851; hardware shop; gas lights; Caleb Davis four days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jerry_Rescue",
+    "quote": "a small crowd of people, armed with weapons from Wheaton's hardware shop, stormed the police office.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Cardiff Giant found October 1869; Hull; Fort Dodge gypsum; Chicago; Hannum syndicate; Barnum copy",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cardiff_Giant",
+    "quote": "Hull sold his part-interest ... to a syndicate of five men headed by David Hannum. They moved it to Syracuse, New York, for exhibition.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Hannum quoted on suckers; confession 10 December 1869; court 2 February 1870; Cooperstown",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cardiff_Giant",
+    "quote": "David Hannum was quoted as saying, “There's a sucker born every minute” in reference to spectators paying to see Barnum's giant.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Biasone and Ferris tried 24-second clock in Syracuse 1954; NBA adopted 1954",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shot_clock",
+    "quote": "In 1954 in Syracuse, New York, Syracuse Nationals ... owner Danny Biasone and general manager Leo Ferris experimented with a 24-second shot clock",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Tully about 28 km south (straight line from coordinates)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tully,_New_York",
+    "quote": "Tully coordinates 42.79750°N 76.10639°W; computed 28.1 km at bearing 174° from 43.0481, −76.1474",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "CC BY 2.0; downtown Syracuse from helicopter, Onondaga Lake in background",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Syracuse_NY_(cropped).jpg",
+    "quote": "English: Downtown Syracuse, New York from helicopter. Onondaga Lake in background.",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "Unlike the Tug Hill cuesta to the north-northeast, Syracuse has little high ground to squeeze extra snow out of the bands, so its totals are large for a city but far below the plateau’s.",
+    "now": "Unlike the Tug Hill cuesta to the north-northeast, Syracuse has little high ground under the bands; the editor reads that as one reason its totals, large for a city, stay far below the cuesta’s, though no local study measuring it was found.",
+    "why": "The terrain explanation is an inference; no source measures it, so it is now stated as the editor’s reading."
+   },
+   {
+    "field": "history.why",
+    "was": "Because the ground here is low and fairly flat, the bands drop less than on the Tug Hill cuesta to the north-northeast, yet enough",
+    "now": "The ground here is low and fairly flat, and in the editor’s reading that is why the bands drop less than on the Tug Hill cuesta to the north-northeast, yet enough",
+    "why": "Terrain-to-snowfall mechanism is inferred, not measured; marked as inference."
+   },
+   {
+    "field": "place.soil.drainage",
+    "was": "moderate",
+    "now": "good",
+    "why": "The NRCS official series description calls Honeoye soils well drained."
+   },
+   {
+    "field": "place.growability.growsWell[0]",
+    "was": "Apples, the orchard crop of LaFayette just south of the city",
+    "now": "Apples, the orchard crop of the town of LaFayette, south of the city",
+    "why": "LaFayette hamlet lies about 15 km south-southeast by coordinates; “just south” overstated its closeness."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "was": "Very early planting: Cornell Master Gardeners advise waiting one or two weeks after the last frost, longer for tomatoes",
+    "now": "Very early planting: Cornell’s tomato growing guide advises waiting at least a week or two after the last frost before setting tomatoes out",
+    "why": "The Cornell guidance found is for tomatoes (a week or two after last frost); “longer for tomatoes” was not supported."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Most of the farmland in the western part of LaFayette, south of the city, has historically been in apple orchards",
+    "now": "Most of the farmland west of LaFayette, a town south of the city, has historically been in apple orchards",
+    "why": "Wikipedia says the agricultural land west of the town, not in its western part."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Cornell Master Gardeners advise transplanting one or two weeks after the last frost, and later still for tomatoes.",
+    "now": "Cornell’s tomato growing guide advises waiting at least a week or two after the last frost before transplanting tomatoes.",
+    "why": "The source found is Cornell’s tomato guide; “later still for tomatoes” was unsupported."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "The city reports that Onondaga Creek, Harbor Brook, Ley Creek, Meadowbrook and Onondaga Lake have all reached flood levels in recent years",
+    "now": "The city reports that most of its streams, and Onondaga Lake, have flooded in recent years with property damage, and it publishes flood maps for Onondaga Creek, Harbor Brook, Ley Creek and Meadowbrook",
+    "why": "The city page says most streams and the lake have flooded; the list of five all reaching flood levels was not stated."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "Inland: the nearest Lake Ontario shore, at Oswego, is about 54 km north-northwest",
+    "now": "Inland: Oswego, on the Lake Ontario shore, is about 54 km north-northwest",
+    "why": "Whether Oswego is the nearest shore point was not checked; the stated distance is to Oswego."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "and new 2016 federal flood maps required about 1,600 homeowners to carry flood insurance.",
+    "now": "and new federal flood maps that took effect in November 2016 required about 1,600 homeowners to carry flood insurance (generally those with a mortgage).",
+    "why": "WRVO gives the November 2016 effective date; the city notes the requirement applies to mortgaged homes."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "at the head of Cayuga Lake and largely beyond the main Lake Ontario bands:",
+    "now": "at the head of Cayuga Lake and farther from Lake Ontario:",
+    "why": "No source says Ithaca lies beyond the main bands; replaced with the plain geographic fact."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "the Nation disputes US census counts of its people, so no population is given here.",
+    "now": "the Nation does not consider itself part of the United States and declines to take part in the US census, so no population is given here.",
+    "why": "Wikipedia says the Nation refuses to participate in the census, not that it disputes counts."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "On the northeast shore of Onondaga Lake at the site of the 1656–58 Jesuit mission; the county-owned site was taken over by the Onondaga Historical Association in 2013 and reopened in 2015 as a Haudenosaunee heritage centre.",
+    "now": "On the eastern shore of Onondaga Lake, in the county museum built to recreate the 1656–58 Jesuit mission of Sainte Marie; the Onondaga Historical Association took over its management in 2013 and reopened it in November 2015 as a Haudenosaunee heritage centre.",
+    "why": "Sources place the county facility on the eastern shore and describe it as a modern recreation; they do not say it is on the mission’s exact site."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "Upstate cities with more than 100,000 people compete for a Golden Snowball for the season’s highest total, and Syracuse has won it more often than any rival.",
+    "now": "Five upstate cities, Albany, Binghamton, Buffalo, Rochester and Syracuse, compete for a Golden Snowball for the season’s highest total, and Syracuse has won it more often than any rival.",
+    "why": "Binghamton competes and has fewer than 100,000 people; Wikipedia names the five competing cities."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "piping it about 6.4 km to a lined containment area",
+    "now": "piping it about 6 km to a lined containment area",
+    "why": "EPA gives “four miles”; 6.4 km implied more precision than the source."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "Its water is still not fit to drink after decades of industrial dumping, so the city draws its supply from Skaneateles Lake to the southwest, delivered without filtration, and keeps a backup line from Lake Ontario.",
+    "now": "Its water is not fit to drink after decades of industrial dumping; the city draws its supply instead from Skaneateles Lake to the southwest, delivered without filtration, and keeps a backup line from Lake Ontario for droughts.",
+    "why": "Source does not tie the choice of Skaneateles to the lake’s pollution; removed the causal “so”."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "and the city reports that it, Harbor Brook, Ley Creek, Meadowbrook and the lake itself have all reached flood levels in recent years. The city is creating flood-storage areas on the creek to move residents and buildings out of the south-side floodplain,",
+    "now": "and the city reports that most of its streams, and the lake itself, have flooded in recent years. The city is creating flood-storage areas to cut the creek’s high flows, with the aim of removing residents and buildings from the floodplain, especially on the south side,",
+    "why": "Matched to the city’s wording: most streams flooded; storage areas reduce high flows."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "Brine moves north from salt beds near Tully, about 24 km south by Wikipedia’s figure,",
+    "now": "Brine moves north from salt beds near Tully, about 28 km south,",
+    "why": "Straight-line distance between Syracuse and Tully coordinates is 28 km (bearing 174°, south); 24 km was Wikipedia’s rounded figure."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "found salt beds more than 370 m below the surface",
+    "now": "found salt beds about 370 m below the surface",
+    "why": "Wikipedia gives 1,216 ft (371 m), not “more than”."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "EPA expects the Great Lakes to warm by a further 1.7–3.9 °C within 70 years and warmer winters to bring more rain and less snow to upstate New York over time.",
+    "now": "EPA expects the Great Lakes to warm by a further 1.7–3.9 °C within 70 years and says warmer winters may bring more rain and less snow to upstate New York.",
+    "why": "EPA says “may bring”, not “expects”."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "lengthening the ice-free season on Lake Ontario.",
+    "now": "further lengthening the shipping season on the Great Lakes as ice cover shrinks.",
+    "why": "EPA speaks of the Great Lakes shipping season, not Lake Ontario specifically."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "EPA expects warmer winters to bring more rain and less snow to upstate New York.",
+    "now": "EPA says warmer winters may bring more rain and less snow to upstate New York.",
+    "why": "EPA says “may”."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "Syracuse lies about 54 km from Lake Ontario’s shore,",
+    "now": "Syracuse lies about 54 km south-southeast of Oswego on Lake Ontario’s shore,",
+    "why": "Distance is to Oswego, not to the nearest shore point."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "After the Revolution, in which the Sullivan Expedition of 1779 devastated Onondaga towns,",
+    "now": "After the Revolution, in which an American attack in April 1779 and the Sullivan Expedition devastated the Onondaga,",
+    "why": "Wikipedia credits the April 1779 attack on the main village and the Sullivan Expedition; “towns” was not stated."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Irish, German, Italian, Polish, Ukrainian, Jewish and African American neighbourhoods grew around the factories.",
+    "now": "Irish, Polish and Ukrainian families settled on the west side, Jewish families on the east, German and Italian on the north and African Americans on the south.",
+    "why": "Wikipedia describes where groups settled; it does not say the neighbourhoods grew around the factories."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "In 2005 it filed a land rights action over about 10,000 km² of upstate New York; a federal court rejected it in 2010, citing disruption to other residents, and the Nation took its case to the Inter-American Commission on Human Rights, which in 2023 allowed two of its claims to go forward.",
+    "now": "In 2005 it filed a land rights action over thousands of square kilometres of ancestral land centred on Syracuse; a federal court dismissed it in 2010, citing disruption to other residents, the appeals court agreed in 2012 and the Supreme Court declined the case in 2013. The Nation then petitioned the Inter-American Commission on Human Rights, which in May 2023 declared two of its claims admissible.",
+    "why": "Wikipedia gives two different areas (about 7,800 and 10,000 km²); appeals history added; the IACHR finding is dated May 2023 by the Nation’s own report."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Cornell Master Gardeners advise transplanting one or two weeks after last frost, later still for tomatoes",
+    "why": "No Cornell page found giving a general one-to-two-week rule plus a later date for tomatoes; replaced with the tomato guide’s advice."
+   }
+  ]
  }
 }
