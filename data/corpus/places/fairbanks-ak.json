@@ -11,7 +11,7 @@
   "lat": 64.8378,
   "lon": -147.7164,
   "elevationM": 135,
-  "reliefContext": "Interior Alaska basin between the Alaska Range (south) and Yukon-Tanana Uplands (north); Tanana River floodplain.",
+  "reliefContext": "Floor of the central Tanana Valley, on the Chena River near its confluence with the Tanana; a chain of hills rises to the north, and the marshy Tanana Flats stretch south toward the Alaska Range.",
   "biome": "Boreal forest / taiga",
   "koppen": "Dfc",
   "archetypes": [
@@ -22,12 +22,11 @@
   "drivers": [
    "continentality",
    "inversion",
-   "cold-air-drainage",
-   "polar-jet-exposure"
+   "cold-air-drainage"
   ],
-  "summaryShort": "One of the most extreme annual temperature swings on the continent — summer highs near 23°C, winter lows near −27°C, with ice fog when inversions lock in.",
-  "summaryImmersive": "Fairbanks sits 200 km south of the Arctic Circle in the trapped bowl of the Tanana Valley, and the Tanana Valley does things to air. In summer, nearly 22 hours of daylight drive highs into the low 20s °C; gardens explode, cabbages reach absurd sizes, and midnight softball is a civic fixture. In winter, the valley fills with air that has radiated heat to space for months — persistent inversions clamp temperatures near −40 °C under a ceiling of ice fog that forms above the river and along arterial roads. A drive from the valley floor to the top of Chena Ridge can move you 15 °C warmer in 10 minutes. Aurora dances overhead an average 200+ nights per year.",
-  "whyDistinct": "Deep-interior continentality + basin geometry + polar-jet positioning. Far from any moderating ocean, with the Alaska Range blocking Pacific moisture and the Brooks Range blocking Arctic storms, the valley radiates heat freely and stratifies strongly. The diurnal sun-latitude flip (21 hrs daylight → 4 hrs daylight) amplifies both extremes.",
+  "summaryShort": "A valley-floor city where winter air pools under strong inversions: January nights near −25 °C, ice fog in deep cold, and nearly 22 hours of summer daylight.",
+  "summaryImmersive": "On the winter solstice the sun is up over Fairbanks for about three hours and forty minutes, and at noon it stands less than 2° above the horizon. With so little sunlight, the ground and the air above it keep losing heat, and the coldest air settles on the floor of the Tanana Valley, where the city is built. On calm nights the hills to the north can stay noticeably warmer than the streets below. In deep cold, steam from exhaust, chimneys and breath freezes into ice fog that hangs over the streets. Summer turns this around: about 21 hours and 50 minutes of daylight at the solstice, afternoons near 21 °C, and a baseball game that has started late in the evening on the solstice without lights since 1906. Wildfire smoke can fill the same valley in a dry summer.",
+  "whyDistinct": "Three things set Fairbanks apart. It lies far inland, hundreds of kilometres from the sea. At 65° N the winter sun barely rises, so the ground cools almost without a break for weeks. And the city sits at the bottom of the Tanana Valley, where the densest, coldest air collects while warmer air rides over the hills to the north: a surface inversion that sources rank among the strongest on Earth. Southerly winds from the Gulf of Alaska, sometimes as chinooks, are what break it.",
   "climate": {
    "tempHighC": [
     -16,
@@ -115,100 +114,100 @@
    ],
    "annualPrecipMm": 299,
    "frostFreeDays": 96,
-   "hardinessZone": "1b",
+   "hardinessZone": "2a",
    "chillHours": 3000,
    "diurnalSummerC": 12,
    "diurnalWinterC": 9
   },
   "soil": {
-   "texture": "Silt loam over permafrost; discontinuous permafrost throughout",
+   "texture": "Silt loam formed in micaceous loess on the hills (Fairbanks series); river floodplain on the valley floor; permafrost under many north-facing slopes and wet lowlands",
    "drainage": "imperfect",
    "phRange": [
-    5,
-    6.5
-   ],
-   "organicMatterPct": [
-    4,
-    10
+    5.5,
+    7
    ],
    "waterHolding": "moderate",
-   "notes": "Loess deposits make for fertile but permafrost-vulnerable soils; thermokarst is widespread."
+   "notes": "The Fairbanks soil series, whose type location is in the Fairbanks area, is a very deep, well-drained silt loam formed in micaceous loess on hills, with a typical pedon that runs from about pH 5.8 near the surface to 7.0 at depth; the range of 5.5–7.0 given here is an editor’s estimate around those values. North-facing slopes tend to be poorly drained over permafrost within about a metre of the surface, and USGS geologists described thermokarst pits and mounds forming in cleared fields near Fairbanks."
   },
   "growability": {
    "score": 52,
+   "hardinessZone": "2a",
    "growsWell": [
-    "Cabbages (giant)",
-    "Potatoes",
-    "Carrots",
-    "Hardy berries (raspberry, haskap)",
-    "Cold-hardy greens",
-    "Rhubarb"
+    "Cold-hardy apples, sour cherries, plums and pears grafted onto Ranetka crabapple rootstock",
+    "Haskaps (honeyberries), which have grown well in UAF trials",
+    "Peonies for cut flowers, a small industry built on Fairbanks research",
+    "Vegetables chosen from UAF Extension’s variety list for Interior Alaska"
    ],
    "tricky": [
-    "Any warm-season crop",
-    "Tree fruit",
-    "Over-wintering perennials outside zone-1"
+    "Cabbage-family crops, which root maggots attack throughout Alaska",
+    "Spinach, which tends to bolt under the long midnight-sun days",
+    "Warm-season crops in cold soils without raised beds or plastic mulch",
+    "Perennials and trees rated only for zone 3 or warmer on the valley floor"
    ],
-   "orchard": "Hardy cherries and zone-1 apples possible with careful siting above the inversion layer.",
-   "homeGarden": "Long-daylight summers drive spectacular vegetable size in roughly 110–120 frost-free days. Winter gardening is under plastic with backup heat or not at all."
+   "orchard": "A Fairbanks-area orchard family has found dozens of apple varieties, along with sour cherries, plums and pears, hardy enough for the Interior when grafted onto the very hardy Ranetka crabapple. In the editor’s reading, the hillsides above the cold valley floor are the kinder orchard sites.",
+   "homeGarden": "The atlas record gives about 114 frost-free days, and the 2023 USDA map puts the valley floor in zone 2a, with warmer zones on the hills to the north. UAF Extension recommends warming cold soil with raised beds or plastic, choosing varieties tested in Fairbanks, and watching for root maggots on cabbage-family crops."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "Interior AK has the largest wildfire burn in USA."
+    "note": "The 2004 Alaska fire season burned more than 27,000 km² statewide, the most on record, and record lightning started many of the first fires near Fairbanks; EPA reports wildfires becoming more common as Alaska warms."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "In August 1967 the Chena River flooded all of Fairbanks and more than 12,000 people were evacuated; the Chena River Lakes Flood Control Project now diverts high water to the Tanana, but spring ice jams caused major floods in 1905, 1911, 1937 and 1948."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Precipitation is light, about 346 mm a year in the atlas record and about 296 mm at the airport (1991–2020 normals), and March and April are typically very dry; drought matters here mostly as fire weather."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport averages about 13 days a year at or above 27 °C (1991–2020 normals); its record high is 37 °C, set on 28 July 1919."
    },
    "extremeCold": {
     "level": "very-high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −41 °C in the atlas record, the airport falls to −18 °C or lower on about 114 nights a year (1991–2020 normals), and the record low is −54 °C, on 14 January 1934."
    },
    "smoke": {
     "level": "high",
     "trend": "worsening",
-    "note": "Interior smoke trapped by same inversions that trap cold."
+    "note": "In 2004 smoke in Fairbanks reached hazardous levels on 15 days, and 2024 brought the borough’s heaviest smoke since then; in winter, woodsmoke trapped under inversions has kept the area in EPA’s fine-particle nonattainment area since 2009."
    },
    "storm": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Damaging windstorms are uncommon on the valley floor; the bigger surprises are early heavy snow, such as 20 cm on 13 September 1992, and southerly chinook winds, which kept the temperature above 10 °C for five straight days in December 1934."
    },
    "landslide": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "Thaw-triggered slope failures increasing."
+    "note": "Ground failure here is mostly thaw subsidence rather than slides: thawing permafrost sinks the ground under homes, schools, roads and runways, and a 2024 conference study estimates that about 21% of Fairbanks-area roads sit on ground rich in ice."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Fairbanks is far inland: Anchorage, on Cook Inlet, and Valdez, on Prince William Sound, each lie about 420 km away in a straight line."
    }
   },
-  "localContrast": [
-   {
-    "radiusKm": 25,
-    "winterLowDeltaC": -12,
-    "note": "vs Chena Ridge (about 150 m higher) during strong inversions."
-   }
-  ],
   "nearbyContrasts": [
    {
-    "label": "Chena Ridge (elevation 300 m)",
-    "note": "Winter nights often 10–18°C warmer than the valley floor; no ice fog."
+    "label": "Hills north of town (above Goldstream Valley)",
+    "note": "A Geophysical Institute column reported that a National Weather Service forecaster’s hilltop home ran markedly warmer than Goldstream Valley through the winter of 1997–98 and needed less fuel to heat; the 2023 USDA map shades these hills warmer zones than the 2a valley floor."
    },
    {
-    "placeId": "whitehorse-yt",
-    "label": "Whitehorse, YT",
-    "note": "Similar latitude but milder due to Pacific moisture penetration via the Alaska Highway corridor."
+    "placeId": "anchorage-ak",
+    "label": "Anchorage, AK",
+    "note": "About 415 km south-southwest, on Cook Inlet: in the atlas record the coldest night of an average year is about −26 °C there and −41 °C in Fairbanks, and Anchorage has about 148 frost-free days against 114."
+   },
+   {
+    "placeId": "dawson-city-yt",
+    "label": "Dawson City, YT",
+    "note": "About 405 km east, on the Yukon River and the historic Yukon Quest route: an even colder valley town; in the atlas record its coldest night of an average year is about −46 °C, and it has about 86 frost-free days."
    }
   ],
   "scores": {
@@ -222,147 +221,659 @@
   "liveSignals": {
    "costPressure": 46,
    "accessFriction": 52,
-   "note": "Fairbanks is Alaska's interior hub with a regional hospital and airport, but ice-fog inversions, permafrost-thaw infrastructure, extreme cold logistics, and long smoke seasons define the lived filter.",
+   "note": "Fairbanks International Airport, about 5 km from downtown, has flights to the lower 48 and, in summer, to Frankfurt; the Alaska Railroad ends here. The city lies in EPA’s winter fine-particle nonattainment area, where wood-burning curtailments apply. The city’s median age at the 2020 census was 28.3.",
    "sources": [
     {
-     "label": "Fairbanks North Star Borough — community resources",
-     "url": "https://www.fnsb.gov/"
+     "label": "Wikipedia — Fairbanks, Alaska (transportation, 2020 census)",
+     "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
     },
     {
-     "label": "Foundation Health Partners — Fairbanks Memorial Hospital",
-     "url": "https://www.foundationhealth.org/"
-    },
-    {
-     "label": "Alaska DEC — interior air quality programs",
-     "url": "https://dec.alaska.gov/air/"
+     "label": "EPA Region 10 — Fairbanks air quality plan (nonattainment status and burn curtailment)",
+     "url": "https://www.epa.gov/ak/fairbanks-air-quality-plan"
     }
    ]
   },
   "relocationFit": [
-   "extreme-climate devotees",
-   "aurora researchers",
-   "off-grid homesteaders",
-   "long-daylight gardeners"
+   "university and research work",
+   "military and government jobs",
+   "cold-climate homesteading",
+   "long-daylight gardening"
   ],
   "travelFit": [
-   "aurora viewing (Aug–Apr)",
-   "summer solstice festivals",
-   "cold-weather sports"
+   "aurora viewing",
+   "midnight sun",
+   "ice art",
+   "hot springs",
+   "bird migration"
   ],
-  "whoWouldLove": "Anyone chasing the continent's most extreme seasonal range — long bright summers and long dark winters aren't for most, but for some they're transformative.",
-  "whoMightNot": "Sunlight-sensitive; winter-depression prone; those needing mild winters or moderate summers.",
-  "confidence": "high"
+  "whoWouldLove": "People who want the full swing of the subarctic year in a real city: aurora winters, nightless summers, a university, and wild country a short drive away.",
+  "whoMightNot": "Anyone sensitive to darkness, cold or smoky air; winter brings weeks of deep cold and woodsmoke curtailments, and summer can bring wildfire smoke.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Fairbanks",
+    "role": "hub",
+    "population": "32,515 (2020)",
+    "note": "Borough seat of the Fairbanks North Star Borough (95,655 in 2020) and northern terminus of the Alaska Railroad, built on both banks of the Chena River."
+   },
+   {
+    "name": "College",
+    "role": "town",
+    "population": "11,332 (2020)",
+    "note": "Census-designated place adjacent to the city, about 5 km west-northwest; home of the University of Alaska Fairbanks campus on Troth Yeddha’."
+   },
+   {
+    "name": "Badger",
+    "role": "town",
+    "population": "19,031 (2020)",
+    "note": "Census-designated suburb created in 2010, reached mainly by Badger Road off the Richardson Highway between Fairbanks and North Pole."
+   },
+   {
+    "name": "North Pole",
+    "role": "town",
+    "population": "2,243 (2020)",
+    "note": "Small city about 20 km east-southeast, incorporated in 1953, known for Santa Claus House; its refineries closed after sulfolane contaminated the groundwater."
+   },
+   {
+    "name": "Ester",
+    "role": "village",
+    "population": "2,416 (2020)",
+    "note": "Former gold camp about 12 km west, first claimed in 1903; the Ester Camp Historic District is on the National Register of Historic Places."
+   },
+   {
+    "name": "Fox",
+    "role": "hamlet",
+    "population": "406 (2020)",
+    "note": "Old mining camp about 14 km north-northeast where the Steese and Elliott highways meet; the Permafrost Tunnel Research Facility was built nearby in the 1960s."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "University of Alaska Museum of the North",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Natural, cultural and art history museum on the UAF campus, about 6 km west-northwest; its angular building opened in 2005, and Bus 142 from the Stampede Trail has been kept here since 2020."
+   },
+   {
+    "label": "Creamer’s Field Migratory Waterfowl Refuge",
+    "kind": "wildlife",
+    "season": "spring and autumn",
+    "note": "State refuge about 3 km north-northwest around a former dairy farm; sandhill cranes, swans and geese stop here in migration, and more than 100 bird species have been recorded."
+   },
+   {
+    "label": "World Ice Art Championships",
+    "kind": "seasonal",
+    "season": "late winter",
+    "note": "Ice-sculpting contest run by the non-profit Ice Alaska since 1991, held at the Tanana Valley State Fairgrounds since 2018; local ice so clear it is called “arctic diamond”."
+   },
+   {
+    "label": "Midnight Sun Game at Growden Memorial Park",
+    "kind": "seasonal",
+    "season": "summer solstice",
+    "note": "Baseball game played on the solstice since 1906, starting late in the evening; artificial light has never been used, and the Alaska Goldpanners have hosted it since 1960."
+   },
+   {
+    "label": "Chena Hot Springs and the Chena River State Recreation Area",
+    "kind": "water",
+    "season": "winter",
+    "note": "Hot spring resort about 80 km east-northeast, at the end of a road through a state recreation area of granite tors, trails and public-use cabins; it also has an ice museum and the first low-temperature binary geothermal power plant built in Alaska."
+   },
+   {
+    "label": "Alaskaland (Pioneer Park)",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Park run by the borough, opened in 1967 for the Alaska Purchase centennial, with the sternwheeler SS Nenana and President Harding’s 1923 rail car; the borough assembly voted in April 2026 to restore its earlier name, Alaskaland, from September 2026."
+   },
+   {
+    "label": "Georgeson Botanical Garden",
+    "kind": "nature",
+    "season": "summer",
+    "note": "Five-acre research garden on the UAF campus, about 7 km west-northwest, devoted to subarctic horticulture; its trials helped start Alaska’s cut-peony industry."
+   },
+   {
+    "label": "Aurora watching",
+    "kind": "stargazing",
+    "season": "autumn to spring",
+    "note": "The northern lights are seen on more than 200 days a year around Fairbanks, but not in the bright summer months, when the sky never gets dark enough."
+   }
+  ]
  },
  "experience": {
-  "feel": "Fairbanks feels like climatic extremes pressed into one valley. Two hundred kilometres south of the Arctic Circle, the trapped Tanana basin swings from near-endless summer daylight to deep, ice-fog winter cold — and throws the aurora overhead more than 200 nights a year.",
+  "feel": "Two climates stacked in one valley: a bright, warm, almost nightless summer, and a long winter in which the coldest air settles on the valley floor where the city is built.",
   "seasons": {
-   "winter": "Severe and still — afternoons far below freezing, lows near −23°C and often plunging toward −40°C as inversions clamp ice fog over the valley for days. The cold is dry and defining; a short drive uphill can be far warmer.",
-   "spring": "A fast, dramatic break-up — the river ice goes out, daylight balloons, and afternoons climb from frozen to mild over a few exuberant weeks.",
-   "summer": "Brief and almost manic — nearly 22 hours of daylight drive afternoons near 23°C, gardens and cabbages explode, midnight softball is a civic fixture, and wildfire smoke can drift in for stretches.",
-   "autumn": "Short and luminous — birches turning gold, the first hard frosts arriving early, and the aurora season ramping back up under lengthening nights."
+   "winter": "Short, low-sun days: at the solstice the sun is up for about 3 hours 41 minutes. December to February brings afternoons near −14 °C and nights near −23 °C in the atlas record, and on calm nights the cold pools in the valley while ice fog hangs over the busiest roads.",
+   "spring": "Daylight lengthens fast and the air is dry; March and April are typically very dry months. Snow cover usually lasts until late April, and by May afternoons reach about 17 °C.",
+   "summer": "Long, light-filled days, with about 21 hours 50 minutes of daylight at the solstice, afternoons near 21 °C and nights near 9 °C from June to August. July and August bring the most rain, and in fire years smoke can settle in the valley.",
+   "autumn": "Short and quick: September afternoons near 13 °C, the first accumulating snow usually by early October, and the aurora back in the sky as the nights lengthen."
   },
-  "travelerFit": "Visitors come for the aurora, the midnight-sun summer, hot springs, and a true Interior-Alaska basecamp.",
-  "residentFit": "It rewards genuinely cold-hardy, self-reliant northerners who treasure long summer light and deep winter dark in equal measure.",
-  "texture": "An extreme northern life: the main things to weigh are brutal, prolonged winter cold and ice fog, summer wildfire smoke, and deep subarctic isolation."
+  "travelerFit": "Winter visitors come for the aurora, ice art, hot springs and dog mushing and need serious cold-weather gear; summer visitors come for the midnight sun, river history and museums and should allow for wildfire smoke.",
+  "residentFit": "It suits people with work at the university, Fort Wainwright or in regional services who can manage deep cold, long dark, winter air-quality curtailments and smoke seasons.",
+  "texture": "The tradeoffs are real: weeks of deep valley cold and ice fog, woodsmoke that can break federal air standards in winter, wildfire smoke in summer, and ground that sinks where permafrost thaws."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Fairbanks Int'l Airport NORMAL 1991–2020",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Fairbanks Intl AP (USW00026411), annual and seasonal",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "note": "Station at an elevation of 132 m; annual snowfall normal 64.6 in (about 164 cm); about 13 days a year at or above 80 °F (about 27 °C); about 114 nights at or below 0 °F (about −18 °C).",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00026411&format=json&includeStationName=true&includeStationLocation=1"
    },
    {
-    "label": "Alaska Climate Research Center — interior inversion studies",
-    "kind": "academic"
+    "label": "Wikipedia — Fairbanks, Alaska (geography, climate, history, 2020 census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
    },
    {
-    "label": "UAF Geophysical Institute — aurora statistics",
-    "kind": "academic"
+    "label": "EPA Region 10 — Fairbanks air quality plan",
+    "kind": "epa",
+    "url": "https://www.epa.gov/ak/fairbanks-air-quality-plan"
    },
    {
-    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "label": "EPA — EPA and Alaska work together on improving Fairbanks air quality (2017)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/archive/epa/newsreleases/epa-alaska-work-together-improving-fairbanks-air-quality.html"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Alaska",
+    "kind": "usda",
+    "note": "Read from the map image: the Fairbanks valley floor is shaded 2a, with warmer zones on the hills to the north.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png"
+   },
+   {
+    "label": "Wikipedia — 1967 Fairbanks flood",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1967_Fairbanks_flood"
+   },
+   {
+    "label": "Wikipedia — 2004 Alaska fire season",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2004_Alaska_fire_season"
+   },
+   {
+    "label": "Wikipedia — Climate change in Alaska (EPA 2016 summary)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Alaska"
+   },
+   {
+    "label": "UAF Geophysical Institute, Alaska Science Forum — Live higher, stay warmer (at least in Fairbanks)",
+    "kind": "academic",
+    "note": "Read as a search result.",
+    "url": "https://www.gi.alaska.edu/alaska-science-forum/live-higher-stay-warmer-least-fairbanks"
+   },
+   {
+    "label": "UAF news — Ice fog not often a part of northern life (2024)",
+    "kind": "academic",
+    "note": "Read as a search result.",
+    "url": "https://www.uaf.edu/news/archives/2024/ice-fog-not-often-a-part-of-northern-life.php"
+   },
+   {
+    "label": "USGS Bulletin 989-F — permafrost and thermokarst in the Fairbanks area",
+    "kind": "usgs",
+    "note": "Read as a search result.",
+    "url": "https://pubs.usgs.gov/bul/0989f/report.pdf"
+   },
+   {
+    "label": "UAF news — Thawing permafrost causes ground to sink in cold regions",
+    "kind": "academic",
+    "note": "Read as a search result.",
+    "url": "https://www.uaf.edu/news/thawing-permafrost-causes-ground-to-sink-in-cold-regions.php"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Fairbanks series",
+    "kind": "usda",
+    "note": "Read as a search result.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FAIRBANKS.html"
+   },
+   {
+    "label": "UAF Cooperative Extension — Recommended variety list for Interior Alaska",
+    "kind": "academic",
+    "note": "Read as a search result.",
+    "url": "https://www.uaf.edu/ces/publications/database/gardening/recommended-variety.php"
+   },
+   {
+    "label": "Tanana Chiefs Conference — Growing fruit in Interior Alaska",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.tananachiefs.org/growing-fruit-in-interior-alaska-apples-cherries-plums-and-pears/"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Monthly temperatures, precipitation, frost-free days and snow cover come from the Daymet 1 km grid (1996–2025); its cell sits within a few metres of the authored elevation, and station mapping for this place is still a reviewed exception, so its confidence is moderate. Airport figures are NOAA’s 1991–2020 normals. The inversion and ice fog are documented in published accounts, but no inversion strength is given here. Risk levels, the soil pH range and the gardening advice are editorial.",
   "climateChange": {
-   "outlook2050": "Warmer winters (+3 to +5°C) likely fastest on Earth for any populated city; permafrost destabilization; a growing season stretching past four months.",
-   "outlook2100": "Permafrost retreat and boreal forest transition; wildfire smoke season extending into June and September; ice fog events may decrease as winters warm past critical threshold.",
+   "outlook2050": "EPA reported in 2016 that most of Alaska had warmed about 1.7 °C over the previous 60 years, and about 3.3 °C in winter, and expected these changes, among them thawing permafrost and more frequent wildfires, to accelerate. At the Fairbanks airport, mean annual temperature rose about 2.2 °C from 1949 to 2018, with winter warming the most.",
+   "outlook2100": "No downscaled projection is loaded for this place. EPA expects thawing permafrost to keep damaging buildings and roads. In the editor’s reading, inversions should keep forming as long as winter nights stay long and calm, so cold pooling on the valley floor is likely to persist even as the extremes ease.",
    "keyShifts": [
     {
-     "variable": "Winter minimum",
+     "variable": "Winter temperature",
      "direction": "up",
-     "note": "Extreme cold events becoming rarer."
+     "note": "Up about 4.5 °C at the airport from 1949 to 2018, though much of the warming came as a step around 1976 linked to the Pacific Decadal Oscillation."
     },
     {
-     "variable": "Wildfire season length",
-     "direction": "up"
+     "variable": "Permafrost thaw and ground subsidence",
+     "direction": "up",
+     "note": "UAF researchers report thaw subsidence threatening homes, schools, roads and runways, though few yearly measurements are taken around Fairbanks."
     },
     {
-     "variable": "Permafrost thaw",
-     "direction": "up"
-    },
-    {
-     "variable": "Growing season",
-     "direction": "up"
+     "variable": "Wildfire and summer smoke",
+     "direction": "up",
+     "note": "EPA notes wildfires becoming more common in Alaska; 2024 brought the borough’s heaviest smoke since 2004."
     }
    ],
-   "resilienceNote": "Climate change is reshaping this place faster than almost anywhere in North America. Infrastructure built on permafrost is at substantial risk."
+   "resilienceNote": "In the editor’s reading, the valley’s winter cold depends on long nights and calm air more than on a particular average temperature, so the defining inversions will outlast much of the warming; what changes faster is the ground underfoot and the length of the smoke season."
   },
   "deepSections": [
    {
-    "id": "fairbanks-basin",
-    "title": "Tanana basin geometry and interior continentality",
+    "id": "fairbanks-cold-pool",
+    "title": "Why the cold settles on the valley floor",
     "paragraphs": [
-     "Fairbanks sits in a broad lowland rimmed by uplands — a shape that favors both pooling of cold air and long sight lines for radiative cooling through the long subarctic night. The Alaska Range to the south blocks mild Pacific air much of the year; the Brooks Range to the north filters Arctic outbreaks differently by season. The practical result is a climate dominated by continental air masses and by the valley’s own nocturnal stratification rather than by maritime moderation.",
-     "Distance from ocean heat storage is the macro control; basin geometry is the micro-scale amplifier. That combination produces one of North America’s largest honest annual temperature ranges for a populated place."
+     "Fairbanks straddles the Chena River near its confluence with the Tanana, on the flat floor of the central Tanana Valley. Hills rise gradually to the north toward the White Mountains, and the marshy Tanana Flats stretch south for more than 160 km before the Alaska Range. On a clear winter night the ground radiates heat away, the air in contact with it chills and grows dense, and that air collects in the lowest ground, where the city was built.",
+     "At the winter solstice the centre of the sun rises only about 1.7° above the horizon at local noon, so there is almost no daytime heating to stir the pool. Warmer air rides over it at the height of the hills, and published accounts describe the result as one of the strongest surface inversions on Earth. Southerly winds from the Gulf of Alaska, sometimes as chinooks, are what usually break the pattern; in December 1934 a chinook kept the temperature above 10 °C for five straight days."
     ]
    },
    {
     "id": "fairbanks-ice-fog",
-    "title": "Ice fog, inversions, and the Chena Ridge escape",
+    "title": "Ice fog and winter woodsmoke",
     "paragraphs": [
-     "When temperatures fall far below freezing and moisture sources remain — open water, vehicle exhaust, combustion plumes — supersaturated air near the surface nucleates into tiny ice crystals: ice fog. It is not merely aesthetic; it marks a stable layer where mixing is weak and pollutants can accumulate under the same inversion that holds cold air down.",
-     "A short climb to hilltops above the fog often lands in dramatically warmer air — sometimes a difference large enough to change road traction, visibility, and even effective plant hardiness for exposed landscaping. Locals treat elevation as a vertical evacuation route from the valley’s winter worst."
+     "In deep cold, roughly below −34 °C by the local rule of thumb, the water vapour from car exhaust, chimneys, power plants and even breath cannot stay in the air as vapour. It freezes into tiny suspended ice crystals, and ice fog gathers over busy roads and neighbourhoods. The inversion that pools the cold also caps the fog, so it can linger as long as the calm lasts.",
+     "The same lid traps smoke. EPA identifies wood burning for home heat as the main source of fine particles in the Fairbanks North Star Borough, where part of the borough has been a nonattainment area for the 24-hour standard since 2009. Burn curtailments and stove change-outs are part of the state plan to meet the standard by the end of 2027, and in November 2026 EPA proposed to split the area into a Fairbanks and Goldstream Valley part and a North Pole part."
     ]
    },
    {
-    "id": "fairbanks-midnight-sun",
-    "title": "Midnight sun, growing season compression, and agriculture",
+    "id": "fairbanks-light-and-gardens",
+    "title": "Midnight sun, short seasons and northern gardens",
     "paragraphs": [
-     "Summer’s extremely long photoperiod concentrates photosynthesis into a short frost-free window. Cool-season crops can reach remarkable size because daily integrated light is high even when afternoon temperatures are modest by lower-latitude standards.",
-     "The constraint is not daytime warmth alone — it is the abrupt shoulder seasons and the short count of frost-free days. Greenhouse culture and season-extension techniques are part of ordinary gardening here, not hobbyist excess."
+     "At the summer solstice the sun is up for about 21 hours 50 minutes, and the twilight between sunset and sunrise stays bright enough for daytime activities without lights. The atlas record gives about 114 frost-free days and about 529 growing degree-days above 10 °C, so the season is short and cool by southern standards, yet long days let leafy crops and flowers grow fast.",
+     "Gardeners here lean on local research. The Georgeson Botanical Garden on the UAF campus tests annuals, vegetables and perennials for subarctic growing, and its trials helped start Alaska’s cut-peony industry. UAF Extension advises raised beds or plastic to warm cold soil, varieties tested in Fairbanks, and guarding cabbage-family crops against root maggots; spinach tends to bolt under the long days."
     ]
    },
    {
-    "id": "fairbanks-permafrost",
-    "title": "Permafrost thaw, infrastructure, and accelerating change",
+    "id": "fairbanks-ground-and-fire",
+    "title": "Permafrost, fire and a warming valley",
     "paragraphs": [
-     "Discontinuous permafrost underlies much of the Fairbanks area; buildings, roads, and utilities were often engineered for frozen ground that now warms and consolidates unevenly. Thermokarst and frost-heave risk are not abstract climate topics — they show up as cracked foundations, dipping pavement, and shifting water lines.",
-     "Winter warming is among the fastest signals on Earth in this region. For residents, that can mean fewer historically extreme cold events — but also more freeze–thaw cycling, changing snowpack, longer wildfire smoke seasons, and ecological transitions from boreal forest toward shrubbier or deciduous-dominated systems on favorable sites."
+     "Permafrost lies under many north-facing slopes and wet lowlands around Fairbanks. USGS geologists documented thermokarst pits and mounds forming in cleared fields near town decades ago, and noted that the same thaw unsettles roads and buildings. UAF researchers now report subsidence threatening homes, schools, roads and runways, and a 2024 study estimated that about 21% of the area’s roads sit on ground rich in ice.",
+     "Summer brings the other hazard. The 2004 fire season, Alaska’s largest on record, burned more than 27,000 km² statewide; smoke reached hazardous levels in Fairbanks on 15 days. The airport’s mean annual temperature rose about 2.2 °C from 1949 to 2018, with winter warming most, and EPA expects permafrost thaw and wildfires to keep increasing across Alaska."
     ]
    }
   ]
  },
  "history": {
-  "why": "Deep-interior continentality, basin geometry, and polar-jet access make Fairbanks a trapped bowl. Far from any moderating ocean, with the Alaska Range blocking Pacific moisture and the Brooks Range blocking Arctic storms, the Tanana Valley radiates heat freely in summer and stratifies into ice fog in winter. The sun-latitude flip — from about twenty-one hours of daylight to about four — amplifies both extremes. January nights routinely plunge far below anything a coastal Alaskan town of the same latitude would see. The ridge above town is a different climate from the floodplain. Continentality is the whole engine.",
+  "why": "Fairbanks feels different because of where it was built: on the floor of the Tanana Valley, far from any sea. In winter the sun barely clears the horizon, the ground loses heat for weeks, and the coldest air drains into the lowest ground and stays there under a lid of warmer air. The town gets the cold while the hills just north often stay milder, and in deep cold the vapour from exhaust and chimneys freezes into ice fog. Summer flips the balance, with nearly 22 hours of daylight warming the same valley into the low 20s.",
   "history": [
-   "In August 1901 a trader named E.T. Barnette was trying to get a load of goods up the Tanana River to set up a trading post where the trail to the Yukon gold fields crossed it. The river was low, and the steamer he had chartered, the Lavelle Young, turned into a shallow side stream, the Chena, and ran aground. The captain refused to go any further and put Barnette, his wife and their supplies ashore on the riverbank, in the middle of nowhere. Barnette was furious. Then, eleven months later, an Italian prospector named Felix Pedro struck gold on a creek about 25 km away, and Barnette's stranded trading post became the only store for hundreds of kilometres. Fairbanks was born of a bad-tempered steamboat captain and a lucky strike.",
-   "The Lower Tanana Dene, Athabascan people who had lived along these rivers for thousands of years, fished, hunted and trapped across the valley; the ridge where the University of Alaska now stands was a place they called Troth Yeddha', where they gathered wild potato roots. After Pedro's strike, thousands of miners poured in. A federal judge, James Wickersham, persuaded Barnette to name the camp after Charles Fairbanks, a senator from Indiana who later became vice president. Barnette became the first mayor and founded a bank, which collapsed in 1911 with the depositors' money; by then he had left town, and he was eventually acquitted of all but a minor charge.",
-   "Gold dredges worked the creeks for decades, and in 1923 President Warren Harding came north to drive the golden spike on the Alaska Railroad at Nenana; he died just a few weeks later. In the Second World War, American pilots ferried nearly eight thousand Lend-Lease warplanes north to Ladd Field in Fairbanks and handed them to Soviet crews, who flew them across Siberia to the Eastern Front. Then came oil. In the 1970s, Fairbanks was the base for building the Trans-Alaska Pipeline, and the town boomed again. Today it is a university, military and research town that lives with some of the most extreme temperatures in North America — summer days of endless sunlight, and winters where the thermometer can drop below −40°C."
+   "On 26 August 1901 the trader E. T. Barnette, bound up the Tanana River for Tanana Crossing, was put ashore with his wife Isabelle and their supplies on the Chena River, about 13 km above its mouth, after the sternwheeler Lavelle Young ran aground in shallow water. Prospectors Felix Pedro and Tom Gilmore saw the steamer’s smoke and came down to trade. Pedro found gold in the hills northeast of the camp on or about 22 July 1902; at Judge James Wickersham’s urging the camp was named for Senator Charles W. Fairbanks, and in November 1903 residents voted to incorporate.",
+   "Miners built drift mines, dredges and lode mines in the creeks north of town, and the Tanana Valley was for a time an important farming district, with Badger Road named for the “Strawberry King”, Harry Badger. Ladd Field, begun in 1938, made Fairbanks a military town: by the end of the Second World War 7,926 aircraft had been ferried through it, many bound for the Soviet Union, and in 1960 it became Fort Wainwright. After oil was found at Prudhoe Bay in 1968 the city became a supply base for the Trans-Alaska Pipeline.",
+   "Athabascan peoples have lived on and travelled through this land for thousands of years. A camp about 3,500 years old was excavated on the university grounds, and sites on Fort Wainwright are more than 10,000 years old. Lower Tanana place names remain: Troth Yeddha’, “wild potato ridge”, for the hill where the university stands, and Ch’eno’ for the Chena River. At the 2020 census Fairbanks had 32,515 people, the second-largest city in Alaska, with a median age of 28.3."
   ],
   "deepTitle": "Gold, ice and light",
   "deep": [
-   "The University of Alaska was founded in 1917 as an agricultural college and school of mines, and opened in 1922 with six students. It has become one of the world's leading centres for the study of permafrost, the aurora borealis and the Arctic climate. Its location, beneath the auroral oval, makes the northern lights a regular winter visitor, and in recent years tourists, especially from Asia, have come in their thousands to see them.",
-   "Since 1906 the town has celebrated the summer solstice with a baseball game that starts late in the evening and is played without artificial lights. The Midnight Sun Game, played by the Alaska Goldpanners in recent decades, has never needed them; the sun barely sets. In winter the opposite holds: on the shortest days the sun is above the horizon for less than four hours.",
-   "Fairbanks's worst disaster was not cold but water. In August 1967, heavy rains sent the Chena River over its banks and flooded most of the town; thousands of people were evacuated, many to the university on its ridge. The flood led to the building of a dam and flood-control project upstream, which has protected the city ever since.",
-   "Living through a Fairbanks winter takes special skills. Below about −35°C, the moisture from cars, houses and power plants freezes into ice fog that can hang over the city for days. Cars must be plugged into electric heaters overnight, and people learn to dress in many layers. The Yukon Quest sled-dog race, run between Fairbanks and Whitehorse since 1984, and the World Ice Art Championships, where carvers sculpt giant blocks of ice so clear it is called Arctic diamond, celebrate the cold rather than flee it."
+   "The university began as the Alaska Agricultural College and School of Mines, established in 1917 on Troth Yeddha’, where Wickersham had laid a cornerstone; its roots lie in a federal agricultural experiment station set up in Fairbanks in 1906. Classes began on 18 September 1922. It became the University of Alaska in 1935, and the state constitution was drafted in Constitution Hall on the campus in the winter of 1955–56.",
+   "Barnette became the first mayor, bought the Washington-Alaska Bank in 1909 and became its president; it failed on 4 January 1911, and Fairbanks depositors lost about $1 million. He left town that March, was arrested in Los Angeles, and in December 1912 was found not guilty on all counts but a misdemeanour for falsifying a financial report. Local newspapers took up “Barnette” as a verb meaning to swindle.",
+   "Floods marked the town’s first seven decades. Spring ice jams flooded it in 1905, 1911, 1937 and 1948, and in August 1967 rain upstream sent the Chena over its banks and flooded the whole city; more than 12,000 people were evacuated. The Chena River Lakes Flood Control Project that followed built the Moose Creek Dam about 64 km up the river and a floodway that can turn high water into the Tanana near North Pole.",
+   "The town has long made a show of its extremes. The Midnight Sun Game has been played on the solstice since 1906 without artificial light, and from 1984 the Yukon Quest sled dog race linked Fairbanks with Whitehorse along the old gold rush mail routes through Dawson City, until the American and Canadian races separated in 2022."
   ]
  },
  "hero": {
-  "file": "Aurora in Fairbanks 20120411.jpg",
-  "alt": "Northern lights over Fairbanks in interior Alaska"
- }
+  "file": "Aerial view of Fairbanks Alaska skyline (Quintin Soloviev).jpg",
+  "alt": "Aerial view of the Fairbanks skyline and the Chena River, photographed on 2 March 2020"
+ },
+ "draftSources": [
+  {
+   "field": "place.elevationM",
+   "claim": "Elevation 446 ft (136 m); authored 135 m kept (within 5 m)",
+   "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Central Tanana Valley, Chena near confluence with Tanana; hills north; Tanana Flats south to Alaska Range",
+   "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
+  },
+  {
+   "field": "place.summaryShort",
+   "claim": "Winter inversion: cold air accumulates in the city, warm air rises to hills north; ice fog with inversions",
+   "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "3 h 41 min of sunlight on Dec 21–22; 21 h 49 min at summer solstice; sun 1.7° at local noon at winter solstice",
+   "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Midnight Sun Game since 1906, started late evening, artificial light never used",
+   "url": "https://en.wikipedia.org/wiki/Midnight_Sun_Game"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Dense wildfire smoke accumulates in the Tanana Valley in summer",
+   "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "One of the biggest temperature inversions on Earth; south wind from Gulf of Alaska and chinook winds bring warming",
+   "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Anchorage 417 km and Valdez 418 km straight-line from place coordinates (computed)",
+   "url": "https://en.wikipedia.org/wiki/Valdez,_Alaska"
+  },
+  {
+   "field": "place.climate.hardinessZone",
+   "claim": "2023 USDA map: Fairbanks valley floor shaded 2a (read from map image)",
+   "url": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png"
+  },
+  {
+   "field": "place.soil",
+   "claim": "Fairbanks series: very deep, well drained, micaceous loess on loess-mantled hills; A horizon pH 5.8, C2 pH 7.0",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FAIRBANKS.html"
+  },
+  {
+   "field": "place.soil",
+   "claim": "North-facing slopes poorly drained with permafrost within 100 cm",
+   "url": "https://uaf.edu/afes/publications/database/bulletin/files/pdfs/Bulletin_117.pdf"
+  },
+  {
+   "field": "place.soil",
+   "claim": "Thermokarst pits and mounds in cultivated fields near Fairbanks; thaw affects roads and buildings",
+   "url": "https://pubs.usgs.gov/bul/0989f/report.pdf"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Fairbanks-area orchard: 50 apple varieties, six sour cherries, six plums, five pears hardy in Interior Alaska on Ranetka crabapple",
+   "url": "https://www.tananachiefs.org/growing-fruit-in-interior-alaska-apples-cherries-plums-and-pears/"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Haskaps: UAF trials, nearly all varieties grow well across Alaska",
+   "url": "https://www.tananachiefs.org/growing-honeyberries-or-haskaps-in-alaska/"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Georgeson Botanical Garden research led to a small cut-peony industry",
+   "url": "https://en.wikipedia.org/wiki/Georgeson_Botanical_Garden"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "UAF Extension recommended variety list for Interior Alaska, varieties field tested in Fairbanks",
+   "url": "https://www.uaf.edu/ces/publications/database/gardening/recommended-variety.php"
+  },
+  {
+   "field": "place.growability.tricky",
+   "claim": "All members of the cabbage family are attacked by root maggots in Alaska; raised beds or plastic warm cool soil",
+   "url": "https://www.uaf.edu/ces/publications/database/gardening/recommended-variety.php"
+  },
+  {
+   "field": "place.growability.tricky",
+   "claim": "Spinach bolting under the midnight sun",
+   "url": "https://itgrowsinalaska.community.uaf.edu/page/3"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Fairbanks-area orchard family: 50 apple varieties and other tree fruit hardy on very cold hardy Ranetka crabapple",
+   "url": "https://www.tananachiefs.org/growing-fruit-in-interior-alaska-apples-cherries-plums-and-pears/"
+  },
+  {
+   "field": "place.risks.wildfire",
+   "claim": "2004 season burned more than 6,600,000 acres (about 27,000 km²); record lightning started many original fires near Fairbanks",
+   "url": "https://en.wikipedia.org/wiki/2004_Alaska_fire_season"
+  },
+  {
+   "field": "place.risks.wildfire",
+   "claim": "EPA 2016: insect outbreaks and wildfires becoming more common",
+   "url": "https://en.wikipedia.org/wiki/Climate_change_in_Alaska"
+  },
+  {
+   "field": "place.risks.flood",
+   "claim": "1967 flood: all of Fairbanks flooded, more than 12,000 evacuated; ice-jam floods 1905, 1911, 1937, 1948; Chena River Lakes Flood Control Project",
+   "url": "https://en.wikipedia.org/wiki/1967_Fairbanks_flood"
+  },
+  {
+   "field": "place.risks.drought",
+   "claim": "Airport annual precipitation normal 11.67 in (about 296 mm), 1991–2020",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00026411&format=json&includeStationName=true&includeStationLocation=1"
+  },
+  {
+   "field": "place.risks.drought",
+   "claim": "March and April typically very dry months in central Alaska",
+   "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
+  },
+  {
+   "field": "place.risks.extremeHeat",
+   "claim": "ANN-TMAX-AVGNDS-GRTH080 12.8 days (1991–2020); record 99 °F (37 °C) on 28 July 1919",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00026411&format=json&includeStationName=true&includeStationLocation=1"
+  },
+  {
+   "field": "place.risks.extremeCold",
+   "claim": "ANN-TMIN-AVGNDS-LSTH000 113.8 nights (1991–2020); record low −66 °F (−54 °C) on 14 January 1934",
+   "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
+  },
+  {
+   "field": "place.risks.smoke",
+   "claim": "2004: 15 days at hazardous, 31 at unhealthy or higher in Fairbanks",
+   "url": "https://uaf-accap.org/projects/extreme_events_library/fairbanks-fires/"
+  },
+  {
+   "field": "place.risks.smoke",
+   "claim": "2024 smoke the largest in the Fairbanks North Star Borough since 2004",
+   "url": "https://www.adn.com/alaska-news/2024/10/06/alaska-wildfire-season-marked-by-significant-smoke-events-closes-with-below-average-totals/"
+  },
+  {
+   "field": "place.risks.smoke",
+   "claim": "Portion of FNSB designated PM2.5 nonattainment on 13 November 2009; wood combustion primary contributor",
+   "url": "https://www.epa.gov/ak/fairbanks-air-quality-plan"
+  },
+  {
+   "field": "place.risks.storm",
+   "claim": "8 inches (20 cm) of snow on 13 September 1992; chinook topped 50 °F five days in December 1934",
+   "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
+  },
+  {
+   "field": "place.risks.landslide",
+   "claim": "Thaw subsidence threatens homes, schools, roads and runways",
+   "url": "https://www.uaf.edu/news/thawing-permafrost-causes-ground-to-sink-in-cold-regions.php"
+  },
+  {
+   "field": "place.risks.landslide",
+   "claim": "21% of roads sit on areas with high ground ice (Fairbanks area)",
+   "url": "https://meetingorganizer.copernicus.org/EGU24/EGU24-20267.html"
+  },
+  {
+   "field": "place.nearbyContrasts[0]",
+   "claim": "Thoman hilltop home warmer than Goldstream Valley in winter 1997–98, less energy to heat",
+   "url": "https://www.gi.alaska.edu/alaska-science-forum/live-higher-stay-warmer-least-fairbanks"
+  },
+  {
+   "field": "place.nearbyContrasts[0]",
+   "claim": "Hills north of Fairbanks shaded warmer zones than 2a valley floor on 2023 map",
+   "url": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png"
+  },
+  {
+   "field": "place.nearbyContrasts[2]",
+   "claim": "Yukon Quest route between Fairbanks, Dawson City and Whitehorse",
+   "url": "https://en.wikipedia.org/wiki/Yukon_Quest"
+  },
+  {
+   "field": "place.settlementsWithinZone[0]",
+   "claim": "Population 32,515 (2020); borough 95,655; northern terminus of Alaska Railroad; built on both sides of Chena",
+   "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
+  },
+  {
+   "field": "place.settlementsWithinZone[1]",
+   "claim": "College CDP 11,332 (2020), adjacent to Fairbanks, UAF within its boundaries; Troth Yeddha’",
+   "url": "https://en.wikipedia.org/wiki/College,_Alaska"
+  },
+  {
+   "field": "place.settlementsWithinZone[2]",
+   "claim": "Badger CDP 19,031 (2020), created 2010; Badger Road off Richardson Highway between Fairbanks and North Pole",
+   "url": "https://en.wikipedia.org/wiki/Badger,_Alaska"
+  },
+  {
+   "field": "place.settlementsWithinZone[3]",
+   "claim": "North Pole 2,243 (2020), incorporated 1953, Santa Claus House, refineries closed over sulfolane contamination",
+   "url": "https://en.wikipedia.org/wiki/North_Pole,_Alaska"
+  },
+  {
+   "field": "place.settlementsWithinZone[4]",
+   "claim": "Ester 2,416 (2020), first claim staked February 1903, Ester Camp Historic District on NRHP",
+   "url": "https://en.wikipedia.org/wiki/Ester,_Alaska"
+  },
+  {
+   "field": "place.settlementsWithinZone[5]",
+   "claim": "Fox 406 (2020), Steese and Elliott highways intersect, Permafrost Tunnel Research Facility built in 1960s",
+   "url": "https://en.wikipedia.org/wiki/Fox,_Alaska"
+  },
+  {
+   "field": "place.thingsToDo[0]",
+   "claim": "Museum of the North on UAF campus; new building opened 2005; Bus 142 since September 2020",
+   "url": "https://en.wikipedia.org/wiki/University_of_Alaska_Museum_of_the_North"
+  },
+  {
+   "field": "place.thingsToDo[1]",
+   "claim": "Creamer’s Field: former dairy, state purchase 1969, sandhill cranes, swans, geese; over 100 species",
+   "url": "https://en.wikipedia.org/wiki/Creamer%27s_Field_Migratory_Waterfowl_Refuge"
+  },
+  {
+   "field": "place.thingsToDo[2]",
+   "claim": "World Ice Art Championships: Ice Alaska, first championship 1991, Tanana Valley State Fairgrounds since 2018, “arctic diamond”",
+   "url": "https://en.wikipedia.org/wiki/World_Ice_Art_Championships"
+  },
+  {
+   "field": "place.thingsToDo[3]",
+   "claim": "Midnight Sun Game at Growden Memorial Park since 1906; Goldpanners host since 1960",
+   "url": "https://en.wikipedia.org/wiki/Midnight_Sun_Game"
+  },
+  {
+   "field": "place.thingsToDo[4]",
+   "claim": "Chena Hot Springs resort, first low-temperature binary geothermal plant in Alaska; Aurora Ice Museum",
+   "url": "https://en.wikipedia.org/wiki/Chena_Hot_Springs,_Alaska"
+  },
+  {
+   "field": "place.thingsToDo[4]",
+   "claim": "Chena River State Recreation Area: granite tors, trails, public-use cabins; road ends at the resort",
+   "url": "https://en.wikipedia.org/wiki/Chena_River_State_Recreation_Area"
+  },
+  {
+   "field": "place.thingsToDo[5]",
+   "claim": "Pioneer Park opened 1967 as Alaska 67 Centennial Exposition; SS Nenana; Harding car; assembly voted 23 April 2026 to revert to Alaskaland",
+   "url": "https://en.wikipedia.org/wiki/Pioneer_Park_(Fairbanks,_Alaska)"
+  },
+  {
+   "field": "place.thingsToDo[6]",
+   "claim": "Georgeson Botanical Garden, five acres, UAF campus, subarctic horticulture, peonies",
+   "url": "https://en.wikipedia.org/wiki/Georgeson_Botanical_Garden"
+  },
+  {
+   "field": "place.thingsToDo[7]",
+   "claim": "Aurora visible on average more than 200 days per year near Fairbanks; not visible in summer months",
+   "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
+  },
+  {
+   "field": "place.liveSignals",
+   "claim": "Airport 3 mi (4.8 km) southwest of downtown; Condor to Frankfurt in summer; Alaska Railroad northern terminus; median age 28.3 (2020)",
+   "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
+  },
+  {
+   "field": "place.liveSignals",
+   "claim": "Wood-stove curtailment/burn bans part of the nonattainment plan",
+   "url": "https://www.epa.gov/ak/fairbanks-air-quality-plan"
+  },
+  {
+   "field": "experience.seasons.spring",
+   "claim": "Snowpack established by October 18 and remains until April 23 on average; first accumulating snowfall October 1",
+   "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
+  },
+  {
+   "field": "profile.deepSections[1]",
+   "claim": "Ice fog forms around −30 °F (about −34 °C) in Fairbanks",
+   "url": "https://www.uaf.edu/news/archives/2024/ice-fog-not-often-a-part-of-northern-life.php"
+  },
+  {
+   "field": "profile.deepSections[1]",
+   "claim": "Inversion traps woodsmoke; reclassified Serious nonattainment in 2017",
+   "url": "https://www.epa.gov/archive/epa/newsreleases/epa-alaska-work-together-improving-fairbanks-air-quality.html"
+  },
+  {
+   "field": "profile.deepSections[1]",
+   "claim": "November 2026 proposal to split the area into Fairbanks/Goldstream Valley and North Pole; attainment by end of 2027",
+   "url": "https://www.epa.gov/ak/fairbanks-air-quality-plan"
+  },
+  {
+   "field": "profile.climateChange",
+   "claim": "EPA 2016: most of Alaska warmed 3 °F over 60 years, 6 °F in winter; permafrost thawing; wildfires more common",
+   "url": "https://en.wikipedia.org/wiki/Climate_change_in_Alaska"
+  },
+  {
+   "field": "profile.climateChange",
+   "claim": "Fairbanks mean annual +3.9 °F (2.2 °C) 1949–2018; winter +8.1 °F (4.5 °C); 1976–2018 only 0.7 °F, PDO shift",
+   "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
+  },
+  {
+   "field": "history.history[0]",
+   "claim": "Lavelle Young ran aground 8 miles up the Chena, 26 August 1901; Pedro and Gilmore saw smoke; gold on or about 22 July 1902; named March 1902 at Wickersham’s request",
+   "url": "https://en.wikipedia.org/wiki/Felix_Pedro"
+  },
+  {
+   "field": "history.history[0]",
+   "claim": "Incorporated November 1903; bound for Tanacross",
+   "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "Ladd Field from 1938; 7,926 aircraft ferried through by war’s end; Lend-Lease to Soviet Union; Fort Wainwright 1960",
+   "url": "https://en.wikipedia.org/wiki/Ladd_Army_Airfield"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "Tanana Valley agriculture; Harry Badger the Strawberry King; Prudhoe Bay 1968; pipeline supply base",
+   "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
+  },
+  {
+   "field": "history.history[2]",
+   "claim": "3,500-year-old camp on UAF grounds; Fort Wainwright sites over 10,000 years",
+   "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
+  },
+  {
+   "field": "history.history[2]",
+   "claim": "Troth Yeddha’ from Lower Tanana troth (wild potato) and yeddha’ (ridge)",
+   "url": "https://en.wikipedia.org/wiki/Troth_Yeddha%27"
+  },
+  {
+   "field": "history.history[2]",
+   "claim": "Chena River, Lower Tanana Ch’eno’",
+   "url": "https://en.wikipedia.org/wiki/Chena_River"
+  },
+  {
+   "field": "history.deep[0]",
+   "claim": "Alaska Agricultural College and School of Mines 1917; experiment station 1906; classes began 18 September 1922; University of Alaska 1935; cornerstone 1915 by Wickersham",
+   "url": "https://en.wikipedia.org/wiki/University_of_Alaska_Fairbanks"
+  },
+  {
+   "field": "history.deep[0]",
+   "claim": "Constitution drafted in Constitution Hall in winter 1955–56",
+   "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska"
+  },
+  {
+   "field": "history.deep[1]",
+   "claim": "Barnette bought Washington-Alaska Bank 1909, president; bankrupt 4 January 1911, depositors out $1 million; fled March 1911, arrested in Los Angeles; December 1912 not guilty except misdemeanor; “Barnette” as verb",
+   "url": "https://en.wikipedia.org/wiki/E._T._Barnette"
+  },
+  {
+   "field": "history.deep[2]",
+   "claim": "Moose Creek Dam about 40 miles (64 km) up the Chena; diversion to Tanana near North Pole",
+   "url": "https://en.wikipedia.org/wiki/Chena_River"
+  },
+  {
+   "field": "history.deep[3]",
+   "claim": "Yukon Quest since 1984 between Fairbanks and Whitehorse via Dawson City; US and Canadian sides separated in 2022",
+   "url": "https://en.wikipedia.org/wiki/Yukon_Quest"
+  },
+  {
+   "field": "hero",
+   "claim": "Commons file: “Aerial view of Fairbanks, AK skyline”, taken 2 March 2020 by Quintin Soloviev, CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Fairbanks_Alaska_skyline_(Quintin_Soloviev).jpg"
+  }
+ ]
 }
