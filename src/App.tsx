@@ -683,6 +683,9 @@ export default function App() {
       setComparisonLens(v.comparisonLens);
       setRankingExplicitInUrl(v.ranking != null);
       setSuppressPersistedRankingInUrl(v.placeId != null && v.ranking == null);
+      // Navigation owns URL state — drop any transient auto live-fit snapshot so
+      // Back/Forward to an explicit ?r=live-fit entry is not clobbered.
+      liveFitAutoAppliedRef.current = null;
       setRankingRaw(v.ranking ?? loadPersistedRanking());
       setRankingMonthChoice(v.month);
       setClimateScenario(v.scenario ?? "now");
