@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-25T19:15:41.685Z",
-  "placeCount": 226,
-  "generatedCount": 226,
+  "generatedAt": "2026-12-22T16:15:53.205Z",
+  "placeCount": 275,
+  "generatedCount": 275,
   "missing": [],
   "tempOutliersOver2C": [
     {
@@ -50,7 +50,7 @@
       "daymetHigh": 25.93,
       "authoredLow": -9.67,
       "daymetLow": -7.1,
-      "validation": "reviewed-exception"
+      "validation": "validated"
     },
     {
       "id": "ithaca-ny",
@@ -74,7 +74,7 @@
       "daymetHigh": 30.33,
       "authoredLow": -7.53,
       "daymetLow": -5.07,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "grand-marais-mi",
@@ -134,7 +134,7 @@
       "daymetHigh": 24.57,
       "authoredLow": -10.83,
       "daymetLow": -8.37,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "fort-davis-tx",
@@ -146,7 +146,7 @@
       "daymetHigh": 32.47,
       "authoredLow": -0.6,
       "daymetLow": 0.37,
-      "validation": "reviewed-exception"
+      "validation": "validated"
     },
     {
       "id": "marfa-tx",
@@ -182,7 +182,7 @@
       "daymetHigh": 22.5,
       "authoredLow": -7.77,
       "daymetLow": -5.33,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "crested-butte-co",
@@ -206,7 +206,7 @@
       "daymetHigh": 23.77,
       "authoredLow": -10.5,
       "daymetLow": -7.2,
-      "validation": "reviewed-exception"
+      "validation": "validated"
     },
     {
       "id": "marquette-mi",
@@ -266,7 +266,7 @@
       "daymetHigh": 29.93,
       "authoredLow": -13.4,
       "daymetLow": -9.8,
-      "validation": "reviewed-exception"
+      "validation": "validated"
     },
     {
       "id": "lone-pine-ca",
@@ -290,7 +290,7 @@
       "daymetHigh": 29.53,
       "authoredLow": -0.33,
       "daymetLow": -1.23,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "bar-harbor-me",
@@ -326,7 +326,7 @@
       "daymetHigh": 24.77,
       "authoredLow": -11,
       "daymetLow": -4.9,
-      "validation": "reviewed-exception"
+      "validation": "validated"
     },
     {
       "id": "cape-may-nj",
@@ -338,7 +338,7 @@
       "daymetHigh": 28.73,
       "authoredLow": -0.67,
       "daymetLow": -1.1,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "block-island-ri",
@@ -365,6 +365,30 @@
       "validation": "validated"
     },
     {
+      "id": "alta-ut",
+      "name": "Alta",
+      "country": "USA",
+      "dHigh": 2.13,
+      "dLow": 0.1,
+      "authoredHigh": 19.03,
+      "daymetHigh": 21.17,
+      "authoredLow": -9.4,
+      "daymetLow": -9.5,
+      "validation": "validated"
+    },
+    {
+      "id": "mendocino-ca",
+      "name": "Mendocino",
+      "country": "USA",
+      "dHigh": 2.33,
+      "dLow": 1.23,
+      "authoredHigh": 21.43,
+      "daymetHigh": 19.1,
+      "authoredLow": 6.07,
+      "daymetLow": 4.83,
+      "validation": "reviewed-exception"
+    },
+    {
       "id": "tofino-bc",
       "name": "Tofino",
       "country": "Canada",
@@ -374,7 +398,7 @@
       "daymetHigh": 18.27,
       "authoredLow": 2.97,
       "daymetLow": 2.7,
-      "validation": "reviewed-exception"
+      "validation": "validated"
     },
     {
       "id": "gaspe-qc",
@@ -470,7 +494,7 @@
       "daymetHigh": 21.73,
       "authoredLow": -29.33,
       "daymetLow": -26.4,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "sutton-qc",
@@ -482,7 +506,7 @@
       "daymetHigh": 24.8,
       "authoredLow": -14.33,
       "daymetLow": -11.57,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "oaxaca-mx",
@@ -506,7 +530,7 @@
       "daymetHigh": 23.6,
       "authoredLow": 2.7,
       "daymetLow": 6.93,
-      "validation": "reviewed-exception"
+      "validation": "validated"
     },
     {
       "id": "patzcuaro-mx",
@@ -566,19 +590,7 @@
       "daymetHigh": 36.7,
       "authoredLow": 9.03,
       "daymetLow": 8.67,
-      "validation": "grid-only"
-    },
-    {
-      "id": "todos-santos-mx",
-      "name": "Todos Santos",
-      "country": "Mexico",
-      "dHigh": 3.4,
-      "dLow": 0.57,
-      "authoredHigh": 30.8,
-      "daymetHigh": 34.2,
-      "authoredLow": 11.9,
-      "daymetLow": 11.33,
-      "validation": "reviewed-exception"
+      "validation": "validated"
     },
     {
       "id": "tapalpa-mx",
@@ -602,7 +614,7 @@
       "daymetHigh": 32.5,
       "authoredLow": 13,
       "daymetLow": 12,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "morelia-mx",
@@ -626,7 +638,7 @@
       "daymetHigh": 27.63,
       "authoredLow": 7,
       "daymetLow": 5.97,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "cuauhtemoc-mx",
@@ -656,12 +668,12 @@
       "id": "puerto-escondido-mx",
       "name": "Puerto Escondido",
       "country": "Mexico",
-      "dHigh": 2.6,
-      "dLow": 0.93,
+      "dHigh": 2.73,
+      "dLow": 0.77,
       "authoredHigh": 31.23,
-      "daymetHigh": 33.83,
+      "daymetHigh": 33.97,
       "authoredLow": 19.27,
-      "daymetLow": 18.33,
+      "daymetLow": 18.5,
       "validation": "grid-only"
     },
     {
@@ -722,7 +734,7 @@
       "daymetHigh": 26.7,
       "authoredLow": 11.53,
       "daymetLow": 9.63,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "parras-de-la-fuente-mx",
@@ -811,11 +823,19 @@
   ],
   "precipOutliersOver30Pct": [
     {
+      "id": "hood-river-gorge",
+      "name": "Lyle & the Rowena Gap",
+      "biasPct": -39,
+      "authored": 990,
+      "daymet": 604.2,
+      "validation": "validated"
+    },
+    {
       "id": "redfield-ny",
       "name": "Tug Hill Plateau",
-      "biasPct": 30.1,
+      "biasPct": 30.7,
       "authored": 1138,
-      "daymet": 1480.5,
+      "daymet": 1487.5,
       "validation": "reviewed-exception"
     },
     {
@@ -840,15 +860,15 @@
       "biasPct": 60.8,
       "authored": 406,
       "daymet": 652.7,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "mount-charleston-nv",
       "name": "Mount Charleston (Spring Mountains)",
-      "biasPct": 37.1,
+      "biasPct": 75.5,
       "authored": 377,
-      "daymet": 516.8,
-      "validation": "reviewed-exception"
+      "daymet": 661.7,
+      "validation": "validated"
     },
     {
       "id": "tucson-az",
@@ -856,7 +876,31 @@
       "biasPct": -38.6,
       "authored": 444,
       "daymet": 272.7,
-      "validation": "grid-only"
+      "validation": "validated"
+    },
+    {
+      "id": "juneau-ak",
+      "name": "Juneau",
+      "biasPct": 42.9,
+      "authored": 1800.6,
+      "daymet": 2572.3,
+      "validation": "validated"
+    },
+    {
+      "id": "kailua-kona-hi",
+      "name": "Kailua-Kona",
+      "biasPct": 127.3,
+      "authored": 264.3,
+      "daymet": 600.8,
+      "validation": "validated"
+    },
+    {
+      "id": "alta-ut",
+      "name": "Alta",
+      "biasPct": 36.1,
+      "authored": 940.4,
+      "daymet": 1280.2,
+      "validation": "validated"
     },
     {
       "id": "fernie-elk-valley-bc",
@@ -865,14 +909,6 @@
       "authored": 800,
       "daymet": 1174.2,
       "validation": "validated"
-    },
-    {
-      "id": "salt-spring-bc",
-      "name": "Salt Spring Island",
-      "biasPct": 57,
-      "authored": 823,
-      "daymet": 1292.3,
-      "validation": "grid-only"
     },
     {
       "id": "zacatlan-de-las-manzanas-mx",
@@ -888,7 +924,7 @@
       "biasPct": -43.1,
       "authored": 698,
       "daymet": 397,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "xilitla-mx",
@@ -896,7 +932,7 @@
       "biasPct": -30.3,
       "authored": 2176,
       "daymet": 1516.5,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "real-catorce-mx",
@@ -923,30 +959,13 @@
       "validation": "grid-only"
     }
   ],
-  "elevOutliersOver250m": [
-    {
-      "id": "hood-river-gorge",
-      "authored": 70,
-      "grid": 413,
-      "delta": 343,
-      "overrideReason": "Retain zone-floor coordinate despite Daymet grid elevation +343 m; pixel samples steeper canyon wall. Documented elevation mismatch — do not retune lat/lon merely to shrink grid delta.",
-      "validation": "validated"
-    },
-    {
-      "id": "redfield-ny",
-      "authored": 540,
-      "grid": 288,
-      "delta": -252,
-      "overrideReason": "Retain authored plateau coordinate despite Daymet grid elevation −252 m; grid may sample a lower lee slope. Lake-effect snowfall remains station-sourced separately from Daymet SWE.",
-      "validation": "reviewed-exception"
-    }
-  ],
+  "elevOutliersOver250m": [],
   "exactHumidityArrayDupGroups": 0,
   "exactSolarArrayDupGroups": 0,
   "unexplained": [],
   "validationCounts": {
-    "validated": 55,
-    "gridOnly": 126,
-    "reviewedException": 45
+    "validated": 206,
+    "gridOnly": 51,
+    "reviewedException": 18
   }
 }

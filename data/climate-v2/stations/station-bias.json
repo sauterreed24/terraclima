@@ -2544,6 +2544,93 @@
     -1.2
    ],
    "coastalStandIn": true
+  },
+  "todos-santos-mx": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "MXN00003066",
+    "name": "TODOS SANTOS (DGE)",
+    "lat": 23.4333,
+    "lon": -110.2167,
+    "elevationM": 9.8,
+    "distanceKm": 1.8,
+    "elevationDeltaM": -30,
+    "usableYears": 19
+   },
+   "reason": "Town station; fog and sea air hold spring and summer afternoons 2–3 °C below the grid. El Pescadero, 13 km south on the same coast, is also cooler than its grid cell reading; La Muela, inland and 100 m higher, is warmer, as expected away from the sea.",
+   "tmaxDeltaC": [
+    -1.4,
+    -1.5,
+    -2.2,
+    -2.9,
+    -3.3,
+    -3.3,
+    -2.4,
+    -1.6,
+    -1.6,
+    -1.5,
+    -1.5,
+    -1.2
+   ],
+   "tminDeltaC": [
+    0.5,
+    0.4,
+    0.2,
+    0,
+    0.1,
+    0,
+    -0.4,
+    -0.4,
+    -0.2,
+    0.7,
+    0.6,
+    0.6
+   ]
+  },
+  "san-cristobal-mx": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "MXM00076845",
+    "name": "SN. CRISTOBAL LAS CASAS  CHIS",
+    "lat": 16.75,
+    "lon": -92.633,
+    "elevationM": 2116,
+    "distanceKm": 1.5,
+    "elevationDeltaM": -84,
+    "usableYears": 19
+   },
+   "reason": "City synoptic station; the grid spreads the wetter ridges' rain over the valley floor. A second valley station, La Cabaña, is also about 20 % drier than the grid.",
+   "precipRatio": 0.65
+  },
+  "saltillo-mx": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "MXN00005048",
+    "name": "SALTILLO (DGE)",
+    "lat": 25.4333,
+    "lon": -101,
+    "elevationM": 1699.9,
+    "distanceKm": 0.8,
+    "elevationDeltaM": 100,
+    "usableYears": 20
+   },
+   "reason": "City station; the grid is too dry, and El Tunal and Arteaga to the east also measure more than it.",
+   "precipRatio": 1.3
+  },
+  "mount-charleston-nv": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "USC00265400",
+    "name": "MT CHARLESTON FIRE STN",
+    "lat": 36.2594,
+    "lon": -115.6458,
+    "elevationM": 2267.7,
+    "distanceKm": 6.2,
+    "elevationDeltaM": -32,
+    "usableYears": 34
+   },
+   "reason": "Kyle Canyon fire station; the grid is too dry on the Spring Mountains, and the Rainbow Canyon SNOTEL and Lee Canyon both agree (+26 to +27 %).",
+   "precipRatio": 1.28
   }
  }
 }

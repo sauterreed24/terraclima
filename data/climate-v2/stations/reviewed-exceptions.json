@@ -10,7 +10,7 @@
       "status": "reviewed-exception",
       "stations": [],
       "exceptionReason": "elevation-mismatch",
-      "notes": "Tug Hill Plateau: Daymet grid elevation −252 m vs authored plateau elevation; lake-effect snow is station-sourced separately from Daymet SWE. Authored precip also diverges (~30%)."
+      "notes": "Tug Hill: no station within 15 km and 100 m of the village has a long enough record. The anchor was moved to the village (347 m) in round 31. The nearest long record, Highmarket (23 km away and about 200 m higher), is 1–3 °C colder, about what its height explains, and its precipitation agrees with the grid within 1 %. Lake-effect snowfall is station-sourced separately from Daymet snow cover."
     },
     "hood-river-or": {
       "status": "reviewed-exception",
@@ -23,12 +23,6 @@
       "stations": [],
       "exceptionReason": "coastal-exposure",
       "notes": "Island coastal pixel vs authored urban normals; precipitation bias >100% vs authored. Daymet land pixel retained; official station validation pending."
-    },
-    "mount-charleston-nv": {
-      "status": "reviewed-exception",
-      "stations": [],
-      "exceptionReason": "terrain",
-      "notes": "Sky-island / steep terrain: winter lows and precip diverge from authored town normals (>2°C low, >30% precip)."
     },
     "lone-pine-ca": {
       "status": "reviewed-exception",
