@@ -43,7 +43,10 @@ export function scrollDetailRootToSection(
     behavior: options.behavior ?? "smooth",
   });
   if (options.focus) {
-    const heading = target.querySelector<HTMLElement>("summary, h2, h3, h4") ?? target;
+    // A section that names its own title (the Overview's is a paragraph) starts
+    // there; its first h3 can be a screen further down.
+    const title = document.getElementById(target.getAttribute("aria-labelledby") ?? "");
+    const heading = title?.closest<HTMLElement>("summary") ?? title ?? target.querySelector<HTMLElement>("summary, h2, h3, h4") ?? target;
     if (heading.tabIndex < 0) heading.tabIndex = -1;
     heading.focus({ preventScroll: true });
   }

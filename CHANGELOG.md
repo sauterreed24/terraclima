@@ -6,7 +6,7 @@ All notable changes to Terraclima are tracked here.
 
 ### Easier to read, and easier to use from the keyboard
 
-- **Bigger small text on phones:** labels on cards, profiles and Compare are now at least 12 px, where some were 9 or 10.
+- **Bigger small text on phones:** labels on cards, profiles and Compare are now at least 12 px, where some were 9 or 10. Text drawn inside charts and the map keeps its size.
 - **Close and Save stay in reach:** the “On this page” bar in a profile now has both, wherever you are in it.
 - **Compare tells you what changed:** when a fifth place replaces the first, the Compare bar says so and offers Undo. Screen readers now hear every place added or removed.
 - **Surprise me opens at the top** of the place’s profile, with its name and picture, instead of partway down.

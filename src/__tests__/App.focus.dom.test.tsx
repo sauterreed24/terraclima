@@ -19,7 +19,7 @@ vi.mock("../components/VirtualPlaceGrid", () => ({
     <div key={selectedId === ranked[1]?.place.id ? "scrolled" : "start"}>
       {ranked.slice(0, 6).map(({ place }) => (
         <div key={place.id} data-card={place.name}>
-          <button type="button" aria-label={`Open ${place.name} place profile`} onClick={() => openPlace(place.id)} />
+          <button type="button" data-open-place={place.id} aria-label={`Open ${place.name} place profile`} onClick={() => openPlace(place.id)} />
           <button type="button" aria-label={`Compare ${place.name}`} onClick={() => toggleCompare(place.id)} />
         </div>
       ))}
@@ -103,6 +103,30 @@ describe("focus after an overlay closes", () => {
     await waitFor(() => expect(opener.isConnected).toBe(false));
     fireEvent.click(screen.getByRole("button", { name: "Close profile" }));
     await waitFor(() => expect(document.activeElement).toHaveAttribute("aria-label", label));
+  }, TIMEOUT);
+
+  it("tells two places with the same name apart when a shared link closes", async () => {
+    for (const id of ["durango-co", "durango-mx"]) {
+      window.history.replaceState(null, "", `/?p=${id}&q=durango`);
+      renderApp();
+      fireEvent.click(await screen.findByRole("button", { name: "Close profile" }, { timeout: TIMEOUT }));
+      await waitFor(() => expect(document.activeElement).toHaveAttribute("data-open-place", id));
+      cleanup();
+    }
+  }, TIMEOUT);
+
+  it("skips a launcher that is hidden by the time the profile closes", async () => {
+    renderApp();
+    await waitFor(() => expect(cardNames().length).toBe(6), { timeout: TIMEOUT });
+    const opener = screen.getByRole("button", { name: `Open ${cardNames()[0]} place profile` });
+    const compareButton = document.querySelector<HTMLElement>(`[aria-label="Compare ${cardNames()[0]}"]`)!;
+    compareButton.focus();
+    opener.click();
+    // As a real browser treats a control in a closed panel: focus() does nothing.
+    compareButton.blur();
+    compareButton.focus = () => undefined;
+    fireEvent.click(await screen.findByRole("button", { name: "Close profile" }, { timeout: TIMEOUT }));
+    await waitFor(() => expect(opener).toHaveFocus());
   }, TIMEOUT);
 
   it("lands on the place's own card after closing a shared profile link", async () => {

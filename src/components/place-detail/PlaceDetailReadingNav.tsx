@@ -49,7 +49,7 @@ export function PlaceDetailReadingNav({
 }) {
   const reduceMotion = useReducedMotion();
   const mobileStripRef = useRef<HTMLDivElement>(null);
-  const desktopNavRef = useRef<HTMLElement>(null);
+  const desktopListRef = useRef<HTMLUListElement>(null);
   const itemKey = useMemo(() => items.map(i => i.id).join("\0"), [items]);
   const debounceRef = useRef(0);
   const idPrefix = useId();
@@ -85,7 +85,7 @@ export function PlaceDetailReadingNav({
       };
 
       run(mobileStripRef.current, "x");
-      run(desktopNavRef.current, "y");
+      run(desktopListRef.current, "y");
     }, 140);
 
     return () => {
@@ -184,12 +184,12 @@ export function PlaceDetailReadingNav({
         </div>
       </nav>
       <nav
-        ref={desktopNavRef}
-        className="hidden lg:block sticky top-6 self-start max-h-[min(72vh,calc(100vh-5rem))] overflow-y-auto overscroll-contain tc-reading-nav-desktop"
+        className="hidden lg:flex flex-col sticky top-6 self-start max-h-[min(72vh,calc(100vh-5rem))] tc-reading-nav-desktop"
         aria-label="On this page"
       >
         {labelRow}
-        <ul className="space-y-0.5">
+        {/* Only the list scrolls, so Close and Save never leave the bar. */}
+        <ul ref={desktopListRef} className="space-y-0.5 min-h-0 overflow-y-auto overscroll-contain -mx-1 p-1">
           {chapters.map((chapter, chapterIdx) => {
             const chapterActive = chapter.label === chapterOfActive;
             const expanded = chapter.label === openChapter;

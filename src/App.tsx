@@ -412,7 +412,6 @@ export default function App() {
   /** One-shot transient feedback for actions like pressing R on an empty pool or hitting the compare cap. */
   const [transientFeedback, setTransientFeedback] = useState<string | null>(null);
   const { shareStatus, shareFallbackUrl, copyCurrentView, resetShareStatus } = useShareStatus();
-  /** Latest place id to be auto-evicted from compare so the feedback can name it. */
   /** What last changed in Compare: read out, and shown with Undo when a full set dropped a place. */
   const [compareNote, setCompareNote] = useState<{ text: string; undo?: Set<string> } | null>(null);
   const announcedCompareIdsRef = useRef(compareIds);
@@ -508,6 +507,7 @@ export default function App() {
   /** Reference to the trigger that opened the place detail, so we can return focus on close. */
   const detailTriggerRef = useRef<HTMLElement | null>(null);
   const detailTriggerLabelRef = useRef<string | null>(null);
+  const detailTriggerCardRef = useRef<string | undefined>(undefined);
   const lastDetailIdRef = useRef<string | null>(null);
   /** Tracks whether a profile was actually open so first paint never steals focus. */
   const detailWasOpenRef = useRef(Boolean(initialAppState.placeId));
@@ -1277,6 +1277,7 @@ export default function App() {
         detailTriggerRef.current = (document.activeElement as HTMLElement | null) ?? null;
       }
       detailTriggerLabelRef.current = detailTriggerRef.current?.getAttribute("aria-label") ?? null;
+      detailTriggerCardRef.current = detailTriggerRef.current?.dataset?.openPlace;
     }
     const canonical = resolvePlaceId(id);
     if (canonical) {
@@ -1490,21 +1491,29 @@ export default function App() {
     detailWasOpenRef.current = false;
     const trigger = detailTriggerRef.current;
     const triggerLabel = detailTriggerLabelRef.current;
+    const triggerCard = detailTriggerCardRef.current;
     detailTriggerRef.current = null;
     detailTriggerLabelRef.current = null;
-    const closedName = PLACES_BY_ID[lastDetailIdRef.current ?? ""]?.name;
+    // By id, not by label: two places are called Durango.
+    const card = (id: string | null | undefined) =>
+      id ? document.querySelector<HTMLElement>(`[data-open-place="${id}"]`) : null;
     const restoreFocus = (settled: boolean) => {
       const active = document.activeElement;
       if (active && active !== document.body) return;
-      const target = trigger?.isConnected && trigger !== document.body
-        ? trigger
-        : buttonLabelled(triggerLabel)
-          ?? (settled ? buttonLabelled(`Open ${closedName} place profile`) ?? document.getElementById("main-content") : null);
-      if (!target) return;
-      try {
+      const main = document.getElementById("main-content");
+      const targets = [
+        trigger?.isConnected && trigger !== document.body ? trigger : null,
+        triggerCard ? card(triggerCard) : buttonLabelled(triggerLabel),
+        ...(settled ? [card(lastDetailIdRef.current), main] : []),
+      ];
+      // The next one, if this one is hidden (a launcher in a closed panel).
+      for (const target of targets) {
+        if (!target) continue;
         target.focus({ preventScroll: true });
-        if (target !== trigger && target.id !== "main-content") target.scrollIntoView?.({ block: "nearest" });
-      } catch { /* noop */ }
+        if (document.activeElement !== target) continue;
+        if (target !== trigger && target !== main) target.scrollIntoView?.({ block: "nearest" });
+        return;
+      }
     };
     restoreFocus(false);
     const rafId = window.requestAnimationFrame(() => restoreFocus(false));

@@ -226,9 +226,12 @@ export function PlaceDetail({ place, onClose, onCompareToggle, inCompareIds, onP
     clearDossierHash();
   }, [place]);
 
+  const startedPlaceRef = useRef<string | null>(null);
   const coveredPlaceRef = useRef<string | null>(null);
   useEffect(() => {
-    if (occluded) coveredPlaceRef.current = placeId;
+    // A profile that first mounts under an overlay has not started yet: it
+    // still needs its opening focus and any shared section link.
+    if (occluded) coveredPlaceRef.current = startedPlaceRef.current === placeId ? placeId : null;
     if (!placeId || occluded) return;
     const el = panelRef.current;
     if (!el) return;
@@ -243,6 +246,7 @@ export function PlaceDetail({ place, onClose, onCompareToggle, inCompareIds, onP
       }, 300);
       return () => window.clearTimeout(id);
     }
+    startedPlaceRef.current = placeId;
     el.scrollTop = 0;
     let didResolveHash = false;
     let hashResolveAttempts = 0;

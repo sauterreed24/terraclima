@@ -14265,11 +14265,12 @@ html[data-theme="dark"] .detail-zone-divider__eyebrow {
    the climate-scenario control below it, which otherwise covers the last items. */
 .tc-explorer-continuity:has(.tc-shortlist-export__panel) { position: relative; z-index: 30; }
 
-/* Small text on phones: nothing on cards, profiles or Compare under 12px.
+/* Small text on phones: nothing on cards, profiles or Compare under 12px,
+   except text drawn inside charts.
    Capital labels lose some of their spacing so the larger size still fits. */
 @media (max-width: 639px) {
   :root { --tc-min-text: 12px; }
   .text-\[9px\], .text-\[10px\], .text-\[11px\] { font-size: 12px; }
   .chip { font-size: 12px !important; }
-  .uppercase, .chip, .text-caption, [class*="label"] { letter-spacing: 0.04em; }
+  .uppercase, .text-caption, [class*="label"]:not(.place-card__this-month__label, .tc-filter-sheet-trigger__label, .tc-detail-maps__label, .compare-decision-read__scout-label, .compare-verification-checklist__label, svg *) { letter-spacing: 0.04em; }
 }

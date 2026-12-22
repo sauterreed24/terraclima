@@ -471,7 +471,19 @@ describe("useKeyboardShortcuts — compare (V) shortcut", () => {
 });
 
 describe("useKeyboardShortcuts — single-key shortcuts switched off", () => {
-  afterEach(() => { cleanup(); setLetterKeysOn(true); });
+  afterEach(() => { vi.restoreAllMocks(); cleanup(); setLetterKeysOn(true); });
+
+  it("holds for the visit where the browser refuses storage", () => {
+    vi.spyOn(Storage.prototype, "setItem").mockImplementation(() => { throw new Error("blocked"); });
+    const deps = defaults();
+    render(<MountShortcuts {...deps} />);
+    setLetterKeysOn(false);
+    fireEvent.keyDown(window, { key: "t" });
+    expect(deps.setView).not.toHaveBeenCalled();
+    setLetterKeysOn(true);
+    fireEvent.keyDown(window, { key: "t" });
+    expect(deps.setView).toHaveBeenCalledWith("trips");
+  });
 
   it("ignores letters, / and ? but keeps Escape and Ctrl+K", () => {
     const deps = defaults({ selectedId: "sequim-wa", toggleBookmarkSelected: vi.fn() });

@@ -11,6 +11,8 @@
 import { useEffect, useRef } from "react";
 
 const LETTER_KEYS_STORAGE_KEY = "terraclima:letter-keys";
+/** Holds the choice for this visit where the browser refuses storage. */
+let letterKeysThisVisit = true;
 
 /**
  * Whether the single-key shortcuts (letters, / and ?) act. Readers who dictate
@@ -18,14 +20,15 @@ const LETTER_KEYS_STORAGE_KEY = "terraclima:letter-keys";
  * shortcuts list (WCAG 2.1.4). Escape and Ctrl/Cmd+K always work.
  */
 export function letterKeysOn(): boolean {
-  try { return window.localStorage.getItem(LETTER_KEYS_STORAGE_KEY) !== "off"; } catch { return true; }
+  try { return window.localStorage.getItem(LETTER_KEYS_STORAGE_KEY) !== "off" && letterKeysThisVisit; } catch { return letterKeysThisVisit; }
 }
 
 export function setLetterKeysOn(on: boolean): void {
+  letterKeysThisVisit = true;
   try {
     if (on) window.localStorage.removeItem(LETTER_KEYS_STORAGE_KEY);
     else window.localStorage.setItem(LETTER_KEYS_STORAGE_KEY, "off");
-  } catch { /* private mode: nothing to remember it in */ }
+  } catch { letterKeysThisVisit = on; }
 }
 
 export type ShortcutView = "explorer" | "trips" | "collections" | "learn";

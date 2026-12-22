@@ -209,4 +209,11 @@ describe("field note strip theme CSS", () => {
       ruleBody("html[data-theme=\"dark\"] .tc-field-note-strip"),
     ).toMatch(/rgba\(22,\s*38,\s*42|rgba\(13,\s*19,\s*32/);
   });
+
+  it("does not widen the letter spacing of chips and mixed-case labels in the phone text rule", () => {
+    const rule = styles.match(/([^{}]+)\{ letter-spacing: 0\.04em; \}\s*\}\s*$/)?.[1];
+    expect(rule).toContain(".uppercase");
+    expect(rule).not.toMatch(/\.chip\b/);
+    expect(rule).toContain(":not(");
+  });
 });

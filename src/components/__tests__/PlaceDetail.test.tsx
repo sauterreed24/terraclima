@@ -317,6 +317,40 @@ describe("PlaceDetail header accessibility", () => {
     expect(link).toHaveFocus();
   });
 
+  it("starts normally when it first mounts under the shortcuts list", () => {
+    vi.useFakeTimers();
+    const drawer = (occluded: boolean) => (
+      <UnitProvider>
+        <PlaceDetail place={PLACES_BY_ID["sequim-wa"]!} onClose={() => undefined} animateEntry={false} occluded={occluded} />
+      </UnitProvider>
+    );
+    Element.prototype.scrollTo = vi.fn() as unknown as typeof Element.prototype.scrollTo;
+    window.history.replaceState(null, "", "/?p=sequim-wa#pd-risk");
+    const { rerender } = render(drawer(true));
+    const scrollTo = vi.fn();
+    document.querySelector<HTMLElement>("[data-place-detail]")!.scrollTo = scrollTo as unknown as typeof Element.prototype.scrollTo;
+    rerender(drawer(false));
+    vi.advanceTimersByTime(800);
+    expect(scrollTo).toHaveBeenCalled();
+    expect(screen.getByRole("button", { name: "Close profile" })).toHaveFocus();
+    window.history.replaceState(null, "", "/");
+  });
+
+  it("starts the Overview link at the overview's opening, not at its first sub-heading", () => {
+    renderSequim();
+    Element.prototype.scrollTo = vi.fn() as unknown as typeof Element.prototype.scrollTo;
+    fireEvent.click(document.querySelector<HTMLElement>('.tc-reading-nav-mobile a[href="#pd-overview"]')!);
+    expect(document.activeElement).toHaveAttribute("id", "pd-overview-title");
+  });
+
+  it("scrolls only the desktop list, so Close stays in view", () => {
+    renderSequim();
+    const nav = document.querySelector<HTMLElement>(".tc-reading-nav-desktop")!;
+    const scroller = nav.querySelector(".overflow-y-auto")!;
+    expect(nav).not.toHaveClass("overflow-y-auto");
+    expect(scroller).not.toContainElement(within(nav).getByRole("button", { name: "Close this profile" }));
+  });
+
   it("moves focus into the section when an On this page or Fit link is used", () => {
     renderSequim();
     // Left in place: the nav scrolls its own strip on a timer after the click.
