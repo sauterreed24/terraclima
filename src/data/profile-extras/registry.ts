@@ -19,6 +19,7 @@ import { PROFILE_FIELD_LOADERS } from "../generated/corpus/groups";
 import { SITE_HISTORY_GROUP_BY_ID } from "../site-history/group-index";
 import type { SiteHistoryGroup } from "../site-history/registry";
 import type { ProfileFields } from "../../lib/profile-stats-compute";
+import { cropWordsOf } from "./crop-words";
 import { applyPlaceNotes } from "./merge";
 
 type Group = SiteHistoryGroup;
@@ -41,7 +42,7 @@ const failed = new Set<Group>();
 
 const hasFields = (place: Place) => place.citations !== undefined;
 
-/** Hand a loaded group's experience copy and In depth chapter text to search. */
+/** Hand a loaded group's experience copy, In depth chapter text and crop list to search. */
 function indexChapters(data: GroupData): void {
   for (const [id, fields] of Object.entries(data)) {
     const notes = fields.placeNotes;
@@ -53,6 +54,7 @@ function indexChapters(data: GroupData): void {
         settlement: notes.settlementNotes, activity: notes.activityNotes, contrast: notes.contrastNotes,
         immersive: notes.immersive, distinct: notes.distinct, relief: notes.relief,
       } : undefined,
+      cropWordsOf(notes?.growsWell),
     );
   }
 }

@@ -150,6 +150,8 @@ export interface PlaceSearchFields {
   codes: string;
   /** Archetype labels, topographic drivers, biome and Köppen class. */
   classification: string;
+  /** Crops the place's own list says grow well there, singular and plural ("olive olives"). Arrives with the profile files. */
+  crops: string;
   /** The one-sentence summary and the why-distinct mechanism: what the place is about. */
   headline: string;
   /** The immersive summary paragraph. */
@@ -163,19 +165,23 @@ export interface PlaceSearchFields {
 const COUNTRY_SEARCH_ALIASES: Record<Place["country"], string> = {
   USA: "USA United States of America US",
   Canada: "Canada",
-  Mexico: "Mexico",
+  Mexico: "Mexico Mexique",
 };
 
 /** Common names a place's own fields never use (searched as locality). */
 const PLACE_SEARCH_ALIASES: Readonly<Record<string, string>> = {
   // Hilo is the main town of Hawaiʻi Island, widely called the Big Island.
   "hilo-hi": "Big Island, Hawaii Island",
+  // The two atlas places nearest the capital, which has no entry of its own.
+  "toluca-mx": "Mexico City Ciudad de México CDMX",
+  "cuernavaca-mx": "Mexico City Ciudad de México CDMX",
 };
 
 /**
  * Postal and common abbreviations for states, provinces and territories, so
  * "kelowna bc", "la paz bcs" or "yellowknife nwt" find their place whatever
- * the place id happens to end with. Keyed by `Place.region`.
+ * the place id happens to end with; also the official French names of the
+ * Canadian ones. Keyed by `Place.region`.
  */
 export const REGION_SEARCH_ALIASES: Readonly<Record<string, string>> = {
   Alabama: "AL", Alaska: "AK", Arizona: "AZ", Arkansas: "AR", California: "CA", Colorado: "CO",
@@ -187,9 +193,9 @@ export const REGION_SEARCH_ALIASES: Readonly<Record<string, string>> = {
   Ohio: "OH", Oklahoma: "OK", Oregon: "OR", Pennsylvania: "PA", "Rhode Island": "RI",
   "South Carolina": "SC", "South Dakota": "SD", Tennessee: "TN", Texas: "TX", Utah: "UT", Vermont: "VT",
   Virginia: "VA", Washington: "WA", "West Virginia": "WV", Wisconsin: "WI", Wyoming: "WY",
-  Alberta: "AB", "British Columbia": "BC", Manitoba: "MB", "New Brunswick": "NB",
-  "Newfoundland and Labrador": "NL Newfoundland Labrador NFLD", "Northwest Territories": "NT NWT",
-  "Nova Scotia": "NS", Nunavut: "NU", Ontario: "ON", "Prince Edward Island": "PE PEI", Quebec: "QC",
+  Alberta: "AB", "British Columbia": "BC", Manitoba: "MB", "New Brunswick": "NB Nouveau-Brunswick",
+  "Newfoundland and Labrador": "NL Newfoundland Labrador NFLD Terre-Neuve-et-Labrador", "Northwest Territories": "NT NWT Territoires du Nord-Ouest",
+  "Nova Scotia": "NS Nouvelle-Écosse", Nunavut: "NU", Ontario: "ON", "Prince Edward Island": "PE PEI Île-du-Prince-Édouard", Quebec: "QC",
   Saskatchewan: "SK", Yukon: "YT",
   "Baja California": "BC", "Baja California Sur": "BCS", Campeche: "Camp", Chiapas: "Chis",
   Chihuahua: "Chih", Coahuila: "Coah", Durango: "Dgo", "Estado de México": "Edomex Mex",
@@ -246,6 +252,8 @@ interface DeferredSearchProse {
   chapters: readonly string[];
   /** One-line notes (index by index, round 19) and the long texts (round 31). */
   notes?: DeferredSearchNotes;
+  /** Crop words from the grows-well list, both number forms. */
+  crops?: readonly string[];
 }
 export interface DeferredSearchNotes {
   settlement?: readonly (string | null)[];
@@ -255,6 +263,11 @@ export interface DeferredSearchNotes {
   immersive?: string;
   distinct?: string;
   relief?: string;
+}
+/** Crop words any place lists as growing well: these match as whole words, so "olive" is not Oliver. */
+const CROP_WORDS = new Set<string>();
+export function isCropWord(word: string): boolean {
+  return CROP_WORDS.has(word);
 }
 const DEFERRED_SEARCH_PROSE = new Map<string, DeferredSearchProse>();
 let deferredProseVersion = 0;
@@ -267,13 +280,15 @@ export function addDeferredSearchProse(
   experience: readonly string[],
   chapters: readonly string[],
   notes?: DeferredSearchNotes,
+  crops: readonly string[] = [],
 ): void {
   const hasNotes = Boolean(
     notes?.settlement?.length || notes?.activity?.length || notes?.contrast?.length
     || notes?.immersive || notes?.distinct || notes?.relief,
   );
-  if ((experience.length === 0 && chapters.length === 0 && !hasNotes) || DEFERRED_SEARCH_PROSE.has(id)) return;
-  DEFERRED_SEARCH_PROSE.set(id, { experience, chapters, ...(hasNotes ? { notes } : {}) });
+  if ((experience.length === 0 && chapters.length === 0 && !hasNotes && crops.length === 0) || DEFERRED_SEARCH_PROSE.has(id)) return;
+  DEFERRED_SEARCH_PROSE.set(id, { experience, chapters, crops, ...(hasNotes ? { notes } : {}) });
+  for (const word of crops) CROP_WORDS.add(word);
   deferredProseVersion++;
 }
 
@@ -326,6 +341,7 @@ export function getPlaceSearchFields(place: Place): PlaceSearchFields {
       place.biome,
       place.koppen,
     ]),
+    crops: searchField(deferred?.crops ?? []),
     headline: searchField([place.summaryShort ?? "", place.whyDistinct ?? deferred?.notes?.distinct ?? ""]),
     summary: normalizeSearchText(place.summaryImmersive ?? deferred?.notes?.immersive ?? ""),
     prose: searchField([

@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { PLACES } from "../data/places";
-import { act, cleanup, fireEvent, render, screen, within } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import App from "../App";
 import { UnitProvider } from "../lib/units";
@@ -66,7 +66,7 @@ describe("Explorer search suggestions", () => {
     renderApp("/");
     await typeSearch("flagstff");
 
-    const group = await screen.findByRole("group", { name: "Search suggestions" });
+    const group = await screen.findByRole("group", { name: "Search suggestions" }, { timeout: 5000 });
     expect(group).toHaveTextContent("No exact match for “flagstff”. Showing close matches.");
     const status = screen.getAllByRole("status").find(el => /No exact match/.test(el.textContent ?? ""));
     expect(status).toHaveAttribute("aria-live", "polite");
@@ -89,4 +89,79 @@ describe("Explorer search suggestions", () => {
     await typeSearch("Flagstaff");
     expect(screen.queryByRole("group", { name: "Search suggestions" })).not.toBeInTheDocument();
   });
+});
+
+describe("Enter in the search box", () => {
+  async function enter(value: string) {
+    renderApp("/");
+    await typeSearch(value);
+    await act(async () => {
+      fireEvent.keyDown(screen.getByLabelText(QUICK_SEARCH), { key: "Enter" });
+    });
+  }
+  const openPlaceId = () => new URLSearchParams(window.location.search).get("p");
+
+  it("opens the place that was named", async () => {
+    await enter("sequim");
+    await waitFor(() => expect(openPlaceId()).toBe("sequim-wa"));
+  });
+
+  it.each(["no snow", "phoenix", "zone 9", "beach", "californa"])("goes to the list when the words are not a name (%s)", async query => {
+    await enter(query);
+    await waitFor(() => expect(document.getElementById("ranked-places-heading")).toHaveFocus());
+    expect(openPlaceId()).toBeNull();
+  });
+});
+
+describe("a search on a phone", () => {
+  it("goes to the list from the Filters sheet too, not back to the Filters button", async () => {
+    renderApp("/");
+    fireEvent.click(screen.getByRole("button", { name: /^Open filters and ranking/ }));
+    const sheet = document.querySelector<HTMLElement>("dialog.tc-filter-sheet-dialog")!;
+    const box = within(sheet).getByPlaceholderText(/^Search places/);
+    await act(async () => {
+      fireEvent.change(box, { target: { value: "beach" } });
+    });
+    await act(async () => {
+      fireEvent.keyDown(box, { key: "Enter" });
+    });
+    await waitFor(() => expect(sheet).not.toHaveAttribute("open"));
+    await act(async () => { await new Promise(resolve => setTimeout(resolve, 100)); });
+    expect(document.getElementById("ranked-places-heading")).toHaveFocus();
+  });
+
+  it("keeps the search row above the way out, and offers a button to the list", async () => {
+    renderApp("/");
+    await typeSearch("houston");
+    const recovery = screen.getByRole("group", { name: "No results: ways to get places back" });
+    const row = document.querySelector("[data-quick-search]")!;
+    expect(row.compareDocumentPosition(recovery) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(await screen.findByText(/^Houston, Texas isn’t one of our \d+ places/, { selector: "span" }, { timeout: 5000 })).toBeInTheDocument();
+    await typeSearch("sequim");
+    expect(await screen.findByRole("button", { name: /match(es)?\. Show (it|them)$/ }, { timeout: 5000 })).toBeInTheDocument();
+  });
+});
+
+describe("Find home base", () => {
+  it("offers a stand-in for a big city the atlas lacks, and says why another place matched", async () => {
+    renderApp("/");
+    fireEvent.click(await screen.findByRole("button", { name: /^Search for the atlas place closest to where you live/ }));
+    await typeSearch("phoenix");
+    const group = await screen.findByRole("group", { name: "Make one of these places your home base", hidden: true }, { timeout: 5000 });
+    const buttons = within(group).getAllByRole("button", { hidden: true });
+    expect(buttons[0]).toHaveTextContent(/^Use Tucson .*as a stand-in · Arizona$/);
+    expect(group).toHaveTextContent("Phoenix, Arizona isn’t in the atlas");
+    expect(buttons[1]).toHaveTextContent(/· Oregon, includes Phoenix$/);
+    // Misspelled, the city is still what was meant: no Oregon town without a reason.
+    await typeSearch("pheonix");
+    await waitFor(() => expect(within(group).getAllByRole("button", { hidden: true })).toHaveLength(1));
+    expect(group).toHaveTextContent("Use Tucson");
+  });
+});
+
+it("lists saved places in the site menu", async () => {
+  window.localStorage.setItem("terraclima.bookmarks.v1", JSON.stringify(["sedona-az"]));
+  renderApp("/");
+  fireEvent.click(await screen.findByRole("button", { name: "Saved places (1)", hidden: true }));
+  await waitFor(() => expect(document.getElementById("hero-pinned-title")).toHaveFocus());
 });

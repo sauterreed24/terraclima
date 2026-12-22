@@ -84,12 +84,13 @@ The URL-sync effect in `App.tsx` decides between `pushState` and `replaceState`.
 
 | Action | History | Entry flags |
 |--------|---------|-------------|
-| Open a profile (card, map, list, search Enter, Surprise me) | **push** | `tcPlace`, `tcDepth: 1` |
+| Open a profile (card, map, list, search Enter on a place's name, Surprise me) | **push** | `tcPlace`, `tcDepth: 1` |
 | Hop from one open profile to another (climate twins, nearby) | **push** | `tcPlace`, `tcDepth` + 1 |
 | Open Compare | **push** | `tcCompare` (plus `tcPlace`/`tcDepth` + 1 over an in-app profile) |
 | Switch top-level view (Atlas / Trips / Collections / Learn) | **push** | none |
 | Search text, filters, Goals / Must-haves, ranking, month, climate layer, theme, compare picks, compare lens, home base | **replace** | keeps the entry's flags |
 
+- Enter on a search that did not name a place ("no snow", "zone 9") scrolls to the list and adds no history entry.
 - **Browser Back/Forward** restores state from the target entry's query string. One exception keeps a selection from being lost: when Back/Forward leaves an open profile or an open Compare, the **compare set as it is now** is carried onto the target entry (phones close overlays with Back, and picks made inside must survive).
 - **Closing a profile in-app** (X, Esc, scrim) goes back `tcDepth` entries to the page the profile chain was opened from and removes **only `p`**: compare picks, home base, and anything else changed while the profile was open are written onto that entry. A deep-linked or reloaded profile (no `tcPlace`) closes in place with `replaceState`.
 - **Closing Compare in-app** goes back one entry when the current entry has `tcCompare`, again keeping every other piece of state; otherwise it closes in place (`cmpopen=0` for a 2+ set). Opening a profile from inside Compare pushes the profile over the Compare entry, so Back from that profile returns to Compare.

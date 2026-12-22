@@ -33,17 +33,24 @@
 // tiers 0–6 at all, the first tier that has matches is admitted regardless,
 // so a query is never emptied by the gate alone.
 //
-// Typos. The fuzzy pass runs only when the exact pass returns nothing, and
-// only against name and locality words: Damerau–Levenshtein distance ≤ 1 for
+// Typos. The fuzzy pass runs only when the exact pass returns nothing (or only
+// the middle of a name: "ashville" in Nashville), and only against name and locality words: Damerau–Levenshtein distance ≤ 1 for
 // tokens of 5–7 letters, ≤ 2 for 8+, and two dropped letters for 7
 // ("ashvile" → Asheville).
+//
+// Crops. A word some place lists as growing well ("olive", "wine") matches
+// those lists (headline tier; classification when the headline names it too),
+// and everything else only as a whole word, singular or plural: not the Oliver
+// Mansion, not Brandywine. A town it begins (Cornwall, half typed) comes last.
+//
+// "zone 9b" is a filter on the USDA hardiness zone, not two words.
 //
 // Abbreviations. "mt", "ft", "pt", "st" and a few more also match their
 // spelled-out word, and the reverse, as whole words (`WORD_VARIANTS`).
 // ============================================================
 
 import type { Place } from "../types";
-import { PLACES, getPlaceSearchFields, normalizeSearchText, type PlaceSearchFields } from "../data/places";
+import { PLACES, getPlaceSearchFields, isCropWord, normalizeSearchText, type PlaceSearchFields } from "../data/places";
 
 export const SEARCH_TIER = {
   nameExact: 0,
@@ -72,7 +79,7 @@ export function distinctiveLimit(poolSize: number): number {
 const NO_MATCH = 99;
 
 /** Function words dropped from multi-word queries ("places in oregon" → "places oregon"). */
-const STOPWORDS = new Set(["the", "a", "an", "in", "of", "and", "or", "near", "for", "with", "to", "at", "on"]);
+const STOPWORDS = new Set(["the", "a", "an", "in", "of", "and", "or", "near", "for", "with", "to", "at", "on", "like", "similar"]);
 
 export interface SearchToken {
   /** Normalized text, no padding; a quoted phrase keeps its inner spaces. */
@@ -110,7 +117,11 @@ export interface ParsedSearchQuery {
   tokens: SearchToken[];
 }
 
-/** Split a raw query into AND-ed tokens; `"quoted phrases"` stay together. */
+/**
+ * Split a raw query into AND-ed tokens; `"quoted phrases"` stay together. The Spanish and French names
+ * of the USA and British Columbia are swapped here rather than indexed as aliases, because their first
+ * letters are what people type for Estado de México and Colorado.
+ */
 export function parseSearchQuery(raw: string | null | undefined): ParsedSearchQuery {
   const input = raw ?? "";
   const tokens: SearchToken[] = [];
@@ -131,7 +142,10 @@ export function parseSearchQuery(raw: string | null | undefined): ParsedSearchQu
     push(phrase, phrase.includes(" "));
   }
   rest += input.slice(last);
-  const words = normalizeSearchText(rest).trim().split(" ").filter(Boolean);
+  const words = normalizeSearchText(rest)
+    .replace(/ (?:estados unidos|etats unis|ee ?uu) /, " usa ")
+    .replace(/ colombie britannique /, " british columbia ")
+    .trim().split(" ").filter(Boolean);
   const meaningful = words.filter(w => !STOPWORDS.has(w));
   // A query made only of stopwords ("the") is still a query.
   for (const w of meaningful.length > 0 || tokens.length > 0 ? meaningful : words) push(w, false);
@@ -145,6 +159,40 @@ export function parseSearchQuery(raw: string | null | undefined): ParsedSearchQu
     }
   }
   return { normalized: normalizeSearchText(input).trim(), tokens };
+}
+
+/** A span of half zones: 9a is 18 and 9b is 19, so "9" is [18, 19]. */
+type ZoneSpan = readonly [lo: number, hi: number];
+
+const ZONE_NUMBER = "\\d{1,2}\\s*[ab]?\\b";
+const ZONE = new RegExp(
+  "\\b(?:(?:(?:usda|hardiness|growing|plant) +)*zones?|usda|hardiness)\\s*" +
+  `(${ZONE_NUMBER}(?:\\s*(?:-|–|/|,|&|\\bto\\b|\\band\\b|\\bor\\b)\\s*${ZONE_NUMBER})*)`, "i");
+/** "9b" on its own. */
+const BARE_HALF_ZONE = /^\s*(\d{1,2}\s*[ab])\s*$/i;
+
+function zoneSpan(zone: string): ZoneSpan {
+  const [, number, half] = /(\d+)\s*([ab])?/i.exec(zone)!;
+  const lo = Number(number) * 2;
+  return [half?.toLowerCase() === "b" ? lo + 1 : lo, half?.toLowerCase() === "a" ? lo : lo + 1];
+}
+
+/** The hardiness zones asked for in the query ("zone 9", "usda zone 9b", "zones 8 and 9", "zone 9-10"), or null. */
+export function hardinessZoneQuery(query: string | null | undefined): { spans: ZoneSpan[]; rest: string } | null {
+  const pattern = BARE_HALF_ZONE.test(query ?? "") ? BARE_HALF_ZONE : ZONE;
+  const asked = pattern.exec(query ?? "")?.[1];
+  if (!asked) return null;
+  const spans = asked.split(/[/,&]|\band\b|\bor\b/i).map((part): ZoneSpan => {
+    const ends = (part.match(/\d+\s*[ab]?/gi) ?? []).map(zoneSpan).flat();
+    return [Math.min(...ends), Math.max(...ends)];
+  });
+  return { spans, rest: query!.replace(pattern, " ") };
+}
+
+/** "9b equiv.", "9a/9b" and "10b/11a" hold several zones; a zone without a letter ("11") covers both halves. */
+function inHardinessZone(place: Place, spans: readonly ZoneSpan[]): boolean {
+  return (String(place.climate.hardinessZone ?? "").match(/\d+[ab]?/g) ?? []).map(zoneSpan)
+    .some(([lo, hi]) => spans.some(span => lo <= span[1] && hi >= span[0]));
 }
 
 function fieldHas(field: string, token: SearchToken, wholeWord: boolean): boolean {
@@ -185,7 +233,33 @@ function isDescriptiveWord(word: string): boolean {
   return DESCRIPTIVE_WORDS.has(word);
 }
 
+/** "peaches" → "peach": the crop list holds both forms, so the plural finds and orders the same places. */
+function singularCrop(word: string): string {
+  return [word.replace(/ies$/, "y"), word.replace(/s$/, ""), word.replace(/es$/, "")]
+    .find(base => base !== word && isCropWord(base)) ?? word;
+}
+
+/** A crop word: whole words only, singular or plural, best where the place both grows it and is known for it. */
+function cropTier(fields: PlaceSearchFields, typed: string): number {
+  const crop = singularCrop(typed);
+  const forms = [crop, `${crop}s`, `${crop}es`, crop.replace(/y$/, "ies")];
+  const has = (field: string) => forms.some(form => field.includes(` ${form} `));
+  if (has(fields.name)) return SEARCH_TIER.nameWord;
+  if (has(fields.locality)) return SEARCH_TIER.locality;
+  // Listed as a crop and named in the headline (Palisade's peaches) leads; listed only comes next.
+  const grown = has(fields.crops);
+  const headline = has(fields.headline);
+  if (has(fields.classification) || (grown && headline)) return SEARCH_TIER.classification;
+  if (grown || headline) return SEARCH_TIER.headline;
+  if (has(fields.summary)) return SEARCH_TIER.summary;
+  if (has(fields.prose)) return SEARCH_TIER.prose;
+  // "corn" may be a half-typed Cornwall: kept, last.
+  const startsName = fieldHas(fields.name, { text: typed, phrase: false }, false) || fieldHas(fields.locality, { text: typed, phrase: false }, false);
+  return startsName || has(fields.crossReference) ? SEARCH_TIER.crossReference : NO_MATCH;
+}
+
 function literalTokenTier(fields: PlaceSearchFields, token: SearchToken): number {
+  if (!token.phrase && isCropWord(token.text)) return cropTier(fields, token.text);
   const short = token.text.length < 3;
   if (fieldHas(fields.name, token, false)) return SEARCH_TIER.nameWord;
   if (!short && !token.phrase && fields.name.includes(token.text)) return SEARCH_TIER.namePart;
@@ -303,6 +377,15 @@ export interface PlaceSearchResult {
  * `getPlaceSearchFields`, so a keystroke costs a few `includes` per place.
  */
 export function searchPlaces(places: readonly Place[], query: string | null | undefined): PlaceSearchResult {
+  const zoned = hardinessZoneQuery(query);
+  if (zoned) {
+    const rest = searchPlaces(places, zoned.rest);
+    const inZone = places.filter(p => inHardinessZone(p, zoned.spans) && (rest.mode === "none" || rest.rankByPlace.has(p)));
+    return {
+      mode: rest.mode === "fuzzy" ? "fuzzy" : "exact",
+      rankByPlace: new Map(inZone.map(p => [p, rest.rankByPlace.get(p) ?? SEARCH_TIER.classification * 100])),
+    };
+  }
   const parsed = parseSearchQuery(query);
   const rankByPlace = new Map<Place, number>();
   if (parsed.tokens.length === 0) return { mode: "none", rankByPlace };
@@ -373,11 +456,16 @@ export function searchPlaces(places: readonly Place[], query: string | null | un
     const phraseRank = phraseTier === NO_MATCH ? Infinity : phraseTier * 100;
     rankByPlace.set(places[i]!, Math.min(tokenRank, phraseRank));
   }
-  if (rankByPlace.size > 0) return { mode: "exact", rankByPlace };
+  // Only the middle of a name matched ("ashville" in Nashville): most likely a slip for a name that
+  // starts with the same letter (Asheville), so look for one before settling for the middle.
+  const midNameOnly = rankByPlace.size > 0 &&
+    Math.floor(Math.min(...rankByPlace.values()) / 100) === SEARCH_TIER.namePart;
+  if (rankByPlace.size > 0 && !midNameOnly) return { mode: "exact", rankByPlace };
 
   // Typo-tolerant fallback: every token must match — exactly at a name /
   // locality / classification / headline tier, or within its typo budget
   // against a name or locality word.
+  const fuzzy = new Map<Place, number>();
   for (let i = 0; i < places.length; i++) {
     const f = fields[i]!;
     let total = 0;
@@ -386,7 +474,7 @@ export function searchPlaces(places: readonly Place[], query: string | null | un
     for (let t = 0; t < parsed.tokens.length; t++) {
       const token = parsed.tokens[t]!;
       const exactTier = tiers[t]![i]!;
-      if (exactTier <= SEARCH_TIER.headline) {
+      if (exactTier <= SEARCH_TIER.headline && !(midNameOnly && exactTier === SEARCH_TIER.namePart)) {
         // A short exact word ("fe") that is a whole word here beats one that is
         // only the start of a longer word ("Felton"): "sante fe" → Santa Fe.
         if (exactTier <= SEARCH_TIER.namePart && !` ${f.name} ${f.locality} `.includes(` ${token.text} `)) total += 1;
@@ -394,8 +482,9 @@ export function searchPlaces(places: readonly Place[], query: string | null | un
       }
       const budget = token.phrase ? 0 : typoBudget(token.text);
       const inName = budget > 0 ? fuzzyFieldDistance(f.name, token.text, budget) : null;
-      const inLocality = budget > 0 && inName == null ? fuzzyFieldDistance(f.locality, token.text, budget) : null;
-      if (inName == null && inLocality == null) {
+      const inLocality = budget > 0 && inName == null && !midNameOnly ? fuzzyFieldDistance(f.locality, token.text, budget) : null;
+      // A half step in the distance means another first letter.
+      if ((inName == null && inLocality == null) || (midNameOnly && inName! % 1 !== 0)) {
         ok = false;
         break;
       }
@@ -403,14 +492,47 @@ export function searchPlaces(places: readonly Place[], query: string | null | un
       // Name typos outrank locality typos; fewer edits outrank more.
       total += inName != null ? inName * 10 : inLocality! * 10 + 5;
     }
-    if (ok && fuzzyHits > 0) rankByPlace.set(places[i]!, SEARCH_TIER.fuzzy * 100 + Math.min(total, 99));
+    if (ok && fuzzyHits > 0) fuzzy.set(places[i]!, SEARCH_TIER.fuzzy * 100 + Math.min(total, 98));
   }
-  return { mode: rankByPlace.size > 0 ? "fuzzy" : "exact", rankByPlace };
+  if (fuzzy.size === 0) return { mode: "exact", rankByPlace };
+  // The mid-name matches stay in the list, behind the likelier names.
+  for (const place of rankByPlace.keys()) if (!fuzzy.has(place)) fuzzy.set(place, SEARCH_TIER.fuzzy * 100 + 99);
+  return { mode: "fuzzy", rankByPlace: fuzzy };
 }
 
 /** Tier of a rank value from {@link PlaceSearchResult.rankByPlace}. */
 export function searchTierOfRank(rank: number): SearchTier {
   return Math.floor(rank / 100) as SearchTier;
+}
+
+/**
+ * Whether the query names `place` (its best match), so Enter may open the profile: its short or full
+ * name or a close misspelling, with or without the state; the unfinished start of a name only it has;
+ * or, when `only` says it is the single result, a town in it. Not a word from a name ("beach" is not
+ * Cannon Beach), nor a name two places share ("durango").
+ */
+export function searchNamesPlace(query: string, place: Place, only = false): boolean {
+  const f = getPlaceSearchFields(place);
+  const kept = (text: string) => normalizeSearchText(text).trim().split(" ").filter(w => !STOPWORDS.has(w)).join(" ");
+  const core = kept(f.nameCore);
+  const region = `${normalizeSearchText(place.region)}${f.codes}`;
+  const towns = only ? [place.municipality ?? "", ...(place.settlementsWithinZone ?? []).map(s => s.name)].map(kept) : [];
+  const { mode, rankByPlace } = searchPlaces(PLACES, query);
+  const { normalized, tokens } = parseSearchQuery(query);
+  const words = tokens.flatMap(t => t.text.split(" "));
+  const namesakes = [...rankByPlace.keys()].filter(p => kept(getPlaceSearchFields(p).nameCore) === core).length;
+  for (const left = [...words]; left.length > 0; left.pop()) {
+    const typed = left.join(" ");
+    if (typed === core) return namesakes === 1 || left.length < words.length;
+    if (mode === "exact" && towns.includes(typed)) return true;
+    const start = core.split(" ").slice(0, left.length).join(" ");
+    const slips = typed.length < 5 ? Infinity : editDistance(typed, start, 2);
+    if (mode === "fuzzy" && (slips <= 1 || (slips === 2 && isSubsequence(typed, start)))) return true;
+    if (!region.includes(` ${left[left.length - 1]!} `)) break;
+  }
+  const starts = [...rankByPlace.values()].filter(rank => searchTierOfRank(rank) <= SEARCH_TIER.nameStart).length;
+  return normalized === f.name.trim() || (starts === 1 && normalized.length >= 4 && searchTierOfRank(rankByPlace.get(place) ?? Infinity) <= SEARCH_TIER.nameStart
+    && !isDescriptiveWord(words[words.length - 1]!));
 }
 
 export interface PlaceSearchSuggestion {
@@ -441,12 +563,15 @@ export function suggestPlaceSearches(
   limit = 3,
 ): PlaceSearchSuggestion[] {
   const parsed = parseSearchQuery(query);
-  if (parsed.tokens.length === 0 || limit <= 0) return [];
+  // "zone 9b" is a filter, not a misspelled "Lone Pine".
+  if (parsed.tokens.length === 0 || limit <= 0 || hardinessZoneQuery(query)) return [];
   const found = searchPlaces(places, query);
   if (found.mode === "exact" && found.rankByPlace.size > 0) return [];
 
   const tokens = parsed.tokens.filter(t => !t.phrase).map(t => t.text);
   if (tokens.length === 0) return [];
+  // In a sentence, a loose resemblance is noise ("cheap" → Chiapas): some word must be a name, give or take a letter.
+  const sentence = parsed.normalized.split(" ").length >= 3;
   const budgetFor = (token: string) => (token.length >= 4 ? typoBudget(token) + 1 : 0);
 
   interface Candidate extends PlaceSearchSuggestion { score: number }
@@ -455,6 +580,7 @@ export function suggestPlaceSearches(
     const words = normalized.trim().split(" ").filter(Boolean);
     let score = 0;
     let matched = 0;
+    let close = false;
     for (const token of tokens) {
       const budget = budgetFor(token);
       let best: number | null = null;
@@ -468,9 +594,10 @@ export function suggestPlaceSearches(
       }
       if (best == null) continue;
       matched += 1;
+      if (best <= (token.length >= 5 ? 1 : 0)) close = true;
       score += best;
     }
-    if (matched === 0) return;
+    if (matched === 0 || (sentence && !close)) return;
     // Unmatched query tokens cost more than any typo; region suggestions rank just behind equally close places.
     const total = score + (tokens.length - matched) * 10 + (kind === "region" ? 0.25 : 0);
     const key = `${kind}:${label.toLowerCase()}`;

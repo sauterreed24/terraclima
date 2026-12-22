@@ -33,6 +33,15 @@ All notable changes to Terraclima are tracked here.
 - **Dark theme:** the must-have menus are readable; they were white text on a white field.
 - **Clearer words:** cards say “Housing pressure 98/100” and “Remoteness 40/100”; the Remote Work goal no longer promises mild winters; places with elevated smoke are no longer described as easy on smoke.
 
+### Search answers what people type
+
+- **Big cities:** the atlas has no Phoenix, Denver or Houston. Searching for one of about 100 large cities now says so and lists the three nearest places with their distance. Find home base offers a stand-in with a similar climate (Tucson for Phoenix) and says why any other place matched.
+- **Wishes:** “no snow”, “not too hot”, “near the ocean” or “sunny” used to match only the words, so “no snow” listed snowbelts. The search now offers the filter that uses the climate figures. “Like Asheville but drier” leads to Asheville’s climate twins.
+- **Enter opens a place only when you named one.** Otherwise it takes you to the list.
+- **Gardeners:** “olive”, “avocado” or “wine” finds the places that list the crop as growing well, and “zone 9b” finds the places in that hardiness zone.
+- **Spelling and languages:** “ashville” finds Asheville. French names of provinces, Mexique, Estados Unidos and Ciudad de México work, and a few common Spanish and French words (nieve, costa) offer the English one.
+- **On phones:** typing shrinks the intro and shows a button to the results. When nothing matches, the way out sits under the search box, clear of the Filters button. The menu lists your saved places.
+
 ### The older places, upgraded: twelfth six (Valentine, Loess Hills, Flint Hills, Eureka Springs, Brookings, Medford)
 
 - **Six more places brought to full depth:** Valentine and the Nebraska Sandhills, the Loess Hills, the Flint Hills, Eureka Springs, Brookings and Medford. Every statement was checked against a source by a separate checker (127 corrected, 16 removed), and a third check of 36 random statements found none wrong; three that could not be confirmed or overstated were reworded. The two regions now say which town their climate figures describe, Valentine’s fire risk reflects Nebraska’s record 2026 Morrill Fire, and Valentine’s and the Flint Hills’ snowfall charts come from their stations’ official averages.
