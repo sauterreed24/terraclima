@@ -1,5 +1,6 @@
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { drawerPanelTransition, scrimFadeTransition } from "../lib/device-profile";
+import { hardinessZoneLabel } from "../lib/hardiness";
 import { use, useState, useEffect, useMemo, useRef, useId, useCallback, type KeyboardEvent as ReactKeyboardEvent } from "react";
 import { useFocusTrap } from "../hooks/use-focus-trap";
 import { useElementIsolation } from "../hooks/use-element-isolation";
@@ -1411,7 +1412,7 @@ function DetailBody({
           <div className="space-y-2">
             <KeyValue label="Mean annual precipitation" value={fmtPrecip(annualP, dist)} />
             <KeyValue label="Frost-free days (est.)" value={`${place.climate.frostFreeDays ?? "—"}`} />
-            <KeyValue label="Hardiness zone" value={place.climate.hardinessZone ?? place.growability.hardinessZone ?? "—"} />
+            <KeyValue label="Hardiness zone" value={hardinessZoneLabel(place)} />
             {place.climate.chillHours != null ? <KeyValue label="Chill hours (est.)" value={`${place.climate.chillHours}`} /> : null}
             <KeyValue label="Summer day-to-night swing" value={place.climate.diurnalSummerC != null ? fmtDelta(place.climate.diurnalSummerC, temp, { digits: 0, signed: false }) : "—"} />
             <KeyValue label="Biome" value={prose(place.biome)} />

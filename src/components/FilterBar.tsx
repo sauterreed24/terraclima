@@ -823,7 +823,7 @@ function LiveFinderPanel({
         <LimitSelect
           id={`${liveControlBaseId}-zone-floor`}
           label={LIVE_FIT_LIMIT_LABELS.minHardinessZone}
-          hint="Coldest zone you accept, as mapped today. No zone: left out."
+          hint="Coldest zone you accept, as mapped today. Canada uses its own scale. No zone: left out."
           value={filters.minHardinessZone}
           values={LIVE_FIT_HARDINESS_FLOORS}
           optionLabel={value => `${value} or warmer`}

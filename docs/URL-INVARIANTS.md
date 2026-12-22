@@ -36,7 +36,7 @@ Hydration uses [`filterStateFromValidated()`](../src/lib/scoring.ts) from valida
 | `fire` | **Max fire risk** | Allowlisted in `LIVE_FIT_RISK_CEILINGS`: `low`, `moderate`, `elevated` (matches FilterBar selects; unknown tokens like `high` / `extreme` are dropped) |
 | `risk` | **Max overall risk**. The nine-hazard average must be at most 1.5 (`low`) or 2 (`moderate`) with no hazard rated high or worse; `elevated` only rules out a very-high hazard | Same allowlist as `fire` |
 | `smoke` | **Max smoke risk** | Same allowlist as `fire` |
-| `zone` | **Hardiness zone**: coldest USDA zone allowed (`8` keeps 8a and warmer; a record with two zones counts as the colder) | Allowlisted (`LIVE_FIT_HARDINESS_FLOORS`: 7, 8, 9, 10) |
+| `zone` | **Hardiness zone**: coldest zone allowed, USDA scale in the US and Mexico and the federal scale in Canada (`8` keeps 8a and warmer; a record with two zones counts as the colder) | Allowlisted (`LIVE_FIT_HARDINESS_FLOORS`: 7, 8, 9, 10) |
 | `house` | **Housing pressure** ceiling (0–100, lower is easier) | Allowlisted (`LIVE_FIT_LIVED_CEILINGS`: 35, 60) |
 | `remote` | **Max remoteness** (0–100, lower is nearer to services) | Same allowlist as `house` |
 

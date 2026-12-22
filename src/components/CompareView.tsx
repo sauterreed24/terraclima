@@ -1,5 +1,6 @@
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { MOTION_DURATION_BASE_S, scrimFadeTransition } from "../lib/device-profile";
+import { hardinessZoneLabel } from "../lib/hardiness";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import type { Place, RiskLevel, ScenarioId } from "../types";
 import { scenarioMeta } from "../lib/climate-projection";
@@ -1151,7 +1152,7 @@ export function CompareView({
                     <Row label="Annual precip" value={fmtPrecip(getAnnualPrecipMm(p), dist)} />
                     <Row label="Sunshine" value={sunshineDisplayValue(p)} />
                     <Row label="Frost-free" value={`${p.climate.frostFreeDays ?? "—"} d`} />
-                    <Row label="Hardiness" value={p.climate.hardinessZone ?? p.growability.hardinessZone ?? "—"} />
+                    <Row label="Hardiness" value={hardinessZoneLabel(p)} />
                     {places.some(q => q.climate.chillHours != null) ? <Row label="Chill hours" value={`${p.climate.chillHours ?? "—"}`} /> : null}
                     <Row label={SCORE_DEFINITIONS.liveFit.label} title={SCORE_DEFINITIONS.liveFit.definition} value={`${decision.liveFitScore}/100`} />
                     <Row label={SCORE_DEFINITIONS.livability.label} title={SCORE_DEFINITIONS.livability.definition} value={`${decision.livabilityScore}/100`} />
@@ -1325,7 +1326,7 @@ function buildGroupedComparisonRows(
     row("Access/cost", "Housing pressure", places.map(place => score(effectiveHousingPressure(place.liveSignals)))),
     row("Access/cost", "Remoteness", places.map(place => effectiveAccessRemoteness(place.liveSignals) == null ? "no estimate" : score(effectiveAccessRemoteness(place.liveSignals)))),
     row("Garden/land", "Growability", places.map(place => score(place.scores.growability))),
-    row("Garden/land", "Hardiness", places.map(place => place.climate.hardinessZone ?? place.growability.hardinessZone ?? "no data")),
+    row("Garden/land", "Hardiness", places.map(place => hardinessZoneLabel(place, "no data"))),
     row("Garden/land", "Elevation", places.map(place => fmtElev(place.elevationM, distUnit))),
     row("Garden/land", "Soil drainage", places.map(place => place.soil.drainage)),
     row("Evidence", "Profile depth", places.map(place => place.tier === "A" ? "Flagship" : place.tier === "B" ? "Spotlight" : "Index")),
